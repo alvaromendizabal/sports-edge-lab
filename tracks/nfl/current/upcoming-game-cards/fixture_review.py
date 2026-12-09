@@ -87,6 +87,8 @@ def render(folder, helpers):
             a=audit.get((horizon,rec['game_id'],rec['market']),{})
             note=a.get('source_cause') or a.get('reason') or a.get('cause') or a.get('status')
             if note:rec['reason']=note
+    import ticket_dashboard
+    ticket_dashboard.add_sources(d,read,allrows)
     counts=Counter(r['view'] for r in allrows);assert len(games)==193 and counts['strict']==2895 and counts['teams']==579 and counts.get('closest',0) in (0,2316)
     with (d/'fixture-cutoff-coverage.csv.gz').open('wb') as raw:
         import io
@@ -112,6 +114,7 @@ def render(folder, helpers):
                 q=[mode,hh,row['market'],int(row['rank']),row['candidate'],row['correct'],row['graded'],row['control_correct'],row['direct'],row['fallback'],row['feature_set'],row.get('independent_graded','0')]
                 available[tuple(q[:4])]=q
         rankdata.extend(available.values())
+    rankdata=ticket_dashboard.add_ranks(d,read,rankdata)
     sports=read(d/'sports-all-games.csv');sportcols=['game_id','horizon','candidate','winner_pick','p_away','away_points','home_points','latest_source_utc','source','direct','clock_role','original_forecast_issue_utc']
     sportdata=[[code(r.get(k,'')) for k in sportcols] for r in sports if r['game_id'] in games]
     weekly=[]
@@ -121,7 +124,12 @@ def render(folder, helpers):
             if mode in ('teamsclosest','teamsontime') and v.get('selection')!=('nearest' if mode=='teamsclosest' else 'ontime-first'):continue
             tag=next((t for hh,ln,t in HORIZONS if hh==v['horizon'] and ((mode=='strict' and ln==v.get('lane')) or (mode!='strict' and ln=='observed'))),'')
             weekly.append([mode,tag,v['market'],v['correct'],v['graded'],v['control_correct']])
-    data={'weekly':weekly,'ranks':rankdata,'sports':sportdata,'sportcols':sportcols,'games':sorted(games.values(),key=lambda g:(g[1],g[6],g[0])),'words':words,'columns':keys,'rows':compact}
+    frozen={(r[0],r[1],r[2]):r for r in weekly}
+    for r in read(d/'winner-ticket-weekly-selector.csv'):
+        if ticket_dashboard.include_ticket(r):
+            k=ticket_dashboard.MODES[r['rule']],ticket_dashboard.TAGS[r['horizon']],'winner'
+            frozen[k]=[*k,r['correct'],r['graded'],r['control_correct']]
+    data={'ticket_census':read(d/'winner-ticket-census.csv'),'weekly':list(frozen.values()),'ranks':rankdata,'sports':sportdata,'sportcols':sportcols,'games':sorted(games.values(),key=lambda g:(g[1],g[6],g[0])),'words':words,'columns':keys,'rows':compact}
     (d/'fixture-review-data.js').write_text('window.FIXTURE_REVIEW='+json.dumps(data,separators=(',',':'),ensure_ascii=False)+';\n')
     opts=lambda o:''.join('<option value="'+escape(k)+'">'+escape(v)+'</option>' for k,v in o)
     modes=[('strict','Available by deadline'),('closest','Closest pregame quote'),('teams','Two team YES contracts')] if anchored else [('strict','Available by deadline'),('teams','Two team YES contracts')]
@@ -132,7 +140,7 @@ def render(folder, helpers):
     if sports:
         sportlabels={'F':'F · fitted score/rest','R':'R · eight-game scoring form','O':'O · opponent-adjusted eight-game form','N202':'N202 · original margin and total laws','Xraw':'Xraw · uncalibrated XGBoost margin','Xbeta':'Xbeta · calibrated XGBoost margin','N231issued':'N231 · originally issued law','N231sealed':'N231 · verified original state','score trio':'Median of three score models','all available median':'Median of dated available models'}
         optsports=opts([('','Hide score-only view')]+[(c,sportlabels.get(c,c)) for c in sorted(set(r['candidate'] for r in sports))]);body+='<label class="sport-selector">Independent score projection<select id="cv-sport">'+optsports+'</select></label><p class="cv-footnote">Price-free forecasts use only dated football information. F fits scoring and rest on 2025 data. R averages eight-game team and opponent form. O adjusts that form for opponents faced. Incomplete score heads may supply directions alone. A reconstructed prediction carries its own source clock.</p>'
-    body+='<p id="cv-explain" class="lede"></p><div id="cv-totals" class="review-totals"></div><div id="cv-ranks"></div><div class="cv-heading"><h2>Game ledger</h2><span id="cv-count" aria-live="polite"></span></div><div id="cv-results"></div><noscript><p>Open the complete fixture CSV below for all 193 games and their quote times.</p></noscript>'
+    body+='<div id="cv-tickets" class="cv-team-highlight"></div><p id="cv-explain" class="lede"></p><div id="cv-totals" class="review-totals"></div><div id="cv-ranks"></div><div class="cv-heading"><h2>Game ledger</h2><span id="cv-count" aria-live="polite"></span></div><div id="cv-results"></div><noscript><p>Open the complete fixture CSV below for all 193 games and their quote times.</p></noscript>'
     body+=h.sec('Data and methods','<div class="actions">'+h.dl('fixture-cutoff-coverage.csv.gz','Every game and market · CSV')+h.dl('ontime-first-combined-top-five.csv','On-time-first ranks')+h.dl('nearest-combined-top-five.csv','Nearest pregame ranks')+h.dl('ontime-first-rank-comparison.csv','Cohort matching')+h.dl('sports-top-five.csv','Top five score-only forecasts')+h.dl('frontier-top-five.csv','Strict cutoff comparison')+h.dl('sports-season.csv','Price-free forecasts')+h.dl('cutoffs.html','Cutoff model ranks')+h.dl('historical-picks.html','T−15 picks and grades')+h.dl('fixture-source-audit.csv','2,178 source investigations')+h.dl('closest-team-top-five.csv','Closest team YES ranks')+h.dl('season.html','Full season and upcoming fixtures')+'</div>')
     body+='<script src="fixture-review-data.js"></script><script defer src="fixture-review.js"></script>'
     html=h.doc('coverage','All 193 played games','Find the model side, fixed shorter-payout control and settled outcome for a game. Each quote is shown against the cutoff you select.',body)

@@ -76,7 +76,7 @@ closest actual pregame,T-1d,winner,9,2026-11-02T08:00:00Z,119,2026-11-02T04:31:1
 closest actual pregame,T-1d,winner,10,2026-11-09T08:00:00Z,134,2026-11-09T04:46:07.937328Z,Frontier / grouped horizons / prices / ridge 16 / shrink 1 / YES 0.45,14,Final-week outcome reversal leaves every settled fold unchanged
 closest actual pregame,T-1d,winner,11,2026-11-16T08:00:00Z,148,2026-11-16T04:31:25.214069Z,Frontier / grouped horizons / prices / ridge 16 / shrink 1 / YES 0.45,13,Final-week outcome reversal leaves every settled fold unchanged
 closest actual pregame,T-1d,winner,12,2026-11-23T08:00:00Z,161,2026-11-23T04:31:25.143893Z,Frontier / grouped horizons / consensus / ridge 16 / shrink 1 / YES 0.55,16,Final-week outcome reversal leaves every settled fold unchanged
-closest actual pregame,T-1d,winner,13,2026-11-30T08:00:00Z,177,2026-11-30T04:27:21.901557Z,Frontier / grouped horizons / consensus / ridge 16 / shrink 1 / YES 0.55,14,Final-week outcome reversal leaves every settled fold unchanged
+closest actual pregame,T-1d,winner,13,2026-11-30T08:00:00Z,177,2026-11-30T04:27:21.901557Z,Frontier / own horizon / prices / ridge 16 / shrink 1 / YES 0.55,14,Final-week outcome reversal leaves every settled fold unchanged
 closest actual pregame,T-1h,spread,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,16,Final-week outcome reversal leaves every settled fold unchanged
 closest actual pregame,T-1h,spread,2,2026-09-14T07:00:00Z,15,2026-09-14T03:33:28.607784Z,Fixed shorter-payout Kalshi,16,Final-week outcome reversal leaves every settled fold unchanged
 closest actual pregame,T-1h,spread,3,2026-09-21T07:00:00Z,31,2026-09-21T03:59:24.638463Z,Fixed shorter-payout Kalshi,16,Final-week outcome reversal leaves every settled fold unchanged
@@ -128,7 +128,7 @@ closest actual pregame,T-5d,spread,9,2026-11-01T01:15:36Z,108,2026-10-30T03:47:1
 closest actual pregame,T-5d,spread,10,2026-11-08T01:15:36Z,122,2026-11-06T04:11:47.067884Z,Frontier / available sport median / sport 0.25 / YES 0.5,14,Final-week outcome reversal leaves every settled fold unchanged
 closest actual pregame,T-5d,spread,11,2026-11-15T01:15:36Z,137,2026-11-13T04:23:19.723750Z,Frontier / available sport median / sport 0.25 / YES 0.5,13,Final-week outcome reversal leaves every settled fold unchanged
 closest actual pregame,T-5d,spread,12,2026-11-21T01:00:36Z,151,2026-11-20T04:11:29.162739Z,Frontier / available sport median / sport 0.25 / YES 0.5,16,Final-week outcome reversal leaves every settled fold unchanged
-closest actual pregame,T-5d,spread,13,2026-11-29T01:15:36Z,168,2026-11-27T23:05:20.956010Z,Frontier / available sport median / sport 0.25 / YES 0.5,14,Final-week outcome reversal leaves every settled fold unchanged
+closest actual pregame,T-5d,spread,13,2026-11-25T00:26:58Z,163,2026-11-24T04:25:30.028581Z,Frontier / available sport median / sport 0.25 / YES 0.5,14,Final-week outcome reversal leaves every settled fold unchanged
 closest actual pregame,T-5d,total,1,2026-09-05T00:20:38Z,0,,Fixed shorter-payout Kalshi,16,Final-week outcome reversal leaves every settled fold unchanged
 closest actual pregame,T-5d,total,2,2026-09-13T00:15:36Z,2,2026-09-11T03:49:23.891760Z,Fixed shorter-payout Kalshi,16,Final-week outcome reversal leaves every settled fold unchanged
 closest actual pregame,T-5d,total,3,2026-09-20T00:15:36Z,17,2026-09-18T02:57:44.573640Z,Fixed shorter-payout Kalshi,16,Final-week outcome reversal leaves every settled fold unchanged
@@ -141,7 +141,7 @@ closest actual pregame,T-5d,total,9,2026-11-01T01:15:36Z,108,2026-10-30T03:40:23
 closest actual pregame,T-5d,total,10,2026-11-08T01:15:36Z,122,2026-11-06T04:11:37.061384Z,Frontier / grouped horizons / individual / ridge 4 / shrink 0.5 / YES 0.45,14,Final-week outcome reversal leaves every settled fold unchanged
 closest actual pregame,T-5d,total,11,2026-11-15T01:15:36Z,137,2026-11-13T04:23:24.663650Z,Frontier / grouped horizons / individual / ridge 4 / shrink 0.5 / YES 0.45,13,Final-week outcome reversal leaves every settled fold unchanged
 closest actual pregame,T-5d,total,12,2026-11-21T01:00:36Z,151,2026-11-20T04:11:24.124211Z,Frontier / grouped horizons / individual / ridge 4 / shrink 0.5 / YES 0.45,16,Final-week outcome reversal leaves every settled fold unchanged
-closest actual pregame,T-5d,total,13,2026-11-29T01:15:36Z,168,2026-11-27T23:05:21.101383Z,Frontier / grouped horizons / individual / ridge 4 / shrink 0.5 / YES 0.45,14,Final-week outcome reversal leaves every settled fold unchanged
+closest actual pregame,T-5d,total,13,2026-11-25T00:26:58Z,163,2026-11-24T04:23:24.130514Z,Frontier / grouped horizons / individual / ridge 4 / shrink 0.5 / YES 0.45,14,Final-week outcome reversal leaves every settled fold unchanged
 closest actual pregame,T-5d,winner,1,2026-09-05T00:20:38Z,0,,Fixed shorter-payout Kalshi,16,Final-week outcome reversal leaves every settled fold unchanged
 closest actual pregame,T-5d,winner,2,2026-09-13T00:15:36Z,2,2026-09-11T03:30:54.380751Z,Fixed shorter-payout Kalshi,16,Final-week outcome reversal leaves every settled fold unchanged
 closest actual pregame,T-5d,winner,3,2026-09-20T00:15:36Z,17,2026-09-18T03:34:55.133992Z,Fixed shorter-payout Kalshi,16,Final-week outcome reversal leaves every settled fold unchanged
@@ -154,4 +154,4 @@ closest actual pregame,T-5d,winner,9,2026-11-01T01:15:36Z,107,2026-10-30T03:33:2
 closest actual pregame,T-5d,winner,10,2026-11-08T01:15:36Z,121,2026-11-06T04:13:17.751720Z,Frontier / grouped horizons / prices / ridge 16 / shrink 1 / YES 0.45,14,Final-week outcome reversal leaves every settled fold unchanged
 closest actual pregame,T-5d,winner,11,2026-11-15T01:15:36Z,136,2026-11-13T04:25:30.802824Z,Frontier / grouped horizons / prices / ridge 4 / shrink 1 / YES 0.5,13,Final-week outcome reversal leaves every settled fold unchanged
 closest actual pregame,T-5d,winner,12,2026-11-21T01:00:36Z,150,2026-11-20T04:13:24.731602Z,Frontier / grouped horizons / prices / ridge 4 / shrink 1 / YES 0.5,16,Final-week outcome reversal leaves every settled fold unchanged
-closest actual pregame,T-5d,winner,13,2026-11-29T01:15:36Z,167,2026-11-27T22:59:21.759761Z,Frontier / grouped horizons / prices / ridge 4 / shrink 1 / YES 0.5,14,Final-week outcome reversal leaves every settled fold unchanged
+closest actual pregame,T-5d,winner,13,2026-11-25T00:26:58Z,162,2026-11-24T04:25:19.938238Z,Frontier / grouped horizons / prices / ridge 4 / shrink 1 / YES 0.5,14,Final-week outcome reversal leaves every settled fold unchanged

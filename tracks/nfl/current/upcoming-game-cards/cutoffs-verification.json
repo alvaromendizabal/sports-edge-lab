@@ -1,25 +1,25 @@
 {
   "registration_commit": "22b62584bf13943fc6c57fedb25536ed13c00ca8",
-  "as_of_utc": "2026-12-08T23:15:00Z",
+  "as_of_utc": "2026-12-09T00:12:36.526127Z",
   "intake_register": 230,
   "input_asset_sha256": "fb226a38f4e037bd96f503ee34693acf827341733e84ba6b5e520b46dd91b832",
   "ranking_capsule_sha256": "688a790303b2c809990ded47e82dcc6c3744f29aacb7f25497c851b335888c9f",
-  "ledger_sha256": "f782528974e508c9f704754c669a8709d6b46cd929101ec4789303f8e86c3206",
+  "ledger_sha256": "030326e9ec5e76407d016fd70d6dc5ebdc21ebe044e10842d6c757d6bfab444c",
   "inputs": {
-    "T-5d.csv": "4aeae2cc6a242f9837f8f2cbe8e5e258db29a1e6f0c1e8a9311e7a42c9fc151d",
-    "T-1d.csv": "9e02843a94f5ab59b97979c82fb2b058c31e121dd9fe39dcf8d629a071167141",
-    "T-1h.csv": "8a24805d4853ae39cf7b42686ee2ebb96140116ce35b8fc14705e1441e9c20e3",
-    "team-yes.csv": "c01d9f63e3f03d13d55bd93eb4195d61bf30aa20968da8fb1a11b783e7dbc7cc",
-    "all-pairs.csv.gz": "35c1e8f125da3d4962535754bcc52a76568a526c372c5e2b60a61985cca0019d"
+    "T-5d.csv": "917d5fb9c75db193e126719e8530a6c346b44066620424abf0a1c029a9add738",
+    "T-1d.csv": "a6ca412af8d253a11282a456628a9d5709efb0538dfe5b7b50321c1923c59136",
+    "T-1h.csv": "dc288e9bf5e0dd048d733347f9314c100ebc4b324a7406dfae6c7db9fb0bbd06",
+    "team-yes.csv": "8f17784196637767e6df5312d2738ee83cd973cd38edd5c5666c42ee7da46ace",
+    "all-pairs.csv.gz": "8ce559ed53cc0deeacb29248e63864a78562cfd18e60036e94e16da66550e5d9"
   },
   "horizons": {
     "T-5d": {
       "rows": 963,
       "cohort": {
         "winner": {
-          "observed": 0,
+          "observed": 16,
           "exact": 0,
-          "native": 0,
+          "native": 16,
           "named": 2343
         },
         "spread": {
@@ -36,10 +36,10 @@
         }
       },
       "status_counts": {
-        "Provider event returned without Kalshi book": 123,
+        "Provider event returned without Kalshi book": 122,
         "Preseason provider menu missing or fixture identity/clock mismatch": 57,
-        "No simultaneous opposing named offers on the same native ticker": 183,
-        "Paired quote and graded": 362,
+        "No simultaneous opposing named offers on the same native ticker": 168,
+        "Paired quote and graded": 378,
         "No Kalshi offers in this market": 2,
         "Paired quote; no binary settlement available": 38,
         "Cutoff pending": 126,
@@ -49,23 +49,29 @@
     "T-1d": {
       "rows": 963,
       "cohort": {
-        "spread": {
-          "observed": 183,
+        "winner": {
+          "observed": 30,
           "exact": 0,
-          "native": 183,
+          "native": 30,
+          "named": 2343
+        },
+        "spread": {
+          "observed": 184,
+          "exact": 0,
+          "native": 184,
           "named": 2927
         },
         "total": {
-          "observed": 183,
+          "observed": 184,
           "exact": 0,
-          "native": 183,
+          "native": 184,
           "named": 3565
         }
       },
       "status_counts": {
-        "Provider event returned without Kalshi book": 179,
-        "No simultaneous opposing named offers on the same native ticker": 181,
-        "Paired quote and graded": 366,
+        "Provider event returned without Kalshi book": 175,
+        "No simultaneous opposing named offers on the same native ticker": 153,
+        "Paired quote and graded": 398,
         "Cutoff pending": 165,
         "Official kickoff pending": 72
       }
@@ -74,9 +80,9 @@
       "rows": 963,
       "cohort": {
         "winner": {
-          "observed": 1,
+          "observed": 30,
           "exact": 0,
-          "native": 1,
+          "native": 30,
           "named": 2343
         },
         "spread": {
@@ -93,9 +99,9 @@
         }
       },
       "status_counts": {
-        "Provider event returned without Kalshi book": 163,
-        "No simultaneous opposing named offers on the same native ticker": 180,
-        "Paired quote and graded": 383,
+        "Provider event returned without Kalshi book": 161,
+        "No simultaneous opposing named offers on the same native ticker": 153,
+        "Paired quote and graded": 412,
         "Cutoff pending": 165,
         "Official kickoff pending": 72
       }
@@ -105,30 +111,31 @@
   "outputs": {
     "t15-source-scope.csv": "f84ebe8259c73c8b61a1939a1ef82a85326b1c449fb9731bb6109ba1aee9c4e5",
     "t15-price-coverage.csv": "d7e698605f61a045b9addf373f0c1ee44696f4aed7c76aec3df2379c1b2c81bf",
-    "cutoffs-weekly-freezes.csv": "961ea6b835516c4ea39475abea444b19a18bbb7c788938f5584f73151cbe2829",
-    "cutoffs-weekly-selector.csv": "fd1e858e0c73fd7955fe962b19d0f820a28896ee5576d14886e3187e41527d05",
-    "cutoffs-grade-census.csv": "b2d86f6ccd338303e67f69ec752994233f82f54c6eb7981facfc0ea5cec96ba8",
-    "cutoffs-scores.csv.gz": "73f3bdec5c5d2ce09956f7c411321810448f17aebb49be11e0b41aeb3541d711",
-    "cutoffs-top-five.csv": "2ef7257b44fbab24d73a00c2d5ff93c7550b8fecd5cd1f16849be7bdb6da157c",
-    "cutoffs-game-picks.csv": "e9f18c9b7b6bf229a82f9dbd3d72f9e4fee019bdf779433c043d5b7277c017ef",
-    "cutoffs-weekly.csv": "26350a8f3868ea0e16b0eca77461dcb77662e237bd668373c7a778a0f25e0cda",
-    "cutoffs-ranking-census.csv": "8bc84062aa146d6f6860d1bc6299ec1c5cadcc3b92f93e44ee8a7566ae68d4de",
-    "cutoffs-coverage.csv": "b2dc48d49019b255c4a4b059b16ba9ad92ab831fed330d81aa1a3511914f047a",
-    "cutoffs-feature-coverage.csv": "a9a22cd0c0301c5b8ada8c6f8e7b6cf7d5e56482f9cf753829095d647bf552d0",
-    "cutoffs-source-per-pick.csv.gz": "e0bdadc57f2f9f5c56eeafe5eb32f36fb6f97daf79616feb94263c2f4d718432",
-    "cutoffs-future.csv": "159aecb8832133390d9b6905656c6001da3d556d1ee199986ae2f99ef5461988",
-    "cutoffs-fit-folds.csv": "b86193118e57a5550efc7e610d638b057bc9d56464e50c3f3d32bc3f2be98a77",
-    "team-yes-coverage.csv": "ad2d9c0407e37785fad2a16953749f3b99ed0fb88e70fbc602fce8fb89c996ab",
+    "cutoffs-weekly-freezes.csv": "0b933feb755df859488fe1b18b6890bef72f313e59849c6820b482b9c54fb366",
+    "cutoffs-weekly-selector.csv": "6ad24000cbe5866c5c7050f87430fbba4af2d8218ea04290cbb2ef1d01b0e363",
+    "cutoffs-grade-census.csv": "c9a5f96200c543e523f4796e5033fec5d1da71d5644be1f565a14b5068ac518f",
+    "cutoffs-scores.csv.gz": "56cf099d34a12284a5f7ae549381b069c0a4ec95f2e504812c4d2d1bbb9f0c3e",
+    "cutoffs-top-five.csv": "a13219e8d46e80817c2814b8566f3c6c295246c454fa1b274a57c44ce6b3dc1e",
+    "cutoffs-game-picks.csv": "197f94d92f659e176f05bb01826c6f56e7ce79ce67d60306a550c16489430614",
+    "cutoffs-weekly.csv": "d088925f3d170ddd0f6a070df0075eec8acd0110ccd9131656e6edfe1222481c",
+    "cutoffs-ranking-census.csv": "c0a3a0da955355a8e2071a482f71e69cd7f4b1d0d0e79bf06f1b84cc97ec5199",
+    "cutoffs-coverage.csv": "ba42b279dee6bf2786de5a3d0207b6c2f9ab67ab8acc1ca9012e6a663c8abaf0",
+    "cutoffs-feature-coverage.csv": "49c200d5f69118173a30e0582b791540650c69aedf09c1600cb920205f93bcb3",
+    "cutoffs-source-per-pick.csv.gz": "1614ceafdd4519a0f2ffbe4d152e9d3af629818adbd5e4fdecc53070748d700e",
+    "cutoffs-future.csv": "25631141b5a99b22371ed35c99e8653510377f21463199616a66faa2049137cd",
+    "cutoffs-fit-folds.csv": "d846728f66a9e20b428b7b70c0d9d45e2e967ae4e479e4d7f1c503b97a86fb2e",
+    "team-yes-coverage.csv": "591862f0ed9438b1794ca14f835a41b56219740ca45d71ac2b5d31140af78990",
     "team-yes-fit-folds.csv": "5d1e24712d3e8faacc5ee9c90dadcaf1d5ba226ea9a5c7bd0ce64ddfd5b37a2d",
-    "team-yes-feature-coverage.csv": "64933c7e8db3e6490929427512506de3d5594bf4abec05ba9dccb607451c26bf",
-    "team-yes-source-per-pick.csv.gz": "6a31bc4359451bddc7da5b038924dbdf881c742382a78d528f22c90ba73d31dd",
-    "team-yes-weekly-freezes.csv": "bead86cf15755c923cdb4466c1c6d09383adde4cdab386724fafc4bbedc742a5",
+    "team-yes-feature-coverage.csv": "e6cd5fcd792b3d6e78d80660ce73eea7c3e390107f887178c861eb8297f211ca",
+    "team-yes-source-per-pick.csv.gz": "289d9615aad049a6fa180e59943bb04c11bb9dde6916d5fbd3178c6b3b4bc106",
+    "team-yes-weekly-freezes.csv": "8e44fc834828d46666ff064deb7c7f6a81165a5e24b9f947f14fa3d1a47e6822",
     "team-yes-weekly-selector.csv": "c0188457029fbf8ac53cf0658ff941fabc41b851e9b80330e2099beedde54660",
-    "team-yes-scores.csv.gz": "4b0c52566ba486388428de0acbf349cb0a6e70d296fe8667406301a0941c1477",
+    "team-yes-scores.csv.gz": "7569dfa5313105836ae84db716768a08cb852ce8c8b186b51c9e91103a8310fd",
     "team-yes-top-five.csv": "b9ac4caad9907e381bf1c47e3feaf3ee1e631decc51bc5cbb040af8a2870f4e7",
-    "team-yes-game-picks.csv": "7954d6f00bca2abaed499ebd78a635e9ca4e956a9879c4278c634cb9fcfb3070",
-    "team-yes-weekly.csv": "4a0142abc287e0a10bee4b6d2ffa051ab73a5014f359b30813bdaf626b8923b7",
-    "team-yes-future.csv": "a975575d8c57528475df8dc3c997f8d8f80ce1ef7247ede7ef5183e593eff0c2",
+    "team-yes-game-picks.csv": "e303ed4e55852bd2def6d0771946a22d39e4f69e5f557a63b503f7c5ca86c431",
+    "team-yes-weekly.csv": "772e8a764b7081e88eb0565480b59c5d8b2b1b8b3f8a04a94ffdd507fb9ab32c",
+    "team-yes-future.csv": "7a28be29416e61e1f2077a44a8ec29fd47eb9c927c97bfda88392040aaff8748",
     "team-yes-ranking-census.csv": "3d8c54a9028751c3f1909864f178a2e6e4a2c7117b0c1e54cc557f4dde784f30"
-  }
+  },
+  "new_forecast_issue_utc": "2026-12-09T00:15:03.521707+00:00"
 }

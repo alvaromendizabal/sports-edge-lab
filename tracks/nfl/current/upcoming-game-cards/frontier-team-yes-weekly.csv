@@ -1,6 +1,6 @@
 design,roster,horizon,lane,market,rank,candidate,week,correct,graded,control_correct,direct,freeze_utc
 two-team YES,combined,T-5d,observed,winner,1,N231issued / earlier-settled market-offset ridge16,1,12,16,12,0,2026-09-05T00:15:38Z
-two-team YES,combined,T-5d,observed,winner,1,N231issued / earlier-settled market-offset ridge16,2,11,16,11,0,2026-09-10T00:35:36Z
+two-team YES,combined,T-5d,observed,winner,1,N231issued / earlier-settled market-offset ridge16,2,11,16,11,0,2026-09-10T10:30:36Z
 two-team YES,combined,T-5d,observed,winner,1,N231issued / earlier-settled market-offset ridge16,3,8,16,8,0,2026-09-17T23:15:36Z
 two-team YES,combined,T-5d,observed,winner,1,N231issued / earlier-settled market-offset ridge16,4,8,15,8,0,2026-09-27T00:10:36Z
 two-team YES,combined,T-5d,observed,winner,1,N231issued / earlier-settled market-offset ridge16,5,8,13,8,0,2026-10-04T00:10:36Z
@@ -13,7 +13,7 @@ two-team YES,combined,T-5d,observed,winner,1,N231issued / earlier-settled market
 two-team YES,combined,T-5d,observed,winner,1,N231issued / earlier-settled market-offset ridge16,12,11,15,11,0,2026-11-21T00:55:36Z
 two-team YES,combined,T-5d,observed,winner,1,N231issued / earlier-settled market-offset ridge16,13,8,13,8,0,2026-11-29T01:10:36Z
 two-team YES,combined,T-5d,observed,winner,2,O / earlier-settled market-offset ridge16,1,12,16,12,0,2026-09-05T00:15:38Z
-two-team YES,combined,T-5d,observed,winner,2,O / earlier-settled market-offset ridge16,2,11,16,11,0,2026-09-10T00:35:36Z
+two-team YES,combined,T-5d,observed,winner,2,O / earlier-settled market-offset ridge16,2,11,16,11,0,2026-09-10T10:30:36Z
 two-team YES,combined,T-5d,observed,winner,2,O / earlier-settled market-offset ridge16,3,8,16,8,0,2026-09-17T23:15:36Z
 two-team YES,combined,T-5d,observed,winner,2,O / earlier-settled market-offset ridge16,4,8,15,8,15,2026-09-27T00:10:36Z
 two-team YES,combined,T-5d,observed,winner,2,O / earlier-settled market-offset ridge16,5,8,13,8,13,2026-10-04T00:10:36Z
@@ -26,7 +26,7 @@ two-team YES,combined,T-5d,observed,winner,2,O / earlier-settled market-offset r
 two-team YES,combined,T-5d,observed,winner,2,O / earlier-settled market-offset ridge16,12,11,15,11,15,2026-11-21T00:55:36Z
 two-team YES,combined,T-5d,observed,winner,2,O / earlier-settled market-offset ridge16,13,8,13,8,13,2026-11-29T01:10:36Z
 two-team YES,combined,T-5d,observed,winner,3,Xbeta / original / sport 0.25 / YES 0.55 / max price confidence 0.55 / prior logistic,1,12,16,12,0,2026-09-05T00:15:38Z
-two-team YES,combined,T-5d,observed,winner,3,Xbeta / original / sport 0.25 / YES 0.55 / max price confidence 0.55 / prior logistic,2,11,16,11,0,2026-09-10T00:35:36Z
+two-team YES,combined,T-5d,observed,winner,3,Xbeta / original / sport 0.25 / YES 0.55 / max price confidence 0.55 / prior logistic,2,11,16,11,0,2026-09-10T10:30:36Z
 two-team YES,combined,T-5d,observed,winner,3,Xbeta / original / sport 0.25 / YES 0.55 / max price confidence 0.55 / prior logistic,3,8,16,8,0,2026-09-17T23:15:36Z
 two-team YES,combined,T-5d,observed,winner,3,Xbeta / original / sport 0.25 / YES 0.55 / max price confidence 0.55 / prior logistic,4,8,15,8,0,2026-09-27T00:10:36Z
 two-team YES,combined,T-5d,observed,winner,3,Xbeta / original / sport 0.25 / YES 0.55 / max price confidence 0.55 / prior logistic,5,8,13,8,0,2026-10-04T00:10:36Z
@@ -38,21 +38,21 @@ two-team YES,combined,T-5d,observed,winner,3,Xbeta / original / sport 0.25 / YES
 two-team YES,combined,T-5d,observed,winner,3,Xbeta / original / sport 0.25 / YES 0.55 / max price confidence 0.55 / prior logistic,11,9,12,9,0,2026-11-15T01:10:36Z
 two-team YES,combined,T-5d,observed,winner,3,Xbeta / original / sport 0.25 / YES 0.55 / max price confidence 0.55 / prior logistic,12,11,15,11,0,2026-11-21T00:55:36Z
 two-team YES,combined,T-5d,observed,winner,3,Xbeta / original / sport 0.25 / YES 0.55 / max price confidence 0.55 / prior logistic,13,8,13,8,2,2026-11-29T01:10:36Z
-two-team YES,combined,T-5d,observed,winner,4,Frontier / grouped horizons / individual / ridge 64 / shrink 1 / YES 0.45,1,12,16,12,0,2026-09-05T00:15:38Z
-two-team YES,combined,T-5d,observed,winner,4,Frontier / grouped horizons / individual / ridge 64 / shrink 1 / YES 0.45,2,11,16,11,0,2026-09-10T00:35:36Z
-two-team YES,combined,T-5d,observed,winner,4,Frontier / grouped horizons / individual / ridge 64 / shrink 1 / YES 0.45,3,8,16,8,0,2026-09-17T23:15:36Z
-two-team YES,combined,T-5d,observed,winner,4,Frontier / grouped horizons / individual / ridge 64 / shrink 1 / YES 0.45,4,10,15,8,15,2026-09-27T00:10:36Z
-two-team YES,combined,T-5d,observed,winner,4,Frontier / grouped horizons / individual / ridge 64 / shrink 1 / YES 0.45,5,7,13,8,13,2026-10-04T00:10:36Z
-two-team YES,combined,T-5d,observed,winner,4,Frontier / grouped horizons / individual / ridge 64 / shrink 1 / YES 0.45,6,7,13,7,13,2026-10-11T00:10:36Z
-two-team YES,combined,T-5d,observed,winner,4,Frontier / grouped horizons / individual / ridge 64 / shrink 1 / YES 0.45,7,9,14,9,14,2026-10-18T00:10:36Z
-two-team YES,combined,T-5d,observed,winner,4,Frontier / grouped horizons / individual / ridge 64 / shrink 1 / YES 0.45,8,9,13,9,13,2026-10-25T00:10:36Z
-two-team YES,combined,T-5d,observed,winner,4,Frontier / grouped horizons / individual / ridge 64 / shrink 1 / YES 0.45,9,12,14,12,14,2026-11-01T01:10:36Z
-two-team YES,combined,T-5d,observed,winner,4,Frontier / grouped horizons / individual / ridge 64 / shrink 1 / YES 0.45,10,11,13,9,13,2026-11-08T01:10:36Z
-two-team YES,combined,T-5d,observed,winner,4,Frontier / grouped horizons / individual / ridge 64 / shrink 1 / YES 0.45,11,9,12,9,12,2026-11-15T01:10:36Z
-two-team YES,combined,T-5d,observed,winner,4,Frontier / grouped horizons / individual / ridge 64 / shrink 1 / YES 0.45,12,11,15,11,15,2026-11-21T00:55:36Z
-two-team YES,combined,T-5d,observed,winner,4,Frontier / grouped horizons / individual / ridge 64 / shrink 1 / YES 0.45,13,8,13,8,13,2026-11-29T01:10:36Z
+two-team YES,combined,T-5d,observed,winner,4,Frontier / grouped horizons / individual / ridge 4 / shrink 0.5 / YES 0.45,1,12,16,12,0,2026-09-05T00:15:38Z
+two-team YES,combined,T-5d,observed,winner,4,Frontier / grouped horizons / individual / ridge 4 / shrink 0.5 / YES 0.45,2,11,16,11,0,2026-09-10T10:30:36Z
+two-team YES,combined,T-5d,observed,winner,4,Frontier / grouped horizons / individual / ridge 4 / shrink 0.5 / YES 0.45,3,8,16,8,0,2026-09-17T23:15:36Z
+two-team YES,combined,T-5d,observed,winner,4,Frontier / grouped horizons / individual / ridge 4 / shrink 0.5 / YES 0.45,4,10,15,8,15,2026-09-27T00:10:36Z
+two-team YES,combined,T-5d,observed,winner,4,Frontier / grouped horizons / individual / ridge 4 / shrink 0.5 / YES 0.45,5,8,13,8,13,2026-10-04T00:10:36Z
+two-team YES,combined,T-5d,observed,winner,4,Frontier / grouped horizons / individual / ridge 4 / shrink 0.5 / YES 0.45,6,7,13,7,13,2026-10-11T00:10:36Z
+two-team YES,combined,T-5d,observed,winner,4,Frontier / grouped horizons / individual / ridge 4 / shrink 0.5 / YES 0.45,7,9,14,9,14,2026-10-18T00:10:36Z
+two-team YES,combined,T-5d,observed,winner,4,Frontier / grouped horizons / individual / ridge 4 / shrink 0.5 / YES 0.45,8,9,13,9,13,2026-10-25T00:10:36Z
+two-team YES,combined,T-5d,observed,winner,4,Frontier / grouped horizons / individual / ridge 4 / shrink 0.5 / YES 0.45,9,12,14,12,14,2026-11-01T01:10:36Z
+two-team YES,combined,T-5d,observed,winner,4,Frontier / grouped horizons / individual / ridge 4 / shrink 0.5 / YES 0.45,10,10,13,9,13,2026-11-08T01:10:36Z
+two-team YES,combined,T-5d,observed,winner,4,Frontier / grouped horizons / individual / ridge 4 / shrink 0.5 / YES 0.45,11,8,12,9,12,2026-11-15T01:10:36Z
+two-team YES,combined,T-5d,observed,winner,4,Frontier / grouped horizons / individual / ridge 4 / shrink 0.5 / YES 0.45,12,12,15,11,15,2026-11-21T00:55:36Z
+two-team YES,combined,T-5d,observed,winner,4,Frontier / grouped horizons / individual / ridge 4 / shrink 0.5 / YES 0.45,13,8,13,8,13,2026-11-29T01:10:36Z
 two-team YES,combined,T-5d,observed,winner,5,Xbeta / original / sport 0.25 / YES 0.5 / max price confidence 0.525 / prior logistic,1,12,16,12,0,2026-09-05T00:15:38Z
-two-team YES,combined,T-5d,observed,winner,5,Xbeta / original / sport 0.25 / YES 0.5 / max price confidence 0.525 / prior logistic,2,11,16,11,0,2026-09-10T00:35:36Z
+two-team YES,combined,T-5d,observed,winner,5,Xbeta / original / sport 0.25 / YES 0.5 / max price confidence 0.525 / prior logistic,2,11,16,11,0,2026-09-10T10:30:36Z
 two-team YES,combined,T-5d,observed,winner,5,Xbeta / original / sport 0.25 / YES 0.5 / max price confidence 0.525 / prior logistic,3,8,16,8,0,2026-09-17T23:15:36Z
 two-team YES,combined,T-5d,observed,winner,5,Xbeta / original / sport 0.25 / YES 0.5 / max price confidence 0.525 / prior logistic,4,8,15,8,0,2026-09-27T00:10:36Z
 two-team YES,combined,T-5d,observed,winner,5,Xbeta / original / sport 0.25 / YES 0.5 / max price confidence 0.525 / prior logistic,5,8,13,8,0,2026-10-04T00:10:36Z

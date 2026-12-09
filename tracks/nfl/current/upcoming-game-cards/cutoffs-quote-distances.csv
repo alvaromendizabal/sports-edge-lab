@@ -1,11 +1,11 @@
 horizon,lane,market,graded,at_target,within_five_minutes,within_one_hour,median_seconds_before_target,p95_seconds_before_target,max_seconds_before_target,most_distant_game
-T-5d,observed,winner,0,0,0,0,,,,
+T-5d,observed,winner,16,0,0,1,581581.62986,694081.62986,694081.62986,2026_13_DAL_SEA
 T-5d,observed,spread,181,0,178,179,264.0,264.0,21864.0,2026_12_DEN_PIT
 T-5d,observed,total,181,0,178,179,264.0,264.0,21864.0,2026_12_DEN_PIT
-T-1d,observed,winner,0,0,0,0,,,,
-T-1d,observed,spread,183,0,180,181,264.0,264.0,345564.0,2026_01_ARI_LAC
-T-1d,observed,total,183,0,180,181,264.0,264.0,345564.0,2026_01_ARI_LAC
-T-1h,observed,winner,1,0,0,0,9244.0,9244.0,9244.0,2026_13_DAL_SEA
+T-1d,observed,winner,30,0,0,1,391831.62986,953581.62986,1039681.62986,2026_13_DAL_SEA
+T-1d,observed,spread,184,0,180,181,264.0,264.0,345564.0,2026_01_ARI_LAC
+T-1d,observed,total,184,0,180,181,264.0,264.0,345564.0,2026_01_ARI_LAC
+T-1h,observed,winner,30,0,0,0,424531.62986,1022281.62986,1036381.62986,2026_13_HOU_PIT
 T-1h,observed,spread,191,59,186,189,264.0,300.0,428364.0,2026_01_ARI_LAC
 T-1h,observed,total,191,74,187,189,264.0,264.0,428364.0,2026_01_ARI_LAC
 T-15m,observed,winner,192,191,191,191,0.0,0.0,11944.0,2026_13_DAL_SEA
