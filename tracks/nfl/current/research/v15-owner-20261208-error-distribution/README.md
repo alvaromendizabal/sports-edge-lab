@@ -20,6 +20,17 @@ This report covers the 193 completed regular-season fixtures through Week 13. Th
 | T−15m · exact native snapshot | Spread | 115/192 | 99/192 | 59.90% | Confidence / Alternate-curve half-market / 0.525 / spread / football_control/huber_ridge/calibrated / 3/4 / 1/2 / ORIGINAL |
 | T−15m · exact native snapshot | Total | 122/192 | 101/192 | 63.54% | total / football_control/extra_trees/raw / 1 / 9/20 / INVERTED_NEGATIVE_CONTROL |
 
+## Native contracts available by each deadline
+
+Each cell shows the reviewed model and the same-contract Kalshi control, each as correct/graded. An empty exact cell means no binary grade at that precise timestamp. Exact-clock grades can come from a much smaller population than the as-of result.
+
+| Deadline | On-time winner | On-time spread | On-time total | Exact winner | Exact spread | Exact total |
+|---|---:|---:|---:|---:|---:|---:|
+| T-5d | 11/16 vs 9/16 | 98/181 vs 81/181 | 105/181 vs 95/181 | — | — | — |
+| T-1d | 21/30 vs 20/30 | 105/185 vs 97/185 | 120/185 vs 91/185 | — | 15/21 vs 11/21 | 16/21 vs 14/21 |
+| T-1h | 21/30 vs 20/30 | 121/191 vs 109/191 | 122/191 vs 109/191 | — | 53/78 vs 49/78 | 64/91 vs 55/91 |
+| T-15m | 139/192 vs 130/192 | 116/193 vs 100/193 | 122/193 vs 101/193 | 138/191 vs 129/191 | 115/192 vs 99/192 | 122/192 vs 101/192 |
+
 ## New score-error results
 
 The new family fits the distribution of earlier forecast errors and reprices that distribution at each selected Kalshi strike. Five location forecasts, two calibrated distributions, three residual weighting rules and two prior strengths were registered before grading. The controls include the unadjusted point forecasts. Each week fitted its parameters using earlier settled fixtures, with 72 hours of embargo from kickoff for final-score features. Every historical candidate remains retrospective. The ranked candidates have 0 independently settled forecasts in this release.
