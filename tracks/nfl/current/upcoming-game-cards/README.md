@@ -2,29 +2,29 @@
 
 ## Current board and verified owner release
 
-The current board contains **45 picks for all 15 upcoming fixtures**: 42 freshly issued selections and three retained Chargers–Raiders selections. Fresh quotes are stamped **December 9, 10:03:32 a.m. Pacific** and decisions **10:03:55 a.m. Pacific**. Each retained selection keeps its original quote and issue time. The subscription capture used 16 requests and 70 reported credits, including alternate lines.
+The current board contains **45 picks for all 15 upcoming fixtures**: 42 freshly issued selections and three retained Chargers–Raiders selections. Fresh quotes are stamped **December 9, 11:07:22 a.m. Pacific** and decisions **11:07:27 a.m. Pacific**. Each retained selection keeps its original quote and issue time. The subscription capture used 16 requests and 70 reported credits, including alternate lines.
 
-The latest verified production completed **7/7 stages and 64/64 substages**, with **29,419/29,419 scientific tasks and zero execution failures**. The currently qualified executable is **ae9796249c1c**, with its exact cold/warm qualification in [the release receipt](qualified-owner.json). The user launches the next main.
+The latest verified production completed **7/7 stages and 64/64 substages**, with **29,419/29,419 scientific tasks and zero execution failures**. The currently qualified executable is **84c1feec77d5**, with its exact cold/warm qualification in [the release receipt](qualified-owner.json). The user launches the next main.
 
 [Current research and delivery](https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-owner-20261209-price-reliability/README.md) · [All 45 picks and clocks](current-issued-picks.csv) · [Forecast desk](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/) · [All deadlines](all-deadlines.html) · [All 18 weeks](weekly-matchups.html) · [Completed substages](current-stage-progress.json)
 
 | Kickoff (Pacific) | Game | Winner | Spread | Total | Quote / issue (Pacific) |
 |---|---|---|---|---|---|
-| Dec 10, 5:15:00 PM | MIN at NE | MIN | NE +4.5 | Under 39.5 | Dec 9, 10:03:32 AM / Dec 9, 10:03:55 AM |
-| Dec 13, 10:00:00 AM | ATL at CLE | CLE | ATL +3.5 | Under 35.5 | Dec 9, 10:03:32 AM / Dec 9, 10:03:55 AM |
-| Dec 13, 10:00:00 AM | CHI at MIA | CHI | MIA +16.5 | Over 41.5 | Dec 9, 10:03:32 AM / Dec 9, 10:03:55 AM |
-| Dec 13, 10:00:00 AM | DEN at NYJ | DEN | DEN -2.5 | Over 42.5 | Dec 9, 10:03:32 AM / Dec 9, 10:03:55 AM |
-| Dec 13, 10:00:00 AM | HOU at WAS | HOU | HOU -2.5 | Over 44.5 | Dec 9, 10:03:32 AM / Dec 9, 10:03:55 AM |
-| Dec 13, 10:00:00 AM | IND at PHI | PHI | IND +2.5 | Over 41.5 | Dec 9, 10:03:32 AM / Dec 9, 10:03:55 AM |
-| Dec 13, 10:00:00 AM | KC at CIN | KC | CIN +2.5 | Over 46.5 | Dec 9, 10:03:32 AM / Dec 9, 10:03:55 AM |
-| Dec 13, 10:00:00 AM | NO at CAR | CAR | NO +5.5 | Over 45.5 | Dec 9, 10:03:32 AM / Dec 9, 10:03:55 AM |
-| Dec 13, 10:00:00 AM | TB at BAL | TB | TB +2.5 | Over 43.5 | Dec 9, 10:03:32 AM / Dec 9, 10:03:55 AM |
-| Dec 13, 10:00:00 AM | TEN at DET | DET | TEN +9.5 | Over 54.5 | Dec 9, 10:03:32 AM / Dec 9, 10:03:55 AM |
+| Dec 10, 5:15:00 PM | MIN at NE | MIN | NE +4.5 | Under 39.5 | Dec 9, 11:07:22 AM / Dec 9, 11:07:27 AM |
+| Dec 13, 10:00:00 AM | ATL at CLE | CLE | ATL +3.5 | Under 35.5 | Dec 9, 11:07:22 AM / Dec 9, 11:07:27 AM |
+| Dec 13, 10:00:00 AM | CHI at MIA | CHI | MIA +16.5 | Over 41.5 | Dec 9, 11:07:22 AM / Dec 9, 11:07:27 AM |
+| Dec 13, 10:00:00 AM | DEN at NYJ | DEN | DEN -2.5 | Over 42.5 | Dec 9, 11:07:22 AM / Dec 9, 11:07:27 AM |
+| Dec 13, 10:00:00 AM | HOU at WAS | HOU | HOU -2.5 | Over 44.5 | Dec 9, 11:07:22 AM / Dec 9, 11:07:27 AM |
+| Dec 13, 10:00:00 AM | IND at PHI | PHI | IND +1.5 | Over 41.5 | Dec 9, 11:07:22 AM / Dec 9, 11:07:27 AM |
+| Dec 13, 10:00:00 AM | KC at CIN | KC | CIN +2.5 | Over 46.5 | Dec 9, 11:07:22 AM / Dec 9, 11:07:27 AM |
+| Dec 13, 10:00:00 AM | NO at CAR | CAR | NO +5.5 | Over 45.5 | Dec 9, 11:07:22 AM / Dec 9, 11:07:27 AM |
+| Dec 13, 10:00:00 AM | TB at BAL | TB | TB +2.5 | Over 43.5 | Dec 9, 11:07:22 AM / Dec 9, 11:07:27 AM |
+| Dec 13, 10:00:00 AM | TEN at DET | DET | TEN +9.5 | Over 54.5 | Dec 9, 11:07:22 AM / Dec 9, 11:07:27 AM |
 | Dec 13, 1:05:00 PM | LAC at LV | LV | LAC +3.5 | Over 43.5 | Dec 7, 1:40:56 PM / Dec 8, 1:32:58 PM |
-| Dec 13, 1:25:00 PM | LA at SF | SF | LA +6.5 | Over 46.5 | Dec 9, 10:03:32 AM / Dec 9, 10:03:55 AM |
-| Dec 13, 1:25:00 PM | NYG at SEA | SEA | NYG +7.5 | Under 40.5 | Dec 9, 10:03:32 AM / Dec 9, 10:03:55 AM |
-| Dec 13, 5:20:00 PM | BUF at GB | BUF | BUF -2.5 | Over 49.5 | Dec 9, 10:03:32 AM / Dec 9, 10:03:55 AM |
-| Dec 14, 5:15:00 PM | PIT at JAX | JAX | JAX -6.5 | Under 38.5 | Dec 9, 10:03:32 AM / Dec 9, 10:03:55 AM |
+| Dec 13, 1:25:00 PM | LA at SF | SF | LA +6.5 | Over 46.5 | Dec 9, 11:07:22 AM / Dec 9, 11:07:27 AM |
+| Dec 13, 1:25:00 PM | NYG at SEA | SEA | NYG +7.5 | Under 40.5 | Dec 9, 11:07:22 AM / Dec 9, 11:07:27 AM |
+| Dec 13, 5:20:00 PM | BUF at GB | BUF | BUF -2.5 | Over 49.5 | Dec 9, 11:07:22 AM / Dec 9, 11:07:27 AM |
+| Dec 14, 5:15:00 PM | PIT at JAX | JAX | JAX -6.5 | Under 38.5 | Dec 9, 11:07:22 AM / Dec 9, 11:07:27 AM |
 
 ## Season validation
 

@@ -1,5 +1,15 @@
 # NFL owner master prompt · V15
 
+## December 9 · qualified owner code, complete delivery and latest quotes
+
+Resume production **`20261209T172840Z-cfe73e3751`**, manifest **`0eb609474e8237b7bfcc08c17c840289d49a3446466c2105fc3e0e97ccbcc006`**. The successor **`84c1feec77d5`** is installed and SHA-256 verified in the existing owner Space. Its actual cold and warm qualifications each completed **7/7 stages and 65/65 substages with zero execution failures**. Both full return archives were independently checked, all scientific and original issue hashes matched, and **14/14 native fault/adapter checks passed**. The initial budget-limited cold attempt resumed from its preserved cache under the unchanged 12-minute/$2 guard. Main remains owner-launched.
+
+The **11:07:27 a.m. Pacific** current-only refresh issued 42 new decisions from **11:07:22** quotes and retained three original Chargers–Raiders decisions, giving **45 picks for all 15 fixtures through December 16**. It used 16 requests and 70 reported credits, including alternate lines, with no historical calls or future waiting. Five-day and one-day model previews retain their own earlier clocks.
+
+All **193 completed games**, **42 populations**, **210 top-five rows**, feature descriptions and missing-price reasons remain published. The new five-day spread leader is **101/181**, against control **81/181**; strict one-day is **114/185**, against **97/185**. Exact-T−15 best observed remains **138/191 winner, 115/192 spread, 122/192 total**. Spread and total 70% goals and proven future model superiority are not established. The existing production history remains 64/64; the new executable exposes 65 substages.
+
+[Qualified release and results](../../../tracks/nfl/current/research/v15-owner-20261209-price-reliability/README.md) · [Exact native qualification](../../../tracks/nfl/current/research/v15-owner-20261209-price-reliability/qualification.json) · [All 45 current picks](../../../tracks/nfl/current/upcoming-game-cards/current-issued-picks.csv) · [Forecast desk](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/) · [All 18 weeks](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/weekly-matchups.html)
+
 ## December 9 · five-day reliability study and preserved future issue clocks
 
 Continue from verified production `20261209T172840Z-cfe73e3751`. The newly registered 24-setting reliability study improves strict five-day spread validation to **101/181 (55.80%)**, versus the previous 100/181 and the same-contract shorter-payout control's 81/181. Two distinct policies reach 101. The paired change is 40 gains and 39 losses; its whole-week uncertainty interval includes zero. The strict one-day leader remains **114/185**, with top-five counts **114, 113, 112, 112, 111**. Five-day top-five counts are **101, 101, 100, 100, 100**. Exact-T−15 leaders are unchanged, and no 70% spread or total result is established.
