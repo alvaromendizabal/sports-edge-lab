@@ -8,7 +8,7 @@
 | T−5 days | Spread | book and form ridge from 2020 · 51.5% confidence gate | 27/45 | 60.00% | 24/45 | 17 | 5 |
 | T−5 days | Total | book and form ridge from 2020 · score means | 29/47 | 61.70% | 20/47 | 15 | 4 |
 | T−1 day | Winner | Joint score law with current and earlier prices | 45/62 | 72.58% | 43/62 | 0 | 0 |
-| T−1 day | Spread | Football score advantage of 3 points | 30/57 | 52.63% | 28/57 | 5 | 10 |
+| T−1 day | Spread | Earlier-week native-price gradient boosting · 50% residual correction | 30/57 | 52.63% | 28/57 | 5 | 10 |
 | T−1 day | Total | book and form ExtraTrees from 2020 · reverse local curve | 33/62 | 53.23% | 29/62 | 0 | 11 |
 | T−1 hour | Winner | football ExtraTrees from 2020 · 55% confidence gate | 43/62 | 69.35% | 43/62 | 0 | 1 |
 | T−1 hour | Spread | interactions ExtraTrees from 2020 · global settlement probability | 31/57 | 54.39% | 25/57 | 5 | 9 |

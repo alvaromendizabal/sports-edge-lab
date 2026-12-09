@@ -8,7 +8,7 @@
 | T−5 days | Spread | book and form ridge from 2020 · 51.5% confidence gate | 298/549 | 54.28% | 284/549 | 352 | 87 |
 | T−5 days | Total | book and form ridge from 2020 · score means | 343/647 | 53.01% | 314/647 | 254 | 110 |
 | T−1 day | Winner | Joint score law with current and earlier prices | 573/749 | 76.50% | 561/749 | 152 | 0 |
-| T−1 day | Spread | Football score advantage of 3 points | 323/616 | 52.44% | 298/616 | 285 | 109 |
+| T−1 day | Spread | Earlier-week native-price gradient boosting · 50% residual correction | 329/616 | 53.41% | 298/616 | 285 | 103 |
 | T−1 day | Total | book and form ExtraTrees from 2020 · reverse local curve | 398/749 | 53.14% | 378/749 | 152 | 127 |
 | T−1 hour | Winner | football ExtraTrees from 2020 · 55% confidence gate | 579/759 | 76.28% | 571/759 | 142 | 0 |
 | T−1 hour | Spread | interactions ExtraTrees from 2020 · global settlement probability | 339/625 | 54.24% | 319/625 | 276 | 99 |
@@ -27,7 +27,7 @@ Season-selected rules stay fixed across weeks. The top-five file also ranks the 
 
 <details><summary>Earlier T−15 release and fixture evidence</summary>
 
-**949 FBS-involved fixtures · 901 completed.** The Odds API’s latest Kalshi menu check was Dec 9, 15:20:35 PT. All dates and kickoffs in these pages are Pacific.
+**949 FBS-involved fixtures · 901 completed.** The Odds API’s latest Kalshi menu check was Dec 9, 15:50:04 PT. All dates and kickoffs in these pages are Pacific.
 
 | Market | Named model | Correct / graded | Accuracy | Fixed incumbent | Kalshi |
 |---|---|---:|---:|---:|---:|

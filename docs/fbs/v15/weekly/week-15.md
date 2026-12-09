@@ -8,7 +8,7 @@
 | T−5 days | Spread | book and form ridge from 2020 · 51.5% confidence gate | 0/0 | — | 0/0 | 0 | — |
 | T−5 days | Total | book and form ridge from 2020 · score means | 0/0 | — | 0/0 | 0 | — |
 | T−1 day | Winner | Joint score law with current and earlier prices | 0/0 | — | 0/0 | 0 | — |
-| T−1 day | Spread | Football score advantage of 3 points | 0/0 | — | 0/0 | 0 | — |
+| T−1 day | Spread | Earlier-week native-price gradient boosting · 50% residual correction | 0/0 | — | 0/0 | 0 | — |
 | T−1 day | Total | book and form ExtraTrees from 2020 · reverse local curve | 0/0 | — | 0/0 | 0 | — |
 | T−1 hour | Winner | football ExtraTrees from 2020 · 55% confidence gate | 0/0 | — | 0/0 | 0 | — |
 | T−1 hour | Spread | interactions ExtraTrees from 2020 · global settlement probability | 0/0 | — | 0/0 | 0 | — |
@@ -44,11 +44,11 @@ No games in this schedule group have a graded contract yet. [Season rankings and
 | Game | Market | Policy / score source | Quote, PT | Issued, PT | Market evidence |
 |---|---|---|---|---|---|
 | Navy vs. Army | Score forecast | V148 football ridge, local score distribution | Input Dec 5, 16:56:20 PT | — | earlier frozen forecast · committed Dec 5, 16:56:20 PT |
-| Navy vs. Army | Winner | j148_886b71389d4e/blend25 | Dec 9, 15:20:08 PT | Dec 9, 15:20:55 PT | live pair |
-| Navy vs. Army | Spread | j148_99c2a395ee6c/gate515 | Dec 9, 15:20:08 PT | Dec 9, 15:20:55 PT | live pair |
-| Navy vs. Army | Total | j148_99c2a395ee6c/point | Dec 9, 15:20:08 PT | Dec 9, 15:20:55 PT | live pair |
+| Navy vs. Army | Winner | j148_886b71389d4e/blend25 | Dec 9, 15:49:47 PT | Dec 9, 15:50:27 PT | live pair |
+| Navy vs. Army | Spread | j148_99c2a395ee6c/gate515 | Dec 9, 15:49:47 PT | Dec 9, 15:50:27 PT | live pair |
+| Navy vs. Army | Total | j148_99c2a395ee6c/point | Dec 9, 15:49:47 PT | Dec 9, 15:50:27 PT | live pair |
 
-| Navy vs. Army | Reviewed spread component | Joint148 book_form ridge since 2020 | Dec 7, 12:00:00 PT | Dec 9, 15:20:55 PT | Score component of the t5d reviewed spread rule · source held by — |
+| Navy vs. Army | Reviewed spread component | Joint148 book_form ridge since 2020 | Dec 7, 12:00:00 PT | Dec 9, 15:50:27 PT | Score component of the t5d reviewed spread rule · source held by — |
 
 </details>
 
