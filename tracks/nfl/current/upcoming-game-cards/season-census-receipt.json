@@ -5,8 +5,8 @@
     "200": 31,
     "404": 48
   },
-  "asof_utc": "2026-12-09T02:57:12.313761+00:00",
-  "capture_sha256": "8f7ba2b294f2cd7c854bd54c222ab5690533b4e1d69bd2f79a266a5ccac679cf",
+  "asof_utc": "2026-12-09T03:58:36.739097+00:00",
+  "capture_sha256": "a0d69c773e74a9d6db0e0f915710e8ffc505204148d10106d5f42533cf00f27d",
   "catalog_events": 31,
   "current_canonical_and_further_issues": 60,
   "currently_executable_markets": {
@@ -17,14 +17,14 @@
   "directly_repriced_issues": 57,
   "ever_observed_official_games": 273,
   "files": {
-    "latest-provider-checks.csv": "84eee86d904107eff0b6815b2dadc2307547e95429845aea01dceda33b34c163",
-    "provider-events.csv": "6103e6a1da176b3c78153481f521ca47b7fecb473e138fdb3fbf5428879004c7",
-    "season-fixture-census.csv": "ba31d472bcde5c5800e9cb86ec371b98c409b9add7a182845d4abb1187ad0522",
-    "season-market-census.csv": "a3dc1a081694c5f7af5c36e774f8f1e46f429d7fda9e7e4e06db78f5a0b9d413",
+    "latest-provider-checks.csv": "ef71a20f8514b48fb11c240b7647d0fa917c57f9735de0c44a171b462b2428b1",
+    "provider-events.csv": "ba898cfe99042a68e0d8695de350d1f8d8a9e6360664f9232d5b50ed2a1b0708",
+    "season-fixture-census.csv": "981addccc432b7b91b7b41f318557361e6282fa669e397d93099a0cc0d481a85",
+    "season-market-census.csv": "2ba86467b080c6b772e2bebd9b37036f2c85a605e90c0d353f77e94d073dfda6",
     "unmatched-provider-events.csv": "2b9aeb345d9e5e020ceaba209aa5076d624c77c35dfaab74e9ef6483430ce520"
   },
   "inventory_proven": true,
-  "inventory_receipt_utc": "2026-12-09T02:56:18.634643+00:00",
+  "inventory_receipt_utc": "2026-12-09T03:57:49.262787+00:00",
   "inventory_scope": "Complete current NFL provider event index, without time or club filters",
   "inventory_sha256": "54463878de8069a26ae6b94d134cb84d5aa8438965762ef46826cdf31e5817cd",
   "kalshi_books_now": 29,
