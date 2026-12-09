@@ -2,8 +2,8 @@ horizon,lane,market,graded,control_correct,named_settings,distinct_decisions,pub
 T-5d,two_team_nearest,winner,183,121,2343,102,5,615,nearest
 T-1d,two_team_nearest,winner,183,122,2343,221,5,14,nearest
 T-1h,two_team_nearest,winner,183,121,2343,358,5,1,nearest
-T-15m,two_team_nearest,winner,183,123,2343,218,5,4,nearest
+T-15m,two_team_nearest,winner,183,123,2343,215,5,1,nearest
 T-5d,two_team_ontime-first,winner,183,121,2343,102,5,615,ontime-first
 T-1d,two_team_ontime-first,winner,183,122,2343,220,5,14,ontime-first
 T-1h,two_team_ontime-first,winner,183,121,2343,359,5,1,ontime-first
-T-15m,two_team_ontime-first,winner,183,122,2343,343,5,3,ontime-first
+T-15m,two_team_ontime-first,winner,183,123,2343,215,5,1,ontime-first

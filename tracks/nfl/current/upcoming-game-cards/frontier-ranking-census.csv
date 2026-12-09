@@ -1,22 +1,26 @@
 design,roster,horizon,lane,market,graded,control_correct,named_settings,distinct_decisions,published,tie_count
 native,combined,T-5d,observed,spread,181,81,3096,288,5,1
 native,new frontier,T-5d,observed,spread,181,81,168,114,5,1
-native,combined,T-5d,observed,total,181,95,3757,360,5,1
-native,new frontier,T-5d,observed,total,181,95,191,130,5,3
-native,combined,T-1d,observed,spread,183,97,3096,717,5,8
-native,new frontier,T-1d,observed,spread,183,97,168,149,5,1
-native,combined,T-1d,observed,total,183,89,3757,818,5,13
-native,new frontier,T-1d,observed,total,183,89,191,169,5,3
+native,combined,T-5d,observed,total,181,95,3757,361,5,1
+native,new frontier,T-5d,observed,total,181,95,191,130,5,4
+native,combined,T-5d,observed,winner,16,9,2512,20,5,11
+native,new frontier,T-5d,observed,winner,16,9,168,10,5,4
+native,combined,T-1d,observed,spread,184,98,3096,716,5,8
+native,new frontier,T-1d,observed,spread,184,98,168,148,5,3
+native,combined,T-1d,observed,total,184,89,3757,838,5,6
+native,new frontier,T-1d,observed,total,184,89,191,168,5,1
+native,combined,T-1d,observed,winner,30,20,2512,40,5,534
+native,new frontier,T-1d,observed,winner,30,20,168,22,5,22
 native,combined,T-1h,observed,spread,191,110,3096,892,5,5
-native,combined,T-1h,exact,spread,59,39,3096,125,5,172
-native,new frontier,T-1h,observed,spread,191,110,168,149,5,1
-native,new frontier,T-1h,exact,spread,59,39,168,48,5,24
-native,combined,T-1h,observed,total,191,110,3757,1223,5,1
-native,combined,T-1h,exact,total,74,44,3757,462,5,3
-native,new frontier,T-1h,observed,total,191,110,191,184,5,1
-native,new frontier,T-1h,exact,total,74,44,191,145,5,1
-native,combined,T-1h,observed,winner,1,1,2512,2,2,2489
-native,new frontier,T-1h,observed,winner,1,1,168,2,2,160
+native,combined,T-1h,exact,spread,59,39,3096,124,5,173
+native,new frontier,T-1h,observed,spread,191,110,168,150,5,1
+native,new frontier,T-1h,exact,spread,59,39,168,47,5,25
+native,combined,T-1h,observed,total,191,110,3757,1011,5,1
+native,combined,T-1h,exact,total,74,44,3757,460,5,3
+native,new frontier,T-1h,observed,total,191,110,191,183,5,1
+native,new frontier,T-1h,exact,total,74,44,191,143,5,1
+native,combined,T-1h,observed,winner,30,20,2512,43,5,532
+native,new frontier,T-1h,observed,winner,30,20,168,24,5,22
 native,combined,T-15m,observed,spread,193,100,14077,4615,5,2
 native,combined,T-15m,exact,spread,192,99,14077,4611,5,2
 native,combined,T-15m,certified,spread,178,91,14077,4214,5,2
@@ -28,10 +32,10 @@ native,combined,T-15m,exact,total,192,101,12248,3764,5,8
 native,combined,T-15m,certified,total,175,89,12248,3683,5,2
 native,new frontier,T-15m,observed,total,193,101,191,170,5,2
 native,new frontier,T-15m,exact,total,192,101,191,170,5,2
-native,new frontier,T-15m,certified,total,175,89,191,170,5,3
-native,combined,T-15m,observed,winner,192,130,10433,1507,5,2
-native,combined,T-15m,exact,winner,191,129,10433,1506,5,2
-native,combined,T-15m,certified,winner,191,129,10433,1506,5,2
-native,new frontier,T-15m,observed,winner,192,130,168,75,5,8
-native,new frontier,T-15m,exact,winner,191,129,168,75,5,8
-native,new frontier,T-15m,certified,winner,191,129,168,75,5,8
+native,new frontier,T-15m,certified,total,175,89,191,170,5,2
+native,combined,T-15m,observed,winner,192,130,10433,1514,5,2
+native,combined,T-15m,exact,winner,191,129,10433,1513,5,2
+native,combined,T-15m,certified,winner,191,129,10433,1513,5,2
+native,new frontier,T-15m,observed,winner,192,130,168,82,5,14
+native,new frontier,T-15m,exact,winner,191,129,168,82,5,14
+native,new frontier,T-15m,certified,winner,191,129,168,82,5,14

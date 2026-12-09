@@ -1,0 +1,287 @@
+{
+  "run_id": "20261208T233637Z-f6cd8de98b",
+  "package_sha256": "d0d91610cb9b17ed23a2e266445bd10fe526cb0b54f10888a1df85e90499443b",
+  "verified_utc": "2026-12-09T00:12:40.162253+00:00",
+  "terminal_progress_sha256": "71933fdf264b614aad9bc6be18dc6d5a067e25ed2a4aa3bcea77dfb520f2747f",
+  "complete": true,
+  "steps": 55,
+  "total_steps": 55,
+  "stages": 7,
+  "total_stages": 7,
+  "progress": {
+    "complete": true,
+    "completed_in_stage": 26,
+    "completed_stages": 7,
+    "completed_steps": 55,
+    "concurrent_counters": {
+      "Archive files": {
+        "done": 34269,
+        "left": 0,
+        "measured_eta_seconds": 0,
+        "name": "Archive files",
+        "total": 34269
+      },
+      "Verify files": {
+        "done": 34269,
+        "left": 0,
+        "measured_eta_seconds": null,
+        "name": "Verify files",
+        "total": 34269
+      }
+    },
+    "detail": {
+      "counts": [
+        {
+          "market": "total",
+          "reason": "PENDING_NATIVE_SOURCE",
+          "rows": 252,
+          "season": "2025"
+        },
+        {
+          "market": "spread",
+          "reason": "PENDING_NATIVE_SOURCE",
+          "rows": 237,
+          "season": "2025"
+        },
+        {
+          "market": "winner",
+          "reason": "PENDING_NATIVE_SOURCE",
+          "rows": 142,
+          "season": "2025"
+        },
+        {
+          "market": "total",
+          "reason": "Earlier authenticated native menu; provider snapshot coverage is independently reported",
+          "rows": 18,
+          "season": "2026"
+        },
+        {
+          "market": "spread",
+          "reason": "Earlier authenticated native menu; provider snapshot coverage is independently reported",
+          "rows": 15,
+          "season": "2026"
+        },
+        {
+          "market": "winner",
+          "reason": "no native contracts with proven open lifecycle",
+          "rows": 4,
+          "season": "2025"
+        },
+        {
+          "market": "spread",
+          "reason": "unregistered historical spread primary terms",
+          "rows": 2,
+          "season": "2025"
+        },
+        {
+          "market": "total",
+          "reason": "unregistered historical total primary terms",
+          "rows": 1,
+          "season": "2025"
+        },
+        {
+          "market": "total",
+          "reason": "historical strike mismatch",
+          "rows": 1,
+          "season": "2025"
+        },
+        {
+          "market": "spread",
+          "reason": "NATIVE_TEAM_AMBIGUOUS_OR_OUTSIDE_FIXTURE:Jacksonvilee",
+          "rows": 1,
+          "season": "2025"
+        },
+        {
+          "market": "winner",
+          "reason": "unregistered historical team-win primary terms",
+          "rows": 1,
+          "season": "2025"
+        },
+        {
+          "market": "winner",
+          "reason": "Earlier authenticated native menu; provider snapshot coverage is independently reported",
+          "rows": 1,
+          "season": "2026"
+        }
+      ],
+      "coverage": [
+        {
+          "graded": 0,
+          "market": "spread",
+          "rows": 285,
+          "season": "2024"
+        },
+        {
+          "graded": 0,
+          "market": "total",
+          "rows": 285,
+          "season": "2024"
+        },
+        {
+          "graded": 0,
+          "market": "winner",
+          "rows": 285,
+          "season": "2024"
+        },
+        {
+          "graded": 146,
+          "market": "spread",
+          "rows": 285,
+          "season": "2025"
+        },
+        {
+          "graded": 131,
+          "market": "total",
+          "rows": 285,
+          "season": "2025"
+        },
+        {
+          "graded": 138,
+          "market": "winner",
+          "rows": 285,
+          "season": "2025"
+        },
+        {
+          "graded": 193,
+          "market": "spread",
+          "rows": 193,
+          "season": "2026"
+        },
+        {
+          "graded": 193,
+          "market": "total",
+          "rows": 193,
+          "season": "2026"
+        },
+        {
+          "graded": 192,
+          "market": "winner",
+          "rows": 193,
+          "season": "2026"
+        }
+      ],
+      "source_dispositions": {
+        "already_graded_by_verified_source": 235,
+        "counts": {
+          "deferred": 631,
+          "evidence unavailable": 44
+        },
+        "observed_grade_unavailable": 440,
+        "registered_source_records": 675
+      },
+      "sources": [
+        "public/historical-2025-full-census.csv",
+        "native-source-queue.json",
+        "public/asof-t15-primary.csv",
+        "public/asof-t15-ledger.csv"
+      ],
+      "weekly_validation": [
+        {
+          "additional_correct_for_70": 9,
+          "control_correct": 130,
+          "correct": 126,
+          "graded": 192,
+          "market": "winner",
+          "population": "verified winner"
+        },
+        {
+          "additional_correct_for_70": 41,
+          "control_correct": 100,
+          "correct": 95,
+          "graded": 193,
+          "market": "spread",
+          "population": "best observed"
+        },
+        {
+          "additional_correct_for_70": 39,
+          "control_correct": 91,
+          "correct": 86,
+          "graded": 178,
+          "market": "spread",
+          "population": "proven market-wide best"
+        },
+        {
+          "additional_correct_for_70": 31,
+          "control_correct": 101,
+          "correct": 105,
+          "graded": 193,
+          "market": "total",
+          "population": "best observed"
+        },
+        {
+          "additional_correct_for_70": 31,
+          "control_correct": 89,
+          "correct": 92,
+          "graded": 175,
+          "market": "total",
+          "population": "proven market-wide best"
+        }
+      ]
+    },
+    "elapsed_seconds": 857,
+    "event": "open_sources",
+    "failed": false,
+    "next_substage": null,
+    "percent_complete": 100.0,
+    "remaining_in_stage": 0,
+    "remaining_stages": 0,
+    "remaining_steps": 0,
+    "stage": "Publish",
+    "stage_index": 7,
+    "stage_plan": [
+      {
+        "done": 3,
+        "stage": "Recover",
+        "total_substages": 3
+      },
+      {
+        "done": 3,
+        "stage": "Establish targets",
+        "total_substages": 3
+      },
+      {
+        "done": 3,
+        "stage": "Issue previews",
+        "total_substages": 3
+      },
+      {
+        "done": 4,
+        "stage": "Recover evidence",
+        "total_substages": 4
+      },
+      {
+        "done": 8,
+        "stage": "Grade",
+        "total_substages": 8
+      },
+      {
+        "done": 8,
+        "stage": "Check policies",
+        "total_substages": 8
+      },
+      {
+        "done": 26,
+        "stage": "Publish",
+        "total_substages": 26
+      }
+    ],
+    "stage_total": 7,
+    "step": "Write and verify return",
+    "step_id": "return",
+    "step_index": 26,
+    "steps_in_stage": 26,
+    "total_steps": 55,
+    "units": {
+      "done": 34269,
+      "left": 0,
+      "measured_eta_seconds": null,
+      "name": "Verify files",
+      "total": 34269
+    },
+    "utc": "2026-12-08T23:50:53+00:00"
+  },
+  "manifest_key": "projects/nfl/v15/three-market/returns/20261208T233637Z-f6cd8de98b/RETURN_PARTS.json",
+  "manifest_sha256": "4288addb98dfba5bbdd876d8a502763f5092e0ca8e33817427bc9c143f7a4d2f",
+  "terminal": "finished",
+  "source": "Terminal progress read from the completed owner invocation after S3 publication"
+}

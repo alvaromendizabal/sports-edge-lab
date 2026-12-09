@@ -11,12 +11,12 @@ T-1d,winner,R,Earlier eight-game team scoring,184,183,183,1,0,2026-01-07T18:00:0
 T-1d,winner,O,Opponent-adjusted eight-game scoring,184,183,183,1,0,2026-01-07T18:00:00Z,2026-12-04T01:15:00Z,Two separately priced named-team YES purchases; independent of native single-ticker cohort
 T-1d,winner,N231issued,N231 genuinely issued score law,184,183,12,0,171,2026-12-04T22:11:43.214384Z,2026-12-06T19:52:39.276081Z,Two separately priced named-team YES purchases; independent of native single-ticker cohort
 T-1d,winner,N231sealed,N231 archived PMF with independent artifact timestamp,184,183,0,0,183,,,Two separately priced named-team YES purchases; independent of native single-ticker cohort
-T-1d,winner,Xraw,N205 original XGBoost raw empirical margin,184,183,169,1,14,2026-09-10T00:20:00Z,2026-11-25T02:39:13Z,Two separately priced named-team YES purchases; independent of native single-ticker cohort
-T-1d,winner,Xbeta,N205 original XGBoost beta-CDF margin,184,183,169,1,14,2026-09-10T00:20:00Z,2026-11-25T02:39:13Z,Two separately priced named-team YES purchases; independent of native single-ticker cohort
+T-1d,winner,Xraw,N205 original XGBoost raw empirical margin,184,183,170,1,13,2026-09-10T00:20:00Z,2026-11-25T02:39:13Z,Two separately priced named-team YES purchases; independent of native single-ticker cohort
+T-1d,winner,Xbeta,N205 original XGBoost beta-CDF margin,184,183,170,1,13,2026-09-10T00:20:00Z,2026-11-25T02:39:13Z,Two separately priced named-team YES purchases; independent of native single-ticker cohort
 T-1h,winner,F,Prior-season fitted score and rest,184,183,183,1,0,2026-01-07T18:00:00Z,2026-12-04T01:15:00Z,Two separately priced named-team YES purchases; independent of native single-ticker cohort
 T-1h,winner,R,Earlier eight-game team scoring,184,183,183,1,0,2026-01-07T18:00:00Z,2026-12-04T01:15:00Z,Two separately priced named-team YES purchases; independent of native single-ticker cohort
 T-1h,winner,O,Opponent-adjusted eight-game scoring,184,183,183,1,0,2026-01-07T18:00:00Z,2026-12-04T01:15:00Z,Two separately priced named-team YES purchases; independent of native single-ticker cohort
 T-1h,winner,N231issued,N231 genuinely issued score law,184,183,12,0,171,2026-12-04T22:11:43.214384Z,2026-12-06T19:52:39.276081Z,Two separately priced named-team YES purchases; independent of native single-ticker cohort
 T-1h,winner,N231sealed,N231 archived PMF with independent artifact timestamp,184,183,0,0,183,,,Two separately priced named-team YES purchases; independent of native single-ticker cohort
-T-1h,winner,Xraw,N205 original XGBoost raw empirical margin,184,183,170,1,13,2026-09-10T00:20:00Z,2026-11-25T02:39:13Z,Two separately priced named-team YES purchases; independent of native single-ticker cohort
-T-1h,winner,Xbeta,N205 original XGBoost beta-CDF margin,184,183,170,1,13,2026-09-10T00:20:00Z,2026-11-25T02:39:13Z,Two separately priced named-team YES purchases; independent of native single-ticker cohort
+T-1h,winner,Xraw,N205 original XGBoost raw empirical margin,184,183,171,1,12,2026-09-10T00:20:00Z,2026-11-25T02:39:13Z,Two separately priced named-team YES purchases; independent of native single-ticker cohort
+T-1h,winner,Xbeta,N205 original XGBoost beta-CDF margin,184,183,171,1,12,2026-09-10T00:20:00Z,2026-11-25T02:39:13Z,Two separately priced named-team YES purchases; independent of native single-ticker cohort

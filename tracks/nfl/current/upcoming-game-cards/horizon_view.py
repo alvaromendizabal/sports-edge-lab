@@ -172,6 +172,8 @@ def draw(data,web,fixtures,champs,asof):
  asof=max(dates,key=utc)
  cal=milestone_calendar(data,fixtures,asof);old=compact_rank(data)
  ranks=list({(r['horizon'],r['lane'],r['market'],r['rank']):r for r in (read_optional(data,'t15-certified-top-five.csv')+read_optional(data,'cutoffs-top-five.csv'))}.values())
+ new_rank=[r for r in read_optional(data,'error-top-five.csv') if r.get('roster')=='combined' and r['design']=='strict']
+ if new_rank:ranks=list({(r['horizon'],r['lane'],r['market'],r['rank']):r for r in ranks+new_rank}.values())
  by_h=defaultdict(list)
  for r in ranks:
   h=hz(r['horizon']);by_h[h].append(r)
@@ -186,7 +188,8 @@ def draw(data,web,fixtures,champs,asof):
  locks=read_optional(data,'cutoffs-weekly-freezes.csv');locked_scores=read_optional(data,'cutoffs-weekly-selector.csv')
  existing=[v for v in files if (data/v).is_file()]
  all_downloads='<div class="actions">'+''.join(web.dl(p,p.replace('cutoffs-','').replace('cutoff-','').replace('.csv.gz','').replace('.csv','').replace('-',' ').title()+(' · Gzip CSV' if p.endswith('.gz') else ' CSV')) for p in existing)+'</div>'
- out=summary_table(web,by_h,read_optional(data,'team-yes-top-five.csv'))+comparison_view(data,web)+'<div class="horiz-nav" aria-label="Forecast horizon">'+''.join('<a class="horiz-link" href="#'+h+'" data-href="'+h+'">'+de(label)+'</a>' for h,label in NAV)+'</div>'
+ team_rank=[r for r in read_optional(data,'error-top-five.csv') if r.get('roster')=='combined' and r['design']=='strict team YES'] or read_optional(data,'team-yes-top-five.csv')
+ out='<div class="study-entry"><p><b>Ranked across purchase designs</b>Compare season leaders, the weekly selection and matched controls.</p><a href="model-review.html">Open the season review</a></div>'+summary_table(web,by_h,team_rank)+comparison_view(data,web)+'<div class="horiz-nav" aria-label="Forecast horizon">'+''.join('<a class="horiz-link" href="#'+h+'" data-href="'+h+'">'+de(label)+'</a>' for h,label in NAV)+'</div>'
  hist=read_optional(data,'cutoffs-game-picks.csv')
  coverage=read_optional(data,'cutoffs-coverage.csv');source=read_optional(data,'cutoffs-raw-coverage.csv')
  for h,(label,delta) in HORIZONS.items():

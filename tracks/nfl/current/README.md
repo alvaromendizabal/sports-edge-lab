@@ -1,8 +1,10 @@
 ## NFL · December 8–15, 2026
 
-[Weekly game cards](upcoming-game-cards/README.md) · [Interactive dashboard](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/) · [Validation and owner progress](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/validation-and-progress.html) · [Qualified owner](research/v15-release-7178b26c80e7/README.md)
+All 15 upcoming games have issued winner, spread and total selections. The December 8 paid sweep checked 79 linked event IDs at 4:02 p.m. Pacific. The board gives the original quote and issue clock for every selection.
 
-The weekly-frozen rules scored 137/191 winners, 103/192 spreads and 111/192 totals on verified exact-T−15 contracts. The shorter-payout controls scored 129/191, 99/192 and 101/192 on the same contracts. All 15 upcoming fixtures have saved winner, spread and total picks with their original quote and issue clocks.
+[Current picks and quote times](upcoming-game-cards/champion-picks.csv) · [Live game cards](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/) · [All 18 weeks](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/weeks.html) · [Rank, features and model details by forecast time](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/model-review.html) · [Every graded or missing game](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/coverage.html) · [Run progress and owner qualification](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/progress.html) · [Guarded executable and owner launch](research/v15-owner-20261208-deadline-evidence/README.md)
+
+The completed 2026 regular-season sample contains 193 games. At exact kickoff minus 15 minutes, the reviewed winner model scored 138/191 against the fixed Kalshi control at 129/191. The spread model scored 115/192 against 99/192 and the inverted totals model scored 122/192 against 101/192. The separately frozen weekly selections scored 137/191, 103/192 and 111/192. The earlier cutoff comparisons keep strict and later pregame prices distinct and identify the actual purchased tickets.
 
 ## NFL · December 7 validation and pregame picks
 
@@ -482,3 +484,4 @@ The snapshot validator checks unique game identities, finite nullable values, pr
 Browser checks on the live Site are separate from this structural/data validation. Source publication, deployment and research refresh are different events.
 
 </details>
+

@@ -3,17 +3,19 @@ native,T-5d,observed,spread,92,181,81,135
 native,T-5d,exact,spread,0,0,0,0
 native,T-5d,observed,total,93,181,95,135
 native,T-5d,exact,total,0,0,0,0
-native,T-5d,observed,winner,0,0,0,0
+native,T-5d,observed,winner,9,16,9,0
 native,T-5d,exact,winner,0,0,0,0
-native,T-1d,observed,spread,85,183,97,118
+native,T-1d,observed,spread,88,184,98,126
 native,T-1d,exact,spread,0,0,0,0
-native,T-1d,observed,total,108,183,89,129
+native,T-1d,observed,total,107,184,89,131
 native,T-1d,exact,total,0,0,0,0
-native,T-1h,observed,spread,109,191,110,76
-native,T-1h,exact,spread,38,59,39,16
-native,T-1h,observed,total,111,191,110,71
-native,T-1h,exact,total,47,74,44,16
-native,T-1h,observed,winner,1,1,1,0
+native,T-1d,observed,winner,20,30,20,0
+native,T-1d,exact,winner,0,0,0,0
+native,T-1h,observed,spread,110,191,110,69
+native,T-1h,exact,spread,39,59,39,9
+native,T-1h,observed,total,108,191,110,67
+native,T-1h,exact,total,46,74,44,14
+native,T-1h,observed,winner,20,30,20,0
 native,T-1h,exact,winner,0,0,0,0
 two-team YES,T-5d,observed,winner,121,183,121,91
 two-team YES,T-5d,exact,winner,0,0,0,0

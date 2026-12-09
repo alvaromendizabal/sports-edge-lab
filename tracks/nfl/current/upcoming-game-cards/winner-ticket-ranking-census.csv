@@ -1,0 +1,17 @@
+horizon,lane,market,graded,control_correct,named_settings,distinct_decisions,published,tie_count,rule,source_matched_archive_games
+T-5d,matched_ticket,winner,184,122,22871,100,5,617,strict,0
+T-1d,matched_ticket,winner,185,123,22871,232,5,2,strict,0
+T-1h,matched_ticket,winner,185,122,22871,373,5,1,strict,0
+T-15m,matched_ticket,winner,192,130,22871,1621,5,4,strict,191
+T-5d,matched_ticket,winner,192,127,22871,105,5,64,ontime-first,0
+T-1d,matched_ticket,winner,192,128,22871,230,5,1,ontime-first,0
+T-1h,matched_ticket,winner,192,127,22871,373,5,1,ontime-first,0
+T-15m,matched_ticket,winner,192,130,22871,1621,5,4,ontime-first,191
+T-5d,matched_ticket,winner,192,127,22871,106,5,64,nearest,0
+T-1d,matched_ticket,winner,192,129,22871,225,5,1,nearest,3
+T-1h,matched_ticket,winner,192,128,22871,227,5,1,nearest,3
+T-15m,matched_ticket,winner,192,130,22871,1621,5,4,nearest,191
+T-5d,matched_ticket,winner,184,122,22871,100,5,617,strict-decision-at-target,0
+T-1d,matched_ticket,winner,185,123,22871,232,5,2,strict-decision-at-target,0
+T-1h,matched_ticket,winner,185,122,22871,373,5,1,strict-decision-at-target,0
+T-15m,matched_ticket,winner,192,130,22871,1621,5,4,strict-decision-at-target,191

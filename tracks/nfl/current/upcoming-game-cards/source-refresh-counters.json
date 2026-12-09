@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "name": "2026 saved contracts repriced first",
+      "done": 579,
+      "total": 579,
+      "meaning": "193 completed games \u00d7 winner, spread and total. One tied winner is ungraded."
+    },
+    {
+      "name": "Targeted historical archive requests",
+      "done": 1620,
+      "total": 1620,
+      "meaning": "12 fixtures. 1512 dated responses, 251 returned a bookmaker block; 108 returned no dated response. 5,750 subscription credits."
+    },
+    {
+      "name": "Earlier stored native source reads",
+      "done": 83,
+      "total": 83,
+      "meaning": "Previously captured archive frames are distinguished from the new subscription pulls."
+    },
+    {
+      "name": "Verified source inputs",
+      "done": 28770,
+      "total": 28770,
+      "meaning": "84 earlier fixture, market and horizon selections changed in the completed source review."
+    },
+    {
+      "name": "Upcoming provider sweep",
+      "done": 80,
+      "total": 80,
+      "meaning": "1 event inventory + 79 event IDs; 32 responses succeeded, 48 archived IDs returned 404."
+    },
+    {
+      "name": "Current issued picks",
+      "done": 45,
+      "total": 45,
+      "meaning": "28 fresh pairs; 17 retain genuine earlier quote and issue clocks."
+    }
+  ]
+}

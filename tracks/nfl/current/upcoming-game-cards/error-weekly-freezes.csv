@@ -1,0 +1,794 @@
+design,horizon,market,week,freeze_utc,earlier_graded,last_earlier_market_settlement_utc,policy,fit_held_out_current
+nearest,T-15m,spread,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,True
+nearest,T-15m,spread,2,2026-09-14T07:00:00Z,15,2026-09-14T03:33:28.607784Z,Fixed shorter-payout Kalshi,True
+nearest,T-15m,spread,3,2026-09-21T07:00:00Z,31,2026-09-21T03:59:24.638463Z,Fixed shorter-payout Kalshi,True
+nearest,T-15m,spread,4,2026-09-28T07:00:00Z,47,2026-09-28T03:59:26.524466Z,Error distribution / median / empirical / unconditional / prior 8 / sport 1 / YES 0.50,True
+nearest,T-15m,spread,5,2026-10-05T07:00:00Z,63,2026-10-05T03:47:40.755095Z,Error distribution / median / empirical / location / prior 8 / sport 1 / YES 0.50,True
+nearest,T-15m,spread,6,2026-10-12T07:00:00Z,78,2026-10-12T03:51:28.734376Z,Error distribution / F / empirical / location / prior 8 / sport 0.75 / YES 0.45,True
+nearest,T-15m,spread,7,2026-10-19T07:00:00Z,92,2026-10-19T03:51:41.801850Z,Error distribution / F / empirical / location / prior 32 / sport 1 / YES 0.55,True
+nearest,T-15m,spread,8,2026-10-26T07:00:00Z,106,2026-10-26T03:21:25.078455Z,Error distribution / F / empirical / location / prior 8 / sport 0.75 / YES 0.45,True
+nearest,T-15m,spread,9,2026-11-02T08:00:00Z,120,2026-11-02T04:29:23.590849Z,Error distribution / F / robust / team / prior 8 / sport 0.75 / YES 0.45,True
+nearest,T-15m,spread,10,2026-11-09T08:00:00Z,135,2026-11-09T04:45:22.241575Z,Error distribution / F / robust / team / prior 8 / sport 0.75 / YES 0.45,True
+nearest,T-15m,spread,11,2026-11-16T08:00:00Z,149,2026-11-16T04:29:19.725664Z,Error distribution / F / robust / team / prior 8 / sport 0.75 / YES 0.45,True
+nearest,T-15m,spread,12,2026-11-23T08:00:00Z,162,2026-11-23T04:29:24.236323Z,Error distribution / F / robust / team / prior 8 / sport 0.75 / YES 0.45,True
+nearest,T-15m,spread,13,2026-11-30T08:00:00Z,178,2026-11-30T04:25:25.981383Z,Error distribution / F / robust / team / prior 8 / sport 0.75 / YES 0.45,True
+nearest,T-15m,total,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,True
+nearest,T-15m,total,2,2026-09-14T07:00:00Z,15,2026-09-14T03:20:28.429656Z,Fixed shorter-payout Kalshi,True
+nearest,T-15m,total,3,2026-09-21T07:00:00Z,31,2026-09-21T02:47:34.524557Z,Fixed shorter-payout Kalshi,True
+nearest,T-15m,total,4,2026-09-28T07:00:00Z,47,2026-09-28T03:29:36.479758Z,Error distribution / F / raw / unconditional / prior 0 / sport 0.75 / YES 0.45 / inverted sport,True
+nearest,T-15m,total,5,2026-10-05T07:00:00Z,63,2026-10-05T03:36:47.148988Z,Error distribution / MAE mixture / raw / unconditional / prior 0 / sport 0.75 / YES 0.45 / inverted sport,True
+nearest,T-15m,total,6,2026-10-12T07:00:00Z,78,2026-10-12T03:27:28.654060Z,Error distribution / F / empirical / unconditional / prior 32 / sport 1 / YES 0.50 / inverted sport,True
+nearest,T-15m,total,7,2026-10-19T07:00:00Z,92,2026-10-19T03:51:31.826814Z,Error distribution / F / robust / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
+nearest,T-15m,total,8,2026-10-26T07:00:00Z,106,2026-10-26T03:21:35.064825Z,Error distribution / F / robust / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
+nearest,T-15m,total,9,2026-11-02T08:00:00Z,120,2026-11-02T04:29:18.550263Z,Error distribution / F / robust / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
+nearest,T-15m,total,10,2026-11-09T08:00:00Z,135,2026-11-09T04:35:32.074422Z,Error distribution / F / empirical / unconditional / prior 32 / sport 0.75 / YES 0.45 / inverted sport,True
+nearest,T-15m,total,11,2026-11-16T08:00:00Z,149,2026-11-16T04:12:34.599291Z,Error distribution / F / empirical / unconditional / prior 32 / sport 0.75 / YES 0.45 / inverted sport,True
+nearest,T-15m,total,12,2026-11-23T08:00:00Z,162,2026-11-23T04:29:24.304957Z,Error distribution / F / empirical / unconditional / prior 32 / sport 0.75 / YES 0.45 / inverted sport,True
+nearest,T-15m,total,13,2026-11-30T08:00:00Z,178,2026-11-30T04:25:26.077698Z,Error distribution / F / raw / unconditional / prior 0 / sport 0.75 / YES 0.45 / inverted sport,True
+nearest,T-15m,winner,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,True
+nearest,T-15m,winner,2,2026-09-14T07:00:00Z,15,2026-09-14T03:35:49.285491Z,Fixed shorter-payout Kalshi,True
+nearest,T-15m,winner,3,2026-09-21T07:00:00Z,31,2026-09-21T04:00:25.238619Z,Fixed shorter-payout Kalshi,True
+nearest,T-15m,winner,4,2026-09-28T07:00:00Z,47,2026-09-28T04:01:27.300202Z,Error distribution / MAE mixture / robust / location / prior 8 / sport 0.75 / YES 0.45,True
+nearest,T-15m,winner,5,2026-10-05T07:00:00Z,63,2026-10-05T03:47:27.775770Z,Error distribution / MAE mixture / robust / location / prior 8 / sport 0.75 / YES 0.45,True
+nearest,T-15m,winner,6,2026-10-12T07:00:00Z,77,2026-10-12T03:53:19.392578Z,Error distribution / MAE mixture / robust / location / prior 8 / sport 0.75 / YES 0.45,True
+nearest,T-15m,winner,7,2026-10-19T07:00:00Z,91,2026-10-19T03:53:17.732315Z,Error distribution / MAE mixture / empirical / location / prior 8 / sport 0.75 / YES 0.45,True
+nearest,T-15m,winner,8,2026-10-26T07:00:00Z,105,2026-10-26T03:23:21.044881Z,Error distribution / F / empirical / team / prior 8 / sport 1 / YES 0.45,True
+nearest,T-15m,winner,9,2026-11-02T08:00:00Z,119,2026-11-02T04:31:19.176144Z,Error distribution / F / empirical / team / prior 8 / sport 1 / YES 0.45,True
+nearest,T-15m,winner,10,2026-11-09T08:00:00Z,134,2026-11-09T04:46:07.937328Z,Error distribution / F / empirical / team / prior 8 / sport 1 / YES 0.45,True
+nearest,T-15m,winner,11,2026-11-16T08:00:00Z,148,2026-11-16T04:31:25.214069Z,Error distribution / F / empirical / team / prior 8 / sport 1 / YES 0.45,True
+nearest,T-15m,winner,12,2026-11-23T08:00:00Z,161,2026-11-23T04:31:25.143893Z,Error distribution / F / empirical / team / prior 8 / sport 1 / YES 0.45,True
+nearest,T-15m,winner,13,2026-11-30T08:00:00Z,177,2026-11-30T04:27:21.901557Z,Error distribution / MAE mixture / empirical / location / prior 8 / sport 0.75 / YES 0.45,True
+nearest,T-1d,spread,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,True
+nearest,T-1d,spread,2,2026-09-14T07:00:00Z,15,2026-09-14T03:33:28.607784Z,Fixed shorter-payout Kalshi,True
+nearest,T-1d,spread,3,2026-09-21T07:00:00Z,31,2026-09-21T03:59:24.638463Z,Fixed shorter-payout Kalshi,True
+nearest,T-1d,spread,4,2026-09-28T07:00:00Z,47,2026-09-28T03:59:26.563391Z,Error distribution / median / empirical / unconditional / prior 8 / sport 1 / YES 0.50,True
+nearest,T-1d,spread,5,2026-10-05T07:00:00Z,63,2026-10-05T03:47:40.718595Z,Error distribution / F / robust / unconditional / prior 8 / sport 0.75 / YES 0.50,True
+nearest,T-1d,spread,6,2026-10-12T07:00:00Z,78,2026-10-12T03:51:28.734376Z,Error distribution / F / raw / unconditional / prior 0 / sport 0.75 / YES 0.55,True
+nearest,T-1d,spread,7,2026-10-19T07:00:00Z,92,2026-10-19T03:51:41.810185Z,Error distribution / F / empirical / team / prior 32 / sport 0.75 / YES 0.55,True
+nearest,T-1d,spread,8,2026-10-26T07:00:00Z,106,2026-10-26T03:21:25.078455Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.55,True
+nearest,T-1d,spread,9,2026-11-02T08:00:00Z,120,2026-11-02T04:29:23.590849Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.55,True
+nearest,T-1d,spread,10,2026-11-09T08:00:00Z,135,2026-11-09T04:45:22.241575Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.55,True
+nearest,T-1d,spread,11,2026-11-16T08:00:00Z,149,2026-11-16T04:29:19.703549Z,Error distribution / O / empirical / unconditional / prior 8 / sport 1 / YES 0.45,True
+nearest,T-1d,spread,12,2026-11-23T08:00:00Z,162,2026-11-23T04:29:24.206859Z,Error distribution / O / empirical / unconditional / prior 8 / sport 1 / YES 0.45,True
+nearest,T-1d,spread,13,2026-11-30T08:00:00Z,178,2026-11-30T04:25:25.920425Z,Error distribution / O / empirical / unconditional / prior 8 / sport 1 / YES 0.45,True
+nearest,T-1d,total,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,True
+nearest,T-1d,total,2,2026-09-14T07:00:00Z,15,2026-09-14T03:20:28.429656Z,Fixed shorter-payout Kalshi,True
+nearest,T-1d,total,3,2026-09-21T07:00:00Z,31,2026-09-21T02:47:34.511999Z,Fixed shorter-payout Kalshi,True
+nearest,T-1d,total,4,2026-09-28T07:00:00Z,47,2026-09-28T03:29:36.493622Z,Error distribution / F / empirical / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
+nearest,T-1d,total,5,2026-10-05T07:00:00Z,63,2026-10-05T03:07:37.128280Z,Error distribution / F / empirical / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
+nearest,T-1d,total,6,2026-10-12T07:00:00Z,78,2026-10-12T03:25:28.667673Z,Error distribution / F / empirical / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
+nearest,T-1d,total,7,2026-10-19T07:00:00Z,92,2026-10-19T03:51:31.826814Z,Error distribution / F / empirical / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
+nearest,T-1d,total,8,2026-10-26T07:00:00Z,106,2026-10-26T03:21:35.053475Z,Error distribution / F / robust / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
+nearest,T-1d,total,9,2026-11-02T08:00:00Z,120,2026-11-02T04:29:18.550263Z,Error distribution / F / empirical / location / prior 32 / sport 1 / YES 0.45 / inverted sport,True
+nearest,T-1d,total,10,2026-11-09T08:00:00Z,135,2026-11-09T04:35:32.074422Z,Error distribution / F / empirical / location / prior 32 / sport 1 / YES 0.45 / inverted sport,True
+nearest,T-1d,total,11,2026-11-16T08:00:00Z,149,2026-11-16T04:12:34.599291Z,Error distribution / F / empirical / location / prior 32 / sport 1 / YES 0.45 / inverted sport,True
+nearest,T-1d,total,12,2026-11-23T08:00:00Z,162,2026-11-23T04:29:24.351007Z,Error distribution / F / empirical / location / prior 32 / sport 1 / YES 0.45 / inverted sport,True
+nearest,T-1d,total,13,2026-11-30T08:00:00Z,178,2026-11-30T04:25:26.055134Z,Error distribution / F / raw / unconditional / prior 0 / sport 1 / YES 0.45 / inverted sport,True
+nearest,T-1d,winner,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,True
+nearest,T-1d,winner,2,2026-09-14T07:00:00Z,15,2026-09-14T03:35:49.285491Z,Fixed shorter-payout Kalshi,True
+nearest,T-1d,winner,3,2026-09-21T07:00:00Z,31,2026-09-21T04:00:25.238619Z,Fixed shorter-payout Kalshi,True
+nearest,T-1d,winner,4,2026-09-28T07:00:00Z,47,2026-09-28T04:01:27.300202Z,Error distribution / MAE mixture / robust / location / prior 8 / sport 0.75 / YES 0.45,True
+nearest,T-1d,winner,5,2026-10-05T07:00:00Z,63,2026-10-05T03:47:27.775770Z,Error distribution / MAE mixture / robust / location / prior 8 / sport 0.75 / YES 0.45,True
+nearest,T-1d,winner,6,2026-10-12T07:00:00Z,77,2026-10-12T03:53:19.392578Z,Error distribution / MAE mixture / robust / location / prior 8 / sport 0.75 / YES 0.45,True
+nearest,T-1d,winner,7,2026-10-19T07:00:00Z,91,2026-10-19T03:53:17.732315Z,Error distribution / MAE mixture / empirical / location / prior 8 / sport 0.75 / YES 0.45,True
+nearest,T-1d,winner,8,2026-10-26T07:00:00Z,105,2026-10-26T03:23:21.044881Z,Error distribution / F / empirical / team / prior 8 / sport 1 / YES 0.45,True
+nearest,T-1d,winner,9,2026-11-02T08:00:00Z,119,2026-11-02T04:31:19.176144Z,Error distribution / F / empirical / team / prior 8 / sport 1 / YES 0.45,True
+nearest,T-1d,winner,10,2026-11-09T08:00:00Z,134,2026-11-09T04:46:07.937328Z,Error distribution / F / empirical / team / prior 8 / sport 1 / YES 0.45,True
+nearest,T-1d,winner,11,2026-11-16T08:00:00Z,148,2026-11-16T04:31:25.214069Z,Error distribution / F / empirical / team / prior 8 / sport 1 / YES 0.45,True
+nearest,T-1d,winner,12,2026-11-23T08:00:00Z,161,2026-11-23T04:31:25.143893Z,Error distribution / F / empirical / team / prior 8 / sport 1 / YES 0.45,True
+nearest,T-1d,winner,13,2026-11-30T08:00:00Z,177,2026-11-30T04:27:21.901557Z,Error distribution / MAE mixture / empirical / location / prior 8 / sport 0.75 / YES 0.45,True
+nearest,T-1h,spread,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,True
+nearest,T-1h,spread,2,2026-09-14T07:00:00Z,15,2026-09-14T03:33:28.607784Z,Fixed shorter-payout Kalshi,True
+nearest,T-1h,spread,3,2026-09-21T07:00:00Z,31,2026-09-21T03:59:24.638463Z,Fixed shorter-payout Kalshi,True
+nearest,T-1h,spread,4,2026-09-28T07:00:00Z,47,2026-09-28T03:59:26.563391Z,Error distribution / median / empirical / unconditional / prior 8 / sport 1 / YES 0.50,True
+nearest,T-1h,spread,5,2026-10-05T07:00:00Z,63,2026-10-05T03:47:40.755095Z,Error distribution / MAE mixture / empirical / location / prior 8 / sport 0.75 / YES 0.50,True
+nearest,T-1h,spread,6,2026-10-12T07:00:00Z,78,2026-10-12T03:51:28.734376Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.55,True
+nearest,T-1h,spread,7,2026-10-19T07:00:00Z,92,2026-10-19T03:51:41.801850Z,Error distribution / F / empirical / team / prior 32 / sport 0.75 / YES 0.55,True
+nearest,T-1h,spread,8,2026-10-26T07:00:00Z,106,2026-10-26T03:21:25.078455Z,Error distribution / R / empirical / location / prior 32 / sport 0.75 / YES 0.55,True
+nearest,T-1h,spread,9,2026-11-02T08:00:00Z,120,2026-11-02T04:29:23.590849Z,Error distribution / F / empirical / location / prior 8 / sport 0.75 / YES 0.55,True
+nearest,T-1h,spread,10,2026-11-09T08:00:00Z,135,2026-11-09T04:45:22.241575Z,Error distribution / F / empirical / location / prior 8 / sport 0.75 / YES 0.55,True
+nearest,T-1h,spread,11,2026-11-16T08:00:00Z,149,2026-11-16T04:29:19.703549Z,Error distribution / F / robust / team / prior 8 / sport 0.75 / YES 0.45,True
+nearest,T-1h,spread,12,2026-11-23T08:00:00Z,162,2026-11-23T04:29:24.236323Z,Error distribution / F / robust / team / prior 8 / sport 0.75 / YES 0.45,True
+nearest,T-1h,spread,13,2026-11-30T08:00:00Z,178,2026-11-30T04:25:25.981383Z,Error distribution / F / robust / team / prior 8 / sport 0.75 / YES 0.45,True
+nearest,T-1h,total,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,True
+nearest,T-1h,total,2,2026-09-14T07:00:00Z,15,2026-09-14T03:20:28.429656Z,Fixed shorter-payout Kalshi,True
+nearest,T-1h,total,3,2026-09-21T07:00:00Z,31,2026-09-21T02:47:34.524557Z,Fixed shorter-payout Kalshi,True
+nearest,T-1h,total,4,2026-09-28T07:00:00Z,47,2026-09-28T03:29:36.493622Z,Error distribution / F / raw / unconditional / prior 0 / sport 0.75 / YES 0.45 / inverted sport,True
+nearest,T-1h,total,5,2026-10-05T07:00:00Z,63,2026-10-05T03:36:47.133220Z,Error distribution / F / robust / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
+nearest,T-1h,total,6,2026-10-12T07:00:00Z,78,2026-10-12T03:25:28.667673Z,Error distribution / F / robust / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
+nearest,T-1h,total,7,2026-10-19T07:00:00Z,92,2026-10-19T03:51:31.826814Z,Error distribution / F / robust / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
+nearest,T-1h,total,8,2026-10-26T07:00:00Z,106,2026-10-26T03:21:35.064825Z,Error distribution / F / robust / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
+nearest,T-1h,total,9,2026-11-02T08:00:00Z,120,2026-11-02T04:29:18.550263Z,Error distribution / F / robust / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
+nearest,T-1h,total,10,2026-11-09T08:00:00Z,135,2026-11-09T04:35:32.074422Z,Error distribution / F / robust / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
+nearest,T-1h,total,11,2026-11-16T08:00:00Z,149,2026-11-16T04:12:34.599291Z,Error distribution / F / robust / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
+nearest,T-1h,total,12,2026-11-23T08:00:00Z,162,2026-11-23T04:29:24.304957Z,Error distribution / F / robust / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
+nearest,T-1h,total,13,2026-11-30T08:00:00Z,178,2026-11-30T04:25:26.077698Z,Error distribution / O / robust / location / prior 8 / sport 0.75 / YES 0.45,True
+nearest,T-1h,winner,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,True
+nearest,T-1h,winner,2,2026-09-14T07:00:00Z,15,2026-09-14T03:35:49.285491Z,Fixed shorter-payout Kalshi,True
+nearest,T-1h,winner,3,2026-09-21T07:00:00Z,31,2026-09-21T04:00:25.238619Z,Fixed shorter-payout Kalshi,True
+nearest,T-1h,winner,4,2026-09-28T07:00:00Z,47,2026-09-28T04:01:27.300202Z,Error distribution / MAE mixture / robust / location / prior 8 / sport 0.75 / YES 0.45,True
+nearest,T-1h,winner,5,2026-10-05T07:00:00Z,63,2026-10-05T03:47:27.775770Z,Error distribution / MAE mixture / robust / location / prior 8 / sport 0.75 / YES 0.45,True
+nearest,T-1h,winner,6,2026-10-12T07:00:00Z,77,2026-10-12T03:53:19.392578Z,Error distribution / MAE mixture / robust / location / prior 8 / sport 0.75 / YES 0.45,True
+nearest,T-1h,winner,7,2026-10-19T07:00:00Z,91,2026-10-19T03:53:17.732315Z,Error distribution / MAE mixture / empirical / location / prior 8 / sport 0.75 / YES 0.45,True
+nearest,T-1h,winner,8,2026-10-26T07:00:00Z,105,2026-10-26T03:23:21.044881Z,Error distribution / F / empirical / team / prior 8 / sport 1 / YES 0.45,True
+nearest,T-1h,winner,9,2026-11-02T08:00:00Z,119,2026-11-02T04:31:19.176144Z,Error distribution / F / empirical / team / prior 8 / sport 1 / YES 0.45,True
+nearest,T-1h,winner,10,2026-11-09T08:00:00Z,134,2026-11-09T04:46:07.937328Z,Error distribution / F / empirical / team / prior 8 / sport 1 / YES 0.45,True
+nearest,T-1h,winner,11,2026-11-16T08:00:00Z,148,2026-11-16T04:31:25.214069Z,Error distribution / F / empirical / team / prior 8 / sport 1 / YES 0.45,True
+nearest,T-1h,winner,12,2026-11-23T08:00:00Z,161,2026-11-23T04:31:25.143893Z,Error distribution / F / empirical / team / prior 8 / sport 1 / YES 0.45,True
+nearest,T-1h,winner,13,2026-11-30T08:00:00Z,177,2026-11-30T04:27:21.901557Z,Error distribution / MAE mixture / empirical / location / prior 8 / sport 0.75 / YES 0.45,True
+nearest,T-5d,spread,1,2026-09-05T00:20:38Z,0,,Fixed shorter-payout Kalshi,True
+nearest,T-5d,spread,2,2026-09-13T00:15:36Z,2,2026-09-11T03:37:33.783252Z,Fixed shorter-payout Kalshi,True
+nearest,T-5d,spread,3,2026-09-20T00:15:36Z,17,2026-09-18T03:33:24.565601Z,Fixed shorter-payout Kalshi,True
+nearest,T-5d,spread,4,2026-09-27T00:15:36Z,33,2026-09-25T03:23:28.332144Z,Error distribution / R / raw / unconditional / prior 0 / sport 1 / YES 0.45,True
+nearest,T-5d,spread,5,2026-10-04T00:15:36Z,49,2026-10-02T03:52:04.254708Z,Error distribution / R / robust / team / prior 8 / sport 1 / YES 0.45,True
+nearest,T-5d,spread,6,2026-10-11T00:15:36Z,65,2026-10-09T03:25:28.704389Z,Error distribution / median / empirical / unconditional / prior 8 / sport 1 / YES 0.50,True
+nearest,T-5d,spread,7,2026-10-18T00:15:36Z,80,2026-10-16T03:37:21.878730Z,Error distribution / median / empirical / unconditional / prior 8 / sport 1 / YES 0.50,True
+nearest,T-5d,spread,8,2026-10-25T00:15:36Z,94,2026-10-23T03:29:23.711304Z,Error distribution / median / empirical / unconditional / prior 8 / sport 1 / YES 0.50,True
+nearest,T-5d,spread,9,2026-11-01T01:15:36Z,108,2026-10-30T03:47:18.664259Z,Error distribution / median / empirical / unconditional / prior 8 / sport 1 / YES 0.50,True
+nearest,T-5d,spread,10,2026-11-08T01:15:36Z,122,2026-11-06T04:11:47.067884Z,Error distribution / median / empirical / location / prior 32 / sport 0.75 / YES 0.50,True
+nearest,T-5d,spread,11,2026-11-15T01:15:36Z,137,2026-11-13T04:23:19.723750Z,Error distribution / F / empirical / location / prior 32 / sport 0.75 / YES 0.45,True
+nearest,T-5d,spread,12,2026-11-21T01:00:36Z,151,2026-11-20T04:11:29.162739Z,Error distribution / median / robust / team / prior 8 / sport 0.75 / YES 0.45,True
+nearest,T-5d,spread,13,2026-11-25T00:26:58Z,163,2026-11-24T04:25:30.028581Z,Error distribution / median / robust / team / prior 8 / sport 0.75 / YES 0.45,True
+nearest,T-5d,total,1,2026-09-05T00:20:38Z,0,,Fixed shorter-payout Kalshi,True
+nearest,T-5d,total,2,2026-09-13T00:15:36Z,2,2026-09-11T03:49:23.891760Z,Fixed shorter-payout Kalshi,True
+nearest,T-5d,total,3,2026-09-20T00:15:36Z,17,2026-09-18T02:57:44.573640Z,Fixed shorter-payout Kalshi,True
+nearest,T-5d,total,4,2026-09-27T00:15:36Z,33,2026-09-25T03:14:38.140455Z,Error distribution / F / raw / unconditional / prior 0 / sport 1 / YES 0.50 / inverted sport,True
+nearest,T-5d,total,5,2026-10-04T00:15:36Z,49,2026-10-02T03:15:43.994668Z,Error distribution / F / raw / unconditional / prior 0 / sport 1 / YES 0.50 / inverted sport,True
+nearest,T-5d,total,6,2026-10-11T00:15:36Z,65,2026-10-09T03:25:28.769974Z,Error distribution / F / raw / unconditional / prior 0 / sport 1 / YES 0.50 / inverted sport,True
+nearest,T-5d,total,7,2026-10-18T00:15:36Z,80,2026-10-16T03:37:21.918760Z,Error distribution / F / raw / unconditional / prior 0 / sport 1 / YES 0.50 / inverted sport,True
+nearest,T-5d,total,8,2026-10-25T00:15:36Z,94,2026-10-23T03:22:38.492274Z,Error distribution / F / raw / unconditional / prior 0 / sport 1 / YES 0.50 / inverted sport,True
+nearest,T-5d,total,9,2026-11-01T01:15:36Z,108,2026-10-30T03:40:23.587397Z,Error distribution / F / raw / unconditional / prior 0 / sport 1 / YES 0.50 / inverted sport,True
+nearest,T-5d,total,10,2026-11-08T01:15:36Z,122,2026-11-06T04:11:37.061384Z,Error distribution / F / raw / unconditional / prior 0 / sport 1 / YES 0.50 / inverted sport,True
+nearest,T-5d,total,11,2026-11-15T01:15:36Z,137,2026-11-13T04:23:24.663650Z,Error distribution / F / raw / unconditional / prior 0 / sport 1 / YES 0.50 / inverted sport,True
+nearest,T-5d,total,12,2026-11-21T01:00:36Z,151,2026-11-20T04:11:24.124211Z,Error distribution / F / raw / unconditional / prior 0 / sport 1 / YES 0.50 / inverted sport,True
+nearest,T-5d,total,13,2026-11-25T00:26:58Z,163,2026-11-24T04:23:24.130514Z,Error distribution / F / raw / unconditional / prior 0 / sport 1 / YES 0.50 / inverted sport,True
+nearest,T-5d,winner,1,2026-09-05T00:20:38Z,0,,Fixed shorter-payout Kalshi,True
+nearest,T-5d,winner,2,2026-09-13T00:15:36Z,2,2026-09-11T03:30:54.380751Z,Fixed shorter-payout Kalshi,True
+nearest,T-5d,winner,3,2026-09-20T00:15:36Z,17,2026-09-18T03:34:55.133992Z,Fixed shorter-payout Kalshi,True
+nearest,T-5d,winner,4,2026-09-27T00:15:36Z,33,2026-09-25T03:23:29.072400Z,Error distribution / F / raw / unconditional / prior 0 / sport 0.75 / YES 0.50,True
+nearest,T-5d,winner,5,2026-10-04T00:15:36Z,49,2026-10-02T03:49:24.854029Z,Error distribution / F / raw / unconditional / prior 0 / sport 0.75 / YES 0.50,True
+nearest,T-5d,winner,6,2026-10-11T00:15:36Z,65,2026-10-09T03:24:39.483978Z,Error distribution / F / robust / location / prior 8 / sport 1 / YES 0.45,True
+nearest,T-5d,winner,7,2026-10-18T00:15:36Z,79,2026-10-16T03:39:17.969269Z,Error distribution / F / robust / unconditional / prior 8 / sport 1 / YES 0.45,True
+nearest,T-5d,winner,8,2026-10-25T00:15:36Z,93,2026-10-23T03:28:49.428859Z,Error distribution / F / robust / unconditional / prior 8 / sport 1 / YES 0.45,True
+nearest,T-5d,winner,9,2026-11-01T01:15:36Z,107,2026-10-30T03:33:24.269021Z,Error distribution / F / empirical / unconditional / prior 32 / sport 1 / YES 0.45,True
+nearest,T-5d,winner,10,2026-11-08T01:15:36Z,121,2026-11-06T04:13:17.751720Z,Error distribution / F / empirical / unconditional / prior 32 / sport 1 / YES 0.45,True
+nearest,T-5d,winner,11,2026-11-15T01:15:36Z,136,2026-11-13T04:25:30.802824Z,Error distribution / F / empirical / unconditional / prior 32 / sport 1 / YES 0.45,True
+nearest,T-5d,winner,12,2026-11-21T01:00:36Z,150,2026-11-20T04:13:24.731602Z,Error distribution / F / empirical / unconditional / prior 32 / sport 1 / YES 0.45,True
+nearest,T-5d,winner,13,2026-11-25T00:26:58Z,162,2026-11-24T04:25:19.938238Z,Error distribution / F / empirical / unconditional / prior 32 / sport 1 / YES 0.45,True
+nearest team YES,T-15m,winner,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,True
+nearest team YES,T-15m,winner,2,2026-09-14T07:00:00Z,15,2026-09-14T03:35:49.285491Z,Fixed shorter-payout Kalshi,True
+nearest team YES,T-15m,winner,3,2026-09-17T23:15:36Z,16,2026-09-15T03:21:19.283583Z,Fixed shorter-payout Kalshi,True
+nearest team YES,T-15m,winner,4,2026-09-28T07:00:00Z,47,2026-09-28T04:01:27.300202Z,Error distribution / F / raw / unconditional / prior 0 / sport 0.75 / YES 0.50,True
+nearest team YES,T-15m,winner,5,2026-10-05T07:00:00Z,62,2026-10-05T03:47:27.775770Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.50,True
+nearest team YES,T-15m,winner,6,2026-10-12T07:00:00Z,75,2026-10-12T03:53:19.392578Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+nearest team YES,T-15m,winner,7,2026-10-19T07:00:00Z,88,2026-10-19T03:53:17.732315Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+nearest team YES,T-15m,winner,8,2026-10-26T07:00:00Z,102,2026-10-26T03:23:21.044881Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+nearest team YES,T-15m,winner,9,2026-11-02T08:00:00Z,115,2026-11-02T04:31:19.176144Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+nearest team YES,T-15m,winner,10,2026-11-09T08:00:00Z,129,2026-11-09T04:46:07.937328Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+nearest team YES,T-15m,winner,11,2026-11-16T08:00:00Z,143,2026-11-16T04:31:25.214069Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+nearest team YES,T-15m,winner,12,2026-11-23T08:00:00Z,154,2026-11-23T04:31:25.143893Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+nearest team YES,T-15m,winner,13,2026-11-30T08:00:00Z,169,2026-11-30T04:27:21.901557Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+nearest team YES,T-1d,winner,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,True
+nearest team YES,T-1d,winner,2,2026-09-14T07:00:00Z,15,2026-09-14T03:35:49.285491Z,Fixed shorter-payout Kalshi,True
+nearest team YES,T-1d,winner,3,2026-09-17T23:15:36Z,16,2026-09-15T03:21:19.283583Z,Fixed shorter-payout Kalshi,True
+nearest team YES,T-1d,winner,4,2026-09-28T07:00:00Z,47,2026-09-28T04:01:27.300202Z,Error distribution / F / raw / unconditional / prior 0 / sport 0.75 / YES 0.50,True
+nearest team YES,T-1d,winner,5,2026-10-05T07:00:00Z,62,2026-10-05T03:47:27.775770Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.50,True
+nearest team YES,T-1d,winner,6,2026-10-12T07:00:00Z,75,2026-10-12T03:53:19.392578Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+nearest team YES,T-1d,winner,7,2026-10-19T07:00:00Z,88,2026-10-19T03:53:17.732315Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+nearest team YES,T-1d,winner,8,2026-10-26T07:00:00Z,102,2026-10-26T03:23:21.044881Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+nearest team YES,T-1d,winner,9,2026-11-02T08:00:00Z,115,2026-11-02T04:31:19.176144Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+nearest team YES,T-1d,winner,10,2026-11-09T08:00:00Z,129,2026-11-09T04:46:07.937328Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+nearest team YES,T-1d,winner,11,2026-11-16T08:00:00Z,143,2026-11-16T04:31:25.214069Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+nearest team YES,T-1d,winner,12,2026-11-23T08:00:00Z,154,2026-11-23T04:31:25.143893Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+nearest team YES,T-1d,winner,13,2026-11-30T08:00:00Z,169,2026-11-30T04:27:21.901557Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+nearest team YES,T-1h,winner,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,True
+nearest team YES,T-1h,winner,2,2026-09-14T07:00:00Z,15,2026-09-14T03:35:49.285491Z,Fixed shorter-payout Kalshi,True
+nearest team YES,T-1h,winner,3,2026-09-17T23:15:36Z,16,2026-09-15T03:21:19.283583Z,Fixed shorter-payout Kalshi,True
+nearest team YES,T-1h,winner,4,2026-09-28T07:00:00Z,47,2026-09-28T04:01:27.300202Z,Error distribution / F / raw / unconditional / prior 0 / sport 0.75 / YES 0.50,True
+nearest team YES,T-1h,winner,5,2026-10-05T07:00:00Z,62,2026-10-05T03:47:27.775770Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.50,True
+nearest team YES,T-1h,winner,6,2026-10-12T07:00:00Z,75,2026-10-12T03:53:19.392578Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+nearest team YES,T-1h,winner,7,2026-10-19T07:00:00Z,88,2026-10-19T03:53:17.732315Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+nearest team YES,T-1h,winner,8,2026-10-26T07:00:00Z,102,2026-10-26T03:23:21.044881Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+nearest team YES,T-1h,winner,9,2026-11-02T08:00:00Z,115,2026-11-02T04:31:19.176144Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+nearest team YES,T-1h,winner,10,2026-11-09T08:00:00Z,129,2026-11-09T04:46:07.937328Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+nearest team YES,T-1h,winner,11,2026-11-16T08:00:00Z,143,2026-11-16T04:31:25.214069Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+nearest team YES,T-1h,winner,12,2026-11-23T08:00:00Z,154,2026-11-23T04:31:25.143893Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+nearest team YES,T-1h,winner,13,2026-11-30T08:00:00Z,169,2026-11-30T04:27:21.901557Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+nearest team YES,T-5d,winner,1,2026-09-05T00:20:38Z,0,,Fixed shorter-payout Kalshi,True
+nearest team YES,T-5d,winner,2,2026-09-13T00:15:36Z,2,2026-09-11T03:30:54.380751Z,Fixed shorter-payout Kalshi,True
+nearest team YES,T-5d,winner,3,2026-09-17T23:15:36Z,16,2026-09-15T03:21:19.283583Z,Fixed shorter-payout Kalshi,True
+nearest team YES,T-5d,winner,4,2026-09-27T00:15:36Z,33,2026-09-25T03:23:29.072400Z,Error distribution / F / raw / unconditional / prior 0 / sport 0.75 / YES 0.50,True
+nearest team YES,T-5d,winner,5,2026-10-04T00:15:36Z,49,2026-10-02T03:49:24.854029Z,Error distribution / F / raw / unconditional / prior 0 / sport 0.75 / YES 0.55,True
+nearest team YES,T-5d,winner,6,2026-10-11T00:15:36Z,64,2026-10-09T03:24:39.483978Z,Error distribution / median / robust / unconditional / prior 32 / sport 1 / YES 0.45,True
+nearest team YES,T-5d,winner,7,2026-10-18T00:15:36Z,77,2026-10-16T03:39:17.969269Z,Error distribution / median / robust / unconditional / prior 32 / sport 1 / YES 0.45,True
+nearest team YES,T-5d,winner,8,2026-10-25T00:15:36Z,90,2026-10-23T03:28:49.428859Z,Error distribution / R / raw / unconditional / prior 0 / sport 1 / YES 0.45,True
+nearest team YES,T-5d,winner,9,2026-11-01T01:15:36Z,104,2026-10-30T03:33:24.269021Z,Error distribution / R / raw / unconditional / prior 0 / sport 1 / YES 0.45,True
+nearest team YES,T-5d,winner,10,2026-11-08T01:15:36Z,117,2026-11-06T04:13:17.751720Z,Error distribution / R / raw / unconditional / prior 0 / sport 1 / YES 0.45,True
+nearest team YES,T-5d,winner,11,2026-11-15T01:15:36Z,131,2026-11-13T04:25:30.802824Z,Error distribution / R / raw / unconditional / prior 0 / sport 1 / YES 0.45,True
+nearest team YES,T-5d,winner,12,2026-11-21T01:00:36Z,144,2026-11-20T04:13:24.731602Z,Error distribution / R / raw / unconditional / prior 0 / sport 1 / YES 0.45,True
+nearest team YES,T-5d,winner,13,2026-11-29T01:15:36Z,160,2026-11-27T22:59:21.759761Z,Error distribution / R / raw / unconditional / prior 0 / sport 1 / YES 0.45,True
+ontime-first,T-15m,spread,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,True
+ontime-first,T-15m,spread,2,2026-09-14T07:00:00Z,15,2026-09-14T03:33:28.607784Z,Fixed shorter-payout Kalshi,True
+ontime-first,T-15m,spread,3,2026-09-21T07:00:00Z,31,2026-09-21T03:59:24.638463Z,Fixed shorter-payout Kalshi,True
+ontime-first,T-15m,spread,4,2026-09-28T07:00:00Z,47,2026-09-28T03:59:26.524466Z,Error distribution / median / empirical / unconditional / prior 8 / sport 1 / YES 0.50,True
+ontime-first,T-15m,spread,5,2026-10-05T07:00:00Z,63,2026-10-05T03:47:40.755095Z,Error distribution / median / empirical / location / prior 8 / sport 1 / YES 0.50,True
+ontime-first,T-15m,spread,6,2026-10-12T07:00:00Z,78,2026-10-12T03:51:28.734376Z,Error distribution / F / empirical / location / prior 8 / sport 0.75 / YES 0.45,True
+ontime-first,T-15m,spread,7,2026-10-19T07:00:00Z,92,2026-10-19T03:51:41.801850Z,Error distribution / F / empirical / location / prior 32 / sport 1 / YES 0.55,True
+ontime-first,T-15m,spread,8,2026-10-26T07:00:00Z,106,2026-10-26T03:21:25.078455Z,Error distribution / F / empirical / location / prior 8 / sport 0.75 / YES 0.45,True
+ontime-first,T-15m,spread,9,2026-11-02T08:00:00Z,120,2026-11-02T04:29:23.590849Z,Error distribution / F / robust / team / prior 8 / sport 0.75 / YES 0.45,True
+ontime-first,T-15m,spread,10,2026-11-09T08:00:00Z,135,2026-11-09T04:45:22.241575Z,Error distribution / F / robust / team / prior 8 / sport 0.75 / YES 0.45,True
+ontime-first,T-15m,spread,11,2026-11-16T08:00:00Z,149,2026-11-16T04:29:19.725664Z,Error distribution / F / robust / team / prior 8 / sport 0.75 / YES 0.45,True
+ontime-first,T-15m,spread,12,2026-11-23T08:00:00Z,162,2026-11-23T04:29:24.236323Z,Error distribution / F / robust / team / prior 8 / sport 0.75 / YES 0.45,True
+ontime-first,T-15m,spread,13,2026-11-30T08:00:00Z,178,2026-11-30T04:25:25.981383Z,Error distribution / F / robust / team / prior 8 / sport 0.75 / YES 0.45,True
+ontime-first,T-15m,total,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,True
+ontime-first,T-15m,total,2,2026-09-14T07:00:00Z,15,2026-09-14T03:20:28.429656Z,Fixed shorter-payout Kalshi,True
+ontime-first,T-15m,total,3,2026-09-21T07:00:00Z,31,2026-09-21T02:47:34.524557Z,Fixed shorter-payout Kalshi,True
+ontime-first,T-15m,total,4,2026-09-28T07:00:00Z,47,2026-09-28T03:29:36.479758Z,Error distribution / F / raw / unconditional / prior 0 / sport 0.75 / YES 0.45 / inverted sport,True
+ontime-first,T-15m,total,5,2026-10-05T07:00:00Z,63,2026-10-05T03:36:47.148988Z,Error distribution / MAE mixture / raw / unconditional / prior 0 / sport 0.75 / YES 0.45 / inverted sport,True
+ontime-first,T-15m,total,6,2026-10-12T07:00:00Z,78,2026-10-12T03:27:28.654060Z,Error distribution / F / empirical / unconditional / prior 32 / sport 1 / YES 0.50 / inverted sport,True
+ontime-first,T-15m,total,7,2026-10-19T07:00:00Z,92,2026-10-19T03:51:31.826814Z,Error distribution / F / robust / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
+ontime-first,T-15m,total,8,2026-10-26T07:00:00Z,106,2026-10-26T03:21:35.064825Z,Error distribution / F / robust / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
+ontime-first,T-15m,total,9,2026-11-02T08:00:00Z,120,2026-11-02T04:29:18.550263Z,Error distribution / F / robust / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
+ontime-first,T-15m,total,10,2026-11-09T08:00:00Z,135,2026-11-09T04:35:32.074422Z,Error distribution / F / empirical / unconditional / prior 32 / sport 0.75 / YES 0.45 / inverted sport,True
+ontime-first,T-15m,total,11,2026-11-16T08:00:00Z,149,2026-11-16T04:12:34.599291Z,Error distribution / F / empirical / unconditional / prior 32 / sport 0.75 / YES 0.45 / inverted sport,True
+ontime-first,T-15m,total,12,2026-11-23T08:00:00Z,162,2026-11-23T04:29:24.304957Z,Error distribution / F / empirical / unconditional / prior 32 / sport 0.75 / YES 0.45 / inverted sport,True
+ontime-first,T-15m,total,13,2026-11-30T08:00:00Z,178,2026-11-30T04:25:26.077698Z,Error distribution / F / raw / unconditional / prior 0 / sport 0.75 / YES 0.45 / inverted sport,True
+ontime-first,T-15m,winner,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,True
+ontime-first,T-15m,winner,2,2026-09-14T07:00:00Z,15,2026-09-14T03:35:49.285491Z,Fixed shorter-payout Kalshi,True
+ontime-first,T-15m,winner,3,2026-09-21T07:00:00Z,31,2026-09-21T04:00:25.238619Z,Fixed shorter-payout Kalshi,True
+ontime-first,T-15m,winner,4,2026-09-28T07:00:00Z,47,2026-09-28T04:01:27.300202Z,Error distribution / MAE mixture / robust / location / prior 8 / sport 0.75 / YES 0.45,True
+ontime-first,T-15m,winner,5,2026-10-05T07:00:00Z,63,2026-10-05T03:47:27.775770Z,Error distribution / MAE mixture / robust / location / prior 8 / sport 0.75 / YES 0.45,True
+ontime-first,T-15m,winner,6,2026-10-12T07:00:00Z,77,2026-10-12T03:53:19.392578Z,Error distribution / MAE mixture / robust / location / prior 8 / sport 0.75 / YES 0.45,True
+ontime-first,T-15m,winner,7,2026-10-19T07:00:00Z,91,2026-10-19T03:53:17.732315Z,Error distribution / MAE mixture / empirical / location / prior 8 / sport 0.75 / YES 0.45,True
+ontime-first,T-15m,winner,8,2026-10-26T07:00:00Z,105,2026-10-26T03:23:21.044881Z,Error distribution / F / empirical / team / prior 8 / sport 1 / YES 0.45,True
+ontime-first,T-15m,winner,9,2026-11-02T08:00:00Z,119,2026-11-02T04:31:19.176144Z,Error distribution / F / empirical / team / prior 8 / sport 1 / YES 0.45,True
+ontime-first,T-15m,winner,10,2026-11-09T08:00:00Z,134,2026-11-09T04:46:07.937328Z,Error distribution / F / empirical / team / prior 8 / sport 1 / YES 0.45,True
+ontime-first,T-15m,winner,11,2026-11-16T08:00:00Z,148,2026-11-16T04:31:25.214069Z,Error distribution / F / empirical / team / prior 8 / sport 1 / YES 0.45,True
+ontime-first,T-15m,winner,12,2026-11-23T08:00:00Z,161,2026-11-23T04:31:25.143893Z,Error distribution / F / empirical / team / prior 8 / sport 1 / YES 0.45,True
+ontime-first,T-15m,winner,13,2026-11-30T08:00:00Z,177,2026-11-30T04:27:21.901557Z,Error distribution / MAE mixture / empirical / location / prior 8 / sport 0.75 / YES 0.45,True
+ontime-first,T-1d,spread,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,True
+ontime-first,T-1d,spread,2,2026-09-14T07:00:00Z,15,2026-09-14T03:33:28.607784Z,Fixed shorter-payout Kalshi,True
+ontime-first,T-1d,spread,3,2026-09-21T07:00:00Z,31,2026-09-21T03:59:24.638463Z,Fixed shorter-payout Kalshi,True
+ontime-first,T-1d,spread,4,2026-09-28T07:00:00Z,47,2026-09-28T03:59:26.563391Z,Error distribution / median / empirical / unconditional / prior 8 / sport 1 / YES 0.50,True
+ontime-first,T-1d,spread,5,2026-10-05T07:00:00Z,63,2026-10-05T03:47:40.718595Z,Error distribution / F / robust / unconditional / prior 8 / sport 0.75 / YES 0.50,True
+ontime-first,T-1d,spread,6,2026-10-12T07:00:00Z,78,2026-10-12T03:51:28.734376Z,Error distribution / F / raw / unconditional / prior 0 / sport 0.75 / YES 0.55,True
+ontime-first,T-1d,spread,7,2026-10-19T07:00:00Z,92,2026-10-19T03:51:41.810185Z,Error distribution / F / empirical / team / prior 32 / sport 0.75 / YES 0.55,True
+ontime-first,T-1d,spread,8,2026-10-26T07:00:00Z,106,2026-10-26T03:21:25.078455Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.55,True
+ontime-first,T-1d,spread,9,2026-11-02T08:00:00Z,120,2026-11-02T04:29:23.590849Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.55,True
+ontime-first,T-1d,spread,10,2026-11-09T08:00:00Z,135,2026-11-09T04:45:22.241575Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.55,True
+ontime-first,T-1d,spread,11,2026-11-16T08:00:00Z,149,2026-11-16T04:29:19.703549Z,Error distribution / O / empirical / unconditional / prior 8 / sport 1 / YES 0.45,True
+ontime-first,T-1d,spread,12,2026-11-23T08:00:00Z,162,2026-11-23T04:29:24.206859Z,Error distribution / O / empirical / unconditional / prior 8 / sport 1 / YES 0.45,True
+ontime-first,T-1d,spread,13,2026-11-25T00:26:58Z,163,2026-11-24T04:25:30.028581Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.55,True
+ontime-first,T-1d,total,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,True
+ontime-first,T-1d,total,2,2026-09-14T07:00:00Z,15,2026-09-14T03:20:28.429656Z,Fixed shorter-payout Kalshi,True
+ontime-first,T-1d,total,3,2026-09-21T07:00:00Z,31,2026-09-21T02:47:34.511999Z,Fixed shorter-payout Kalshi,True
+ontime-first,T-1d,total,4,2026-09-28T07:00:00Z,47,2026-09-28T03:29:36.493622Z,Error distribution / F / empirical / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
+ontime-first,T-1d,total,5,2026-10-05T07:00:00Z,63,2026-10-05T03:07:37.128280Z,Error distribution / F / empirical / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
+ontime-first,T-1d,total,6,2026-10-12T07:00:00Z,78,2026-10-12T03:25:28.667673Z,Error distribution / F / empirical / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
+ontime-first,T-1d,total,7,2026-10-19T07:00:00Z,92,2026-10-19T03:51:31.826814Z,Error distribution / F / empirical / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
+ontime-first,T-1d,total,8,2026-10-26T07:00:00Z,106,2026-10-26T03:21:35.053475Z,Error distribution / F / robust / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
+ontime-first,T-1d,total,9,2026-11-02T08:00:00Z,120,2026-11-02T04:29:18.550263Z,Error distribution / F / empirical / location / prior 32 / sport 1 / YES 0.45 / inverted sport,True
+ontime-first,T-1d,total,10,2026-11-09T08:00:00Z,135,2026-11-09T04:35:32.074422Z,Error distribution / F / empirical / location / prior 32 / sport 1 / YES 0.45 / inverted sport,True
+ontime-first,T-1d,total,11,2026-11-16T08:00:00Z,149,2026-11-16T04:12:34.599291Z,Error distribution / F / empirical / location / prior 32 / sport 1 / YES 0.45 / inverted sport,True
+ontime-first,T-1d,total,12,2026-11-23T08:00:00Z,162,2026-11-23T04:29:24.351007Z,Error distribution / F / empirical / location / prior 32 / sport 1 / YES 0.45 / inverted sport,True
+ontime-first,T-1d,total,13,2026-11-25T00:26:58Z,163,2026-11-24T04:23:24.130514Z,Error distribution / F / empirical / location / prior 32 / sport 1 / YES 0.45 / inverted sport,True
+ontime-first,T-1d,winner,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,True
+ontime-first,T-1d,winner,2,2026-09-14T07:00:00Z,15,2026-09-14T03:35:49.285491Z,Fixed shorter-payout Kalshi,True
+ontime-first,T-1d,winner,3,2026-09-21T07:00:00Z,31,2026-09-21T04:00:25.238619Z,Fixed shorter-payout Kalshi,True
+ontime-first,T-1d,winner,4,2026-09-28T07:00:00Z,47,2026-09-28T04:01:27.300202Z,Error distribution / MAE mixture / robust / location / prior 8 / sport 0.75 / YES 0.45,True
+ontime-first,T-1d,winner,5,2026-10-05T07:00:00Z,63,2026-10-05T03:47:27.775770Z,Error distribution / MAE mixture / robust / location / prior 8 / sport 0.75 / YES 0.45,True
+ontime-first,T-1d,winner,6,2026-10-12T07:00:00Z,77,2026-10-12T03:53:19.392578Z,Error distribution / MAE mixture / robust / location / prior 8 / sport 0.75 / YES 0.45,True
+ontime-first,T-1d,winner,7,2026-10-19T07:00:00Z,91,2026-10-19T03:53:17.732315Z,Error distribution / MAE mixture / empirical / location / prior 8 / sport 0.75 / YES 0.45,True
+ontime-first,T-1d,winner,8,2026-10-26T07:00:00Z,105,2026-10-26T03:23:21.044881Z,Error distribution / F / empirical / team / prior 8 / sport 1 / YES 0.45,True
+ontime-first,T-1d,winner,9,2026-11-02T08:00:00Z,119,2026-11-02T04:31:19.176144Z,Error distribution / F / empirical / team / prior 8 / sport 1 / YES 0.45,True
+ontime-first,T-1d,winner,10,2026-11-09T08:00:00Z,134,2026-11-09T04:46:07.937328Z,Error distribution / F / empirical / team / prior 8 / sport 1 / YES 0.45,True
+ontime-first,T-1d,winner,11,2026-11-16T08:00:00Z,148,2026-11-16T04:31:25.214069Z,Error distribution / F / empirical / team / prior 8 / sport 1 / YES 0.45,True
+ontime-first,T-1d,winner,12,2026-11-23T08:00:00Z,161,2026-11-23T04:31:25.143893Z,Error distribution / F / empirical / team / prior 8 / sport 1 / YES 0.45,True
+ontime-first,T-1d,winner,13,2026-11-25T00:26:58Z,162,2026-11-24T04:25:19.938238Z,Error distribution / F / empirical / team / prior 8 / sport 1 / YES 0.45,True
+ontime-first,T-1h,spread,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,True
+ontime-first,T-1h,spread,2,2026-09-14T07:00:00Z,15,2026-09-14T03:33:28.607784Z,Fixed shorter-payout Kalshi,True
+ontime-first,T-1h,spread,3,2026-09-21T07:00:00Z,31,2026-09-21T03:59:24.638463Z,Fixed shorter-payout Kalshi,True
+ontime-first,T-1h,spread,4,2026-09-28T07:00:00Z,47,2026-09-28T03:59:26.563391Z,Error distribution / median / empirical / unconditional / prior 8 / sport 1 / YES 0.50,True
+ontime-first,T-1h,spread,5,2026-10-05T07:00:00Z,63,2026-10-05T03:47:40.755095Z,Error distribution / MAE mixture / empirical / location / prior 8 / sport 0.75 / YES 0.50,True
+ontime-first,T-1h,spread,6,2026-10-12T07:00:00Z,78,2026-10-12T03:51:28.734376Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.55,True
+ontime-first,T-1h,spread,7,2026-10-19T07:00:00Z,92,2026-10-19T03:51:41.810185Z,Error distribution / F / empirical / team / prior 32 / sport 0.75 / YES 0.55,True
+ontime-first,T-1h,spread,8,2026-10-26T07:00:00Z,106,2026-10-26T03:21:25.078455Z,Error distribution / R / empirical / location / prior 32 / sport 0.75 / YES 0.55,True
+ontime-first,T-1h,spread,9,2026-11-02T08:00:00Z,120,2026-11-02T04:29:23.590849Z,Error distribution / F / empirical / location / prior 8 / sport 0.75 / YES 0.55,True
+ontime-first,T-1h,spread,10,2026-11-09T08:00:00Z,135,2026-11-09T04:45:22.241575Z,Error distribution / F / empirical / location / prior 8 / sport 0.75 / YES 0.55,True
+ontime-first,T-1h,spread,11,2026-11-16T08:00:00Z,149,2026-11-16T04:29:19.703549Z,Error distribution / F / robust / team / prior 8 / sport 0.75 / YES 0.45,True
+ontime-first,T-1h,spread,12,2026-11-23T08:00:00Z,162,2026-11-23T04:29:24.236323Z,Error distribution / F / robust / team / prior 8 / sport 0.75 / YES 0.45,True
+ontime-first,T-1h,spread,13,2026-11-25T00:26:58Z,163,2026-11-24T04:25:30.028581Z,Error distribution / F / robust / team / prior 8 / sport 0.75 / YES 0.45,True
+ontime-first,T-1h,total,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,True
+ontime-first,T-1h,total,2,2026-09-14T07:00:00Z,15,2026-09-14T03:20:28.429656Z,Fixed shorter-payout Kalshi,True
+ontime-first,T-1h,total,3,2026-09-21T07:00:00Z,31,2026-09-21T02:47:34.524557Z,Fixed shorter-payout Kalshi,True
+ontime-first,T-1h,total,4,2026-09-28T07:00:00Z,47,2026-09-28T03:29:36.493622Z,Error distribution / F / raw / unconditional / prior 0 / sport 0.75 / YES 0.45 / inverted sport,True
+ontime-first,T-1h,total,5,2026-10-05T07:00:00Z,63,2026-10-05T03:36:47.133220Z,Error distribution / F / robust / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
+ontime-first,T-1h,total,6,2026-10-12T07:00:00Z,78,2026-10-12T03:25:28.667673Z,Error distribution / F / robust / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
+ontime-first,T-1h,total,7,2026-10-19T07:00:00Z,92,2026-10-19T03:51:31.826814Z,Error distribution / F / robust / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
+ontime-first,T-1h,total,8,2026-10-26T07:00:00Z,106,2026-10-26T03:21:35.064825Z,Error distribution / F / robust / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
+ontime-first,T-1h,total,9,2026-11-02T08:00:00Z,120,2026-11-02T04:29:18.550263Z,Error distribution / F / robust / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
+ontime-first,T-1h,total,10,2026-11-09T08:00:00Z,135,2026-11-09T04:35:32.074422Z,Error distribution / F / robust / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
+ontime-first,T-1h,total,11,2026-11-16T08:00:00Z,149,2026-11-16T04:12:34.599291Z,Error distribution / F / robust / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
+ontime-first,T-1h,total,12,2026-11-23T08:00:00Z,162,2026-11-23T04:29:24.304957Z,Error distribution / F / robust / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
+ontime-first,T-1h,total,13,2026-11-25T00:26:58Z,163,2026-11-24T04:23:24.130514Z,Error distribution / F / robust / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
+ontime-first,T-1h,winner,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,True
+ontime-first,T-1h,winner,2,2026-09-14T07:00:00Z,15,2026-09-14T03:35:49.285491Z,Fixed shorter-payout Kalshi,True
+ontime-first,T-1h,winner,3,2026-09-21T07:00:00Z,31,2026-09-21T04:00:25.238619Z,Fixed shorter-payout Kalshi,True
+ontime-first,T-1h,winner,4,2026-09-28T07:00:00Z,47,2026-09-28T04:01:27.300202Z,Error distribution / MAE mixture / robust / location / prior 8 / sport 0.75 / YES 0.45,True
+ontime-first,T-1h,winner,5,2026-10-05T07:00:00Z,63,2026-10-05T03:47:27.775770Z,Error distribution / MAE mixture / robust / location / prior 8 / sport 0.75 / YES 0.45,True
+ontime-first,T-1h,winner,6,2026-10-12T07:00:00Z,77,2026-10-12T03:53:19.392578Z,Error distribution / MAE mixture / robust / location / prior 8 / sport 0.75 / YES 0.45,True
+ontime-first,T-1h,winner,7,2026-10-19T07:00:00Z,91,2026-10-19T03:53:17.732315Z,Error distribution / MAE mixture / empirical / location / prior 8 / sport 0.75 / YES 0.45,True
+ontime-first,T-1h,winner,8,2026-10-26T07:00:00Z,105,2026-10-26T03:23:21.044881Z,Error distribution / F / empirical / team / prior 8 / sport 1 / YES 0.45,True
+ontime-first,T-1h,winner,9,2026-11-02T08:00:00Z,119,2026-11-02T04:31:19.176144Z,Error distribution / F / empirical / team / prior 8 / sport 1 / YES 0.45,True
+ontime-first,T-1h,winner,10,2026-11-09T08:00:00Z,134,2026-11-09T04:46:07.937328Z,Error distribution / F / empirical / team / prior 8 / sport 1 / YES 0.45,True
+ontime-first,T-1h,winner,11,2026-11-16T08:00:00Z,148,2026-11-16T04:31:25.214069Z,Error distribution / F / empirical / team / prior 8 / sport 1 / YES 0.45,True
+ontime-first,T-1h,winner,12,2026-11-23T08:00:00Z,161,2026-11-23T04:31:25.143893Z,Error distribution / F / empirical / team / prior 8 / sport 1 / YES 0.45,True
+ontime-first,T-1h,winner,13,2026-11-25T00:26:58Z,162,2026-11-24T04:25:19.938238Z,Error distribution / F / empirical / team / prior 8 / sport 1 / YES 0.45,True
+ontime-first,T-5d,spread,1,2026-09-05T00:15:38Z,0,,Fixed shorter-payout Kalshi,True
+ontime-first,T-5d,spread,2,2026-09-13T00:10:36Z,2,2026-09-11T03:37:33.783252Z,Fixed shorter-payout Kalshi,True
+ontime-first,T-5d,spread,3,2026-09-20T00:10:36Z,17,2026-09-18T03:33:24.565601Z,Fixed shorter-payout Kalshi,True
+ontime-first,T-5d,spread,4,2026-09-27T00:10:36Z,33,2026-09-25T03:23:28.332144Z,Error distribution / R / raw / unconditional / prior 0 / sport 1 / YES 0.45,True
+ontime-first,T-5d,spread,5,2026-10-04T00:10:36Z,49,2026-10-02T03:52:04.254708Z,Error distribution / R / robust / team / prior 8 / sport 1 / YES 0.45,True
+ontime-first,T-5d,spread,6,2026-10-11T00:10:36Z,65,2026-10-09T03:25:28.704389Z,Error distribution / median / empirical / unconditional / prior 8 / sport 1 / YES 0.50,True
+ontime-first,T-5d,spread,7,2026-10-18T00:10:36Z,80,2026-10-16T03:37:21.878730Z,Error distribution / median / empirical / unconditional / prior 8 / sport 1 / YES 0.50,True
+ontime-first,T-5d,spread,8,2026-10-25T00:10:36Z,94,2026-10-23T03:29:23.711304Z,Error distribution / median / empirical / unconditional / prior 8 / sport 1 / YES 0.50,True
+ontime-first,T-5d,spread,9,2026-11-01T01:10:36Z,108,2026-10-30T03:47:18.664259Z,Error distribution / median / empirical / unconditional / prior 8 / sport 1 / YES 0.50,True
+ontime-first,T-5d,spread,10,2026-11-08T01:10:36Z,122,2026-11-06T04:11:47.067884Z,Error distribution / median / empirical / location / prior 32 / sport 0.75 / YES 0.50,True
+ontime-first,T-5d,spread,11,2026-11-15T01:10:36Z,137,2026-11-13T04:23:19.723750Z,Error distribution / F / empirical / location / prior 32 / sport 0.75 / YES 0.45,True
+ontime-first,T-5d,spread,12,2026-11-21T00:55:36Z,151,2026-11-20T04:11:29.162739Z,Error distribution / median / robust / team / prior 8 / sport 0.75 / YES 0.45,True
+ontime-first,T-5d,spread,13,2026-11-25T00:26:58Z,163,2026-11-24T04:25:30.028581Z,Error distribution / median / robust / team / prior 8 / sport 0.75 / YES 0.45,True
+ontime-first,T-5d,total,1,2026-09-05T00:15:38Z,0,,Fixed shorter-payout Kalshi,True
+ontime-first,T-5d,total,2,2026-09-13T00:10:36Z,2,2026-09-11T03:49:23.891760Z,Fixed shorter-payout Kalshi,True
+ontime-first,T-5d,total,3,2026-09-20T00:10:36Z,17,2026-09-18T02:57:44.573640Z,Fixed shorter-payout Kalshi,True
+ontime-first,T-5d,total,4,2026-09-27T00:10:36Z,33,2026-09-25T03:14:38.140455Z,Error distribution / F / raw / unconditional / prior 0 / sport 1 / YES 0.50 / inverted sport,True
+ontime-first,T-5d,total,5,2026-10-04T00:10:36Z,49,2026-10-02T03:15:43.994668Z,Error distribution / F / raw / unconditional / prior 0 / sport 1 / YES 0.50 / inverted sport,True
+ontime-first,T-5d,total,6,2026-10-11T00:10:36Z,65,2026-10-09T03:25:28.769974Z,Error distribution / F / raw / unconditional / prior 0 / sport 1 / YES 0.50 / inverted sport,True
+ontime-first,T-5d,total,7,2026-10-18T00:10:36Z,80,2026-10-16T03:37:21.918760Z,Error distribution / F / raw / unconditional / prior 0 / sport 1 / YES 0.50 / inverted sport,True
+ontime-first,T-5d,total,8,2026-10-25T00:10:36Z,94,2026-10-23T03:22:38.492274Z,Error distribution / F / raw / unconditional / prior 0 / sport 1 / YES 0.50 / inverted sport,True
+ontime-first,T-5d,total,9,2026-11-01T01:10:36Z,108,2026-10-30T03:40:23.587397Z,Error distribution / F / raw / unconditional / prior 0 / sport 1 / YES 0.50 / inverted sport,True
+ontime-first,T-5d,total,10,2026-11-08T01:10:36Z,122,2026-11-06T04:11:37.061384Z,Error distribution / F / raw / unconditional / prior 0 / sport 1 / YES 0.50 / inverted sport,True
+ontime-first,T-5d,total,11,2026-11-15T01:10:36Z,137,2026-11-13T04:23:24.663650Z,Error distribution / F / raw / unconditional / prior 0 / sport 1 / YES 0.50 / inverted sport,True
+ontime-first,T-5d,total,12,2026-11-21T00:55:36Z,151,2026-11-20T04:11:24.124211Z,Error distribution / F / raw / unconditional / prior 0 / sport 1 / YES 0.50 / inverted sport,True
+ontime-first,T-5d,total,13,2026-11-25T00:26:58Z,163,2026-11-24T04:23:24.130514Z,Error distribution / F / raw / unconditional / prior 0 / sport 1 / YES 0.50 / inverted sport,True
+ontime-first,T-5d,winner,1,2026-09-05T00:15:38Z,0,,Fixed shorter-payout Kalshi,True
+ontime-first,T-5d,winner,2,2026-09-13T00:10:36Z,2,2026-09-11T03:30:54.380751Z,Fixed shorter-payout Kalshi,True
+ontime-first,T-5d,winner,3,2026-09-20T00:10:36Z,17,2026-09-18T03:34:55.133992Z,Fixed shorter-payout Kalshi,True
+ontime-first,T-5d,winner,4,2026-09-27T00:10:36Z,33,2026-09-25T03:23:29.072400Z,Error distribution / F / raw / unconditional / prior 0 / sport 0.75 / YES 0.50,True
+ontime-first,T-5d,winner,5,2026-10-04T00:10:36Z,49,2026-10-02T03:49:24.854029Z,Error distribution / F / raw / unconditional / prior 0 / sport 0.75 / YES 0.50,True
+ontime-first,T-5d,winner,6,2026-10-11T00:10:36Z,65,2026-10-09T03:24:39.483978Z,Error distribution / F / robust / location / prior 8 / sport 1 / YES 0.45,True
+ontime-first,T-5d,winner,7,2026-10-18T00:10:36Z,79,2026-10-16T03:39:17.969269Z,Error distribution / F / robust / unconditional / prior 8 / sport 1 / YES 0.45,True
+ontime-first,T-5d,winner,8,2026-10-25T00:10:36Z,93,2026-10-23T03:28:49.428859Z,Error distribution / F / robust / unconditional / prior 8 / sport 1 / YES 0.45,True
+ontime-first,T-5d,winner,9,2026-11-01T01:10:36Z,107,2026-10-30T03:33:24.269021Z,Error distribution / F / empirical / unconditional / prior 32 / sport 1 / YES 0.45,True
+ontime-first,T-5d,winner,10,2026-11-08T01:10:36Z,121,2026-11-06T04:13:17.751720Z,Error distribution / F / empirical / unconditional / prior 32 / sport 1 / YES 0.45,True
+ontime-first,T-5d,winner,11,2026-11-15T01:10:36Z,136,2026-11-13T04:25:30.802824Z,Error distribution / F / empirical / unconditional / prior 32 / sport 1 / YES 0.45,True
+ontime-first,T-5d,winner,12,2026-11-21T00:55:36Z,150,2026-11-20T04:13:24.731602Z,Error distribution / F / empirical / unconditional / prior 32 / sport 1 / YES 0.45,True
+ontime-first,T-5d,winner,13,2026-11-25T00:26:58Z,162,2026-11-24T04:25:19.938238Z,Error distribution / F / empirical / unconditional / prior 32 / sport 1 / YES 0.45,True
+ontime-first team YES,T-15m,winner,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,True
+ontime-first team YES,T-15m,winner,2,2026-09-14T07:00:00Z,15,2026-09-14T03:35:49.285491Z,Fixed shorter-payout Kalshi,True
+ontime-first team YES,T-15m,winner,3,2026-09-17T23:15:36Z,16,2026-09-15T03:21:19.283583Z,Fixed shorter-payout Kalshi,True
+ontime-first team YES,T-15m,winner,4,2026-09-28T07:00:00Z,47,2026-09-28T04:01:27.300202Z,Error distribution / F / raw / unconditional / prior 0 / sport 0.75 / YES 0.50,True
+ontime-first team YES,T-15m,winner,5,2026-10-05T07:00:00Z,62,2026-10-05T03:47:27.775770Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.50,True
+ontime-first team YES,T-15m,winner,6,2026-10-12T07:00:00Z,75,2026-10-12T03:53:19.392578Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+ontime-first team YES,T-15m,winner,7,2026-10-19T07:00:00Z,88,2026-10-19T03:53:17.732315Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+ontime-first team YES,T-15m,winner,8,2026-10-26T07:00:00Z,102,2026-10-26T03:23:21.044881Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+ontime-first team YES,T-15m,winner,9,2026-11-02T08:00:00Z,115,2026-11-02T04:31:19.176144Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+ontime-first team YES,T-15m,winner,10,2026-11-09T08:00:00Z,129,2026-11-09T04:46:07.937328Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+ontime-first team YES,T-15m,winner,11,2026-11-16T08:00:00Z,143,2026-11-16T04:31:25.214069Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+ontime-first team YES,T-15m,winner,12,2026-11-23T08:00:00Z,154,2026-11-23T04:31:25.143893Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+ontime-first team YES,T-15m,winner,13,2026-11-30T08:00:00Z,169,2026-11-30T04:27:21.901557Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+ontime-first team YES,T-1d,winner,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,True
+ontime-first team YES,T-1d,winner,2,2026-09-14T07:00:00Z,15,2026-09-14T03:35:49.285491Z,Fixed shorter-payout Kalshi,True
+ontime-first team YES,T-1d,winner,3,2026-09-17T23:15:36Z,16,2026-09-15T03:21:19.283583Z,Fixed shorter-payout Kalshi,True
+ontime-first team YES,T-1d,winner,4,2026-09-28T07:00:00Z,47,2026-09-28T04:01:27.300202Z,Error distribution / F / raw / unconditional / prior 0 / sport 0.75 / YES 0.50,True
+ontime-first team YES,T-1d,winner,5,2026-10-05T07:00:00Z,62,2026-10-05T03:47:27.775770Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.50,True
+ontime-first team YES,T-1d,winner,6,2026-10-12T07:00:00Z,75,2026-10-12T03:53:19.392578Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+ontime-first team YES,T-1d,winner,7,2026-10-19T07:00:00Z,88,2026-10-19T03:53:17.732315Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+ontime-first team YES,T-1d,winner,8,2026-10-26T07:00:00Z,102,2026-10-26T03:23:21.044881Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+ontime-first team YES,T-1d,winner,9,2026-11-02T08:00:00Z,115,2026-11-02T04:31:19.176144Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+ontime-first team YES,T-1d,winner,10,2026-11-09T08:00:00Z,129,2026-11-09T04:46:07.937328Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+ontime-first team YES,T-1d,winner,11,2026-11-16T08:00:00Z,143,2026-11-16T04:31:25.214069Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+ontime-first team YES,T-1d,winner,12,2026-11-23T08:00:00Z,154,2026-11-23T04:31:25.143893Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+ontime-first team YES,T-1d,winner,13,2026-11-30T08:00:00Z,169,2026-11-30T04:27:21.901557Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+ontime-first team YES,T-1h,winner,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,True
+ontime-first team YES,T-1h,winner,2,2026-09-14T07:00:00Z,15,2026-09-14T03:35:49.285491Z,Fixed shorter-payout Kalshi,True
+ontime-first team YES,T-1h,winner,3,2026-09-17T23:15:36Z,16,2026-09-15T03:21:19.283583Z,Fixed shorter-payout Kalshi,True
+ontime-first team YES,T-1h,winner,4,2026-09-28T07:00:00Z,47,2026-09-28T04:01:27.300202Z,Error distribution / F / raw / unconditional / prior 0 / sport 0.75 / YES 0.50,True
+ontime-first team YES,T-1h,winner,5,2026-10-05T07:00:00Z,62,2026-10-05T03:47:27.775770Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.50,True
+ontime-first team YES,T-1h,winner,6,2026-10-12T07:00:00Z,75,2026-10-12T03:53:19.392578Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+ontime-first team YES,T-1h,winner,7,2026-10-19T07:00:00Z,88,2026-10-19T03:53:17.732315Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+ontime-first team YES,T-1h,winner,8,2026-10-26T07:00:00Z,102,2026-10-26T03:23:21.044881Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+ontime-first team YES,T-1h,winner,9,2026-11-02T08:00:00Z,115,2026-11-02T04:31:19.176144Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+ontime-first team YES,T-1h,winner,10,2026-11-09T08:00:00Z,129,2026-11-09T04:46:07.937328Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+ontime-first team YES,T-1h,winner,11,2026-11-16T08:00:00Z,143,2026-11-16T04:31:25.214069Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+ontime-first team YES,T-1h,winner,12,2026-11-23T08:00:00Z,154,2026-11-23T04:31:25.143893Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+ontime-first team YES,T-1h,winner,13,2026-11-30T08:00:00Z,169,2026-11-30T04:27:21.901557Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+ontime-first team YES,T-5d,winner,1,2026-09-05T00:15:38Z,0,,Fixed shorter-payout Kalshi,True
+ontime-first team YES,T-5d,winner,2,2026-09-10T10:30:36Z,1,2026-09-10T03:29:46.365354Z,Fixed shorter-payout Kalshi,True
+ontime-first team YES,T-5d,winner,3,2026-09-17T23:15:36Z,16,2026-09-15T03:21:19.283583Z,Fixed shorter-payout Kalshi,True
+ontime-first team YES,T-5d,winner,4,2026-09-27T00:10:36Z,33,2026-09-25T03:23:29.072400Z,Error distribution / F / raw / unconditional / prior 0 / sport 0.75 / YES 0.50,True
+ontime-first team YES,T-5d,winner,5,2026-10-04T00:10:36Z,49,2026-10-02T03:49:24.854029Z,Error distribution / F / raw / unconditional / prior 0 / sport 0.75 / YES 0.55,True
+ontime-first team YES,T-5d,winner,6,2026-10-11T00:10:36Z,64,2026-10-09T03:24:39.483978Z,Error distribution / median / robust / unconditional / prior 32 / sport 1 / YES 0.45,True
+ontime-first team YES,T-5d,winner,7,2026-10-18T00:10:36Z,77,2026-10-16T03:39:17.969269Z,Error distribution / median / robust / unconditional / prior 32 / sport 1 / YES 0.45,True
+ontime-first team YES,T-5d,winner,8,2026-10-25T00:10:36Z,90,2026-10-23T03:28:49.428859Z,Error distribution / R / raw / unconditional / prior 0 / sport 1 / YES 0.45,True
+ontime-first team YES,T-5d,winner,9,2026-11-01T01:10:36Z,104,2026-10-30T03:33:24.269021Z,Error distribution / R / raw / unconditional / prior 0 / sport 1 / YES 0.45,True
+ontime-first team YES,T-5d,winner,10,2026-11-08T01:10:36Z,117,2026-11-06T04:13:17.751720Z,Error distribution / R / raw / unconditional / prior 0 / sport 1 / YES 0.45,True
+ontime-first team YES,T-5d,winner,11,2026-11-15T01:10:36Z,131,2026-11-13T04:25:30.802824Z,Error distribution / R / raw / unconditional / prior 0 / sport 1 / YES 0.45,True
+ontime-first team YES,T-5d,winner,12,2026-11-21T00:55:36Z,144,2026-11-20T04:13:24.731602Z,Error distribution / R / raw / unconditional / prior 0 / sport 1 / YES 0.45,True
+ontime-first team YES,T-5d,winner,13,2026-11-29T01:10:36Z,160,2026-11-27T22:59:21.759761Z,Error distribution / R / raw / unconditional / prior 0 / sport 1 / YES 0.45,True
+strict,T-15m,spread,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,True
+strict,T-15m,spread,2,2026-09-14T07:00:00Z,15,2026-09-14T03:33:28.607784Z,Fixed shorter-payout Kalshi,True
+strict,T-15m,spread,3,2026-09-21T07:00:00Z,31,2026-09-21T03:59:24.638463Z,Fixed shorter-payout Kalshi,True
+strict,T-15m,spread,4,2026-09-28T07:00:00Z,47,2026-09-28T03:59:26.524466Z,Error distribution / median / empirical / unconditional / prior 8 / sport 1 / YES 0.50,True
+strict,T-15m,spread,5,2026-10-05T07:00:00Z,63,2026-10-05T03:47:40.755095Z,Error distribution / median / empirical / location / prior 8 / sport 1 / YES 0.50,True
+strict,T-15m,spread,6,2026-10-12T07:00:00Z,78,2026-10-12T03:51:28.734376Z,Error distribution / F / empirical / location / prior 8 / sport 0.75 / YES 0.45,True
+strict,T-15m,spread,7,2026-10-19T07:00:00Z,92,2026-10-19T03:51:41.801850Z,Error distribution / F / empirical / location / prior 32 / sport 1 / YES 0.55,True
+strict,T-15m,spread,8,2026-10-26T07:00:00Z,106,2026-10-26T03:21:25.078455Z,Error distribution / F / empirical / location / prior 8 / sport 0.75 / YES 0.45,True
+strict,T-15m,spread,9,2026-11-02T08:00:00Z,120,2026-11-02T04:29:23.590849Z,Error distribution / F / robust / team / prior 8 / sport 0.75 / YES 0.45,True
+strict,T-15m,spread,10,2026-11-09T08:00:00Z,135,2026-11-09T04:45:22.241575Z,Error distribution / F / robust / team / prior 8 / sport 0.75 / YES 0.45,True
+strict,T-15m,spread,11,2026-11-16T08:00:00Z,149,2026-11-16T04:29:19.725664Z,Error distribution / F / robust / team / prior 8 / sport 0.75 / YES 0.45,True
+strict,T-15m,spread,12,2026-11-23T08:00:00Z,162,2026-11-23T04:29:24.236323Z,Error distribution / F / robust / team / prior 8 / sport 0.75 / YES 0.45,True
+strict,T-15m,spread,13,2026-11-30T08:00:00Z,178,2026-11-30T04:25:25.981383Z,Error distribution / F / robust / team / prior 8 / sport 0.75 / YES 0.45,True
+strict,T-15m,spread,14,2026-12-07T08:00:00Z,192,2026-12-07T04:13:24.126808Z,Error distribution / F / robust / team / prior 8 / sport 0.75 / YES 0.45,True
+strict,T-15m,total,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,True
+strict,T-15m,total,2,2026-09-14T07:00:00Z,15,2026-09-14T03:20:28.429656Z,Fixed shorter-payout Kalshi,True
+strict,T-15m,total,3,2026-09-21T07:00:00Z,31,2026-09-21T02:47:34.524557Z,Fixed shorter-payout Kalshi,True
+strict,T-15m,total,4,2026-09-28T07:00:00Z,47,2026-09-28T03:29:36.479758Z,Error distribution / F / raw / unconditional / prior 0 / sport 0.75 / YES 0.45 / inverted sport,True
+strict,T-15m,total,5,2026-10-05T07:00:00Z,63,2026-10-05T03:36:47.148988Z,Error distribution / MAE mixture / raw / unconditional / prior 0 / sport 0.75 / YES 0.45 / inverted sport,True
+strict,T-15m,total,6,2026-10-12T07:00:00Z,78,2026-10-12T03:27:28.654060Z,Error distribution / F / empirical / unconditional / prior 32 / sport 1 / YES 0.50 / inverted sport,True
+strict,T-15m,total,7,2026-10-19T07:00:00Z,92,2026-10-19T03:51:31.826814Z,Error distribution / F / robust / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
+strict,T-15m,total,8,2026-10-26T07:00:00Z,106,2026-10-26T03:21:35.064825Z,Error distribution / F / robust / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
+strict,T-15m,total,9,2026-11-02T08:00:00Z,120,2026-11-02T04:29:18.550263Z,Error distribution / F / robust / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
+strict,T-15m,total,10,2026-11-09T08:00:00Z,135,2026-11-09T04:35:32.074422Z,Error distribution / F / empirical / unconditional / prior 32 / sport 0.75 / YES 0.45 / inverted sport,True
+strict,T-15m,total,11,2026-11-16T08:00:00Z,149,2026-11-16T04:12:34.599291Z,Error distribution / F / empirical / unconditional / prior 32 / sport 0.75 / YES 0.45 / inverted sport,True
+strict,T-15m,total,12,2026-11-23T08:00:00Z,162,2026-11-23T04:29:24.304957Z,Error distribution / F / empirical / unconditional / prior 32 / sport 0.75 / YES 0.45 / inverted sport,True
+strict,T-15m,total,13,2026-11-30T08:00:00Z,178,2026-11-30T04:25:26.077698Z,Error distribution / F / raw / unconditional / prior 0 / sport 0.75 / YES 0.45 / inverted sport,True
+strict,T-15m,total,14,2026-12-07T08:00:00Z,192,2026-12-07T04:13:19.106270Z,Error distribution / F / raw / unconditional / prior 0 / sport 0.75 / YES 0.45 / inverted sport,True
+strict,T-15m,winner,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,True
+strict,T-15m,winner,2,2026-09-14T07:00:00Z,15,2026-09-14T03:35:49.285491Z,Fixed shorter-payout Kalshi,True
+strict,T-15m,winner,3,2026-09-21T07:00:00Z,31,2026-09-21T04:00:25.238619Z,Fixed shorter-payout Kalshi,True
+strict,T-15m,winner,4,2026-09-28T07:00:00Z,47,2026-09-28T04:01:27.300202Z,Error distribution / MAE mixture / robust / location / prior 8 / sport 0.75 / YES 0.45,True
+strict,T-15m,winner,5,2026-10-05T07:00:00Z,63,2026-10-05T03:47:27.775770Z,Error distribution / MAE mixture / robust / location / prior 8 / sport 0.75 / YES 0.45,True
+strict,T-15m,winner,6,2026-10-12T07:00:00Z,77,2026-10-12T03:53:19.392578Z,Error distribution / MAE mixture / robust / location / prior 8 / sport 0.75 / YES 0.45,True
+strict,T-15m,winner,7,2026-10-19T07:00:00Z,91,2026-10-19T03:53:17.732315Z,Error distribution / MAE mixture / empirical / location / prior 8 / sport 0.75 / YES 0.45,True
+strict,T-15m,winner,8,2026-10-26T07:00:00Z,105,2026-10-26T03:23:21.044881Z,Error distribution / F / empirical / team / prior 8 / sport 1 / YES 0.45,True
+strict,T-15m,winner,9,2026-11-02T08:00:00Z,119,2026-11-02T04:31:19.176144Z,Error distribution / F / empirical / team / prior 8 / sport 1 / YES 0.45,True
+strict,T-15m,winner,10,2026-11-09T08:00:00Z,134,2026-11-09T04:46:07.937328Z,Error distribution / F / empirical / team / prior 8 / sport 1 / YES 0.45,True
+strict,T-15m,winner,11,2026-11-16T08:00:00Z,148,2026-11-16T04:31:25.214069Z,Error distribution / F / empirical / team / prior 8 / sport 1 / YES 0.45,True
+strict,T-15m,winner,12,2026-11-23T08:00:00Z,161,2026-11-23T04:31:25.143893Z,Error distribution / F / empirical / team / prior 8 / sport 1 / YES 0.45,True
+strict,T-15m,winner,13,2026-11-30T08:00:00Z,177,2026-11-30T04:27:21.901557Z,Error distribution / MAE mixture / empirical / location / prior 8 / sport 0.75 / YES 0.45,True
+strict,T-15m,winner,14,2026-12-07T08:00:00Z,191,2026-12-07T04:15:24.887817Z,Error distribution / MAE mixture / empirical / location / prior 8 / sport 0.75 / YES 0.45,True
+strict,T-1d,spread,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,True
+strict,T-1d,spread,2,2026-09-14T07:00:00Z,15,2026-09-14T03:33:28.607784Z,Fixed shorter-payout Kalshi,True
+strict,T-1d,spread,3,2026-09-21T07:00:00Z,31,2026-09-21T03:59:24.638463Z,Fixed shorter-payout Kalshi,True
+strict,T-1d,spread,4,2026-09-28T07:00:00Z,46,2026-09-28T03:59:26.563391Z,Error distribution / R / empirical / unconditional / prior 8 / sport 1 / YES 0.50,True
+strict,T-1d,spread,5,2026-10-05T07:00:00Z,61,2026-10-05T03:47:40.718595Z,Error distribution / R / empirical / team / prior 8 / sport 1 / YES 0.50,True
+strict,T-1d,spread,6,2026-10-12T07:00:00Z,75,2026-10-12T03:51:28.734376Z,Error distribution / R / robust / team / prior 8 / sport 1 / YES 0.50,True
+strict,T-1d,spread,7,2026-10-19T07:00:00Z,88,2026-10-19T03:51:41.810185Z,Error distribution / F / empirical / team / prior 32 / sport 0.75 / YES 0.55,True
+strict,T-1d,spread,8,2026-10-26T07:00:00Z,102,2026-10-26T03:21:25.078455Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.55,True
+strict,T-1d,spread,9,2026-11-02T08:00:00Z,115,2026-11-02T04:29:23.590849Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.55,True
+strict,T-1d,spread,10,2026-11-09T08:00:00Z,129,2026-11-09T04:45:22.241575Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.55,True
+strict,T-1d,spread,11,2026-11-16T08:00:00Z,143,2026-11-16T04:29:19.703549Z,Error distribution / O / empirical / location / prior 32 / sport 1 / YES 0.45,True
+strict,T-1d,spread,12,2026-11-23T08:00:00Z,154,2026-11-23T04:29:24.206859Z,Error distribution / O / empirical / location / prior 32 / sport 1 / YES 0.45,True
+strict,T-1d,spread,13,2026-11-25T00:26:58.370140Z,155,2026-11-24T04:25:30.028581Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.55,True
+strict,T-1d,total,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,True
+strict,T-1d,total,2,2026-09-14T07:00:00Z,15,2026-09-14T03:20:28.429656Z,Fixed shorter-payout Kalshi,True
+strict,T-1d,total,3,2026-09-21T07:00:00Z,31,2026-09-21T02:47:34.511999Z,Fixed shorter-payout Kalshi,True
+strict,T-1d,total,4,2026-09-28T07:00:00Z,46,2026-09-28T03:29:36.493622Z,Error distribution / F / empirical / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
+strict,T-1d,total,5,2026-10-05T07:00:00Z,61,2026-10-05T03:07:37.128280Z,Error distribution / F / empirical / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
+strict,T-1d,total,6,2026-10-12T07:00:00Z,75,2026-10-12T03:25:28.667673Z,Error distribution / F / empirical / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
+strict,T-1d,total,7,2026-10-19T07:00:00Z,88,2026-10-19T03:51:31.826814Z,Error distribution / F / empirical / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
+strict,T-1d,total,8,2026-10-26T07:00:00Z,102,2026-10-26T03:21:35.053475Z,Error distribution / F / robust / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
+strict,T-1d,total,9,2026-11-02T08:00:00Z,115,2026-11-02T04:29:18.550263Z,Error distribution / F / empirical / location / prior 32 / sport 1 / YES 0.45 / inverted sport,True
+strict,T-1d,total,10,2026-11-09T08:00:00Z,129,2026-11-09T04:35:32.074422Z,Error distribution / F / empirical / location / prior 32 / sport 1 / YES 0.45 / inverted sport,True
+strict,T-1d,total,11,2026-11-16T08:00:00Z,143,2026-11-16T04:12:34.599291Z,Error distribution / F / empirical / location / prior 32 / sport 1 / YES 0.45 / inverted sport,True
+strict,T-1d,total,12,2026-11-23T08:00:00Z,154,2026-11-23T04:29:24.351007Z,Error distribution / F / empirical / location / prior 32 / sport 1 / YES 0.45 / inverted sport,True
+strict,T-1d,total,13,2026-11-25T00:26:58.370140Z,155,2026-11-24T04:23:24.130514Z,Error distribution / F / empirical / location / prior 32 / sport 1 / YES 0.45 / inverted sport,True
+strict,T-1d,winner,12,2026-11-23T08:00:00Z,0,,Fixed shorter-payout Kalshi,True
+strict,T-1d,winner,13,2026-11-25T00:26:58.370140Z,0,,Fixed shorter-payout Kalshi,True
+strict,T-1h,spread,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,True
+strict,T-1h,spread,2,2026-09-14T07:00:00Z,15,2026-09-14T03:33:28.607784Z,Fixed shorter-payout Kalshi,True
+strict,T-1h,spread,3,2026-09-21T07:00:00Z,31,2026-09-21T03:59:24.638463Z,Fixed shorter-payout Kalshi,True
+strict,T-1h,spread,4,2026-09-28T07:00:00Z,46,2026-09-28T03:59:26.563391Z,Error distribution / R / empirical / unconditional / prior 8 / sport 1 / YES 0.50,True
+strict,T-1h,spread,5,2026-10-05T07:00:00Z,62,2026-10-05T03:47:40.755095Z,Error distribution / MAE mixture / empirical / location / prior 8 / sport 0.75 / YES 0.50,True
+strict,T-1h,spread,6,2026-10-12T07:00:00Z,77,2026-10-12T03:51:28.734376Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.55,True
+strict,T-1h,spread,7,2026-10-19T07:00:00Z,91,2026-10-19T03:51:41.810185Z,Error distribution / F / empirical / team / prior 32 / sport 0.75 / YES 0.55,True
+strict,T-1h,spread,8,2026-10-26T07:00:00Z,105,2026-10-26T03:21:25.078455Z,Error distribution / R / empirical / location / prior 32 / sport 0.75 / YES 0.55,True
+strict,T-1h,spread,9,2026-11-02T08:00:00Z,119,2026-11-02T04:29:23.590849Z,Error distribution / F / empirical / location / prior 8 / sport 0.75 / YES 0.55,True
+strict,T-1h,spread,10,2026-11-09T08:00:00Z,134,2026-11-09T04:45:22.241575Z,Error distribution / F / empirical / location / prior 8 / sport 0.75 / YES 0.55,True
+strict,T-1h,spread,11,2026-11-16T08:00:00Z,148,2026-11-16T04:29:19.703549Z,Error distribution / F / robust / team / prior 8 / sport 0.75 / YES 0.45,True
+strict,T-1h,spread,12,2026-11-23T08:00:00Z,161,2026-11-23T04:29:24.236323Z,Error distribution / F / robust / team / prior 8 / sport 0.75 / YES 0.45,True
+strict,T-1h,spread,13,2026-11-25T00:26:58.370140Z,162,2026-11-24T04:25:30.028581Z,Error distribution / F / robust / team / prior 8 / sport 0.75 / YES 0.45,True
+strict,T-1h,total,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,True
+strict,T-1h,total,2,2026-09-14T07:00:00Z,15,2026-09-14T03:20:28.429656Z,Fixed shorter-payout Kalshi,True
+strict,T-1h,total,3,2026-09-21T07:00:00Z,31,2026-09-21T02:47:34.524557Z,Fixed shorter-payout Kalshi,True
+strict,T-1h,total,4,2026-09-28T07:00:00Z,46,2026-09-28T03:29:36.493622Z,Error distribution / F / raw / unconditional / prior 0 / sport 0.75 / YES 0.45 / inverted sport,True
+strict,T-1h,total,5,2026-10-05T07:00:00Z,62,2026-10-05T03:36:47.133220Z,Error distribution / F / robust / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
+strict,T-1h,total,6,2026-10-12T07:00:00Z,77,2026-10-12T03:25:28.667673Z,Error distribution / F / robust / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
+strict,T-1h,total,7,2026-10-19T07:00:00Z,90,2026-10-19T03:51:31.826814Z,Error distribution / F / robust / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
+strict,T-1h,total,8,2026-10-26T07:00:00Z,104,2026-10-26T03:21:35.064825Z,Error distribution / F / robust / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
+strict,T-1h,total,9,2026-11-02T08:00:00Z,118,2026-11-02T04:29:18.550263Z,Error distribution / F / robust / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
+strict,T-1h,total,10,2026-11-09T08:00:00Z,133,2026-11-09T04:35:32.074422Z,Error distribution / F / robust / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
+strict,T-1h,total,11,2026-11-16T08:00:00Z,147,2026-11-16T04:12:34.599291Z,Error distribution / F / robust / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
+strict,T-1h,total,12,2026-11-23T08:00:00Z,160,2026-11-23T04:29:24.304957Z,Error distribution / F / robust / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
+strict,T-1h,total,13,2026-11-25T00:26:58.370140Z,161,2026-11-24T04:23:24.130514Z,Error distribution / F / robust / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
+strict,T-1h,winner,12,2026-11-23T08:00:00Z,0,,Fixed shorter-payout Kalshi,True
+strict,T-1h,winner,13,2026-11-25T00:26:58.370140Z,0,,Fixed shorter-payout Kalshi,True
+strict,T-5d,spread,1,2026-09-05T00:15:38Z,0,,Fixed shorter-payout Kalshi,True
+strict,T-5d,spread,2,2026-09-13T00:10:36Z,2,2026-09-11T03:37:33.783252Z,Fixed shorter-payout Kalshi,True
+strict,T-5d,spread,3,2026-09-20T00:10:36Z,17,2026-09-18T03:33:24.565601Z,Fixed shorter-payout Kalshi,True
+strict,T-5d,spread,4,2026-09-27T00:10:36Z,32,2026-09-25T03:23:28.332144Z,Error distribution / R / raw / unconditional / prior 0 / sport 1 / YES 0.45,True
+strict,T-5d,spread,5,2026-10-04T00:10:36Z,47,2026-10-02T03:52:04.254708Z,Error distribution / R / empirical / team / prior 8 / sport 1 / YES 0.45,True
+strict,T-5d,spread,6,2026-10-11T00:10:36Z,62,2026-10-09T03:25:28.704389Z,Error distribution / F / raw / unconditional / prior 0 / sport 1 / YES 0.45,True
+strict,T-5d,spread,7,2026-10-18T00:10:36Z,75,2026-10-16T03:37:21.878730Z,Error distribution / R / empirical / unconditional / prior 32 / sport 1 / YES 0.50,True
+strict,T-5d,spread,8,2026-10-25T00:10:36Z,88,2026-10-23T03:29:23.711304Z,Error distribution / R / empirical / unconditional / prior 32 / sport 1 / YES 0.50,True
+strict,T-5d,spread,9,2026-11-01T01:10:36Z,102,2026-10-30T03:47:18.664259Z,Error distribution / R / empirical / unconditional / prior 32 / sport 1 / YES 0.50,True
+strict,T-5d,spread,10,2026-11-08T01:10:36Z,115,2026-11-06T04:11:47.067884Z,Error distribution / R / empirical / location / prior 32 / sport 1 / YES 0.50,True
+strict,T-5d,spread,11,2026-11-15T01:10:36Z,129,2026-11-13T04:23:19.723750Z,Error distribution / R / empirical / team / prior 8 / sport 1 / YES 0.45,True
+strict,T-5d,spread,12,2026-11-21T00:55:36Z,142,2026-11-20T04:11:29.162739Z,Error distribution / R / empirical / team / prior 8 / sport 1 / YES 0.45,True
+strict,T-5d,spread,13,2026-11-25T00:26:58.370140Z,153,2026-11-24T04:25:30.028581Z,Error distribution / R / empirical / team / prior 8 / sport 1 / YES 0.45,True
+strict,T-5d,spread,14,2026-12-06T01:10:36Z,169,2026-12-04T04:09:24.195687Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.45,True
+strict,T-5d,total,1,2026-09-05T00:15:38Z,0,,Fixed shorter-payout Kalshi,True
+strict,T-5d,total,2,2026-09-13T00:10:36Z,2,2026-09-11T03:49:23.891760Z,Fixed shorter-payout Kalshi,True
+strict,T-5d,total,3,2026-09-20T00:10:36Z,17,2026-09-18T02:57:44.573640Z,Fixed shorter-payout Kalshi,True
+strict,T-5d,total,4,2026-09-27T00:10:36Z,32,2026-09-25T03:14:38.140455Z,Error distribution / F / raw / unconditional / prior 0 / sport 1 / YES 0.50 / inverted sport,True
+strict,T-5d,total,5,2026-10-04T00:10:36Z,47,2026-10-02T03:15:43.994668Z,Error distribution / F / raw / unconditional / prior 0 / sport 1 / YES 0.50 / inverted sport,True
+strict,T-5d,total,6,2026-10-11T00:10:36Z,62,2026-10-09T03:25:28.769974Z,Error distribution / F / raw / unconditional / prior 0 / sport 1 / YES 0.50 / inverted sport,True
+strict,T-5d,total,7,2026-10-18T00:10:36Z,75,2026-10-16T03:37:21.918760Z,Error distribution / F / raw / unconditional / prior 0 / sport 1 / YES 0.50 / inverted sport,True
+strict,T-5d,total,8,2026-10-25T00:10:36Z,88,2026-10-23T03:22:38.492274Z,Error distribution / F / raw / unconditional / prior 0 / sport 1 / YES 0.50 / inverted sport,True
+strict,T-5d,total,9,2026-11-01T01:10:36Z,102,2026-10-30T03:40:23.587397Z,Error distribution / F / raw / unconditional / prior 0 / sport 1 / YES 0.50 / inverted sport,True
+strict,T-5d,total,10,2026-11-08T01:10:36Z,115,2026-11-06T04:11:37.061384Z,Error distribution / F / raw / unconditional / prior 0 / sport 1 / YES 0.50 / inverted sport,True
+strict,T-5d,total,11,2026-11-15T01:10:36Z,129,2026-11-13T04:23:24.663650Z,Error distribution / F / raw / unconditional / prior 0 / sport 1 / YES 0.50 / inverted sport,True
+strict,T-5d,total,12,2026-11-21T00:55:36Z,142,2026-11-20T04:11:24.124211Z,Error distribution / F / raw / unconditional / prior 0 / sport 1 / YES 0.50 / inverted sport,True
+strict,T-5d,total,13,2026-11-25T00:26:58.370140Z,153,2026-11-24T04:23:24.130514Z,Error distribution / F / raw / unconditional / prior 0 / sport 1 / YES 0.50 / inverted sport,True
+strict,T-5d,total,14,2026-12-06T01:10:36Z,169,2026-12-04T04:09:24.103990Z,Error distribution / F / raw / unconditional / prior 0 / sport 1 / YES 0.50 / inverted sport,True
+strict,T-5d,winner,12,2026-11-21T00:55:36Z,0,,Fixed shorter-payout Kalshi,True
+strict,T-5d,winner,13,2026-11-25T00:26:58.370140Z,0,,Fixed shorter-payout Kalshi,True
+strict,T-5d,winner,14,2026-12-06T01:10:36Z,3,2026-12-04T04:11:25.088583Z,Fixed shorter-payout Kalshi,True
+strict team YES,T-1d,winner,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,True
+strict team YES,T-1d,winner,2,2026-09-14T07:00:00Z,15,2026-09-14T03:35:49.285491Z,Fixed shorter-payout Kalshi,True
+strict team YES,T-1d,winner,3,2026-09-17T23:15:36Z,16,2026-09-15T03:21:19.283583Z,Fixed shorter-payout Kalshi,True
+strict team YES,T-1d,winner,4,2026-09-28T07:00:00Z,47,2026-09-28T04:01:27.300202Z,Error distribution / F / raw / unconditional / prior 0 / sport 0.75 / YES 0.50,True
+strict team YES,T-1d,winner,5,2026-10-05T07:00:00Z,62,2026-10-05T03:47:27.775770Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.50,True
+strict team YES,T-1d,winner,6,2026-10-12T07:00:00Z,75,2026-10-12T03:53:19.392578Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+strict team YES,T-1d,winner,7,2026-10-19T07:00:00Z,88,2026-10-19T03:53:17.732315Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+strict team YES,T-1d,winner,8,2026-10-26T07:00:00Z,102,2026-10-26T03:23:21.044881Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+strict team YES,T-1d,winner,9,2026-11-02T08:00:00Z,115,2026-11-02T04:31:19.176144Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+strict team YES,T-1d,winner,10,2026-11-09T08:00:00Z,129,2026-11-09T04:46:07.937328Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+strict team YES,T-1d,winner,11,2026-11-16T08:00:00Z,143,2026-11-16T04:31:25.214069Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+strict team YES,T-1d,winner,12,2026-11-23T08:00:00Z,154,2026-11-23T04:31:25.143893Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+strict team YES,T-1d,winner,13,2026-11-30T08:00:00Z,169,2026-11-30T04:27:21.901557Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+strict team YES,T-1h,winner,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,True
+strict team YES,T-1h,winner,2,2026-09-14T07:00:00Z,15,2026-09-14T03:35:49.285491Z,Fixed shorter-payout Kalshi,True
+strict team YES,T-1h,winner,3,2026-09-17T23:15:36Z,16,2026-09-15T03:21:19.283583Z,Fixed shorter-payout Kalshi,True
+strict team YES,T-1h,winner,4,2026-09-28T07:00:00Z,47,2026-09-28T04:01:27.300202Z,Error distribution / F / raw / unconditional / prior 0 / sport 0.75 / YES 0.50,True
+strict team YES,T-1h,winner,5,2026-10-05T07:00:00Z,62,2026-10-05T03:47:27.775770Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.50,True
+strict team YES,T-1h,winner,6,2026-10-12T07:00:00Z,75,2026-10-12T03:53:19.392578Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+strict team YES,T-1h,winner,7,2026-10-19T07:00:00Z,88,2026-10-19T03:53:17.732315Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+strict team YES,T-1h,winner,8,2026-10-26T07:00:00Z,102,2026-10-26T03:23:21.044881Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+strict team YES,T-1h,winner,9,2026-11-02T08:00:00Z,115,2026-11-02T04:31:19.176144Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+strict team YES,T-1h,winner,10,2026-11-09T08:00:00Z,129,2026-11-09T04:46:07.937328Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+strict team YES,T-1h,winner,11,2026-11-16T08:00:00Z,143,2026-11-16T04:31:25.214069Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+strict team YES,T-1h,winner,12,2026-11-23T08:00:00Z,154,2026-11-23T04:31:25.143893Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+strict team YES,T-1h,winner,13,2026-11-30T08:00:00Z,169,2026-11-30T04:27:21.901557Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+strict team YES,T-5d,winner,1,2026-09-05T00:15:38Z,0,,Fixed shorter-payout Kalshi,True
+strict team YES,T-5d,winner,2,2026-09-10T10:30:36Z,1,2026-09-10T03:29:46.365354Z,Fixed shorter-payout Kalshi,True
+strict team YES,T-5d,winner,3,2026-09-17T23:15:36Z,16,2026-09-15T03:21:19.283583Z,Fixed shorter-payout Kalshi,True
+strict team YES,T-5d,winner,4,2026-09-27T00:10:36Z,33,2026-09-25T03:23:29.072400Z,Error distribution / F / raw / unconditional / prior 0 / sport 0.75 / YES 0.50,True
+strict team YES,T-5d,winner,5,2026-10-04T00:10:36Z,49,2026-10-02T03:49:24.854029Z,Error distribution / F / raw / unconditional / prior 0 / sport 0.75 / YES 0.55,True
+strict team YES,T-5d,winner,6,2026-10-11T00:10:36Z,64,2026-10-09T03:24:39.483978Z,Error distribution / median / robust / unconditional / prior 32 / sport 1 / YES 0.45,True
+strict team YES,T-5d,winner,7,2026-10-18T00:10:36Z,77,2026-10-16T03:39:17.969269Z,Error distribution / median / robust / unconditional / prior 32 / sport 1 / YES 0.45,True
+strict team YES,T-5d,winner,8,2026-10-25T00:10:36Z,90,2026-10-23T03:28:49.428859Z,Error distribution / R / raw / unconditional / prior 0 / sport 1 / YES 0.45,True
+strict team YES,T-5d,winner,9,2026-11-01T01:10:36Z,104,2026-10-30T03:33:24.269021Z,Error distribution / R / raw / unconditional / prior 0 / sport 1 / YES 0.45,True
+strict team YES,T-5d,winner,10,2026-11-08T01:10:36Z,117,2026-11-06T04:13:17.751720Z,Error distribution / R / raw / unconditional / prior 0 / sport 1 / YES 0.45,True
+strict team YES,T-5d,winner,11,2026-11-15T01:10:36Z,131,2026-11-13T04:25:30.802824Z,Error distribution / R / raw / unconditional / prior 0 / sport 1 / YES 0.45,True
+strict team YES,T-5d,winner,12,2026-11-21T00:55:36Z,144,2026-11-20T04:13:24.731602Z,Error distribution / R / raw / unconditional / prior 0 / sport 1 / YES 0.45,True
+strict team YES,T-5d,winner,13,2026-11-29T01:10:36Z,160,2026-11-27T22:59:21.759761Z,Error distribution / R / raw / unconditional / prior 0 / sport 1 / YES 0.45,True
+strict team YES,T-5d,winner,14,2026-12-06T01:10:36Z,171,2026-12-04T04:11:25.088583Z,Error distribution / R / raw / unconditional / prior 0 / sport 1 / YES 0.45,True
+winner ticket nearest,T-15m,winner,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,True
+winner ticket nearest,T-15m,winner,2,2026-09-14T07:00:00Z,15,2026-09-14T03:35:49.285491Z,Fixed shorter-payout Kalshi,True
+winner ticket nearest,T-15m,winner,3,2026-09-21T07:00:00Z,31,2026-09-21T04:00:25.238619Z,Fixed shorter-payout Kalshi,True
+winner ticket nearest,T-15m,winner,4,2026-09-28T07:00:00Z,47,2026-09-28T04:01:27.300202Z,Error distribution / MAE mixture / robust / location / prior 8 / sport 0.75 / YES 0.45,True
+winner ticket nearest,T-15m,winner,5,2026-10-05T07:00:00Z,63,2026-10-05T03:47:27.775770Z,Error distribution / MAE mixture / robust / location / prior 8 / sport 0.75 / YES 0.45,True
+winner ticket nearest,T-15m,winner,6,2026-10-12T07:00:00Z,77,2026-10-12T03:53:19.392578Z,Error distribution / MAE mixture / robust / location / prior 8 / sport 0.75 / YES 0.45,True
+winner ticket nearest,T-15m,winner,7,2026-10-19T07:00:00Z,91,2026-10-19T03:53:17.732315Z,Error distribution / MAE mixture / empirical / location / prior 8 / sport 0.75 / YES 0.45,True
+winner ticket nearest,T-15m,winner,8,2026-10-26T07:00:00Z,105,2026-10-26T03:23:21.044881Z,Error distribution / F / empirical / team / prior 8 / sport 1 / YES 0.45,True
+winner ticket nearest,T-15m,winner,9,2026-11-02T08:00:00Z,119,2026-11-02T04:31:19.176144Z,Error distribution / F / empirical / team / prior 8 / sport 1 / YES 0.45,True
+winner ticket nearest,T-15m,winner,10,2026-11-09T08:00:00Z,134,2026-11-09T04:46:07.937328Z,Error distribution / F / empirical / team / prior 8 / sport 1 / YES 0.45,True
+winner ticket nearest,T-15m,winner,11,2026-11-16T08:00:00Z,148,2026-11-16T04:31:25.214069Z,Error distribution / F / empirical / team / prior 8 / sport 1 / YES 0.45,True
+winner ticket nearest,T-15m,winner,12,2026-11-23T08:00:00Z,161,2026-11-23T04:31:25.143893Z,Error distribution / F / empirical / team / prior 8 / sport 1 / YES 0.45,True
+winner ticket nearest,T-15m,winner,13,2026-11-30T08:00:00Z,177,2026-11-30T04:27:21.901557Z,Error distribution / MAE mixture / empirical / location / prior 8 / sport 0.75 / YES 0.45,True
+winner ticket nearest,T-1d,winner,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,True
+winner ticket nearest,T-1d,winner,2,2026-09-14T07:00:00Z,15,2026-09-14T03:35:49.285491Z,Fixed shorter-payout Kalshi,True
+winner ticket nearest,T-1d,winner,3,2026-09-21T07:00:00Z,31,2026-09-21T04:00:25.238619Z,Fixed shorter-payout Kalshi,True
+winner ticket nearest,T-1d,winner,4,2026-09-28T07:00:00Z,47,2026-09-28T04:01:27.300202Z,Error distribution / F / raw / unconditional / prior 0 / sport 0.75 / YES 0.50,True
+winner ticket nearest,T-1d,winner,5,2026-10-05T07:00:00Z,63,2026-10-05T03:47:27.775770Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.50,True
+winner ticket nearest,T-1d,winner,6,2026-10-12T07:00:00Z,77,2026-10-12T03:53:19.392578Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.50,True
+winner ticket nearest,T-1d,winner,7,2026-10-19T07:00:00Z,91,2026-10-19T03:53:17.732315Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.50,True
+winner ticket nearest,T-1d,winner,8,2026-10-26T07:00:00Z,105,2026-10-26T03:23:21.044881Z,Error distribution / R / robust / unconditional / prior 8 / sport 1 / YES 0.45,True
+winner ticket nearest,T-1d,winner,9,2026-11-02T08:00:00Z,119,2026-11-02T04:31:19.176144Z,Error distribution / F / empirical / location / prior 32 / sport 0.75 / YES 0.50,True
+winner ticket nearest,T-1d,winner,10,2026-11-09T08:00:00Z,134,2026-11-09T04:46:07.937328Z,Error distribution / F / empirical / location / prior 32 / sport 0.75 / YES 0.50,True
+winner ticket nearest,T-1d,winner,11,2026-11-16T08:00:00Z,148,2026-11-16T04:31:25.214069Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.45,True
+winner ticket nearest,T-1d,winner,12,2026-11-23T08:00:00Z,161,2026-11-23T04:31:25.143893Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.50,True
+winner ticket nearest,T-1d,winner,13,2026-11-30T08:00:00Z,177,2026-11-30T04:27:21.901557Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.50,True
+winner ticket nearest,T-1h,winner,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,True
+winner ticket nearest,T-1h,winner,2,2026-09-14T07:00:00Z,15,2026-09-14T03:35:49.285491Z,Fixed shorter-payout Kalshi,True
+winner ticket nearest,T-1h,winner,3,2026-09-21T07:00:00Z,31,2026-09-21T04:00:25.238619Z,Fixed shorter-payout Kalshi,True
+winner ticket nearest,T-1h,winner,4,2026-09-28T07:00:00Z,47,2026-09-28T04:01:27.300202Z,Error distribution / F / raw / unconditional / prior 0 / sport 0.75 / YES 0.50,True
+winner ticket nearest,T-1h,winner,5,2026-10-05T07:00:00Z,63,2026-10-05T03:47:27.775770Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.50,True
+winner ticket nearest,T-1h,winner,6,2026-10-12T07:00:00Z,77,2026-10-12T03:53:19.392578Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.50,True
+winner ticket nearest,T-1h,winner,7,2026-10-19T07:00:00Z,91,2026-10-19T03:53:17.732315Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.50,True
+winner ticket nearest,T-1h,winner,8,2026-10-26T07:00:00Z,105,2026-10-26T03:23:21.044881Z,Error distribution / R / robust / unconditional / prior 8 / sport 1 / YES 0.45,True
+winner ticket nearest,T-1h,winner,9,2026-11-02T08:00:00Z,119,2026-11-02T04:31:19.176144Z,Error distribution / F / robust / location / prior 32 / sport 0.75 / YES 0.50,True
+winner ticket nearest,T-1h,winner,10,2026-11-09T08:00:00Z,134,2026-11-09T04:46:07.937328Z,Error distribution / F / robust / location / prior 32 / sport 0.75 / YES 0.50,True
+winner ticket nearest,T-1h,winner,11,2026-11-16T08:00:00Z,148,2026-11-16T04:31:25.214069Z,Error distribution / F / empirical / location / prior 32 / sport 0.75 / YES 0.50,True
+winner ticket nearest,T-1h,winner,12,2026-11-23T08:00:00Z,161,2026-11-23T04:31:25.143893Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.50,True
+winner ticket nearest,T-1h,winner,13,2026-11-30T08:00:00Z,177,2026-11-30T04:27:21.901557Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.50,True
+winner ticket nearest,T-5d,winner,1,2026-09-05T00:20:00Z,0,,Fixed shorter-payout Kalshi,True
+winner ticket nearest,T-5d,winner,2,2026-09-13T00:15:00Z,2,2026-09-11T03:30:54.380751Z,Fixed shorter-payout Kalshi,True
+winner ticket nearest,T-5d,winner,3,2026-09-17T23:15:36Z,16,2026-09-15T03:21:19.283583Z,Fixed shorter-payout Kalshi,True
+winner ticket nearest,T-5d,winner,4,2026-09-27T00:15:00Z,33,2026-09-25T03:23:29.072400Z,Error distribution / F / raw / unconditional / prior 0 / sport 0.75 / YES 0.50,True
+winner ticket nearest,T-5d,winner,5,2026-10-04T00:15:00Z,49,2026-10-02T03:49:24.854029Z,Error distribution / F / raw / unconditional / prior 0 / sport 0.75 / YES 0.55,True
+winner ticket nearest,T-5d,winner,6,2026-10-11T00:15:00Z,65,2026-10-09T03:24:39.483978Z,Error distribution / median / robust / unconditional / prior 32 / sport 1 / YES 0.45,True
+winner ticket nearest,T-5d,winner,7,2026-10-18T00:15:00Z,79,2026-10-16T03:39:17.969269Z,Error distribution / median / robust / unconditional / prior 32 / sport 1 / YES 0.45,True
+winner ticket nearest,T-5d,winner,8,2026-10-25T00:15:00Z,93,2026-10-23T03:28:49.428859Z,Error distribution / R / raw / unconditional / prior 0 / sport 1 / YES 0.45,True
+winner ticket nearest,T-5d,winner,9,2026-11-01T01:15:00Z,107,2026-10-30T03:33:24.269021Z,Error distribution / R / raw / unconditional / prior 0 / sport 1 / YES 0.45,True
+winner ticket nearest,T-5d,winner,10,2026-11-08T01:15:00Z,121,2026-11-06T04:13:17.751720Z,Error distribution / R / raw / unconditional / prior 0 / sport 1 / YES 0.45,True
+winner ticket nearest,T-5d,winner,11,2026-11-15T01:15:00Z,136,2026-11-13T04:25:30.802824Z,Error distribution / R / raw / unconditional / prior 0 / sport 1 / YES 0.45,True
+winner ticket nearest,T-5d,winner,12,2026-11-21T01:00:00Z,150,2026-11-20T04:13:24.731602Z,Error distribution / R / raw / unconditional / prior 0 / sport 1 / YES 0.45,True
+winner ticket nearest,T-5d,winner,13,2026-11-29T01:15:00Z,167,2026-11-27T22:59:21.759761Z,Error distribution / R / raw / unconditional / prior 0 / sport 1 / YES 0.45,True
+winner ticket ontime-first,T-15m,winner,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,True
+winner ticket ontime-first,T-15m,winner,2,2026-09-14T07:00:00Z,15,2026-09-14T03:35:49.285491Z,Fixed shorter-payout Kalshi,True
+winner ticket ontime-first,T-15m,winner,3,2026-09-21T07:00:00Z,31,2026-09-21T04:00:25.238619Z,Fixed shorter-payout Kalshi,True
+winner ticket ontime-first,T-15m,winner,4,2026-09-28T07:00:00Z,47,2026-09-28T04:01:27.300202Z,Error distribution / MAE mixture / robust / location / prior 8 / sport 0.75 / YES 0.45,True
+winner ticket ontime-first,T-15m,winner,5,2026-10-05T07:00:00Z,63,2026-10-05T03:47:27.775770Z,Error distribution / MAE mixture / robust / location / prior 8 / sport 0.75 / YES 0.45,True
+winner ticket ontime-first,T-15m,winner,6,2026-10-12T07:00:00Z,77,2026-10-12T03:53:19.392578Z,Error distribution / MAE mixture / robust / location / prior 8 / sport 0.75 / YES 0.45,True
+winner ticket ontime-first,T-15m,winner,7,2026-10-19T07:00:00Z,91,2026-10-19T03:53:17.732315Z,Error distribution / MAE mixture / empirical / location / prior 8 / sport 0.75 / YES 0.45,True
+winner ticket ontime-first,T-15m,winner,8,2026-10-26T07:00:00Z,105,2026-10-26T03:23:21.044881Z,Error distribution / F / empirical / team / prior 8 / sport 1 / YES 0.45,True
+winner ticket ontime-first,T-15m,winner,9,2026-11-02T08:00:00Z,119,2026-11-02T04:31:19.176144Z,Error distribution / F / empirical / team / prior 8 / sport 1 / YES 0.45,True
+winner ticket ontime-first,T-15m,winner,10,2026-11-09T08:00:00Z,134,2026-11-09T04:46:07.937328Z,Error distribution / F / empirical / team / prior 8 / sport 1 / YES 0.45,True
+winner ticket ontime-first,T-15m,winner,11,2026-11-16T08:00:00Z,148,2026-11-16T04:31:25.214069Z,Error distribution / F / empirical / team / prior 8 / sport 1 / YES 0.45,True
+winner ticket ontime-first,T-15m,winner,12,2026-11-23T08:00:00Z,161,2026-11-23T04:31:25.143893Z,Error distribution / F / empirical / team / prior 8 / sport 1 / YES 0.45,True
+winner ticket ontime-first,T-15m,winner,13,2026-11-30T08:00:00Z,177,2026-11-30T04:27:21.901557Z,Error distribution / MAE mixture / empirical / location / prior 8 / sport 0.75 / YES 0.45,True
+winner ticket ontime-first,T-1d,winner,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,True
+winner ticket ontime-first,T-1d,winner,2,2026-09-14T07:00:00Z,15,2026-09-14T03:35:49.285491Z,Fixed shorter-payout Kalshi,True
+winner ticket ontime-first,T-1d,winner,3,2026-09-17T23:15:36Z,16,2026-09-15T03:21:19.283583Z,Fixed shorter-payout Kalshi,True
+winner ticket ontime-first,T-1d,winner,4,2026-09-28T07:00:00Z,47,2026-09-28T04:01:27.300202Z,Error distribution / F / raw / unconditional / prior 0 / sport 0.75 / YES 0.50,True
+winner ticket ontime-first,T-1d,winner,5,2026-10-05T07:00:00Z,63,2026-10-05T03:47:27.775770Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.50,True
+winner ticket ontime-first,T-1d,winner,6,2026-10-12T07:00:00Z,77,2026-10-12T03:53:19.392578Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+winner ticket ontime-first,T-1d,winner,7,2026-10-19T07:00:00Z,91,2026-10-19T03:53:17.732315Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+winner ticket ontime-first,T-1d,winner,8,2026-10-26T07:00:00Z,105,2026-10-26T03:23:21.044881Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+winner ticket ontime-first,T-1d,winner,9,2026-11-02T08:00:00Z,119,2026-11-02T04:31:19.176144Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+winner ticket ontime-first,T-1d,winner,10,2026-11-09T08:00:00Z,134,2026-11-09T04:46:07.937328Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+winner ticket ontime-first,T-1d,winner,11,2026-11-16T08:00:00Z,148,2026-11-16T04:31:25.214069Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+winner ticket ontime-first,T-1d,winner,12,2026-11-23T08:00:00Z,161,2026-11-23T04:31:25.143893Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+winner ticket ontime-first,T-1d,winner,13,2026-11-25T00:26:58Z,162,2026-11-24T04:25:19.938238Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+winner ticket ontime-first,T-1h,winner,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,True
+winner ticket ontime-first,T-1h,winner,2,2026-09-14T07:00:00Z,15,2026-09-14T03:35:49.285491Z,Fixed shorter-payout Kalshi,True
+winner ticket ontime-first,T-1h,winner,3,2026-09-17T23:15:36Z,16,2026-09-15T03:21:19.283583Z,Fixed shorter-payout Kalshi,True
+winner ticket ontime-first,T-1h,winner,4,2026-09-28T07:00:00Z,47,2026-09-28T04:01:27.300202Z,Error distribution / F / raw / unconditional / prior 0 / sport 0.75 / YES 0.50,True
+winner ticket ontime-first,T-1h,winner,5,2026-10-05T07:00:00Z,63,2026-10-05T03:47:27.775770Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.50,True
+winner ticket ontime-first,T-1h,winner,6,2026-10-12T07:00:00Z,77,2026-10-12T03:53:19.392578Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+winner ticket ontime-first,T-1h,winner,7,2026-10-19T07:00:00Z,91,2026-10-19T03:53:17.732315Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+winner ticket ontime-first,T-1h,winner,8,2026-10-26T07:00:00Z,105,2026-10-26T03:23:21.044881Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+winner ticket ontime-first,T-1h,winner,9,2026-11-02T08:00:00Z,119,2026-11-02T04:31:19.176144Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+winner ticket ontime-first,T-1h,winner,10,2026-11-09T08:00:00Z,134,2026-11-09T04:46:07.937328Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+winner ticket ontime-first,T-1h,winner,11,2026-11-16T08:00:00Z,148,2026-11-16T04:31:25.214069Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+winner ticket ontime-first,T-1h,winner,12,2026-11-23T08:00:00Z,161,2026-11-23T04:31:25.143893Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+winner ticket ontime-first,T-1h,winner,13,2026-11-25T00:26:58Z,162,2026-11-24T04:25:19.938238Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+winner ticket ontime-first,T-5d,winner,1,2026-09-05T00:15:38Z,0,,Fixed shorter-payout Kalshi,True
+winner ticket ontime-first,T-5d,winner,2,2026-09-10T10:30:36Z,1,2026-09-10T03:29:46.365354Z,Fixed shorter-payout Kalshi,True
+winner ticket ontime-first,T-5d,winner,3,2026-09-17T23:15:36Z,16,2026-09-15T03:21:19.283583Z,Fixed shorter-payout Kalshi,True
+winner ticket ontime-first,T-5d,winner,4,2026-09-27T00:10:36Z,33,2026-09-25T03:23:29.072400Z,Error distribution / F / raw / unconditional / prior 0 / sport 0.75 / YES 0.50,True
+winner ticket ontime-first,T-5d,winner,5,2026-10-04T00:10:36Z,49,2026-10-02T03:49:24.854029Z,Error distribution / F / raw / unconditional / prior 0 / sport 0.75 / YES 0.55,True
+winner ticket ontime-first,T-5d,winner,6,2026-10-11T00:10:36Z,65,2026-10-09T03:24:39.483978Z,Error distribution / median / robust / unconditional / prior 32 / sport 1 / YES 0.45,True
+winner ticket ontime-first,T-5d,winner,7,2026-10-18T00:10:36Z,79,2026-10-16T03:39:17.969269Z,Error distribution / median / robust / unconditional / prior 32 / sport 1 / YES 0.45,True
+winner ticket ontime-first,T-5d,winner,8,2026-10-25T00:10:36Z,93,2026-10-23T03:28:49.428859Z,Error distribution / R / raw / unconditional / prior 0 / sport 1 / YES 0.45,True
+winner ticket ontime-first,T-5d,winner,9,2026-11-01T01:10:36Z,107,2026-10-30T03:33:24.269021Z,Error distribution / R / raw / unconditional / prior 0 / sport 1 / YES 0.45,True
+winner ticket ontime-first,T-5d,winner,10,2026-11-08T01:10:36Z,121,2026-11-06T04:13:17.751720Z,Error distribution / R / raw / unconditional / prior 0 / sport 1 / YES 0.45,True
+winner ticket ontime-first,T-5d,winner,11,2026-11-15T01:10:36Z,136,2026-11-13T04:25:30.802824Z,Error distribution / R / raw / unconditional / prior 0 / sport 1 / YES 0.45,True
+winner ticket ontime-first,T-5d,winner,12,2026-11-21T00:55:36Z,150,2026-11-20T04:13:24.731602Z,Error distribution / R / raw / unconditional / prior 0 / sport 1 / YES 0.45,True
+winner ticket ontime-first,T-5d,winner,13,2026-11-25T00:26:58Z,162,2026-11-24T04:25:19.938238Z,Error distribution / R / raw / unconditional / prior 0 / sport 1 / YES 0.45,True
+winner ticket strict,T-15m,winner,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,True
+winner ticket strict,T-15m,winner,2,2026-09-14T07:00:00Z,15,2026-09-14T03:35:49.285491Z,Fixed shorter-payout Kalshi,True
+winner ticket strict,T-15m,winner,3,2026-09-21T07:00:00Z,31,2026-09-21T04:00:25.238619Z,Fixed shorter-payout Kalshi,True
+winner ticket strict,T-15m,winner,4,2026-09-28T07:00:00Z,47,2026-09-28T04:01:27.300202Z,Error distribution / MAE mixture / robust / location / prior 8 / sport 0.75 / YES 0.45,True
+winner ticket strict,T-15m,winner,5,2026-10-05T07:00:00Z,63,2026-10-05T03:47:27.775770Z,Error distribution / MAE mixture / robust / location / prior 8 / sport 0.75 / YES 0.45,True
+winner ticket strict,T-15m,winner,6,2026-10-12T07:00:00Z,77,2026-10-12T03:53:19.392578Z,Error distribution / MAE mixture / robust / location / prior 8 / sport 0.75 / YES 0.45,True
+winner ticket strict,T-15m,winner,7,2026-10-19T07:00:00Z,91,2026-10-19T03:53:17.732315Z,Error distribution / MAE mixture / empirical / location / prior 8 / sport 0.75 / YES 0.45,True
+winner ticket strict,T-15m,winner,8,2026-10-26T07:00:00Z,105,2026-10-26T03:23:21.044881Z,Error distribution / F / empirical / team / prior 8 / sport 1 / YES 0.45,True
+winner ticket strict,T-15m,winner,9,2026-11-02T08:00:00Z,119,2026-11-02T04:31:19.176144Z,Error distribution / F / empirical / team / prior 8 / sport 1 / YES 0.45,True
+winner ticket strict,T-15m,winner,10,2026-11-09T08:00:00Z,134,2026-11-09T04:46:07.937328Z,Error distribution / F / empirical / team / prior 8 / sport 1 / YES 0.45,True
+winner ticket strict,T-15m,winner,11,2026-11-16T08:00:00Z,148,2026-11-16T04:31:25.214069Z,Error distribution / F / empirical / team / prior 8 / sport 1 / YES 0.45,True
+winner ticket strict,T-15m,winner,12,2026-11-23T08:00:00Z,161,2026-11-23T04:31:25.143893Z,Error distribution / F / empirical / team / prior 8 / sport 1 / YES 0.45,True
+winner ticket strict,T-15m,winner,13,2026-11-30T08:00:00Z,177,2026-11-30T04:27:21.901557Z,Error distribution / MAE mixture / empirical / location / prior 8 / sport 0.75 / YES 0.45,True
+winner ticket strict,T-1d,winner,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,True
+winner ticket strict,T-1d,winner,2,2026-09-14T07:00:00Z,15,2026-09-14T03:35:49.285491Z,Fixed shorter-payout Kalshi,True
+winner ticket strict,T-1d,winner,3,2026-09-17T23:15:36Z,16,2026-09-15T03:21:19.283583Z,Fixed shorter-payout Kalshi,True
+winner ticket strict,T-1d,winner,4,2026-09-28T07:00:00Z,47,2026-09-28T04:01:27.300202Z,Error distribution / F / raw / unconditional / prior 0 / sport 0.75 / YES 0.50,True
+winner ticket strict,T-1d,winner,5,2026-10-05T07:00:00Z,62,2026-10-05T03:47:27.775770Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.50,True
+winner ticket strict,T-1d,winner,6,2026-10-12T07:00:00Z,75,2026-10-12T03:53:19.392578Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+winner ticket strict,T-1d,winner,7,2026-10-19T07:00:00Z,88,2026-10-19T03:53:17.732315Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+winner ticket strict,T-1d,winner,8,2026-10-26T07:00:00Z,102,2026-10-26T03:23:21.044881Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+winner ticket strict,T-1d,winner,9,2026-11-02T08:00:00Z,115,2026-11-02T04:31:19.176144Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+winner ticket strict,T-1d,winner,10,2026-11-09T08:00:00Z,129,2026-11-09T04:46:07.937328Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+winner ticket strict,T-1d,winner,11,2026-11-16T08:00:00Z,143,2026-11-16T04:31:25.214069Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+winner ticket strict,T-1d,winner,12,2026-11-23T08:00:00Z,154,2026-11-23T04:31:25.143893Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+winner ticket strict,T-1d,winner,13,2026-11-25T00:26:58Z,155,2026-11-24T04:25:19.938238Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+winner ticket strict,T-1h,winner,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,True
+winner ticket strict,T-1h,winner,2,2026-09-14T07:00:00Z,15,2026-09-14T03:35:49.285491Z,Fixed shorter-payout Kalshi,True
+winner ticket strict,T-1h,winner,3,2026-09-17T23:15:36Z,16,2026-09-15T03:21:19.283583Z,Fixed shorter-payout Kalshi,True
+winner ticket strict,T-1h,winner,4,2026-09-28T07:00:00Z,47,2026-09-28T04:01:27.300202Z,Error distribution / F / raw / unconditional / prior 0 / sport 0.75 / YES 0.50,True
+winner ticket strict,T-1h,winner,5,2026-10-05T07:00:00Z,62,2026-10-05T03:47:27.775770Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.50,True
+winner ticket strict,T-1h,winner,6,2026-10-12T07:00:00Z,75,2026-10-12T03:53:19.392578Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+winner ticket strict,T-1h,winner,7,2026-10-19T07:00:00Z,88,2026-10-19T03:53:17.732315Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+winner ticket strict,T-1h,winner,8,2026-10-26T07:00:00Z,102,2026-10-26T03:23:21.044881Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+winner ticket strict,T-1h,winner,9,2026-11-02T08:00:00Z,115,2026-11-02T04:31:19.176144Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+winner ticket strict,T-1h,winner,10,2026-11-09T08:00:00Z,129,2026-11-09T04:46:07.937328Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+winner ticket strict,T-1h,winner,11,2026-11-16T08:00:00Z,143,2026-11-16T04:31:25.214069Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+winner ticket strict,T-1h,winner,12,2026-11-23T08:00:00Z,154,2026-11-23T04:31:25.143893Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+winner ticket strict,T-1h,winner,13,2026-11-25T00:26:58Z,155,2026-11-24T04:25:19.938238Z,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,True
+winner ticket strict,T-5d,winner,1,2026-09-05T00:15:38Z,0,,Fixed shorter-payout Kalshi,True
+winner ticket strict,T-5d,winner,2,2026-09-10T10:30:36Z,1,2026-09-10T03:29:46.365354Z,Fixed shorter-payout Kalshi,True
+winner ticket strict,T-5d,winner,3,2026-09-17T23:15:36Z,16,2026-09-15T03:21:19.283583Z,Fixed shorter-payout Kalshi,True
+winner ticket strict,T-5d,winner,4,2026-09-27T00:10:36Z,33,2026-09-25T03:23:29.072400Z,Error distribution / F / raw / unconditional / prior 0 / sport 0.75 / YES 0.50,True
+winner ticket strict,T-5d,winner,5,2026-10-04T00:10:36Z,49,2026-10-02T03:49:24.854029Z,Error distribution / F / raw / unconditional / prior 0 / sport 0.75 / YES 0.55,True
+winner ticket strict,T-5d,winner,6,2026-10-11T00:10:36Z,64,2026-10-09T03:24:39.483978Z,Error distribution / median / robust / unconditional / prior 32 / sport 1 / YES 0.45,True
+winner ticket strict,T-5d,winner,7,2026-10-18T00:10:36Z,77,2026-10-16T03:39:17.969269Z,Error distribution / median / robust / unconditional / prior 32 / sport 1 / YES 0.45,True
+winner ticket strict,T-5d,winner,8,2026-10-25T00:10:36Z,90,2026-10-23T03:28:49.428859Z,Error distribution / R / raw / unconditional / prior 0 / sport 1 / YES 0.45,True
+winner ticket strict,T-5d,winner,9,2026-11-01T01:10:36Z,104,2026-10-30T03:33:24.269021Z,Error distribution / R / raw / unconditional / prior 0 / sport 1 / YES 0.45,True
+winner ticket strict,T-5d,winner,10,2026-11-08T01:10:36Z,117,2026-11-06T04:13:17.751720Z,Error distribution / R / raw / unconditional / prior 0 / sport 1 / YES 0.45,True
+winner ticket strict,T-5d,winner,11,2026-11-15T01:10:36Z,131,2026-11-13T04:25:30.802824Z,Error distribution / R / raw / unconditional / prior 0 / sport 1 / YES 0.45,True
+winner ticket strict,T-5d,winner,12,2026-11-21T00:55:36Z,144,2026-11-20T04:13:24.731602Z,Error distribution / R / raw / unconditional / prior 0 / sport 1 / YES 0.45,True
+winner ticket strict,T-5d,winner,13,2026-11-25T00:26:58Z,155,2026-11-24T04:25:19.938238Z,Error distribution / R / raw / unconditional / prior 0 / sport 1 / YES 0.45,True
+winner ticket strict-decision-at-target,T-15m,winner,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,True
+winner ticket strict-decision-at-target,T-15m,winner,2,2026-09-14T07:00:00Z,15,2026-09-14T03:35:49.285491Z,Fixed shorter-payout Kalshi,True
+winner ticket strict-decision-at-target,T-15m,winner,3,2026-09-21T07:00:00Z,31,2026-09-21T04:00:25.238619Z,Fixed shorter-payout Kalshi,True
+winner ticket strict-decision-at-target,T-15m,winner,4,2026-09-28T07:00:00Z,47,2026-09-28T04:01:27.300202Z,Error distribution / MAE mixture / robust / location / prior 8 / sport 0.75 / YES 0.45,True
+winner ticket strict-decision-at-target,T-15m,winner,5,2026-10-05T07:00:00Z,63,2026-10-05T03:47:27.775770Z,Error distribution / MAE mixture / robust / location / prior 8 / sport 0.75 / YES 0.45,True
+winner ticket strict-decision-at-target,T-15m,winner,6,2026-10-12T07:00:00Z,77,2026-10-12T03:53:19.392578Z,Error distribution / MAE mixture / robust / location / prior 8 / sport 0.75 / YES 0.45,True
+winner ticket strict-decision-at-target,T-15m,winner,7,2026-10-19T07:00:00Z,91,2026-10-19T03:53:17.732315Z,Error distribution / MAE mixture / empirical / location / prior 8 / sport 0.75 / YES 0.45,True
+winner ticket strict-decision-at-target,T-15m,winner,8,2026-10-26T07:00:00Z,105,2026-10-26T03:23:21.044881Z,Error distribution / F / empirical / team / prior 8 / sport 1 / YES 0.45,True
+winner ticket strict-decision-at-target,T-15m,winner,9,2026-11-02T08:00:00Z,119,2026-11-02T04:31:19.176144Z,Error distribution / F / empirical / team / prior 8 / sport 1 / YES 0.45,True
+winner ticket strict-decision-at-target,T-15m,winner,10,2026-11-09T08:00:00Z,134,2026-11-09T04:46:07.937328Z,Error distribution / F / empirical / team / prior 8 / sport 1 / YES 0.45,True
+winner ticket strict-decision-at-target,T-15m,winner,11,2026-11-16T08:00:00Z,148,2026-11-16T04:31:25.214069Z,Error distribution / F / empirical / team / prior 8 / sport 1 / YES 0.45,True
+winner ticket strict-decision-at-target,T-15m,winner,12,2026-11-23T08:00:00Z,161,2026-11-23T04:31:25.143893Z,Error distribution / F / empirical / team / prior 8 / sport 1 / YES 0.45,True
+winner ticket strict-decision-at-target,T-15m,winner,13,2026-11-30T08:00:00Z,177,2026-11-30T04:27:21.901557Z,Error distribution / MAE mixture / empirical / location / prior 8 / sport 0.75 / YES 0.45,True
+winner ticket strict-decision-at-target,T-1d,winner,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,True
+winner ticket strict-decision-at-target,T-1d,winner,2,2026-09-14T07:00:00Z,15,2026-09-14T03:35:49.285491Z,Fixed shorter-payout Kalshi,True
+winner ticket strict-decision-at-target,T-1d,winner,3,2026-09-17T23:15:36Z,16,2026-09-15T03:21:19.283583Z,Fixed shorter-payout Kalshi,True
+winner ticket strict-decision-at-target,T-1d,winner,4,2026-09-28T07:00:00Z,47,2026-09-28T04:01:27.300202Z,Error distribution / F / raw / unconditional / prior 0 / sport 0.75 / YES 0.50,True
+winner ticket strict-decision-at-target,T-1d,winner,5,2026-10-05T07:00:00Z,62,2026-10-05T03:47:27.775770Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.50,True
+winner ticket strict-decision-at-target,T-1d,winner,6,2026-10-12T07:00:00Z,75,2026-10-12T03:53:19.392578Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.50,True
+winner ticket strict-decision-at-target,T-1d,winner,7,2026-10-19T07:00:00Z,88,2026-10-19T03:53:17.732315Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.50,True
+winner ticket strict-decision-at-target,T-1d,winner,8,2026-10-26T07:00:00Z,102,2026-10-26T03:23:21.044881Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.50,True
+winner ticket strict-decision-at-target,T-1d,winner,9,2026-11-02T08:00:00Z,115,2026-11-02T04:31:19.176144Z,Error distribution / F / raw / unconditional / prior 0 / sport 1 / YES 0.45,True
+winner ticket strict-decision-at-target,T-1d,winner,10,2026-11-09T08:00:00Z,129,2026-11-09T04:46:07.937328Z,Error distribution / F / raw / unconditional / prior 0 / sport 1 / YES 0.45,True
+winner ticket strict-decision-at-target,T-1d,winner,11,2026-11-16T08:00:00Z,143,2026-11-16T04:31:25.214069Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.50,True
+winner ticket strict-decision-at-target,T-1d,winner,12,2026-11-23T08:00:00Z,154,2026-11-23T04:31:25.143893Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.50,True
+winner ticket strict-decision-at-target,T-1d,winner,13,2026-11-25T00:26:58Z,155,2026-11-24T04:25:19.938238Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.50,True
+winner ticket strict-decision-at-target,T-1h,winner,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,True
+winner ticket strict-decision-at-target,T-1h,winner,2,2026-09-14T07:00:00Z,15,2026-09-14T03:35:49.285491Z,Fixed shorter-payout Kalshi,True
+winner ticket strict-decision-at-target,T-1h,winner,3,2026-09-17T23:15:36Z,16,2026-09-15T03:21:19.283583Z,Fixed shorter-payout Kalshi,True
+winner ticket strict-decision-at-target,T-1h,winner,4,2026-09-28T07:00:00Z,47,2026-09-28T04:01:27.300202Z,Error distribution / F / raw / unconditional / prior 0 / sport 0.75 / YES 0.50,True
+winner ticket strict-decision-at-target,T-1h,winner,5,2026-10-05T07:00:00Z,62,2026-10-05T03:47:27.775770Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.50,True
+winner ticket strict-decision-at-target,T-1h,winner,6,2026-10-12T07:00:00Z,75,2026-10-12T03:53:19.392578Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.50,True
+winner ticket strict-decision-at-target,T-1h,winner,7,2026-10-19T07:00:00Z,88,2026-10-19T03:53:17.732315Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.50,True
+winner ticket strict-decision-at-target,T-1h,winner,8,2026-10-26T07:00:00Z,102,2026-10-26T03:23:21.044881Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.50,True
+winner ticket strict-decision-at-target,T-1h,winner,9,2026-11-02T08:00:00Z,115,2026-11-02T04:31:19.176144Z,Error distribution / F / robust / location / prior 32 / sport 0.75 / YES 0.50,True
+winner ticket strict-decision-at-target,T-1h,winner,10,2026-11-09T08:00:00Z,129,2026-11-09T04:46:07.937328Z,Error distribution / F / robust / location / prior 32 / sport 0.75 / YES 0.50,True
+winner ticket strict-decision-at-target,T-1h,winner,11,2026-11-16T08:00:00Z,143,2026-11-16T04:31:25.214069Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.50,True
+winner ticket strict-decision-at-target,T-1h,winner,12,2026-11-23T08:00:00Z,154,2026-11-23T04:31:25.143893Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.50,True
+winner ticket strict-decision-at-target,T-1h,winner,13,2026-11-25T00:26:58Z,155,2026-11-24T04:25:19.938238Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.50,True
+winner ticket strict-decision-at-target,T-5d,winner,1,2026-09-05T00:15:38Z,0,,Fixed shorter-payout Kalshi,True
+winner ticket strict-decision-at-target,T-5d,winner,2,2026-09-10T10:30:36Z,1,2026-09-10T03:29:46.365354Z,Fixed shorter-payout Kalshi,True
+winner ticket strict-decision-at-target,T-5d,winner,3,2026-09-17T23:15:36Z,16,2026-09-15T03:21:19.283583Z,Fixed shorter-payout Kalshi,True
+winner ticket strict-decision-at-target,T-5d,winner,4,2026-09-27T00:10:36Z,33,2026-09-25T03:23:29.072400Z,Error distribution / F / raw / unconditional / prior 0 / sport 0.75 / YES 0.50,True
+winner ticket strict-decision-at-target,T-5d,winner,5,2026-10-04T00:10:36Z,49,2026-10-02T03:49:24.854029Z,Error distribution / F / raw / unconditional / prior 0 / sport 0.75 / YES 0.55,True
+winner ticket strict-decision-at-target,T-5d,winner,6,2026-10-11T00:10:36Z,64,2026-10-09T03:24:39.483978Z,Error distribution / median / robust / unconditional / prior 32 / sport 1 / YES 0.45,True
+winner ticket strict-decision-at-target,T-5d,winner,7,2026-10-18T00:10:36Z,77,2026-10-16T03:39:17.969269Z,Error distribution / median / robust / unconditional / prior 32 / sport 1 / YES 0.45,True
+winner ticket strict-decision-at-target,T-5d,winner,8,2026-10-25T00:10:36Z,90,2026-10-23T03:28:49.428859Z,Error distribution / R / raw / unconditional / prior 0 / sport 1 / YES 0.45,True
+winner ticket strict-decision-at-target,T-5d,winner,9,2026-11-01T01:10:36Z,104,2026-10-30T03:33:24.269021Z,Error distribution / R / raw / unconditional / prior 0 / sport 1 / YES 0.45,True
+winner ticket strict-decision-at-target,T-5d,winner,10,2026-11-08T01:10:36Z,117,2026-11-06T04:13:17.751720Z,Error distribution / R / raw / unconditional / prior 0 / sport 1 / YES 0.45,True
+winner ticket strict-decision-at-target,T-5d,winner,11,2026-11-15T01:10:36Z,131,2026-11-13T04:25:30.802824Z,Error distribution / R / raw / unconditional / prior 0 / sport 1 / YES 0.45,True
+winner ticket strict-decision-at-target,T-5d,winner,12,2026-11-21T00:55:36Z,144,2026-11-20T04:13:24.731602Z,Error distribution / R / raw / unconditional / prior 0 / sport 1 / YES 0.45,True
+winner ticket strict-decision-at-target,T-5d,winner,13,2026-11-25T00:26:58Z,155,2026-11-24T04:25:19.938238Z,Error distribution / R / raw / unconditional / prior 0 / sport 1 / YES 0.45,True
