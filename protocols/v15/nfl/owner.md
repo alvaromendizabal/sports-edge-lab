@@ -1,5 +1,11 @@
 # NFL owner master prompt · V15
 
+## December 8 · owner executable and one-day validation
+
+The latest verified production checkpoint is `20261209T032334Z-11da3e85c8`, manifest `dda43907c907aab3d336678033206855025e03bfce6da047477f006b7dce0a45`. The owner launches the new release with `bash ~/launch-nfl-owner-f9193fd33489.sh`. Its executable SHA-256 is `f9193fd33489ef4a177a3b9340bd1857696bac1cdf43da9816c5c3090f51f7b0`. Normal cold and warm SageMaker qualification each passed 7/7 stages and 61/61 substages. The latest paid board has 45 current-week picks with original issue clocks. The new strict one-day spread leader scored 106/185 against 97/185 for the same-ticket control.
+
+[Guarded release and validation](../../../tracks/nfl/current/research/v15-owner-20261208-line-movement/README.md) · [Current issued picks](../../../tracks/nfl/current/upcoming-game-cards/README.md) · [Dashboard and all weeks](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/)
+
 ## December 8 · all 193 fixtures and cross-market score validation
 
 Resume verified production `20261209T023656Z-dcf93728b4`, manifest `45649ff11a1cbff2a913e4c51ff202bd44774297f87b05aa577126b1e867d038`. The owner launches the qualified package `97799ee992f0` with `bash ~/launch-nfl-owner-97799ee992f0.sh`. Cold and warm SageMaker qualification each completed 7/7 stages and 59/59 substages with zero failed tasks. The standalone replay verified 135 earlier outputs and the 21-file score-analogue study, then reproduced all 6,090 new cross-market scorecards.

@@ -29,7 +29,7 @@ All 193 completed fixtures remain in the denominator audit. Each control takes t
 | Cutoff and evidence | Winner | Spread | Total |
 |---|---:|---:|---:|
 | T-5d | 127/184 · 122 | 100/181 · 81 | 112/181 · 95 |
-| T-1d | 128/185 · 123 | 105/185 · 97 | 120/185 · 91 |
+| T-1d | 128/185 · 123 | 106/185 · 97 | 120/185 · 91 |
 | T-1h | 130/185 · 122 | 121/191 · 109 | 122/191 · 109 |
 | T-15m at/before | 139/192 · 130 | 116/193 · 100 | 122/193 · 101 |
 | T-15m exact | 138/191 · 129 | 115/192 · 99 | 122/192 · 101 |
@@ -39,4 +39,6 @@ On the 191 games with an exact grade in all three markets, the season-selected p
 
 The current picks use the team-residual winner model, confidence-gated Huber/Ridge spread model and reversed Extra Trees totals policy. Season selection used 2026 results. The earlier-week selectors scored 136/191, 103/192 and 107/192 on exact contracts. The promoted policies have zero settled, independent exact-cutoff issues. The ordinary calibrated totals forecast scored 118/192 across the season and 11/16 in Week 1. The weekly-frozen policy and matched control both scored 6/16 that week.
 
-[Historical fixture and contract ledger](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/season-review.html) · [Five models and their inputs at each deadline](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/residual-combined-top-five.csv) · [Earlier dated publication](https://github.com/alvaromendizabal/sports-edge-lab/tree/e79b5320c639f04f437f882c4de6b6302d7701ef/tracks/nfl/current/upcoming-game-cards)
+[Historical fixture and contract ledger](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/season-review.html) · [Five models and their inputs at each deadline](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/reviewed-top-five.csv) · [Earlier dated publication](https://github.com/alvaromendizabal/sports-edge-lab/tree/e79b5320c639f04f437f882c4de6b6302d7701ef/tracks/nfl/current/upcoming-game-cards)
+
+[December 8 new one-day study, complete validation and owner release](../research/v15-owner-20261208-line-movement/README.md)
