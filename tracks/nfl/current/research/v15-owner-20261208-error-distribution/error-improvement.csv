@@ -2,14 +2,14 @@ design,horizon,market,lane,graded,control_correct,previous_best,new_best,gain_ov
 nearest,T-15m,spread,actual,193,100,116,102,-14,Error distribution / F / robust / team / prior 8 / sport 0.75 / YES 0.45,93,24,38,3,4,6,372,965
 nearest,T-15m,total,actual,193,101,122,112,-10,Error distribution / F / raw / unconditional / prior 0 / sport 0.75 / YES 0.45 / inverted sport,102,22,32,4,4,5,738,965
 nearest,T-15m,winner,actual,192,130,139,132,-7,Error distribution / MAE mixture / empirical / location / prior 8 / sport 0.75 / YES 0.45,131,9,16,2,6,5,361,960
-nearest,T-1d,spread,actual,193,101,109,101,-8,Error distribution / O / empirical / unconditional / prior 8 / sport 1 / YES 0.45,87,44,52,4,3,6,374,965
-nearest,T-1d,total,actual,193,92,121,114,-7,Error distribution / F / empirical / location / prior 32 / sport 1 / YES 0.45 / inverted sport,104,21,28,5,1,7,748,965
+nearest,T-1d,spread,actual,193,99,109,102,-7,Error distribution / F / robust / location / prior 32 / sport 1 / YES 0.55,83,58,65,3,2,8,380,965
+nearest,T-1d,total,actual,193,94,122,113,-9,Error distribution / F / empirical / location / prior 32 / sport 1 / YES 0.45 / inverted sport,105,21,30,4,2,7,754,965
 nearest,T-1d,winner,actual,192,130,136,131,-5,Error distribution / MAE mixture / empirical / location / prior 8 / sport 0.75 / YES 0.45,130,16,21,5,2,6,362,960
-nearest,T-1h,spread,actual,193,110,122,110,-12,Error distribution / F / robust / location / prior 32 / sport 1 / YES 0.55,101,32,44,4,2,7,360,965
-nearest,T-1h,total,actual,193,109,122,113,-9,Error distribution / O / robust / location / prior 8 / sport 0.75 / YES 0.45,104,37,46,4,2,7,752,965
+nearest,T-1h,spread,actual,193,109,122,111,-11,Error distribution / F / robust / location / prior 32 / sport 1 / YES 0.55,97,30,41,4,3,6,362,965
+nearest,T-1h,total,actual,193,109,122,115,-7,Error distribution / R / empirical / unconditional / prior 32 / sport 0.75 / YES 0.45,104,37,44,4,2,7,746,965
 nearest,T-1h,winner,actual,192,130,136,132,-4,Error distribution / MAE mixture / empirical / location / prior 8 / sport 0.75 / YES 0.45,131,16,20,5,2,6,361,960
 nearest,T-5d,spread,actual,193,90,105,102,-3,Error distribution / F / empirical / team / prior 32 / sport 0.75 / YES 0.45,87,44,47,5,2,6,371,965
-nearest,T-5d,total,actual,193,99,106,110,4,Error distribution / F / empirical / location / prior 32 / sport 1 / YES 0.50 / inverted sport,104,13,9,5,4,4,697,965
+nearest,T-5d,total,actual,193,98,107,111,4,Error distribution / F / raw / unconditional / prior 0 / sport 1 / YES 0.50 / inverted sport,105,13,9,5,4,4,702,965
 nearest,T-5d,winner,actual,192,131,135,131,-4,Error distribution / F / empirical / team / prior 8 / sport 1 / YES 0.45,127,19,23,5,1,7,345,960
 nearest team YES,T-15m,winner,actual,183,123,128,121,-7,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,120,9,16,2,6,5,339,915
 nearest team YES,T-1d,winner,actual,183,122,126,121,-5,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,119,16,21,3,5,5,339,915
@@ -18,14 +18,14 @@ nearest team YES,T-5d,winner,actual,183,121,124,120,-4,Error distribution / F / 
 ontime-first,T-15m,spread,actual,193,100,116,102,-14,Error distribution / F / robust / team / prior 8 / sport 0.75 / YES 0.45,93,24,38,3,4,6,372,965
 ontime-first,T-15m,total,actual,193,101,122,112,-10,Error distribution / F / raw / unconditional / prior 0 / sport 0.75 / YES 0.45 / inverted sport,102,22,32,4,4,5,738,965
 ontime-first,T-15m,winner,actual,192,130,139,132,-7,Error distribution / MAE mixture / empirical / location / prior 8 / sport 0.75 / YES 0.45,131,9,16,2,6,5,361,960
-ontime-first,T-1d,spread,actual,193,103,112,103,-9,Error distribution / O / empirical / location / prior 32 / sport 1 / YES 0.45,88,42,51,4,2,7,371,965
-ontime-first,T-1d,total,actual,193,93,121,114,-7,Error distribution / F / empirical / location / prior 32 / sport 1 / YES 0.45 / inverted sport,106,21,28,4,2,7,747,965
+ontime-first,T-1d,spread,actual,193,101,111,103,-8,Error distribution / O / empirical / location / prior 32 / sport 1 / YES 0.45,84,39,47,5,2,6,378,965
+ontime-first,T-1d,total,actual,193,94,122,113,-9,Error distribution / F / empirical / location / prior 32 / sport 1 / YES 0.45 / inverted sport,105,21,30,3,3,7,753,965
 ontime-first,T-1d,winner,actual,192,131,138,133,-5,Error distribution / MAE mixture / empirical / location / prior 8 / sport 0.75 / YES 0.45,130,16,21,4,3,6,360,960
-ontime-first,T-1h,spread,actual,193,110,122,110,-12,Error distribution / F / robust / team / prior 32 / sport 0.75 / YES 0.45,100,23,35,3,4,6,358,965
-ontime-first,T-1h,total,actual,193,111,122,113,-9,Error distribution / O / robust / location / prior 8 / sport 0.75 / YES 0.45,102,37,46,4,2,7,752,965
+ontime-first,T-1h,spread,actual,193,109,122,109,-13,Error distribution / F / robust / location / prior 32 / sport 1 / YES 0.55,94,28,41,4,3,6,361,965
+ontime-first,T-1h,total,actual,193,110,122,115,-7,Error distribution / R / empirical / unconditional / prior 32 / sport 0.75 / YES 0.45,101,37,44,4,2,7,746,965
 ontime-first,T-1h,winner,actual,192,131,138,132,-6,Error distribution / MAE mixture / empirical / location / prior 8 / sport 0.75 / YES 0.45,130,16,22,4,3,6,360,960
 ontime-first,T-5d,spread,actual,193,88,107,102,-5,Error distribution / F / empirical / team / prior 32 / sport 0.75 / YES 0.45,87,43,48,5,2,6,371,965
-ontime-first,T-5d,total,actual,193,100,107,110,3,Error distribution / F / empirical / location / prior 32 / sport 1 / YES 0.50 / inverted sport,105,55,52,5,4,4,700,965
+ontime-first,T-5d,total,actual,193,99,107,111,4,Error distribution / F / raw / unconditional / prior 0 / sport 1 / YES 0.50 / inverted sport,106,13,9,5,4,4,705,965
 ontime-first,T-5d,winner,actual,192,131,136,131,-5,Error distribution / F / empirical / team / prior 8 / sport 1 / YES 0.45,128,19,24,5,1,7,349,960
 ontime-first team YES,T-15m,winner,actual,183,123,128,121,-7,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,120,9,16,2,6,5,339,915
 ontime-first team YES,T-1d,winner,actual,183,122,126,122,-4,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,120,16,20,4,4,5,341,915
@@ -40,16 +40,18 @@ strict,T-15m,total,certified,175,89,111,101,-10,Error distribution / F / empiric
 strict,T-15m,winner,observed,192,130,139,132,-7,Error distribution / MAE mixture / empirical / location / prior 8 / sport 0.75 / YES 0.45,131,9,16,2,6,5,361,960
 strict,T-15m,winner,exact,191,129,138,132,-6,Error distribution / MAE mixture / empirical / location / prior 8 / sport 0.75 / YES 0.45,131,9,15,2,6,5,361,955
 strict,T-15m,winner,certified,191,129,138,132,-6,Error distribution / MAE mixture / empirical / location / prior 8 / sport 0.75 / YES 0.45,131,9,15,2,6,5,361,955
-strict,T-1d,spread,observed,184,98,105,97,-8,Error distribution / O / empirical / location / prior 32 / sport 1 / YES 0.45,84,41,49,4,2,7,371,920
-strict,T-1d,total,observed,184,89,117,110,-7,Error distribution / F / empirical / location / prior 32 / sport 1 / YES 0.45 / inverted sport,101,21,28,5,2,6,725,920
+strict,T-1d,spread,observed,185,97,105,98,-7,Error distribution / F / robust / location / prior 32 / sport 1 / YES 0.55,83,56,63,3,2,8,378,925
+strict,T-1d,spread,exact,21,11,15,15,0,Error distribution / MAE mixture / robust / location / prior 8 / sport 0.75 / YES 0.45,10,2,2,1,4,1,61,105
+strict,T-1d,total,observed,185,91,120,109,-11,Error distribution / F / empirical / location / prior 32 / sport 1 / YES 0.45 / inverted sport,98,22,33,2,4,7,746,925
+strict,T-1d,total,exact,21,14,16,16,0,Error distribution / MAE mixture / robust / team / prior 32 / sport 0.75 / YES 0.45,13,4,4,1,4,1,156,105
 strict,T-1d,winner,observed,30,20,21,21,0,Error distribution / R / robust / location / prior 32 / sport 0.75 / YES 0.45,20,1,1,1,0,1,44,150
-strict,T-1h,spread,observed,191,110,120,109,-11,Error distribution / F / robust / team / prior 32 / sport 0.75 / YES 0.45,100,23,34,3,4,6,356,955
-strict,T-1h,spread,exact,59,39,40,41,1,Error distribution / F / empirical / unconditional / prior 32 / sport 0.75 / YES 0.45,38,1,0,1,7,0,61,295
-strict,T-1h,total,observed,191,110,122,112,-10,Error distribution / O / robust / location / prior 8 / sport 0.75 / YES 0.45,100,35,45,3,3,7,752,955
-strict,T-1h,total,exact,74,44,51,46,-5,Error distribution / F / empirical / location / prior 32 / sport 0.75 / YES 0.45,34,6,11,2,2,6,431,370
+strict,T-1h,spread,observed,191,109,121,109,-12,Error distribution / F / robust / location / prior 32 / sport 1 / YES 0.55,96,28,40,4,3,6,360,955
+strict,T-1h,spread,exact,78,49,53,53,0,Error distribution / MAE mixture / robust / location / prior 8 / sport 0.75 / YES 0.45,46,2,2,1,9,2,148,390
+strict,T-1h,total,observed,191,109,122,114,-8,Error distribution / R / empirical / unconditional / prior 32 / sport 0.75 / YES 0.45,99,36,44,3,3,7,745,955
+strict,T-1h,total,exact,91,55,64,57,-7,Error distribution / R / empirical / unconditional / prior 32 / sport 0.75 / YES 0.45,46,9,16,2,4,7,590,455
 strict,T-1h,winner,observed,30,20,21,20,-1,Earlier settled weekly election of registered score-error models,20,0,1,0,1,1,45,150
 strict,T-5d,spread,observed,181,81,98,95,-3,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.45,80,26,29,5,3,5,365,905
-strict,T-5d,total,observed,181,95,102,105,3,Error distribution / F / empirical / location / prior 32 / sport 1 / YES 0.50 / inverted sport,98,14,11,4,5,4,681,905
+strict,T-5d,total,observed,181,95,103,105,2,Error distribution / F / empirical / location / prior 32 / sport 1 / YES 0.50 / inverted sport,98,32,30,5,3,5,681,905
 strict,T-5d,winner,observed,16,9,11,9,-2,Earlier settled weekly election of registered score-error models,9,0,2,0,0,2,17,80
 strict team YES,T-1d,winner,observed,183,122,126,122,-4,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,120,16,20,4,4,5,341,915
 strict team YES,T-1h,winner,observed,183,121,127,121,-6,Error distribution / F / empirical / team / prior 8 / sport 0.75 / YES 0.50,119,10,16,3,5,5,331,915

@@ -220,6 +220,7 @@ def calculate(a):
     receipt=dict(registration=REGISTRATION,as_of_utc=a.as_of,issued_at_utc=a.issued_at,matched_prior_game_votes=matched,
         input_sha256={str(p.name):digest(p) for p in (a.assets,a.ranking,a.ledger,a.live,a.fixtures,*(a.quotes/(s+'.csv') for s in H[:-1]),a.quotes/'team-yes.csv',
          *(a.reference/n for n in ('nearest-coverage.csv','ontime-first-coverage.csv','closest-team-coverage.csv','frontier-game-picks.csv.gz','frontier-team-yes-game-picks.csv.gz','all-game-combined-picks.csv.gz','closest-team-game-picks.csv','winner-ticket-coverage.csv','winner-ticket-top-five.csv','winner-ticket-game-picks.csv.gz')))},outputs={},independent_current_grades=0)
+    if old_issues.is_file():receipt['previous_error_issue_sha256']=digest(old_issues)
     with tempfile.TemporaryDirectory(dir=a.output) as folder:
         temp=Path(folder)
         for name,items in out.items():
