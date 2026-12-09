@@ -1,5 +1,13 @@
 # NFL owner master prompt · V15
 
+## December 8 deadline validation and resumption
+
+The qualified NFL executable `d5933a996416` resumes production return `20261208T233637Z-f6cd8de98b`. The paid historical sweep and earlier original native records are incorporated in the 193-game evaluation. Comparisons cover five days, one day, one hour, at or before 15 minutes, exact 15 minutes, and certified exact menus. The graded counts, signed timing exceptions, best observed settings, earlier-week policies and independently issued forecasts are available by game and market.
+
+The owner Space completed cold and warm qualification on all seven stages and 57 substages. The standalone replay verified 135 frozen research outputs. The owner launches the next main run.
+
+[Owner package and launch](../../../tracks/nfl/current/research/v15-owner-20261208-deadline-evidence/README.md) · [Strict leaders and the same-ticket control](../../../tracks/nfl/current/research/v15-owner-20261208-deadline-evidence/market-leaders.csv) · [All 193 and every timing exception](../../../tracks/nfl/current/research/v15-owner-20261208-deadline-evidence/all-games-and-exceptions.csv) · [Top five and features](../../../tracks/nfl/current/research/v15-owner-20261208-deadline-evidence/top-five-with-features.csv) · [New forecast research](../../../tracks/nfl/current/research/v15-owner-20261208-error-distribution/) · [Current game cards](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/) · [All weeks](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/weeks.html)
+
 ## December 8 full-season release for 193 NFL finals
 
 The qualified executable `d0d91610cb9b` resumes production return `20261208T224707Z-e0fab89e2b`. The owner launches the next main run. Cold and warm SageMaker qualifications completed all 7 stages and 55 substages. The separate fully offline replay reproduced all 118 sealed validation outputs.

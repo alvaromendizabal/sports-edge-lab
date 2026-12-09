@@ -1,0 +1,50 @@
+{
+  "result": "PASS",
+  "table_checks": {
+    "cutoffs-future.csv": {
+      "rows": 190,
+      "originally_issued": 190,
+      "earlier_issue_restored": 190,
+      "served_hash_verified": true
+    },
+    "team-yes-future.csv": {
+      "rows": 60,
+      "originally_issued": 60,
+      "earlier_issue_restored": 60,
+      "served_hash_verified": true
+    },
+    "frontier-future.csv": {
+      "rows": 190,
+      "originally_issued": 190,
+      "earlier_issue_restored": 190,
+      "served_hash_verified": true
+    },
+    "frontier-team-yes-future.csv": {
+      "rows": 60,
+      "originally_issued": 60,
+      "earlier_issue_restored": 60,
+      "served_hash_verified": true
+    },
+    "error-future.csv": {
+      "rows": 700,
+      "originally_issued": 700,
+      "earlier_issue_restored": 699,
+      "served_hash_verified": true
+    },
+    "sports-all-games.csv": {
+      "rows": 9920,
+      "originally_issued": 2200,
+      "earlier_issue_restored": 2200,
+      "served_hash_verified": true
+    },
+    "frontier-live-inference.csv.gz": {
+      "rows": 7950,
+      "originally_issued": 7950,
+      "earlier_issue_restored": 7950,
+      "served_hash_verified": true
+    }
+  },
+  "changed_input_kept_new_issue": true,
+  "all_receipts_idempotent": true,
+  "altered_unverified_file_rejected": true
+}

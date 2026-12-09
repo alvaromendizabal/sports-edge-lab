@@ -79,9 +79,12 @@ def gather_paid(files):
         d["capture_sha256"]=sha(raw);files[path]=encode(d)
     files["data/owner-census/issued-board.csv"]=(board/"public/picks.csv").read_bytes()
     p="data/reviewed-primary/"
-    for n in ("champion-picks.csv","champion-receipt.json"):files[p+n]=(board/"issued"/n).read_bytes()
+    for n in ("champion-picks.csv","champion-receipt.json","current-team-winner-picks.csv","current-team-winner-receipt.json"):files[p+n]=(board/"issued"/n).read_bytes()
     issue=json.loads(files[p+"champion-receipt.json"]);sel=json.loads(files[p+"selection.json"])
     if issue["sha256"]!=sha(files[p+"champion-picks.csv"]):raise ValueError("Released issues differ from receipt")
+    team_receipt=json.loads(files[p+"current-team-winner-receipt.json"])
+    if sha(files[p+"current-team-winner-picks.csv"])!=team_receipt["sha256"] or team_receipt["fixtures"]!=issue["fixtures"]:
+        raise ValueError("Current two-team YES winner issues differ from receipt or fixture census")
     sel["acceptance_as_of_utc"]=issue["as_of_utc"];files[p+"selection.json"]=encode(sel)
     return sha(raw)
 
@@ -96,7 +99,7 @@ def main():
     files=read_zip(parent);manifest=json.loads(files.pop("PACKAGE_MANIFEST.json"))
     if manifest!={n:sha(data) for n,data in files.items()}:raise ValueError("Predecessor member mismatch")
     changed={}
-    sources=[OWNER/"src"/(name+".py") for name in ("cutoff_runtime","owner","owner_progress","final_progress","history_display")]
+    sources=[OWNER/"src"/(name+".py") for name in ("cutoff_runtime","owner","owner_progress","final_progress","history_display","cutoff_issue_history","current_team_winners","promoted_forward","owner_projection")]
     # Additional validated changes to provider capture can ship on the same native path.
     sources.extend(sorted((WORK/"quotes"/"owner-source").glob("*.py")))
     for p in sorted(sources):
@@ -110,7 +113,9 @@ def main():
     files["data/multi-cutoff/inputs.zip"]=pack(data)
     files["data/multi-cutoff/expected.json"]=args.reference.read_bytes()
     originals=Path(os.environ.get("NFL_RESEARCH_RESULTS",str(OWNER/"reference")))
-    files["data/multi-cutoff/released-issues.zip"]=pack({f.name:f.read_bytes() for f in originals.glob("*future*.csv")})
+    issued_files = set(originals.glob("*future*.csv"))
+    issued_files.update(originals/name for name in ("sports-all-games.csv","frontier-live-inference.csv.gz"))
+    files["data/multi-cutoff/released-issues.zip"]=pack({f.name:f.read_bytes() for f in issued_files})
     latest=json.loads((WORK/"quotes/production-pointer.json").read_bytes())
     ancestry=dict(parent_sha256=ORIGINAL,latest_owner_run=latest["run_id"],
                   latest_manifest_sha256=latest["manifest_sha256"],

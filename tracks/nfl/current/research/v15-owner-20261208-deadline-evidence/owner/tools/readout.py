@@ -85,3 +85,15 @@ save('market-leaders.csv',score)
 save('top-five-with-features.csv',ranked)
 save('all-comparison-top-five.csv',candidates)
 print('Reconciled',len(rows),'deadline-game-market records,',len(ranked),'top-five positions and',len(score),'matched scorecards.')
+practical_scores=[]
+for design_label in ['ontime-first','nearest']:
+    cover={(r['horizon'],r['game_id'],r['market']):r for r in read(reference/(design_label+'-coverage.csv'))}
+    for h in ('T-5d','T-1d','T-1h','T-15m'):
+        for market in markets:
+            design='winner ticket '+design_label if market=='winner' else design_label
+            leader=top[design,h,'actual',market]
+            observations=[tw[design_label,h,g] if market=='winner' else cover[h,g,market] for g in games]
+            gaps=sorted(int(float(r['signed_seconds_from_target'])) for r in observations)
+            assert len(gaps)==193 and all(r['quote_utc'] for r in observations)
+            practical_scores.append(dict(selection=design_label,deadline=h,market=market,candidate=leader['candidate'],priced=len(gaps),correct=leader['correct'],graded=leader['graded'],kalshi_correct=leader['control_correct'],accuracy=leader['accuracy'],on_time=sum(x<=0 for x in gaps),later_pregame=sum(x>0 for x in gaps),median_signed_seconds=gaps[len(gaps)//2],earliest_signed_seconds=min(gaps),latest_signed_seconds=max(gaps),independent_new_grades=0))
+save('all-193-practical-leaders.csv',practical_scores)
