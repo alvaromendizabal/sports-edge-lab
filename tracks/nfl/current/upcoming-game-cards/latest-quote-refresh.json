@@ -1,0 +1,33 @@
+{
+  "checkpoint": "20261209T023656Z-dcf93728b4",
+  "manifest_sha256": "45649ff11a1cbff2a913e4c51ff202bd44774297f87b05aa577126b1e867d038",
+  "issued_utc": "2026-12-09T02:57:11.930097+00:00",
+  "window_fixtures": 15,
+  "model_picks": 45,
+  "captured_provider_events": 31,
+  "mapped_events": 31,
+  "changes": 0,
+  "newer_quotes": 42,
+  "source_capture_sha256": "8f7ba2b294f2cd7c854bd54c222ab5690533b4e1d69bd2f79a266a5ccac679cf",
+  "picks_sha256": "158ff0b7496803f71e8f521e990730dc5beb1212a6b95710056ff23574965a31",
+  "all_three_live_or_retained": 15,
+  "week15_latest_winners": 15,
+  "week15_missing_winner": "2026_15_SF_LAC",
+  "week15_available_spread_total_pairs": 0,
+  "paid_requests": 80,
+  "paid_credits": 85,
+  "capture_start_utc": "2026-12-09T02:56:18.356077+00:00",
+  "capture_end_utc": "2026-12-09T02:56:20.610654+00:00",
+  "bundle_sha256": "e75c6735b36e1b04cf1bfa512c371964d4c4bd509b9a6e8b1db60f7dcb9627c4",
+  "private_key": "projects/nfl/v15/three-market/provenance/published-issues/e75c6735b36e1b04cf1bfa512c371964d4c4bd509b9a6e8b1db60f7dcb9627c4/issued-tickets.zip",
+  "files": {
+    "latest-available-picks.csv": "158ff0b7496803f71e8f521e990730dc5beb1212a6b95710056ff23574965a31",
+    "current-team-winner-picks.csv": "8297286d1b71423f2e851885d72724053686569dc9bec0fb82fa8d13be6894f6",
+    "champion-picks.csv": "fef00147e8c50d36c632fc94bce8b36562a39c64cd73745ecfa258e24861cc63",
+    "issue-verification.json": "805e086829065a751047e32694c9e6c48bde59749953e882f470bf2ebf29ed12",
+    "current-team-winner-receipt.json": "1eb67aedf017cbd567e33631f95b6128ad02d28fb786e06193f0e4479d6f5a8d",
+    "champion-receipt.json": "628dcc64155bf0925680ca901c472c20026444a667344016af78b70e95724ba8",
+    "further-out-winners.csv": "15b307098058f44a44c344c78339c3bcf7a620961093df210cf8d8a76305c0b3",
+    "season-census-receipt.json": "fb29bf0788d8f07971b6300daad61bf1b333e87098f933a5e1227e53e2798d3d"
+  }
+}

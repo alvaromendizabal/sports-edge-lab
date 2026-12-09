@@ -1,11 +1,11 @@
 {
-  "issued_utc": "2026-12-09T02:11:56.358315+00:00",
+  "issued_utc": "2026-12-09T02:57:11.930097+00:00",
   "window_fixtures": 15,
   "model_picks": 45,
   "captured_provider_events": 31,
   "mapped_events": 31,
-  "changes": 2,
+  "changes": 0,
   "newer_quotes": 42,
-  "source_capture_sha256": "634d48b6de20397d1a1162057bdea75008cdba4d94d53a043f30978a16d12ff6",
-  "picks_sha256": "638b681594a97354a24548f97b8586702d2c73425f7ef1e428fb7176ba145aa6"
+  "source_capture_sha256": "8f7ba2b294f2cd7c854bd54c222ab5690533b4e1d69bd2f79a266a5ccac679cf",
+  "picks_sha256": "158ff0b7496803f71e8f521e990730dc5beb1212a6b95710056ff23574965a31"
 }
