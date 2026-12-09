@@ -77,12 +77,18 @@
   "board_rows": 45,
   "completed_fixtures": 193,
   "completed_stages": 7,
-  "completed_substages": 64,
-  "completed_utc": "2026-12-09T17:46:03+00:00",
-  "elapsed_seconds": 1044,
+  "completed_substages": 65,
+  "completed_utc": "2026-12-09T21:16:48+00:00",
+  "elapsed_seconds": 1234,
   "execution_failures": 0,
   "execution_kind": "Completed owner production run",
   "historical_coverage": [
+    {
+      "graded": 0,
+      "market": "winner",
+      "rows": 285,
+      "season": "2024"
+    },
     {
       "graded": 0,
       "market": "spread",
@@ -96,10 +102,10 @@
       "season": "2024"
     },
     {
-      "graded": 0,
+      "graded": 138,
       "market": "winner",
       "rows": 285,
-      "season": "2024"
+      "season": "2025"
     },
     {
       "graded": 146,
@@ -114,120 +120,38 @@
       "season": "2025"
     },
     {
-      "graded": 138,
-      "market": "winner",
-      "rows": 285,
-      "season": "2025"
-    },
-    {
-      "graded": 193,
-      "market": "spread",
-      "rows": 193,
-      "season": "2026"
-    },
-    {
-      "graded": 193,
-      "market": "total",
-      "rows": 193,
-      "season": "2026"
-    },
-    {
       "graded": 192,
       "market": "winner",
       "rows": 193,
       "season": "2026"
-    }
-  ],
-  "instance_vcpus": 16,
-  "legacy_weekly_policy": [
-    {
-      "additional_correct_for_70": 9,
-      "control_correct": 130,
-      "correct": 126,
-      "graded": 192,
-      "market": "winner",
-      "population": "observed winner",
-      "source_population": "verified winner"
     },
     {
-      "additional_correct_for_70": 41,
-      "control_correct": 100,
-      "correct": 95,
       "graded": 193,
       "market": "spread",
-      "population": "observed quote",
-      "source_population": "best observed"
+      "rows": 193,
+      "season": "2026"
     },
     {
-      "additional_correct_for_70": 39,
-      "control_correct": 91,
-      "correct": 86,
-      "graded": 178,
-      "market": "spread",
-      "population": "certified menu",
-      "source_population": "proven market-wide best"
-    },
-    {
-      "additional_correct_for_70": 31,
-      "control_correct": 101,
-      "correct": 105,
       "graded": 193,
       "market": "total",
-      "population": "observed quote",
-      "source_population": "best observed"
-    },
-    {
-      "additional_correct_for_70": 31,
-      "control_correct": 89,
-      "correct": 92,
-      "graded": 175,
-      "market": "total",
-      "population": "certified menu",
-      "source_population": "proven market-wide best"
+      "rows": 193,
+      "season": "2026"
     }
   ],
-  "manifest_sha256": "0eb609474e8237b7bfcc08c17c840289d49a3446466c2105fc3e0e97ccbcc006",
-  "new_estimator_fits": 346,
-  "package_sha256": "ae9796249c1c6fa3dd5900be09063551f74ec98b91012acdfffae740f43502ff",
-  "provider_acquisition": {
-    "bookmaker": "kalshi",
-    "cache_hits": 1279,
-    "credential_or_quota_terminal": null,
-    "fresh_successful_current_responses": 32,
-    "fresh_successful_historical_responses": 3000,
-    "http_404_responses": 48,
-    "provider": "The Odds API",
-    "provider_dollar_charge": null,
-    "provider_dollar_charge_note": "Subscription credits are measured; an invoice dollar charge is not established by the response headers.",
-    "provider_reported_credits": 4855,
-    "recovered_throttled_requests": 0,
-    "throttle_events": 0,
-    "wire_requests": 3080
-  },
+  "manifest_sha256": "bf0869dcce746ec7cbf934d0f5d9b48d46b97970abf242e3afa7beb9952c45b8",
+  "new_estimator_fits": 0,
+  "package_sha256": "84c1feec77d5d4043789c0aa5ffdf70306ba8c758e09b90924c59a34aeb9cb25",
   "qualification_only": false,
-  "run_id": "20261209T172840Z-cfe73e3751",
-  "schema": "nfl.public.execution-receipt/2",
-  "scientific_done": 29419,
-  "scientific_new": 706,
-  "scientific_reused": 28713,
-  "scientific_tasks_completed": 29419,
-  "scientific_tasks_total": 29419,
-  "scientific_total": 29419,
-  "scorecard_note": "Runtime weekly policy is separate from the season-selected leaders. Retrospective rankings do not establish independent forward proof.",
+  "run_id": "20261209T205615Z-a27dbba309",
+  "schema": "nfl.public.execution-receipt/3",
+  "scientific_done": 29420,
+  "scientific_new": 324,
+  "scientific_reused": 29096,
+  "scientific_tasks_completed": 29420,
+  "scientific_tasks_total": 29420,
+  "scientific_total": 29420,
+  "scorecard_note": "Runtime weekly policy is separate from season-selected leaders. Current-season rankings do not establish independent forward proof.",
   "season_fixtures": 272,
-  "source_change_since_previous_production": {
-    "archive_grade_scorecards_identical": true,
-    "changed_ledger_status_populations": 0,
-    "ledger_records_with_updated_acquisition_count": 354,
-    "ledger_records_with_updated_earlier_menu_search_counts": 12,
-    "new_native_exact_contracts": 0,
-    "new_successful_historical_responses": 3000,
-    "previous_run": "20261209T071753Z-0e7dba5c88",
-    "provider_matched_grades_after": 588,
-    "provider_matched_grades_before": 588,
-    "provider_scorecards_identical": true,
-    "weekly_top_five_rankings_identical": true
-  },
   "source_deferred": 631,
   "source_dispositions": {
     "already_graded_by_verified_source": 235,
@@ -239,32 +163,13 @@
     "registered_source_records": 675
   },
   "source_evidence_gaps": 44,
-  "source_gap_classification": {
-    "classification": "Historical acquisition remains incomplete; these are not active provider-throttle waits. Permanent unavailability is not established.",
-    "current_provider_429_events": 0,
-    "current_season_incomplete_native_menu_evidence": 34,
-    "deferred_checkpoint_versions_checked": 637,
-    "deferred_historical_2025_fixture_markets": 631,
-    "deferred_status": "PENDING_NATIVE_SOURCE",
-    "deferred_with_future_retry_clock": 0,
-    "historical_unresolved_evidence": 10,
-    "historical_unresolved_reasons": {
-      "NATIVE_TEAM_AMBIGUOUS_OR_OUTSIDE_FIXTURE:Jacksonvilee": 1,
-      "historical strike mismatch": 1,
-      "no native contracts with proven open lifecycle": 4,
-      "unregistered historical spread primary terms": 2,
-      "unregistered historical team-win primary terms": 1,
-      "unregistered historical total primary terms": 1
-    },
-    "waiting_for_future_game_or_settlement": false
-  },
   "source_sha256": {
-    "final_progress": "2212d6f4bbc8bafc1e5565b14a6c24b2e71f08a8fad90b7c402ba2487edc9ed4",
-    "independent_verification": "6b8d15399928481027838b633fe500041c26ea097c166d4c40f01736f09952c1",
-    "request_index": "3e8508bb0282ae52ce2366461cc259a2053e07313ed0d07db596a76fbea3da81",
-    "terminal_status": "0391d032b12e84f5e5bd54936997827886ebc501dd1962c3797f3fbeee32c3b0"
+    "final_progress": "a9e58e47b9c5031c95cdb9bc3fe172b92796ac4385571ded22b6129c9fdcc763",
+    "independent_ballot_verification": "545f0397797f686fbb08d0e322f084675a38f808f722e208f055493fa169cffb",
+    "independent_verification": "ad3517071706765d8a6a795b8e4e9014d98c84750965f338526fed95095928a0",
+    "stage_history": "cb4ec569570878e49664399bf3dd2c51ae63176f34124589ca3bf20c745e8946",
+    "terminal_status": "974bd59af4ba3851831873a3ed3c1af949a4ac45a88e37d9e6f028f2b181da78"
   },
-  "source_verification_utc": "2026-12-09T17:53:50.177967+00:00",
   "stages": [
     {
       "done": 3,
@@ -297,20 +202,20 @@
       "total_substages": 8
     },
     {
-      "done": 35,
+      "done": 36,
       "stage": "Finish research and publish",
-      "total_substages": 35
+      "total_substages": 36
     }
   ],
   "stages_done": 7,
   "stages_total": 7,
-  "started_utc": "2026-12-09T17:28:40Z",
+  "started_utc": "2026-12-09T20:56:15Z",
   "status": "VERIFIED_PARTIAL_RESUMABLE",
-  "substages_done": 64,
-  "substages_total": 64,
-  "summary": "Completed all available work: 7/7 stages, 64/64 substages, 29,419/29,419 scientific tasks, zero execution failures. Historical source and menu-evidence gaps remain separately recorded.",
+  "substages_done": 65,
+  "substages_total": 65,
+  "summary": "Completed all available work: 7/7 stages, 65/65 substages, 29,420/29,420 scientific tasks, zero execution failures and zero new estimator fits. Historical source and menu-evidence gaps remain separately recorded.",
   "total_stages": 7,
-  "total_substages": 63,
-  "verified_members": 44627,
-  "verified_return_members": 44597
+  "total_substages": 65,
+  "verified_members": 106959,
+  "verified_return_members": 106959
 }

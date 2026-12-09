@@ -1,10 +1,20 @@
 {
-  "qualified_release_note": "The exact ae979 owner executable completed the newer owner production at 9:46 a.m. Pacific: 7/7 stages and 64/64 substages. Its historical cold and warm qualification remains attached.",
-  "report_url": "https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-owner-20261209-price-reliability/README.md",
-  "research": {
+  "delivery_report_url": "https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-owner-20261209-return-closure/README.md",
+  "latest_verified_return": {
+    "report_url": "https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-owner-20261209-return-closure/README.md",
+    "run_id": "20261209T205615Z-a27dbba309"
+  },
+  "previous_research": {
     "report_url": "https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-owner-20261209-price-reliability/README.md",
     "summary": "24 new fixed variants plus an earlier-week election were checked across all 42 populations. Five-day spreads improved from 100/181 to 101/181; one-day top five are 114, 113, 112, 112 and 111 out of 185. Exact T\u221215 leaders are unchanged. The one-game gain is observed; its week-bootstrap interval includes zero.",
     "title": "New reliability comparison: one additional five-day spread"
+  },
+  "qualified_release_note": "The qualified 84c1 executable has now completed owner production. The completed run and its prior qualification are reported separately.",
+  "report_url": "https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-owner-20261209-price-reliability/README.md",
+  "research": {
+    "report_url": "https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-owner-20261209-covariance/README.md",
+    "summary": "24 registered covariance-aware settings and one earlier-week election produced 1,050 matched scorecards across 42 populations. The best new exact results were 131/191 winners, 104/192 spreads and 109/192 totals. No leader or top-five slot improved; the reviewed policies remain in use.",
+    "title": "New covariance comparison: existing leaders retained"
   },
   "research_id": "v15-owner-20261209-price-reliability",
   "schema": "NFL_V15_PUBLIC_CYCLE_SUMMARY_V1"
