@@ -1,16 +1,4 @@
-# CFP championship · CFP championship
-
-## Upcoming games and issued picks
-
-The Odds API checked Kalshi winner, spread, total and alternate-line markets on Dec 8, 19:08:40 Pacific. Kickoffs, quote observations, and issues below use Los Angeles time.
-
-### Coverage gaps
-
-| Fixture | Kickoff (PT) | Markets without an issued side | Latest provider evidence |
-|---|---|---|---|
-| College Football Playoff National Championship Presented by AT&T · TBD / TBD | Jan 25, 16:30:00 | winner, spread, total | Awaiting named participants |
-
-[Open this week’s interactive game cards](https://sports-edge-lab-fbs.alv-mendizabal.chatgpt.site/#week-20) · [Today and the next seven days](../forward/week.md)
+# CFP championship
 
 [Open the live cutoff dashboard](https://sports-edge-lab-fbs.alv-mendizabal.chatgpt.site) · [Top five with features and decision rules](horizon-top-five.csv) · [Every contract, issue and coverage gap](horizon-fixtures.csv)
 
@@ -34,7 +22,35 @@ The Odds API checked Kalshi winner, spread, total and alternate-line markets on 
 
 Season-selected rules stay fixed across weeks. The top-five file also ranks the policies on each week’s own contracts. Each total uses graded 2026 games and a matched Kalshi reference. Historical model choices are retrospective.
 
+<details><summary>Earlier T−15 release and fixture evidence</summary>
 
-| Date (PT) | Game | Status | Away score | Home score |
-|---|---|---|---:|---:|
-| 2027-01-25 | TBD at TBD | pending_participants | — | — |
+[All weeks](README.md) · [Previous week](cfp-semifinals.md)
+
+2027-01-25 through 2027-01-25 Pacific · 1 fixtures · 0 finals · ESPN schedule.
+
+
+## Registered top five
+
+No games in this schedule group have a graded contract yet. [Season rankings and features](top-five.csv) · [Live FBS dashboard](https://sports-edge-lab-fbs.alv-mendizabal.chatgpt.site)
+
+## All games
+
+| Game and kickoff | Final score or status | Reviewed spread-model points and earlier forecast | Winner pick | Signed spread pick | Total pick |
+|---|---|---|---|---|---|
+| TBD vs. TBD · College Football Playoff National Championship Presented by AT&amp;T · Jan 25, 16:30:00 PT | Open CFP slot | Awaiting named teams | Awaiting teams | Awaiting teams | Awaiting teams |
+
+<details><summary>Forecast clocks, market quote and issue times, model IDs and exact-pair proof for each game</summary>
+
+| Game | Market | Policy / score source | Quote, PT | Issued, PT | Market evidence |
+|---|---|---|---|---|---|
+| TBD vs. TBD | Winner | — | — | — | awaiting participants |
+| TBD vs. TBD | Spread | — | — | — | awaiting participants |
+| TBD vs. TBD | Total | — | — | — | awaiting participants |
+
+</details>
+
+Selected model and Kalshi each choose a side on the same contract. The projected scores use the score source shown in the clock table. A missing pair remains in the fixture count.
+
+[All weeks](README.md) · [Previous week](cfp-semifinals.md)
+
+</details>

@@ -1,19 +1,5 @@
 # Week 15 · Army–Navy
 
-## Upcoming games and issued picks
-
-The Odds API checked Kalshi winner, spread, total and alternate-line markets on Dec 8, 19:08:40 Pacific. Kickoffs, quote observations, and issues below use Los Angeles time.
-
-3 issued decisions across 1 fixture. Point-threshold rules publish a direction without a side probability.
-
-| Fixture | Kickoff (PT) | Market | Reviewed pick | Contract direction | Side probability | Gross payout | Kalshi price status | Quote (PT) | Issued (PT) | Issuing policy |
-|---|---|---|---|---|---:|---:|---|---|---|---|
-| Navy at Army | Dec 12, 12:00:00 | Winner | Navy Midshipmen | NO | 54.53% | 1.79× | Current pair | Dec 8, 19:08:14 | Dec 8, 19:36:08 | `j148_886b71389d4e/blend25` |
-| Navy at Army | Dec 12, 12:00:00 | Spread | Army Black Knights +2.5 | NO | 65.53% | 1.96× | Current pair | Dec 8, 19:08:14 | Dec 8, 19:36:08 | `j148_99c2a395ee6c/gate515` |
-| Navy at Army | Dec 12, 12:00:00 | Total | Over 37.5 | YES | — | 2.04× | Current pair | Dec 8, 19:08:14 | Dec 8, 19:36:08 | `j148_99c2a395ee6c/point` |
-
-[Open this week’s interactive game cards](https://sports-edge-lab-fbs.alv-mendizabal.chatgpt.site/#week-15) · [Today and the next seven days](../forward/week.md)
-
 [Open the live cutoff dashboard](https://sports-edge-lab-fbs.alv-mendizabal.chatgpt.site) · [Top five with features and decision rules](horizon-top-five.csv) · [Every contract, issue and coverage gap](horizon-fixtures.csv)
 
 | Forecast cutoff | Market | Season-selected policy | Correct / graded | Accuracy | Matched Kalshi | Missing finals | More correct for 70% |
@@ -36,7 +22,38 @@ The Odds API checked Kalshi winner, spread, total and alternate-line markets on 
 
 Season-selected rules stay fixed across weeks. The top-five file also ranks the policies on each week’s own contracts. Each total uses graded 2026 games and a matched Kalshi reference. Historical model choices are retrospective.
 
+<details><summary>Earlier T−15 release and fixture evidence</summary>
 
-| Date (PT) | Game | Status | Away score | Home score |
-|---|---|---|---:|---:|
-| 2026-12-12 | Navy at Army | upcoming | — | — |
+[All weeks](README.md) · [Previous week](week-14.md) · [Next week](week-16.md)
+
+2026-12-12 through 2026-12-12 Pacific · 1 fixtures · 0 finals · NCAA schedule.
+
+
+## Registered top five
+
+No games in this schedule group have a graded contract yet. [Season rankings and features](top-five.csv) · [Live FBS dashboard](https://sports-edge-lab-fbs.alv-mendizabal.chatgpt.site)
+
+## All games
+
+| Game and kickoff | Final score or status | Reviewed spread-model points and earlier forecast | Winner pick | Signed spread pick | Total pick |
+|---|---|---|---|---|---|
+| Navy vs. Army · Dec 12, 12:00:00 PT | Scheduled | Navy 25.2 · Army 29.1 · <details><summary>Earlier score forecast</summary>Navy 24.8 · Army 25.8 · Navy 50.9% · Earlier score model · V148 football ridge, local score distribution</details> | Navy Midshipmen · 55.0% · 1.79× | Army Black Knights +2.5 · 65.5% · 2.00× | Over 37.5 · 2.04× |
+
+<details><summary>Forecast clocks, market quote and issue times, model IDs and exact-pair proof for each game</summary>
+
+| Game | Market | Policy / score source | Quote, PT | Issued, PT | Market evidence |
+|---|---|---|---|---|---|
+| Navy vs. Army | Score forecast | V148 football ridge, local score distribution | Input Dec 5, 16:56:20 PT | — | earlier frozen forecast · committed Dec 5, 16:56:20 PT |
+| Navy vs. Army | Winner | j148_886b71389d4e/blend25 | Dec 8, 19:59:14 PT | Dec 8, 19:59:31 PT | live pair |
+| Navy vs. Army | Spread | j148_99c2a395ee6c/gate515 | Dec 8, 19:59:14 PT | Dec 8, 19:59:31 PT | live pair |
+| Navy vs. Army | Total | j148_99c2a395ee6c/point | Dec 8, 19:59:14 PT | Dec 8, 19:59:31 PT | live pair |
+
+| Navy vs. Army | Reviewed spread component | Joint148 book_form ridge since 2020 | Dec 7, 12:00:00 PT | Dec 8, 19:59:31 PT | Score component of the t5d reviewed spread rule · source held by — |
+
+</details>
+
+Selected model and Kalshi each choose a side on the same contract. The projected scores use the score source shown in the clock table. A missing pair remains in the fixture count.
+
+[All weeks](README.md) · [Previous week](week-14.md) · [Next week](week-16.md)
+
+</details>
