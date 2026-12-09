@@ -1,0 +1,48 @@
+{
+  "id": "FBS_V183_RECEPTION_233_236_R1",
+  "registration_commit": "25e3f5ff910e44ee09250093f69a7a1240ea1c35",
+  "registered_utc": "2026-12-09T03:30:20Z",
+  "recovered_before": "2026-12-09T03:36:22Z",
+  "cohort_fixtures": 759,
+  "official_completed": 901,
+  "eligible_contract_rows": 6125,
+  "settings": 14,
+  "market_panels": 9,
+  "paired_scorecards": 126,
+  "new_signed_decisions": 85750,
+  "revalidated_old_signed_calls": 1212750,
+  "total_expanded_signed_calls": 1298500,
+  "source_rows": [
+    233,
+    234,
+    235,
+    236
+  ],
+  "base_refits": 0,
+  "paid_requests": 0,
+  "independently_graded_after_election": 0,
+  "elected_complete_history": {
+    "graded": 749,
+    "correct": 573,
+    "kalshi_correct": 561,
+    "prior_incumbent_correct": 571,
+    "signed_ballot_sha256": "c2d4296158d147f0cb755728c67c9b2624caa47d45be688a35480fab3a91d852",
+    "quote_anchors_verified": 749,
+    "max_probability_rounding_error": 4.991674851240191e-10,
+    "fixture_order": "ascending game_id"
+  },
+  "expanded_ballot_set_sha256": "cf35b9cfbf13a172f4851e7a3839814eb56b9c4680f030a11ccbfa4b98c6f622",
+  "inputs": {
+    "release/horizon-contracts.csv.gz": "6e72799260c425a9a659603962a9cac6c62bc5e1ccff064f1ee5f16b3c8b0542",
+    "model_work/full/horizon-inputs.json.gz": "05745840fd7f95f5015a8aae8fcb33f9aef0b8b818e00483ac6430c33f74cbb0",
+    "model_work/full/horizons.json": "958104bc98d39a98c02680e4962aa90d8d8f10a293cf9ca69c265cb1e565aaa3",
+    "release/recovered/reviewed/cross226-227/inputs.json.gz": "5bf19e5be882443fd38a182964e9fbaedf4e52c3ec14d4ff01f3fe4b295023ee"
+  },
+  "evidence_sha256": {
+    "registration.json": "3ce8bd961c6a57919e0a1e052a86869fabe198324e85ed9fda6c6c68202e3544",
+    "scorecards.csv": "623b3107d832aa3d8044ba795ccc4db36ea22d3e4454076f137dde06fa9b96b3",
+    "decisions.csv.gz": "444cc2a2965dfbc8a06f6cabbb3fbe3c6824a5eacf7706bb9d75f15175f8b762",
+    "registered-ballot-aliases.csv": "839334b3ecfb450c7e1286a1402d22fdefaf3bd3768150138cc2096a23a4c5d8",
+    "replay.py": "c182e5f911cf95cb4e19b689c026c1deb871d7ac4a8cf1c540383cac0682d332"
+  }
+}

@@ -48,3 +48,6 @@ Of 1,984 missing early cells, 1,679 lacked a positive-size two-sided offer in th
 ## Exact observed prices, held validation and follow-up studies
 
 The all-season outright forecast with its registered football fallback scored **706/901**. The paired spread and total comparison closest to T−15 covers every final, with **498/901 spreads** and **480/901 totals**. The official certified exact comparison has a different denominator for each market. [All 901 outright results](../2026-12-08-three-market-matched/README.md) · [Reviewed policies and matched 95% intervals](matched-validation.csv) · [Held 2026 performance using 2025-only model selection](exact-clock-and-held-evaluation.md)
+
+- [Rank on observed exact-clock prices](exact-observed-ballot-ranking.md)
+- [FBS receiving test for transfer records 233–236](receiving-233-236/README.md)
