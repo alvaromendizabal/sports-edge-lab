@@ -1,3 +1,9 @@
+## NFL · December 8, 8:45 p.m. Pacific board and qualified owner release
+
+Fifteen games have 45 dated winner, spread and total issues. The new strict one-day spread leader went 106/185 against 97/185 for Kalshi on those same contracts. The owner release `f9193fd33489` completed cold and warm SageMaker qualification in 7/7 stages and 61/61 substages.
+
+[Current picks and quote times](upcoming-game-cards/README.md) · [Guarded launch and matched validation](research/v15-owner-20261208-line-movement/README.md) · [All weeks](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/weekly-matchups.html)
+
 ## NFL · December 8–15, 2026
 
 All 15 upcoming games have issued winner, spread and total selections. The December 8 paid sweep checked 79 linked event IDs at 4:02 p.m. Pacific. The board gives the original quote and issue clock for every selection.
