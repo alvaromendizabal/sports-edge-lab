@@ -42,27 +42,27 @@ nearest,T-1d,spread,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,True
 nearest,T-1d,spread,2,2026-09-14T07:00:00Z,15,2026-09-14T03:33:28.607784Z,Fixed shorter-payout Kalshi,True
 nearest,T-1d,spread,3,2026-09-21T07:00:00Z,31,2026-09-21T03:59:24.638463Z,Fixed shorter-payout Kalshi,True
 nearest,T-1d,spread,4,2026-09-28T07:00:00Z,47,2026-09-28T03:59:26.563391Z,Error distribution / median / empirical / unconditional / prior 8 / sport 1 / YES 0.50,True
-nearest,T-1d,spread,5,2026-10-05T07:00:00Z,63,2026-10-05T03:47:40.718595Z,Error distribution / F / robust / unconditional / prior 8 / sport 0.75 / YES 0.50,True
-nearest,T-1d,spread,6,2026-10-12T07:00:00Z,78,2026-10-12T03:51:28.734376Z,Error distribution / F / raw / unconditional / prior 0 / sport 0.75 / YES 0.55,True
-nearest,T-1d,spread,7,2026-10-19T07:00:00Z,92,2026-10-19T03:51:41.810185Z,Error distribution / F / empirical / team / prior 32 / sport 0.75 / YES 0.55,True
-nearest,T-1d,spread,8,2026-10-26T07:00:00Z,106,2026-10-26T03:21:25.078455Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.55,True
-nearest,T-1d,spread,9,2026-11-02T08:00:00Z,120,2026-11-02T04:29:23.590849Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.55,True
+nearest,T-1d,spread,5,2026-10-05T07:00:00Z,63,2026-10-05T03:47:40.718595Z,Error distribution / median / empirical / unconditional / prior 8 / sport 1 / YES 0.55,True
+nearest,T-1d,spread,6,2026-10-12T07:00:00Z,78,2026-10-12T03:51:28.734376Z,Error distribution / R / empirical / location / prior 32 / sport 0.75 / YES 0.55,True
+nearest,T-1d,spread,7,2026-10-19T07:00:00Z,92,2026-10-19T03:51:41.810185Z,Error distribution / F / empirical / location / prior 32 / sport 1 / YES 0.55,True
+nearest,T-1d,spread,8,2026-10-26T07:00:00Z,106,2026-10-26T03:21:25.078455Z,Error distribution / R / empirical / location / prior 32 / sport 0.75 / YES 0.55,True
+nearest,T-1d,spread,9,2026-11-02T08:00:00Z,120,2026-11-02T04:29:23.590849Z,Error distribution / F / robust / location / prior 32 / sport 1 / YES 0.55,True
 nearest,T-1d,spread,10,2026-11-09T08:00:00Z,135,2026-11-09T04:45:22.241575Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.55,True
-nearest,T-1d,spread,11,2026-11-16T08:00:00Z,149,2026-11-16T04:29:19.703549Z,Error distribution / O / empirical / unconditional / prior 8 / sport 1 / YES 0.45,True
-nearest,T-1d,spread,12,2026-11-23T08:00:00Z,162,2026-11-23T04:29:24.206859Z,Error distribution / O / empirical / unconditional / prior 8 / sport 1 / YES 0.45,True
-nearest,T-1d,spread,13,2026-11-30T08:00:00Z,178,2026-11-30T04:25:25.920425Z,Error distribution / O / empirical / unconditional / prior 8 / sport 1 / YES 0.45,True
+nearest,T-1d,spread,11,2026-11-16T08:00:00Z,149,2026-11-16T04:29:19.703549Z,Error distribution / O / empirical / location / prior 32 / sport 1 / YES 0.45,True
+nearest,T-1d,spread,12,2026-11-23T08:00:00Z,162,2026-11-23T04:29:24.206859Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.55,True
+nearest,T-1d,spread,13,2026-11-30T08:00:00Z,178,2026-11-30T04:25:25.920425Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.55,True
 nearest,T-1d,total,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,True
 nearest,T-1d,total,2,2026-09-14T07:00:00Z,15,2026-09-14T03:20:28.429656Z,Fixed shorter-payout Kalshi,True
 nearest,T-1d,total,3,2026-09-21T07:00:00Z,31,2026-09-21T02:47:34.511999Z,Fixed shorter-payout Kalshi,True
-nearest,T-1d,total,4,2026-09-28T07:00:00Z,47,2026-09-28T03:29:36.493622Z,Error distribution / F / empirical / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
-nearest,T-1d,total,5,2026-10-05T07:00:00Z,63,2026-10-05T03:07:37.128280Z,Error distribution / F / empirical / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
-nearest,T-1d,total,6,2026-10-12T07:00:00Z,78,2026-10-12T03:25:28.667673Z,Error distribution / F / empirical / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
-nearest,T-1d,total,7,2026-10-19T07:00:00Z,92,2026-10-19T03:51:31.826814Z,Error distribution / F / empirical / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
-nearest,T-1d,total,8,2026-10-26T07:00:00Z,106,2026-10-26T03:21:35.053475Z,Error distribution / F / robust / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
-nearest,T-1d,total,9,2026-11-02T08:00:00Z,120,2026-11-02T04:29:18.550263Z,Error distribution / F / empirical / location / prior 32 / sport 1 / YES 0.45 / inverted sport,True
-nearest,T-1d,total,10,2026-11-09T08:00:00Z,135,2026-11-09T04:35:32.074422Z,Error distribution / F / empirical / location / prior 32 / sport 1 / YES 0.45 / inverted sport,True
+nearest,T-1d,total,4,2026-09-28T07:00:00Z,47,2026-09-28T03:29:36.493622Z,Error distribution / R / raw / unconditional / prior 0 / sport 0.75 / YES 0.45,True
+nearest,T-1d,total,5,2026-10-05T07:00:00Z,63,2026-10-05T03:07:37.128280Z,Error distribution / F / empirical / location / prior 32 / sport 0.75 / YES 0.45 / inverted sport,True
+nearest,T-1d,total,6,2026-10-12T07:00:00Z,78,2026-10-12T03:25:28.667673Z,Error distribution / F / empirical / unconditional / prior 32 / sport 1 / YES 0.50 / inverted sport,True
+nearest,T-1d,total,7,2026-10-19T07:00:00Z,92,2026-10-19T03:51:31.826814Z,Error distribution / F / empirical / location / prior 32 / sport 0.75 / YES 0.45 / inverted sport,True
+nearest,T-1d,total,8,2026-10-26T07:00:00Z,106,2026-10-26T03:21:35.053475Z,Error distribution / F / empirical / location / prior 8 / sport 0.75 / YES 0.50 / inverted sport,True
+nearest,T-1d,total,9,2026-11-02T08:00:00Z,120,2026-11-02T04:29:18.550263Z,Error distribution / F / raw / unconditional / prior 0 / sport 1 / YES 0.45 / inverted sport,True
+nearest,T-1d,total,10,2026-11-09T08:00:00Z,135,2026-11-09T04:35:32.074422Z,Error distribution / F / raw / unconditional / prior 0 / sport 1 / YES 0.45 / inverted sport,True
 nearest,T-1d,total,11,2026-11-16T08:00:00Z,149,2026-11-16T04:12:34.599291Z,Error distribution / F / empirical / location / prior 32 / sport 1 / YES 0.45 / inverted sport,True
-nearest,T-1d,total,12,2026-11-23T08:00:00Z,162,2026-11-23T04:29:24.351007Z,Error distribution / F / empirical / location / prior 32 / sport 1 / YES 0.45 / inverted sport,True
+nearest,T-1d,total,12,2026-11-23T08:00:00Z,162,2026-11-23T04:29:24.351007Z,Error distribution / F / raw / unconditional / prior 0 / sport 1 / YES 0.45 / inverted sport,True
 nearest,T-1d,total,13,2026-11-30T08:00:00Z,178,2026-11-30T04:25:26.055134Z,Error distribution / F / raw / unconditional / prior 0 / sport 1 / YES 0.45 / inverted sport,True
 nearest,T-1d,winner,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,True
 nearest,T-1d,winner,2,2026-09-14T07:00:00Z,15,2026-09-14T03:35:49.285491Z,Fixed shorter-payout Kalshi,True
@@ -81,19 +81,19 @@ nearest,T-1h,spread,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,True
 nearest,T-1h,spread,2,2026-09-14T07:00:00Z,15,2026-09-14T03:33:28.607784Z,Fixed shorter-payout Kalshi,True
 nearest,T-1h,spread,3,2026-09-21T07:00:00Z,31,2026-09-21T03:59:24.638463Z,Fixed shorter-payout Kalshi,True
 nearest,T-1h,spread,4,2026-09-28T07:00:00Z,47,2026-09-28T03:59:26.563391Z,Error distribution / median / empirical / unconditional / prior 8 / sport 1 / YES 0.50,True
-nearest,T-1h,spread,5,2026-10-05T07:00:00Z,63,2026-10-05T03:47:40.755095Z,Error distribution / MAE mixture / empirical / location / prior 8 / sport 0.75 / YES 0.50,True
-nearest,T-1h,spread,6,2026-10-12T07:00:00Z,78,2026-10-12T03:51:28.734376Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.55,True
-nearest,T-1h,spread,7,2026-10-19T07:00:00Z,92,2026-10-19T03:51:41.801850Z,Error distribution / F / empirical / team / prior 32 / sport 0.75 / YES 0.55,True
+nearest,T-1h,spread,5,2026-10-05T07:00:00Z,63,2026-10-05T03:47:40.755095Z,Error distribution / median / empirical / unconditional / prior 8 / sport 1 / YES 0.55,True
+nearest,T-1h,spread,6,2026-10-12T07:00:00Z,78,2026-10-12T03:51:28.734376Z,Error distribution / F / empirical / unconditional / prior 8 / sport 1 / YES 0.55,True
+nearest,T-1h,spread,7,2026-10-19T07:00:00Z,92,2026-10-19T03:51:41.801850Z,Error distribution / F / empirical / location / prior 32 / sport 1 / YES 0.55,True
 nearest,T-1h,spread,8,2026-10-26T07:00:00Z,106,2026-10-26T03:21:25.078455Z,Error distribution / R / empirical / location / prior 32 / sport 0.75 / YES 0.55,True
-nearest,T-1h,spread,9,2026-11-02T08:00:00Z,120,2026-11-02T04:29:23.590849Z,Error distribution / F / empirical / location / prior 8 / sport 0.75 / YES 0.55,True
-nearest,T-1h,spread,10,2026-11-09T08:00:00Z,135,2026-11-09T04:45:22.241575Z,Error distribution / F / empirical / location / prior 8 / sport 0.75 / YES 0.55,True
-nearest,T-1h,spread,11,2026-11-16T08:00:00Z,149,2026-11-16T04:29:19.703549Z,Error distribution / F / robust / team / prior 8 / sport 0.75 / YES 0.45,True
-nearest,T-1h,spread,12,2026-11-23T08:00:00Z,162,2026-11-23T04:29:24.236323Z,Error distribution / F / robust / team / prior 8 / sport 0.75 / YES 0.45,True
-nearest,T-1h,spread,13,2026-11-30T08:00:00Z,178,2026-11-30T04:25:25.981383Z,Error distribution / F / robust / team / prior 8 / sport 0.75 / YES 0.45,True
+nearest,T-1h,spread,9,2026-11-02T08:00:00Z,120,2026-11-02T04:29:23.590849Z,Error distribution / F / robust / location / prior 32 / sport 1 / YES 0.55,True
+nearest,T-1h,spread,10,2026-11-09T08:00:00Z,135,2026-11-09T04:45:22.241575Z,Error distribution / F / empirical / unconditional / prior 8 / sport 1 / YES 0.55,True
+nearest,T-1h,spread,11,2026-11-16T08:00:00Z,149,2026-11-16T04:29:19.703549Z,Error distribution / F / empirical / unconditional / prior 8 / sport 1 / YES 0.55,True
+nearest,T-1h,spread,12,2026-11-23T08:00:00Z,162,2026-11-23T04:29:24.236323Z,Error distribution / F / empirical / unconditional / prior 8 / sport 1 / YES 0.55,True
+nearest,T-1h,spread,13,2026-11-30T08:00:00Z,178,2026-11-30T04:25:25.981383Z,Error distribution / F / empirical / unconditional / prior 8 / sport 1 / YES 0.55,True
 nearest,T-1h,total,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,True
 nearest,T-1h,total,2,2026-09-14T07:00:00Z,15,2026-09-14T03:20:28.429656Z,Fixed shorter-payout Kalshi,True
 nearest,T-1h,total,3,2026-09-21T07:00:00Z,31,2026-09-21T02:47:34.524557Z,Fixed shorter-payout Kalshi,True
-nearest,T-1h,total,4,2026-09-28T07:00:00Z,47,2026-09-28T03:29:36.493622Z,Error distribution / F / raw / unconditional / prior 0 / sport 0.75 / YES 0.45 / inverted sport,True
+nearest,T-1h,total,4,2026-09-28T07:00:00Z,47,2026-09-28T03:29:36.493622Z,Error distribution / R / raw / unconditional / prior 0 / sport 0.75 / YES 0.45,True
 nearest,T-1h,total,5,2026-10-05T07:00:00Z,63,2026-10-05T03:36:47.133220Z,Error distribution / F / robust / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
 nearest,T-1h,total,6,2026-10-12T07:00:00Z,78,2026-10-12T03:25:28.667673Z,Error distribution / F / robust / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
 nearest,T-1h,total,7,2026-10-19T07:00:00Z,92,2026-10-19T03:51:31.826814Z,Error distribution / F / robust / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
@@ -102,7 +102,7 @@ nearest,T-1h,total,9,2026-11-02T08:00:00Z,120,2026-11-02T04:29:18.550263Z,Error 
 nearest,T-1h,total,10,2026-11-09T08:00:00Z,135,2026-11-09T04:35:32.074422Z,Error distribution / F / robust / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
 nearest,T-1h,total,11,2026-11-16T08:00:00Z,149,2026-11-16T04:12:34.599291Z,Error distribution / F / robust / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
 nearest,T-1h,total,12,2026-11-23T08:00:00Z,162,2026-11-23T04:29:24.304957Z,Error distribution / F / robust / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
-nearest,T-1h,total,13,2026-11-30T08:00:00Z,178,2026-11-30T04:25:26.077698Z,Error distribution / O / robust / location / prior 8 / sport 0.75 / YES 0.45,True
+nearest,T-1h,total,13,2026-11-30T08:00:00Z,178,2026-11-30T04:25:26.077698Z,Error distribution / R / empirical / unconditional / prior 32 / sport 0.75 / YES 0.45,True
 nearest,T-1h,winner,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,True
 nearest,T-1h,winner,2,2026-09-14T07:00:00Z,15,2026-09-14T03:35:49.285491Z,Fixed shorter-payout Kalshi,True
 nearest,T-1h,winner,3,2026-09-21T07:00:00Z,31,2026-09-21T04:00:25.238619Z,Fixed shorter-payout Kalshi,True
@@ -250,28 +250,28 @@ ontime-first,T-1d,spread,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,T
 ontime-first,T-1d,spread,2,2026-09-14T07:00:00Z,15,2026-09-14T03:33:28.607784Z,Fixed shorter-payout Kalshi,True
 ontime-first,T-1d,spread,3,2026-09-21T07:00:00Z,31,2026-09-21T03:59:24.638463Z,Fixed shorter-payout Kalshi,True
 ontime-first,T-1d,spread,4,2026-09-28T07:00:00Z,47,2026-09-28T03:59:26.563391Z,Error distribution / median / empirical / unconditional / prior 8 / sport 1 / YES 0.50,True
-ontime-first,T-1d,spread,5,2026-10-05T07:00:00Z,63,2026-10-05T03:47:40.718595Z,Error distribution / F / robust / unconditional / prior 8 / sport 0.75 / YES 0.50,True
-ontime-first,T-1d,spread,6,2026-10-12T07:00:00Z,78,2026-10-12T03:51:28.734376Z,Error distribution / F / raw / unconditional / prior 0 / sport 0.75 / YES 0.55,True
-ontime-first,T-1d,spread,7,2026-10-19T07:00:00Z,92,2026-10-19T03:51:41.810185Z,Error distribution / F / empirical / team / prior 32 / sport 0.75 / YES 0.55,True
-ontime-first,T-1d,spread,8,2026-10-26T07:00:00Z,106,2026-10-26T03:21:25.078455Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.55,True
-ontime-first,T-1d,spread,9,2026-11-02T08:00:00Z,120,2026-11-02T04:29:23.590849Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.55,True
+ontime-first,T-1d,spread,5,2026-10-05T07:00:00Z,63,2026-10-05T03:47:40.718595Z,Error distribution / median / empirical / unconditional / prior 8 / sport 1 / YES 0.55,True
+ontime-first,T-1d,spread,6,2026-10-12T07:00:00Z,78,2026-10-12T03:51:28.734376Z,Error distribution / R / empirical / location / prior 32 / sport 0.75 / YES 0.55,True
+ontime-first,T-1d,spread,7,2026-10-19T07:00:00Z,92,2026-10-19T03:51:41.810185Z,Error distribution / F / empirical / location / prior 32 / sport 1 / YES 0.55,True
+ontime-first,T-1d,spread,8,2026-10-26T07:00:00Z,106,2026-10-26T03:21:25.078455Z,Error distribution / R / empirical / location / prior 32 / sport 0.75 / YES 0.55,True
+ontime-first,T-1d,spread,9,2026-11-02T08:00:00Z,120,2026-11-02T04:29:23.590849Z,Error distribution / F / robust / location / prior 32 / sport 1 / YES 0.55,True
 ontime-first,T-1d,spread,10,2026-11-09T08:00:00Z,135,2026-11-09T04:45:22.241575Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.55,True
-ontime-first,T-1d,spread,11,2026-11-16T08:00:00Z,149,2026-11-16T04:29:19.703549Z,Error distribution / O / empirical / unconditional / prior 8 / sport 1 / YES 0.45,True
-ontime-first,T-1d,spread,12,2026-11-23T08:00:00Z,162,2026-11-23T04:29:24.206859Z,Error distribution / O / empirical / unconditional / prior 8 / sport 1 / YES 0.45,True
+ontime-first,T-1d,spread,11,2026-11-16T08:00:00Z,149,2026-11-16T04:29:19.703549Z,Error distribution / O / empirical / location / prior 32 / sport 1 / YES 0.45,True
+ontime-first,T-1d,spread,12,2026-11-23T08:00:00Z,162,2026-11-23T04:29:24.206859Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.55,True
 ontime-first,T-1d,spread,13,2026-11-25T00:26:58Z,163,2026-11-24T04:25:30.028581Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.55,True
 ontime-first,T-1d,total,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,True
 ontime-first,T-1d,total,2,2026-09-14T07:00:00Z,15,2026-09-14T03:20:28.429656Z,Fixed shorter-payout Kalshi,True
 ontime-first,T-1d,total,3,2026-09-21T07:00:00Z,31,2026-09-21T02:47:34.511999Z,Fixed shorter-payout Kalshi,True
-ontime-first,T-1d,total,4,2026-09-28T07:00:00Z,47,2026-09-28T03:29:36.493622Z,Error distribution / F / empirical / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
-ontime-first,T-1d,total,5,2026-10-05T07:00:00Z,63,2026-10-05T03:07:37.128280Z,Error distribution / F / empirical / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
-ontime-first,T-1d,total,6,2026-10-12T07:00:00Z,78,2026-10-12T03:25:28.667673Z,Error distribution / F / empirical / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
-ontime-first,T-1d,total,7,2026-10-19T07:00:00Z,92,2026-10-19T03:51:31.826814Z,Error distribution / F / empirical / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
-ontime-first,T-1d,total,8,2026-10-26T07:00:00Z,106,2026-10-26T03:21:35.053475Z,Error distribution / F / robust / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
-ontime-first,T-1d,total,9,2026-11-02T08:00:00Z,120,2026-11-02T04:29:18.550263Z,Error distribution / F / empirical / location / prior 32 / sport 1 / YES 0.45 / inverted sport,True
-ontime-first,T-1d,total,10,2026-11-09T08:00:00Z,135,2026-11-09T04:35:32.074422Z,Error distribution / F / empirical / location / prior 32 / sport 1 / YES 0.45 / inverted sport,True
+ontime-first,T-1d,total,4,2026-09-28T07:00:00Z,47,2026-09-28T03:29:36.493622Z,Error distribution / R / raw / unconditional / prior 0 / sport 0.75 / YES 0.45,True
+ontime-first,T-1d,total,5,2026-10-05T07:00:00Z,63,2026-10-05T03:07:37.128280Z,Error distribution / F / empirical / location / prior 32 / sport 0.75 / YES 0.45 / inverted sport,True
+ontime-first,T-1d,total,6,2026-10-12T07:00:00Z,78,2026-10-12T03:25:28.667673Z,Error distribution / F / empirical / unconditional / prior 32 / sport 1 / YES 0.50 / inverted sport,True
+ontime-first,T-1d,total,7,2026-10-19T07:00:00Z,92,2026-10-19T03:51:31.826814Z,Error distribution / F / empirical / location / prior 32 / sport 0.75 / YES 0.45 / inverted sport,True
+ontime-first,T-1d,total,8,2026-10-26T07:00:00Z,106,2026-10-26T03:21:35.053475Z,Error distribution / F / empirical / location / prior 8 / sport 0.75 / YES 0.50 / inverted sport,True
+ontime-first,T-1d,total,9,2026-11-02T08:00:00Z,120,2026-11-02T04:29:18.550263Z,Error distribution / F / raw / unconditional / prior 0 / sport 1 / YES 0.45 / inverted sport,True
+ontime-first,T-1d,total,10,2026-11-09T08:00:00Z,135,2026-11-09T04:35:32.074422Z,Error distribution / F / raw / unconditional / prior 0 / sport 1 / YES 0.45 / inverted sport,True
 ontime-first,T-1d,total,11,2026-11-16T08:00:00Z,149,2026-11-16T04:12:34.599291Z,Error distribution / F / empirical / location / prior 32 / sport 1 / YES 0.45 / inverted sport,True
-ontime-first,T-1d,total,12,2026-11-23T08:00:00Z,162,2026-11-23T04:29:24.351007Z,Error distribution / F / empirical / location / prior 32 / sport 1 / YES 0.45 / inverted sport,True
-ontime-first,T-1d,total,13,2026-11-25T00:26:58Z,163,2026-11-24T04:23:24.130514Z,Error distribution / F / empirical / location / prior 32 / sport 1 / YES 0.45 / inverted sport,True
+ontime-first,T-1d,total,12,2026-11-23T08:00:00Z,162,2026-11-23T04:29:24.351007Z,Error distribution / F / raw / unconditional / prior 0 / sport 1 / YES 0.45 / inverted sport,True
+ontime-first,T-1d,total,13,2026-11-25T00:26:58Z,163,2026-11-24T04:23:24.130514Z,Error distribution / F / raw / unconditional / prior 0 / sport 1 / YES 0.45 / inverted sport,True
 ontime-first,T-1d,winner,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,True
 ontime-first,T-1d,winner,2,2026-09-14T07:00:00Z,15,2026-09-14T03:35:49.285491Z,Fixed shorter-payout Kalshi,True
 ontime-first,T-1d,winner,3,2026-09-21T07:00:00Z,31,2026-09-21T04:00:25.238619Z,Fixed shorter-payout Kalshi,True
@@ -289,19 +289,19 @@ ontime-first,T-1h,spread,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,T
 ontime-first,T-1h,spread,2,2026-09-14T07:00:00Z,15,2026-09-14T03:33:28.607784Z,Fixed shorter-payout Kalshi,True
 ontime-first,T-1h,spread,3,2026-09-21T07:00:00Z,31,2026-09-21T03:59:24.638463Z,Fixed shorter-payout Kalshi,True
 ontime-first,T-1h,spread,4,2026-09-28T07:00:00Z,47,2026-09-28T03:59:26.563391Z,Error distribution / median / empirical / unconditional / prior 8 / sport 1 / YES 0.50,True
-ontime-first,T-1h,spread,5,2026-10-05T07:00:00Z,63,2026-10-05T03:47:40.755095Z,Error distribution / MAE mixture / empirical / location / prior 8 / sport 0.75 / YES 0.50,True
-ontime-first,T-1h,spread,6,2026-10-12T07:00:00Z,78,2026-10-12T03:51:28.734376Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.55,True
-ontime-first,T-1h,spread,7,2026-10-19T07:00:00Z,92,2026-10-19T03:51:41.810185Z,Error distribution / F / empirical / team / prior 32 / sport 0.75 / YES 0.55,True
+ontime-first,T-1h,spread,5,2026-10-05T07:00:00Z,63,2026-10-05T03:47:40.755095Z,Error distribution / median / empirical / unconditional / prior 8 / sport 1 / YES 0.55,True
+ontime-first,T-1h,spread,6,2026-10-12T07:00:00Z,78,2026-10-12T03:51:28.734376Z,Error distribution / F / empirical / unconditional / prior 8 / sport 1 / YES 0.55,True
+ontime-first,T-1h,spread,7,2026-10-19T07:00:00Z,92,2026-10-19T03:51:41.810185Z,Error distribution / F / empirical / location / prior 32 / sport 1 / YES 0.55,True
 ontime-first,T-1h,spread,8,2026-10-26T07:00:00Z,106,2026-10-26T03:21:25.078455Z,Error distribution / R / empirical / location / prior 32 / sport 0.75 / YES 0.55,True
-ontime-first,T-1h,spread,9,2026-11-02T08:00:00Z,120,2026-11-02T04:29:23.590849Z,Error distribution / F / empirical / location / prior 8 / sport 0.75 / YES 0.55,True
-ontime-first,T-1h,spread,10,2026-11-09T08:00:00Z,135,2026-11-09T04:45:22.241575Z,Error distribution / F / empirical / location / prior 8 / sport 0.75 / YES 0.55,True
-ontime-first,T-1h,spread,11,2026-11-16T08:00:00Z,149,2026-11-16T04:29:19.703549Z,Error distribution / F / robust / team / prior 8 / sport 0.75 / YES 0.45,True
-ontime-first,T-1h,spread,12,2026-11-23T08:00:00Z,162,2026-11-23T04:29:24.236323Z,Error distribution / F / robust / team / prior 8 / sport 0.75 / YES 0.45,True
-ontime-first,T-1h,spread,13,2026-11-25T00:26:58Z,163,2026-11-24T04:25:30.028581Z,Error distribution / F / robust / team / prior 8 / sport 0.75 / YES 0.45,True
+ontime-first,T-1h,spread,9,2026-11-02T08:00:00Z,120,2026-11-02T04:29:23.590849Z,Error distribution / F / robust / location / prior 32 / sport 1 / YES 0.55,True
+ontime-first,T-1h,spread,10,2026-11-09T08:00:00Z,135,2026-11-09T04:45:22.241575Z,Error distribution / F / empirical / unconditional / prior 8 / sport 1 / YES 0.55,True
+ontime-first,T-1h,spread,11,2026-11-16T08:00:00Z,149,2026-11-16T04:29:19.703549Z,Error distribution / F / empirical / unconditional / prior 8 / sport 1 / YES 0.55,True
+ontime-first,T-1h,spread,12,2026-11-23T08:00:00Z,162,2026-11-23T04:29:24.236323Z,Error distribution / F / empirical / unconditional / prior 8 / sport 1 / YES 0.55,True
+ontime-first,T-1h,spread,13,2026-11-25T00:26:58Z,163,2026-11-24T04:25:30.028581Z,Error distribution / F / empirical / unconditional / prior 8 / sport 1 / YES 0.55,True
 ontime-first,T-1h,total,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,True
 ontime-first,T-1h,total,2,2026-09-14T07:00:00Z,15,2026-09-14T03:20:28.429656Z,Fixed shorter-payout Kalshi,True
 ontime-first,T-1h,total,3,2026-09-21T07:00:00Z,31,2026-09-21T02:47:34.524557Z,Fixed shorter-payout Kalshi,True
-ontime-first,T-1h,total,4,2026-09-28T07:00:00Z,47,2026-09-28T03:29:36.493622Z,Error distribution / F / raw / unconditional / prior 0 / sport 0.75 / YES 0.45 / inverted sport,True
+ontime-first,T-1h,total,4,2026-09-28T07:00:00Z,47,2026-09-28T03:29:36.493622Z,Error distribution / R / raw / unconditional / prior 0 / sport 0.75 / YES 0.45,True
 ontime-first,T-1h,total,5,2026-10-05T07:00:00Z,63,2026-10-05T03:36:47.133220Z,Error distribution / F / robust / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
 ontime-first,T-1h,total,6,2026-10-12T07:00:00Z,78,2026-10-12T03:25:28.667673Z,Error distribution / F / robust / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
 ontime-first,T-1h,total,7,2026-10-19T07:00:00Z,92,2026-10-19T03:51:31.826814Z,Error distribution / F / robust / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
@@ -462,46 +462,46 @@ strict,T-1d,spread,2,2026-09-14T07:00:00Z,15,2026-09-14T03:33:28.607784Z,Fixed s
 strict,T-1d,spread,3,2026-09-21T07:00:00Z,31,2026-09-21T03:59:24.638463Z,Fixed shorter-payout Kalshi,True
 strict,T-1d,spread,4,2026-09-28T07:00:00Z,46,2026-09-28T03:59:26.563391Z,Error distribution / R / empirical / unconditional / prior 8 / sport 1 / YES 0.50,True
 strict,T-1d,spread,5,2026-10-05T07:00:00Z,61,2026-10-05T03:47:40.718595Z,Error distribution / R / empirical / team / prior 8 / sport 1 / YES 0.50,True
-strict,T-1d,spread,6,2026-10-12T07:00:00Z,75,2026-10-12T03:51:28.734376Z,Error distribution / R / robust / team / prior 8 / sport 1 / YES 0.50,True
-strict,T-1d,spread,7,2026-10-19T07:00:00Z,88,2026-10-19T03:51:41.810185Z,Error distribution / F / empirical / team / prior 32 / sport 0.75 / YES 0.55,True
-strict,T-1d,spread,8,2026-10-26T07:00:00Z,102,2026-10-26T03:21:25.078455Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.55,True
-strict,T-1d,spread,9,2026-11-02T08:00:00Z,115,2026-11-02T04:29:23.590849Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.55,True
+strict,T-1d,spread,6,2026-10-12T07:00:00Z,75,2026-10-12T03:51:28.734376Z,Error distribution / R / empirical / location / prior 32 / sport 0.75 / YES 0.55,True
+strict,T-1d,spread,7,2026-10-19T07:00:00Z,88,2026-10-19T03:51:41.810185Z,Error distribution / F / robust / location / prior 32 / sport 1 / YES 0.55,True
+strict,T-1d,spread,8,2026-10-26T07:00:00Z,102,2026-10-26T03:21:25.078455Z,Error distribution / R / empirical / location / prior 32 / sport 0.75 / YES 0.55,True
+strict,T-1d,spread,9,2026-11-02T08:00:00Z,115,2026-11-02T04:29:23.590849Z,Error distribution / F / robust / location / prior 32 / sport 1 / YES 0.55,True
 strict,T-1d,spread,10,2026-11-09T08:00:00Z,129,2026-11-09T04:45:22.241575Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.55,True
 strict,T-1d,spread,11,2026-11-16T08:00:00Z,143,2026-11-16T04:29:19.703549Z,Error distribution / O / empirical / location / prior 32 / sport 1 / YES 0.45,True
-strict,T-1d,spread,12,2026-11-23T08:00:00Z,154,2026-11-23T04:29:24.206859Z,Error distribution / O / empirical / location / prior 32 / sport 1 / YES 0.45,True
-strict,T-1d,spread,13,2026-11-25T00:26:58.370140Z,155,2026-11-24T04:25:30.028581Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.55,True
+strict,T-1d,spread,12,2026-11-23T08:00:00Z,155,2026-11-23T04:29:24.206859Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.55,True
+strict,T-1d,spread,13,2026-11-25T00:26:58.370140Z,156,2026-11-24T04:25:30.028581Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.55,True
 strict,T-1d,total,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,True
 strict,T-1d,total,2,2026-09-14T07:00:00Z,15,2026-09-14T03:20:28.429656Z,Fixed shorter-payout Kalshi,True
 strict,T-1d,total,3,2026-09-21T07:00:00Z,31,2026-09-21T02:47:34.511999Z,Fixed shorter-payout Kalshi,True
-strict,T-1d,total,4,2026-09-28T07:00:00Z,46,2026-09-28T03:29:36.493622Z,Error distribution / F / empirical / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
-strict,T-1d,total,5,2026-10-05T07:00:00Z,61,2026-10-05T03:07:37.128280Z,Error distribution / F / empirical / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
-strict,T-1d,total,6,2026-10-12T07:00:00Z,75,2026-10-12T03:25:28.667673Z,Error distribution / F / empirical / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
-strict,T-1d,total,7,2026-10-19T07:00:00Z,88,2026-10-19T03:51:31.826814Z,Error distribution / F / empirical / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
-strict,T-1d,total,8,2026-10-26T07:00:00Z,102,2026-10-26T03:21:35.053475Z,Error distribution / F / robust / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
-strict,T-1d,total,9,2026-11-02T08:00:00Z,115,2026-11-02T04:29:18.550263Z,Error distribution / F / empirical / location / prior 32 / sport 1 / YES 0.45 / inverted sport,True
-strict,T-1d,total,10,2026-11-09T08:00:00Z,129,2026-11-09T04:35:32.074422Z,Error distribution / F / empirical / location / prior 32 / sport 1 / YES 0.45 / inverted sport,True
+strict,T-1d,total,4,2026-09-28T07:00:00Z,46,2026-09-28T03:29:36.493622Z,Error distribution / R / raw / unconditional / prior 0 / sport 0.75 / YES 0.45,True
+strict,T-1d,total,5,2026-10-05T07:00:00Z,61,2026-10-05T03:07:37.128280Z,Error distribution / F / empirical / location / prior 32 / sport 0.75 / YES 0.45 / inverted sport,True
+strict,T-1d,total,6,2026-10-12T07:00:00Z,75,2026-10-12T03:25:28.667673Z,Error distribution / F / empirical / unconditional / prior 32 / sport 1 / YES 0.50 / inverted sport,True
+strict,T-1d,total,7,2026-10-19T07:00:00Z,88,2026-10-19T03:51:31.826814Z,Error distribution / F / empirical / location / prior 32 / sport 0.75 / YES 0.45 / inverted sport,True
+strict,T-1d,total,8,2026-10-26T07:00:00Z,102,2026-10-26T03:21:35.053475Z,Error distribution / MAE mixture / empirical / location / prior 32 / sport 0.75 / YES 0.45 / inverted sport,True
+strict,T-1d,total,9,2026-11-02T08:00:00Z,115,2026-11-02T04:29:18.550263Z,Error distribution / MAE mixture / robust / location / prior 32 / sport 0.75 / YES 0.45 / inverted sport,True
+strict,T-1d,total,10,2026-11-09T08:00:00Z,129,2026-11-09T04:35:32.074422Z,Error distribution / F / raw / unconditional / prior 0 / sport 1 / YES 0.45 / inverted sport,True
 strict,T-1d,total,11,2026-11-16T08:00:00Z,143,2026-11-16T04:12:34.599291Z,Error distribution / F / empirical / location / prior 32 / sport 1 / YES 0.45 / inverted sport,True
-strict,T-1d,total,12,2026-11-23T08:00:00Z,154,2026-11-23T04:29:24.351007Z,Error distribution / F / empirical / location / prior 32 / sport 1 / YES 0.45 / inverted sport,True
-strict,T-1d,total,13,2026-11-25T00:26:58.370140Z,155,2026-11-24T04:23:24.130514Z,Error distribution / F / empirical / location / prior 32 / sport 1 / YES 0.45 / inverted sport,True
+strict,T-1d,total,12,2026-11-23T08:00:00Z,155,2026-11-23T04:29:24.351007Z,Error distribution / F / raw / unconditional / prior 0 / sport 1 / YES 0.45 / inverted sport,True
+strict,T-1d,total,13,2026-11-25T00:26:58.370140Z,156,2026-11-24T04:23:24.130514Z,Error distribution / F / raw / unconditional / prior 0 / sport 1 / YES 0.45 / inverted sport,True
 strict,T-1d,winner,12,2026-11-23T08:00:00Z,0,,Fixed shorter-payout Kalshi,True
 strict,T-1d,winner,13,2026-11-25T00:26:58.370140Z,0,,Fixed shorter-payout Kalshi,True
 strict,T-1h,spread,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,True
 strict,T-1h,spread,2,2026-09-14T07:00:00Z,15,2026-09-14T03:33:28.607784Z,Fixed shorter-payout Kalshi,True
 strict,T-1h,spread,3,2026-09-21T07:00:00Z,31,2026-09-21T03:59:24.638463Z,Fixed shorter-payout Kalshi,True
 strict,T-1h,spread,4,2026-09-28T07:00:00Z,46,2026-09-28T03:59:26.563391Z,Error distribution / R / empirical / unconditional / prior 8 / sport 1 / YES 0.50,True
-strict,T-1h,spread,5,2026-10-05T07:00:00Z,62,2026-10-05T03:47:40.755095Z,Error distribution / MAE mixture / empirical / location / prior 8 / sport 0.75 / YES 0.50,True
-strict,T-1h,spread,6,2026-10-12T07:00:00Z,77,2026-10-12T03:51:28.734376Z,Error distribution / F / empirical / unconditional / prior 8 / sport 0.75 / YES 0.55,True
+strict,T-1h,spread,5,2026-10-05T07:00:00Z,62,2026-10-05T03:47:40.755095Z,Error distribution / R / raw / unconditional / prior 0 / sport 0.75 / YES 0.55,True
+strict,T-1h,spread,6,2026-10-12T07:00:00Z,77,2026-10-12T03:51:28.734376Z,Error distribution / F / empirical / unconditional / prior 8 / sport 1 / YES 0.55,True
 strict,T-1h,spread,7,2026-10-19T07:00:00Z,91,2026-10-19T03:51:41.810185Z,Error distribution / F / empirical / team / prior 32 / sport 0.75 / YES 0.55,True
 strict,T-1h,spread,8,2026-10-26T07:00:00Z,105,2026-10-26T03:21:25.078455Z,Error distribution / R / empirical / location / prior 32 / sport 0.75 / YES 0.55,True
-strict,T-1h,spread,9,2026-11-02T08:00:00Z,119,2026-11-02T04:29:23.590849Z,Error distribution / F / empirical / location / prior 8 / sport 0.75 / YES 0.55,True
-strict,T-1h,spread,10,2026-11-09T08:00:00Z,134,2026-11-09T04:45:22.241575Z,Error distribution / F / empirical / location / prior 8 / sport 0.75 / YES 0.55,True
-strict,T-1h,spread,11,2026-11-16T08:00:00Z,148,2026-11-16T04:29:19.703549Z,Error distribution / F / robust / team / prior 8 / sport 0.75 / YES 0.45,True
-strict,T-1h,spread,12,2026-11-23T08:00:00Z,161,2026-11-23T04:29:24.236323Z,Error distribution / F / robust / team / prior 8 / sport 0.75 / YES 0.45,True
-strict,T-1h,spread,13,2026-11-25T00:26:58.370140Z,162,2026-11-24T04:25:30.028581Z,Error distribution / F / robust / team / prior 8 / sport 0.75 / YES 0.45,True
+strict,T-1h,spread,9,2026-11-02T08:00:00Z,119,2026-11-02T04:29:23.590849Z,Error distribution / F / robust / location / prior 32 / sport 1 / YES 0.55,True
+strict,T-1h,spread,10,2026-11-09T08:00:00Z,134,2026-11-09T04:45:22.241575Z,Error distribution / F / empirical / unconditional / prior 8 / sport 1 / YES 0.55,True
+strict,T-1h,spread,11,2026-11-16T08:00:00Z,148,2026-11-16T04:29:19.703549Z,Error distribution / F / empirical / unconditional / prior 8 / sport 1 / YES 0.55,True
+strict,T-1h,spread,12,2026-11-23T08:00:00Z,161,2026-11-23T04:29:24.236323Z,Error distribution / F / empirical / unconditional / prior 8 / sport 1 / YES 0.55,True
+strict,T-1h,spread,13,2026-11-25T00:26:58.370140Z,162,2026-11-24T04:25:30.028581Z,Error distribution / F / empirical / unconditional / prior 8 / sport 1 / YES 0.55,True
 strict,T-1h,total,1,2026-09-07T07:00:00Z,0,,Fixed shorter-payout Kalshi,True
 strict,T-1h,total,2,2026-09-14T07:00:00Z,15,2026-09-14T03:20:28.429656Z,Fixed shorter-payout Kalshi,True
 strict,T-1h,total,3,2026-09-21T07:00:00Z,31,2026-09-21T02:47:34.524557Z,Fixed shorter-payout Kalshi,True
-strict,T-1h,total,4,2026-09-28T07:00:00Z,46,2026-09-28T03:29:36.493622Z,Error distribution / F / raw / unconditional / prior 0 / sport 0.75 / YES 0.45 / inverted sport,True
+strict,T-1h,total,4,2026-09-28T07:00:00Z,46,2026-09-28T03:29:36.493622Z,Error distribution / R / raw / unconditional / prior 0 / sport 0.75 / YES 0.45,True
 strict,T-1h,total,5,2026-10-05T07:00:00Z,62,2026-10-05T03:36:47.133220Z,Error distribution / F / robust / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
 strict,T-1h,total,6,2026-10-12T07:00:00Z,77,2026-10-12T03:25:28.667673Z,Error distribution / F / robust / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True
 strict,T-1h,total,7,2026-10-19T07:00:00Z,90,2026-10-19T03:51:31.826814Z,Error distribution / F / robust / team / prior 32 / sport 0.75 / YES 0.50 / inverted sport,True

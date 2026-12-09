@@ -2,8 +2,8 @@ design,horizon,market,verified_price_rows,graded,legacy_recipes,legacy_source_ro
 native,T-5d,spread,194,181,2927,194,168,1,193
 native,T-5d,total,194,181,3565,194,191,1,193
 native,T-5d,winner,28,16,2343,28,168,1,192
-native,T-1d,spread,184,184,2927,184,168,1,193
-native,T-1d,total,184,184,3565,184,191,1,193
+native,T-1d,spread,185,185,2927,185,168,1,193
+native,T-1d,total,185,185,3565,185,191,1,193
 native,T-1d,winner,30,30,2343,30,168,1,192
 native,T-1h,spread,191,191,2927,191,168,1,193
 native,T-1h,total,191,191,3565,191,191,1,193
