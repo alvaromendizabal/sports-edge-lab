@@ -1,0 +1,50 @@
+{
+  "id": "FBS_V183_RECEPTION_233_236_R1",
+  "registered_utc": "2026-12-09T03:30:20Z",
+  "exposure": "2026 season incumbent and source donor results previously observed. Specifications fixed locally before running this new receiving comparison. All results are validation-only.",
+  "donors": {
+    "233": "NBA_V15_FIVE_CUTOFFS_T232_REPRICE_PRIOR_WEEK_EXTRATREES_R1",
+    "234": "NFL_V15_T233_MATCHED_GROUPED_HORIZON_FRONTIER_R1",
+    "235": "NFL_V15_T234_DISCRETE_SCORE_ANALOGUES_AT_ACTUAL_DEADLINES_R1",
+    "236": "NFL_V15_T235_CROSS_MARKET_JOINT_SCORE_VALIDATION_R1"
+  },
+  "inputs_sha256": {
+    "release/horizon-contracts.csv.gz": "6e72799260c425a9a659603962a9cac6c62bc5e1ccff064f1ee5f16b3c8b0542",
+    "model_work/full/horizon-inputs.json.gz": "05745840fd7f95f5015a8aae8fcb33f9aef0b8b818e00483ac6430c33f74cbb0",
+    "model_work/full/horizons.json": "958104bc98d39a98c02680e4962aa90d8d8f10a293cf9ca69c265cb1e565aaa3",
+    "release/recovered/reviewed/cross226-227/inputs.json.gz": "5bf19e5be882443fd38a182964e9fbaedf4e52c3ec14d4ff01f3fe4b295023ee"
+  },
+  "cohort": "Every corrected 2026 positive-size selected contract at T-5d, T-1d and at/before T-1h. Compare each rule to incumbent and matched shorter-price Kalshi on identical fixture, native contract and quote. Explicit replay fallback on 401856887 at T-1h or missing score center uses shorter native price.",
+  "score_components": [
+    "j148_a57b871ec2a9",
+    "j148_a91ca1036946",
+    "j148_886b71389d4e"
+  ],
+  "neighbors": "Euclidean squared distances using forecast margin/12 and total/14. Stable index breaks ties. First 160 prior 2024-25 OOS signed residual rows recentered and rounded to integer for the three components. First 64 prior raw observed home/away scores without translating for analogue and joint channels, ordered by the book/form ExtraTrees score forecast. Kernel is uniform. Jeffreys half-observation per side; winner draw ties count 0.5.",
+  "weekly_freeze": "Monday 00:00 America/Los_Angeles of price cutoff. Only 2026 decisions whose game has verified latest same-fixture native settlement timestamp strictly before freeze. Exclude current game. If no verified previous labels, elect first rule or use zero offset.",
+  "233": [
+    "direct book/form ExtraTrees recentered score-law",
+    "inverse of direct",
+    "week-ahead direct vs inverse election, highest earlier correct per market and horizon, ties direct"
+  ],
+  "234": [
+    "25% median of 3 FBS score-law YES probabilities +75% normalized native market",
+    "unweighted earlier same-market all three cutoff rows (mean prior observed outcome minus blend forecast with 20 zero-residual pseudogames) additive offset to blend, clipped to [0,1]",
+    "grouped same-market prior calibration averaging residual within fixture; each distinct eligible game contributes one unit, same 20 zero-residual pseudogames. Offset added on current native YES orientation. Separately monitor native orientation as a design limitation."
+  ],
+  "235": [
+    "direct unshifted discrete-score analogue",
+    "inverse analogue",
+    "25% analogue +75% native market",
+    "prior-week election of direct,inverse,blend by earlier correct on market/horizon in this fixed order"
+  ],
+  "236": [
+    "unadjusted discrete analogue equals row235 direct",
+    "weighted by same-game other market quotes from same cutoff, snapshot and quote at or before target snapshot",
+    "weighted by latest earlier-horizon quote on identical native market/ticker/opposing_ticker/YES label, strictly earlier snapshot",
+    "both available anchor families, only distinct anchors; relative likelihood for each analogue realization versus native quote q(y) is q(y)/p(y), symmetry for NO. Square-root each clipped ratio (range [0.25,4]), multiply, then normalize to total original mass; ties receive geometric soft weight. No target labels in anchor selection. Missing anchors imply baseline."
+  ],
+  "threshold": "YES above 0.5, NO below, tie to Kalshi (shorter side, ties NO).",
+  "metrics": "For each of 14 rule labels x 3 horizons x 3 markets publish correct/graded, Kalshi and prior reviewed leader matched, new-only and comparator-only correct counts for each, Brier, supplemented row decisions and as-of clocks; no multiplicity-adjusted promotion.",
+  "serving": "No release, main launch or production promotion; only finite local receipt and evidence."
+}

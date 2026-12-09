@@ -1,0 +1,12 @@
+model_selection,evidence,market,policy,policy_id,correct,graded,kalshi_correct,model_accuracy,kalshi_accuracy,model_only,kalshi_only,finals,missing
+2026 retrospective incumbent,exact_clock_observed,winner,forecast-only preseason stack,arch/b046e20696497a7a0929,623,816,620,0.76348039,0.75980392,13,10,901,85
+2026 retrospective incumbent,exact_clock_observed,spread,book and form ExtraTrees from 2020 · 50% football blend,j148_a57b871ec2a9/blend50,498,897,458,0.55518395,0.51059086,178,138,901,4
+2026 retrospective incumbent,exact_clock_observed,total,team_h84_s8_m2,arch/55ac7de67bb931ae9ca1,475,892,444,0.53251121,0.49775785,185,154,901,9
+2026 retrospective incumbent,exact_clock_certified,winner,forecast-only preseason stack,arch/b046e20696497a7a0929,623,816,620,0.76348039,0.75980392,13,10,901,85
+2026 retrospective incumbent,exact_clock_certified,spread,book and form ExtraTrees from 2020 · 50% football blend,j148_a57b871ec2a9/blend50,369,658,331,0.56079027,0.50303951,141,103,901,243
+2026 retrospective incumbent,exact_clock_certified,total,earlier_season/pooled_opponents/ridge_2016,arch/a130e3c28d512ca5dcd7,336,606,300,0.55445545,0.4950495,118,82,901,295
+"2025 equal-phase selection, 2026 held evaluation",exact_clock_certified,winner,Equal blend of pairwise curve and control,,620,816,620,0.75980392,0.75980392,1,1,901,85
+"2025 equal-phase selection, 2026 held evaluation",exact_clock_observed,spread,Earlier-market curve,,460,897,458,0.51282051,0.51059086,198,196,901,4
+"2025 equal-phase selection, 2026 held evaluation",exact_clock_certified,spread,Pairwise market curve,,333,658,331,0.50607903,0.50303951,134,132,901,243
+"2025 equal-phase selection, 2026 held evaluation",exact_clock_observed,total,Pairwise market curve,,442,892,444,0.4955157,0.49775785,83,85,901,9
+"2025 equal-phase selection, 2026 held evaluation",exact_clock_certified,total,Pairwise market curve,,306,606,300,0.5049505,0.4950495,67,61,901,295

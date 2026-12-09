@@ -44,3 +44,7 @@ All nine early panels compare 198 settings on the same contracts. Fourteen fitte
 Of 1,984 missing early cells, 1,679 lacked a positive-size two-sided offer in the retained responses, 164 had no listed event in the snapshot and 141 had a conflicting kickoff version. The near-T−15 view accepts quotes within five minutes leading up to the deadline. Separately, the native archive observed an exact pair on 897 spreads and 892 totals. Exhaustive menu evidence certified the selections on 658 spreads and 606 totals. Historical native coverage in 2024 was zero on the registered validation target. In 2025, certified rows existed for 237 spreads and 215 totals. The two-season historical selection remains provisional.
 
 [Native proof levels](../../current/native-only-coverage.csv) · [Historical validation weights](../../current/historical-validation-weights.csv) · [Texas Tech–Utah native terms and settlement](../../current/texas-tech-utah.json)
+
+## Exact observed prices, held validation and follow-up studies
+
+The all-season outright forecast with its registered football fallback scored **706/901**. The paired spread and total comparison closest to T−15 covers every final, with **498/901 spreads** and **480/901 totals**. The official certified exact comparison has a different denominator for each market. [All 901 outright results](../2026-12-08-three-market-matched/README.md) · [Reviewed policies and matched 95% intervals](matched-validation.csv) · [Held 2026 performance using 2025-only model selection](exact-clock-and-held-evaluation.md)
