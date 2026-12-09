@@ -1,0 +1,121 @@
+rank,selection,deadline,market,candidate,correct,graded,kalshi_correct,accuracy,model_only,control_only,origin
+1,ontime-first,T-5d,winner,Team residual / 0d / 2 / 2,131,192,127,0.68229167,17,13,Retained
+2,ontime-first,T-5d,winner,Team residual / 84d / 2 / 2,131,192,127,0.68229167,16,12,Retained
+3,ontime-first,T-5d,winner,O / earlier-settled market-offset ridge16,131,192,127,0.68229167,5,1,Retained
+4,ontime-first,T-5d,winner,Xbeta / original / sport 0.25 / YES 0.6 / max price confidence 0.65 / prior logistic,131,192,127,0.68229167,5,1,Retained
+5,ontime-first,T-5d,winner,Xraw / earlier-settled market-offset ridge16,131,192,127,0.68229167,5,1,Retained
+1,ontime-first,T-5d,spread,Earlier-settled weekly team residual selector,107,193,88,0.55440415,41,22,Retained
+2,ontime-first,T-5d,spread,Team residual / 28d / 2 / 0.5,106,193,88,0.5492228,41,23,Retained
+3,ontime-first,T-5d,spread,Frontier / available sport median / sport 0.25 / YES 0.5,105,193,88,0.54404145,36,19,Retained
+4,ontime-first,T-5d,spread,Team residual / 0d / 8 / 1,104,193,88,0.5388601,42,26,Retained
+5,ontime-first,T-5d,spread,Team residual / 28d / 8 / 1,104,193,88,0.5388601,38,22,Retained
+1,ontime-first,T-5d,total,team scoring and form | 48 analogues | prior seasons | sport 1 | reverse sport,113,193,99,0.58549223,56,42,Historical NFL discrete score analogues
+2,ontime-first,T-5d,total,"team scoring, form and rest | 48 analogues | expanding | sport 0.25 | reverse sport",113,193,99,0.58549223,44,30,Historical NFL discrete score analogues
+3,ontime-first,T-5d,total,"team scoring, form and rest | 48 analogues | prior seasons | sport 0.25 | reverse sport",112,193,99,0.58031088,43,30,Historical NFL discrete score analogues
+4,ontime-first,T-5d,total,Error distribution / F / raw / unconditional / prior 0 / sport 1 / YES 0.50 / inverted sport,111,193,99,0.57512953,59,47,New score-error study
+5,ontime-first,T-5d,total,Error distribution / F / empirical / location / prior 32 / sport 1 / YES 0.50 / inverted sport,110,193,99,0.56994819,58,47,New score-error study
+1,ontime-first,T-1d,winner,Team residual / 0d / 2 / 2,134,192,128,0.69791667,19,13,Retained
+2,ontime-first,T-1d,winner,Team residual / 84d / 2 / 2,133,192,128,0.69270833,19,14,Retained
+3,ontime-first,T-1d,winner,Team residual / 28d / 2 / 2,132,192,128,0.6875,16,12,Retained
+4,ontime-first,T-1d,winner,Earlier-settled weekly team residual selector,132,192,128,0.6875,14,10,Retained
+5,ontime-first,T-1d,winner,Xbeta / original / sport 0.5 / YES 0.4 / max price confidence 0.55 / alternate half,132,192,128,0.6875,5,1,Retained
+1,ontime-first,T-1d,spread,Xraw / original / sport 0.5 / YES 0.4 / max price confidence 0.515 / fixed,111,193,101,0.57512953,18,8,Retained
+2,ontime-first,T-1d,spread,N202 / original / sport 0.25 / YES 0.4 / max price confidence 0.515 / fixed,110,193,101,0.56994819,17,8,Retained
+3,ontime-first,T-1d,spread,Xbeta / original / sport 0.75 / YES 0.4 / max price confidence 0.515 / fixed,110,193,101,0.56994819,18,9,Retained
+4,ontime-first,T-1d,spread,N202 / original / sport 0.5 / YES 0.45 / max price confidence 0.515 / fixed,109,193,101,0.56476684,16,8,Retained
+5,ontime-first,T-1d,spread,Xraw / original / sport 0.5 / YES 0.4 / max price confidence 0.515 / prior logistic,109,193,101,0.56476684,27,19,Retained
+1,ontime-first,T-1d,total,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.65 / alternate half,122,193,94,0.63212435,66,38,Retained
+2,ontime-first,T-1d,total,N202 / inverted / sport 0.75 / YES 0.45,121,193,94,0.62694301,65,38,Retained
+3,ontime-first,T-1d,total,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / alternate half,121,193,94,0.62694301,58,31,Retained
+4,ontime-first,T-1d,total,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.525 / alternate half,120,193,94,0.62176166,55,29,Retained
+5,ontime-first,T-1d,total,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / fixed,120,193,94,0.62176166,57,31,Retained
+1,ontime-first,T-1h,winner,Team residual / 0d / 2 / 2,135,192,127,0.703125,22,14,Retained
+2,ontime-first,T-1h,winner,Team residual / 84d / 2 / 2,134,192,127,0.69791667,21,14,Retained
+3,ontime-first,T-1h,winner,Team residual / 28d / 2 / 2,133,192,127,0.69270833,19,13,Retained
+4,ontime-first,T-1h,winner,Team residual / 0d / 24 / 2,132,192,127,0.6875,7,2,Retained
+5,ontime-first,T-1h,winner,Team residual / 0d / 8 / 0.5,132,192,127,0.6875,5,0,Retained
+1,ontime-first,T-1h,spread,N231issued / original / sport 1 / YES 0.4 / max price confidence 0.515 / alternate half,122,193,109,0.63212435,17,4,Retained
+2,ontime-first,T-1h,spread,N231issued / original / sport 0.25 / YES 0.4 / max price confidence 0.515 / alternate half,121,193,109,0.62694301,16,4,Retained
+3,ontime-first,T-1h,spread,N231issued / original / sport 0.25 / YES 0.45 / max price confidence 0.55 / alternate half,121,193,109,0.62694301,17,5,Retained
+4,ontime-first,T-1h,spread,N231issued / original / sport 0.75 / YES 0.45 / max price confidence 0.515 / alternate half,121,193,109,0.62694301,17,5,Retained
+5,ontime-first,T-1h,spread,N231issued / original / sport 1 / YES 0.4 / max price confidence 0.55 / alternate half,121,193,109,0.62694301,18,6,Retained
+1,ontime-first,T-1h,total,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / alternate half,122,193,110,0.63212435,28,16,Retained
+2,ontime-first,T-1h,total,N202 / inverted / sport 0.5 / YES 0.45 / max price confidence 0.55 / alternate half,120,193,110,0.62176166,29,19,Retained
+3,ontime-first,T-1h,total,N202 / inverted / sport 1 / YES 0.4 / max price confidence 0.55 / alternate half,119,193,110,0.61658031,30,21,Retained
+4,ontime-first,T-1h,total,team scoring and form | 48 analogues | prior seasons | sport 0.25 | reverse sport,119,193,110,0.61658031,25,16,Historical NFL discrete score analogues
+5,ontime-first,T-1h,total,N202 / inverted / sport 0.5 / YES 0.45 / max price confidence 0.515 / alternate half,118,193,110,0.61139896,18,10,Retained
+1,ontime-first,T-15m,winner,2025 bank and portfolio / team residual 0d/2/1 / other books: frozen sports selector,139,192,130,0.72395833,11,2,Retained
+2,ontime-first,T-15m,winner,paired-review / Official previously deployed weekly policy / other books: frozen sports selector,138,192,130,0.71875,9,1,Retained
+3,ontime-first,T-15m,winner,2025 bank and portfolio / earlier-settled weekly election / other books: frozen sports selector,137,192,130,0.71354167,8,1,Retained
+4,ontime-first,T-15m,winner,Team residual / 0d / 2 / 2,136,192,130,0.70833333,20,14,Retained
+5,ontime-first,T-15m,winner,2025 bank and portfolio / team residual 0d/24/2 / other books: frozen sports selector,136,192,130,0.70833333,7,1,Retained
+1,ontime-first,T-15m,spread,Confidence / Alternate-curve half-market / 0.525 / spread|football_control/huber_ridge/calibrated|3/4|1/2|ORIGINAL / other books: frozen sports selector,116,193,100,0.60103627,45,29,Retained
+2,ontime-first,T-15m,spread,Confidence / Weekly probability calibration / 0.525 / spread|football_control/huber_ridge/calibrated|3/4|1/2|ORIGINAL / other books: frozen sports selector,116,193,100,0.60103627,46,30,Retained
+3,ontime-first,T-15m,spread,N202 / original / sport 0.75 / YES 0.5 / max price confidence 0.515 / prior logistic,115,193,100,0.59585492,39,24,Retained
+4,ontime-first,T-15m,spread,Confidence / Alternate-curve half-market / 0.515 / spread|football_control/huber_ridge/calibrated|3/4|1/2|ORIGINAL / other books: frozen sports selector,115,193,100,0.59585492,41,26,Retained
+5,ontime-first,T-15m,spread,Confidence / Weekly probability calibration / 0.515 / spread|football_control/huber_ridge/calibrated|3/4|1/2|ORIGINAL / other books: frozen sports selector,115,193,100,0.59585492,39,24,Retained
+1,ontime-first,T-15m,total,Confidence / Fixed Kalshi / 0.515 / total|football_control/extra_trees/raw|1|9/20|INVERTED_NEGATIVE_CONTROL / other books: frozen sports selector,122,193,101,0.63212435,53,32,Retained
+2,ontime-first,T-15m,total,Confidence / Fixed Kalshi / 0.550 / total|football_control/extra_trees/raw|1|9/20|INVERTED_NEGATIVE_CONTROL / other books: frozen sports selector,122,193,101,0.63212435,57,36,Retained
+3,ontime-first,T-15m,total,Confidence / Alternate-curve half-market / 0.515 / total|football_control/extra_trees/raw|1|9/20|INVERTED_NEGATIVE_CONTROL / other books: frozen sports selector,121,193,101,0.62694301,53,33,Retained
+4,ontime-first,T-15m,total,Confidence / Alternate-curve half-market / 0.550 / total|football_control/extra_trees/raw|1|9/20|INVERTED_NEGATIVE_CONTROL / other books: frozen sports selector,121,193,101,0.62694301,57,37,Retained
+5,ontime-first,T-15m,total,Confidence / Fixed Kalshi / 0.505 / total|football_control/huber_ridge/raw|1/2|1/2|INVERTED_NEGATIVE_CONTROL / other books: frozen sports selector,121,193,101,0.62694301,31,11,Retained
+1,nearest,T-5d,winner,Team residual / 0d / 2 / 2,131,192,127,0.68229167,17,13,Retained
+2,nearest,T-5d,winner,Team residual / 84d / 2 / 2,131,192,127,0.68229167,16,12,Retained
+3,nearest,T-5d,winner,O / earlier-settled market-offset ridge16,131,192,127,0.68229167,5,1,Retained
+4,nearest,T-5d,winner,Xbeta / original / sport 0.25 / YES 0.6 / max price confidence 0.65 / prior logistic,131,192,127,0.68229167,5,1,Retained
+5,nearest,T-5d,winner,Xraw / earlier-settled market-offset ridge16,131,192,127,0.68229167,5,1,Retained
+1,nearest,T-5d,spread,Earlier-settled weekly team residual selector,105,193,90,0.54404145,38,23,Retained
+2,nearest,T-5d,spread,Team residual / 28d / 2 / 0.5,104,193,90,0.5388601,38,24,Retained
+3,nearest,T-5d,spread,Team residual / 84d / 2 / 2,104,193,90,0.5388601,45,31,Retained
+4,nearest,T-5d,spread,Frontier / available sport median / sport 0.25 / YES 0.5,104,193,90,0.5388601,35,21,Retained
+5,nearest,T-5d,spread,O / original / sport 0.25 / YES 0.45,103,193,90,0.53367876,48,35,Retained
+1,nearest,T-5d,total,team scoring and form | 48 analogues | prior seasons | sport 1 | reverse sport,113,193,98,0.58549223,57,42,Historical NFL discrete score analogues
+2,nearest,T-5d,total,"team scoring, form and rest | 48 analogues | expanding | sport 0.25 | reverse sport",112,193,98,0.58031088,46,32,Historical NFL discrete score analogues
+3,nearest,T-5d,total,Error distribution / F / raw / unconditional / prior 0 / sport 1 / YES 0.50 / inverted sport,111,193,98,0.57512953,60,47,New score-error study
+4,nearest,T-5d,total,"team scoring, form and rest | 48 analogues | prior seasons | sport 0.25 | reverse sport",111,193,98,0.57512953,45,32,Historical NFL discrete score analogues
+5,nearest,T-5d,total,Error distribution / F / empirical / location / prior 32 / sport 1 / YES 0.50 / inverted sport,110,193,98,0.56994819,59,47,New score-error study
+1,nearest,T-1d,winner,Team residual / 0d / 2 / 2,135,192,129,0.703125,19,13,Retained
+2,nearest,T-1d,winner,Team residual / 28d / 2 / 2,133,192,129,0.69270833,17,13,Retained
+3,nearest,T-1d,winner,Team residual / 84d / 2 / 2,133,192,129,0.69270833,18,14,Retained
+4,nearest,T-1d,winner,N231issued / original / sport 0.5 / YES 0.6 / max price confidence 0.7 / prior logistic,133,192,129,0.69270833,4,0,Retained
+5,nearest,T-1d,winner,Xbeta / original / sport 0.5 / YES 0.4 / max price confidence 0.55 / alternate half,133,192,129,0.69270833,5,1,Retained
+1,nearest,T-1d,spread,Xraw / original / sport 0.5 / YES 0.4 / max price confidence 0.515 / fixed,109,193,99,0.56476684,19,9,Retained
+2,nearest,T-1d,spread,N202 / original / sport 0.25 / YES 0.4 / max price confidence 0.515 / fixed,108,193,99,0.55958549,18,9,Retained
+3,nearest,T-1d,spread,Xbeta / original / sport 0.75 / YES 0.4 / max price confidence 0.515 / fixed,108,193,99,0.55958549,19,10,Retained
+4,nearest,T-1d,spread,N202 / original / sport 0.5 / YES 0.45 / max price confidence 0.515 / fixed,107,193,99,0.55440415,17,9,Retained
+5,nearest,T-1d,spread,Xraw / original / sport 0.5 / YES 0.4 / max price confidence 0.515 / alternate half,107,193,99,0.55440415,26,18,Retained
+1,nearest,T-1d,total,N202 / inverted / sport 0.75 / YES 0.45,122,193,94,0.63212435,66,38,Retained
+2,nearest,T-1d,total,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.65 / alternate half,121,193,94,0.62694301,65,38,Retained
+3,nearest,T-1d,total,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.7 / prior logistic,121,193,94,0.62694301,67,40,Retained
+4,nearest,T-1d,total,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / alternate half,120,193,94,0.62176166,57,31,Retained
+5,nearest,T-1d,total,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.65 / prior logistic,120,193,94,0.62176166,66,40,Retained
+1,nearest,T-1h,winner,Team residual / 0d / 2 / 2,136,192,128,0.70833333,22,14,Retained
+2,nearest,T-1h,winner,Team residual / 84d / 2 / 2,135,192,128,0.703125,21,14,Retained
+3,nearest,T-1h,winner,Team residual / 28d / 2 / 1,134,192,128,0.69791667,11,5,Retained
+4,nearest,T-1h,winner,Team residual / 0d / 24 / 1,133,192,128,0.69270833,5,0,Retained
+5,nearest,T-1h,winner,Team residual / 28d / 2 / 2,133,192,128,0.69270833,18,13,Retained
+1,nearest,T-1h,spread,N231issued / original / sport 1 / YES 0.4 / max price confidence 0.515 / alternate half,122,193,109,0.63212435,17,4,Retained
+2,nearest,T-1h,spread,N231issued / original / sport 0.25 / YES 0.4 / max price confidence 0.515 / alternate half,121,193,109,0.62694301,16,4,Retained
+3,nearest,T-1h,spread,N231issued / original / sport 0.25 / YES 0.4 / max price confidence 0.55 / alternate half,121,193,109,0.62694301,17,5,Retained
+4,nearest,T-1h,spread,N231issued / original / sport 0.75 / YES 0.45 / max price confidence 0.515 / alternate half,121,193,109,0.62694301,17,5,Retained
+5,nearest,T-1h,spread,N231issued / original / sport 1 / YES 0.4 / max price confidence 0.55 / alternate half,121,193,109,0.62694301,18,6,Retained
+1,nearest,T-1h,total,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / alternate half,122,193,109,0.63212435,29,16,Retained
+2,nearest,T-1h,total,N202 / inverted / sport 0.5 / YES 0.45 / max price confidence 0.55 / alternate half,120,193,109,0.62176166,29,18,Retained
+3,nearest,T-1h,total,N202 / inverted / sport 1 / YES 0.4 / max price confidence 0.55 / alternate half,119,193,109,0.61658031,30,20,Retained
+4,nearest,T-1h,total,N202 / inverted / sport 1 / YES 0.5 / max price confidence 0.515 / alternate half,119,193,109,0.61658031,19,9,Retained
+5,nearest,T-1h,total,N202 / inverted / sport 0.5 / YES 0.45 / max price confidence 0.515 / alternate half,118,193,109,0.61139896,18,9,Retained
+1,nearest,T-15m,winner,2025 bank and portfolio / team residual 0d/2/1 / other books: frozen sports selector,139,192,130,0.72395833,11,2,Retained
+2,nearest,T-15m,winner,paired-review / Official previously deployed weekly policy / other books: frozen sports selector,138,192,130,0.71875,9,1,Retained
+3,nearest,T-15m,winner,2025 bank and portfolio / earlier-settled weekly election / other books: frozen sports selector,137,192,130,0.71354167,8,1,Retained
+4,nearest,T-15m,winner,Team residual / 0d / 2 / 2,136,192,130,0.70833333,20,14,Retained
+5,nearest,T-15m,winner,2025 bank and portfolio / team residual 0d/24/2 / other books: frozen sports selector,136,192,130,0.70833333,7,1,Retained
+1,nearest,T-15m,spread,Confidence / Alternate-curve half-market / 0.525 / spread|football_control/huber_ridge/calibrated|3/4|1/2|ORIGINAL / other books: frozen sports selector,116,193,100,0.60103627,45,29,Retained
+2,nearest,T-15m,spread,Confidence / Weekly probability calibration / 0.525 / spread|football_control/huber_ridge/calibrated|3/4|1/2|ORIGINAL / other books: frozen sports selector,116,193,100,0.60103627,46,30,Retained
+3,nearest,T-15m,spread,N202 / original / sport 0.75 / YES 0.5 / max price confidence 0.515 / prior logistic,115,193,100,0.59585492,39,24,Retained
+4,nearest,T-15m,spread,Confidence / Alternate-curve half-market / 0.515 / spread|football_control/huber_ridge/calibrated|3/4|1/2|ORIGINAL / other books: frozen sports selector,115,193,100,0.59585492,41,26,Retained
+5,nearest,T-15m,spread,Confidence / Weekly probability calibration / 0.515 / spread|football_control/huber_ridge/calibrated|3/4|1/2|ORIGINAL / other books: frozen sports selector,115,193,100,0.59585492,39,24,Retained
+1,nearest,T-15m,total,Confidence / Fixed Kalshi / 0.515 / total|football_control/extra_trees/raw|1|9/20|INVERTED_NEGATIVE_CONTROL / other books: frozen sports selector,122,193,101,0.63212435,53,32,Retained
+2,nearest,T-15m,total,Confidence / Fixed Kalshi / 0.550 / total|football_control/extra_trees/raw|1|9/20|INVERTED_NEGATIVE_CONTROL / other books: frozen sports selector,122,193,101,0.63212435,57,36,Retained
+3,nearest,T-15m,total,Confidence / Alternate-curve half-market / 0.515 / total|football_control/extra_trees/raw|1|9/20|INVERTED_NEGATIVE_CONTROL / other books: frozen sports selector,121,193,101,0.62694301,53,33,Retained
+4,nearest,T-15m,total,Confidence / Alternate-curve half-market / 0.550 / total|football_control/extra_trees/raw|1|9/20|INVERTED_NEGATIVE_CONTROL / other books: frozen sports selector,121,193,101,0.62694301,57,37,Retained
+5,nearest,T-15m,total,Confidence / Fixed Kalshi / 0.505 / total|football_control/huber_ridge/raw|1/2|1/2|INVERTED_NEGATIVE_CONTROL / other books: frozen sports selector,121,193,101,0.62694301,31,11,Retained

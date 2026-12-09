@@ -6,7 +6,7 @@ The December 8, 6:11 p.m. Pacific paid refresh checked 79 event IDs. The three p
 
 | Market | Model used for these picks | Exact T−15, correct / graded | Same-contract shorter-payout control |
 |---|---|---:|---:|
-| Winner | Team scoring residual against prior paired winner prices | 138/191 | 129/191 |
+| Winner | Prior team results relative to paired winner prices | 138/191 | 129/191 |
 | Spread | Calibrated Huber/Ridge, 75% model blend, price-confidence gate | 115/192 | 99/192 |
 | Total | Reversed Extra Trees score distribution at the signed line | 122/192 | 101/192 |
 
@@ -131,3 +131,7 @@ The market leaders were reviewed on 2026. Independent settled grades for these p
 | Winner | **JAX** | 1.37× | JAX | Dec 8, 6:11:09 PM | Dec 8, 6:11:56 PM |
 | Spread | **JAX -6.5** | 1.96× | JAX -6.5 | Dec 8, 6:11:09 PM | Dec 8, 6:11:56 PM |
 | Total | **Under 39.5** | 1.92× | Under 39.5 | Dec 8, 6:11:09 PM | Dec 8, 6:11:56 PM |
+
+## Further-out listed games
+
+The same paid capture returned 15 paired team-winner markets for Week 15. The promoted winner model issued all 15 at its actual December 8 pregame issue time. The 16th fixture, San Francisco at the Chargers, had no Kalshi book. No Week 15 spread or total had a pair. [Week 15 tickets and clocks](further-out-winners.csv).

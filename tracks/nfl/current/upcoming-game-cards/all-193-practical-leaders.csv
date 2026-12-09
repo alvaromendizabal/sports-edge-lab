@@ -1,7 +1,7 @@
 selection,deadline,market,candidate,priced,correct,graded,kalshi_correct,accuracy,on_time,later_pregame,median_signed_seconds,earliest_signed_seconds,latest_signed_seconds,independent_new_grades
 ontime-first,T-5d,winner,Team residual / 0d / 2 / 2,193,131,192,127,0.68229167,185,8,-264,-581582,431040,0
 ontime-first,T-5d,spread,Earlier-settled weekly team residual selector,193,107,193,88,0.55440415,181,12,-264,-10764,431100,0
-ontime-first,T-5d,total,Error distribution / F / raw / unconditional / prior 0 / sport 1 / YES 0.50 / inverted sport,193,111,193,99,0.57512953,181,12,-264,-10764,431100,0
+ontime-first,T-5d,total,team scoring and form | 48 analogues | prior seasons | sport 1 | reverse sport,193,113,193,99,0.58549223,181,12,-264,-10764,431100,0
 ontime-first,T-1d,winner,Team residual / 0d / 2 / 2,193,134,192,128,0.69791667,186,7,-264,-927182,85440,0
 ontime-first,T-1d,spread,Xraw / original / sport 0.5 / YES 0.4 / max price confidence 0.515 / fixed,193,111,193,101,0.57512953,185,8,-264,-316100,85500,0
 ontime-first,T-1d,total,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.65 / alternate half,193,122,193,94,0.63212435,185,8,-264,-316100,85500,0
@@ -13,7 +13,7 @@ ontime-first,T-15m,spread,Confidence / Alternate-curve half-market / 0.525 / spr
 ontime-first,T-15m,total,Confidence / Fixed Kalshi / 0.515 / total|football_control/extra_trees/raw|1|9/20|INVERTED_NEGATIVE_CONTROL / other books: frozen sports selector,193,122,193,101,0.63212435,193,0,0,-264,0,0
 nearest,T-5d,winner,Team residual / 0d / 2 / 2,193,131,192,127,0.68229167,4,189,36,-409464,431040,0
 nearest,T-5d,spread,Earlier-settled weekly team residual selector,193,105,193,90,0.54404145,1,192,36,-10764,431100,0
-nearest,T-5d,total,Error distribution / F / raw / unconditional / prior 0 / sport 1 / YES 0.50 / inverted sport,193,111,193,98,0.57512953,1,192,36,-10764,431100,0
+nearest,T-5d,total,team scoring and form | 48 analogues | prior seasons | sport 1 | reverse sport,193,113,193,98,0.58549223,1,192,36,-10764,431100,0
 nearest,T-1d,winner,Team residual / 0d / 2 / 2,193,135,192,129,0.703125,1,192,36,-1464,85500,0
 nearest,T-1d,spread,Xraw / original / sport 0.5 / YES 0.4 / max price confidence 0.515 / fixed,193,109,193,99,0.56476684,24,169,36,-1500,85500,0
 nearest,T-1d,total,N202 / inverted / sport 0.75 / YES 0.45,193,122,193,94,0.63212435,24,169,36,-1500,85500,0
