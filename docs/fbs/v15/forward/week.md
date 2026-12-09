@@ -4,15 +4,15 @@ December 8 through December 15, 2026 Pacific. The Odds API checked Kalshi market
 
 | Fixture | Market | Pick | Probability | Gross payout | Quote (UTC) | Issue (UTC) | Status |
 |---|---|---|---:|---:|---|---|---|
-| Navy at Army | Winner | Navy Midshipmen | 54.53% | 1.79× | Dec 09 03:08:14 | Dec 09 03:20:00 | live pair |
-| Navy at Army | Spread | Army Black Knights +2.5 | 65.53% | 1.96× | Dec 09 03:08:14 | Dec 09 03:20:00 | live pair |
-| Navy at Army | Total | Over 37.5 | — | 2.04× | Dec 09 03:08:14 | Dec 09 03:20:00 | live pair |
-| Kennesaw State at Tulsa | Winner | Tulsa Golden Hurricane | 67.11% | 1.37× | Dec 09 03:08:14 | Dec 09 03:20:00 | live pair |
-| Kennesaw State at Tulsa | Spread | Kennesaw State Owls +7.5 | 51.85% | 1.82× | Dec 09 03:08:14 | Dec 09 03:20:00 | live pair |
-| Kennesaw State at Tulsa | Total | Over 52.5 | — | 1.89× | Dec 09 03:08:14 | Dec 09 03:20:00 | live pair |
-| Buffalo at North Texas | Winner | North Texas Mean Green | 75.73% | 1.25× | Dec 09 03:08:14 | Dec 09 03:20:00 | live pair |
-| Buffalo at North Texas | Spread | North Texas Mean Green -11.5 | 51.95% | 1.85× | Dec 09 03:08:14 | Dec 09 03:20:00 | live pair |
-| Buffalo at North Texas | Total | Under 58.5 | — | 1.85× | Dec 09 03:08:14 | Dec 09 03:20:00 | live pair |
+| Navy at Army | Winner | Navy Midshipmen | 54.53% | 1.79× | Dec 09 03:08:14 | Dec 09 03:36:08 | live pair |
+| Navy at Army | Spread | Army Black Knights +2.5 | 65.53% | 1.96× | Dec 09 03:08:14 | Dec 09 03:36:08 | live pair |
+| Navy at Army | Total | Over 37.5 | — | 2.04× | Dec 09 03:08:14 | Dec 09 03:36:08 | live pair |
+| Kennesaw State at Tulsa | Winner | Tulsa Golden Hurricane | 67.11% | 1.37× | Dec 09 03:08:14 | Dec 09 03:36:08 | live pair |
+| Kennesaw State at Tulsa | Spread | Kennesaw State Owls +7.5 | 51.85% | 1.82× | Dec 09 03:08:14 | Dec 09 03:36:08 | live pair |
+| Kennesaw State at Tulsa | Total | Over 52.5 | — | 1.89× | Dec 09 03:08:14 | Dec 09 03:36:08 | live pair |
+| Buffalo at North Texas | Winner | North Texas Mean Green | 75.73% | 1.25× | Dec 09 03:08:14 | Dec 09 03:36:08 | live pair |
+| Buffalo at North Texas | Spread | North Texas Mean Green -11.5 | 51.95% | 1.85× | Dec 09 03:08:14 | Dec 09 03:36:08 | live pair |
+| Buffalo at North Texas | Total | Under 58.5 | — | 1.85× | Dec 09 03:08:14 | Dec 09 03:36:08 | live pair |
 
 [Compare the reviewed models and see all games](https://sports-edge-lab-fbs.alv-mendizabal.chatgpt.site)
 
@@ -28,4 +28,4 @@ December 8 through December 15, 2026 Pacific. The Odds API checked Kalshi market
 | Buffalo at North Texas | Spread | j148_99c2a395ee6c/gate515 | Shorter payout outside confidence band |
 | Buffalo at North Texas | Total | j148_99c2a395ee6c/point | Dated fitted football score and native contract |
 
-These issues use the five-day rules selected after repricing 198 registered settings on the corrected executable contracts. The bowl games are early previews. The Army–Navy five-day deadline has passed. All three games use the latest available pregame quote.
+These issues use the retained five-day rules. The new one-day winner selected after scoring 573 of 749 completed native contracts applies when a game enters the one-day horizon. The bowl games are early previews. The Army–Navy five-day deadline has passed. All three games use the latest available pregame quote.

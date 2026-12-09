@@ -1,0 +1,40 @@
+{
+  "bookmakers": "kalshi",
+  "catalog_sha256": "615d8b769343d29ef7bf0e1b6206838b7433230e76bdfb7a64434209e2e83dad",
+  "checked_utc": "2026-12-09T03:08:40.663719+00:00",
+  "credits": 61,
+  "event_menus": 49,
+  "event_menus_reused": 0,
+  "incomplete_retained_references": [],
+  "markets": [
+    "h2h",
+    "spreads",
+    "totals",
+    "alternate_spreads",
+    "alternate_totals"
+  ],
+  "provider": "The Odds API",
+  "raw_receipt_sha256": "8598174cd7436bbb36253c776ffb2d3ef7916fa2e811bc58c3d85117a776bf8d",
+  "reported_errors": 0,
+  "retained_references_restored": 0,
+  "source_manifest": "06511ffedbeecfb500082dae9f8f932843a4fbba90ad929b76cdcdc2d9596c01",
+  "ranking_sha256": "9c960003440ad4d430db5e3802c0894f3b2aae090e2f552285129aa007ddfa20",
+  "ranked_panel": "Reviewed pregame rules with the one-day native score analogue, selected 2026-12-09T03:34:36Z",
+  "reviewed_issue_time": "2026-12-09T03:36:08.579152+00:00",
+  "horizon_registry_sha256": "9c960003440ad4d430db5e3802c0894f3b2aae090e2f552285129aa007ddfa20",
+  "fixtures_in_window": 3,
+  "issued_in_window": 9,
+  "missing_live_in_window": 0,
+  "start_date_pt": "2026-12-08",
+  "end_date_pt": "2026-12-15",
+  "previous_issue_commit": "bf994efccd1a08036b0d434848d5e3a71a7aa2f0",
+  "policy_selection_utc": "2026-12-09T03:34:36Z",
+  "policy_ids": {
+    "winner": "j148_886b71389d4e/blend25",
+    "spread": "j148_99c2a395ee6c/gate515",
+    "total": "j148_99c2a395ee6c/point"
+  },
+  "remaining_csv_sha256": "338e73f6cf6761de26ada65393f5f66c08cb4f975da8e76cc84354e479eda852",
+  "sha256": "338e73f6cf6761de26ada65393f5f66c08cb4f975da8e76cc84354e479eda852",
+  "immutable_path": "docs/fbs/v15/forward/v184/editions/338e73f6cf6761de26ada65393f5f66c08cb4f975da8e76cc84354e479eda852/"
+}
