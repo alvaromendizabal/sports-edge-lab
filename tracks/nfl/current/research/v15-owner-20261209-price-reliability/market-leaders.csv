@@ -1,0 +1,43 @@
+population,deadline,market,incumbent,incumbent_correct,best_new,best_new_correct,graded,control_correct,weekly_election_correct,combined_best,combined_correct,improved,new_top_five_placements,independent_graded
+nearest,T-15m,spread,Retained reviewed policy · e0002355,116,Disagreement reliability calibration · d65c33ed,107,193,100,102,Retained reviewed policy · e0002355,116,False,0,0
+nearest,T-15m,total,Retained reviewed policy · 3959edfa,122,Disagreement reliability calibration · c67143c5,104,193,101,98,Retained reviewed policy · 3959edfa,122,False,0,0
+nearest,T-15m,winner,Retained reviewed policy · e8f8b62b,139,Disagreement reliability calibration · 57e3e392,130,192,130,127,Retained reviewed policy · e8f8b62b,139,False,0,0
+nearest,T-1d,spread,Retained reviewed policy · 61b461a0,110,Disagreement reliability calibration · 857580fa,100,193,99,92,Retained reviewed policy · 61b461a0,110,False,0,0
+nearest,T-1d,total,Retained reviewed policy · 6c8de1af,122,Disagreement reliability calibration · daf7287d,105,193,94,101,Retained reviewed policy · 6c8de1af,122,False,0,0
+nearest,T-1d,winner,Retained reviewed policy · 489fcfc5,135,Disagreement reliability calibration · 57e3e392,129,192,129,129,Retained reviewed policy · 489fcfc5,135,False,0,0
+nearest,T-1h,spread,Retained reviewed policy · 1f377ed9,122,Hierarchical disagreement calibration · f7c50349,112,193,109,106,Retained reviewed policy · 1f377ed9,122,False,0,0
+nearest,T-1h,total,Retained reviewed policy · 8fb81008,122,Disagreement reliability calibration · 5036bd91,104,193,109,95,Retained reviewed policy · 8fb81008,122,False,0,0
+nearest,T-1h,winner,Retained reviewed policy · 489fcfc5,136,Disagreement reliability calibration · 57e3e392,128,192,128,128,Retained reviewed policy · 489fcfc5,136,False,0,0
+nearest,T-5d,spread,Retained reviewed policy · 6fe3ea1b,111,Price-conditioned disagreement calibration · 6d62b070,105,193,90,104,Retained reviewed policy · 6fe3ea1b,111,False,0,0
+nearest,T-5d,total,Retained reviewed policy · e9ee8652,116,Hierarchical disagreement calibration · 58c10cc0,88,193,98,84,Retained reviewed policy · e9ee8652,116,False,0,0
+nearest,T-5d,winner,Retained reviewed policy · 8ba58036,134,Price-conditioned disagreement calibration · cea79a02,129,192,127,127,Retained reviewed policy · 8ba58036,134,False,0,0
+ontime-first,T-15m,spread,Retained reviewed policy · e0002355,116,Disagreement reliability calibration · d65c33ed,107,193,100,102,Retained reviewed policy · e0002355,116,False,0,0
+ontime-first,T-15m,total,Retained reviewed policy · 3959edfa,122,Disagreement reliability calibration · c67143c5,104,193,101,98,Retained reviewed policy · 3959edfa,122,False,0,0
+ontime-first,T-15m,winner,Retained reviewed policy · e8f8b62b,139,Disagreement reliability calibration · 57e3e392,130,192,130,127,Retained reviewed policy · e8f8b62b,139,False,0,0
+ontime-first,T-1d,spread,Retained reviewed policy · f1f7da54,111,Price-conditioned disagreement calibration · 9cf454d6,109,193,101,104,Retained reviewed policy · f1f7da54,111,False,0,0
+ontime-first,T-1d,total,Retained reviewed policy · 13fbc73d,122,Hierarchical disagreement calibration · e9740f87,105,193,94,102,Retained reviewed policy · 13fbc73d,122,False,0,0
+ontime-first,T-1d,winner,Retained reviewed policy · 489fcfc5,134,Price-conditioned disagreement calibration · cea79a02,129,192,128,128,Retained reviewed policy · 489fcfc5,134,False,0,0
+ontime-first,T-1h,spread,Retained reviewed policy · 1f377ed9,122,Disagreement reliability calibration · 857580fa,109,193,109,105,Retained reviewed policy · 1f377ed9,122,False,0,0
+ontime-first,T-1h,total,Retained reviewed policy · 8fb81008,122,Disagreement reliability calibration · 857580fa,110,193,110,105,Retained reviewed policy · 8fb81008,122,False,0,0
+ontime-first,T-1h,winner,Retained reviewed policy · 489fcfc5,135,Disagreement reliability calibration · 57e3e392,127,192,127,127,Retained reviewed policy · 489fcfc5,135,False,0,0
+ontime-first,T-5d,spread,Retained reviewed policy · 6fe3ea1b,109,Disagreement reliability calibration · 0dd427f3,104,193,88,103,Retained reviewed policy · 6fe3ea1b,109,False,0,0
+ontime-first,T-5d,total,Retained reviewed policy · e9ee8652,117,Price-conditioned disagreement calibration · cea79a02,96,193,99,88,Retained reviewed policy · e9ee8652,117,False,0,0
+ontime-first,T-5d,winner,Retained reviewed policy · 8ba58036,134,Price-conditioned disagreement calibration · 56d1fe36,130,192,127,128,Retained reviewed policy · 8ba58036,134,False,0,0
+strict,T-15m at/before,spread,Retained reviewed policy · 3f870535,116,Disagreement reliability calibration · d65c33ed,107,193,100,102,Retained reviewed policy · 3f870535,116,False,0,0
+strict,T-15m at/before,total,Retained reviewed policy · a7395794,122,Disagreement reliability calibration · c67143c5,104,193,101,98,Retained reviewed policy · a7395794,122,False,0,0
+strict,T-15m at/before,winner,Retained reviewed policy · 27572691,139,Disagreement reliability calibration · 57e3e392,130,192,130,127,Retained reviewed policy · 27572691,139,False,0,0
+strict,T-1d,spread,Retained reviewed policy · e315b238,114,Disagreement reliability calibration · 857580fa,114,185,97,111,Retained reviewed policy · e315b238,114,False,3,0
+strict,T-1d,total,Retained reviewed policy · 8fb81008,120,Hierarchical disagreement calibration · e9740f87,99,185,91,96,Retained reviewed policy · 8fb81008,120,False,0,0
+strict,T-1d,winner,Retained reviewed policy · 489fcfc5,128,Disagreement reliability calibration · 57e3e392,123,185,123,123,Retained reviewed policy · 489fcfc5,128,False,0,0
+strict,T-1h,spread,Retained reviewed policy · 1f377ed9,121,Hierarchical disagreement calibration · 6ce3a856,106,191,109,101,Retained reviewed policy · 1f377ed9,121,False,0,0
+strict,T-1h,total,Retained reviewed policy · 8fb81008,122,Disagreement reliability calibration · 5036bd91,109,191,109,100,Retained reviewed policy · 8fb81008,122,False,0,0
+strict,T-1h,winner,Retained reviewed policy · 03391243,130,Disagreement reliability calibration · 57e3e392,122,185,122,122,Retained reviewed policy · 03391243,130,False,0,0
+strict,T-5d,spread,Retained reviewed policy · 6fe3ea1b,100,Disagreement reliability calibration · 0dd427f3,101,181,81,100,Disagreement reliability calibration · 0dd427f3,101,True,2,0
+strict,T-5d,total,Retained reviewed policy · 52ce3ccc,112,Disagreement reliability calibration · 7eb7194a,82,181,95,77,Retained reviewed policy · 52ce3ccc,112,False,0,0
+strict,T-5d,winner,Retained reviewed policy · e667b969,127,Price-conditioned disagreement calibration · 6d62b070,123,184,122,122,Retained reviewed policy · e667b969,127,False,0,0
+strict,T-15m certified,spread,Retained reviewed policy · 3f870535,108,Disagreement reliability calibration · d65c33ed,96,178,91,91,Retained reviewed policy · 3f870535,108,False,0,0
+strict,T-15m certified,total,Retained reviewed policy · d0b70446,111,Disagreement reliability calibration · c67143c5,92,175,89,86,Retained reviewed policy · d0b70446,111,False,0,0
+strict,T-15m certified,winner,Retained reviewed policy · 27572691,138,Disagreement reliability calibration · 57e3e392,129,191,129,126,Retained reviewed policy · 27572691,138,False,0,0
+strict,T-15m exact,spread,Retained reviewed policy · 3f870535,115,Disagreement reliability calibration · d65c33ed,106,192,99,101,Retained reviewed policy · 3f870535,115,False,0,0
+strict,T-15m exact,total,Retained reviewed policy · a7395794,122,Disagreement reliability calibration · c67143c5,103,192,101,97,Retained reviewed policy · a7395794,122,False,0,0
+strict,T-15m exact,winner,Retained reviewed policy · 27572691,138,Disagreement reliability calibration · 57e3e392,129,191,129,126,Retained reviewed policy · 27572691,138,False,0,0

@@ -1,0 +1,38 @@
+{
+  "all_issue_clocks_verified": true,
+  "display_rounding": "Probability to three decimals and gross payout to two; quote, selection, target and issue clocks are original.",
+  "historical_validation": {
+    "control_correct": 81,
+    "correct": 101,
+    "graded": 181
+  },
+  "independent_graded": 0,
+  "independent_review_sha256": "6b81999746b941546e23dcc78caea6be88709ede8f1f99526725615f401bc50b",
+  "issue_utc": "2026-12-09T18:16:06.958796+00:00",
+  "issued_by_five_day_target": 1,
+  "late_current_previews": 14,
+  "new_source_prices": 14,
+  "nominal_targets_not_backdated": true,
+  "original_issue_sha256": "466f21573d63d3734f2177dafd0cd0bc4ff795ba96ea61ea970ddf7165f7ce49",
+  "owner_main_started": false,
+  "paid_requests": 0,
+  "price_carry_forward_games": [
+    "2026_14_LAC_LV"
+  ],
+  "primary_and_one_day_issues_unchanged": true,
+  "prior_settled": [
+    169
+  ],
+  "published_issues_sha256": "86dee618dc43eef9c1c71b7dbde4f90d8d4969201e32955160e6ba55c9bb58d4",
+  "rows": 15,
+  "schema": "NFL_NEW_FIVE_DAY_ISSUES_V1",
+  "selection_sha256": "5cb22656a14e55ab7da16782a024f90e40dda968826b8fe3862de9fd84875b3d",
+  "selection_utc": "2026-12-09T18:16:05.436618+00:00",
+  "source_capture_archive_sha256": "80ff6eaade689cb35667fe57e2fafc9f38314d30aa262bb3ec1c072c6772f71e",
+  "source_capture_manifest_sha256": "2b4b7f2eb9c32144d0c059849ddca6553a5757148847884aefddc535194a3701",
+  "source_capture_run": "20261209T180351Z-8d3d50a64b",
+  "source_receipt_sha256": "803eecce3935c5b0995d375f4fc2913fb82326e426f9818776cb2dcc18696e7e",
+  "weekly_freezes": [
+    "2026-12-06T01:15:00Z"
+  ]
+}

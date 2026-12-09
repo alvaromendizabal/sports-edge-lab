@@ -1,5 +1,13 @@
 # NFL owner master prompt · V15
 
+## December 9 · five-day reliability study and preserved future issue clocks
+
+Continue from verified production `20261209T172840Z-cfe73e3751`. The newly registered 24-setting reliability study improves strict five-day spread validation to **101/181 (55.80%)**, versus the previous 100/181 and the same-contract shorter-payout control's 81/181. Two distinct policies reach 101. The paired change is 40 gains and 39 losses; its whole-week uncertainty interval includes zero. The strict one-day leader remains **114/185**, with top-five counts **114, 113, 112, 112, 111**. Five-day top-five counts are **101, 101, 100, 100, 100**. Exact-T−15 leaders are unchanged, and no 70% spread or total result is established.
+
+The reviewed five-day leader issued 15 future spread decisions at **December 9, 10:16:06 a.m. Pacific**, using only earlier settlements under the existing weekly freeze. Pittsburgh–Jacksonville is before its five-day target; the other 14 are explicitly later current pregame previews. Keep these clocks and the one-day original clocks immutable. All 193 completed games remain visible, with every missing or ungraded deadline row. The refreshed 45 primary selections remain the latest current board. The owner launches the next main.
+
+[New study, all-game proof and delivery status](../../../tracks/nfl/current/research/v15-owner-20261209-price-reliability/README.md) · [Five-day model picks and clocks](../../../tracks/nfl/current/upcoming-game-cards/five-day-preview-picks.csv) · [Top five and feature descriptions](../../../tracks/nfl/current/upcoming-game-cards/reviewed-top-five.csv) · [All 18 weeks](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/weekly-matchups.html)
+
 ## December 9, 10:03 a.m. Pacific · recovered latest owner return and current picks
 
 Resume verified owner production **`20261209T172840Z-cfe73e3751`**, manifest **`0eb609474e8237b7bfcc08c17c840289d49a3446466c2105fc3e0e97ccbcc006`**. It completed at **9:46:03 a.m. Pacific**, with **7/7 stages, 64/64 substages, 29,419/29,419 scientific tasks and zero failures**. Independent recovery verified every size and SHA-256 across **44,627 returned members**. It used the already qualified ae979 executable; historical results reproduced, without a new accuracy gain.

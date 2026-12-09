@@ -1,0 +1,15 @@
+{
+  "census_rows": 8106,
+  "decisions_independently_reconstructed": 199725,
+  "exact_certified_inheritance": 1119,
+  "feature_clocks": 57426,
+  "method_sha256": "5faace23f23dff8e10d9128aa34e1056f7affbaa9bad9011c51a669a2d597252",
+  "missing_rows": 117,
+  "native_price_bindings": 7989,
+  "paired_receipt_sha256": "340459f0bf6777b2add14cf0b993e9b1cfecf955b268fc00a7c0cef7d1e6246c",
+  "probabilities_checked": 158150,
+  "review_receipt_sha256": "bbba3365fdf9576485853ea3208580d7decc8e710f1716542198bb9fc28ec8d7",
+  "scorecards": 1050,
+  "status": "PASS",
+  "weekly_freezes": 546
+}

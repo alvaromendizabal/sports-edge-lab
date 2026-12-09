@@ -1,9 +1,9 @@
 price_rule,deadline,market,fixtures,priced,early,exact,later,missing_price,ungraded,correct,graded,matched_control_correct,accuracy,gap_to_70,median_absolute_seconds,max_late_seconds,worst_early_seconds,leader
 strict,T-5d,winner,193,185,185,0,0,8,9,127,184,122,0.69021739,2,264,0,-581582,Market residuals · league
-strict,T-5d,spread,193,181,181,0,0,12,12,100,181,81,0.55248619,27,264,0,-21864,Market residuals · team
+strict,T-5d,spread,193,181,181,0,0,12,12,101,181,81,0.55801105,26,264,0,-21864,Disagreement reliability calibration
 strict,T-5d,total,193,181,181,0,0,12,12,112,181,95,0.61878453,15,264,0,-21864,Historical score analogues
 strict,T-1d,winner,193,186,186,0,0,7,8,128,185,123,0.69189189,2,264.0,0,-927182,Team-residual winner model
-strict,T-1d,spread,193,185,164,21,0,8,8,114,185,97,0.61621622,16,264,0,-316099,Disagreement-calibrated weekly policy
+strict,T-1d,spread,193,185,164,21,0,8,8,114,185,97,0.61621622,16,264,0,-316099,Weekly disagreement calibration · b30b7ca2
 strict,T-1d,total,193,185,164,21,0,8,8,120,185,91,0.64864865,10,264,0,-316099,N202 · archived forecast · alternate-line fallback
 strict,T-1h,winner,193,186,186,0,0,7,8,130,185,122,0.7027027,0,264.0,0,-1009982,Team-residual winner model
 strict,T-1h,spread,193,191,113,78,0,2,2,121,191,109,0.63350785,13,264,0,-1500,N231issued · archived forecast · alternate-line fallback
