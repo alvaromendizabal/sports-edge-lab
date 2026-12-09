@@ -1,0 +1,244 @@
+{
+  "certificate_sha256": "7d2665428f550a300b5aafb1e9b3efec3d15d83c0c794159cbf4445198eadf32",
+  "cold": 75,
+  "executable_bytes": 12570486,
+  "executable_sha256": "94c0ea0d2b0694d8d49db90c77851498441bff574e22fcdf9fef5c08197e2e2e",
+  "forward_github_commit": "1ff650f1596086eb27dafedb2355d5422b85a5e4",
+  "horizon_sha256": "9c960003440ad4d430db5e3802c0894f3b2aae090e2f552285129aa007ddfa20",
+  "interrupted_cold_test": "Intentional exit after writing a recovery checkpoint.",
+  "launch": "bash ~/FBS_V184_LAUNCH.sh",
+  "launcher_sha256": "5f176ae663614a9f27f455e5b5a08ca861a062a92b933c691cb6ed883720726c",
+  "owner_started": false,
+  "prior_verified_owner": "a241ee9400b543e1891faa135f6f4032",
+  "private_research_checkpoint_sha256": "aa2c413fa8de16c47827edf7d4cf0222414d56377001a711b145ef51ea49f39b",
+  "production_markers_unchanged": true,
+  "qualified_at": "2026-12-09T03:42:41.068617+00:00",
+  "resume": 0,
+  "retained_production_version": 181,
+  "runtime_sha256": "cd43cdbc52d7b28d008c4a7c10a93116eee7be297315118ddaf243b97ce1949f",
+  "scope": {
+    "candidate_ballots": {
+      "t1d_spread": {
+        "candidate_rows": 212,
+        "distinct_ballots": 170,
+        "graded": 616,
+        "tied_best": 1
+      },
+      "t1d_total": {
+        "candidate_rows": 212,
+        "distinct_ballots": 182,
+        "graded": 749,
+        "tied_best": 2
+      },
+      "t1d_winner": {
+        "candidate_rows": 212,
+        "distinct_ballots": 176,
+        "graded": 749,
+        "tied_best": 1
+      },
+      "t1h_spread": {
+        "candidate_rows": 212,
+        "distinct_ballots": 179,
+        "graded": 625,
+        "tied_best": 1
+      },
+      "t1h_total": {
+        "candidate_rows": 212,
+        "distinct_ballots": 189,
+        "graded": 759,
+        "tied_best": 1
+      },
+      "t1h_winner": {
+        "candidate_rows": 212,
+        "distinct_ballots": 179,
+        "graded": 759,
+        "tied_best": 1
+      },
+      "t5d_spread": {
+        "candidate_rows": 212,
+        "distinct_ballots": 166,
+        "graded": 549,
+        "tied_best": 1
+      },
+      "t5d_total": {
+        "candidate_rows": 212,
+        "distinct_ballots": 190,
+        "graded": 647,
+        "tied_best": 1
+      },
+      "t5d_winner": {
+        "candidate_rows": 212,
+        "distinct_ballots": 174,
+        "graded": 672,
+        "tied_best": 1
+      }
+    },
+    "corrected_source_slots": 8109,
+    "cross_sport_regraded": 168,
+    "finals": 901,
+    "panels": [
+      {
+        "correct": 298,
+        "graded": 549,
+        "kalshi_correct": 284,
+        "lane": "t5d",
+        "leader": "j148_99c2a395ee6c/gate515",
+        "market": "spread",
+        "missing": 352
+      },
+      {
+        "correct": 343,
+        "graded": 647,
+        "kalshi_correct": 314,
+        "lane": "t5d",
+        "leader": "j148_99c2a395ee6c/point",
+        "market": "total",
+        "missing": 254
+      },
+      {
+        "correct": 510,
+        "graded": 672,
+        "kalshi_correct": 508,
+        "lane": "t5d",
+        "leader": "j148_886b71389d4e/blend25",
+        "market": "winner",
+        "missing": 229
+      },
+      {
+        "correct": 323,
+        "graded": 616,
+        "kalshi_correct": 298,
+        "lane": "t1d",
+        "leader": "j148points/edge3",
+        "market": "spread",
+        "missing": 285
+      },
+      {
+        "correct": 398,
+        "graded": 749,
+        "kalshi_correct": 378,
+        "lane": "t1d",
+        "leader": "j148_a57b871ec2a9/inverse_local",
+        "market": "total",
+        "missing": 152
+      },
+      {
+        "correct": 573,
+        "graded": 749,
+        "kalshi_correct": 561,
+        "lane": "t1d",
+        "leader": "v184_x236/both_anchors",
+        "market": "winner",
+        "missing": 152
+      },
+      {
+        "correct": 339,
+        "graded": 625,
+        "kalshi_correct": 319,
+        "lane": "t1h",
+        "leader": "j148_886b71389d4e/global",
+        "market": "spread",
+        "missing": 276
+      },
+      {
+        "correct": 411,
+        "graded": 759,
+        "kalshi_correct": 392,
+        "lane": "t1h",
+        "leader": "j148_99c2a395ee6c/gate515",
+        "market": "total",
+        "missing": 142
+      },
+      {
+        "correct": 579,
+        "graded": 759,
+        "kalshi_correct": 571,
+        "lane": "t1h",
+        "leader": "j148_b3b59c676851/gate550",
+        "market": "winner",
+        "missing": 142
+      },
+      {
+        "correct": 498,
+        "graded": 901,
+        "kalshi_correct": 460,
+        "lane": "near15",
+        "leader": "j148_a57b871ec2a9/blend50",
+        "market": "spread",
+        "missing": 0
+      },
+      {
+        "correct": 480,
+        "graded": 901,
+        "kalshi_correct": 447,
+        "lane": "near15",
+        "leader": "arch/55ac7de67bb931ae9ca1",
+        "market": "total",
+        "missing": 0
+      },
+      {
+        "correct": 683,
+        "graded": 878,
+        "kalshi_correct": 680,
+        "lane": "near15",
+        "leader": "arch/b046e20696497a7a0929",
+        "market": "winner",
+        "missing": 23
+      },
+      {
+        "correct": 369,
+        "graded": 658,
+        "kalshi_correct": 331,
+        "lane": "exact",
+        "leader": "j148_a57b871ec2a9/blend50",
+        "market": "spread",
+        "missing": 243
+      },
+      {
+        "correct": 336,
+        "graded": 606,
+        "kalshi_correct": 300,
+        "lane": "exact",
+        "leader": "arch/a130e3c28d512ca5dcd7",
+        "market": "total",
+        "missing": 295
+      },
+      {
+        "correct": 623,
+        "graded": 816,
+        "kalshi_correct": 620,
+        "lane": "exact",
+        "leader": "arch/b046e20696497a7a0929",
+        "market": "winner",
+        "missing": 85
+      }
+    ],
+    "promoted_one_day_winner": {
+      "correct": 573,
+      "fixture_order": "ascending game_id",
+      "graded": 749,
+      "kalshi_correct": 561,
+      "max_probability_rounding_error": 4.991674851240191e-10,
+      "prior_incumbent_correct": 571,
+      "quote_anchors_verified": 749,
+      "receiving_scorecards": 126,
+      "signed_ballot_sha256": "c2d4296158d147f0cb755728c67c9b2624caa47d45be688a35480fab3a91d852"
+    },
+    "spread_reprice": {
+      "exact": {
+        "correct": 369,
+        "direct": 658,
+        "population": 658
+      },
+      "near15": {
+        "correct": 498,
+        "direct": 901,
+        "population": 901
+      }
+    }
+  },
+  "session": "9ff0b49d98074b7e980cf4657bec6b38",
+  "space_s3_readback": true,
+  "version": 184,
+  "wrong_hash_rejected": true
+}

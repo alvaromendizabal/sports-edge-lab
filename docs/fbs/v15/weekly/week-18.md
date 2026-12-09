@@ -8,19 +8,19 @@ The Odds API checked Kalshi winner, spread, total and alternate-line markets on 
 
 | Fixture | Kickoff (PT) | Market | Reviewed pick | Contract direction | Side probability | Gross payout | Kalshi price status | Quote (PT) | Issued (PT) | Issuing policy |
 |---|---|---|---|---|---:|---:|---|---|---|---|
-| East Carolina at South Carolina | Dec 29, 11:00:00 | Winner | South Carolina Gamecocks | NO | 77.84% | 1.22× | Current pair | Dec 8, 19:08:14 | Dec 8, 19:20:00 | `j148_886b71389d4e/blend25` |
-| Oklahoma State at Clemson | Dec 29, 14:30:00 | Winner | Oklahoma State Cowboys | NO | 55.04% | 1.79× | Current pair | Dec 8, 19:08:14 | Dec 8, 19:20:00 | `j148_886b71389d4e/blend25` |
-| Houston at Oregon | Dec 29, 18:00:00 | Winner | Oregon Ducks | NO | 63.27% | 1.59× | Current pair | Dec 8, 19:08:14 | Dec 8, 19:20:00 | `j148_886b71389d4e/blend25` |
-| Louisville at Auburn | Dec 30, 08:30:00 | Winner | Auburn Tigers | YES | 62.04% | 1.37× | Current pair | Dec 8, 19:08:14 | Dec 8, 19:20:00 | `j148_886b71389d4e/blend25` |
-| Penn State at Kentucky | Dec 30, 12:00:00 | Winner | Kentucky Wildcats | NO | 52.46% | 1.67× | Last known pair | Dec 8, 14:08:35 | Dec 8, 19:20:00 | `j148_886b71389d4e/blend25` |
-| Florida at Nebraska | Dec 31, 09:00:00 | Winner | Florida Gators | YES | 57.99% | 1.69× | Current pair | Dec 8, 19:08:14 | Dec 8, 19:20:00 | `j148_886b71389d4e/blend25` |
-| SMU at UCLA | Dec 31, 11:00:00 | Winner | UCLA Bruins | NO | 56.23% | 1.54× | Current pair | Dec 8, 19:08:14 | Dec 8, 19:20:00 | `j148_886b71389d4e/blend25` |
-| USC at Ole Miss | Dec 31, 12:45:00 | Winner | USC Trojans | NO | 50.46% | 1.92× | Current pair | Dec 8, 19:08:14 | Dec 8, 19:20:00 | `j148_886b71389d4e/blend25` |
-| Baylor at Missouri | Dec 31, 16:30:00 | Winner | Missouri Tigers | NO | 53.91% | 1.79× | Current pair | Dec 8, 19:08:14 | Dec 8, 19:20:00 | `j148_886b71389d4e/blend25` |
-| Oklahoma at Wisconsin | Jan 2, 09:00:00 | Winner | Oklahoma Sooners | YES | 58.98% | 1.54× | Current pair | Dec 8, 19:08:14 | Dec 8, 19:20:00 | `j148_886b71389d4e/blend25` |
-| Memphis at Louisiana Tech | Jan 2, 12:30:00 | Winner | Louisiana Tech Bulldogs | YES | 52.86% | 1.79× | Current pair | Dec 8, 19:08:14 | Dec 8, 19:20:00 | `j148_886b71389d4e/blend25` |
-| Ohio at North Dakota State | Jan 2, 13:30:00 | Winner | North Dakota State Bison | YES | 75.98% | 1.23× | Current pair | Dec 8, 19:08:14 | Dec 8, 19:20:00 | `j148_886b71389d4e/blend25` |
-| Iowa State at LSU | Jan 2, 16:30:00 | Winner | LSU Tigers | NO | 67.34% | 1.43× | Current pair | Dec 8, 19:08:14 | Dec 8, 19:20:00 | `j148_886b71389d4e/blend25` |
+| East Carolina at South Carolina | Dec 29, 11:00:00 | Winner | South Carolina Gamecocks | NO | 77.84% | 1.22× | Current pair | Dec 8, 19:08:14 | Dec 8, 19:36:08 | `j148_886b71389d4e/blend25` |
+| Oklahoma State at Clemson | Dec 29, 14:30:00 | Winner | Oklahoma State Cowboys | NO | 55.04% | 1.79× | Current pair | Dec 8, 19:08:14 | Dec 8, 19:36:08 | `j148_886b71389d4e/blend25` |
+| Houston at Oregon | Dec 29, 18:00:00 | Winner | Oregon Ducks | NO | 63.27% | 1.59× | Current pair | Dec 8, 19:08:14 | Dec 8, 19:36:08 | `j148_886b71389d4e/blend25` |
+| Louisville at Auburn | Dec 30, 08:30:00 | Winner | Auburn Tigers | YES | 62.04% | 1.37× | Current pair | Dec 8, 19:08:14 | Dec 8, 19:36:08 | `j148_886b71389d4e/blend25` |
+| Penn State at Kentucky | Dec 30, 12:00:00 | Winner | Kentucky Wildcats | NO | 52.46% | 1.67× | Last known pair | Dec 8, 14:08:35 | Dec 8, 19:36:08 | `j148_886b71389d4e/blend25` |
+| Florida at Nebraska | Dec 31, 09:00:00 | Winner | Florida Gators | YES | 57.99% | 1.69× | Current pair | Dec 8, 19:08:14 | Dec 8, 19:36:08 | `j148_886b71389d4e/blend25` |
+| SMU at UCLA | Dec 31, 11:00:00 | Winner | UCLA Bruins | NO | 56.23% | 1.54× | Current pair | Dec 8, 19:08:14 | Dec 8, 19:36:08 | `j148_886b71389d4e/blend25` |
+| USC at Ole Miss | Dec 31, 12:45:00 | Winner | USC Trojans | NO | 50.46% | 1.92× | Current pair | Dec 8, 19:08:14 | Dec 8, 19:36:08 | `j148_886b71389d4e/blend25` |
+| Baylor at Missouri | Dec 31, 16:30:00 | Winner | Missouri Tigers | NO | 53.91% | 1.79× | Current pair | Dec 8, 19:08:14 | Dec 8, 19:36:08 | `j148_886b71389d4e/blend25` |
+| Oklahoma at Wisconsin | Jan 2, 09:00:00 | Winner | Oklahoma Sooners | YES | 58.98% | 1.54× | Current pair | Dec 8, 19:08:14 | Dec 8, 19:36:08 | `j148_886b71389d4e/blend25` |
+| Memphis at Louisiana Tech | Jan 2, 12:30:00 | Winner | Louisiana Tech Bulldogs | YES | 52.86% | 1.79× | Current pair | Dec 8, 19:08:14 | Dec 8, 19:36:08 | `j148_886b71389d4e/blend25` |
+| Ohio at North Dakota State | Jan 2, 13:30:00 | Winner | North Dakota State Bison | YES | 75.98% | 1.23× | Current pair | Dec 8, 19:08:14 | Dec 8, 19:36:08 | `j148_886b71389d4e/blend25` |
+| Iowa State at LSU | Jan 2, 16:30:00 | Winner | LSU Tigers | NO | 67.34% | 1.43× | Current pair | Dec 8, 19:08:14 | Dec 8, 19:36:08 | `j148_886b71389d4e/blend25` |
 
 ### Coverage gaps
 
@@ -53,8 +53,8 @@ The Odds API checked Kalshi winner, spread, total and alternate-line markets on 
 | T−5 days | Winner | interactions ExtraTrees from 2020 · 25% football blend | 0/0 | — | 0/0 | 0 | — |
 | T−5 days | Spread | book and form ridge from 2020 · 51.5% confidence gate | 0/0 | — | 0/0 | 0 | — |
 | T−5 days | Total | book and form ridge from 2020 · score means | 0/0 | — | 0/0 | 0 | — |
-| T−1 day | Winner | interactions ridge from 2020 · 55% confidence gate | 0/0 | — | 0/0 | 0 | — |
-| T−1 day | Spread | Book and form ridge · Football score advantage of 3 points | 0/0 | — | 0/0 | 0 | — |
+| T−1 day | Winner | Joint score law with current and earlier prices | 0/0 | — | 0/0 | 0 | — |
+| T−1 day | Spread | Football score advantage of 3 points | 0/0 | — | 0/0 | 0 | — |
 | T−1 day | Total | book and form ExtraTrees from 2020 · reverse local curve | 0/0 | — | 0/0 | 0 | — |
 | T−1 hour | Winner | football ExtraTrees from 2020 · 55% confidence gate | 0/0 | — | 0/0 | 0 | — |
 | T−1 hour | Spread | interactions ExtraTrees from 2020 · global settlement probability | 0/0 | — | 0/0 | 0 | — |

@@ -9,8 +9,8 @@
 | T−5 days | Winner | interactions ExtraTrees from 2020 · 25% football blend | 510/672 | 75.89% | 508/672 | 229 | 0 |
 | T−5 days | Spread | book and form ridge from 2020 · 51.5% confidence gate | 298/549 | 54.28% | 284/549 | 352 | 87 |
 | T−5 days | Total | book and form ridge from 2020 · score means | 343/647 | 53.01% | 314/647 | 254 | 110 |
-| T−1 day | Winner | interactions ridge from 2020 · 55% confidence gate | 571/749 | 76.23% | 561/749 | 152 | 0 |
-| T−1 day | Spread | Book and form ridge · Football score advantage of 3 points | 323/616 | 52.44% | 298/616 | 285 | 109 |
+| T−1 day | Winner | Joint score law with current and earlier prices | 573/749 | 76.50% | 561/749 | 152 | 0 |
+| T−1 day | Spread | Football score advantage of 3 points | 323/616 | 52.44% | 298/616 | 285 | 109 |
 | T−1 day | Total | book and form ExtraTrees from 2020 · reverse local curve | 398/749 | 53.14% | 378/749 | 152 | 127 |
 | T−1 hour | Winner | football ExtraTrees from 2020 · 55% confidence gate | 579/759 | 76.28% | 571/759 | 142 | 0 |
 | T−1 hour | Spread | interactions ExtraTrees from 2020 · global settlement probability | 339/625 | 54.24% | 319/625 | 276 | 99 |
@@ -27,6 +27,8 @@
 
 Season-selected rules stay fixed across weeks. The top-five file also ranks the policies on each week’s own contracts. Each total uses graded 2026 games and a matched Kalshi reference. Historical model choices are retrospective.
 
+
+The 212 early-cutoff settings include the 14 joint-score and matching-price challengers. The new T−1 day winner uses both earlier same-contract prices and concurrent other-market prices. Its 573/749 includes 16 model-only successes and 4 Kalshi-only successes. The registry selected this rule retrospectively on the 2026 games.
 
 ## Fixture schedule
 

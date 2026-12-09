@@ -1,0 +1,16 @@
+cutoff,market,model,policy_id,registered,distinct,first_place_ties,correct,graded,wrong,missing,model_accuracy,wilson95_low,wilson95_high,direct,fallback,matched_kalshi_correct,both_correct,model_only,kalshi_only,both_wrong,additional_for_70,leader_insurmountable_with_missing_finals
+t5d,winner,interactions ExtraTrees from 2020 · 25% football blend,j148_886b71389d4e/blend25,212,174,1,510,672,162,229,0.758929,0.725176,0.789738,672,0,508,504,6,4,158,0,False
+t5d,spread,book and form ridge from 2020 · 51.5% confidence gate,j148_99c2a395ee6c/gate515,212,166,1,298,549,251,352,0.542805,0.500981,0.584035,272,277,284,226,72,58,193,87,False
+t5d,total,book and form ridge from 2020 · score means,j148_99c2a395ee6c/point,212,190,1,343,647,304,254,0.530139,0.491617,0.568305,647,0,314,154,189,160,144,110,False
+t1d,winner,Joint score law with current and earlier prices,v184_x236/both_anchors,212,176,1,573,749,176,152,0.76502,0.733351,0.793984,749,0,561,557,16,4,172,0,False
+t1d,spread,Football score advantage of 3 points,j148points/edge3,212,170,1,323,616,293,285,0.524351,0.484884,0.563515,467,149,298,185,138,113,180,109,False
+t1d,total,book and form ExtraTrees from 2020 · reverse local curve,j148_a57b871ec2a9/inverse_local,212,182,2,398,749,351,152,0.531375,0.495569,0.566861,749,0,378,203,195,175,176,127,False
+t1h,winner,football ExtraTrees from 2020 · 55% confidence gate,j148_b3b59c676851/gate550,212,179,1,579,759,180,142,0.762846,0.73131,0.791734,66,693,571,560,19,11,169,0,False
+t1h,spread,interactions ExtraTrees from 2020 · global settlement probability,j148_886b71389d4e/global,212,179,1,339,625,286,276,0.5424,0.503202,0.58108,625,0,319,207,132,112,174,99,False
+t1h,total,book and form ridge from 2020 · 51.5% confidence gate,j148_99c2a395ee6c/gate515,212,189,1,411,759,348,142,0.541502,0.505933,0.576653,403,356,392,306,105,86,262,121,False
+near15,winner,forecast-only preseason stack,arch/b046e20696497a7a0929,10230,3577,5,683,878,195,23,0.777904,0.749233,0.804154,,,680,670,13,10,185,0,False
+near15,spread,book and form ExtraTrees from 2020 · 50% football blend,j148_a57b871ec2a9/blend50,11979,6322,1,498,901,403,0,0.552719,0.520098,0.584893,901,0,460,320,178,140,263,133,True
+near15,total,team_h84_s8_m2,arch/55ac7de67bb931ae9ca1,10432,4038,2,480,901,421,0,0.532741,0.500093,0.565111,,,447,293,187,154,267,151,False
+exact,winner,forecast-only preseason stack,arch/b046e20696497a7a0929,10230,3575,5,623,816,193,85,0.76348,0.733132,0.79136,,,620,610,13,10,183,0,False
+exact,spread,book and form ExtraTrees from 2020 · 50% football blend,j148_a57b871ec2a9/blend50,11979,5510,1,369,658,289,243,0.56079,0.522626,0.598249,658,0,331,228,141,103,186,92,False
+exact,total,earlier_season/pooled_opponents/ridge_2016,arch/a130e3c28d512ca5dcd7,10432,3426,1,336,606,270,295,0.554455,0.514664,0.593561,414,192,300,218,118,82,188,89,False
