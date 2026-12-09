@@ -1,0 +1,128 @@
+{
+  "source_counts": {
+    "verified_source_frames": 35102,
+    "returned_entries": 394,
+    "returned_added": 199,
+    "interval_entries": 669,
+    "interval_added": 485,
+    "merged_frame_count": 35786
+  },
+  "source_run": "20261209T003749Z-dacbcd3790",
+  "manifest_sha256": "dd5eeb80d4f4538f4d7c7be49101dfbc4237cdef178a67831d0f1733f25c4539",
+  "by_horizon": {
+    "T-5d": {
+      "REG": {
+        "winner": {
+          "selected": 16,
+          "native": 16,
+          "score": 16
+        },
+        "spread": {
+          "selected": 181,
+          "native": 181,
+          "score": 181
+        },
+        "total": {
+          "selected": 181,
+          "native": 181,
+          "score": 181
+        }
+      },
+      "PRE": {
+        "winner": {
+          "selected": 0,
+          "native": 0,
+          "score": 0
+        },
+        "spread": {
+          "selected": 0,
+          "native": 0,
+          "score": 0
+        },
+        "total": {
+          "selected": 0,
+          "native": 0,
+          "score": 0
+        }
+      }
+    },
+    "T-1d": {
+      "REG": {
+        "winner": {
+          "selected": 30,
+          "native": 30,
+          "score": 30
+        },
+        "spread": {
+          "selected": 185,
+          "native": 185,
+          "score": 185
+        },
+        "total": {
+          "selected": 185,
+          "native": 185,
+          "score": 185
+        }
+      },
+      "PRE": {
+        "winner": {
+          "selected": 0,
+          "native": 0,
+          "score": 0
+        },
+        "spread": {
+          "selected": 0,
+          "native": 0,
+          "score": 0
+        },
+        "total": {
+          "selected": 0,
+          "native": 0,
+          "score": 0
+        }
+      }
+    },
+    "T-1h": {
+      "REG": {
+        "winner": {
+          "selected": 30,
+          "native": 30,
+          "score": 30
+        },
+        "spread": {
+          "selected": 191,
+          "native": 191,
+          "score": 191
+        },
+        "total": {
+          "selected": 191,
+          "native": 191,
+          "score": 191
+        }
+      },
+      "PRE": {
+        "winner": {
+          "selected": 0,
+          "native": 0,
+          "score": 0
+        },
+        "spread": {
+          "selected": 0,
+          "native": 0,
+          "score": 0
+        },
+        "total": {
+          "selected": 0,
+          "native": 0,
+          "score": 0
+        }
+      }
+    }
+  },
+  "changes": [],
+  "verified_paired_team": {
+    "T-5d": 184,
+    "T-1d": 184,
+    "T-1h": 184
+  }
+}
