@@ -51,7 +51,7 @@ No games in this schedule group have a graded contract yet. [Season rankings and
 | Illinois vs. North Carolina · Duke&#x27;s Mayo Bowl · Dec 26, 12:30:00 PT | Scheduled | Illinois 26.9 · North Carolina 27.4 · <details><summary>Earlier score forecast</summary>Illinois 22.9 · North Carolina 26.0 · North Carolina 51.1% · Earlier score model · V160 eight-game team-score distribution</details> | North Carolina Tar Heels · 62.1% · 1.43× | Pair unavailable | Pair unavailable |
 | Marshall vs. Central Michigan · 68 Ventures Bowl · Dec 26, 14:30:00 PT | Scheduled | Marshall 26.6 · Central Michigan 26.9 · <details><summary>Earlier score forecast</summary>Marshall 22.0 · Central Michigan 26.4 · Central Michigan 51.1% · Earlier score model · V160 eight-game team-score distribution</details> | Marshall Thundering Herd · 53.2% · 1.85× | Pair unavailable | Pair unavailable |
 | Minnesota vs. UCF · Cactus Bowl · Dec 26, 16:30:00 PT | Scheduled | Minnesota 24.8 · UCF 29.5 · <details><summary>Earlier score forecast</summary>Minnesota 24.1 · UCF 26.7 · UCF 51.1% · Earlier score model · V160 eight-game team-score distribution</details> | UCF Knights · 57.8% · 1.61× | Pair unavailable | Pair unavailable |
-| Army vs. Virginia Tech · Freedom Mortgage Military Bowl · Dec 28, 11:00:00 PT | Scheduled | Army 25.9 · Virginia Tech 28.3 · <details><summary>Earlier score forecast</summary>Army 28.8 · Virginia Tech 25.4 · Army 58.5% · Earlier score model · V160 eight-game team-score distribution</details> | Virginia Tech Hokies · 54.2% · 1.61× | Pair unavailable | Pair unavailable |
+| Army vs. Virginia Tech · Freedom Mortgage Military Bowl · Dec 28, 11:00:00 PT | Scheduled | Army 25.9 · Virginia Tech 28.3 · <details><summary>Earlier score forecast</summary>Army 28.8 · Virginia Tech 25.4 · Army 58.5% · Earlier score model · V160 eight-game team-score distribution</details> | Virginia Tech Hokies · 53.7% · 1.61× | Pair unavailable | Pair unavailable |
 | Duke vs. Arizona · The Onion Holiday Bowl · Dec 28, 14:00:00 PT | Scheduled | Duke 26.8 · Arizona 27.8 · <details><summary>Earlier score forecast</summary>Duke 24.2 · Arizona 28.2 · Arizona 65.3% · Earlier score model · V160 eight-game team-score distribution</details> | Arizona Wildcats · 63.7% · 1.52× | Pair unavailable | Pair unavailable |
 
 <details><summary>Forecast clocks, market quote and issue times, model IDs and exact-pair proof for each game</summary>
@@ -59,67 +59,67 @@ No games in this schedule group have a graded contract yet. [Season rankings and
 | Game | Market | Policy / score source | Quote, PT | Issued, PT | Market evidence |
 |---|---|---|---|---|---|
 | Delaware vs. Miami (OH) | Score forecast | V160 eight-game team-score distribution | Input Dec 7, 15:22:45 PT | Dec 7, 15:22:45 PT | team expectations derived from previously issued score distribution · committed Dec 7, 15:22:45 PT |
-| Delaware vs. Miami (OH) | Winner | j148_886b71389d4e/blend25 | Dec 9, 15:07:43 PT | Dec 9, 15:08:24 PT | live pair |
+| Delaware vs. Miami (OH) | Winner | j148_886b71389d4e/blend25 | Dec 9, 15:20:32 PT | Dec 9, 15:20:55 PT | live pair |
 | Delaware vs. Miami (OH) | Spread | — | — | — | no reported pair |
 | Delaware vs. Miami (OH) | Total | — | — | — | no reported pair |
 | Toledo vs. Georgia Southern | Score forecast | V160 eight-game team-score distribution | Input Dec 7, 15:22:45 PT | Dec 7, 15:22:45 PT | team expectations derived from previously issued score distribution · committed Dec 7, 15:22:45 PT |
-| Toledo vs. Georgia Southern | Winner | j148_886b71389d4e/blend25 | Dec 9, 15:07:43 PT | Dec 9, 15:08:24 PT | live pair |
+| Toledo vs. Georgia Southern | Winner | j148_886b71389d4e/blend25 | Dec 9, 15:20:32 PT | Dec 9, 15:20:55 PT | live pair |
 | Toledo vs. Georgia Southern | Spread | — | — | — | no reported pair |
 | Toledo vs. Georgia Southern | Total | — | — | — | no reported pair |
 | Arizona State vs. Washington | Score forecast | V160 eight-game team-score distribution | Input Dec 7, 15:22:45 PT | Dec 7, 15:22:45 PT | team expectations derived from previously issued score distribution · committed Dec 7, 15:22:45 PT |
-| Arizona State vs. Washington | Winner | j148_886b71389d4e/blend25 | Dec 9, 15:07:43 PT | Dec 9, 15:08:24 PT | live pair |
+| Arizona State vs. Washington | Winner | j148_886b71389d4e/blend25 | Dec 9, 15:07:43 PT | Dec 9, 15:20:55 PT | last known pair |
 | Arizona State vs. Washington | Spread | — | — | — | no reported pair |
 | Arizona State vs. Washington | Total | — | — | — | no reported pair |
 | Louisiana vs. Jacksonville State | Score forecast | V160 eight-game team-score distribution | Input Dec 7, 15:22:45 PT | Dec 7, 15:22:45 PT | team expectations derived from previously issued score distribution · committed Dec 7, 15:22:45 PT |
-| Louisiana vs. Jacksonville State | Winner | j148_886b71389d4e/blend25 | Dec 9, 15:07:43 PT | Dec 9, 15:08:24 PT | live pair |
+| Louisiana vs. Jacksonville State | Winner | j148_886b71389d4e/blend25 | Dec 9, 15:20:32 PT | Dec 9, 15:20:55 PT | live pair |
 | Louisiana vs. Jacksonville State | Spread | — | — | — | no reported pair |
 | Louisiana vs. Jacksonville State | Total | — | — | — | no reported pair |
 | UTSA vs. Air Force | Score forecast | V160 eight-game team-score distribution | Input Dec 7, 15:22:45 PT | Dec 7, 15:22:45 PT | team expectations derived from previously issued score distribution · committed Dec 7, 15:22:45 PT |
-| UTSA vs. Air Force | Winner | j148_886b71389d4e/blend25 | Dec 9, 15:07:43 PT | Dec 9, 15:08:24 PT | live pair |
+| UTSA vs. Air Force | Winner | j148_886b71389d4e/blend25 | Dec 9, 15:20:32 PT | Dec 9, 15:20:55 PT | live pair |
 | UTSA vs. Air Force | Spread | — | — | — | no reported pair |
 | UTSA vs. Air Force | Total | — | — | — | no reported pair |
 | Stanford vs. Oregon State | Score forecast | V160 eight-game team-score distribution | Input Dec 7, 15:22:45 PT | Dec 7, 15:22:45 PT | team expectations derived from previously issued score distribution · committed Dec 7, 15:22:45 PT |
-| Stanford vs. Oregon State | Winner | j148_886b71389d4e/blend25 | Dec 9, 15:07:43 PT | Dec 9, 15:08:24 PT | live pair |
+| Stanford vs. Oregon State | Winner | j148_886b71389d4e/blend25 | Dec 9, 15:20:32 PT | Dec 9, 15:20:55 PT | live pair |
 | Stanford vs. Oregon State | Spread | — | — | — | no reported pair |
 | Stanford vs. Oregon State | Total | — | — | — | no reported pair |
 | Liberty vs. New Mexico | Score forecast | V160 eight-game team-score distribution | Input Dec 7, 15:22:45 PT | Dec 7, 15:22:45 PT | team expectations derived from previously issued score distribution · committed Dec 7, 15:22:45 PT |
-| Liberty vs. New Mexico | Winner | j148_886b71389d4e/blend25 | Dec 9, 15:07:43 PT | Dec 9, 15:08:24 PT | live pair |
+| Liberty vs. New Mexico | Winner | j148_886b71389d4e/blend25 | Dec 9, 15:20:32 PT | Dec 9, 15:20:55 PT | live pair |
 | Liberty vs. New Mexico | Spread | — | — | — | no reported pair |
 | Liberty vs. New Mexico | Total | — | — | — | no reported pair |
 | Wyoming vs. Tulane | Score forecast | V160 eight-game team-score distribution | Input Dec 7, 15:22:45 PT | Dec 7, 15:22:45 PT | team expectations derived from previously issued score distribution · committed Dec 7, 15:22:45 PT |
-| Wyoming vs. Tulane | Winner | j148_886b71389d4e/blend25 | Dec 9, 15:07:43 PT | Dec 9, 15:08:24 PT | live pair |
+| Wyoming vs. Tulane | Winner | j148_886b71389d4e/blend25 | Dec 9, 15:20:32 PT | Dec 9, 15:20:55 PT | live pair |
 | Wyoming vs. Tulane | Spread | — | — | — | no reported pair |
 | Wyoming vs. Tulane | Total | — | — | — | no reported pair |
 | San Diego State vs. UNLV | Score forecast | V160 eight-game team-score distribution | Input Dec 7, 15:22:45 PT | Dec 7, 15:22:45 PT | team expectations derived from previously issued score distribution · committed Dec 7, 15:22:45 PT |
-| San Diego State vs. UNLV | Winner | j148_886b71389d4e/blend25 | Dec 9, 15:07:43 PT | Dec 9, 15:08:24 PT | live pair |
+| San Diego State vs. UNLV | Winner | j148_886b71389d4e/blend25 | Dec 9, 15:20:32 PT | Dec 9, 15:20:55 PT | live pair |
 | San Diego State vs. UNLV | Spread | — | — | — | no reported pair |
 | San Diego State vs. UNLV | Total | — | — | — | no reported pair |
 | Virginia vs. Northwestern | Score forecast | V160 eight-game team-score distribution | Input Dec 7, 15:22:45 PT | Dec 7, 15:22:45 PT | team expectations derived from previously issued score distribution · committed Dec 7, 15:22:45 PT |
-| Virginia vs. Northwestern | Winner | j148_886b71389d4e/blend25 | Dec 9, 15:07:43 PT | Dec 9, 15:08:24 PT | live pair |
+| Virginia vs. Northwestern | Winner | j148_886b71389d4e/blend25 | Dec 9, 15:20:32 PT | Dec 9, 15:20:55 PT | live pair |
 | Virginia vs. Northwestern | Spread | — | — | — | no reported pair |
 | Virginia vs. Northwestern | Total | — | — | — | no reported pair |
 | James Madison vs. Pittsburgh | Score forecast | V160 eight-game team-score distribution | Input Dec 7, 15:22:45 PT | Dec 7, 15:22:45 PT | team expectations derived from previously issued score distribution · committed Dec 7, 15:22:45 PT |
-| James Madison vs. Pittsburgh | Winner | j148_886b71389d4e/blend25 | Dec 9, 15:07:43 PT | Dec 9, 15:08:24 PT | live pair |
+| James Madison vs. Pittsburgh | Winner | j148_886b71389d4e/blend25 | Dec 9, 15:20:32 PT | Dec 9, 15:20:55 PT | live pair |
 | James Madison vs. Pittsburgh | Spread | — | — | — | no reported pair |
 | James Madison vs. Pittsburgh | Total | — | — | — | no reported pair |
 | Illinois vs. North Carolina | Score forecast | V160 eight-game team-score distribution | Input Dec 7, 15:22:45 PT | Dec 7, 15:22:45 PT | team expectations derived from previously issued score distribution · committed Dec 7, 15:22:45 PT |
-| Illinois vs. North Carolina | Winner | j148_886b71389d4e/blend25 | Dec 9, 15:07:43 PT | Dec 9, 15:08:24 PT | live pair |
+| Illinois vs. North Carolina | Winner | j148_886b71389d4e/blend25 | Dec 9, 15:20:32 PT | Dec 9, 15:20:55 PT | live pair |
 | Illinois vs. North Carolina | Spread | — | — | — | no reported pair |
 | Illinois vs. North Carolina | Total | — | — | — | no reported pair |
 | Marshall vs. Central Michigan | Score forecast | V160 eight-game team-score distribution | Input Dec 7, 15:22:45 PT | Dec 7, 15:22:45 PT | team expectations derived from previously issued score distribution · committed Dec 7, 15:22:45 PT |
-| Marshall vs. Central Michigan | Winner | j148_886b71389d4e/blend25 | Dec 9, 15:07:43 PT | Dec 9, 15:08:24 PT | live pair |
+| Marshall vs. Central Michigan | Winner | j148_886b71389d4e/blend25 | Dec 9, 15:20:32 PT | Dec 9, 15:20:55 PT | live pair |
 | Marshall vs. Central Michigan | Spread | — | — | — | no reported pair |
 | Marshall vs. Central Michigan | Total | — | — | — | no reported pair |
 | Minnesota vs. UCF | Score forecast | V160 eight-game team-score distribution | Input Dec 7, 15:22:45 PT | Dec 7, 15:22:45 PT | team expectations derived from previously issued score distribution · committed Dec 7, 15:22:45 PT |
-| Minnesota vs. UCF | Winner | j148_886b71389d4e/blend25 | Dec 9, 15:07:43 PT | Dec 9, 15:08:24 PT | live pair |
+| Minnesota vs. UCF | Winner | j148_886b71389d4e/blend25 | Dec 9, 15:20:32 PT | Dec 9, 15:20:55 PT | live pair |
 | Minnesota vs. UCF | Spread | — | — | — | no reported pair |
 | Minnesota vs. UCF | Total | — | — | — | no reported pair |
 | Army vs. Virginia Tech | Score forecast | V160 eight-game team-score distribution | Input Dec 7, 15:22:45 PT | Dec 7, 15:22:45 PT | team expectations derived from previously issued score distribution · committed Dec 7, 15:22:45 PT |
-| Army vs. Virginia Tech | Winner | j148_886b71389d4e/blend25 | Dec 8, 19:59:14 PT | Dec 9, 15:08:24 PT | last known pair |
+| Army vs. Virginia Tech | Winner | j148_886b71389d4e/blend25 | Dec 9, 15:20:32 PT | Dec 9, 15:20:55 PT | live pair |
 | Army vs. Virginia Tech | Spread | — | — | — | no reported pair |
 | Army vs. Virginia Tech | Total | — | — | — | no reported pair |
 | Duke vs. Arizona | Score forecast | V160 eight-game team-score distribution | Input Dec 7, 15:22:45 PT | Dec 7, 15:22:45 PT | team expectations derived from previously issued score distribution · committed Dec 7, 15:22:45 PT |
-| Duke vs. Arizona | Winner | j148_886b71389d4e/blend25 | Dec 9, 15:07:43 PT | Dec 9, 15:08:24 PT | live pair |
+| Duke vs. Arizona | Winner | j148_886b71389d4e/blend25 | Dec 9, 15:20:32 PT | Dec 9, 15:20:55 PT | live pair |
 | Duke vs. Arizona | Spread | — | — | — | no reported pair |
 | Duke vs. Arizona | Total | — | — | — | no reported pair |
 
