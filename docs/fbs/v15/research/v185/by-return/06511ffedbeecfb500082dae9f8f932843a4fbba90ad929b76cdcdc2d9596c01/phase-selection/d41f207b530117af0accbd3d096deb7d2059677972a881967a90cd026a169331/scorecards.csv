@@ -1,0 +1,37 @@
+season,panel,market,selector,census,graded,missing,correct,wrong,kalshi_correct,model_only,kalshi_only,direct,fallback,wilson95_low,wilson95_high
+2026,native certified or established,winner,regular,901,780,121,591,189,591,1,1,776,4,0.726407,0.786452
+2026,native certified or established,winner,postseason,901,780,121,591,189,591,0,0,780,0,0.726407,0.786452
+2026,native certified or established,winner,equal_phases,901,780,121,591,189,591,1,1,776,4,0.726407,0.786452
+2026,native certified or established,spread,regular,901,658,243,333,325,331,134,132,650,8,0.467954,0.544134
+2026,native certified or established,spread,postseason,901,658,243,333,325,331,134,132,650,8,0.467954,0.544134
+2026,native certified or established,spread,equal_phases,901,658,243,333,325,331,134,132,650,8,0.467954,0.544134
+2026,native certified or established,total,regular,901,606,295,300,306,300,0,0,606,0,0.455399,0.534762
+2026,native certified or established,total,postseason,901,606,295,306,300,300,67,61,585,21,0.465238,0.544601
+2026,native certified or established,total,equal_phases,901,606,295,306,300,300,67,61,585,21,0.465238,0.544601
+2026,native observed,spread,regular,901,897,4,460,437,458,183,181,870,27,0.480126,0.545406
+2026,native observed,spread,postseason,901,897,4,460,437,458,198,196,870,27,0.480126,0.545406
+2026,native observed,spread,equal_phases,901,897,4,460,437,458,198,196,870,27,0.480126,0.545406
+2026,native observed,total,regular,901,892,9,444,448,444,0,0,892,0,0.465026,0.530509
+2026,native observed,total,postseason,901,892,9,442,450,444,83,85,830,62,0.462794,0.528275
+2026,native observed,total,equal_phases,901,892,9,442,450,444,83,85,830,62,0.462794,0.528275
+2026,latest available including cached native,winner,regular,901,874,27,677,197,677,1,1,820,54,0.745731,0.801065
+2026,latest available including cached native,winner,postseason,901,874,27,677,197,677,0,0,874,0,0.745731,0.801065
+2026,latest available including cached native,winner,equal_phases,901,874,27,677,197,677,1,1,820,54,0.745731,0.801065
+2026,latest available including cached native,spread,regular,901,899,2,462,437,460,183,181,872,27,0.481243,0.546447
+2026,latest available including cached native,spread,postseason,901,899,2,461,438,460,198,197,872,27,0.480134,0.545342
+2026,latest available including cached native,spread,equal_phases,901,899,2,461,438,460,198,197,872,27,0.480134,0.545342
+2026,latest available including cached native,total,regular,901,900,1,446,454,446,0,0,900,0,0.462979,0.52817
+2026,latest available including cached native,total,postseason,901,900,1,444,456,446,84,86,838,62,0.460768,0.525955
+2026,latest available including cached native,total,equal_phases,901,900,1,444,456,446,84,86,838,62,0.460768,0.525955
+2026,provider observed,winner,regular,901,765,136,579,186,578,3,2,630,135,0.72523,0.785929
+2026,provider observed,winner,postseason,901,765,136,578,187,578,0,0,765,0,0.723874,0.784683
+2026,provider observed,winner,equal_phases,901,765,136,579,186,578,3,2,630,135,0.72523,0.785929
+2026,provider observed,spread,regular,901,630,271,314,316,330,130,146,630,0,0.459498,0.537347
+2026,provider observed,spread,postseason,901,630,271,313,317,330,120,137,630,0,0.45792,0.535769
+2026,provider observed,spread,equal_phases,901,630,271,313,317,330,120,137,630,0,0.45792,0.535769
+2026,provider observed,total,regular,901,765,136,383,382,383,0,0,765,0,0.465308,0.535993
+2026,provider observed,total,postseason,901,765,136,382,383,383,85,86,765,0,0.464007,0.534692
+2026,provider observed,total,equal_phases,901,765,136,382,383,383,85,86,765,0,0.464007,0.534692
+2026,exact native winner including opposing contract,winner,regular,901,816,85,620,196,620,1,1,811,5,0.729319,0.787855
+2026,exact native winner including opposing contract,winner,postseason,901,816,85,620,196,620,0,0,816,0,0.729319,0.787855
+2026,exact native winner including opposing contract,winner,equal_phases,901,816,85,620,196,620,1,1,811,5,0.729319,0.787855

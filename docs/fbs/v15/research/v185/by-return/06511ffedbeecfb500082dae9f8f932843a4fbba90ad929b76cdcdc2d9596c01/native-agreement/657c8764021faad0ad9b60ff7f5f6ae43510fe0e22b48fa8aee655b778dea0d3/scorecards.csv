@@ -1,0 +1,145 @@
+scope,market,panel,portfolio,policy,correct,graded,kalshi_correct,missing,direct,fallback,model_only,kalshi_only
+scorecards,spread,latest available including cached native,literal,market,460,899,460,2,0,899,0,0
+scorecards,spread,latest available including cached native,literal,signed tail,475,899,460,2,402,497,111,96
+scorecards,spread,latest available including cached native,literal,half signed tail,478,899,460,2,402,497,106,88
+scorecards,spread,latest available including cached native,literal,archived else half tail,478,899,460,2,402,497,106,88
+scorecards,spread,latest available including cached native,literal,verified native bracket,440,899,460,2,839,60,76,96
+scorecards,spread,latest available including cached native,literal,half verified native bracket,453,899,460,2,839,60,41,48
+scorecards,spread,latest available including cached native,literal,archived else half native bracket,453,899,460,2,839,60,41,48
+scorecards,spread,latest available including cached native,literal,direct bracket and tail agreement,457,899,460,2,189,710,23,26
+scorecards,spread,latest available including cached native,literal,earlier weekly choice,469,899,460,2,352,547,93,84
+scorecards,spread,latest available including cached native,official_binary,market,460,899,460,2,0,899,0,0
+scorecards,spread,latest available including cached native,official_binary,signed tail,440,899,460,2,729,170,171,191
+scorecards,spread,latest available including cached native,official_binary,half signed tail,444,899,460,2,729,170,161,177
+scorecards,spread,latest available including cached native,official_binary,archived else half tail,444,899,460,2,729,170,161,177
+scorecards,spread,latest available including cached native,official_binary,verified native bracket,440,899,460,2,839,60,76,96
+scorecards,spread,latest available including cached native,official_binary,half verified native bracket,453,899,460,2,839,60,41,48
+scorecards,spread,latest available including cached native,official_binary,archived else half native bracket,453,899,460,2,839,60,41,48
+scorecards,spread,latest available including cached native,official_binary,direct bracket and tail agreement,450,899,460,2,358,541,34,44
+scorecards,spread,latest available including cached native,official_binary,earlier weekly choice,460,899,460,2,0,899,0,0
+scorecards,total,latest available including cached native,literal,market,446,900,446,1,0,900,0,0
+scorecards,total,latest available including cached native,literal,signed tail,429,900,446,1,402,498,81,98
+scorecards,total,latest available including cached native,literal,half signed tail,424,900,446,1,402,498,76,98
+scorecards,total,latest available including cached native,literal,archived else half tail,424,900,446,1,402,498,76,98
+scorecards,total,latest available including cached native,literal,verified native bracket,435,900,446,1,752,148,89,100
+scorecards,total,latest available including cached native,literal,half verified native bracket,431,900,446,1,752,148,40,55
+scorecards,total,latest available including cached native,literal,archived else half native bracket,431,900,446,1,752,148,40,55
+scorecards,total,latest available including cached native,literal,direct bracket and tail agreement,436,900,446,1,185,715,16,26
+scorecards,total,latest available including cached native,literal,earlier weekly choice,436,900,446,1,83,817,8,18
+scorecards,total,latest available including cached native,official_binary,market,446,900,446,1,0,900,0,0
+scorecards,total,latest available including cached native,official_binary,signed tail,429,900,446,1,729,171,164,181
+scorecards,total,latest available including cached native,official_binary,half signed tail,431,900,446,1,729,171,144,159
+scorecards,total,latest available including cached native,official_binary,archived else half tail,431,900,446,1,729,171,144,159
+scorecards,total,latest available including cached native,official_binary,verified native bracket,435,900,446,1,752,148,89,100
+scorecards,total,latest available including cached native,official_binary,half verified native bracket,431,900,446,1,752,148,40,55
+scorecards,total,latest available including cached native,official_binary,archived else half native bracket,431,900,446,1,752,148,40,55
+scorecards,total,latest available including cached native,official_binary,direct bracket and tail agreement,427,900,446,1,319,581,29,48
+scorecards,total,latest available including cached native,official_binary,earlier weekly choice,432,900,446,1,362,538,77,91
+scorecards,spread,native certified or established,literal,market,331,658,331,243,0,658,0,0
+scorecards,spread,native certified or established,literal,signed tail,338,658,331,243,285,373,78,71
+scorecards,spread,native certified or established,literal,half signed tail,340,658,331,243,285,373,76,67
+scorecards,spread,native certified or established,literal,archived else half tail,340,658,331,243,285,373,76,67
+scorecards,spread,native certified or established,literal,verified native bracket,309,658,331,243,633,25,58,80
+scorecards,spread,native certified or established,literal,half verified native bracket,323,658,331,243,633,25,33,41
+scorecards,spread,native certified or established,literal,archived else half native bracket,323,658,331,243,633,25,33,41
+scorecards,spread,native certified or established,literal,direct bracket and tail agreement,326,658,331,243,135,523,16,21
+scorecards,spread,native certified or established,literal,earlier weekly choice,333,658,331,243,250,408,66,64
+scorecards,spread,native certified or established,official_binary,market,331,658,331,243,0,658,0,0
+scorecards,spread,native certified or established,official_binary,signed tail,325,658,331,243,534,124,131,137
+scorecards,spread,native certified or established,official_binary,half signed tail,324,658,331,243,534,124,123,130
+scorecards,spread,native certified or established,official_binary,archived else half tail,324,658,331,243,534,124,123,130
+scorecards,spread,native certified or established,official_binary,verified native bracket,309,658,331,243,633,25,58,80
+scorecards,spread,native certified or established,official_binary,half verified native bracket,323,658,331,243,633,25,33,41
+scorecards,spread,native certified or established,official_binary,archived else half native bracket,323,658,331,243,633,25,33,41
+scorecards,spread,native certified or established,official_binary,direct bracket and tail agreement,319,658,331,243,259,399,23,35
+scorecards,spread,native certified or established,official_binary,earlier weekly choice,323,658,331,243,81,577,14,22
+scorecards,total,native certified or established,literal,market,300,606,300,295,0,606,0,0
+scorecards,total,native certified or established,literal,signed tail,288,606,300,295,282,324,57,69
+scorecards,total,native certified or established,literal,half signed tail,287,606,300,295,282,324,56,69
+scorecards,total,native certified or established,literal,archived else half tail,287,606,300,295,282,324,56,69
+scorecards,total,native certified or established,literal,verified native bracket,303,606,300,295,545,61,77,74
+scorecards,total,native certified or established,literal,half verified native bracket,298,606,300,295,545,61,37,39
+scorecards,total,native certified or established,literal,archived else half native bracket,298,606,300,295,545,61,37,39
+scorecards,total,native certified or established,literal,direct bracket and tail agreement,296,606,300,295,139,467,14,18
+scorecards,total,native certified or established,literal,earlier weekly choice,293,606,300,295,293,313,35,42
+scorecards,total,native certified or established,official_binary,market,300,606,300,295,0,606,0,0
+scorecards,total,native certified or established,official_binary,signed tail,279,606,300,295,500,106,108,129
+scorecards,total,native certified or established,official_binary,half signed tail,280,606,300,295,500,106,98,118
+scorecards,total,native certified or established,official_binary,archived else half tail,280,606,300,295,500,106,98,118
+scorecards,total,native certified or established,official_binary,verified native bracket,303,606,300,295,545,61,77,74
+scorecards,total,native certified or established,official_binary,half verified native bracket,298,606,300,295,545,61,37,39
+scorecards,total,native certified or established,official_binary,archived else half native bracket,298,606,300,295,545,61,37,39
+scorecards,total,native certified or established,official_binary,direct bracket and tail agreement,288,606,300,295,231,375,24,36
+scorecards,total,native certified or established,official_binary,earlier weekly choice,289,606,300,295,328,278,40,51
+scorecards,spread,native observed,literal,market,458,897,458,4,0,897,0,0
+scorecards,spread,native observed,literal,signed tail,473,897,458,4,401,496,111,96
+scorecards,spread,native observed,literal,half signed tail,476,897,458,4,401,496,106,88
+scorecards,spread,native observed,literal,archived else half tail,476,897,458,4,401,496,106,88
+scorecards,spread,native observed,literal,verified native bracket,438,897,458,4,839,58,76,96
+scorecards,spread,native observed,literal,half verified native bracket,451,897,458,4,839,58,41,48
+scorecards,spread,native observed,literal,archived else half native bracket,451,897,458,4,839,58,41,48
+scorecards,spread,native observed,literal,direct bracket and tail agreement,455,897,458,4,189,708,23,26
+scorecards,spread,native observed,literal,earlier weekly choice,467,897,458,4,351,546,93,84
+scorecards,spread,native observed,official_binary,market,458,897,458,4,0,897,0,0
+scorecards,spread,native observed,official_binary,signed tail,439,897,458,4,727,170,171,190
+scorecards,spread,native observed,official_binary,half signed tail,443,897,458,4,727,170,161,176
+scorecards,spread,native observed,official_binary,archived else half tail,443,897,458,4,727,170,161,176
+scorecards,spread,native observed,official_binary,verified native bracket,438,897,458,4,839,58,76,96
+scorecards,spread,native observed,official_binary,half verified native bracket,451,897,458,4,839,58,41,48
+scorecards,spread,native observed,official_binary,archived else half native bracket,451,897,458,4,839,58,41,48
+scorecards,spread,native observed,official_binary,direct bracket and tail agreement,448,897,458,4,358,539,34,44
+scorecards,spread,native observed,official_binary,earlier weekly choice,458,897,458,4,0,897,0,0
+scorecards,total,native observed,literal,market,444,892,444,9,0,892,0,0
+scorecards,total,native observed,literal,signed tail,427,892,444,9,397,495,80,97
+scorecards,total,native observed,literal,half signed tail,422,892,444,9,397,495,75,97
+scorecards,total,native observed,literal,archived else half tail,422,892,444,9,397,495,75,97
+scorecards,total,native observed,literal,verified native bracket,433,892,444,9,752,140,89,100
+scorecards,total,native observed,literal,half verified native bracket,429,892,444,9,752,140,40,55
+scorecards,total,native observed,literal,archived else half native bracket,429,892,444,9,752,140,40,55
+scorecards,total,native observed,literal,direct bracket and tail agreement,434,892,444,9,185,707,16,26
+scorecards,total,native observed,literal,earlier weekly choice,436,892,444,9,55,837,2,10
+scorecards,total,native observed,official_binary,market,444,892,444,9,0,892,0,0
+scorecards,total,native observed,official_binary,signed tail,424,892,444,9,721,171,159,179
+scorecards,total,native observed,official_binary,half signed tail,425,892,444,9,721,171,140,159
+scorecards,total,native observed,official_binary,archived else half tail,425,892,444,9,721,171,140,159
+scorecards,total,native observed,official_binary,verified native bracket,433,892,444,9,752,140,89,100
+scorecards,total,native observed,official_binary,half verified native bracket,429,892,444,9,752,140,40,55
+scorecards,total,native observed,official_binary,archived else half native bracket,429,892,444,9,752,140,40,55
+scorecards,total,native observed,official_binary,direct bracket and tail agreement,425,892,444,9,319,573,29,48
+scorecards,total,native observed,official_binary,earlier weekly choice,423,892,444,9,226,666,35,56
+scorecards,spread,provider observed,literal,market,330,630,330,271,0,630,0,0
+scorecards,spread,provider observed,literal,signed tail,339,630,330,271,360,270,99,90
+scorecards,spread,provider observed,literal,half signed tail,340,630,330,271,360,270,94,84
+scorecards,spread,provider observed,literal,archived else half tail,340,630,330,271,360,270,94,84
+scorecards,spread,provider observed,literal,verified native bracket,330,630,330,271,0,630,0,0
+scorecards,spread,provider observed,literal,half verified native bracket,330,630,330,271,0,630,0,0
+scorecards,spread,provider observed,literal,archived else half native bracket,330,630,330,271,0,630,0,0
+scorecards,spread,provider observed,literal,direct bracket and tail agreement,330,630,330,271,0,630,0,0
+scorecards,spread,provider observed,literal,earlier weekly choice,333,630,330,271,318,312,81,78
+scorecards,spread,provider observed,official_binary,market,330,630,330,271,0,630,0,0
+scorecards,spread,provider observed,official_binary,signed tail,308,630,330,271,599,31,142,164
+scorecards,spread,provider observed,official_binary,half signed tail,311,630,330,271,599,31,134,153
+scorecards,spread,provider observed,official_binary,archived else half tail,311,630,330,271,599,31,134,153
+scorecards,spread,provider observed,official_binary,verified native bracket,330,630,330,271,0,630,0,0
+scorecards,spread,provider observed,official_binary,half verified native bracket,330,630,330,271,0,630,0,0
+scorecards,spread,provider observed,official_binary,archived else half native bracket,330,630,330,271,0,630,0,0
+scorecards,spread,provider observed,official_binary,direct bracket and tail agreement,330,630,330,271,0,630,0,0
+scorecards,spread,provider observed,official_binary,earlier weekly choice,330,630,330,271,0,630,0,0
+scorecards,total,provider observed,literal,market,383,765,383,136,0,765,0,0
+scorecards,total,provider observed,literal,signed tail,377,765,383,136,385,380,89,95
+scorecards,total,provider observed,literal,half signed tail,373,765,383,136,385,380,85,95
+scorecards,total,provider observed,literal,archived else half tail,373,765,383,136,385,380,85,95
+scorecards,total,provider observed,literal,verified native bracket,383,765,383,136,0,765,0,0
+scorecards,total,provider observed,literal,half verified native bracket,383,765,383,136,0,765,0,0
+scorecards,total,provider observed,literal,archived else half native bracket,383,765,383,136,0,765,0,0
+scorecards,total,provider observed,literal,direct bracket and tail agreement,383,765,383,136,0,765,0,0
+scorecards,total,provider observed,literal,earlier weekly choice,372,765,383,136,198,567,39,50
+scorecards,total,provider observed,official_binary,market,383,765,383,136,0,765,0,0
+scorecards,total,provider observed,official_binary,signed tail,375,765,383,136,659,106,159,167
+scorecards,total,provider observed,official_binary,half signed tail,378,765,383,136,659,106,144,149
+scorecards,total,provider observed,official_binary,archived else half tail,378,765,383,136,659,106,144,149
+scorecards,total,provider observed,official_binary,verified native bracket,383,765,383,136,0,765,0,0
+scorecards,total,provider observed,official_binary,half verified native bracket,383,765,383,136,0,765,0,0
+scorecards,total,provider observed,official_binary,archived else half native bracket,383,765,383,136,0,765,0,0
+scorecards,total,provider observed,official_binary,direct bracket and tail agreement,383,765,383,136,0,765,0,0
+scorecards,total,provider observed,official_binary,earlier weekly choice,372,765,383,136,421,344,92,103
