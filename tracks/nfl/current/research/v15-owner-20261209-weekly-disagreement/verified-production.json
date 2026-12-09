@@ -1,0 +1,318 @@
+{
+  "best_observed_validation": [
+    {
+      "additional_correct_for_70": 17,
+      "control_correct": 91,
+      "correct": 108,
+      "graded": 178,
+      "market": "spread",
+      "population": "certified"
+    },
+    {
+      "additional_correct_for_70": 20,
+      "control_correct": 99,
+      "correct": 115,
+      "graded": 192,
+      "market": "spread",
+      "population": "exact"
+    },
+    {
+      "additional_correct_for_70": 20,
+      "control_correct": 100,
+      "correct": 116,
+      "graded": 193,
+      "market": "spread",
+      "population": "observed"
+    },
+    {
+      "additional_correct_for_70": 12,
+      "control_correct": 89,
+      "correct": 111,
+      "graded": 175,
+      "market": "total",
+      "population": "certified"
+    },
+    {
+      "additional_correct_for_70": 13,
+      "control_correct": 101,
+      "correct": 122,
+      "graded": 192,
+      "market": "total",
+      "population": "exact"
+    },
+    {
+      "additional_correct_for_70": 14,
+      "control_correct": 101,
+      "correct": 122,
+      "graded": 193,
+      "market": "total",
+      "population": "observed"
+    },
+    {
+      "additional_correct_for_70": 0,
+      "control_correct": 129,
+      "correct": 138,
+      "graded": 191,
+      "market": "winner",
+      "population": "certified"
+    },
+    {
+      "additional_correct_for_70": 0,
+      "control_correct": 129,
+      "correct": 138,
+      "graded": 191,
+      "market": "winner",
+      "population": "exact"
+    },
+    {
+      "additional_correct_for_70": 0,
+      "control_correct": 130,
+      "correct": 139,
+      "graded": 192,
+      "market": "winner",
+      "population": "observed"
+    }
+  ],
+  "board_fixtures": 15,
+  "board_rows": 45,
+  "completed_fixtures": 193,
+  "completed_stages": 7,
+  "completed_substages": 63,
+  "completed_utc": "2026-12-09T08:43:16+00:00",
+  "compute_list_rate_estimate": {
+    "actual_bill_claimed": false,
+    "elapsed_seconds": 978,
+    "excluded": [
+      "Storage",
+      "S3 requests",
+      "Provider costs",
+      "Time outside invocation"
+    ],
+    "hourly_usd": 0.857,
+    "invocation_estimate_usd": 0.232818
+  },
+  "elapsed_seconds": 978,
+  "execution_failures": 0,
+  "execution_kind": "Completed owner production run",
+  "historical_coverage": [
+    {
+      "graded": 0,
+      "market": "spread",
+      "rows": 285,
+      "season": "2024"
+    },
+    {
+      "graded": 0,
+      "market": "total",
+      "rows": 285,
+      "season": "2024"
+    },
+    {
+      "graded": 0,
+      "market": "winner",
+      "rows": 285,
+      "season": "2024"
+    },
+    {
+      "graded": 146,
+      "market": "spread",
+      "rows": 285,
+      "season": "2025"
+    },
+    {
+      "graded": 131,
+      "market": "total",
+      "rows": 285,
+      "season": "2025"
+    },
+    {
+      "graded": 138,
+      "market": "winner",
+      "rows": 285,
+      "season": "2025"
+    },
+    {
+      "graded": 193,
+      "market": "spread",
+      "rows": 193,
+      "season": "2026"
+    },
+    {
+      "graded": 193,
+      "market": "total",
+      "rows": 193,
+      "season": "2026"
+    },
+    {
+      "graded": 192,
+      "market": "winner",
+      "rows": 193,
+      "season": "2026"
+    }
+  ],
+  "instance_vcpus": 16,
+  "legacy_weekly_policy": [
+    {
+      "additional_correct_for_70": 9,
+      "control_correct": 130,
+      "correct": 126,
+      "graded": 192,
+      "market": "winner",
+      "population": "observed winner",
+      "source_population": "verified winner"
+    },
+    {
+      "additional_correct_for_70": 41,
+      "control_correct": 100,
+      "correct": 95,
+      "graded": 193,
+      "market": "spread",
+      "population": "observed quote",
+      "source_population": "best observed"
+    },
+    {
+      "additional_correct_for_70": 39,
+      "control_correct": 91,
+      "correct": 86,
+      "graded": 178,
+      "market": "spread",
+      "population": "certified menu",
+      "source_population": "proven market-wide best"
+    },
+    {
+      "additional_correct_for_70": 31,
+      "control_correct": 101,
+      "correct": 105,
+      "graded": 193,
+      "market": "total",
+      "population": "observed quote",
+      "source_population": "best observed"
+    },
+    {
+      "additional_correct_for_70": 31,
+      "control_correct": 89,
+      "correct": 92,
+      "graded": 175,
+      "market": "total",
+      "population": "certified menu",
+      "source_population": "proven market-wide best"
+    }
+  ],
+  "manifest_sha256": "c400a83b388bbd9180d51e2aae5929369d20f03d8b737641b2336fa5446a1e46",
+  "new_estimator_fits": 488,
+  "package_sha256": "4838e957030cd4198624281f8fb0d0d2cd981c134b7273aafc0ffb5621287f6d",
+  "provider_acquisition": {
+    "bookmaker": "kalshi",
+    "cache_hits": 1279,
+    "credential_or_quota_terminal": null,
+    "fresh_successful_current_responses": 32,
+    "fresh_successful_historical_responses": 3000,
+    "http_404_responses": 48,
+    "provider": "The Odds API",
+    "provider_dollar_charge": null,
+    "provider_dollar_charge_note": "Subscription credits are measured; an invoice dollar charge is not established by the response headers.",
+    "provider_reported_credits": 4815,
+    "recovered_throttled_requests": 0,
+    "throttle_events": 0,
+    "wire_requests": 3080
+  },
+  "qualification_only": false,
+  "run_id": "20261209T082658Z-44f441377d",
+  "schema": "nfl.public.execution-receipt/2",
+  "scientific_done": 29418,
+  "scientific_tasks_completed": 29418,
+  "scientific_tasks_total": 29418,
+  "scientific_total": 29418,
+  "scorecard_note": "Runtime weekly policy is separate from the season-selected leaders. Retrospective rankings do not establish independent forward proof.",
+  "season_fixtures": 272,
+  "source_change_since_previous_production": {
+    "archive_grade_scorecards_identical": true,
+    "changed_ledger_status_populations": 0,
+    "ledger_records_with_updated_acquisition_count": 354,
+    "ledger_records_with_updated_earlier_menu_search_counts": 12,
+    "new_native_exact_contracts": 0,
+    "new_successful_historical_responses": 3000,
+    "previous_run": "20261209T071753Z-0e7dba5c88",
+    "provider_matched_grades_after": 588,
+    "provider_matched_grades_before": 588,
+    "provider_scorecards_identical": true,
+    "weekly_top_five_rankings_identical": true
+  },
+  "source_deferred": 631,
+  "source_dispositions": {
+    "already_graded_by_verified_source": 235,
+    "counts": {
+      "deferred": 631,
+      "evidence unavailable": 44
+    },
+    "observed_grade_unavailable": 440,
+    "registered_source_records": 675
+  },
+  "source_evidence_gaps": 44,
+  "source_gap_classification": {
+    "classification": "Historical acquisition remains incomplete; these are not active provider-throttle waits. Permanent unavailability is not established.",
+    "current_provider_429_events": 0,
+    "current_season_incomplete_native_menu_evidence": 34,
+    "deferred_checkpoint_versions_checked": 637,
+    "deferred_historical_2025_fixture_markets": 631,
+    "deferred_status": "PENDING_NATIVE_SOURCE",
+    "deferred_with_future_retry_clock": 0,
+    "historical_unresolved_evidence": 10,
+    "historical_unresolved_reasons": {
+      "NATIVE_TEAM_AMBIGUOUS_OR_OUTSIDE_FIXTURE:Jacksonvilee": 1,
+      "historical strike mismatch": 1,
+      "no native contracts with proven open lifecycle": 4,
+      "unregistered historical spread primary terms": 2,
+      "unregistered historical team-win primary terms": 1,
+      "unregistered historical total primary terms": 1
+    },
+    "waiting_for_future_game_or_settlement": false
+  },
+  "stages": [
+    {
+      "done": 3,
+      "stage": "Recover",
+      "total_substages": 3
+    },
+    {
+      "done": 3,
+      "stage": "Establish targets",
+      "total_substages": 3
+    },
+    {
+      "done": 3,
+      "stage": "Issue previews",
+      "total_substages": 3
+    },
+    {
+      "done": 4,
+      "stage": "Recover evidence",
+      "total_substages": 4
+    },
+    {
+      "done": 8,
+      "stage": "Grade",
+      "total_substages": 8
+    },
+    {
+      "done": 8,
+      "stage": "Check policies",
+      "total_substages": 8
+    },
+    {
+      "done": 34,
+      "stage": "Publish",
+      "total_substages": 34
+    }
+  ],
+  "stages_done": 7,
+  "stages_total": 7,
+  "started_utc": "2026-12-09T08:26:58Z",
+  "status": "VERIFIED_PARTIAL_RESUMABLE",
+  "substages_done": 63,
+  "substages_total": 63,
+  "summary": "Completed all available work: 7/7 stages, 63/63 substages, 29,418/29,418 scientific tasks, zero execution failures. Remaining historical acquisition and menu evidence gaps are separately counted.",
+  "total_stages": 7,
+  "total_substages": 63,
+  "verified_return_members": 44597
+}

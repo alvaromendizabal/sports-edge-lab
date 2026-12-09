@@ -1,0 +1,11 @@
+{
+  "qualified_release_note": "4838e957030c remains the last independently qualified owner executable; the new study is separately verified.",
+  "report_url": "https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-owner-20261209-weekly-disagreement/README.md",
+  "research": {
+    "report_url": "https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-owner-20261209-weekly-disagreement/README.md",
+    "summary": "114/185 correct (61.62%), up from 106/185; matched Kalshi control 97/185. The earlier-week election scored 112/185. The study tested 24 variants plus one election across 42 populations, with 8 new top-five placements.",
+    "title": "One-day spread validation improved"
+  },
+  "research_id": "v15-owner-20261209-weekly-disagreement",
+  "schema": "NFL_V15_PUBLIC_CYCLE_SUMMARY_V1"
+}

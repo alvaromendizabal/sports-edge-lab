@@ -31,4 +31,12 @@ input,select,.filterbar>span{font-size:.875rem}
 .rank-badge,.label,.label.okay,.resultgood,.resultmiss,.wcard .ticketrow .small{font-size:.875rem}
 .deadline-counts>span,.footer p,.footer b{font-size:.8125rem}
 .footer-links{font-size:.875rem}.release-panel code{font-size:.8125rem}
+.stage-history{margin-top:24px;padding-top:20px;border-top:1px solid var(--line)}
+.stage-history>summary,.stage-group>summary{font-size:.875rem;font-weight:650;color:var(--ink)}
+.stage-history>p{margin:12px 0}.stage-history>.text-link{display:inline-block;margin-top:15px}
+.stage-group{border-top:1px solid var(--line);padding:14px 0}.stage-group>summary{color:var(--teal)}
+.completed-step{display:grid;grid-template-columns:70px minmax(0,1fr) auto;gap:14px;padding:12px 0;border-bottom:1px solid #e8eeee;font-size:.875rem;align-items:start}
+.completed-step:last-child{border-bottom:0}.step-number,.step-clock{font-size:.8125rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.step-clock{white-space:nowrap}
+@media(max-width:720px){.completed-step{grid-template-columns:58px minmax(0,1fr);gap:5px 10px}.step-clock{grid-column:2;white-space:normal}}
 @media(max-width:720px){.masthead nav{gap:20px}.brand{font-size:.875rem}.brand small{font-size:.75rem}.game-top{align-items:flex-start}.pill{white-space:normal}.hero-aside dl{display:block}.hero-aside dt{font-size:.875rem}.hero-aside dd{font-size:.875rem}.game-card,.wcard{padding:22px}.footer-links{grid-template-columns:1fr 1fr}.table-wrap table{min-width:720px}}

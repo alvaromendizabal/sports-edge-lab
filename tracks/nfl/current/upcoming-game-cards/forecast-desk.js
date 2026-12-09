@@ -19,6 +19,7 @@
   const marketNames = {winner:"Winner", spread:"Spread", total:"Total"};
   const names = {"T-5d":"T−5 days", "T-1d":"T−1 day", "T-1h":"At or before T−1 hour", "T-15m":"T−15 minutes", "T-15m at/before":"At or just before T−15", "T-15m exact":"Exact T−15", "T-15m certified":"Certified exact T−15"};
   const percentScore = row => row.decision_score !== "" && row.decision_score !== undefined ? (100 * Number(row.decision_score)).toFixed(1) + "%" : null;
+  const retained = row => /retained|last known/i.test(row.source_status || "");
   const wilson = (c, n) => {
     c = +c; n = +n;
     if (!n) return "Unavailable";
@@ -26,13 +27,13 @@
     return (100*(center-radius)).toFixed(1)+"–"+(100*(center+radius)).toFixed(1)+"%";
   };
 
-  function gameCard(group) {
-    const first = group[0], card = make("article", null, "game-card");
+  function gameCard(entry) {
+    const group = entry.issues, first = group[0] || entry.fixture, card = make("article", null, "game-card");
     card.dataset.game = first.game_id;
     const top = make("div", null, "game-top");
     top.append(make("span", shortTime(first.kickoff_utc), "game-time"));
-    const older = group.some(r => new Date(r.quote_utc) < new Date(data.snapshot.latest_quote));
-    top.append(make("span", older ? "Earlier verified quote" : "Issued pregame", "pill " + (older ? "amber" : "green")));
+    const older = group.some(retained);
+    top.append(make("span", older ? "Prior issue retained" : group.length ? "Issued pregame" : "No verified issue", "pill " + (older || !group.length ? "amber" : "green")));
     const title = make("h3");
     title.append(make("b",first.away),make("span","at"),make("b",first.home));
     card.append(top,title);
@@ -56,37 +57,40 @@
       detail.append(make("span","Shorter-payout control · "+row.fixed_control));
       if (row.contract_design) detail.append(make("span",row.contract_design));
       detail.append(make("span","Quote · "+time(row.quote_utc)),make("span","Received · "+time(row.receipt_utc)),make("span","Issued · "+time(row.issue_utc)));
+      if (retained(row)) detail.append(make("span","Source disposition · "+row.source_status));
       const cutoff = new Date(new Date(row.kickoff_utc).getTime()-900000).toISOString();
       detail.append(make("span","Historical T−15 reference · "+time(cutoff)),make("span","Reference UTC · "+cutoff));
       details.append(detail);
     }
     const quotes = new Set(group.map(r=>r.quote_utc)), issues = new Set(group.map(r=>r.issue_utc));
     const clocks = make("p", null, "card-clock");
-    clocks.append(make("span",quotes.size===1 ? "Quote "+shortTime(first.quote_utc) : "Separate quote clocks shown below"),make("br"),make("span",issues.size===1 ? "Issued "+shortTime(first.issue_utc) : "Separate original issue clocks shown below"));
+    clocks.append(make("span",quotes.size===1 ? "Quote "+shortTime(first.quote_utc) : group.length ? "Separate quote clocks shown below" : "No authenticated market issue for this fixture"),make("br"),make("span",issues.size===1 ? "Issued "+shortTime(first.issue_utc) : group.length ? "Separate original issue clocks shown below" : "The official fixture remains in the board"));
     card.append(tickets,clocks,details);
     if (score) {
       const note = make("p","Point-model issue · "+time(score.forecast_issued_utc),"card-clock");
       details.append(note);
     }
-    if (older) card.append(make("p","Last verified prices retained. The latest refresh found no usable Kalshi book; checked "+shortTime(data.snapshot.latest_issue)+".","retained-note"));
+    if (older) card.append(make("p","Original quote and issue clocks retained. Latest capture checked "+shortTime(data.quote_refresh?.capture_checked_utc || data.snapshot.quote_capture_utc || data.snapshot.latest_issue)+". "+(data.quote_refresh?.retained_reason || "No replacement issue was admitted for these retained selections."),"retained-note"));
     return card;
   }
 
   function drawDesk() {
     const groups = new Map();
+    for (const fixture of data.schedule || []) groups.set(fixture.game_id,{fixture,issues:[]});
     for (const issue of data.issues) {
-      if (!groups.has(issue.game_id)) groups.set(issue.game_id,[]);
-      groups.get(issue.game_id).push(issue);
+      if (!groups.has(issue.game_id)) groups.set(issue.game_id,{fixture:issue,issues:[]});
+      groups.get(issue.game_id).issues.push(issue);
     }
-    const values = [...groups.values()].sort((a,b)=>new Date(a[0].kickoff_utc)-new Date(b[0].kickoff_utc));
-    const dates = [...new Set(values.map(g=>dateFormatter.format(new Date(g[0].kickoff_utc))))];
+    const values = [...groups.values()].sort((a,b)=>new Date(a.fixture.kickoff_utc)-new Date(b.fixture.kickoff_utc));
+    const dates = [...new Set(values.map(g=>dateFormatter.format(new Date(g.fixture.kickoff_utc))))];
     for (const date of dates) by("desk-day").add(new Option(date,date));
+    if (by("today-status")) by("today-status").textContent = data.snapshot.today_fixtures ? data.snapshot.today_fixtures+" fixture"+(data.snapshot.today_fixtures===1?"":"s")+" scheduled today. The board covers "+data.snapshot.window_label+" Pacific." : "No games are scheduled today. This board covers every fixture from "+data.snapshot.window_label+" Pacific, with each original quote and issue clock.";
     function render() {
       const day = by("desk-day").value, q = by("desk-search").value.trim().toLowerCase();
-      const matches = values.filter(g=>(day==="all"||dateFormatter.format(new Date(g[0].kickoff_utc))===day)&&(!q||[g[0].away,g[0].home,g[0].game_id,...g.map(r=>r.pick)].join(" ").toLowerCase().includes(q)));
+      const matches = values.filter(g=>(day==="all"||dateFormatter.format(new Date(g.fixture.kickoff_utc))===day)&&(!q||[g.fixture.away,g.fixture.home,g.fixture.game_id,...g.issues.map(r=>r.pick)].join(" ").toLowerCase().includes(q)));
       by("desk-picks").replaceChildren(...matches.map(gameCard));
       if (!matches.length) by("desk-picks").append(make("p","No matchups match these filters.","empty"));
-      const picks = matches.reduce((s,g)=>s+g.length,0);
+      const picks = matches.reduce((s,g)=>s+g.issues.length,0);
       by("pick-count").textContent=matches.length+(matches.length===1?" game · ":" games · ")+picks+(picks===1?" issued pick":" issued picks");
     }
     by("desk-day").addEventListener("change",render);
@@ -117,6 +121,24 @@
         p.stages.forEach((stage,i)=>stages.append(make("span",(i+1)+". "+stage.stage+" · "+stage.done+"/"+stage.total_substages)));
         execution.append(stages);
       }
+      const progress = data.progress;
+      if (progress?.run_id===p.run_id && Array.isArray(progress.steps)) {
+        const detail=make("details",null,"stage-history");
+        detail.append(make("summary","Inspect all "+progress.completed_substages+" / "+progress.total_substages+" completed substages"));
+        detail.append(make("p","A dated record of the completed production invocation. The current quote capture and new research study have their own clocks.","small"));
+        for (const [index,stage] of progress.stages.entries()) {
+          const group=make("details",null,"stage-group");
+          group.append(make("summary",(index+1)+". "+stage.stage+" · "+stage.done+" / "+stage.total_substages+" complete"));
+          for (const step of progress.steps.filter(s=>s.stage_index===index+1)) {
+            const row=make("div",null,"completed-step");
+            row.append(make("span",String(step.index).padStart(2,"0")+" / "+progress.total_substages,"step-number"),make("span",step.substage),make("span",shortTime(step.completed_utc),"step-clock"));
+            group.append(row);
+          }
+          detail.append(group);
+        }
+        const link=make("a","Download completed stage and counter evidence","text-link");link.href="current-stage-progress.json";detail.append(link);
+        execution.append(detail);
+      }
       if (p.source_evidence_gaps!==undefined) execution.append(make("p","Source recovery queue · "+p.source_evidence_gaps+" evidence gaps and "+p.source_deferred+" deferred jobs. These are archived source tasks, not a count of missing current-season fixtures.","small"));
       if (Array.isArray(p.historical_coverage)) {
         const details=make("details");details.append(make("summary","Earlier-season target coverage and the proven-best limit"));
@@ -130,11 +152,14 @@
       if (p.completed_utc||p.verified_utc) execution.append(make("p","Completed / verified · "+time(p.completed_utc||p.verified_utc),"small"));
     } else execution.append(make("p","The recovered production return is byte-verified. Its published historical ballots and already-issued picks are bound to this dashboard’s evidence receipt."));
     const q=data.qualification, release=by("release-summary");
-    release.append(make("b","Qualified executable receipt"));
+    release.append(make("b","Qualified executable and execution source"));
     if (q.summary) release.append(make("p",q.summary));
     if (q.sha256) release.append(make("p", "SHA-256 · "+q.sha256));
     if (q.verified_utc) release.append(make("p","Verified · "+time(q.verified_utc)));
     const link=make("a","Open the qualification receipt");link.href="qualified-owner.json";release.append(link);
+    const delivery=make("a","Open owner delivery and execution-code details","text-link");
+    delivery.href=data.cycle?.report_url || "https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-owner-20261209-direct-delivery/README.md";
+    release.append(make("br"),delivery);
   }
 
   function drawDeadlines() {

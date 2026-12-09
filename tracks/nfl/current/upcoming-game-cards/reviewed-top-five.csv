@@ -134,11 +134,11 @@ strict,T-15m at/before,winner,2,Previously deployed weekly policy,"Previously se
 strict,T-15m at/before,winner,3,Earlier-settled weekly election,"Previously settled weeks, eligible archived forecast rules and the current native price.",a4e4228da1c6,137,192,0.71354167,130,0
 strict,T-15m at/before,winner,4,Team-residual winner model,Earlier settled team results relative to paired market prices.,53901d475779,136,192,0.70833333,130,0
 strict,T-15m at/before,winner,5,Team-residual winner model,Earlier settled team results relative to paired market prices.,363e27260ea1,136,192,0.70833333,130,0
-strict,T-1d,spread,1,Pregame line movement,"Earlier and current paired prices, elapsed time and the change in the implied point margin or total.",acd8ed54a793,106,185,0.57297297,97,0
-strict,T-1d,spread,2,Xraw · archived forecast,"The saved pregame forecast, signed two-sided price and contract threshold.",58cfcddd9bad,105,185,0.56756757,97,0
-strict,T-1d,spread,3,Market residuals · league,"Earlier settled scoring errors relative to the market-implied margin or total, grouped by league.",9ae065947846,105,185,0.56756757,97,0
-strict,T-1d,spread,4,Pregame line movement,"Earlier and current paired prices, elapsed time and the change in the implied point margin or total.",79cfd0cb9141,105,185,0.56756757,97,0
-strict,T-1d,spread,5,Pregame line movement,"Earlier and current paired prices, elapsed time and the change in the implied point margin or total.",0b9b5db10d18,105,185,0.56756757,97,0
+strict,T-1d,spread,1,Disagreement-calibrated weekly policy,Earlier-settled reliability of family disagreements; signed contract and matched-price fallback.,b30b7ca20c9f,114,185,0.61621622,97,0
+strict,T-1d,spread,2,Disagreement-calibrated weekly policy,Earlier-settled reliability of family disagreements; signed contract and matched-price fallback.,2b1faa8a17c1,112,185,0.60540541,97,0
+strict,T-1d,spread,3,Disagreement-calibrated weekly policy,Earlier-settled reliability of family disagreements; signed contract and matched-price fallback.,b25cc48727f1,110,185,0.59459459,97,0
+strict,T-1d,spread,4,Disagreement-calibrated weekly policy,Earlier-settled reliability of family disagreements; signed contract and matched-price fallback.,26e763c8015c,110,185,0.59459459,97,0
+strict,T-1d,spread,5,Disagreement-calibrated weekly policy,Earlier-settled reliability of family disagreements; signed contract and matched-price fallback.,8347474fce0c,109,185,0.58918919,97,0
 strict,T-1d,total,1,N202 · archived forecast · alternate-line fallback,"The saved pregame forecast, signed two-sided price and contract threshold.",cdbf26fb7efe,120,185,0.64864865,91,0
 strict,T-1d,total,2,N202 · archived forecast · alternate-line fallback,"The saved pregame forecast, signed two-sided price and contract threshold.",fead128b1c3f,119,185,0.64324324,91,0
 strict,T-1d,total,3,N202 · archived forecast,"The saved pregame forecast, signed two-sided price and contract threshold.",301304a47886,119,185,0.64324324,91,0
@@ -165,10 +165,10 @@ strict,T-1h,winner,3,Team-residual winner model,Earlier settled team results rel
 strict,T-1h,winner,4,Team-residual winner model,Earlier settled team results relative to paired market prices.,e1ee8773877c,128,185,0.69189189,122,0
 strict,T-1h,winner,5,Team-residual winner model,Earlier settled team results relative to paired market prices.,8df4f4a9918c,128,185,0.69189189,122,0
 strict,T-5d,spread,1,Market residuals · team,"Earlier settled scoring errors relative to the market-implied margin or total, grouped by team.",384adba3b931,100,181,0.55248619,81,0
-strict,T-5d,spread,2,Market residuals · league,"Earlier settled scoring errors relative to the market-implied margin or total, grouped by league.",6c9f58473027,99,181,0.54696133,81,0
-strict,T-5d,spread,3,Market residuals · regime,"Earlier settled scoring errors relative to the market-implied margin or total, grouped by regime.",d83f872c9b91,99,181,0.54696133,81,0
-strict,T-5d,spread,4,Market residuals · team and regime,"Earlier settled scoring errors relative to the market-implied margin or total, grouped by team and regime.",7db626d0c111,99,181,0.54696133,81,0
-strict,T-5d,spread,5,Weekly ensemble of joint-score settings,"Earlier settled expert performance, score distributions for both teams, signed contract terms and pregame paired quotes.",39e3110d67f9,99,181,0.54696133,81,0
+strict,T-5d,spread,2,Disagreement-calibrated weekly policy,Earlier-settled reliability of family disagreements; signed contract and matched-price fallback.,106e2328513a,100,181,0.55248619,81,0
+strict,T-5d,spread,3,Disagreement-calibrated weekly policy,Earlier-settled reliability of family disagreements; signed contract and matched-price fallback.,101232ec92ae,100,181,0.55248619,81,0
+strict,T-5d,spread,4,Disagreement-calibrated weekly policy,Earlier-settled reliability of family disagreements; signed contract and matched-price fallback.,d9043893bfb6,100,181,0.55248619,81,0
+strict,T-5d,spread,5,Market residuals · league,"Earlier settled scoring errors relative to the market-implied margin or total, grouped by league.",6c9f58473027,99,181,0.54696133,81,0
 strict,T-5d,total,1,Historical score analogues,"Prior-season games with similar team scoring and form, including rest.",76054fdaba8a,112,181,0.61878453,95,0
 strict,T-5d,total,2,Historical score analogues,"Prior-season games with similar team scoring and form, including rest.",30066771e727,111,181,0.61325967,95,0
 strict,T-5d,total,3,Historical score analogues,Prior-season games with similar team scoring and form.,9b8071af0cb6,109,181,0.60220994,95,0
