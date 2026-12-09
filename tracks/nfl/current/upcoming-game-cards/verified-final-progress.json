@@ -280,8 +280,6 @@
     },
     "utc": "2026-12-08T23:50:53+00:00"
   },
-  "manifest_key": "projects/nfl/v15/three-market/returns/20261208T233637Z-f6cd8de98b/RETURN_PARTS.json",
   "manifest_sha256": "4288addb98dfba5bbdd876d8a502763f5092e0ca8e33817427bc9c143f7a4d2f",
-  "terminal": "finished",
-  "source": "Terminal progress read from the completed owner invocation after S3 publication"
+  "terminal": "finished"
 }

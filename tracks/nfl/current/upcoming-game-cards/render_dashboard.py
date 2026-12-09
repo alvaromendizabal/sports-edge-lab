@@ -78,16 +78,20 @@ def draw_picks(champs,score,raw,receipt,ranks):
     num=sum(bool(r['pick']) for r in champs);pairs=sum(bool(r['current_offered_ticker']) for r in raw.values())
     issue_clocks=[r['issue_utc'] for r in champs if r['issue_utc']]
     latest=max(issue_clocks,key=pt) if issue_clocks else ''
-    summary=f'<div class="coverage-line"><span><b>{num}/45</b> selections</span><span><b>{pairs}/45</b> current pairs</span><span><b>15</b> games</span></div>'
+    summary=f'<div class="coverage-line"><span><b>{num}/45</b> selections</span><span><b>{pairs}/45</b> current native pairs</span><span><b>15</b> games</span></div>'
     capture_date=pt(receipt['latest_provider_completed_utc']).date()
     end=capture_date+dt.timedelta(days=7);total_today=sum(pt(score[g]['start']).date()==capture_date for g in homes)
     first=next((score[g]['start'] for g in homes if pt(score[g]['start']).date()>=capture_date),None)
     summary+='<p class="calendar-strip"><b>'+capture_date.strftime('%b %-d')+'–'+end.strftime('%b %-d')+' · Pacific</b> &nbsp; '+str(total_today)+' games today'+(' · next kickoff '+clock(first) if first and total_today==0 else '')+'.</p>'
     summary+='<div class="study-entry"><p><b>193 completed games</b>Compare the best five models and their matched Kalshi controls at each forecast time.</p><a href="model-review.html">Open the season review</a></div>'
     summary+='<div class="entry-cutoffs"><b>Choose a forecast time</b><div class="horiz-nav"><span aria-current="page">Latest pregame</span>'+''.join('<a href="cutoffs.html#'+k+'">'+v+'</a>' for k,v in [('5d','T−5 days'),('1d','T−1 day'),('1h','T−1 hour'),('15m-observed','T−15 at or before'),('15m-exact','Exact T−15')])+'</div><p>Latest picks use the promoted policies from the T−15 season review. The dated cutoff views have their own eligible models and issue histories.</p></div>'
-    win='<div class="pickbar">'+search_control(total=15)+'<div class="actions">'+dl('rankings.html','Model records')+dl('champion-picks.csv','Picks CSV')+'</div></div>'
+    if (OUT/'current-team-winner-receipt.json').is_file():
+        current_teams_receipt=obj(OUT/'current-team-winner-receipt.json')
+        summary+='<p><b>'+str(current_teams_receipt["current"])+'/15 current winner markets</b> supplied two independently purchased team YES offers. The latest picks CSV uses the freshest verified purchase design for each game and market.</p>'
+    win='<div class="pickbar">'+search_control(total=15)+'<div class="actions">'+dl('rankings.html','Model records')+dl('latest-available-picks.csv','Latest picks CSV')+dl('current-team-winner-picks.csv','Team YES offers')+'</div></div>'
     grouped=defaultdict(list)
-    from season_review import upcoming_cards
+    from season_review import upcoming_cards,current_choices,winner_comparison
+    current_teams=current_choices(OUT,champs)
     asof=obj(OUT/'error-verification.json').get('issued_utc') if (OUT/'error-verification.json').is_file() else None
     fdates=[r['issue_utc'] for r in rows(OUT/'error-future.csv') if r.get('issue_utc')] if (OUT/'error-future.csv').is_file() else []
     asof=max([receipt['issued_utc'],*(fdates or []),*([asof] if asof else [])],key=pt)
@@ -112,6 +116,12 @@ def draw_picks(champs,score,raw,receipt,ranks):
             rank1=next(v for v in ranks if v['market']==m and str(v['rank'])=='1')
             gradeinfo=f'Archived availability: {rank1["exact_correct"]}/{rank1["exact_graded"]} exact.'
             if rank1.get('restored_head_exact_correct'):gradeinfo+=f' With recovered features: {rank1["restored_head_exact_correct"]}/{rank1["restored_head_exact_graded"]} exact.'
+            if m=='winner':
+                native=values[-1].replace('>Winner', '>Winner · native ticker',1)
+                supplement=winner_comparison(r,current_teams.get(g),clock)
+                if current_teams.get(g,{}).get('pick') and pt(current_teams[g]['quote_utc'])>pt(r['quote_utc']):
+                    at=native.index('>')+1;values[-1]=native[:at]+supplement+native[at:]
+                else:values[-1]=native.replace('</section>',supplement+'</section>')
             expanded.append(f'<div><h4>{label[m]}</h4><p>{gradeinfo}</p><p><b>{enc(bench or "—")}</b> · fixed shorter-payout control.<br>{enc(signed_terms(r))}<br><code>{enc(r.get("ticker"))}</code></p><p>{enc(r["decision_source"])}. {enc(basis)} {enc(evid)}{enc(prior)}{enc(alternate)}</p><p>Forecast inputs {clock(r.get("feature_available_utc"))} · role selected {clock(r.get("selection_utc"))}.</p><p>{enc(law_name(g))}: {enc(old["saved_pick"])} · {enc(old["saved_probability"])} · issue {clock(old["saved_issue_utc"])}.</p></div>')
         game_title=(f'<div class="game-title"><div><span class="time">{time(s["start"])}</span><h3>{enc(matchup(g))}</h3></div><div class="projection">Independent score estimate<b>{a} {float(s["projected_away_points"]):.1f} · {h} {float(s["projected_home_points"]):.1f}</b>{enc(law_name(g))}</div></div>')
         text='<article class="game" id="'+g+'" data-key="'+enc((g+' '+matchup(g)).lower())+'">'+game_title+'<div class="choices">'+''.join(values)+'</div><details><summary>Contracts, market controls and earlier forecasts</summary><div class="detailsbody">'+''.join(expanded)+'</div></details></article>'
@@ -119,7 +129,7 @@ def draw_picks(champs,score,raw,receipt,ranks):
         grouped[stamp.date()].append(text)
     for day,fixtures in grouped.items():
         win+=f'<section data-day="{day}"><div class="datehead"><h2>{day.strftime("%A, %B %-d")}</h2><small>{len(fixtures)} '+('games' if len(fixtures)!=1 else 'game')+'</small></div>'+''.join(fixtures)+'</section>'
-    support=sec('Quote coverage',f'<div class="block"><p>The subscription sweep completed {clock(receipt["latest_provider_completed_utc"])}. Fourteen games supplied a two-sided spread and total. The winner menus displayed separate team-YES offers, and Chargers–Raiders had an empty bookmaker menu. Selections carried from an earlier pair identify their original quote and issue clocks.</p><p>Twenty archived provider queries tested all 17 carried contract slots during the preceding review. The five Chargers–Raiders snapshots supplied zero Kalshi menus.</p><div class="actions">{dl("offer-status.csv","Quote evidence")}{dl("held-pair-historical-lookback.csv","Historical checks")}{dl("progress.html","Run log")}</div></div>')
+    support=sec('Quote coverage',f'<div class="block"><p>The subscription sweep completed {clock(receipt["latest_provider_completed_utc"])}. Fourteen games supplied paired spreads and totals and a separately purchasable YES offer for each team. The latest winner comparison uses both of those quoted prices. Chargers–Raiders had an empty bookmaker menu. Selections carried from an earlier pair identify their original quote and issue clocks.</p><p>Twenty archived provider queries tested all 17 carried contract slots during the preceding review. The five Chargers–Raiders snapshots supplied zero Kalshi menus.</p><div class="actions">{dl("offer-status.csv","Quote evidence")}{dl("held-pair-historical-lookback.csv","Historical checks")}{dl("progress.html","Run log")}</div></div>')
     return doc('picks','Week 14 model picks',f'December 8–15 · Kalshi quotes checked {clock(receipt["latest_provider_completed_utc"])}',summary+win+support,search_js())
 def draw_rankings(ranks):
     rank1={x['market']:x for x in ranks if int(x['rank'])==1};cards=[]
@@ -294,8 +304,8 @@ def draw_progress(v,menu,current,ranks,votes,receipt,q):
     if newqa.is_file():
         qa=obj(newqa);rr=qa.get('runs',[]);cells=[]
         for item in rr:
-            cells.append([enc(item['kind']),enc(item['stages']),enc(item['substages']),enc(item['outputs']),enc(item['reprices']),enc(item['recorded_events']),enc(item['elapsed_seconds'])])
-        if cells:cutoff=sec('All-fixture owner qualification','<p>Guarded executable SHA-256 <code>'+enc(qa['sha256'])+'</code></p>'+table(['Run','Stages','Substages','Replayed outputs','Signed reprices','Progress events','Seconds'],cells)+'<div class="actions">'+dl(qa['url'],'Release and executable guard')+dl(qa['qualification_url'],'Signed verification')+'</div>')+cutoff
+            cells.append([enc(item['kind']),enc(item['stages']),enc(item['substages']),enc(item['outputs']),enc(item['reprices']),enc(item['returned_members']),enc(item['elapsed_seconds'])])
+        if cells:cutoff=sec('All-fixture owner qualification','<p>Guarded executable SHA-256 <code>'+enc(qa['sha256'])+'</code></p>'+table(['Run','Stages','Substages','Replayed outputs','Signed reprices','Verified return files','Seconds'],cells)+'<div class="actions">'+dl(qa['url'],'Release and executable guard')+dl(qa['qualification_url'],'Signed verification')+(dl('current-owner-qualification-replay.json','Independent replay readback') if (OUT/'current-owner-qualification-replay.json').is_file() else '')+'</div>')+cutoff
     stages=OUT/'latest-owner-progress.json'
     if stages.is_file():
         steps=obj(stages)
@@ -365,11 +375,11 @@ def render(data,output):
     write_md(champs,ranks,score,manifest)
     if (OUT/'error-top-five.csv').is_file():
         md=OUT/'README.md';copy=md.read_text()
-        lead='[Current cutoff study and features](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/model-review.html) · [Five-day, one-day and one-hour issued picks](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/) · [Qualified owner executable and release](https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-owner-20261208-deadline-evidence/README.md)'
+        lead='[Current cutoff study and features](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/model-review.html) · [Latest 45 purchases and original issue clocks](latest-available-picks.csv) · [14 current team YES pairs](current-team-winner-picks.csv) · [Five-day, one-day and one-hour issued picks](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/) · [Qualified owner executable and release](https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-owner-20261208-deadline-evidence/README.md)'
         md.write_text(copy.replace('\n\n','\n\n'+lead+'\n\n',1))
     report_files=[*OPEN.values(),'README.md','weekly-results.md','weekly-promoted-validation.csv','current-model-comparison.csv','week-picks.csv','2026-model-comparison-by-game.csv','picks.csv'];data_files=['cutoff-calendar.csv','horizon_view.py','preseason-earlier-receipt.json','owner-qualification.json','rank-feature-details.json','champion-picks.csv','champion-receipt.json','rankings.csv','ranked-game-picks.csv','weekly-freezes.csv','source-issues/20261208T212209Z/week-picks.csv','latest-provider-checks.csv','season-market-census.csv']
     manifest['files']={n:sha(OUT/n) for n in report_files if (OUT/n).is_file()}
-    data_files.extend(p.name for pat in ('season-review*','season_review.py','ticket_dashboard.py','error-*','winner-ticket-*','latest-owner-progress.json','verified-final-progress.json','source-refresh-counters.json','source-window-*.csv') for p in OUT.glob(pat))
+    data_files.extend(p.name for pat in ('season-review*','season_review.py','ticket_dashboard.py','error-*','winner-ticket-*','all-193-practical-leaders.csv','all-comparison-top-five.csv','all-games-and-exceptions.csv','all-missing-strict-native.csv','every-ungraded-row.csv','latest-available-picks.csv','current-team-winner-*','all-fixture-owner-release.json','current-owner-qualification-replay.json','latest-owner-progress.json','verified-final-progress.json','source-refresh-counters.json','source-window-*.csv') for p in OUT.glob(pat))
     data_files.extend(v.name for pat in ('fixture-review*','fixture_review.py','fixture-cutoff-coverage*','nearest-*','frontier-*','sports-all-games*','t15-certified-*','independent-decision-audit.json','cutoff-processing-counters.json','forecast-cutoff-release.json','cutoffs-*.csv','cutoffs-scores.csv.gz','team-yes-scores.csv.gz','cutoffs-source-per-pick.csv.gz','team-yes-source-per-pick.csv.gz','cutoffs-verification.json','team-yes*.csv','team-yes-verification.json','team-winner-registration.json') for v in OUT.glob(pat)); manifest['files'].update({n:sha(OUT/n) for n in data_files});(OUT/'comparison-board-receipt.json').write_text(json.dumps(manifest,indent=2,sort_keys=True)+'\n')
 if __name__=='__main__':
     import argparse

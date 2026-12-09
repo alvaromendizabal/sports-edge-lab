@@ -39,8 +39,11 @@ def draw(data, web):
     encoded = json.dumps(payload,separators=(',',':'),ensure_ascii=False).replace('</','<\\/')
     (data/'season-review-data.js').write_text('window.SEASON_REVIEW='+encoded+';\n')
     tab='<div class="study-controls"><label>Before kickoff <select id="study-horizon">'+''.join(option(k,v) for k,v in HORIZONS)+'</select></label><label>Quote selection <select id="study-mode">'+''.join(option(k,v) for k,v in MODES.items())+'</select></label><label id="population-wrap">15-minute population <select id="study-lane">'+option('observed','At or just before 15 minutes')+option('exact','Exact 15 minutes')+option('certified','Certified native market')+'</select></label></div>'
-    body=tab+'<p id="study-timing"></p><div id="study-summary" class="review-totals"></div><div id="study-native"></div><div id="study-ranked"></div><div id="study-future"></div>'
-    body+=web.sec('Reproduce this review','<div class="actions">'+''.join(web.dl(name,label) for name,label in [('error-top-five.csv','Top five and features'),('error-scope.csv','Candidate counts and coverage'),('error-game-picks.csv.gz','Individual votes and settlements'),('error-fit-folds.csv','Training and validation clocks'),('error-weekly-freezes.csv','Week-by-week policy selection'),('error-improvement.csv','Challenger gains'),('error-future.csv','Current challenger issues'),('coverage.html','Game-by-game ledger')])+'</div>')
+    body=tab+'<p>Ranks show the best accuracy observed when the completed season was reviewed. Weekly selections use earlier settlements. Independent forward grades measure the published policy on later settled games.</p><p id="study-timing"></p><div id="study-summary" class="review-totals"></div><div id="study-native"></div><div id="study-ranked"></div><div id="study-future"></div>'
+    maximum=max((int(r['independent_graded']) for r in ranks),default=0)
+    if maximum==0:
+        body+=web.sec('Independent forward validation','<div class="block"><p><b>0 independently settled forward calls</b> for these season-selected policies. Their verified records above establish the best accuracy observed in the registered 2026 comparison. An independently proven best policy remains open.</p></div>')
+    body+=web.sec('Reproduce this review','<div class="actions">'+''.join(web.dl(name,label) for name,label in [('all-193-practical-leaders.csv','Season leaders across all games'),('all-comparison-top-five.csv','All comparison top fives'),('all-games-and-exceptions.csv','Game picks and exceptions'),('all-missing-strict-native.csv','Every missing strict ticker'),('every-ungraded-row.csv','Every ungraded row'),('error-top-five.csv','Top five and features'),('error-scope.csv','Candidate counts and coverage'),('error-game-picks.csv.gz','Individual votes and settlements'),('error-fit-folds.csv','Training and validation clocks'),('error-weekly-freezes.csv','Week-by-week policy selection'),('error-improvement.csv','Challenger gains'),('error-future.csv','Current challenger issues'),('coverage.html','Game-by-game ledger')])+'</div>')
     body+='<script src="season-review-data.js"></script><script defer src="season-review.js"></script>'
     return web.doc('study','Season model review','Compare the highest-accuracy policies by market, quote time and source across all 193 completed games.',body)
 
@@ -100,3 +103,30 @@ def upcoming_cards(folder,game,clock,asof):
                 legs.append('<li><b>'+market.title()+' · '+escape(r['pick'])+'</b><small>'+escape(target_source)+' · '+escape(r['candidate'])+'</small><small>Quote '+escape(clock(r['quote_utc']))+' · Issue '+escape(clock(r['issue_utc']))+'</small><small>'+timing+'</small></li>')
         out.append('<div><b>'+title+'</b><ul>'+''.join(legs)+'</ul></div>')
     return '<details class="cutoff-card"><summary>Issued picks at 5 days, 1 day and 1 hour</summary><div>'+''.join(out)+'</div><a href="model-review.html">Compare the cutoff leaders</a></details>'
+
+def current_choices(folder, champions):
+    from datetime import datetime
+    from fractions import Fraction
+    ts=lambda v:datetime.fromisoformat(v.replace('Z','+00:00'))
+    index={r['game_id']:r for r in rows(folder,'current-team-winner-picks.csv')}
+    combined=[]
+    for r in champions:
+        t=index.get(r['game_id'],{}) if r['market']=='winner' else {}
+        use=bool(t.get('pick') and (not r['quote_utc'] or ts(t['quote_utc'])>ts(r['quote_utc'])))
+        if use:
+            team_prob=float(t['away_model_probability']);selected=team_prob if t['pick']==t['away'] else 1-team_prob
+            combined.append(dict(game_id=r['game_id'],market=r['market'],away=r['away'],home=r['home'],kickoff_utc=r['kickoff_utc'],model_id=r['model_id'],model_name=r['model_name'],purchase_design=t['contract_design'],pick=t['pick'],purchased_ticker=t['purchased_ticker'],purchased_side='YES',gross=t['pick_gross'],model_decision_score=round(selected,10),fixed_control=t['control'],control_purchased_ticker=t['control_purchased_ticker'],control_purchased_side='YES',first_ticker=t['team_a_ticker'],first_side='YES',first_label=t['away'],first_gross=t['away_yes_gross'],second_ticker=t['team_b_ticker'],second_side='YES',second_label=t['home'],second_gross=t['home_yes_gross'],quote_utc=t['quote_utc'],receipt_utc=t['quote_available_utc'],issue_utc=t['issue_utc'],source_sha256=t['quote_sha256'],latest_check_utc=t['last_checked_utc'],source_status=t['status']))
+        else:
+            combined.append(dict(game_id=r['game_id'],market=r['market'],away=r['away'],home=r['home'],kickoff_utc=r['kickoff_utc'],model_id=r['model_id'],model_name=r['model_name'],purchase_design='Single native YES/NO ticker',pick=r['pick'],purchased_ticker=r['ticker'],purchased_side=r['side'],gross=r['pick_gross'],model_decision_score=r['side_probability'],fixed_control=r['fixed_control'],control_purchased_ticker=r['ticker'],control_purchased_side='YES' if r['fixed_control']==r['yes_label'] else 'NO',first_ticker=r['ticker'],first_side='YES',first_label=r['yes_label'],first_gross=r['yes_gross'],second_ticker=r['ticker'],second_side='NO',second_label=r['no_label'],second_gross=r['no_gross'],quote_utc=r['quote_utc'],receipt_utc=r['quote_available_utc'],issue_utc=r['issue_utc'],source_sha256=r['quote_sha256'],latest_check_utc=r['last_checked_utc'],source_status=r['status']))
+    with (folder/'latest-available-picks.csv').open('w',newline='') as stream:
+        writer=csv.DictWriter(stream,list(combined[0]));writer.writeheader();writer.writerows(combined)
+    return index
+
+def winner_comparison(native,current,web_clock):
+    from fractions import Fraction
+    if not current or not current.get('pick'):
+        return '<aside class="current-winner"><b>Current two-team YES offers</b><small>No simultaneous verified team offers in this capture. The native winner selection shows its original quote.</small></aside>'
+    pct=float(current['away_model_probability'])
+    if current['pick']!=current['away']:pct=1-pct
+    price=lambda v:f'{float(Fraction(v)):.2f}×'
+    return ('<aside class="current-winner"><span class="market">Latest winner · two team YES offers</span><b>'+escape(current['pick'])+' · '+f'{pct:.1%}'+' model estimate</b><small>'+escape(current['away'])+' YES '+price(current['away_yes_gross'])+' · '+escape(current['home'])+' YES '+price(current['home_yes_gross'])+' · Control '+escape(current['control'])+'</small><small>Quote '+escape(web_clock(current['quote_utc']))+' · Issue '+escape(web_clock(current['issue_utc']))+'</small><details><summary>Purchased winner contract</summary><small>YES '+escape(current['purchased_ticker'])+' · Control YES '+escape(current['control_purchased_ticker'])+'</small><small>The weekly team residual adjusts the normalized buy prices of these two tickets. The registered estimate is bounded at 0% and 100%.</small></details></aside>')

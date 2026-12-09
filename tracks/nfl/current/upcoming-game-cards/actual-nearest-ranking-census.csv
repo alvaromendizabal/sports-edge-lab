@@ -1,13 +1,13 @@
 comparison,horizon,lane,market,graded,control_correct,named_settings,distinct_decisions,published,tie_count
-closest actual pregame,T-15m,observed,spread,193,100,169,159,5,2
-closest actual pregame,T-15m,observed,total,193,101,192,168,5,2
+closest actual pregame,T-15m,observed,spread,193,100,169,158,5,1
+closest actual pregame,T-15m,observed,total,193,101,192,170,5,1
 closest actual pregame,T-15m,observed,winner,192,130,169,103,5,1
-closest actual pregame,T-1d,observed,spread,193,101,169,150,5,2
-closest actual pregame,T-1d,observed,total,193,92,192,174,5,1
+closest actual pregame,T-1d,observed,spread,193,99,169,151,5,3
+closest actual pregame,T-1d,observed,total,193,94,192,166,5,1
 closest actual pregame,T-1d,observed,winner,192,130,169,116,5,1
-closest actual pregame,T-1h,observed,spread,193,110,169,156,5,1
-closest actual pregame,T-1h,observed,total,193,109,192,184,5,2
+closest actual pregame,T-1h,observed,spread,193,109,169,155,5,2
+closest actual pregame,T-1h,observed,total,193,109,192,181,5,1
 closest actual pregame,T-1h,observed,winner,192,130,169,104,5,12
-closest actual pregame,T-5d,observed,spread,193,90,169,122,5,1
-closest actual pregame,T-5d,observed,total,193,99,192,142,5,1
+closest actual pregame,T-5d,observed,spread,193,90,169,123,5,1
+closest actual pregame,T-5d,observed,total,193,98,192,148,5,3
 closest actual pregame,T-5d,observed,winner,192,131,169,95,5,2

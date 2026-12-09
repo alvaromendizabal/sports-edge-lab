@@ -40,14 +40,16 @@
       const matchLeader=r=>r.horizon===first.horizon&&r.lane===first.lane;
       const gain=review.improvements.find(r=>matchLeader(r)&&r.design===first.design&&r.market===m);
       const scope=review.scope.find(r=>matchLeader(r)&&r.design===first.design&&r.market===m);
-      const context=scope?esc(scope.paired_rows)+' paired fixtures · '+esc(scope.official_ties)+' ties · '+esc(scope.settings)+' new challenger settings':'';
+      const context=scope?esc(first.graded)+' binary grades across 193 completed games · '+esc(scope.settings)+' new challenger settings':'';
       const weekly=gain&&gain.frozen_weekly_correct!==''?'Earlier-settled weekly challenger selection '+fraction(gain.frozen_weekly_correct,gain.graded)+'. ':'';
       const previous=gain?'New study leader '+fraction(gain.new_best,gain.graded)+' and prior leader '+fraction(gain.previous_best,gain.graded)+'.':'';
       return '<section class="study-market"><header><h2>'+label(m)+'</h2><p>'+context+'</p></header>'+rankTable(rs)+'<p>'+weekly+previous+'</p></section>';
     }).join('');
     const future=review.future.filter(r=>match(r)&&r.design===mode);
     const unique=new Map(future.map(r=>[[r.game_id,r.market].join('|'),r]));
-    byId('study-future').innerHTML=unique.size?'<section class="study-market"><h2>Upcoming picks from a new leading policy</h2><div class="scroll"><table><thead><tr><th>Game</th><th>Market and pick</th><th>Quoted UTC</th><th>Issued UTC</th></tr></thead><tbody>'+Array.from(unique.values(),r=>'<tr><th>'+esc(r.game_id.split('_').slice(-2).join(' at '))+'</th><td>'+label(r.market)+' · '+esc(r.pick)+'</td><td>'+esc(r.quote_utc)+'</td><td>'+esc(r.issue_utc)+'</td></tr>').join('')+'</tbody></table></div></section>':'';
+    const forwardRows=Array.from(unique.values());
+    const atDeadline=forwardRows.filter(r=>Date.parse(r.issue_utc)<=Date.parse(r.target_utc)).length;
+    byId('study-future').innerHTML=unique.size?'<section class="study-market"><h2>Upcoming picks from a new leading policy</h2><p>'+atDeadline+'/'+unique.size+' were issued by the selected target. '+(unique.size-atDeadline)+' used historical cutoff quotes and were issued later, while the games were still upcoming.</p><div class="scroll"><table><thead><tr><th>Game</th><th>Market and pick</th><th>Target UTC</th><th>Quoted UTC</th><th>Issued UTC</th></tr></thead><tbody>'+Array.from(unique.values(),r=>'<tr><th>'+esc(r.game_id.split('_').slice(-2).join(' at '))+'</th><td>'+label(r.market)+' · '+esc(r.pick)+'</td><td>'+esc(r.target_utc)+'</td><td>'+esc(r.quote_utc)+'</td><td>'+esc(r.issue_utc)+'</td></tr>').join('')+'</tbody></table></div></section>':'';
   }
   ['study-mode','study-horizon','study-lane'].forEach(id=>byId(id).addEventListener('change',render));
   const requested=new URLSearchParams(location.search).get('horizon');

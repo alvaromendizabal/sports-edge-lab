@@ -1,13 +1,13 @@
 comparison,horizon,lane,market,graded,control_correct,named_settings,distinct_decisions,published,tie_count
-on-time first then pregame fallback,T-15m,observed,spread,193,100,169,159,5,1
-on-time first then pregame fallback,T-15m,observed,total,193,101,192,170,5,1
+on-time first then pregame fallback,T-15m,observed,spread,193,100,169,156,5,2
+on-time first then pregame fallback,T-15m,observed,total,193,101,192,171,5,3
 on-time first then pregame fallback,T-15m,observed,winner,192,130,169,107,5,8
-on-time first then pregame fallback,T-1d,observed,spread,193,103,169,151,5,2
-on-time first then pregame fallback,T-1d,observed,total,193,93,192,175,5,1
+on-time first then pregame fallback,T-1d,observed,spread,193,101,169,150,5,2
+on-time first then pregame fallback,T-1d,observed,total,193,94,192,167,5,1
 on-time first then pregame fallback,T-1d,observed,winner,192,131,169,99,5,7
-on-time first then pregame fallback,T-1h,observed,spread,193,110,169,157,5,1
-on-time first then pregame fallback,T-1h,observed,total,193,111,192,183,5,4
+on-time first then pregame fallback,T-1h,observed,spread,193,109,169,154,5,1
+on-time first then pregame fallback,T-1h,observed,total,193,110,192,184,5,1
 on-time first then pregame fallback,T-1h,observed,winner,192,131,169,101,5,6
-on-time first then pregame fallback,T-5d,observed,spread,193,88,169,127,5,1
-on-time first then pregame fallback,T-5d,observed,total,193,100,192,143,5,1
+on-time first then pregame fallback,T-5d,observed,spread,193,88,169,125,5,1
+on-time first then pregame fallback,T-5d,observed,total,193,99,192,150,5,1
 on-time first then pregame fallback,T-5d,observed,winner,192,131,169,96,5,2

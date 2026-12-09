@@ -14,15 +14,15 @@
     },
     {
       "name": "Earlier stored native source reads",
-      "done": 83,
-      "total": 83,
+      "done": 6428,
+      "total": 6428,
       "meaning": "Previously captured archive frames are distinguished from the new subscription pulls."
     },
     {
       "name": "Verified source inputs",
-      "done": 28770,
-      "total": 28770,
-      "meaning": "84 earlier fixture, market and horizon selections changed in the completed source review."
+      "done": 35102,
+      "total": 35102,
+      "meaning": "175 earlier fixture, market and horizon selections changed in the completed source review."
     },
     {
       "name": "Upcoming provider sweep",
@@ -34,7 +34,7 @@
       "name": "Current issued picks",
       "done": 45,
       "total": 45,
-      "meaning": "28 fresh pairs; 17 retain genuine earlier quote and issue clocks."
+      "meaning": "28 fresh single-ticker pairs and 14 fresh two-team winner books. On the latest purchase view 42 picks use the current capture and three Chargers\u2013Raiders picks retain their earlier terms."
     }
   ]
 }

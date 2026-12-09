@@ -29,8 +29,8 @@ T-1d,spread,8,Earlier-only market offset,2026-10-26T07:00:00Z,102,2026-10-26T03:
 T-1d,spread,9,Earlier-only market offset,2026-11-02T08:00:00Z,115,2026-11-02T04:29:23.590849Z
 T-1d,spread,10,Earlier-only market offset,2026-11-09T08:00:00Z,129,2026-11-09T04:45:22.241575Z
 T-1d,spread,11,Earlier-only market offset,2026-11-16T08:00:00Z,143,2026-11-16T04:29:19.703549Z
-T-1d,spread,12,Earlier-only market offset,2026-11-23T08:00:00Z,154,2026-11-23T04:29:24.206859Z
-T-1d,spread,13,Earlier-only market offset,2026-11-25T00:26:58.370140Z,155,2026-11-24T04:25:30.028581Z
+T-1d,spread,12,Earlier-only market offset,2026-11-23T08:00:00Z,155,2026-11-23T04:29:24.206859Z
+T-1d,spread,13,Earlier-only market offset,2026-11-25T00:26:58.370140Z,156,2026-11-24T04:25:30.028581Z
 T-1d,total,4,Earlier-only market offset,2026-09-28T07:00:00Z,46,2026-09-28T03:29:36.493622Z
 T-1d,total,5,Earlier-only market offset,2026-10-05T07:00:00Z,61,2026-10-05T03:07:37.128280Z
 T-1d,total,6,Earlier-only market offset,2026-10-12T07:00:00Z,75,2026-10-12T03:25:28.667673Z
@@ -39,8 +39,8 @@ T-1d,total,8,Earlier-only market offset,2026-10-26T07:00:00Z,102,2026-10-26T03:2
 T-1d,total,9,Earlier-only market offset,2026-11-02T08:00:00Z,115,2026-11-02T04:29:18.550263Z
 T-1d,total,10,Earlier-only market offset,2026-11-09T08:00:00Z,129,2026-11-09T04:35:32.074422Z
 T-1d,total,11,Earlier-only market offset,2026-11-16T08:00:00Z,143,2026-11-16T04:12:34.599291Z
-T-1d,total,12,Earlier-only market offset,2026-11-23T08:00:00Z,154,2026-11-23T04:29:24.351007Z
-T-1d,total,13,Earlier-only market offset,2026-11-25T00:26:58.370140Z,155,2026-11-24T04:23:24.130514Z
+T-1d,total,12,Earlier-only market offset,2026-11-23T08:00:00Z,155,2026-11-23T04:29:24.351007Z
+T-1d,total,13,Earlier-only market offset,2026-11-25T00:26:58.370140Z,156,2026-11-24T04:23:24.130514Z
 T-1h,spread,4,Earlier-only market offset,2026-09-28T07:00:00Z,46,2026-09-28T03:59:26.563391Z
 T-1h,spread,5,Earlier-only market offset,2026-10-05T07:00:00Z,62,2026-10-05T03:47:40.755095Z
 T-1h,spread,6,Earlier-only market offset,2026-10-12T07:00:00Z,77,2026-10-12T03:51:28.734376Z
