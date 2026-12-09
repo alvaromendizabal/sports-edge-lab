@@ -1,0 +1,649 @@
+panel,market,game_id,away,home,reason,quote_utc,kickoff_utc
+near15,winner,401864494,San José State,USC,quote older than five minutes at T-15,2026-08-29T16:00:00Z,2026-08-29T19:00:00Z
+exact,winner,401864494,San José State,USC,selected market lacks exact proof,2026-08-29T16:00:00Z,2026-08-29T19:00:00Z
+exact,total,401858202,NC State,Virginia,selected market lacks exact proof,2026-08-29T19:15:00Z,2026-08-29T19:30:00Z
+exact,spread,401864577,Jacksonville State,North Dakota State,selected market lacks exact proof,2026-08-29T21:15:00Z,2026-08-29T21:30:00Z
+exact,total,401866408,Sacramento State,Eastern Michigan,selected market lacks exact proof,2026-08-29T22:15:00Z,2026-08-29T22:30:00Z
+exact,total,401864570,New Mexico State,Florida State,selected market lacks exact proof,2026-08-29T22:45:00Z,2026-08-29T23:00:00Z
+exact,winner,401856767,Bethune-Cookman,UCF,selected market lacks exact proof,2026-09-03T22:40:29Z,2026-09-03T23:00:00Z
+exact,winner,401856663,Arkansas-Pine Bluff,Missouri,selected market lacks exact proof,2026-09-03T23:40:17Z,2026-09-04T00:00:00Z
+exact,winner,401858422,Eastern Illinois,Minnesota,selected market lacks exact proof,2026-09-03T23:40:17Z,2026-09-04T00:00:00Z
+exact,total,401864495,San José State,Eastern Michigan,selected market lacks exact proof,2026-09-04T22:15:00Z,2026-09-04T22:30:00Z
+exact,total,401866623,North Carolina A&T,Georgia State,selected market lacks exact proof,2026-09-04T22:45:00Z,2026-09-04T23:00:00Z
+exact,winner,401856664,UTEP,Oklahoma,selected market lacks exact proof,2026-09-04T23:40:05Z,2026-09-05T00:00:00Z
+exact,winner,401856769,Long Island University,Kansas,selected market lacks exact proof,2026-09-04T23:40:05Z,2026-09-05T00:00:00Z
+exact,winner,401858208,New Hampshire,Syracuse,selected market lacks exact proof,2026-09-05T15:40:12Z,2026-09-05T16:00:00Z
+exact,winner,401858425,North Texas,Indiana,selected market lacks exact proof,2026-09-05T15:40:12Z,2026-09-05T16:00:00Z
+exact,spread,401858207,Miami (OH),Pittsburgh,selected market lacks exact proof,2026-09-05T16:15:00Z,2026-09-05T16:30:00Z
+exact,total,401858207,Miami (OH),Pittsburgh,selected market lacks exact proof,2026-09-05T16:15:00Z,2026-09-05T16:30:00Z
+near15,winner,401858432,Ball State,Ohio State,no matched two-sided market,,2026-09-05T16:30:00Z
+exact,winner,401858432,Ball State,Ohio State,no matched two-sided market,,2026-09-05T16:30:00Z
+exact,spread,401858432,Ball State,Ohio State,selected market lacks exact proof,2026-09-05T16:15:00Z,2026-09-05T16:30:00Z
+exact,total,401856665,Kent State,South Carolina,selected market lacks exact proof,2026-09-05T16:30:00Z,2026-09-05T16:45:00Z
+exact,total,401856659,Youngstown State,Kentucky,selected market lacks exact proof,2026-09-05T16:45:00Z,2026-09-05T17:00:00Z
+exact,total,401856779,Southeast Missouri State,Iowa State,selected market lacks exact proof,2026-09-05T16:45:00Z,2026-09-05T17:00:00Z
+exact,spread,401864496,Duquesne,Air Force,selected market lacks exact proof,2026-09-05T16:45:00Z,2026-09-05T17:00:00Z
+exact,total,401862698,Rhode Island,Temple,selected market lacks exact proof,2026-09-05T17:45:00Z,2026-09-05T18:00:00Z
+near15,winner,401856658,Tennessee State,Georgia,no matched two-sided market,,2026-09-05T19:00:00Z
+exact,winner,401856658,Tennessee State,Georgia,no matched two-sided market,,2026-09-05T19:00:00Z
+exact,spread,401856636,Baylor,Auburn,selected market lacks exact proof,2026-09-05T19:15:00Z,2026-09-05T19:30:00Z
+exact,total,401856636,Baylor,Auburn,selected market lacks exact proof,2026-09-05T19:15:00Z,2026-09-05T19:30:00Z
+exact,winner,401856666,Furman,Tennessee,selected market lacks exact proof,2026-09-05T19:10:16Z,2026-09-05T19:30:00Z
+exact,total,401856666,Furman,Tennessee,selected market lacks exact proof,2026-09-05T19:15:00Z,2026-09-05T19:30:00Z
+exact,spread,401856667,Texas State,Texas,selected market lacks exact proof,2026-09-05T19:15:00Z,2026-09-05T19:30:00Z
+exact,total,401856667,Texas State,Texas,selected market lacks exact proof,2026-09-05T19:15:00Z,2026-09-05T19:30:00Z
+exact,spread,401856777,Boston College,Cincinnati,selected market lacks exact proof,2026-09-05T19:15:00Z,2026-09-05T19:30:00Z
+exact,total,401856777,Boston College,Cincinnati,selected market lacks exact proof,2026-09-05T19:15:00Z,2026-09-05T19:30:00Z
+exact,total,401858209,Tulane,Duke,selected market lacks exact proof,2026-09-05T19:15:00Z,2026-09-05T19:30:00Z
+exact,spread,401858433,Boise State,Oregon,selected market lacks exact proof,2026-09-05T19:15:00Z,2026-09-05T19:30:00Z
+exact,total,401858434,Marshall,Penn State,selected market lacks exact proof,2026-09-05T19:15:00Z,2026-09-05T19:30:00Z
+exact,spread,401862696,Towson,Navy,selected market lacks exact proof,2026-09-05T19:15:00Z,2026-09-05T19:30:00Z
+exact,total,401862696,Towson,Navy,selected market lacks exact proof,2026-09-05T19:15:00Z,2026-09-05T19:30:00Z
+exact,spread,401862700,UT Rio Grande Valley,UTSA,selected market lacks exact proof,2026-09-05T19:15:00Z,2026-09-05T19:30:00Z
+exact,total,401862700,UT Rio Grande Valley,UTSA,selected market lacks exact proof,2026-09-05T19:15:00Z,2026-09-05T19:30:00Z
+near15,winner,401864499,Fordham,North Dakota State,quote older than five minutes at T-15,2026-09-05T03:00:00Z,2026-09-05T19:30:00Z
+exact,winner,401864499,Fordham,North Dakota State,selected market lacks exact proof,2026-09-05T03:00:00Z,2026-09-05T19:30:00Z
+exact,spread,401864499,Fordham,North Dakota State,selected market lacks exact proof,2026-09-05T19:15:00Z,2026-09-05T19:30:00Z
+exact,total,401864499,Fordham,North Dakota State,selected market lacks exact proof,2026-09-05T19:15:00Z,2026-09-05T19:30:00Z
+exact,spread,401866627,Maine,App State,selected market lacks exact proof,2026-09-05T19:15:00Z,2026-09-05T19:30:00Z
+exact,total,401866627,Maine,App State,selected market lacks exact proof,2026-09-05T19:15:00Z,2026-09-05T19:30:00Z
+exact,winner,401856635,North Alabama,Arkansas,selected market lacks exact proof,2026-09-05T19:55:22Z,2026-09-05T20:15:00Z
+exact,spread,401868356,Alcorn State,Southern Miss,selected market lacks exact proof,2026-09-05T20:45:00Z,2026-09-05T21:00:00Z
+near15,winner,401867973,Norfolk State,Old Dominion,quote older than five minutes at T-15,2026-09-05T19:00:00Z,2026-09-05T22:00:00Z
+exact,winner,401867973,Norfolk State,Old Dominion,selected market lacks exact proof,2026-09-05T19:00:00Z,2026-09-05T22:00:00Z
+exact,spread,401867973,Norfolk State,Old Dominion,selected market lacks exact proof,2026-09-05T21:45:00Z,2026-09-05T22:00:00Z
+near15,winner,401856668,Missouri State,Texas A&M,no matched two-sided market,,2026-09-05T23:00:00Z
+exact,winner,401856668,Missouri State,Texas A&M,no matched two-sided market,,2026-09-05T23:00:00Z
+exact,winner,401856770,Abilene Christian,Texas Tech,selected market lacks exact proof,2026-09-05T22:40:21Z,2026-09-05T23:00:00Z
+near15,winner,401856771,Nicholls,Kansas State,quote older than five minutes at T-15,2026-09-05T19:00:00Z,2026-09-05T23:00:00Z
+exact,winner,401856771,Nicholls,Kansas State,selected market lacks exact proof,2026-09-05T19:00:00Z,2026-09-05T23:00:00Z
+exact,spread,401868140,Eastern Kentucky,Jacksonville State,selected market lacks exact proof,2026-09-05T22:45:00Z,2026-09-05T23:00:00Z
+exact,winner,401868170,Charleston Southern,Georgia Southern,selected market lacks exact proof,2026-09-05T22:40:21Z,2026-09-05T23:00:00Z
+exact,spread,401856662,UL Monroe,Mississippi State,selected market lacks exact proof,2026-09-05T23:15:00Z,2026-09-05T23:30:00Z
+exact,total,401856662,UL Monroe,Mississippi State,selected market lacks exact proof,2026-09-05T23:15:00Z,2026-09-05T23:30:00Z
+exact,winner,401858211,VMI,Virginia Tech,selected market lacks exact proof,2026-09-05T23:10:29Z,2026-09-05T23:30:00Z
+exact,spread,401858211,VMI,Virginia Tech,selected market lacks exact proof,2026-09-05T23:15:00Z,2026-09-05T23:30:00Z
+exact,total,401858211,VMI,Virginia Tech,selected market lacks exact proof,2026-09-05T23:15:00Z,2026-09-05T23:30:00Z
+near15,winner,401869129,Northwestern State,Louisiana Tech,quote older than five minutes at T-15,2026-09-03T23:00:00Z,2026-09-05T23:30:00Z
+exact,winner,401869129,Northwestern State,Louisiana Tech,selected market lacks exact proof,2026-09-03T23:00:00Z,2026-09-05T23:30:00Z
+exact,spread,401869129,Northwestern State,Louisiana Tech,selected market lacks exact proof,2026-09-05T23:15:00Z,2026-09-05T23:30:00Z
+exact,total,401869129,Northwestern State,Louisiana Tech,selected market lacks exact proof,2026-09-05T23:15:00Z,2026-09-05T23:30:00Z
+exact,spread,401856637,Florida Atlantic,Florida,selected market lacks exact proof,2026-09-05T23:30:00Z,2026-09-05T23:45:00Z
+exact,winner,401856775,Utah Tech,BYU,selected market lacks exact proof,2026-09-05T23:40:25Z,2026-09-06T00:00:00Z
+exact,total,401856775,Utah Tech,BYU,selected market lacks exact proof,2026-09-05T23:45:00Z,2026-09-06T00:00:00Z
+exact,winner,401858427,Hampton,Maryland,selected market lacks exact proof,2026-09-05T23:40:25Z,2026-09-06T00:00:00Z
+exact,spread,401870790,Mercyhurst,New Mexico State,selected market lacks exact proof,2026-09-06T00:45:00Z,2026-09-06T01:00:00Z
+exact,total,401856773,Northern Arizona,Arizona,selected market lacks exact proof,2026-09-06T01:15:00Z,2026-09-06T01:30:00Z
+near15,winner,401860879,Portland State,San Diego State,quote older than five minutes at T-15,2026-09-05T19:00:00Z,2026-09-06T01:30:00Z
+exact,winner,401860879,Portland State,San Diego State,selected market lacks exact proof,2026-09-05T19:00:00Z,2026-09-06T01:30:00Z
+exact,spread,401860879,Portland State,San Diego State,selected market lacks exact proof,2026-09-06T01:15:00Z,2026-09-06T01:30:00Z
+exact,total,401860879,Portland State,San Diego State,selected market lacks exact proof,2026-09-06T01:15:00Z,2026-09-06T01:30:00Z
+near15,winner,401856774,Morgan State,Arizona State,quote older than five minutes at T-15,2026-09-03T23:00:00Z,2026-09-06T02:00:00Z
+exact,winner,401856774,Morgan State,Arizona State,selected market lacks exact proof,2026-09-03T23:00:00Z,2026-09-06T02:00:00Z
+exact,winner,401864498,Central Michigan,New Mexico,selected market lacks exact proof,2026-09-06T01:44:00Z,2026-09-06T02:00:00Z
+exact,spread,401864498,Central Michigan,New Mexico,selected market lacks exact proof,2026-09-06T01:45:00Z,2026-09-06T02:00:00Z
+near15,winner,401866411,Mississippi Valley State,Sacramento State,quote older than five minutes at T-15,2026-09-05T19:00:00Z,2026-09-06T02:00:00Z
+exact,winner,401866411,Mississippi Valley State,Sacramento State,selected market lacks exact proof,2026-09-05T19:00:00Z,2026-09-06T02:00:00Z
+exact,total,401858210,UCLA,California,selected market lacks exact proof,2026-09-06T02:15:00Z,2026-09-06T02:30:00Z
+exact,spread,401864432,Western Kentucky,Nevada,selected market lacks exact proof,2026-09-06T02:15:00Z,2026-09-06T02:30:00Z
+exact,total,401864432,Western Kentucky,Nevada,selected market lacks exact proof,2026-09-06T02:15:00Z,2026-09-06T02:30:00Z
+exact,spread,401856661,Louisville,Ole Miss,selected market lacks exact proof,2026-09-06T23:15:00Z,2026-09-06T23:30:00Z
+exact,winner,401858213,Florida A&M,Miami,selected market lacks exact proof,2026-09-10T23:40:31Z,2026-09-11T00:00:00Z
+near15,winner,401858220,Norfolk State,Virginia,no matched two-sided market,,2026-09-11T23:00:00Z
+exact,winner,401858220,Norfolk State,Virginia,no matched two-sided market,,2026-09-11T23:00:00Z
+exact,spread,401858214,Rutgers,Boston College,selected market lacks exact proof,2026-09-11T23:15:00Z,2026-09-11T23:30:00Z
+exact,total,401858214,Rutgers,Boston College,selected market lacks exact proof,2026-09-11T23:15:00Z,2026-09-11T23:30:00Z
+exact,total,401858221,Old Dominion,Virginia Tech,selected market lacks exact proof,2026-09-12T15:45:00Z,2026-09-12T16:00:00Z
+exact,winner,401858439,Howard,Indiana,selected market lacks exact proof,2026-09-12T15:40:13Z,2026-09-12T16:00:00Z
+exact,spread,401866416,Wofford,Kent State,selected market lacks exact proof,2026-09-12T15:45:00Z,2026-09-12T16:00:00Z
+exact,total,401866416,Wofford,Kent State,selected market lacks exact proof,2026-09-12T15:45:00Z,2026-09-12T16:00:00Z
+exact,winner,401867929,Wagner,James Madison,selected market lacks exact proof,2026-09-12T15:40:13Z,2026-09-12T16:00:00Z
+exact,total,401867929,Wagner,James Madison,selected market lacks exact proof,2026-09-12T15:45:00Z,2026-09-12T16:00:00Z
+exact,winner,401868187,Gardner-Webb,Liberty,selected market lacks exact proof,2026-09-12T15:40:13Z,2026-09-12T16:00:00Z
+exact,total,401868187,Gardner-Webb,Liberty,selected market lacks exact proof,2026-09-12T15:45:00Z,2026-09-12T16:00:00Z
+exact,winner,401856673,Western Kentucky,Georgia,selected market lacks exact proof,2026-09-12T16:25:30Z,2026-09-12T16:45:00Z
+exact,spread,401856673,Western Kentucky,Georgia,selected market lacks exact proof,2026-09-12T16:30:00Z,2026-09-12T16:45:00Z
+exact,total,401856673,Western Kentucky,Georgia,selected market lacks exact proof,2026-09-12T16:30:00Z,2026-09-12T16:45:00Z
+near15,winner,401856791,UT Martin,West Virginia,quote older than five minutes at T-15,2026-09-10T01:00:00Z,2026-09-12T17:00:00Z
+exact,winner,401856791,UT Martin,West Virginia,selected market lacks exact proof,2026-09-10T01:00:00Z,2026-09-12T17:00:00Z
+exact,spread,401856791,UT Martin,West Virginia,selected market lacks exact proof,2026-09-12T16:45:00Z,2026-09-12T17:00:00Z
+exact,total,401856791,UT Martin,West Virginia,selected market lacks exact proof,2026-09-12T16:45:00Z,2026-09-12T17:00:00Z
+exact,spread,401866415,Colgate,Central Michigan,selected market lacks exact proof,2026-09-12T16:45:00Z,2026-09-12T17:00:00Z
+exact,total,401866415,Colgate,Central Michigan,selected market lacks exact proof,2026-09-12T16:45:00Z,2026-09-12T17:00:00Z
+exact,total,401866417,Holy Cross,Miami (OH),selected market lacks exact proof,2026-09-12T16:45:00Z,2026-09-12T17:00:00Z
+near15,winner,401866413,Stony Brook,Ball State,quote older than five minutes at T-15,2026-09-12T17:00:00Z,2026-09-12T18:00:00Z
+exact,winner,401866413,Stony Brook,Ball State,selected market lacks exact proof,2026-09-12T17:00:00Z,2026-09-12T18:00:00Z
+exact,spread,401866413,Stony Brook,Ball State,selected market lacks exact proof,2026-09-12T17:45:00Z,2026-09-12T18:00:00Z
+exact,total,401866413,Stony Brook,Ball State,selected market lacks exact proof,2026-09-12T17:45:00Z,2026-09-12T18:00:00Z
+exact,total,401856674,Alabama,Kentucky,selected market lacks exact proof,2026-09-12T19:15:00Z,2026-09-12T19:30:00Z
+exact,spread,401856677,Mississippi State,Minnesota,selected market lacks exact proof,2026-09-12T19:15:00Z,2026-09-12T19:30:00Z
+exact,total,401856677,Mississippi State,Minnesota,selected market lacks exact proof,2026-09-12T19:15:00Z,2026-09-12T19:30:00Z
+exact,total,401856785,Weber State,Colorado,selected market lacks exact proof,2026-09-12T19:15:00Z,2026-09-12T19:30:00Z
+exact,spread,401856790,UCF,Pittsburgh,selected market lacks exact proof,2026-09-12T19:15:00Z,2026-09-12T19:30:00Z
+exact,total,401856810,Arizona,BYU,selected market lacks exact proof,2026-09-12T19:15:00Z,2026-09-12T19:30:00Z
+exact,spread,401858216,California,Syracuse,selected market lacks exact proof,2026-09-12T19:15:00Z,2026-09-12T19:30:00Z
+exact,total,401858216,California,Syracuse,selected market lacks exact proof,2026-09-12T19:15:00Z,2026-09-12T19:30:00Z
+exact,spread,401858217,Duke,Illinois,selected market lacks exact proof,2026-09-12T19:15:00Z,2026-09-12T19:30:00Z
+exact,total,401858217,Duke,Illinois,selected market lacks exact proof,2026-09-12T19:15:00Z,2026-09-12T19:30:00Z
+exact,total,401858440,Eastern Michigan,Michigan State,selected market lacks exact proof,2026-09-12T19:15:00Z,2026-09-12T19:30:00Z
+exact,spread,401858444,Maryland,UConn,selected market lacks exact proof,2026-09-12T19:15:00Z,2026-09-12T19:30:00Z
+exact,total,401858444,Maryland,UConn,selected market lacks exact proof,2026-09-12T19:15:00Z,2026-09-12T19:30:00Z
+exact,winner,401858446,Utah State,Washington,selected market lacks exact proof,2026-09-12T19:14:00Z,2026-09-12T19:30:00Z
+near15,winner,401859184,Rice,Notre Dame,quote older than five minutes at T-15,2026-09-12T19:09:54Z,2026-09-12T19:30:00Z
+exact,winner,401859184,Rice,Notre Dame,selected market lacks exact proof,2026-09-12T19:09:54Z,2026-09-12T19:30:00Z
+exact,spread,401859184,Rice,Notre Dame,selected market lacks exact proof,2026-09-12T19:15:00Z,2026-09-12T19:30:00Z
+exact,total,401859184,Rice,Notre Dame,selected market lacks exact proof,2026-09-12T19:15:00Z,2026-09-12T19:30:00Z
+exact,total,401860884,UTSA,Texas State,selected market lacks exact proof,2026-09-12T19:15:00Z,2026-09-12T19:30:00Z
+near15,winner,401862708,UL Monroe,UAB,quote older than five minutes at T-15,2026-09-12T19:09:55Z,2026-09-12T19:30:00Z
+exact,winner,401862708,UL Monroe,UAB,selected market lacks exact proof,2026-09-12T19:09:55Z,2026-09-12T19:30:00Z
+exact,spread,401866412,Robert Morris,Akron,selected market lacks exact proof,2026-09-12T19:15:00Z,2026-09-12T19:30:00Z
+exact,total,401866412,Robert Morris,Akron,selected market lacks exact proof,2026-09-12T19:15:00Z,2026-09-12T19:30:00Z
+exact,total,401866419,Central Connecticut,Toledo,selected market lacks exact proof,2026-09-12T19:15:00Z,2026-09-12T19:30:00Z
+exact,total,401866420,Sacred Heart,Massachusetts,selected market lacks exact proof,2026-09-12T19:15:00Z,2026-09-12T19:30:00Z
+exact,total,401862705,UNLV,North Texas,selected market lacks exact proof,2026-09-12T19:30:00Z,2026-09-12T19:45:00Z
+exact,total,401858223,UC Davis,SMU,selected market lacks exact proof,2026-09-12T19:45:00Z,2026-09-12T20:00:00Z
+exact,winner,401865252,Mercyhurst,New Mexico,selected market lacks exact proof,2026-09-12T19:40:07Z,2026-09-12T20:00:00Z
+exact,spread,401865252,Mercyhurst,New Mexico,selected market lacks exact proof,2026-09-12T19:45:00Z,2026-09-12T20:00:00Z
+exact,total,401865252,Mercyhurst,New Mexico,selected market lacks exact proof,2026-09-12T19:45:00Z,2026-09-12T20:00:00Z
+exact,total,401868326,Alabama State,Troy,selected market lacks exact proof,2026-09-12T19:45:00Z,2026-09-12T20:00:00Z
+exact,winner,401856672,Campbell,Florida,selected market lacks exact proof,2026-09-12T21:10:21Z,2026-09-12T21:30:00Z
+exact,spread,401856672,Campbell,Florida,selected market lacks exact proof,2026-09-12T21:15:00Z,2026-09-12T21:30:00Z
+exact,total,401856672,Campbell,Florida,selected market lacks exact proof,2026-09-12T21:15:00Z,2026-09-12T21:30:00Z
+exact,spread,401866414,Buffalo,Florida International,selected market lacks exact proof,2026-09-12T21:45:00Z,2026-09-12T22:00:00Z
+exact,total,401866421,Monmouth,Western Michigan,selected market lacks exact proof,2026-09-12T22:15:00Z,2026-09-12T22:30:00Z
+exact,winner,401856680,Towson,South Carolina,selected market lacks exact proof,2026-09-12T22:40:29Z,2026-09-12T23:00:00Z
+exact,total,401856681,Tennessee,Georgia Tech,selected market lacks exact proof,2026-09-12T22:45:00Z,2026-09-12T23:00:00Z
+exact,winner,401856787,Southern,Houston,selected market lacks exact proof,2026-09-12T22:40:29Z,2026-09-12T23:00:00Z
+exact,total,401856787,Southern,Houston,selected market lacks exact proof,2026-09-12T22:45:00Z,2026-09-12T23:00:00Z
+exact,total,401860882,Southern Utah,Colorado State,selected market lacks exact proof,2026-09-12T22:45:00Z,2026-09-12T23:00:00Z
+exact,total,401864503,Illinois State,Northern Illinois,selected market lacks exact proof,2026-09-12T22:45:00Z,2026-09-12T23:00:00Z
+exact,total,401864575,South Alabama,Tulane,selected market lacks exact proof,2026-09-12T22:45:00Z,2026-09-12T23:00:00Z
+exact,spread,401868241,West Georgia,Arkansas State,selected market lacks exact proof,2026-09-12T22:45:00Z,2026-09-12T23:00:00Z
+exact,winner,401869955,Georgia State,Kennesaw State,selected market lacks exact proof,2026-09-12T22:44:00Z,2026-09-12T23:00:00Z
+exact,total,401869955,Georgia State,Kennesaw State,selected market lacks exact proof,2026-09-12T22:45:00Z,2026-09-12T23:00:00Z
+exact,winner,401871046,Lindenwood,Missouri State,selected market lacks exact proof,2026-09-12T22:44:00Z,2026-09-12T23:00:00Z
+exact,total,401871046,Lindenwood,Missouri State,selected market lacks exact proof,2026-09-12T22:45:00Z,2026-09-12T23:00:00Z
+exact,winner,401858447,Western Illinois,Wisconsin,selected market lacks exact proof,2026-09-12T22:55:30Z,2026-09-12T23:15:00Z
+exact,total,401856783,Texas Tech,Oregon State,selected market lacks exact proof,2026-09-12T23:15:00Z,2026-09-12T23:30:00Z
+exact,spread,401862703,Navy,Florida Atlantic,selected market lacks exact proof,2026-09-12T23:15:00Z,2026-09-12T23:30:00Z
+exact,total,401868008,Fordham,Coastal Carolina,selected market lacks exact proof,2026-09-12T23:15:00Z,2026-09-12T23:30:00Z
+exact,winner,401856676,Charlotte,Ole Miss,selected market lacks exact proof,2026-09-12T23:25:27Z,2026-09-12T23:45:00Z
+exact,winner,401856784,Prairie View A&M,Baylor,selected market lacks exact proof,2026-09-12T23:40:10Z,2026-09-13T00:00:00Z
+near15,winner,401856789,Grambling,TCU,no matched two-sided market,,2026-09-13T00:00:00Z
+exact,winner,401856789,Grambling,TCU,no matched two-sided market,,2026-09-13T00:00:00Z
+exact,spread,401856789,Grambling,TCU,selected market lacks exact proof,2026-09-12T23:45:00Z,2026-09-13T00:00:00Z
+near15,winner,401864504,Cal Poly,San José State,quote older than five minutes at T-15,2026-09-13T00:00:00Z,2026-09-13T01:00:00Z
+exact,winner,401864504,Cal Poly,San José State,selected market lacks exact proof,2026-09-13T00:00:00Z,2026-09-13T01:00:00Z
+exact,spread,401864504,Cal Poly,San José State,selected market lacks exact proof,2026-09-13T00:45:00Z,2026-09-13T01:00:00Z
+exact,total,401864505,Texas Southern,UTEP,selected market lacks exact proof,2026-09-13T00:45:00Z,2026-09-13T01:00:00Z
+exact,total,401860883,Sacramento State,Fresno State,selected market lacks exact proof,2026-09-13T02:15:00Z,2026-09-13T02:30:00Z
+exact,spread,401864500,Montana State,Nevada,selected market lacks exact proof,2026-09-13T02:15:00Z,2026-09-13T02:30:00Z
+exact,total,401864500,Montana State,Nevada,selected market lacks exact proof,2026-09-13T02:15:00Z,2026-09-13T02:30:00Z
+exact,total,401858226,Miami,Wake Forest,selected market lacks exact proof,2026-09-18T23:15:00Z,2026-09-18T23:30:00Z
+near15,winner,401858455,Portland State,Oregon,no matched two-sided market,,2026-09-19T02:30:00Z
+exact,winner,401858455,Portland State,Oregon,no matched two-sided market,,2026-09-19T02:30:00Z
+exact,spread,401858455,Portland State,Oregon,selected market lacks exact proof,2026-09-19T02:15:00Z,2026-09-19T02:30:00Z
+exact,total,401858455,Portland State,Oregon,selected market lacks exact proof,2026-09-19T02:15:00Z,2026-09-19T02:30:00Z
+exact,spread,401869940,Coastal Carolina,Delaware,selected market lacks exact proof,2026-09-19T15:15:00Z,2026-09-19T15:30:00Z
+exact,total,401869940,Coastal Carolina,Delaware,selected market lacks exact proof,2026-09-19T15:15:00Z,2026-09-19T15:30:00Z
+exact,total,401856792,Tulane,Kansas State,selected market lacks exact proof,2026-09-19T15:45:00Z,2026-09-19T16:00:00Z
+exact,winner,401858228,Mercer,Georgia Tech,selected market lacks exact proof,2026-09-19T15:40:10Z,2026-09-19T16:00:00Z
+near15,winner,401858454,Kent State,Ohio State,no matched two-sided market,,2026-09-19T16:00:00Z
+exact,winner,401858454,Kent State,Ohio State,no matched two-sided market,,2026-09-19T16:00:00Z
+near15,winner,401858456,Buffalo,Penn State,no matched two-sided market,,2026-09-19T16:00:00Z
+exact,winner,401858456,Buffalo,Penn State,no matched two-sided market,,2026-09-19T16:00:00Z
+exact,spread,401858460,Eastern Michigan,Wisconsin,selected market lacks exact proof,2026-09-19T16:15:00Z,2026-09-19T16:30:00Z
+exact,total,401858460,Eastern Michigan,Wisconsin,selected market lacks exact proof,2026-09-19T16:15:00Z,2026-09-19T16:30:00Z
+exact,spread,401856695,NC State,Vanderbilt,selected market lacks exact proof,2026-09-19T16:30:00Z,2026-09-19T16:45:00Z
+exact,winner,401858227,Maine,Boston College,selected market lacks exact proof,2026-09-19T17:40:14Z,2026-09-19T18:00:00Z
+exact,spread,401858227,Maine,Boston College,selected market lacks exact proof,2026-09-19T17:45:00Z,2026-09-19T18:00:00Z
+exact,winner,401858448,Southern Illinois,Illinois,selected market lacks exact proof,2026-09-19T17:40:14Z,2026-09-19T18:00:00Z
+exact,spread,401858448,Southern Illinois,Illinois,selected market lacks exact proof,2026-09-19T17:45:00Z,2026-09-19T18:00:00Z
+exact,spread,401862774,Temple,Toledo,selected market lacks exact proof,2026-09-19T18:40:30Z,2026-09-19T19:00:00Z
+exact,total,401862774,Temple,Toledo,selected market lacks exact proof,2026-09-19T18:40:30Z,2026-09-19T19:00:00Z
+exact,spread,401856694,Kentucky,Texas A&M,selected market lacks exact proof,2026-09-19T19:15:00Z,2026-09-19T19:30:00Z
+exact,spread,401856797,Miami (OH),Cincinnati,selected market lacks exact proof,2026-09-19T19:15:00Z,2026-09-19T19:30:00Z
+exact,total,401856797,Miami (OH),Cincinnati,selected market lacks exact proof,2026-09-19T19:15:00Z,2026-09-19T19:30:00Z
+exact,total,401856801,Utah State,Utah,selected market lacks exact proof,2026-09-19T19:15:00Z,2026-09-19T19:30:00Z
+exact,spread,401858230,SMU,Louisville,selected market lacks exact proof,2026-09-19T19:15:00Z,2026-09-19T19:30:00Z
+exact,total,401858230,SMU,Louisville,selected market lacks exact proof,2026-09-19T19:15:00Z,2026-09-19T19:30:00Z
+exact,winner,401858233,Wagner,California,selected market lacks exact proof,2026-09-19T19:10:15Z,2026-09-19T19:30:00Z
+exact,spread,401858233,Wagner,California,selected market lacks exact proof,2026-09-19T19:15:00Z,2026-09-19T19:30:00Z
+exact,total,401858233,Wagner,California,selected market lacks exact proof,2026-09-19T19:15:00Z,2026-09-19T19:30:00Z
+exact,winner,401858450,UTEP,Michigan,selected market lacks exact proof,2026-09-19T19:10:15Z,2026-09-19T19:30:00Z
+exact,spread,401858450,UTEP,Michigan,selected market lacks exact proof,2026-09-19T19:15:00Z,2026-09-19T19:30:00Z
+exact,total,401858450,UTEP,Michigan,selected market lacks exact proof,2026-09-19T19:15:00Z,2026-09-19T19:30:00Z
+exact,winner,401860890,Duquesne,Washington State,selected market lacks exact proof,2026-09-19T19:14:00Z,2026-09-19T19:30:00Z
+exact,spread,401860890,Duquesne,Washington State,selected market lacks exact proof,2026-09-19T19:15:00Z,2026-09-19T19:30:00Z
+exact,total,401860890,Duquesne,Washington State,selected market lacks exact proof,2026-09-19T19:15:00Z,2026-09-19T19:30:00Z
+exact,winner,401866424,Stonehill,Massachusetts,selected market lacks exact proof,2026-09-19T19:14:00Z,2026-09-19T19:30:00Z
+exact,spread,401866424,Stonehill,Massachusetts,selected market lacks exact proof,2026-09-19T19:15:00Z,2026-09-19T19:30:00Z
+exact,total,401866424,Stonehill,Massachusetts,selected market lacks exact proof,2026-09-19T19:15:00Z,2026-09-19T19:30:00Z
+exact,total,401858231,Stanford,Duke,selected market lacks exact proof,2026-09-19T19:45:00Z,2026-09-19T20:00:00Z
+exact,winner,401858449,Western Kentucky,Indiana,selected market lacks exact proof,2026-09-19T19:40:32Z,2026-09-19T20:00:00Z
+exact,winner,401858471,Northern Iowa,Iowa,selected market lacks exact proof,2026-09-19T19:40:32Z,2026-09-19T20:00:00Z
+exact,spread,401866422,Ball State,Liberty,selected market lacks exact proof,2026-09-19T19:45:00Z,2026-09-19T20:00:00Z
+exact,total,401866422,Ball State,Liberty,selected market lacks exact proof,2026-09-19T19:45:00Z,2026-09-19T20:00:00Z
+exact,spread,401867804,Louisiana Tech,Baylor,selected market lacks exact proof,2026-09-19T19:45:00Z,2026-09-19T20:00:00Z
+exact,total,401867804,Louisiana Tech,Baylor,selected market lacks exact proof,2026-09-19T19:45:00Z,2026-09-19T20:00:00Z
+exact,total,401868317,SE Louisiana,UL Monroe,selected market lacks exact proof,2026-09-19T20:15:00Z,2026-09-19T20:30:00Z
+exact,spread,401871047,Marshall,Missouri State,selected market lacks exact proof,2026-09-19T22:15:00Z,2026-09-19T22:30:00Z
+exact,total,401871047,Marshall,Missouri State,selected market lacks exact proof,2026-09-19T22:15:00Z,2026-09-19T22:30:00Z
+exact,total,401856689,Troy,Missouri,selected market lacks exact proof,2026-09-19T22:45:00Z,2026-09-19T23:00:00Z
+exact,total,401856800,Georgia State,UCF,selected market lacks exact proof,2026-09-19T22:45:00Z,2026-09-19T23:00:00Z
+near15,winner,401856803,Murray State,Oklahoma State,no matched two-sided market,,2026-09-19T23:00:00Z
+exact,winner,401856803,Murray State,Oklahoma State,no matched two-sided market,,2026-09-19T23:00:00Z
+near15,winner,401862772,UT Martin,Memphis,quote older than five minutes at T-15,2026-09-19T22:00:00Z,2026-09-19T23:00:00Z
+exact,winner,401862772,UT Martin,Memphis,selected market lacks exact proof,2026-09-19T22:00:00Z,2026-09-19T23:00:00Z
+exact,total,401862773,Western Michigan,Rice,selected market lacks exact proof,2026-09-19T22:45:00Z,2026-09-19T23:00:00Z
+near15,winner,401862777,Delaware State,South Florida,no matched two-sided market,,2026-09-19T23:00:00Z
+exact,winner,401862777,Delaware State,South Florida,no matched two-sided market,,2026-09-19T23:00:00Z
+exact,total,401864443,Nevada,Middle Tennessee,selected market lacks exact proof,2026-09-19T22:45:00Z,2026-09-19T23:00:00Z
+exact,total,401866423,Ohio,South Alabama,selected market lacks exact proof,2026-09-19T22:45:00Z,2026-09-19T23:00:00Z
+exact,spread,401870764,Nicholls,Sam Houston,selected market lacks exact proof,2026-09-19T22:45:00Z,2026-09-19T23:00:00Z
+exact,total,401870764,Nicholls,Sam Houston,selected market lacks exact proof,2026-09-19T22:45:00Z,2026-09-19T23:00:00Z
+exact,winner,401858459,Eastern Washington,Washington,selected market lacks exact proof,2026-09-19T22:55:22Z,2026-09-19T23:15:00Z
+exact,spread,401856690,New Mexico,Oklahoma,selected market lacks exact proof,2026-09-19T23:15:00Z,2026-09-19T23:30:00Z
+exact,spread,401856796,Colorado,Northwestern,selected market lacks exact proof,2026-09-19T23:15:00Z,2026-09-19T23:30:00Z
+exact,total,401856796,Colorado,Northwestern,selected market lacks exact proof,2026-09-19T23:15:00Z,2026-09-19T23:30:00Z
+exact,total,401856802,West Virginia,Virginia,selected market lacks exact proof,2026-09-19T23:15:00Z,2026-09-19T23:30:00Z
+exact,total,401858232,Virginia Tech,Maryland,selected market lacks exact proof,2026-09-19T23:15:00Z,2026-09-19T23:30:00Z
+exact,total,401858453,Michigan State,Notre Dame,selected market lacks exact proof,2026-09-19T23:15:00Z,2026-09-19T23:30:00Z
+exact,total,401856799,Arkansas State,TCU,selected market lacks exact proof,2026-09-19T23:45:00Z,2026-09-20T00:00:00Z
+exact,winner,401862775,East Texas A&M,Tulsa,selected market lacks exact proof,2026-09-19T23:40:17Z,2026-09-20T00:00:00Z
+exact,spread,401862775,East Texas A&M,Tulsa,selected market lacks exact proof,2026-09-19T23:45:00Z,2026-09-20T00:00:00Z
+exact,total,401862775,East Texas A&M,Tulsa,selected market lacks exact proof,2026-09-19T23:45:00Z,2026-09-20T00:00:00Z
+exact,spread,401856793,Northern Illinois,Arizona,selected market lacks exact proof,2026-09-20T02:15:00Z,2026-09-20T02:30:00Z
+exact,total,401856793,Northern Illinois,Arizona,selected market lacks exact proof,2026-09-20T02:14:00Z,2026-09-20T02:30:00Z
+exact,total,401864507,North Dakota State,Sacramento State,selected market lacks exact proof,2026-09-20T02:14:00Z,2026-09-20T02:30:00Z
+exact,total,401860886,Montana,Oregon State,selected market lacks exact proof,2026-09-20T02:45:00Z,2026-09-20T03:00:00Z
+exact,total,401869941,Liberty,Coastal Carolina,selected market lacks exact proof,2026-09-24T23:15:00Z,2026-09-24T23:30:00Z
+exact,total,401858234,Clemson,California,selected market lacks exact proof,2026-09-26T02:15:00Z,2026-09-26T02:30:00Z
+exact,winner,401858236,Bucknell,Pittsburgh,selected market lacks exact proof,2026-09-26T15:40:28Z,2026-09-26T16:00:00Z
+exact,spread,401860893,San Diego State,Toledo,selected market lacks exact proof,2026-09-26T15:45:00Z,2026-09-26T16:00:00Z
+exact,total,401864512,UNLV,Akron,selected market lacks exact proof,2026-09-26T15:45:00Z,2026-09-26T16:00:00Z
+exact,spread,401866427,Lindenwood,Eastern Michigan,selected market lacks exact proof,2026-09-26T16:45:00Z,2026-09-26T17:00:00Z
+exact,total,401858462,UCLA,Maryland,selected market lacks exact proof,2026-09-26T17:15:00Z,2026-09-26T17:30:00Z
+near15,winner,401858237,Central Arkansas,Florida State,no matched two-sided market,,2026-09-26T19:00:00Z
+exact,winner,401858237,Central Arkansas,Florida State,no matched two-sided market,,2026-09-26T19:00:00Z
+exact,spread,401856699,Ole Miss,Florida,selected market lacks exact proof,2026-09-26T19:15:00Z,2026-09-26T19:30:00Z
+exact,total,401856699,Ole Miss,Florida,selected market lacks exact proof,2026-09-26T19:15:00Z,2026-09-26T19:30:00Z
+exact,spread,401856815,TCU,UCF,selected market lacks exact proof,2026-09-26T19:15:00Z,2026-09-26T19:30:00Z
+exact,total,401856815,TCU,UCF,selected market lacks exact proof,2026-09-26T19:15:00Z,2026-09-26T19:30:00Z
+exact,spread,401856816,Utah,Iowa State,selected market lacks exact proof,2026-09-26T19:15:00Z,2026-09-26T19:30:00Z
+exact,total,401856816,Utah,Iowa State,selected market lacks exact proof,2026-09-26T19:15:00Z,2026-09-26T19:30:00Z
+exact,winner,401858244,William & Mary,Duke,selected market lacks exact proof,2026-09-26T19:10:08Z,2026-09-26T19:30:00Z
+exact,total,401858244,William & Mary,Duke,selected market lacks exact proof,2026-09-26T19:15:00Z,2026-09-26T19:30:00Z
+exact,spread,401860897,Boise State,Western Michigan,selected market lacks exact proof,2026-09-26T19:15:00Z,2026-09-26T19:30:00Z
+exact,total,401860897,Boise State,Western Michigan,selected market lacks exact proof,2026-09-26T19:15:00Z,2026-09-26T19:30:00Z
+exact,spread,401861970,UConn,Miami (OH),selected market lacks exact proof,2026-09-26T19:15:00Z,2026-09-26T19:30:00Z
+exact,total,401864579,New Mexico,New Mexico State,selected market lacks exact proof,2026-09-26T19:15:00Z,2026-09-26T19:30:00Z
+exact,total,401866426,Robert Morris,Buffalo,selected market lacks exact proof,2026-09-26T19:15:00Z,2026-09-26T19:30:00Z
+exact,spread,401866428,Stonehill,Ohio,selected market lacks exact proof,2026-09-26T19:15:00Z,2026-09-26T19:30:00Z
+exact,total,401866428,Stonehill,Ohio,selected market lacks exact proof,2026-09-26T19:15:00Z,2026-09-26T19:30:00Z
+exact,spread,401868188,Gardner-Webb,Marshall,selected market lacks exact proof,2026-09-26T19:15:00Z,2026-09-26T19:30:00Z
+exact,total,401868188,Gardner-Webb,Marshall,selected market lacks exact proof,2026-09-26T19:15:00Z,2026-09-26T19:30:00Z
+exact,total,401856806,Houston,Georgia Southern,selected market lacks exact proof,2026-09-26T19:45:00Z,2026-09-26T20:00:00Z
+exact,spread,401862781,North Carolina Central,East Carolina,selected market lacks exact proof,2026-09-26T19:45:00Z,2026-09-26T20:00:00Z
+exact,total,401862781,North Carolina Central,East Carolina,selected market lacks exact proof,2026-09-26T19:45:00Z,2026-09-26T20:00:00Z
+exact,winner,401858238,Central Michigan,Miami,selected market lacks exact proof,2026-09-26T22:10:34Z,2026-09-26T22:30:00Z
+exact,total,401862780,Louisiana,Charlotte,selected market lacks exact proof,2026-09-26T22:15:00Z,2026-09-26T22:30:00Z
+exact,spread,401856804,Arizona,Washington State,selected market lacks exact proof,2026-09-26T23:15:00Z,2026-09-26T23:30:00Z
+exact,spread,401860894,Troy,Utah State,selected market lacks exact proof,2026-09-26T23:15:00Z,2026-09-26T23:30:00Z
+exact,total,401860894,Troy,Utah State,selected market lacks exact proof,2026-09-26T23:15:00Z,2026-09-26T23:30:00Z
+exact,winner,401862783,Houston Christian,North Texas,selected market lacks exact proof,2026-09-26T23:10:17Z,2026-09-26T23:30:00Z
+exact,spread,401862783,Houston Christian,North Texas,selected market lacks exact proof,2026-09-26T23:14:00Z,2026-09-26T23:30:00Z
+exact,spread,401864572,App State,NC State,selected market lacks exact proof,2026-09-26T23:15:00Z,2026-09-26T23:30:00Z
+exact,total,401864572,App State,NC State,selected market lacks exact proof,2026-09-26T23:15:00Z,2026-09-26T23:30:00Z
+exact,spread,401862782,Florida Atlantic,UL Monroe,selected market lacks exact proof,2026-09-26T23:45:00Z,2026-09-27T00:00:00Z
+exact,total,401862782,Florida Atlantic,UL Monroe,selected market lacks exact proof,2026-09-26T23:45:00Z,2026-09-27T00:00:00Z
+exact,spread,401858240,Georgia Tech,Stanford,selected market lacks exact proof,2026-09-27T02:15:00Z,2026-09-27T02:30:00Z
+exact,spread,401864509,Air Force,Nevada,selected market lacks exact proof,2026-09-27T02:15:00Z,2026-09-27T02:30:00Z
+exact,total,401864509,Air Force,Nevada,selected market lacks exact proof,2026-09-27T02:15:00Z,2026-09-27T02:30:00Z
+exact,spread,401858479,Michigan State,Wisconsin,selected market lacks exact proof,2026-10-03T16:15:00Z,2026-10-03T16:30:00Z
+exact,total,401856705,Vanderbilt,Georgia,selected market lacks exact proof,2026-10-03T16:30:00Z,2026-10-03T16:45:00Z
+exact,total,401866431,Toledo,Ball State,selected market lacks exact proof,2026-10-03T17:45:00Z,2026-10-03T18:00:00Z
+exact,spread,401856710,Auburn,Tennessee,selected market lacks exact proof,2026-10-03T19:15:00Z,2026-10-03T19:30:00Z
+exact,total,401856710,Auburn,Tennessee,selected market lacks exact proof,2026-10-03T19:15:00Z,2026-10-03T19:30:00Z
+exact,spread,401858247,California,UNLV,selected market lacks exact proof,2026-10-03T19:15:00Z,2026-10-03T19:30:00Z
+exact,total,401858248,Louisville,NC State,selected market lacks exact proof,2026-10-03T19:15:00Z,2026-10-03T19:30:00Z
+exact,spread,401858253,Virginia,Florida State,selected market lacks exact proof,2026-10-03T19:15:00Z,2026-10-03T19:30:00Z
+exact,spread,401862793,Samford,UAB,selected market lacks exact proof,2026-10-03T19:12:00Z,2026-10-03T19:30:00Z
+exact,total,401862793,Samford,UAB,selected market lacks exact proof,2026-10-03T19:15:00Z,2026-10-03T19:30:00Z
+exact,spread,401864515,Wyoming,North Dakota State,selected market lacks exact proof,2026-10-03T19:15:00Z,2026-10-03T19:30:00Z
+exact,total,401864515,Wyoming,North Dakota State,selected market lacks exact proof,2026-10-03T19:15:00Z,2026-10-03T19:30:00Z
+exact,spread,401866430,Akron,Central Michigan,selected market lacks exact proof,2026-10-03T19:15:00Z,2026-10-03T19:30:00Z
+exact,total,401866430,Akron,Central Michigan,selected market lacks exact proof,2026-10-03T19:14:00Z,2026-10-03T19:30:00Z
+exact,spread,401866433,Eastern Michigan,Massachusetts,selected market lacks exact proof,2026-10-03T19:15:00Z,2026-10-03T19:30:00Z
+exact,total,401866433,Eastern Michigan,Massachusetts,selected market lacks exact proof,2026-10-03T19:15:00Z,2026-10-03T19:30:00Z
+exact,spread,401866434,Ohio,Kent State,selected market lacks exact proof,2026-10-03T19:15:00Z,2026-10-03T19:30:00Z
+exact,total,401866434,Ohio,Kent State,selected market lacks exact proof,2026-10-03T19:15:00Z,2026-10-03T19:30:00Z
+exact,spread,401866477,Bowling Green,Miami (OH),selected market lacks exact proof,2026-10-03T19:15:00Z,2026-10-03T19:30:00Z
+exact,total,401866477,Bowling Green,Miami (OH),selected market lacks exact proof,2026-10-03T19:15:00Z,2026-10-03T19:30:00Z
+exact,total,401869956,Old Dominion,Georgia State,selected market lacks exact proof,2026-10-03T19:15:00Z,2026-10-03T19:30:00Z
+exact,total,401869962,Marshall,James Madison,selected market lacks exact proof,2026-10-03T19:30:00Z,2026-10-03T19:45:00Z
+exact,winner,401862790,Texas Southern,Florida Atlantic,selected market lacks exact proof,2026-10-03T21:40:33Z,2026-10-03T22:00:00Z
+exact,spread,401869942,Georgia Southern,Coastal Carolina,selected market lacks exact proof,2026-10-03T22:45:00Z,2026-10-03T23:00:00Z
+exact,total,401871089,UL Monroe,South Alabama,selected market lacks exact proof,2026-10-03T22:45:00Z,2026-10-03T23:00:00Z
+exact,spread,401856821,Texas Tech,Colorado,selected market lacks exact proof,2026-10-03T23:15:00Z,2026-10-03T23:30:00Z
+exact,total,401858249,Miami,Clemson,selected market lacks exact proof,2026-10-03T23:15:00Z,2026-10-03T23:30:00Z
+exact,total,401858478,Washington,USC,selected market lacks exact proof,2026-10-03T23:15:00Z,2026-10-03T23:30:00Z
+exact,spread,401860898,Utah State,Boise State,selected market lacks exact proof,2026-10-03T23:15:00Z,2026-10-03T23:30:00Z
+exact,total,401860898,Utah State,Boise State,selected market lacks exact proof,2026-10-03T23:15:00Z,2026-10-03T23:30:00Z
+exact,spread,401862792,Temple,South Florida,selected market lacks exact proof,2026-10-03T23:15:00Z,2026-10-03T23:30:00Z
+exact,total,401862792,Temple,South Florida,selected market lacks exact proof,2026-10-03T23:15:00Z,2026-10-03T23:30:00Z
+exact,spread,401869842,Army,Louisiana Tech,selected market lacks exact proof,2026-10-03T23:15:00Z,2026-10-03T23:30:00Z
+exact,total,401869842,Army,Louisiana Tech,selected market lacks exact proof,2026-10-03T23:15:00Z,2026-10-03T23:30:00Z
+exact,winner,401856706,McNeese,LSU,selected market lacks exact proof,2026-10-03T23:25:24Z,2026-10-03T23:45:00Z
+exact,spread,401860921,Fresno State,Washington State,selected market lacks exact proof,2026-10-04T01:15:00Z,2026-10-04T01:30:00Z
+exact,spread,401856817,Baylor,Arizona State,selected market lacks exact proof,2026-10-04T02:15:00Z,2026-10-04T02:30:00Z
+exact,total,401856817,Baylor,Arizona State,selected market lacks exact proof,2026-10-04T02:15:00Z,2026-10-04T02:30:00Z
+exact,total,401860900,Texas State,San Diego State,selected market lacks exact proof,2026-10-04T02:15:00Z,2026-10-04T02:30:00Z
+exact,spread,401862794,South Florida,UTSA,selected market lacks exact proof,2026-10-08T23:15:00Z,2026-10-08T23:30:00Z
+exact,spread,401869933,South Alabama,Arkansas State,selected market lacks exact proof,2026-10-08T23:15:00Z,2026-10-08T23:30:00Z
+exact,spread,401858482,Ball State,Northwestern,selected market lacks exact proof,2026-10-10T16:15:00Z,2026-10-10T16:30:00Z
+exact,total,401862797,Rice,East Carolina,selected market lacks exact proof,2026-10-10T16:45:00Z,2026-10-10T17:00:00Z
+exact,spread,401866440,Miami (OH),Massachusetts,selected market lacks exact proof,2026-10-10T17:45:00Z,2026-10-10T18:00:00Z
+exact,total,401856717,Texas,Oklahoma,selected market lacks exact proof,2026-10-10T19:15:00Z,2026-10-10T19:30:00Z
+exact,total,401856718,Ole Miss,Vanderbilt,selected market lacks exact proof,2026-10-10T19:15:00Z,2026-10-10T19:30:00Z
+exact,spread,401856825,Houston,Kansas State,selected market lacks exact proof,2026-10-10T19:15:00Z,2026-10-10T19:30:00Z
+exact,spread,401858255,Duke,Georgia Tech,selected market lacks exact proof,2026-10-10T19:15:00Z,2026-10-10T19:30:00Z
+exact,winner,401858257,Stanford,Notre Dame,selected market lacks exact proof,2026-10-10T19:10:06Z,2026-10-10T19:30:00Z
+exact,total,401858257,Stanford,Notre Dame,selected market lacks exact proof,2026-10-10T19:15:00Z,2026-10-10T19:30:00Z
+exact,spread,401858259,Virginia Tech,California,selected market lacks exact proof,2026-10-10T19:15:00Z,2026-10-10T19:30:00Z
+exact,total,401858259,Virginia Tech,California,selected market lacks exact proof,2026-10-10T19:15:00Z,2026-10-10T19:30:00Z
+exact,spread,401858480,Illinois,Michigan State,selected market lacks exact proof,2026-10-10T19:15:00Z,2026-10-10T19:30:00Z
+exact,total,401858480,Illinois,Michigan State,selected market lacks exact proof,2026-10-10T19:15:00Z,2026-10-10T19:30:00Z
+exact,total,401858484,UCLA,Oregon,selected market lacks exact proof,2026-10-10T19:15:00Z,2026-10-10T19:30:00Z
+exact,spread,401862799,Tulsa,Navy,selected market lacks exact proof,2026-10-10T19:15:00Z,2026-10-10T19:30:00Z
+exact,total,401862799,Tulsa,Navy,selected market lacks exact proof,2026-10-10T19:15:00Z,2026-10-10T19:30:00Z
+exact,spread,401866435,Eastern Michigan,Akron,selected market lacks exact proof,2026-10-10T19:15:00Z,2026-10-10T19:30:00Z
+exact,total,401866435,Eastern Michigan,Akron,selected market lacks exact proof,2026-10-10T19:15:00Z,2026-10-10T19:30:00Z
+exact,spread,401866437,Buffalo,Toledo,selected market lacks exact proof,2026-10-10T19:15:00Z,2026-10-10T19:30:00Z
+exact,total,401866437,Buffalo,Toledo,selected market lacks exact proof,2026-10-10T19:15:00Z,2026-10-10T19:30:00Z
+exact,total,401866438,Central Michigan,Ohio,selected market lacks exact proof,2026-10-10T19:15:00Z,2026-10-10T19:30:00Z
+exact,spread,401866439,Kent State,Western Michigan,selected market lacks exact proof,2026-10-10T19:15:00Z,2026-10-10T19:30:00Z
+exact,total,401866439,Kent State,Western Michigan,selected market lacks exact proof,2026-10-10T19:15:00Z,2026-10-10T19:30:00Z
+exact,spread,401861964,UConn,Temple,selected market lacks exact proof,2026-10-10T19:30:00Z,2026-10-10T19:45:00Z
+exact,total,401862798,UAB,Memphis,selected market lacks exact proof,2026-10-10T22:45:00Z,2026-10-10T23:00:00Z
+exact,spread,401858258,Syracuse,Virginia,selected market lacks exact proof,2026-10-10T23:15:00Z,2026-10-10T23:30:00Z
+exact,total,401858258,Syracuse,Virginia,selected market lacks exact proof,2026-10-10T23:15:00Z,2026-10-10T23:30:00Z
+exact,spread,401864516,Air Force,Northern Illinois,selected market lacks exact proof,2026-10-10T23:15:00Z,2026-10-10T23:30:00Z
+exact,total,401864516,Air Force,Northern Illinois,selected market lacks exact proof,2026-10-10T23:15:00Z,2026-10-10T23:30:00Z
+exact,total,401869949,James Madison,Georgia Southern,selected market lacks exact proof,2026-10-10T23:15:00Z,2026-10-10T23:30:00Z
+exact,spread,401869965,Louisiana,Louisiana Tech,selected market lacks exact proof,2026-10-10T23:15:00Z,2026-10-10T23:30:00Z
+exact,total,401869965,Louisiana,Louisiana Tech,selected market lacks exact proof,2026-10-10T23:15:00Z,2026-10-10T23:30:00Z
+exact,spread,401860901,Boise State,Fresno State,selected market lacks exact proof,2026-10-11T02:15:00Z,2026-10-11T02:30:00Z
+exact,total,401860901,Boise State,Fresno State,selected market lacks exact proof,2026-10-11T02:15:00Z,2026-10-11T02:30:00Z
+exact,total,401871054,Kennesaw State,Missouri State,selected market lacks exact proof,2026-10-14T23:15:00Z,2026-10-14T23:30:00Z
+exact,spread,401862800,East Carolina,UAB,selected market lacks exact proof,2026-10-15T23:15:00Z,2026-10-15T23:30:00Z
+exact,total,401862800,East Carolina,UAB,selected market lacks exact proof,2026-10-15T23:15:00Z,2026-10-15T23:30:00Z
+exact,spread,401869950,Georgia Southern,Old Dominion,selected market lacks exact proof,2026-10-15T23:15:00Z,2026-10-15T23:30:00Z
+exact,total,401862801,Memphis,Tulane,selected market lacks exact proof,2026-10-16T23:15:00Z,2026-10-16T23:30:00Z
+exact,spread,401866441,Ball State,Bowling Green,selected market lacks exact proof,2026-10-17T15:45:00Z,2026-10-17T16:00:00Z
+exact,total,401866441,Ball State,Bowling Green,selected market lacks exact proof,2026-10-17T15:45:00Z,2026-10-17T16:00:00Z
+exact,spread,401858489,Rutgers,Maryland,selected market lacks exact proof,2026-10-17T16:15:00Z,2026-10-17T16:30:00Z
+exact,winner,401856725,The Citadel,Texas A&M,selected market lacks exact proof,2026-10-17T16:40:25Z,2026-10-17T17:00:00Z
+exact,total,401856725,The Citadel,Texas A&M,selected market lacks exact proof,2026-10-17T16:45:00Z,2026-10-17T17:00:00Z
+exact,spread,401866443,Western Michigan,Central Michigan,selected market lacks exact proof,2026-10-17T17:15:00Z,2026-10-17T17:30:00Z
+exact,total,401866443,Western Michigan,Central Michigan,selected market lacks exact proof,2026-10-17T17:15:00Z,2026-10-17T17:30:00Z
+exact,spread,401856719,Auburn,Georgia,selected market lacks exact proof,2026-10-17T19:15:00Z,2026-10-17T19:30:00Z
+exact,total,401856719,Auburn,Georgia,selected market lacks exact proof,2026-10-17T19:15:00Z,2026-10-17T19:30:00Z
+exact,spread,401856721,Missouri,Ole Miss,selected market lacks exact proof,2026-10-17T19:15:00Z,2026-10-17T19:30:00Z
+exact,spread,401856723,Alabama,Tennessee,selected market lacks exact proof,2026-10-17T19:15:00Z,2026-10-17T19:30:00Z
+exact,total,401856723,Alabama,Tennessee,selected market lacks exact proof,2026-10-17T19:15:00Z,2026-10-17T19:30:00Z
+exact,spread,401856828,Arizona State,Texas Tech,selected market lacks exact proof,2026-10-17T19:15:00Z,2026-10-17T19:30:00Z
+exact,total,401856828,Arizona State,Texas Tech,selected market lacks exact proof,2026-10-17T19:15:00Z,2026-10-17T19:30:00Z
+exact,spread,401858264,Georgia Tech,Virginia Tech,selected market lacks exact proof,2026-10-17T19:15:00Z,2026-10-17T19:30:00Z
+exact,spread,401858266,North Carolina,Duke,selected market lacks exact proof,2026-10-17T19:15:00Z,2026-10-17T19:30:00Z
+exact,spread,401858490,Penn State,Michigan,selected market lacks exact proof,2026-10-17T19:15:00Z,2026-10-17T19:30:00Z
+exact,total,401858490,Penn State,Michigan,selected market lacks exact proof,2026-10-17T19:15:00Z,2026-10-17T19:30:00Z
+exact,winner,401864522,Northern Illinois,Wyoming,selected market lacks exact proof,2026-10-17T19:14:00Z,2026-10-17T19:30:00Z
+exact,spread,401864522,Northern Illinois,Wyoming,selected market lacks exact proof,2026-10-17T19:15:00Z,2026-10-17T19:30:00Z
+exact,total,401864522,Northern Illinois,Wyoming,selected market lacks exact proof,2026-10-17T19:15:00Z,2026-10-17T19:30:00Z
+exact,spread,401866444,Toledo,Eastern Michigan,selected market lacks exact proof,2026-10-17T19:15:00Z,2026-10-17T19:30:00Z
+exact,spread,401866478,Akron,Miami (OH),selected market lacks exact proof,2026-10-17T19:15:00Z,2026-10-17T19:30:00Z
+exact,total,401866478,Akron,Miami (OH),selected market lacks exact proof,2026-10-17T19:15:00Z,2026-10-17T19:30:00Z
+exact,spread,401862805,Tulsa,Rice,selected market lacks exact proof,2026-10-17T20:15:00Z,2026-10-17T20:30:00Z
+exact,total,401856726,Arkansas,Vanderbilt,selected market lacks exact proof,2026-10-17T22:45:00Z,2026-10-17T23:00:00Z
+exact,total,401862806,Kent State,South Florida,selected market lacks exact proof,2026-10-17T22:45:00Z,2026-10-17T23:00:00Z
+exact,spread,401856831,Oklahoma State,Houston,selected market lacks exact proof,2026-10-17T23:15:00Z,2026-10-17T23:30:00Z
+exact,spread,401858262,Elon,Stanford,selected market lacks exact proof,2026-10-17T23:15:00Z,2026-10-17T23:30:00Z
+exact,total,401858262,Elon,Stanford,selected market lacks exact proof,2026-10-17T23:15:00Z,2026-10-17T23:30:00Z
+exact,spread,401858265,Louisville,Syracuse,selected market lacks exact proof,2026-10-17T23:15:00Z,2026-10-17T23:30:00Z
+exact,total,401858265,Louisville,Syracuse,selected market lacks exact proof,2026-10-17T23:15:00Z,2026-10-17T23:30:00Z
+exact,spread,401858494,Wisconsin,UCLA,selected market lacks exact proof,2026-10-17T23:15:00Z,2026-10-17T23:30:00Z
+exact,total,401858494,Wisconsin,UCLA,selected market lacks exact proof,2026-10-17T23:15:00Z,2026-10-17T23:30:00Z
+exact,spread,401864523,San José State,UTEP,selected market lacks exact proof,2026-10-18T00:45:00Z,2026-10-18T01:00:00Z
+exact,total,401858269,Wake Forest,California,selected market lacks exact proof,2026-10-18T02:15:00Z,2026-10-18T02:30:00Z
+exact,spread,401864521,New Mexico,Hawai'i,selected market lacks exact proof,2026-10-18T02:15:00Z,2026-10-18T02:30:00Z
+exact,total,401864521,New Mexico,Hawai'i,selected market lacks exact proof,2026-10-18T02:15:00Z,2026-10-18T02:30:00Z
+exact,total,401871092,South Alabama,Marshall,selected market lacks exact proof,2026-10-20T23:15:00Z,2026-10-20T23:30:00Z
+exact,total,401862807,East Carolina,Memphis,selected market lacks exact proof,2026-10-22T23:15:00Z,2026-10-22T23:30:00Z
+exact,total,401862808,Army,Tulsa,selected market lacks exact proof,2026-10-24T00:15:00Z,2026-10-24T00:30:00Z
+exact,spread,401858272,NC State,Stanford,selected market lacks exact proof,2026-10-24T02:15:00Z,2026-10-24T02:30:00Z
+exact,total,401866446,Akron,Kent State,selected market lacks exact proof,2026-10-24T16:45:00Z,2026-10-24T17:00:00Z
+exact,winner,401866476,Miami (OH),Central Michigan,selected market lacks exact proof,2026-10-24T16:44:00Z,2026-10-24T17:00:00Z
+exact,total,401866476,Miami (OH),Central Michigan,selected market lacks exact proof,2026-10-24T16:45:00Z,2026-10-24T17:00:00Z
+exact,spread,401856727,Texas A&M,Alabama,selected market lacks exact proof,2026-10-24T19:15:00Z,2026-10-24T19:30:00Z
+exact,spread,401856730,Oklahoma,Mississippi State,selected market lacks exact proof,2026-10-24T19:15:00Z,2026-10-24T19:30:00Z
+exact,total,401856730,Oklahoma,Mississippi State,selected market lacks exact proof,2026-10-24T19:15:00Z,2026-10-24T19:30:00Z
+exact,total,401856731,Tennessee,South Carolina,selected market lacks exact proof,2026-10-24T19:15:00Z,2026-10-24T19:30:00Z
+exact,spread,401858273,Boston College,Georgia Tech,selected market lacks exact proof,2026-10-24T19:15:00Z,2026-10-24T19:30:00Z
+exact,spread,401858497,Iowa,Minnesota,selected market lacks exact proof,2026-10-24T19:15:00Z,2026-10-24T19:30:00Z
+exact,spread,401862810,North Texas,Navy,selected market lacks exact proof,2026-10-24T19:15:00Z,2026-10-24T19:30:00Z
+exact,total,401862810,North Texas,Navy,selected market lacks exact proof,2026-10-24T19:15:00Z,2026-10-24T19:30:00Z
+exact,spread,401864526,Hawai'i,Northern Illinois,selected market lacks exact proof,2026-10-24T19:15:00Z,2026-10-24T19:30:00Z
+exact,spread,401866447,Sacramento State,Ball State,selected market lacks exact proof,2026-10-24T19:15:00Z,2026-10-24T19:30:00Z
+exact,total,401866447,Sacramento State,Ball State,selected market lacks exact proof,2026-10-24T19:15:00Z,2026-10-24T19:30:00Z
+exact,spread,401866448,Bowling Green,Buffalo,selected market lacks exact proof,2026-10-24T19:15:00Z,2026-10-24T19:30:00Z
+exact,total,401866448,Bowling Green,Buffalo,selected market lacks exact proof,2026-10-24T19:15:00Z,2026-10-24T19:30:00Z
+exact,total,401866449,Eastern Michigan,Ohio,selected market lacks exact proof,2026-10-24T19:45:00Z,2026-10-24T20:00:00Z
+exact,total,401871094,UL Monroe,Troy,selected market lacks exact proof,2026-10-24T19:45:00Z,2026-10-24T20:00:00Z
+exact,total,401864528,San José State,Nevada,selected market lacks exact proof,2026-10-24T20:45:00Z,2026-10-24T21:00:00Z
+exact,spread,401869967,Louisiana,Southern Miss,selected market lacks exact proof,2026-10-24T20:45:00Z,2026-10-24T21:00:00Z
+exact,total,401869935,Georgia State,Arkansas State,selected market lacks exact proof,2026-10-24T22:45:00Z,2026-10-24T23:00:00Z
+exact,spread,401856838,Iowa State,Arizona,selected market lacks exact proof,2026-10-24T23:15:00Z,2026-10-24T23:30:00Z
+exact,total,401856838,Iowa State,Arizona,selected market lacks exact proof,2026-10-24T23:15:00Z,2026-10-24T23:30:00Z
+exact,spread,401858275,Syracuse,North Carolina,selected market lacks exact proof,2026-10-24T23:15:00Z,2026-10-24T23:30:00Z
+exact,total,401858275,Syracuse,North Carolina,selected market lacks exact proof,2026-10-24T23:15:00Z,2026-10-24T23:30:00Z
+exact,spread,401858500,USC,Wisconsin,selected market lacks exact proof,2026-10-24T23:15:00Z,2026-10-24T23:30:00Z
+exact,spread,401860906,Utah State,Texas State,selected market lacks exact proof,2026-10-24T23:15:00Z,2026-10-24T23:30:00Z
+exact,total,401862811,UTSA,Tulane,selected market lacks exact proof,2026-10-24T23:45:00Z,2026-10-25T00:00:00Z
+exact,total,401869963,Troy,James Madison,selected market lacks exact proof,2026-10-29T23:15:00Z,2026-10-29T23:30:00Z
+exact,spread,401866451,Kent State,Sacramento State,selected market lacks exact proof,2026-10-31T02:15:00Z,2026-10-31T02:30:00Z
+exact,total,401862816,UAB,South Florida,selected market lacks exact proof,2026-10-31T15:45:00Z,2026-10-31T16:00:00Z
+exact,total,401856735,Auburn,Ole Miss,selected market lacks exact proof,2026-10-31T16:30:00Z,2026-10-31T16:45:00Z
+exact,total,401871096,Marshall,Old Dominion,selected market lacks exact proof,2026-10-31T16:45:00Z,2026-10-31T17:00:00Z
+exact,spread,401862815,Temple,East Carolina,selected market lacks exact proof,2026-10-31T18:45:00Z,2026-10-31T19:00:00Z
+exact,total,401862815,Temple,East Carolina,selected market lacks exact proof,2026-10-31T18:44:00Z,2026-10-31T19:00:00Z
+exact,total,401856734,Florida,Georgia,selected market lacks exact proof,2026-10-31T19:15:00Z,2026-10-31T19:30:00Z
+exact,spread,401856845,Kansas,TCU,selected market lacks exact proof,2026-10-31T19:15:00Z,2026-10-31T19:30:00Z
+exact,total,401856845,Kansas,TCU,selected market lacks exact proof,2026-10-31T19:15:00Z,2026-10-31T19:30:00Z
+exact,spread,401858501,Minnesota,Indiana,selected market lacks exact proof,2026-10-31T19:15:00Z,2026-10-31T19:30:00Z
+exact,spread,401858505,Northwestern,Oregon,selected market lacks exact proof,2026-10-31T19:15:00Z,2026-10-31T19:30:00Z
+exact,total,401858505,Northwestern,Oregon,selected market lacks exact proof,2026-10-31T19:15:00Z,2026-10-31T19:30:00Z
+exact,total,401860910,Colorado State,Utah State,selected market lacks exact proof,2026-10-31T19:15:00Z,2026-10-31T19:30:00Z
+exact,spread,401871059,Florida International,Liberty,selected market lacks exact proof,2026-10-31T19:15:00Z,2026-10-31T19:30:00Z
+exact,total,401871059,Florida International,Liberty,selected market lacks exact proof,2026-10-31T19:15:00Z,2026-10-31T19:30:00Z
+exact,spread,401871095,Southern Miss,UL Monroe,selected market lacks exact proof,2026-10-31T19:15:00Z,2026-10-31T19:30:00Z
+exact,total,401871095,Southern Miss,UL Monroe,selected market lacks exact proof,2026-10-31T19:15:00Z,2026-10-31T19:30:00Z
+exact,spread,401856848,Utah,Cincinnati,selected market lacks exact proof,2026-10-31T19:30:00Z,2026-10-31T19:45:00Z
+exact,spread,401858284,Virginia,Wake Forest,selected market lacks exact proof,2026-10-31T19:30:00Z,2026-10-31T19:45:00Z
+exact,total,401858284,Virginia,Wake Forest,selected market lacks exact proof,2026-10-31T19:30:00Z,2026-10-31T19:45:00Z
+exact,spread,401869846,App State,Georgia Southern,selected market lacks exact proof,2026-10-31T22:15:00Z,2026-10-31T22:30:00Z
+exact,total,401869846,App State,Georgia Southern,selected market lacks exact proof,2026-10-31T22:15:00Z,2026-10-31T22:30:00Z
+exact,total,401856737,Mississippi State,Texas,selected market lacks exact proof,2026-10-31T23:15:00Z,2026-10-31T23:30:00Z
+exact,total,401858281,Georgia Tech,Pittsburgh,selected market lacks exact proof,2026-10-31T23:15:00Z,2026-10-31T23:30:00Z
+exact,total,401858509,Ohio State,USC,selected market lacks exact proof,2026-10-31T23:15:00Z,2026-10-31T23:30:00Z
+exact,spread,401864530,Northern Illinois,UNLV,selected market lacks exact proof,2026-11-01T02:15:00Z,2026-11-01T02:30:00Z
+exact,spread,401866456,Central Michigan,Eastern Michigan,selected market lacks exact proof,2026-11-05T00:15:00Z,2026-11-05T00:30:00Z
+exact,spread,401862817,UTSA,Florida Atlantic,selected market lacks exact proof,2026-11-06T00:15:00Z,2026-11-06T00:30:00Z
+exact,total,401862817,UTSA,Florida Atlantic,selected market lacks exact proof,2026-11-06T00:15:00Z,2026-11-06T00:30:00Z
+exact,total,401869964,James Madison,Southern Miss,selected market lacks exact proof,2026-11-06T00:45:00Z,2026-11-06T01:00:00Z
+exact,spread,401858286,Duke,NC State,selected market lacks exact proof,2026-11-07T17:15:00Z,2026-11-07T17:30:00Z
+exact,spread,401856738,Arkansas,Auburn,selected market lacks exact proof,2026-11-07T17:30:00Z,2026-11-07T17:45:00Z
+exact,spread,401856854,Oklahoma State,Kansas State,selected market lacks exact proof,2026-11-07T17:45:00Z,2026-11-07T18:00:00Z
+exact,total,401856854,Oklahoma State,Kansas State,selected market lacks exact proof,2026-11-07T17:45:00Z,2026-11-07T18:00:00Z
+exact,spread,401869927,Georgia State,App State,selected market lacks exact proof,2026-11-07T19:15:00Z,2026-11-07T19:30:00Z
+exact,total,401869927,Georgia State,App State,selected market lacks exact proof,2026-11-07T19:14:00Z,2026-11-07T19:30:00Z
+exact,spread,401856851,Cincinnati,Houston,selected market lacks exact proof,2026-11-07T20:15:00Z,2026-11-07T20:30:00Z
+exact,winner,401858290,Merrimack,Wake Forest,selected market lacks exact proof,2026-11-07T20:10:31Z,2026-11-07T20:30:00Z
+exact,spread,401858290,Merrimack,Wake Forest,selected market lacks exact proof,2026-11-07T20:15:00Z,2026-11-07T20:30:00Z
+exact,spread,401858514,Oregon,Ohio State,selected market lacks exact proof,2026-11-07T20:15:00Z,2026-11-07T20:30:00Z
+exact,spread,401858516,Penn State,Washington,selected market lacks exact proof,2026-11-07T20:15:00Z,2026-11-07T20:30:00Z
+exact,total,401858516,Penn State,Washington,selected market lacks exact proof,2026-11-07T20:15:00Z,2026-11-07T20:30:00Z
+exact,spread,401869951,Marshall,Georgia Southern,selected market lacks exact proof,2026-11-07T20:15:00Z,2026-11-07T20:30:00Z
+exact,total,401869951,Marshall,Georgia Southern,selected market lacks exact proof,2026-11-07T20:15:00Z,2026-11-07T20:30:00Z
+exact,winner,401871076,Western Kentucky,Middle Tennessee,selected market lacks exact proof,2026-11-07T20:14:00Z,2026-11-07T20:30:00Z
+exact,spread,401871076,Western Kentucky,Middle Tennessee,selected market lacks exact proof,2026-11-07T20:15:00Z,2026-11-07T20:30:00Z
+exact,total,401871076,Western Kentucky,Middle Tennessee,selected market lacks exact proof,2026-11-07T20:15:00Z,2026-11-07T20:30:00Z
+exact,total,401856850,UCF,Kansas,selected market lacks exact proof,2026-11-07T20:30:00Z,2026-11-07T20:45:00Z
+exact,spread,401864534,Northern Illinois,San José State,selected market lacks exact proof,2026-11-07T20:45:00Z,2026-11-07T21:00:00Z
+exact,winner,401871074,Missouri State,Florida International,selected market lacks exact proof,2026-11-07T20:44:00Z,2026-11-07T21:00:00Z
+exact,spread,401871074,Missouri State,Florida International,selected market lacks exact proof,2026-11-07T20:45:00Z,2026-11-07T21:00:00Z
+exact,total,401871074,Missouri State,Florida International,selected market lacks exact proof,2026-11-07T20:44:00Z,2026-11-07T21:00:00Z
+exact,spread,401869968,South Alabama,Louisiana,selected market lacks exact proof,2026-11-07T21:45:00Z,2026-11-07T22:00:00Z
+exact,total,401869968,South Alabama,Louisiana,selected market lacks exact proof,2026-11-07T21:40:16Z,2026-11-07T22:00:00Z
+exact,winner,401871075,Sam Houston,Jacksonville State,selected market lacks exact proof,2026-11-07T23:44:00Z,2026-11-08T00:00:00Z
+exact,spread,401871075,Sam Houston,Jacksonville State,selected market lacks exact proof,2026-11-07T23:45:00Z,2026-11-08T00:00:00Z
+exact,total,401871075,Sam Houston,Jacksonville State,selected market lacks exact proof,2026-11-07T23:45:00Z,2026-11-08T00:00:00Z
+exact,spread,401856741,Georgia,Ole Miss,selected market lacks exact proof,2026-11-08T00:15:00Z,2026-11-08T00:30:00Z
+exact,total,401856741,Georgia,Ole Miss,selected market lacks exact proof,2026-11-08T00:15:00Z,2026-11-08T00:30:00Z
+exact,spread,401856852,Colorado,Arizona State,selected market lacks exact proof,2026-11-08T00:15:00Z,2026-11-08T00:30:00Z
+exact,total,401856852,Colorado,Arizona State,selected market lacks exact proof,2026-11-08T00:15:00Z,2026-11-08T00:30:00Z
+exact,spread,401858287,Louisville,Georgia Tech,selected market lacks exact proof,2026-11-08T00:15:00Z,2026-11-08T00:30:00Z
+exact,total,401858287,Louisville,Georgia Tech,selected market lacks exact proof,2026-11-08T00:15:00Z,2026-11-08T00:30:00Z
+exact,total,401858291,Miami,Notre Dame,selected market lacks exact proof,2026-11-08T00:15:00Z,2026-11-08T00:30:00Z
+exact,spread,401858511,Michigan State,Michigan,selected market lacks exact proof,2026-11-08T00:15:00Z,2026-11-08T00:30:00Z
+exact,spread,401858513,Iowa,Northwestern,selected market lacks exact proof,2026-11-08T00:15:00Z,2026-11-08T00:30:00Z
+exact,total,401856856,West Virginia,Texas Tech,selected market lacks exact proof,2026-11-08T02:15:00Z,2026-11-08T02:30:00Z
+exact,spread,401860913,Fresno State,Utah State,selected market lacks exact proof,2026-11-08T02:15:00Z,2026-11-08T02:30:00Z
+exact,total,401860913,Fresno State,Utah State,selected market lacks exact proof,2026-11-08T02:15:00Z,2026-11-08T02:30:00Z
+exact,spread,401864532,Hawai'i,UTEP,selected market lacks exact proof,2026-11-08T02:15:00Z,2026-11-08T02:30:00Z
+exact,total,401864532,Hawai'i,UTEP,selected market lacks exact proof,2026-11-08T02:15:00Z,2026-11-08T02:30:00Z
+exact,spread,401860912,Texas State,Oregon State,selected market lacks exact proof,2026-11-08T03:15:00Z,2026-11-08T03:30:00Z
+exact,total,401860912,Texas State,Oregon State,selected market lacks exact proof,2026-11-08T03:15:00Z,2026-11-08T03:30:00Z
+exact,spread,401864535,Wyoming,UNLV,selected market lacks exact proof,2026-11-08T03:15:00Z,2026-11-08T03:30:00Z
+exact,total,401864535,Wyoming,UNLV,selected market lacks exact proof,2026-11-08T03:15:00Z,2026-11-08T03:30:00Z
+exact,total,401866461,Buffalo,Ball State,selected market lacks exact proof,2026-11-12T00:15:00Z,2026-11-12T00:30:00Z
+exact,spread,401866462,Sacramento State,Central Michigan,selected market lacks exact proof,2026-11-12T00:15:00Z,2026-11-12T00:30:00Z
+exact,total,401866462,Sacramento State,Central Michigan,selected market lacks exact proof,2026-11-12T00:15:00Z,2026-11-12T00:30:00Z
+exact,total,401866463,Massachusetts,Toledo,selected market lacks exact proof,2026-11-12T00:15:00Z,2026-11-12T00:30:00Z
+exact,spread,401858297,Georgia Tech,Clemson,selected market lacks exact proof,2026-11-14T17:15:00Z,2026-11-14T17:30:00Z
+exact,total,401858297,Georgia Tech,Clemson,selected market lacks exact proof,2026-11-14T17:15:00Z,2026-11-14T17:30:00Z
+exact,spread,401858525,Nebraska,Rutgers,selected market lacks exact proof,2026-11-14T17:15:00Z,2026-11-14T17:30:00Z
+exact,total,401858525,Nebraska,Rutgers,selected market lacks exact proof,2026-11-14T17:15:00Z,2026-11-14T17:30:00Z
+exact,spread,401862829,UAB,Temple,selected market lacks exact proof,2026-11-14T17:45:00Z,2026-11-14T18:00:00Z
+exact,total,401862829,UAB,Temple,selected market lacks exact proof,2026-11-14T17:45:00Z,2026-11-14T18:00:00Z
+exact,total,401870769,Kennesaw State,Sam Houston,selected market lacks exact proof,2026-11-14T18:45:00Z,2026-11-14T19:00:00Z
+exact,spread,401871060,Florida International,Delaware,selected market lacks exact proof,2026-11-14T19:45:00Z,2026-11-14T20:00:00Z
+exact,spread,401856861,Kansas,West Virginia,selected market lacks exact proof,2026-11-14T20:15:00Z,2026-11-14T20:30:00Z
+exact,total,401856883,Missouri,Georgia,selected market lacks exact proof,2026-11-14T20:15:00Z,2026-11-14T20:30:00Z
+exact,total,401858294,Boston College,Notre Dame,selected market lacks exact proof,2026-11-14T20:15:00Z,2026-11-14T20:30:00Z
+exact,total,401858295,California,Virginia,selected market lacks exact proof,2026-11-14T20:15:00Z,2026-11-14T20:30:00Z
+exact,spread,401858518,USC,Indiana,selected market lacks exact proof,2026-11-14T20:15:00Z,2026-11-14T20:30:00Z
+exact,total,401858518,USC,Indiana,selected market lacks exact proof,2026-11-14T20:15:00Z,2026-11-14T20:30:00Z
+exact,total,401858523,Michigan,Oregon,selected market lacks exact proof,2026-11-14T20:15:00Z,2026-11-14T20:30:00Z
+exact,spread,401864536,Nevada,Northern Illinois,selected market lacks exact proof,2026-11-14T20:15:00Z,2026-11-14T20:30:00Z
+exact,total,401864536,Nevada,Northern Illinois,selected market lacks exact proof,2026-11-14T20:15:00Z,2026-11-14T20:30:00Z
+exact,spread,401869952,Georgia Southern,Georgia State,selected market lacks exact proof,2026-11-14T20:15:00Z,2026-11-14T20:30:00Z
+exact,total,401869952,Georgia Southern,Georgia State,selected market lacks exact proof,2026-11-14T20:15:00Z,2026-11-14T20:30:00Z
+exact,spread,401870752,Jacksonville State,Western Kentucky,selected market lacks exact proof,2026-11-14T20:15:00Z,2026-11-14T20:30:00Z
+exact,total,401871061,Middle Tennessee,Liberty,selected market lacks exact proof,2026-11-14T20:15:00Z,2026-11-14T20:30:00Z
+exact,total,401862828,Tulane,Rice,selected market lacks exact proof,2026-11-14T21:15:00Z,2026-11-14T21:30:00Z
+exact,spread,401871099,Southern Miss,Louisiana Tech,selected market lacks exact proof,2026-11-14T21:45:00Z,2026-11-14T22:00:00Z
+exact,total,401856857,Arizona State,UCF,selected market lacks exact proof,2026-11-14T22:15:00Z,2026-11-14T22:30:00Z
+exact,spread,401858521,Washington,Michigan State,selected market lacks exact proof,2026-11-14T22:15:00Z,2026-11-14T22:30:00Z
+exact,total,401858521,Washington,Michigan State,selected market lacks exact proof,2026-11-14T22:15:00Z,2026-11-14T22:30:00Z
+exact,spread,401864538,San José State,Air Force,selected market lacks exact proof,2026-11-14T23:45:00Z,2026-11-15T00:00:00Z
+exact,winner,401871100,Troy,South Alabama,selected market lacks exact proof,2026-11-14T23:44:00Z,2026-11-15T00:00:00Z
+exact,spread,401858299,Stanford,Virginia Tech,selected market lacks exact proof,2026-11-15T00:15:00Z,2026-11-15T00:30:00Z
+exact,total,401858299,Stanford,Virginia Tech,selected market lacks exact proof,2026-11-15T00:15:00Z,2026-11-15T00:30:00Z
+exact,spread,401858519,Purdue,Iowa,selected market lacks exact proof,2026-11-15T00:15:00Z,2026-11-15T00:30:00Z
+exact,total,401858519,Purdue,Iowa,selected market lacks exact proof,2026-11-15T00:15:00Z,2026-11-15T00:30:00Z
+exact,spread,401860915,Utah State,San Diego State,selected market lacks exact proof,2026-11-15T02:15:00Z,2026-11-15T02:30:00Z
+exact,total,401860915,Utah State,San Diego State,selected market lacks exact proof,2026-11-15T02:15:00Z,2026-11-15T02:30:00Z
+exact,spread,401856864,Utah,Arizona,selected market lacks exact proof,2026-11-15T03:15:00Z,2026-11-15T03:30:00Z
+exact,total,401856864,Utah,Arizona,selected market lacks exact proof,2026-11-15T03:15:00Z,2026-11-15T03:30:00Z
+exact,spread,401860917,Colorado State,Washington State,selected market lacks exact proof,2026-11-15T03:15:00Z,2026-11-15T03:30:00Z
+exact,total,401860917,Colorado State,Washington State,selected market lacks exact proof,2026-11-15T03:15:00Z,2026-11-15T03:30:00Z
+exact,spread,401866469,Central Michigan,Buffalo,selected market lacks exact proof,2026-11-19T00:15:00Z,2026-11-19T00:30:00Z
+exact,spread,401862830,Rice,Temple,selected market lacks exact proof,2026-11-20T00:15:00Z,2026-11-20T00:30:00Z
+exact,total,401858303,Clemson,Duke,selected market lacks exact proof,2026-11-21T00:15:00Z,2026-11-21T00:30:00Z
+exact,winner,401856749,Wofford,Ole Miss,selected market lacks exact proof,2026-11-21T16:40:30Z,2026-11-21T17:00:00Z
+exact,total,401858533,Wisconsin,Purdue,selected market lacks exact proof,2026-11-21T16:45:00Z,2026-11-21T17:00:00Z
+exact,total,401862835,North Texas,Tulane,selected market lacks exact proof,2026-11-21T16:45:00Z,2026-11-21T17:00:00Z
+exact,spread,401858305,North Carolina,Virginia,selected market lacks exact proof,2026-11-21T17:15:00Z,2026-11-21T17:30:00Z
+exact,winner,401856746,Chattanooga,Alabama,selected market lacks exact proof,2026-11-21T18:40:31Z,2026-11-21T19:00:00Z
+exact,total,401862832,Charlotte,Tulsa,selected market lacks exact proof,2026-11-21T18:45:00Z,2026-11-21T19:00:00Z
+exact,total,401871081,Middle Tennessee,Sam Houston,selected market lacks exact proof,2026-11-21T18:45:00Z,2026-11-21T19:00:00Z
+exact,spread,401858527,Iowa,Illinois,selected market lacks exact proof,2026-11-21T19:15:00Z,2026-11-21T19:30:00Z
+exact,total,401858527,Iowa,Illinois,selected market lacks exact proof,2026-11-21T19:15:00Z,2026-11-21T19:30:00Z
+exact,spread,401862833,South Florida,Florida Atlantic,selected market lacks exact proof,2026-11-21T19:15:00Z,2026-11-21T19:30:00Z
+exact,total,401862833,South Florida,Florida Atlantic,selected market lacks exact proof,2026-11-21T19:15:00Z,2026-11-21T19:30:00Z
+exact,spread,401869929,UL Monroe,App State,selected market lacks exact proof,2026-11-21T19:15:00Z,2026-11-21T19:30:00Z
+exact,total,401869929,UL Monroe,App State,selected market lacks exact proof,2026-11-21T19:15:00Z,2026-11-21T19:30:00Z
+exact,spread,401869946,Coastal Carolina,Louisiana,selected market lacks exact proof,2026-11-21T19:45:00Z,2026-11-21T20:00:00Z
+exact,total,401869946,Coastal Carolina,Louisiana,selected market lacks exact proof,2026-11-21T19:45:00Z,2026-11-21T20:00:00Z
+exact,total,401871077,Delaware,New Mexico State,selected market lacks exact proof,2026-11-21T19:45:00Z,2026-11-21T20:00:00Z
+exact,spread,401871078,Florida International,Kennesaw State,selected market lacks exact proof,2026-11-21T19:45:00Z,2026-11-21T20:00:00Z
+exact,total,401871078,Florida International,Kennesaw State,selected market lacks exact proof,2026-11-21T19:45:00Z,2026-11-21T20:00:00Z
+exact,winner,401856747,Samford,Auburn,selected market lacks exact proof,2026-11-21T20:10:02Z,2026-11-21T20:30:00Z
+exact,spread,401856747,Samford,Auburn,selected market lacks exact proof,2026-11-21T20:15:00Z,2026-11-21T20:30:00Z
+exact,total,401856747,Samford,Auburn,selected market lacks exact proof,2026-11-21T20:15:00Z,2026-11-21T20:30:00Z
+exact,spread,401856871,Texas Tech,Baylor,selected market lacks exact proof,2026-11-21T20:15:00Z,2026-11-21T20:30:00Z
+exact,spread,401858304,NC State,Florida State,selected market lacks exact proof,2026-11-21T20:15:00Z,2026-11-21T20:30:00Z
+exact,spread,401858532,Rutgers,Penn State,selected market lacks exact proof,2026-11-21T20:15:00Z,2026-11-21T20:30:00Z
+exact,total,401858532,Rutgers,Penn State,selected market lacks exact proof,2026-11-21T20:15:00Z,2026-11-21T20:30:00Z
+exact,total,401858535,Indiana,Washington,selected market lacks exact proof,2026-11-21T20:15:00Z,2026-11-21T20:30:00Z
+exact,spread,401861968,Old Dominion,UConn,selected market lacks exact proof,2026-11-21T20:15:00Z,2026-11-21T20:30:00Z
+exact,total,401861968,Old Dominion,UConn,selected market lacks exact proof,2026-11-21T20:15:00Z,2026-11-21T20:30:00Z
+exact,winner,401869953,Georgia Southern,Troy,selected market lacks exact proof,2026-11-21T20:44:00Z,2026-11-21T21:00:00Z
+exact,total,401869953,Georgia Southern,Troy,selected market lacks exact proof,2026-11-21T20:45:00Z,2026-11-21T21:00:00Z
+exact,total,401856865,Arizona,Kansas State,selected market lacks exact proof,2026-11-21T23:45:00Z,2026-11-22T00:00:00Z
+exact,total,401864544,UNLV,San José State,selected market lacks exact proof,2026-11-21T23:45:00Z,2026-11-22T00:00:00Z
+exact,total,401869938,Arkansas State,Louisiana Tech,selected market lacks exact proof,2026-11-21T23:44:00Z,2026-11-22T00:00:00Z
+exact,total,401856751,Kentucky,Missouri,selected market lacks exact proof,2026-11-22T00:15:00Z,2026-11-22T00:30:00Z
+exact,spread,401856753,Georgia,South Carolina,selected market lacks exact proof,2026-11-22T00:15:00Z,2026-11-22T00:30:00Z
+exact,total,401856753,Georgia,South Carolina,selected market lacks exact proof,2026-11-22T00:15:00Z,2026-11-22T00:30:00Z
+exact,spread,401858307,SMU,Notre Dame,selected market lacks exact proof,2026-11-22T00:15:00Z,2026-11-22T00:30:00Z
+exact,spread,401858308,Stanford,California,selected market lacks exact proof,2026-11-22T00:15:00Z,2026-11-22T00:30:00Z
+exact,total,401858308,Stanford,California,selected market lacks exact proof,2026-11-22T00:15:00Z,2026-11-22T00:30:00Z
+exact,spread,401860918,Colorado State,Fresno State,selected market lacks exact proof,2026-11-22T00:10:18Z,2026-11-22T00:30:00Z
+exact,total,401860918,Colorado State,Fresno State,selected market lacks exact proof,2026-11-22T00:15:00Z,2026-11-22T00:30:00Z
+exact,total,401860925,San Diego State,Boise State,selected market lacks exact proof,2026-11-22T02:15:00Z,2026-11-22T02:30:00Z
+exact,spread,401860919,Utah State,Oregon State,selected market lacks exact proof,2026-11-22T03:15:00Z,2026-11-22T03:30:00Z
+exact,spread,401864541,Hawai'i,Nevada,selected market lacks exact proof,2026-11-22T03:15:00Z,2026-11-22T03:30:00Z
+exact,total,401864541,Hawai'i,Nevada,selected market lacks exact proof,2026-11-22T03:15:00Z,2026-11-22T03:30:00Z
+exact,total,401862838,Temple,Memphis,selected market lacks exact proof,2026-11-27T20:15:00Z,2026-11-27T20:30:00Z
+exact,total,401864549,North Dakota State,San José State,selected market lacks exact proof,2026-11-27T20:15:00Z,2026-11-27T20:30:00Z
+exact,spread,401864546,Air Force,New Mexico,selected market lacks exact proof,2026-11-27T21:15:00Z,2026-11-27T21:30:00Z
+exact,total,401864546,Air Force,New Mexico,selected market lacks exact proof,2026-11-27T21:15:00Z,2026-11-27T21:30:00Z
+exact,total,401858544,Minnesota,Wisconsin,selected market lacks exact proof,2026-11-28T00:15:00Z,2026-11-28T00:30:00Z
+exact,total,401866474,Central Michigan,Ball State,selected market lacks exact proof,2026-11-28T16:45:00Z,2026-11-28T17:00:00Z
+exact,spread,401858537,Illinois,Northwestern,selected market lacks exact proof,2026-11-28T17:15:00Z,2026-11-28T17:30:00Z
+exact,total,401858537,Illinois,Northwestern,selected market lacks exact proof,2026-11-28T17:15:00Z,2026-11-28T17:30:00Z
+exact,spread,401856758,LSU,Arkansas,selected market lacks exact proof,2026-11-28T17:30:00Z,2026-11-28T17:45:00Z
+exact,total,401856758,LSU,Arkansas,selected market lacks exact proof,2026-11-28T17:30:00Z,2026-11-28T17:45:00Z
+exact,total,401862837,Florida Atlantic,East Carolina,selected market lacks exact proof,2026-11-28T17:45:00Z,2026-11-28T18:00:00Z
+exact,spread,401870804,Kennesaw State,Western Kentucky,selected market lacks exact proof,2026-11-28T17:45:00Z,2026-11-28T18:00:00Z
+exact,spread,401871103,Southern Miss,Old Dominion,selected market lacks exact proof,2026-11-28T17:45:00Z,2026-11-28T18:00:00Z
+exact,spread,401862841,Army,Rice,selected market lacks exact proof,2026-11-28T18:45:00Z,2026-11-28T19:00:00Z
+exact,total,401862841,Army,Rice,selected market lacks exact proof,2026-11-28T18:45:00Z,2026-11-28T19:00:00Z
+exact,total,401869959,Louisiana,Georgia State,selected market lacks exact proof,2026-11-28T18:45:00Z,2026-11-28T19:00:00Z
+exact,spread,401871082,Sam Houston,Florida International,selected market lacks exact proof,2026-11-28T18:45:00Z,2026-11-28T19:00:00Z
+exact,spread,401871083,New Mexico State,Middle Tennessee,selected market lacks exact proof,2026-11-28T18:45:00Z,2026-11-28T19:00:00Z
+exact,total,401856764,South Carolina,Clemson,selected market lacks exact proof,2026-11-28T19:45:00Z,2026-11-28T20:00:00Z
+exact,total,401856760,Georgia Tech,Georgia,selected market lacks exact proof,2026-11-28T20:15:00Z,2026-11-28T20:30:00Z
+exact,spread,401858316,SMU,Stanford,selected market lacks exact proof,2026-11-28T20:15:00Z,2026-11-28T20:30:00Z
+exact,spread,401858539,Penn State,Maryland,selected market lacks exact proof,2026-11-28T20:15:00Z,2026-11-28T20:30:00Z
+exact,total,401858539,Penn State,Maryland,selected market lacks exact proof,2026-11-28T20:15:00Z,2026-11-28T20:30:00Z
+exact,spread,401864550,UTEP,Northern Illinois,selected market lacks exact proof,2026-11-28T20:15:00Z,2026-11-28T20:30:00Z
+exact,spread,401871062,Jacksonville State,Delaware,selected market lacks exact proof,2026-11-28T20:15:00Z,2026-11-28T20:30:00Z
+exact,spread,401860929,San Diego State,Washington State,selected market lacks exact proof,2026-11-28T23:15:00Z,2026-11-28T23:30:00Z
+exact,spread,401856757,Auburn,Alabama,selected market lacks exact proof,2026-11-29T00:15:00Z,2026-11-29T00:30:00Z
+exact,spread,401858315,Pittsburgh,California,selected market lacks exact proof,2026-11-29T00:15:00Z,2026-11-29T00:30:00Z
+exact,total,401858315,Pittsburgh,California,selected market lacks exact proof,2026-11-29T00:15:00Z,2026-11-29T00:30:00Z
+exact,spread,401860928,Texas State,Utah State,selected market lacks exact proof,2026-11-29T02:15:00Z,2026-11-29T02:30:00Z
+exact,total,401860928,Texas State,Utah State,selected market lacks exact proof,2026-11-29T02:15:00Z,2026-11-29T02:30:00Z

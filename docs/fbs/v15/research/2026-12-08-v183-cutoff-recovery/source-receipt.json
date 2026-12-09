@@ -1,0 +1,36 @@
+{
+  "complete": true,
+  "credits": {
+    "new": 3683,
+    "new_credits": 69520
+  },
+  "distinct_sources": 4367,
+  "missing": 1984,
+  "query_counts": {
+    "200": 3625,
+    "404": 58
+  },
+  "raw_requests": 4425,
+  "selected": {
+    "t1d spread": 616,
+    "t1d total": 749,
+    "t1d winner": 749,
+    "t1h spread": 625,
+    "t1h total": 759,
+    "t1h winner": 759,
+    "t5d spread": 549,
+    "t5d total": 647,
+    "t5d winner": 672
+  },
+  "source_coverage": {
+    "1.00 gross raw offers": 3201,
+    "eligible raw offers": 489077,
+    "explicit non-positive available size": 8059
+  },
+  "thresholds": {
+    "t1d": 86400,
+    "t1h": 3600,
+    "t5d": 432000
+  },
+  "verified_games": 901
+}

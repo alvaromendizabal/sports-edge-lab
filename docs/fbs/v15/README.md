@@ -1,3 +1,9 @@
+# FBS 2026 · five forecast cutoffs
+
+[Open the live dashboard](https://sports-edge-lab-fbs.alv-mendizabal.chatgpt.site) · [Current five-cutoff results and all weeks](weekly/README.md) · [Science and model comparisons](research/2026-12-08-v183-cutoff-recovery/) · [Rolling picks](forward/week.md)
+
+## Earlier published editions
+
 <!-- FBS_V15_VALIDATION -->
 ## FBS football · 2026 season validation
 

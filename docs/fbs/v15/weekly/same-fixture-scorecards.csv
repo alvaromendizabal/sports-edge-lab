@@ -1,0 +1,16 @@
+cutoff,market,all_completed,all_three_matched,correct,matched_kalshi_correct
+t5d,winner,901,544,390,387
+t5d,spread,901,544,295,281
+t5d,total,901,544,278,262
+t1d,winner,901,616,441,431
+t1d,spread,901,616,323,298
+t1d,total,901,616,324,313
+t1h,winner,901,625,448,440
+t1h,spread,901,625,339,319
+t1h,total,901,625,340,326
+near15,winner,901,878,683,680
+near15,spread,901,878,481,445
+near15,total,901,878,469,438
+exact,winner,901,471,362,357
+exact,spread,901,471,263,239
+exact,total,901,471,259,231

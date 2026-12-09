@@ -1,0 +1,19 @@
+{
+  "id": "FBS_POSITIVE_SIZE_EARLY_R1",
+  "season": 2026,
+  "cutoffs": ["t5d", "t1d", "t1h"],
+  "frozen_before_corrected_model_grades": true,
+  "design_exposure": "Previously published leader names and aggregate counts visible. All comparisons are retrospective on 2026.",
+  "source": "Verified V182 contracted games and opposing payouts after excluding explicitly nonpositive executable size, settlement truth deferred until all predictions are fixed. On each horizon use only that horizon's pre-2026-trained V148/Joint148 forecast with feature time no later than the decision cutoff. Every publication clock distinct from replay clock.",
+  "families": [
+    "Shorter gross payout, exact tie native NO.",
+    "Recovered season leader when original ticker, label, line, payouts and underlying rule match. On an unverified changed price or contract, use the shorter payout. Registered as a new composite, never claim the old full-roster rank.",
+    "Threshold the archived horizon-specific home and away means at the selected signed contract.",
+    "Use raw score threshold only inside maximum shorter-side probability 0.515, 0.525, 0.55 or 0.6; else market.",
+    "Require signed model advantage of at least 3 or 7 points at the selected line; else market.",
+    "Apply prior-fixed Gaussian settlement approximation to signed model distance with sigma 14 points for sides and 18 for totals, then blend football and normalized market probability using fixed football weights 0.25, 0.5, 0.75. Gaussian probabilities are working signals rather than fitted calibrations.",
+    "Where certified, retain original registered rankings only for unchanged market, clock, contract and price panels. Report this pool separately, since season aggregates do not supply a ballot for an altered row."
+  ],
+  "nominations": "Prefer verified retained champion in a tie, then deterministic model ID. Weekly top-five ranks describe held games in each week. Ranking 2026 outcomes is retrospective; in-game feature clocks and earlier-season fits are mandatory.",
+  "constraints":"Use actual paired settlement outcomes for grading only after fixed side. Contain every missing fixture and calculate matched controls, discordance, aliases, exact top five on the tested cohort, Wilson intervals. Point-based features are only as-of reconstructions and may use the final minute up to the prospective cutoff."
+}

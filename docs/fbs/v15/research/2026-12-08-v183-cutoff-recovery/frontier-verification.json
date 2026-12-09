@@ -1,0 +1,16 @@
+{
+  "competition": "FBS",
+  "scope": "2026",
+  "distinct_games": 949,
+  "completed": 901,
+  "source_sha256": "d770d5245e0b168b19140fcb395a369e943504323a7cb53a3deb80934ef1a5e9",
+  "scorecards": 24,
+  "signed_decisions": 19032,
+  "official_native_grade_checks": 2678,
+  "agreement_validation": "Archived public score forecasts, rounded and resolved pregame clocks; no fits.",
+  "outputs": {
+    "frontier-decisions.csv": "ea531ada422ed8f7e374f4af498a8a86af604bf0d322bcc6cf67ae7add576616",
+    "frontier-missing.csv": "0db0ebd3cf80179b44623ed7478fe706412cb3b5cfab1aeb1234743348e4ca27",
+    "frontier-scorecards.csv": "7f9d6d4714e893f8374c145839519079314095c65596fb5de4ac44b387355a0f"
+  }
+}

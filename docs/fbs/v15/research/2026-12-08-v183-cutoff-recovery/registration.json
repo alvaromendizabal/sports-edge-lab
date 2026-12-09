@@ -1,0 +1,24 @@
+{
+  "id": "FBS_SCORE_HEAD_AGREEMENT_R1",
+  "competition": "FBS",
+  "season": 2026,
+  "source": "NFL joint team-score receiver, locally adapted using the FBS V148 ridge and Joint148 book_form ExtraTrees heads",
+  "design": "Registered before calculating the new challenger grades. The archive and previously published season scores were previously inspected. Retrospective selection-exposed research.",
+  "features": "Pregame 2020+ football ridge and ExtraTrees home and away score means from archived replay with matching kickoff clocks, plus matched Kalshi shorter-payout side for ties and fallback.",
+  "score_inputs": "Public retained rounded component means. Repricing uses integers or exact decimal values and no fitted transforms. Results describe these published values, which can differ from unrounded private means.",
+  "rules": {
+    "ridge_only": "Compare ridge score margin or total with the signed Kalshi contract. On ties or missing or schedule-discordant score data, use the matched market side.",
+    "trees_only": "Same, with the ExtraTrees points.",
+    "agreement_else_market": "If the two independent models give the same non-tie side, use that side. Otherwise use the matched market side.",
+    "equal_score_blend": "Average the two point forecasts with weights 0.5/0.5 before applying the signed contract. Fallback to the matched market on a tie or either missing input."
+  },
+  "panels": {
+    "near15": "The source has a two-sided observed contract and graded control and its quote time is within [T-20 min,T-15 min].",
+    "exact": "The source marks the selected contract with exact T-15 proof. The recorded timestamp must equal T-15 unless documented cutoff reconstruction permits earlier recorded pair times."
+  },
+  "feature_clock_rule": "Both heads must identify the published archived pregame-input reconstruction and a feature cutoff exactly one hour before the official kickoff. Affected schedule anomalies fall back to market on every rule. Score availability is as-of replay, not evidence of an original pregame issue.",
+  "outcomes": "Grade using recorded native results via control correctness solely after a side is selected. Independently cross-check the native grade against official final points for each selected contract.",
+  "trials": 4,
+  "selection": "Keep the existing deployed policy. Ahead of any further deployment, compare with recovered leaders on the identical contracts, and validate prospectively. No 2026 fit.",
+  "comparison": "Record direct and fallback correctness, paired wins/losses vs the matched shorter-payout market, 95% Wilson interval, and exact two-sided McNemar p when discordances exist. Unadjusted descriptive intervals for predeclared diagnostics."
+}

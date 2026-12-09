@@ -1,0 +1,10 @@
+panel,market,changed_or_removed,frozen_settings,checked_source_settings,replay_best,replay_n,replay_leader,keep_189,original_leader
+t5d,winner,20,12,0,510,672,source,False,j148_886b71389d4e/blend25
+t5d,spread,17,12,0,297,549,source,False,j148_d9eb3e276103/point
+t5d,total,34,12,0,339,647,source,False,j148_99c2a395ee6c/point
+t1d,winner,1,12,0,571,749,source,False,j148_99c2a395ee6c/gate550
+t1d,spread,1,12,0,323,616,edge3,False,j148_99c2a395ee6c/blend75
+t1d,total,6,12,0,396,749,source,False,j148_a57b871ec2a9/inverse_local
+t1h,winner,1,12,0,579,759,source,False,j148_b3b59c676851/gate550
+t1h,spread,0,12,189,339,625,source,True,j148_886b71389d4e/global
+t1h,total,0,12,189,411,759,source,True,j148_99c2a395ee6c/gate515
