@@ -52,9 +52,9 @@ No FBS-involved game is scheduled for 2026-12-08.
 
 | Game | T−15 Pacific | Winner | Spread | Total | Issue |
 |---|---|---|---|---|---|
-| Navy vs Army | Dec 12, 11:45 AM PST | Navy 50.9% · quoted Dec 08 10:42:00 PST · issued Dec 08 10:44:58 PST | Army +1.5 51.2% · quoted Dec 08 10:42:00 PST · issued Dec 08 10:44:58 PST | Over 37.5 81.9% · quoted Dec 08 10:42:00 PST · issued Dec 08 10:44:58 PST | live pair |
-| Kennesaw State vs Tulsa | Dec 15, 02:15 PM PST | Kennesaw State 53.7% · quoted Dec 08 09:33:15 PST · issued Dec 08 09:33:51 PST | no reported live pair; no two-sided Kalshi price with a frozen issue is available | no reported live pair; no two-sided Kalshi price with a frozen issue is available | The Odds API / Kalshi |
-| Buffalo vs North Texas | Dec 15, 05:45 PM PST | Buffalo 53.7% · quoted Dec 08 10:42:00 PST · issued Dec 08 10:44:58 PST | no reported live pair; no two-sided Kalshi price with a frozen issue is available | no reported live pair; no two-sided Kalshi price with a frozen issue is available | live pair |
+| Navy vs Army | Dec 12, 11:45 AM PST | Navy Midshipmen 55.0% · quoted Dec 08 19:59:14 PST · issued Dec 08 19:59:31 PST | Army Black Knights +2.5 65.5% · quoted Dec 08 19:59:14 PST · issued Dec 08 19:59:31 PST | Over 37.5 — · quoted Dec 08 19:59:14 PST · issued Dec 08 19:59:31 PST | live pair |
+| Kennesaw State vs Tulsa | Dec 15, 02:15 PM PST | Tulsa Golden Hurricane 67.1% · quoted Dec 08 19:59:14 PST · issued Dec 08 19:59:31 PST | Kennesaw State Owls +7.5 51.9% · quoted Dec 08 19:59:14 PST · issued Dec 08 19:59:31 PST | Over 52.5 — · quoted Dec 08 19:59:14 PST · issued Dec 08 19:59:31 PST | live pair |
+| Buffalo vs North Texas | Dec 15, 05:45 PM PST | North Texas Mean Green 75.7% · quoted Dec 08 19:59:14 PST · issued Dec 08 19:59:31 PST | North Texas Mean Green -11.5 51.9% · quoted Dec 08 19:59:14 PST · issued Dec 08 19:59:31 PST | Under 58.5 — · quoted Dec 08 19:59:14 PST · issued Dec 08 19:59:31 PST | live pair |
 
 **Six registered V160 challenger methods** · Best of six registered challengers on held-out games. The choice among the six uses 2026 validation outcomes.
 

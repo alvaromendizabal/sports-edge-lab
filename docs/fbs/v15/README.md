@@ -11,7 +11,7 @@
 <!-- FBS_V15_VALIDATION -->
 ## FBS football · 2026 season validation
 
-[Live FBS dashboard](https://sports-edge-lab-fbs.alv-mendizabal.chatgpt.site) · [Reviewed policies and weekly top five](research/2026-12-08-v181-ranked-serving/README.md) · [All 949 fixtures by week](weekly/README.md) · [V180 cross-sport results and 217-method register](research/2026-12-08-v180-registered-receivers/README.md) · [Launch qualified V181](owner-runs/v181-qualified/README.md) · [V180 release](owner-runs/v180-qualified/README.md) · [V179 release](owner-runs/v179-qualified/README.md) · [Latest verified owner export](owner-runs/README.md) · [Rolling pregame board](forward/week.md)
+[Latest verified owner export](owner-runs/README.md) · [Rolling pregame board](forward/week.md)
 
 As of December 08, 09:33 AM PST, the owner has 901 completed games, 41 scheduled games with named teams and 7 open postseason slots.
 
@@ -48,19 +48,15 @@ Across all graded outright outcomes the highest record was 704/901.
 
 The preseason winner rule scored 616/816, the weekly rule scored 618/816, and Kalshi scored 620/816.
 
-**All 901 outright decisions** · The NFL-derived preseason stack with an archived FBS team fallback scored 706/901 (78.36%) in a December 8 retrospective test. Picking the designated home team whenever the winner pair was missing gave the same result. On the 890 priced games the stack scored 695/890 against Kalshi’s 692/890. [All 901 directions and same-fixture winner, spread and total comparisons](research/2026-12-08-three-market-matched/README.md)
+**Picks · 2026-12-08 through 2026-12-15, Pacific**
 
-[NFL 203 correction tested on FBS](research/2026-12-08-nfl203-score-correction/README.md) · The eight-game team scoring forecast picked 470/901 spreads against 462/901 for its market-only calibration. On the same 901 totals, it fell five calls behind that comparison.
+No FBS-involved game is scheduled for 2026-12-08.
 
-[NBA weekly family election tested on FBS](research/2026-12-08-nba-weekly-family-election/README.md) · The weekly selector picked 677/890 winners, 433/901 spreads and 451/901 totals. The 2025-fixed choices scored 682, 440 and 451 on the same markets.
-
-[NBA continuous-family median tested on FBS](research/2026-12-08-nba-continuous-family-median/README.md) · Two published football families supplied timely inputs on 747 winners, 773 spreads and 766 totals. The four-family requirement had zero direct decisions. This separate supplement follows V179 qualification.
-
-**Pregame picks · Pacific dates**
-
-[Open the rolling board for today and the next seven days](forward/week.md). It shows each available winner, spread and total with its model probability, gross payout, quote time and issue time. Missing markets remain visible beside each game. [Download the current picks](forward/week.csv) · [December 8 edition issued at 11:44 a.m. Pacific](forward/v178/editions/9b1a0edf3b8d941069c1a9ffd71502bb653201f864c5ba238a1df799548b0d3e/README.md)
-
-[How close were the historical quotes to T−15?](research/2026-12-08-price-clock-audit/README.md) Every one of the 901 completed fixtures has a spread and total priced within five minutes at or before T−15. The most recent known winner quotes span a wider range, and 11 games lack a two-sided winner price.
+| Game | T−15 Pacific | Winner | Spread | Total | Issue |
+|---|---|---|---|---|---|
+| Navy vs Army | Dec 12, 11:45 AM PST | Navy Midshipmen 55.0% · quoted Dec 08 19:59:14 PST · issued Dec 08 19:59:31 PST | Army Black Knights +2.5 65.5% · quoted Dec 08 19:59:14 PST · issued Dec 08 19:59:31 PST | Over 37.5 — · quoted Dec 08 19:59:14 PST · issued Dec 08 19:59:31 PST | live pair |
+| Kennesaw State vs Tulsa | Dec 15, 02:15 PM PST | Tulsa Golden Hurricane 67.1% · quoted Dec 08 19:59:14 PST · issued Dec 08 19:59:31 PST | Kennesaw State Owls +7.5 51.9% · quoted Dec 08 19:59:14 PST · issued Dec 08 19:59:31 PST | Over 52.5 — · quoted Dec 08 19:59:14 PST · issued Dec 08 19:59:31 PST | live pair |
+| Buffalo vs North Texas | Dec 15, 05:45 PM PST | North Texas Mean Green 75.7% · quoted Dec 08 19:59:14 PST · issued Dec 08 19:59:31 PST | North Texas Mean Green -11.5 51.9% · quoted Dec 08 19:59:14 PST · issued Dec 08 19:59:31 PST | Under 58.5 — · quoted Dec 08 19:59:14 PST · issued Dec 08 19:59:31 PST | live pair |
 
 **Six registered V160 challenger methods** · Best of six registered challengers on held-out games. The choice among the six uses 2026 validation outcomes.
 
