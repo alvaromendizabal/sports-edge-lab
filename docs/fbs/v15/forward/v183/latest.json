@@ -18,23 +18,23 @@
   "reported_errors": 0,
   "retained_references_restored": 0,
   "source_manifest": "06511ffedbeecfb500082dae9f8f932843a4fbba90ad929b76cdcdc2d9596c01",
-  "ranking_sha256": "47be2f2272a2b1429ea7778080c3a378814a780b2f36feea892f8c125e9dc58e",
+  "ranking_sha256": "958104bc98d39a98c02680e4962aa90d8d8f10a293cf9ca69c265cb1e565aaa3",
   "ranked_panel": "Repriced 198-setting five-day review, selected 2026-12-09T03:17:09Z",
-  "reviewed_issue_time": "2026-12-09T03:18:19.353617+00:00",
-  "horizon_registry_sha256": "47be2f2272a2b1429ea7778080c3a378814a780b2f36feea892f8c125e9dc58e",
+  "reviewed_issue_time": "2026-12-09T03:20:00.787850+00:00",
+  "horizon_registry_sha256": "958104bc98d39a98c02680e4962aa90d8d8f10a293cf9ca69c265cb1e565aaa3",
   "fixtures_in_window": 3,
   "issued_in_window": 9,
   "missing_live_in_window": 0,
   "start_date_pt": "2026-12-08",
   "end_date_pt": "2026-12-15",
-  "previous_issue_commit": "2c7b78142afbd064999291fc50ebd76218804fe0",
+  "previous_issue_commit": "978ac56563df61222b3063f0d60590c41fa697b2",
   "policy_selection_utc": "2026-12-09T03:17:09Z",
   "policy_ids": {
     "winner": "j148_886b71389d4e/blend25",
     "spread": "j148_99c2a395ee6c/gate515",
     "total": "j148_99c2a395ee6c/point"
   },
-  "remaining_csv_sha256": "066e84ff4ac228703dd3d9f3c3e6103f0f2d23e5b0a2344d97f37543a40c0a84",
-  "sha256": "066e84ff4ac228703dd3d9f3c3e6103f0f2d23e5b0a2344d97f37543a40c0a84",
-  "immutable_path": "docs/fbs/v15/forward/v183/editions/066e84ff4ac228703dd3d9f3c3e6103f0f2d23e5b0a2344d97f37543a40c0a84/"
+  "remaining_csv_sha256": "f7a9604751eac0921e5c1241cbccacb00094c81850f71669413b61cd17dfc963",
+  "sha256": "f7a9604751eac0921e5c1241cbccacb00094c81850f71669413b61cd17dfc963",
+  "immutable_path": "docs/fbs/v15/forward/v183/editions/f7a9604751eac0921e5c1241cbccacb00094c81850f71669413b61cd17dfc963/"
 }
