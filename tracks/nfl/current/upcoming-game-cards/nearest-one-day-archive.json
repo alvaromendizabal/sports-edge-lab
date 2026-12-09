@@ -1,0 +1,16 @@
+{
+  "sha256": "5508f97f1a835d53d3b2316ebd6c95bb096ff1e0511a7fbbd98d6cb3c5d7aac1",
+  "key": "projects/nfl/v15/three-market/provenance/published-issues/5508f97f1a835d53d3b2316ebd6c95bb096ff1e0511a7fbbd98d6cb3c5d7aac1/nearest-one-day-spread-issues.zip",
+  "original_issue_utc": "2026-12-09T03:05:19.922025+00:00",
+  "issued": 15,
+  "capture_sha256": "8f7ba2b294f2cd7c854bd54c222ab5690533b4e1d69bd2f79a266a5ccac679cf",
+  "file_sha256": {
+    "upcoming-nearest-one-day-spreads.csv": "27a71f0873578d26a456ad786c14553f1faf77575605873e26b1610bb2075378",
+    "issue_one_day.py": "c484f6dec254da7127cc790e81718cded151b236b4d1111b7650c5d57ff429ef",
+    "leader-comparison.csv": "fec52e5a1bdf7e67004218edd86df00c5d74594e5f85a753856b279116e33d2a",
+    "latest-available-picks.csv": "158ff0b7496803f71e8f521e990730dc5beb1212a6b95710056ff23574965a31",
+    "verified-source-capture.json": "c0a0e072e10669781f26ca840e775bc2df7f3a46fd8296015d8d6244e761ea32"
+  },
+  "science_lineage_key": "projects/nfl/v15/three-market/provenance/published-issues/5508f97f1a835d53d3b2316ebd6c95bb096ff1e0511a7fbbd98d6cb3c5d7aac1/nearest-one-day-scientific-lineage.json",
+  "science_lineage_sha256": "3f1949187e2a5a180603ae44185414387a66c218947b527e9131c2976ecea4f9"
+}
