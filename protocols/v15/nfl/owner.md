@@ -1,5 +1,15 @@
 # NFL owner master prompt · V15
 
+## December 8 · all 193 fixtures and cross-market score validation
+
+Resume verified production `20261209T023656Z-dcf93728b4`, manifest `45649ff11a1cbff2a913e4c51ff202bd44774297f87b05aa577126b1e867d038`. The owner launches the qualified package `97799ee992f0` with `bash ~/launch-nfl-owner-97799ee992f0.sh`. Cold and warm SageMaker qualification each completed 7/7 stages and 59/59 substages with zero failed tasks. The standalone replay verified 135 earlier outputs and the 21-file score-analogue study, then reproduced all 6,090 new cross-market scorecards.
+
+[Current game cards](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/) · [Interactive 193-game scorecard](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/season-review.html) · [All weeks](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/#weeks) · [Source, results and guarded launch](../../../tracks/nfl/current/research/v15-owner-20261208-cross-market/README.md)
+
+The scorecard exposes 8,106 rows across 42 populations, 210 top-five rankings, exact quote timing and original forecast clocks. Repricing 7,989 held decisions produced one improved population leader. Using the nearest pregame quote to one day, the spread model scored **110/193** against 109/193 for the prior reviewed model and 99/193 for the fixed shorter-payout control. Its earlier-week election was 100/193, and 169 of 193 prices came after the one-day target. The exact T−15 leaders remain 138/191 winner, 115/192 spread and 122/192 total. The new study has zero settled independent grades.
+
+The December 8 evening refresh issued 42 of 45 primary calls on new prices, retained three original Chargers–Raiders issues and supplied 15 additional Week 15 winner calls. Fifteen separate early one-day-model spread issues preserve their actual 7:05:19 p.m. Pacific clock. Logged progress includes all 58 substages of the previous production run and all 59 in the new executable.
+
 ## December 8 evening · all weeks, signed prices and new five-day totals
 
 The verified production return is `20261209T003749Z-dacbcd3790`. The new qualified owner is `18839a1d0eb0`. Cold and warm SageMaker qualification each completed 7/7 stages and 58/58 substages with zero failed tasks. The independent replay verified 135 original outputs, matched the published scientific values across 21 new files and reproduced all 42 five-day picks with their original issue times. The owner launches the next main run.

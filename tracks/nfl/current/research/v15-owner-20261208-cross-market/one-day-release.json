@@ -1,0 +1,9 @@
+{
+  "name": "NFL_V15_NEAREST_ONE_DAY_ccf6a3851ab2.pyz",
+  "sha256": "ccf6a3851ab26be5aea09d90989ad0245bb340a1f85d5732e9ed5c7475c5d734",
+  "bytes": 45178,
+  "launcher": "issue-nfl-one-day-ccf6a3851ab2.sh",
+  "launcher_sha256": "62c9b3f00809a5fb9c2520487dc6cee557a5f337b6663de9bfe15f2b9b521c5f",
+  "s3_key": "projects/nfl/v15/three-market/executables/ccf6a3851ab26be5aea09d90989ad0245bb340a1f85d5732e9ed5c7475c5d734/NFL_V15_NEAREST_ONE_DAY_ccf6a3851ab2.pyz",
+  "launcher_s3_key": "projects/nfl/v15/three-market/executables/ccf6a3851ab26be5aea09d90989ad0245bb340a1f85d5732e9ed5c7475c5d734/issue-nfl-one-day-ccf6a3851ab2.sh"
+}

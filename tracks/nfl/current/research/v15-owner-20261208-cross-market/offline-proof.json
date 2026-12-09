@@ -1,0 +1,22 @@
+{
+  "cross_market_decoded_output_sha256": {
+    "candidate-fixture-votes.csv.gz": "82d061dd5f0a4cf6e2aa5b43a34d9fe4ceb4b6ad604cbaa3e63d995f731486e4",
+    "challenger-top-five.csv": "c7ec5de6dd5965689682d74220d72b83af2732f9352a28117a0cd8726931c426",
+    "leader-comparison.csv": "fec52e5a1bdf7e67004218edd86df00c5d74594e5f85a753856b279116e33d2a",
+    "repriced.csv": "e0f31b0d50e61995d969aa42a7be0540bb25640347c25cdfb860c001a34079dc",
+    "scorecards.csv": "a1f7397d23cbb7a156ea42b509f64c84727c8982f96b3d3c8acd87398125b6b7",
+    "selected-fixture-picks.csv.gz": "89cd9caf2f00c66295c9fdbd8a55e27419ef898b5f2033c401271289d86c356b",
+    "weekly-freezes.csv": "8027ef44186a3940b0ba30acb0f4c3c65061367aeecfd89d75abe021c229bd61"
+  },
+  "future_quote_exclusions": 355,
+  "game_contract_panel_decisions": 7989,
+  "guard_rejected_tampering": true,
+  "held_future_probability_checks": 51120,
+  "new_output_files": 9,
+  "new_scientific_rows": 6090,
+  "old_frozen_results": 135,
+  "schema": "NFL_V15_CROSS_MARKET_DUAL_IMPLEMENTATION",
+  "score_analogue_files": 21,
+  "sha256": "97799ee992f00ced6d50c420388edb9bd7b6fb7ceceb69b37cbfa166c73e0ce5",
+  "verified_package_members": 351
+}

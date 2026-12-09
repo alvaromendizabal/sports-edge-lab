@@ -1,0 +1,18 @@
+{
+  "installed_aws_owner": true,
+  "latest_owner_readback": "20261209T023656Z-dcf93728b4",
+  "launcher_sha256": "62c9b3f00809a5fb9c2520487dc6cee557a5f337b6663de9bfe15f2b9b521c5f",
+  "log_sha256": "970339eb847d9b1c94c4f6c9d8b1c5b797e77663d594a9257daa143549245d3e",
+  "native_reissues": 15,
+  "original_issue_clocks_retained": 15,
+  "qualified_replay": 15,
+  "sha256": "ccf6a3851ab26be5aea09d90989ad0245bb340a1f85d5732e9ed5c7475c5d734",
+  "synthetic_price_change_check": {
+    "affected_issues": 1,
+    "retry_reissued": 0,
+    "total_archived_versions": 16,
+    "unaffected_issues_preserving_all_fields": 14
+  },
+  "tampered_executable_rejected": true,
+  "verified_utc": "2026-12-09T03:09:32.076663+00:00"
+}

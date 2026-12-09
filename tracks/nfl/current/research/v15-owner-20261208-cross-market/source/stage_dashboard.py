@@ -30,14 +30,19 @@ def stage():
     for original,target in [('combined-top-five.csv','cross-market-combined-top-five.csv'),('new-rank-placements.csv','cross-market-new-ranks.csv'),('leader-comparison.csv','cross-market-comparison.csv'),('verification.json','cross-market-verification.json'),('weekly-freezes.csv','cross-market-weekly-freezes.csv'),('registration.json','cross-market-registration.json'),('selected-fixture-picks.csv.gz','cross-market-selected-picks.csv.gz')]:
         copy(f/original,target)
     copy(f/'upcoming-nearest-one-day-spreads.csv')
+    for n in ['historical-coverage-extension.json','strict-coverage-audit.csv','nearest-one-day-archive.json']:
+        if (source/n).exists():copy(source/n)
     for ranked in ['top-five-with-features.csv','full-coverage-top-five.csv','all-193-practical-leaders.csv']:copy(f/ranked)
     copy(owner/'FINAL_PROGRESS.json','verified-production-progress.json')
     main=prior/'source/dashboard/build_board.py'
     subprocess.run([sys.executable,str(main),'--previous',str(site),'--current',str(source/'issued'),'--validation',str(site),'--baseline',str(baseline),'--capture',str(source/'status.json'),'--progress',str(owner/'FINAL_PROGRESS.json'),'--output',str(site),'--findings',str(prior/'source/dashboard/research-fragment.html'),'--extra',str(source/'extended/further-out-winners.csv'),'--milestones',str(prior/'validation')],check=True)
     raw=(site/'index.html').read_text()
+    raw=raw.replace('Score projection &nbsp;','Point estimate · archived score model &nbsp;').replace('Market picks use the policies named above.','The named reviewed models produce the winner, spread and total sides. The point estimate comes from the archived score distribution.')
     raw=raw.replace('Pregame picks and validation across 193 completed games.</p>','Pregame picks and validation across 193 completed games.</p><a class="season-launch" href="season-review.html">Explore the 193-game scorecard</a>')
     raw=raw.replace('<link rel="stylesheet" href="field.css">','<link rel="stylesheet" href="field.css"><link rel="stylesheet" href="season-entry.css">')
     raw=raw.replace('<h2>Validation by deadline</h2>','<h2>Validation by deadline</h2>').replace('Season-to-date accuracy on signed Kalshi tickets.','<a href="season-review.html">Explore all 193 games and their payouts</a>. Season-to-date accuracy on signed Kalshi tickets.')
+    evidence='<details class="week"><summary>Why some early deadlines have fewer than 193 prices</summary><p class="gapnote">Of 66 missing fixture, market and deadline combinations at five days, one day or one hour, 64 involve the Chargers. The other two are Chicago at Green Bay at five days, where Kalshi listed a winner but no paired spread or total. Another 346 archived windows, 30 event-index checks and 12 grouped price checks supplied no additional eligible pairs. The full-season fallback and nearest-price views retain all 193 fixtures.</p><p class="gapnote"><a href="strict-coverage-audit.csv">Every one of the 66 missing early pairs</a> · <a href="historical-coverage-extension.json">Paid lookup evidence</a></p></details>'
+    raw=raw.replace('<h3>All 193 with the nearest available fallback</h3>',evidence+'<h3>All 193 with the nearest available fallback</h3>')
     raw=raw.replace('<h2>Models and evidence</h2>','<h2>Models and evidence</h2>').replace('<h3>Models making the current picks</h3>','<h3>Models making the current picks</h3>')
     early=read(f/'upcoming-nearest-one-day-spreads.csv')
     assert len(early)==15 and len({r['game_id'] for r in early})==15
@@ -65,7 +70,7 @@ def stage():
     raw=raw.replace('v15-owner-20261208-evening-review/README.md','v15-owner-20261208-cross-market/README.md')
     (site/'index.html').write_text(raw)
     (site.parent/'index.html').write_text(raw.replace('<head>','<head><base href="/upcoming-game-cards/">',1))
-    (site/'season-entry.css').write_text('.season-launch{display:inline-block;padding:9px 15px;margin:14px 0 1px;border:1px solid #77b9af;border-radius:5px;color:white!important;text-decoration:none;font-weight:650}.season-launch:hover{background:#24475b}.stage-list{padding:0 20px 8px 44px}.frontier-summary{margin:16px 0}.frontier-summary h3{margin-top:0}\n')
+    (site/'season-entry.css').write_text('.season-launch{display:inline-block;padding:9px 15px;margin:14px 0 1px;border:1px solid #77b9af;border-radius:5px;color:white!important;text-decoration:none;font-weight:650}.season-launch:hover{background:#24475b}.stage-list{padding:0 20px 8px 44px}.frontier-summary{margin:16px 0}.frontier-summary h3{margin-top:0}.gapnote{padding:0 16px}\n')
     print('Published build with',proof['completed_steps'],'completed substages and',len(read(f/'combined-top-five.csv')),'ranked policies.')
 if __name__=='__main__':stage()
 
