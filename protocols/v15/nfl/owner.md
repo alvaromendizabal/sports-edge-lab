@@ -1,5 +1,22 @@
 # NFL owner master prompt · V15
 
+## December 9 · current verified production and qualified replacement
+
+Resume verified production **`20261209T205615Z-a27dbba309`**, manifest **`bf0869dcce746ec7cbf934d0f5d9b48d46b97970abf242e3afa7beb9952c45b8`**. This completed owner run used `84c1feec77d5`; its **106,959 members**, **7/7 stages**, **65/65 substages**, and **29,420/29,420 scientific tasks** were independently authenticated, with zero execution failures and zero new estimator fits. Reprice the saved forecasts first when resuming. Older dated sections below preserve earlier evidence; this section identifies the current verified checkpoint and replacement package.
+
+The replacement executable **`ce0eba3a2a7d`** has full SHA-256 **`ce0eba3a2a7d79fd55991f949116d0e8876711fda0cbaf9ed80e02ff460d3341`**. Native cold and warm qualification each passed **7/7 stages and 66/66 substages** with zero execution failures; independent qualification/readback verification completed at **2026-12-09T22:57:52.999162+00:00**. The **14/14 native fault checks** and exact installed-file readbacks passed. The new package exposes **eight startup checks** and a **12-second heartbeat** through startup and execution. Qualification verifies this replacement; it does not replace the completed production run or inflate its 65-substage history. **The owner launches the next main run.**
+
+The earlier `87664e754275` build remained unqualified after its embedded 12-minute cap stopped the second attempt at 57/66 substages. The corrected replacement changes only the embedded qualification wall limit to **30 minutes**, matching its driver, with the **$2 per-phase guard** retained. All 437 other payload members match the prior build. The native cold and warm phases and independent return hashes below apply to this new digest; no prior incomplete qualification is promoted.
+
+The final current-only capture publishes **45 selections for all 15 fixtures from December 9–16 Pacific**: **42** use **December 9, 2:56:33 p.m. Pacific** quotes and their original **December 9, 2:57:02.385718 p.m. Pacific** issue time; **3** retain earlier original quote and issue clocks. One-day and five-day previews keep their immutable original clocks. The current-only refresh launched no owner main and requested no historical prices.
+
+All **193 completed fixtures**, **42 evidence/deadline populations**, and **210 top-five rows** remain available. At or before T−15, best observed winner/spread/total accuracy is **139/192, 116/193, 122/193**. Exact T−15 is **138/191, 115/192, 122/192**; certified exact is **138/191, 108/178, 111/175**, on its smaller proven-menu populations. These are validation results, with shorter-payout controls on the same games and contracts. Independent forward settled grades remain zero. The new 24-setting covariance study improved no leader or top-five slot; the reviewed policies remain in use. Spread and total 70% targets are not met.
+
+The private owner delivery includes the executable, guarded launchers, matching source, complete verified production results, new study, and full owner bundle. The validation-results archive is **278,739,029 bytes**, SHA-256 **`1a2105c8b028145f19a800d93e87ca03e2fd231f0dc97694616525f569c11200`**, with **43 outer files** containing the complete **106,959-member production return**. The complete owner bundle is **378,071,226 bytes**, SHA-256 **`baf79e9b64ee9f326ea23aa8abc282ea8bad5fe02843debb1f21ef4fe75414c8`**, containing 65 members; all 64 delivery files plus the manifest were verified in the owner Space at **2026-12-09T23:05:11.266447+00:00**. See the final delivery manifest for every installed filename, size, and hash.
+
+[Qualified replacement and delivery](../../../tracks/nfl/current/research/v15-owner-20261209-qualified-owner-ce0eba3a2a7d/README.md) · [Native qualification](../../../tracks/nfl/current/research/v15-owner-20261209-qualified-owner-ce0eba3a2a7d/qualification.json) · [Delivery metadata](../../../tracks/nfl/current/upcoming-game-cards/current-delivery.json) · [New covariance validation](../../../tracks/nfl/current/research/v15-owner-20261209-covariance/README.md) · [Current picks and clocks](../../../tracks/nfl/current/upcoming-game-cards/current-issued-picks.csv) · [Forecast desk and launch command](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/#execution)
+
+
 ## December 9 · qualified owner code, complete delivery and latest quotes
 
 Resume production **`20261209T172840Z-cfe73e3751`**, manifest **`0eb609474e8237b7bfcc08c17c840289d49a3446466c2105fc3e0e97ccbcc006`**. The successor **`84c1feec77d5`** is installed and SHA-256 verified in the existing owner Space. Its actual cold and warm qualifications each completed **7/7 stages and 65/65 substages with zero execution failures**. Both full return archives were independently checked, all scientific and original issue hashes matched, and **14/14 native fault/adapter checks passed**. The initial budget-limited cold attempt resumed from its preserved cache under the unchanged 12-minute/$2 guard. Main remains owner-launched.
@@ -220,3 +237,4 @@ cd /home/sagemaker-user && printf '%s  %s\n' ef4acc6b1310ec2104a2541e0a1948fc58a
 ```
 
 [Package qualification, measured counters and progress output](../../../tracks/nfl/current/research/v15-release-ef4acc6b1310/README.md)
+
