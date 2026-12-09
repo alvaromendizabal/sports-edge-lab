@@ -69,6 +69,56 @@ def truth(value):
     return str(value).lower() in {"true", "1"}
 
 
+def retained_issue(row):
+    """Source disposition, rather than relative quote age, establishes retention."""
+    return any(word in row.get("source_status", "").lower() for word in ("retained", "last known"))
+
+
+def board_window(publication_utc, fixtures):
+    start = instant(publication_utc).astimezone(PT).date()
+    end = start + dt.timedelta(days=7)
+    schedule = []
+    for row in fixtures:
+        kickoff = row.get("scheduled_start_utc")
+        if not kickoff or not start <= instant(kickoff).astimezone(PT).date() <= end:
+            continue
+        schedule.append({"game_id": row["game_id"], "away": row["away"], "home": row["home"], "kickoff_utc": kickoff, "status": row["status"], "week": row["week"]})
+    schedule.sort(key=lambda r: (instant(r["kickoff_utc"]), r["game_id"]))
+    if start.month == end.month and start.year == end.year:
+        label = f'{start.strftime("%B %-d")}–{end.strftime("%-d, %Y")}'
+    else:
+        label = f'{start.strftime("%B %-d, %Y")} – {end.strftime("%B %-d, %Y")}'
+    return start, end, label, schedule
+
+
+def public_stage_progress(owner_return):
+    """Publish stage names and counters without private paths or event details."""
+    source = owner_return / "progress-before-publication.json"
+    final_source = owner_return.parent / "FINAL_PROGRESS.json"
+    if not source.is_file() or not final_source.is_file():
+        return None
+    history, final = read_json(source), read_json(final_source)
+    assert final["run_id"] == read_json(owner_return / "TERMINAL_STATUS.json")["run_id"]
+    assert final["completed_steps"] == final["total_steps"]
+    plan = final["stage_plan"]
+    offsets, subtotal = {}, 0
+    for index, stage in enumerate(plan, 1):
+        offsets[index] = subtotal
+        subtotal += stage["total_substages"]
+    latest = {}
+    for event in history["events"] + [final["progress"]]:
+        if event.get("step_id"):
+            latest[event["step_id"]] = event
+    steps = []
+    for event in latest.values():
+        index = offsets[event["stage_index"]] + event["step_index"]
+        assert event["completed_steps"] >= index
+        steps.append(dict(index=index, stage_index=event["stage_index"], stage=event["stage"], substage_index=event["step_index"], substage=event["step"], status="Completed", completed_utc=event["utc"]))
+    steps.sort(key=lambda row: row["index"])
+    assert [row["index"] for row in steps] == list(range(1, final["total_steps"] + 1))
+    return dict(schema="NFL_V15_PUBLIC_COMPLETED_PROGRESS_V1", run_id=final["run_id"], manifest_sha256=final["manifest_sha256"], package_sha256=final["package_sha256"], state="Completed production snapshot; no live run implied", completed_utc=final["progress"]["utc"], completed_stages=final["completed_stages"], total_stages=final["total_stages"], completed_substages=final["completed_steps"], total_substages=final["total_steps"], stages=plan, steps=steps, invocation=history["invocation"], science=history["science"], historical_sources=history["history"], source_sha256={"progress_history": digest(source), "final_progress": digest(final_source)})
+
+
 def public_model_label(value):
     """Keep family names public while preserving exact recipes in owner evidence."""
     if " / " not in value and " | " not in value:
@@ -117,15 +167,16 @@ def owner_issues(public):
             result.append(dict(game_id=r["game_id"], away=r["away"], home=r["home"], kickoff_utc=r["kickoff_utc"], market=r["market"], model_name=r["model_name"], pick=r["pick"], purchased_side=r["side"], gross=f'{float(Fraction(r["pick_gross"])):.2f}', fixed_control=r["fixed_control"], quote_utc=r["quote_utc"], receipt_utc=r["quote_available_utc"], issue_utc=r["issue_utc"], source_status=r["status"], decision_score=f'{float(r["side_probability"]):.6f}', probability_basis=r["probability_basis"], contract_design="Single native YES/NO contract"))
     for r in result:
         assert instant(r["quote_utc"]) <= instant(r["receipt_utc"]) <= instant(r["issue_utc"]) < instant(r["kickoff_utc"]), r["game_id"]
-    assert len(result) == len({(r["game_id"], r["market"]) for r in result}) == 45
+    assert len(result) == len({(r["game_id"], r["market"]) for r in result}) == len(champions)
     return result
 
 
-def update_sources(data, research, owner_return, issued_source=None):
+def update_sources(data, research, owner_return, issued_source=None, ranking_source=None):
     """Bind newer owner ballots to the already published contracts and source clocks."""
     public = owner_return / "public"
     issued_public = (issued_source / "public" if (issued_source / "public").is_dir() else issued_source) if issued_source else public
-    sources = {"champion": issued_public / "reviewed-primary/champion-picks.csv", "winner": issued_public / "reviewed-primary/current-team-winner-picks.csv", "ranks": public / "weekly-committee/top-five.csv", "ballots": public / "weekly-committee/top-five-game-ballots.csv.gz"}
+    rankings = ranking_source or public / "weekly-committee"
+    sources = {"champion": issued_public / "reviewed-primary/champion-picks.csv", "winner": issued_public / "reviewed-primary/current-team-winner-picks.csv", "ranks": rankings / "top-five.csv", "ballots": rankings / "top-five-game-ballots.csv.gz"}
     received = owner_issues(issued_public)
     prior = read_csv(data / "current-issued-picks.csv")
     # Preserve a later concurrent publication, if one exists, rather than overwriting it.
@@ -218,7 +269,13 @@ def update_sources(data, research, owner_return, issued_source=None):
     write_js(data / "week-data.js", "NFL_WEEKS", book)
     runtime = read_csv(public / "asof-t15-registered-validation.csv")
     (data / "current-weekly-frozen-validation.csv").write_text(csv_text(runtime))
+    progress = public_stage_progress(owner_return)
+    if progress:
+        (data / "current-stage-progress.json").write_text(json.dumps(progress, indent=2, sort_keys=True) + "\n")
     verification = dict(source_run=read_json(owner_return / "TERMINAL_STATUS.json")["run_id"], checked_leader_ballots=checked, checked_ranked_ballots=len(ballots), panels=len(season["ranks"]), source_sha256={k: digest(v) for k, v in sources.items()}, original_contract_and_quote_clocks_preserved=True, current_issued_rows=len(current), original_issues_preserved=True)
+    ranking_receipt = read_json(rankings / "verification.json", {}) if ranking_source else {}
+    capture_receipt = read_json(issued_public / "current-refresh-publication-receipt.json", {})
+    verification.update(ranking_class="Separate registered comparison on the verified production targets" if ranking_source else "Recovered production rankings", ranking_registration_sha256=ranking_receipt.get("registration_sha256"), ranking_source_manifest_sha256=ranking_receipt.get("source_manifest_sha256"), quote_capture_run_id=capture_receipt.get("run_id"), quote_capture_completed_utc=capture_receipt.get("completed_utc"))
     (data / "forecast-desk-source-verification.json").write_text(json.dumps(verification, indent=2, sort_keys=True) + "\n")
 
 
@@ -242,15 +299,30 @@ def scorecards(coverage):
     return '<div class="scorecards">'+''.join(blocks)+'</div>'
 
 
+def latest_changes(payload):
+    production, refresh, cycle = payload["production"], payload["quote_refresh"], payload["cycle"]
+    cards = []
+    if production:
+        cards.append('<article class="panel"><h3>Verified owner production</h3><p><b>' + escape(clock(production.get("completed_utc"))) + '</b></p><p>' + f'{production.get("stages_done", 0)}/{production.get("stages_total", 0)} stages · {production.get("substages_done", 0)}/{production.get("substages_total", 0)} substages · {production.get("execution_failures", 0)} execution failures.' + '</p><a class="text-link" href="#execution">Inspect completed stages</a></article>')
+    if refresh:
+        cards.append('<article class="panel"><h3>Current quote capture</h3><p><b>' + escape(clock(refresh.get("completed_utc"))) + '</b></p><p>' + f'{refresh.get("new_current_rows", 0)} newly issued selections and {refresh.get("retained_prior_rows", 0)} retained original selections. Quote, issue and completed production clocks stay separate.' + '</p><a class="text-link" href="current-quote-refresh.json">Read the capture receipt</a></article>')
+    research = cycle.get("research")
+    if research:
+        cards.append('<article class="panel"><h3>' + escape(research["title"]) + '</h3><p>' + escape(research["summary"]) + '</p><a class="text-link" href="' + escape(research["report_url"], quote=True) + '">Review the new comparison</a></article>')
+    if not cards:
+        return ""
+    return '<section id="latest-cycle"><div class="section-heading"><div><span class="eyebrow">LATEST VERIFIED CHANGES</span><h2>This publication, with its clocks.</h2></div><a class="text-link" href="#execution">Owner delivery and progress</a></div><div class="explain-grid">' + ''.join(cards) + '</div></section>'
+
+
 def desk(coverage, payload):
     snapshot = payload["snapshot"]
-    return f'''<section class="hero"><div class="frame hero-grid"><div><span class="eyebrow">THE NFL FORECAST DESK</span><h1>Every game.<br>Every decision.<br><em>Evidence attached.</em></h1><p>Winner, spread and total picks with the original quote and issue clocks. Compare the season leaders at five days, one day, one hour and fifteen minutes.</p><div class="hero-actions"><a class="button mint" href="#picks">Open the latest picks</a><a class="button outline" href="all-deadlines.html">Compare all deadlines</a></div></div><aside class="hero-aside"><span class="eyebrow">CURRENT PUBLISHED SNAPSHOT</span><strong>{snapshot['fixtures']} games<span> / {snapshot['picks']} issued picks</span></strong><p>{escape(snapshot['window_label'])} · Pacific time</p><dl><div><dt>Newest quote</dt><dd>{escape(clock(snapshot['latest_quote']))}</dd></div><div><dt>Newest issue</dt><dd>{escape(clock(snapshot['latest_issue']))}</dd></div><div><dt>Earlier valid prices retained</dt><dd>{snapshot['retained']} market decisions</dd></div></dl><a href="current-issued-picks.csv">Download all picks and clocks</a></aside></div></section>
-<div class="frame page-body"><section id="validation"><div class="section-heading"><div><span class="eyebrow">2026 SEASON REVIEW</span><h2>Best observed at exact T−15</h2></div><a class="text-link" href="all-deadlines.html">All populations and top five</a></div><p class="section-intro">All 193 completed fixtures stay in the audit. Each model faces the shorter-payout control on the same games and contracts. These policies were selected after reviewing 2026 results; their independent forward record remains unavailable. Wilson intervals describe these fixed panels and do not adjust for the model search.</p>{scorecards(coverage)}<div class="annotation"><b>193 fixtures, explained.</b> Exact quotes cover 192 games. Dallas–Seattle has an eligible quote 4m 24s before T−15. The Giants–Washington tie removes one binary winner grade. At or before T−15, coverage reaches all 193 prices: winners 139/192, spreads 116/193 and totals 122/193.</div></section>
-<section id="picks"><div class="section-heading"><div><span class="eyebrow">LATEST AVAILABLE PREGAME</span><h2>Today and the next seven days</h2></div><a class="text-link" href="weekly-matchups.html">Browse every week</a></div><div class="filterbar"><label>Game day<select id="desk-day"><option value="all">All dates</option></select></label><label class="grow">Find a team<input id="desk-search" type="search" placeholder="Team or matchup" autocomplete="off"></label><span id="pick-count" role="status"></span></div><div id="desk-picks" class="game-grid"></div><noscript><p>Open <a href="current-issued-picks.csv">the issued picks CSV</a> for every selection and clock.</p></noscript><p class="small">Spreads and totals use the native pair with the highest lower payout across both sides, with no floor or cap. A price check does not rewrite an earlier issue time. Point estimates come from their dated archived score model.</p></section>
+    return f'''<section class="hero"><div class="frame hero-grid"><div><span class="eyebrow">THE NFL FORECAST DESK</span><h1>Every game.<br>Every decision.<br><em>Evidence attached.</em></h1><p>Winner, spread and total picks with the original quote and issue clocks. Compare the season leaders at five days, one day, one hour and fifteen minutes.</p><div class="hero-actions"><a class="button mint" href="#picks">Open the latest picks</a><a class="button outline" href="all-deadlines.html">Compare all deadlines</a><a class="button outline" href="#execution">Owner delivery</a></div></div><aside class="hero-aside"><span class="eyebrow">CURRENT PUBLISHED SNAPSHOT</span><strong>{snapshot['fixtures']} games<span> / {snapshot['picks']} issued picks</span></strong><p>{escape(snapshot['window_label'])} · Pacific time</p><dl><div><dt>Newest quote</dt><dd>{escape(clock(snapshot['latest_quote']))}</dd></div><div><dt>Newest issue</dt><dd>{escape(clock(snapshot['latest_issue']))}</dd></div><div><dt>Earlier valid prices retained</dt><dd>{snapshot['retained']} market decisions</dd></div></dl><a href="current-issued-picks.csv">Download all picks and clocks</a></aside></div></section>
+<div class="frame page-body">{latest_changes(payload)}<section id="validation"><div class="section-heading"><div><span class="eyebrow">2026 SEASON REVIEW</span><h2>Best observed at exact T−15</h2></div><a class="text-link" href="all-deadlines.html">All populations and top five</a></div><p class="section-intro">All 193 completed fixtures stay in the audit. Each model faces the shorter-payout control on the same games and contracts. These policies were selected after reviewing 2026 results; their independent forward record remains unavailable. Wilson intervals describe these fixed panels and do not adjust for the model search.</p>{scorecards(coverage)}<div class="annotation"><b>193 fixtures, explained.</b> Exact quotes cover 192 games. Dallas–Seattle has an eligible quote 4m 24s before T−15. The Giants–Washington tie removes one binary winner grade. At or before T−15, coverage reaches all 193 prices: winners 139/192, spreads 116/193 and totals 122/193.</div></section>
+<section id="picks"><div class="section-heading"><div><span class="eyebrow">LATEST AVAILABLE PREGAME</span><h2>Today and the next seven days</h2></div><a class="text-link" href="weekly-matchups.html">Browse every week</a></div><div class="filterbar"><label>Game day<select id="desk-day"><option value="all">All dates</option></select></label><label class="grow">Find a team<input id="desk-search" type="search" placeholder="Team or matchup" autocomplete="off"></label><span id="pick-count" role="status"></span></div><p id="today-status" class="section-intro"></p><div id="desk-picks" class="game-grid"></div><noscript><p>Open <a href="current-issued-picks.csv">the issued picks CSV</a> for every selection and clock.</p></noscript><p class="small">Spreads and totals use the native pair with the highest lower payout across both sides, with no floor or cap. A price check does not rewrite an earlier issue time. Point estimates come from their dated archived score model.</p></section>
 <section id="models"><div class="section-heading"><div><span class="eyebrow">MODEL SELECTION, MADE CLEAR</span><h2>What makes the picks?</h2></div></div><div class="explain-grid"><article class="panel"><span class="card-number">01</span><h3>The displayed season leaders</h3><p>Team residuals choose winners. Calibrated Huber/Ridge chooses spread sides. Reversed Extra Trees already chooses total sides. “Primary” means the policy used for the published picks.</p><p>The total policy’s exact record is <b>122/192</b>: 114 correct from 180 direct decisions, plus 8 from 12 fallbacks. Restoring all archived direct calls instead gives 120/192.</p></article><article class="panel"><span class="card-number">02</span><h3>What “6 / 6 / 11” meant</h3><p>Those were Week 1 totals records, all out of 16: <b>6</b> for the weekly selector, <b>6</b> for the fixed control, and <b>11</b> for the ordinary T−120 model with 2025 calibration.</p><p>The ordinary model finished <b>118/192</b> on the exact season panel. It is available for comparison; the stronger observed total policy makes the current picks.</p></article><article class="panel"><span class="card-number">03</span><h3>Best observed and proven best</h3><p>Season leaders maximize the accuracy seen in this completed sample. Weekly policies freeze from earlier settled games. Independent forward evaluation uses untouched, genuinely issued future decisions.</p><p><b>0 independent settled exact grades</b> are established for these promoted settings. “Certified” establishes the market-menu choice; it does not certify model skill.</p></article></div></section>
 <section id="weekly-policy"><div class="section-heading"><div><span class="eyebrow">A SEPARATE, FIXED COMPARISON</span><h2>Runtime weekly policy validation</h2></div></div><p class="section-intro">The registered runtime policy is distinct from the season-selected leaders above. Its weekly selections use only earlier settled games. The table retains that policy’s own results and same-contract benchmark.</p><div class="table-wrap"><table><thead><tr><th>Market</th><th>Correct / graded</th><th>Accuracy</th><th>Matched Kalshi</th><th>95% Wilson interval</th></tr></thead><tbody id="runtime-policy"></tbody></table></div></section>
-<section id="research"><div class="section-heading"><div><span class="eyebrow">REUSED WORK + REGISTERED CHALLENGERS</span><h2>The research has been replayed</h2></div></div><div class="research-stats"><div><strong>36,228</strong><span>Archived settings repriced</span></div><div><strong>64</strong><span>Model families</span></div><div><strong>56</strong><span>New ensemble configurations</span></div><div><strong>1,008</strong><span>Family-removal comparisons</span></div></div><div class="panel split"><div><h3>No artificial improvement</h3><p>The latest ensemble study checked 3,043,809 component decisions across 42 populations. No season leader was displaced. A five-day spread ensemble entered the top five at 99/181, against 100/181 for the incumbent and 81/181 for the control.</p></div><div><h3>Every gap remains visible</h3><p>Earlier strict deadlines have 66 missing price cells. Existing searches examined 4,311 receipts, 37,212 checkpoint frames and eight weekly archives. Sixty-four cells lack recovered paired prices; two markets opened after the five-day deadline.</p><a class="text-link" href="all-deadlines.html#coverage">Open coverage and missing games</a></div></div></section>
-<section id="execution"><div class="section-heading"><div><span class="eyebrow">OWNER EXECUTION</span><h2>Progress and release evidence</h2></div></div><div id="execution-summary" class="panel"></div><div id="release-summary" class="release-panel"></div><p class="small">The owner launches the main run. The executable completes available work, saves its return and exits; future games and settlements do not hold it open.</p></section></div>'''
+<section id="research"><div class="section-heading"><div><span class="eyebrow">REUSED WORK + REGISTERED CHALLENGERS</span><h2>The research has been replayed</h2></div></div><div class="research-stats"><div><strong>36,228</strong><span>Archived settings repriced</span></div><div><strong>64</strong><span>Model families</span></div><div><strong>56</strong><span>New ensemble configurations</span></div><div><strong>1,008</strong><span>Family-removal comparisons</span></div></div><div class="panel split"><div><h3>Earlier ensemble comparison</h3><p>The archived ensemble study checked 3,043,809 component decisions across 42 populations. No season leader was displaced. A five-day spread ensemble entered the top five at 99/181, against 100/181 for the incumbent and 81/181 for the control.</p></div><div><h3>Every gap remains visible</h3><p>Earlier strict deadlines have 66 missing price cells. Existing searches examined 4,311 receipts, 37,212 checkpoint frames and eight weekly archives. Sixty-four cells lack recovered paired prices; two markets opened after the five-day deadline.</p><a class="text-link" href="all-deadlines.html#coverage">Open coverage and missing games</a></div></div></section>
+<section id="execution"><div class="section-heading"><div><span class="eyebrow">OWNER EXECUTION</span><h2>Owner package and execution</h2></div></div><div id="execution-summary" class="panel"></div><div id="release-summary" class="release-panel"></div><p class="small">Execution code, the executable and its SHA-256-guarded launcher are delivered privately to the owner Space. The public receipt identifies the exact qualified bytes. Open the current release report for the delivered filenames and validation evidence.</p><p class="small">The owner launches the main run. The executable completes available work, saves its return and exits; future games and settlements do not hold it open.</p></section></div>'''
 
 
 def deadlines():
@@ -265,11 +337,11 @@ def season_page():
     return '''<section class="page-hero frame"><span class="eyebrow">ALL 193 COMPLETED FIXTURES</span><h1>Every game stays in view.</h1><p>Inspect the selected policy, fixed control, contract, quote distance and original source clocks. Missing evidence and ties remain explicit.</p></section><div class="frame page-body"><section><div class="filterbar"><label>Price population<select id="basis"><option value="strict">Strict deadline</option><option value="ontime-first">On time first, later fallback</option><option value="nearest">Closest pregame</option></select></label><label>Deadline<select id="deadline"></select></label><label>Market<select id="market"><option value="winner">Winner</option><option value="spread">Spread</option><option value="total">Total</option></select></label></div><p id="explain" class="annotation"></p><div class="scorecards"><article class="scorecard"><span>Season-selected model</span><div class="metric-main" id="record"></div><p id="count"></p></article><article class="scorecard"><span>Same-contract Kalshi control</span><div class="metric-main" id="market-rate"></div><p id="market-count"></p></article><article class="scorecard"><span>Distance from 70%</span><div class="metric-main smaller" id="target"></div><p id="target-detail"></p></article></div><p class="small">These are validation-game forecasts reviewed after the season outcomes. Best-observed selection exposure remains attached; no training accuracy is shown. The original source issue time does not become the issue time of a later policy replay.</p></section><section><h2>Five reviewed policies</h2><div class="table-wrap"><table><thead><tr><th>Rank</th><th>Model and inputs</th><th>Correct / graded</th><th>Accuracy</th><th>Matched control</th></tr></thead><tbody id="ranks"></tbody></table></div></section><section><div class="section-heading"><h2>Fixture ledger</h2><a class="text-link" href="all-deadlines.html">Compare every deadline</a></div><div class="filterbar"><label class="grow">Team or matchup<input id="team" type="search" placeholder="Find a team" autocomplete="off"></label><label>Week<select id="week"><option value="">All weeks</option></select></label><label>Outcome<select id="kind"><option value="">Every fixture</option><option value="absent">Ungraded</option><option value="late">Later pregame price</option><option value="won">Model gain over control</option><option value="lost">Model loss to control</option></select></label></div><p id="shown" role="status"></p><div class="table-wrap"><table><thead><tr><th>Fixture and evidence</th><th>Model pick</th><th>Control pick</th><th>Quote distance</th></tr></thead><tbody id="games"></tbody></table></div></section></div>'''
 
 
-def render(data, research, owner_return=None, issued_source=None):
+def render(data, research, owner_return=None, issued_source=None, ranking_source=None, publication_utc=None):
     if owner_return:
-        update_sources(data, research, owner_return, issued_source)
-    elif issued_source:
-        raise ValueError("--issued-source requires the separately verified --owner-return for historical binding")
+        update_sources(data, research, owner_return, issued_source, ranking_source)
+    elif issued_source or ranking_source:
+        raise ValueError("Source updates require the separately verified --owner-return for historical binding")
     ranks = read_csv(research / "top-five.csv")
     coverage = read_csv(research / "deadline-coverage.csv")
     gaps = read_csv(research / "early-market-audit.csv")
@@ -277,11 +349,15 @@ def render(data, research, owner_return=None, issued_source=None):
     forecasts = {r["game_id"]: r for r in read_csv(data / "score-projections.csv")}
     source_verified = read_json(data / "forecast-desk-source-verification.json", {})
     runtime = read_csv(data / "current-weekly-frozen-validation.csv") if (data / "current-weekly-frozen-validation.csv").exists() else []
-    newest = max((r["quote_utc"] for r in current if r["quote_utc"]), key=instant)
-    latest_issue = max((r["issue_utc"] for r in current), key=instant)
-    dates = instant(latest_issue).astimezone(PT).date()
-    snapshot = dict(fixtures=len({r["game_id"] for r in current}), picks=len(current), latest_quote=newest, latest_issue=latest_issue, retained=sum(instant(r["quote_utc"]) < instant(newest) for r in current), window_label=f'{dates.strftime("%B %-d")}–{(dates+dt.timedelta(days=7)).strftime("%-d, %Y")}', source_run=source_verified.get("source_run"))
-    payload = dict(snapshot=snapshot, issues=current, projections=forecasts, coverage=coverage, ranks=ranks, gaps=gaps, runtime=runtime, qualification=read_json(data / "qualified-owner.json", {}), production=read_json(data / "current-production-receipt.json", {}), evidence=read_json(research / "evidence.json", {}))
+    quote_refresh = read_json(data / "current-quote-refresh.json", {})
+    publication_utc = publication_utc or quote_refresh.get("completed_utc") or max((r["issue_utc"] for r in current), key=instant)
+    start, end, window_label, schedule = board_window(publication_utc, read_csv(data / "official-fixtures.csv"))
+    fixture_ids = {r["game_id"] for r in schedule}
+    visible = [r for r in current if r["game_id"] in fixture_ids]
+    newest = max((r["quote_utc"] for r in visible if r["quote_utc"]), key=instant, default=None)
+    latest_issue = max((r["issue_utc"] for r in visible if r["issue_utc"]), key=instant, default=None)
+    snapshot = dict(fixtures=len(schedule), picks=len(visible), latest_quote=newest, latest_issue=latest_issue, retained=sum(retained_issue(r) for r in visible), window_start=start.isoformat(), window_end=end.isoformat(), window_label=window_label, publication_as_of_utc=publication_utc, quote_capture_utc=quote_refresh.get("completed_utc"), today_fixtures=sum(instant(r["kickoff_utc"]).astimezone(PT).date()==start for r in schedule), missing_issue_rows=len(schedule)*3-len(visible), source_run=source_verified.get("source_run"))
+    payload = dict(snapshot=snapshot, schedule=schedule, issues=visible, projections=forecasts, coverage=coverage, ranks=ranks, gaps=gaps, runtime=runtime, qualification=read_json(data / "qualified-owner.json", {}), production=read_json(data / "current-production-receipt.json", {}), progress=read_json(data / "current-stage-progress.json", {}), quote_refresh=quote_refresh, cycle=read_json(data / "current-cycle-summary.json", {}), evidence=read_json(research / "evidence.json", {}))
     write_js(data / "forecast-desk-data.js", "NFL_DESK", payload)
     (data / "reviewed-top-five.csv").write_text(csv_text(ranks))
     (data / "deadline-coverage-current.csv").write_text(csv_text(coverage))
@@ -289,7 +365,7 @@ def render(data, research, owner_return=None, issued_source=None):
     (data / "all-deadlines.html").write_text(shell("All deadlines", "deadlines", deadlines()))
     (data / "weekly-matchups.html").write_text(shell("All 18 weeks", "weeks", weeks(), '<script src="season-data.js"></script><script src="week-data.js"></script><script src="week-board.js" defer></script>'))
     (data / "season-review.html").write_text(shell("193-game ledger", "season", season_page(), '<script src="season-data.js"></script><script src="season-review.js" defer></script>'))
-    print(json.dumps(dict(pages=4, issues=len(current), latest_quote=newest, latest_issue=latest_issue, coverage_rows=len(coverage), rankings=len(ranks), original_issues_preserved=True), sort_keys=True))
+    print(json.dumps(dict(pages=4, window_start=start.isoformat(), window_end=end.isoformat(), fixtures=len(schedule), issues=len(visible), latest_quote=newest, latest_issue=latest_issue, coverage_rows=len(coverage), rankings=len(ranks), original_issues_preserved=True), sort_keys=True))
 
 
 if __name__ == "__main__":
@@ -298,5 +374,9 @@ if __name__ == "__main__":
     parser.add_argument("--research", type=Path)
     parser.add_argument("--owner-return", type=Path, help="An already byte-verified owner return; no execution occurs")
     parser.add_argument("--issued-source", type=Path, help="An optional newer, byte-verified quote-refresh return; only existing issues are read")
+    parser.add_argument("--ranking-source", type=Path, help="An optional verified merged top-five and ballot directory")
+    parser.add_argument("--publication-utc", help="The actual publication or capture clock defining today's Pacific date window; never an issue clock rewrite")
     args = parser.parse_args()
-    render(args.data, args.research or args.data.parent / "research/v15-owner-20261208-weekly-ensembles", args.owner_return, args.issued_source)
+    research_id = read_json(args.data / "current-cycle-summary.json", {}).get("research_id", "v15-owner-20261208-weekly-ensembles")
+    assert Path(research_id).name == research_id
+    render(args.data, args.research or args.data.parent / "research" / research_id, args.owner_return, args.issued_source, args.ranking_source, args.publication_utc)

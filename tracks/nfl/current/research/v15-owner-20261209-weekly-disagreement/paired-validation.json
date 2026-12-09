@@ -1,0 +1,35 @@
+{
+  "accuracy_delta_percentage_points": 4.324324324324325,
+  "control_correct": 97,
+  "deadline": "T-1d",
+  "gains_vs_prior_leader": 44,
+  "graded": 185,
+  "independent_graded": 0,
+  "losses_vs_prior_leader": 36,
+  "market": "spread",
+  "model_correct": 114,
+  "net_additional_correct": 8,
+  "population": "strict",
+  "prior_leader_correct": 106,
+  "schema": "NFL_V15_WEEKLY_DISAGREEMENT_PAIRED_AUDIT_V1",
+  "selection_exposure": "The 24-variant comparison is retrospective current-season research; the highest observed variant was selected after grades. The weekly election uses earlier eligible settlements; component-bank and design exposure remain disclosed.",
+  "week_block_bootstrap": {
+    "blocks": 13,
+    "delta_interval_percentage_points": [
+      -7.2539,
+      15.6425
+    ],
+    "method": "Percentile interval from resampling whole weeks with replacement; per-resample changed correct divided by sampled graded games. Conditional on the reviewed fixed policies.",
+    "replicates": 10000,
+    "seed": 20261209
+  },
+  "weekly_election_correct": 112,
+  "wilson95_model": [
+    54.4452,
+    68.3252
+  ],
+  "wilson95_weekly_election": [
+    53.3518,
+    67.3005
+  ]
+}
