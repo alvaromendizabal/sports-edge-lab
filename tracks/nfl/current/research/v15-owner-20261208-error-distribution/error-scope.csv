@@ -1,0 +1,91 @@
+design,horizon,market,lane,paired_rows,graded,settings,eligible_source_games,official_ties,new_independent_grades
+nearest,T-15m,spread,actual,193,193,391,193,0,0
+nearest,T-15m,total,actual,193,193,781,193,0,0
+nearest,T-15m,winner,actual,193,192,391,192,1,0
+nearest,T-1d,spread,actual,193,193,391,193,0,0
+nearest,T-1d,total,actual,193,193,781,193,0,0
+nearest,T-1d,winner,actual,193,192,391,192,1,0
+nearest,T-1h,spread,actual,193,193,391,193,0,0
+nearest,T-1h,total,actual,193,193,781,193,0,0
+nearest,T-1h,winner,actual,193,192,391,192,1,0
+nearest,T-5d,spread,actual,193,193,391,193,0,0
+nearest,T-5d,total,actual,193,193,781,193,0,0
+nearest,T-5d,winner,actual,193,192,391,192,1,0
+nearest team YES,T-15m,winner,actual,184,183,391,183,1,0
+nearest team YES,T-1d,winner,actual,184,183,391,183,1,0
+nearest team YES,T-1h,winner,actual,184,183,391,183,1,0
+nearest team YES,T-5d,winner,actual,184,183,391,183,1,0
+ontime-first,T-15m,spread,actual,193,193,391,193,0,0
+ontime-first,T-15m,total,actual,193,193,781,193,0,0
+ontime-first,T-15m,winner,actual,193,192,391,192,1,0
+ontime-first,T-1d,spread,actual,193,193,391,193,0,0
+ontime-first,T-1d,total,actual,193,193,781,193,0,0
+ontime-first,T-1d,winner,actual,193,192,391,192,1,0
+ontime-first,T-1h,spread,actual,193,193,391,193,0,0
+ontime-first,T-1h,total,actual,193,193,781,193,0,0
+ontime-first,T-1h,winner,actual,193,192,391,192,1,0
+ontime-first,T-5d,spread,actual,193,193,391,193,0,0
+ontime-first,T-5d,total,actual,193,193,781,193,0,0
+ontime-first,T-5d,winner,actual,193,192,391,192,1,0
+ontime-first team YES,T-15m,winner,actual,184,183,391,183,1,0
+ontime-first team YES,T-1d,winner,actual,184,183,391,183,1,0
+ontime-first team YES,T-1h,winner,actual,184,183,391,183,1,0
+ontime-first team YES,T-5d,winner,actual,184,183,391,183,1,0
+strict,T-15m,spread,observed,208,193,391,193,0,0
+strict,T-15m,spread,exact,208,192,391,192,0,0
+strict,T-15m,spread,certified,208,178,391,178,0,0
+strict,T-15m,total,observed,208,193,781,193,0,0
+strict,T-15m,total,exact,208,192,781,192,0,0
+strict,T-15m,total,certified,208,175,781,175,0,0
+strict,T-15m,winner,observed,208,192,391,192,1,0
+strict,T-15m,winner,exact,208,191,391,191,1,0
+strict,T-15m,winner,certified,208,191,391,191,1,0
+strict,T-1d,spread,observed,184,184,391,184,0,0
+strict,T-1d,spread,exact,184,0,391,0,0,0
+strict,T-1d,spread,certified,184,0,391,0,0,0
+strict,T-1d,total,observed,184,184,781,184,0,0
+strict,T-1d,total,exact,184,0,781,0,0,0
+strict,T-1d,total,certified,184,0,781,0,0,0
+strict,T-1d,winner,observed,30,30,391,30,0,0
+strict,T-1d,winner,exact,30,0,391,0,0,0
+strict,T-1d,winner,certified,30,0,391,0,0,0
+strict,T-1h,spread,observed,191,191,391,191,0,0
+strict,T-1h,spread,exact,191,59,391,59,0,0
+strict,T-1h,spread,certified,191,0,391,0,0,0
+strict,T-1h,total,observed,191,191,781,191,0,0
+strict,T-1h,total,exact,191,74,781,74,0,0
+strict,T-1h,total,certified,191,0,781,0,0,0
+strict,T-1h,winner,observed,30,30,391,30,0,0
+strict,T-1h,winner,exact,30,0,391,0,0,0
+strict,T-1h,winner,certified,30,0,391,0,0,0
+strict,T-5d,spread,observed,194,181,391,181,0,0
+strict,T-5d,spread,exact,194,0,391,0,0,0
+strict,T-5d,spread,certified,194,0,391,0,0,0
+strict,T-5d,total,observed,194,181,781,181,0,0
+strict,T-5d,total,exact,194,0,781,0,0,0
+strict,T-5d,total,certified,194,0,781,0,0,0
+strict,T-5d,winner,observed,28,16,391,16,0,0
+strict,T-5d,winner,exact,28,0,391,0,0,0
+strict,T-5d,winner,certified,28,0,391,0,0,0
+strict team YES,T-1d,winner,observed,184,183,391,183,1,0
+strict team YES,T-1d,winner,exact,184,0,391,0,1,0
+strict team YES,T-1h,winner,observed,184,183,391,183,1,0
+strict team YES,T-1h,winner,exact,184,0,391,0,1,0
+strict team YES,T-5d,winner,observed,196,183,391,183,1,0
+strict team YES,T-5d,winner,exact,196,0,391,0,1,0
+winner ticket nearest,T-15m,winner,actual,193,192,391,192,1,0
+winner ticket nearest,T-1d,winner,actual,193,192,391,192,1,0
+winner ticket nearest,T-1h,winner,actual,193,192,391,192,1,0
+winner ticket nearest,T-5d,winner,actual,193,192,391,192,1,0
+winner ticket ontime-first,T-15m,winner,actual,193,192,391,192,1,0
+winner ticket ontime-first,T-1d,winner,actual,193,192,391,192,1,0
+winner ticket ontime-first,T-1h,winner,actual,193,192,391,192,1,0
+winner ticket ontime-first,T-5d,winner,actual,193,192,391,192,1,0
+winner ticket strict,T-15m,winner,actual,193,192,391,192,1,0
+winner ticket strict,T-1d,winner,actual,186,185,391,185,1,0
+winner ticket strict,T-1h,winner,actual,186,185,391,185,1,0
+winner ticket strict,T-5d,winner,actual,185,184,391,184,1,0
+winner ticket strict-decision-at-target,T-15m,winner,actual,193,192,391,192,1,0
+winner ticket strict-decision-at-target,T-1d,winner,actual,186,185,391,185,1,0
+winner ticket strict-decision-at-target,T-1h,winner,actual,186,185,391,185,1,0
+winner ticket strict-decision-at-target,T-5d,winner,actual,185,184,391,184,1,0
