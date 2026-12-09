@@ -1,0 +1,12 @@
+{
+  "registered_policy": "Team residual / Sensitivity / 0 / 2 / 1.0",
+  "held_native_replays": 192,
+  "fixtures": 193,
+  "binary_graded": 192,
+  "model_correct": 139,
+  "control_correct": 130,
+  "exact_market_snapshots": 192,
+  "replaced_native_with_closer_two_team": 1,
+  "independent_new_issues": 0,
+  "sha256": "cf214c6435bdf5753cbda329135e068cfdf2efbf4aaa0d530b3e02784cad465f"
+}
