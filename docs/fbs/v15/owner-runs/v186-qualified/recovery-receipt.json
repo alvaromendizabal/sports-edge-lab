@@ -1,0 +1,26 @@
+{
+  "previous_owner_version": 185,
+  "previous_executable_sha256": "ac16231b4da287878cd7c9c19c0ceb5ea4eea3d09dd3c7848c875e0e1a924553",
+  "previous_request": {
+    "executable_sha256": "ac16231b4da287878cd7c9c19c0ceb5ea4eea3d09dd3c7848c875e0e1a924553",
+    "id": "a027cf14c5c3440bb6f4223bdd5b2461",
+    "requested_utc": "2026-12-09T23:07:13.377847+00:00"
+  },
+  "completed_utc": "2026-12-09T23:10:13.348210+00:00",
+  "publication": {
+    "commit": "9306a8b057697400fe919dad6a8976fca8f69b5e",
+    "edition_sha256": "1f89bba3e3894f21cdcf28e82fd0af6deb955f8a363ecd74b1a789362e37aed8",
+    "files": 70,
+    "published_pretty_time": "2026-12-09T23:08:02.833521+00:00",
+    "readback_head": "9306a8b057697400fe919dad6a8976fca8f69b5e",
+    "week": 4
+  },
+  "sha256": {
+    "request": "78d5e5beebfb0b06818e7caa9cffb1a0fffbc326dfe9f3902d7facf1b5b31fd2",
+    "finished": "aa44c55707165deee20cccfa3e89295fb50b9ee14429b4de2ed704b9fc947fd7",
+    "execution-verified": "8d791c44b9c4e53b9969a363fdfdf674a2ffd5bd5cea71d37f5fe78f3ebb92a5"
+  },
+  "recovery_inventory_sha256": "5e280d76c526c22474c8ad85cb943be42da45ea4b7dd67f9bebf82ca907876b2",
+  "v156_v158_deleted_or_overwritten": false,
+  "main_v186_started": false
+}

@@ -1,0 +1,14 @@
+{
+  "version": 186,
+  "files": 182,
+  "executable": "FBS_V186.pyz",
+  "executable_sha256": "0181e6cfd4b23000ecc513a04eaa8d8ab6cbae04e0c0a26e8ec4d14ab2bd13ad",
+  "executable_bytes": 31913153,
+  "launcher": "FBS_V186_LAUNCH.sh",
+  "launcher_sha256": "02ab977a3dc135c68dba37ebd9a28b5662da717dc7c408e74d3ee331e2180542",
+  "runtime_sha256": "cd43cdbc52d7b28d008c4a7c10a93116eee7be297315118ddaf243b97ce1949f",
+  "owner_started": false,
+  "qualified": true,
+  "qualification_certificate": "FBS_V186_Native_Qualification.json",
+  "qualification_certificate_sha256": "39e900923494045f8a97d09f301c840c33bc7dfd17a610b3af749ef04771d3b0"
+}

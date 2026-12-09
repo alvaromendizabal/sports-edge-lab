@@ -1,0 +1,16 @@
+{
+  "registration_id": "FBS_V186_FCS_SPORT_KEY_COVERAGE_R1",
+  "historical_catalog_queries": 36,
+  "current_catalog_queries": 1,
+  "returned_event_observations": 786,
+  "unique_fcs_events": 154,
+  "same_missing_provider_event_ids": 0,
+  "fbs_fixture_matches": 0,
+  "new_credits": 36,
+  "provider_errors": 0,
+  "new_quotes": 0,
+  "coverage_gained": 0,
+  "new_base_fits": 0,
+  "checked_utc": "2026-12-09T23:24:22.357501+00:00",
+  "status": "COMPLETED_NO_MATCHING_FBS_FIXTURE_IN_QUERIED_FCS_CATALOGS"
+}

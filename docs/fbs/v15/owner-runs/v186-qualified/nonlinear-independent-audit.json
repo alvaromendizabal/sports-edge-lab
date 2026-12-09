@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "t1d_spread_source_rows": 616,
+  "exact_native_feature_parity": 0.0,
+  "home_orientation_values": [
+    0.0,
+    1.0
+  ],
+  "promoted_frozen_training_rows": 328,
+  "freeze_utc": "2026-12-07T08:00:00+00:00",
+  "last_training_settlement": "2026-12-06T05:18:29.139080+00:00",
+  "independent_sklearn_refit_max_residual_error": 0.0,
+  "grid_settings": 18,
+  "external_calls": 0,
+  "main_started": false,
+  "final_integrated_source_hashes_verified": 7,
+  "old_registry_panels_unchanged": 9,
+  "old_models_per_panel": 270,
+  "merged_models_per_panel": 288,
+  "new_selection_clock_clamped": true,
+  "baseline_adapter_source_preserved": true,
+  "retrospective_selection_exposed": true,
+  "independent_future_graded": 0
+}

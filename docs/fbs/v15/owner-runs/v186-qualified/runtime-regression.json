@@ -1,0 +1,73 @@
+{
+  "status": "PASS",
+  "tests": [
+    {
+      "test": "partial_provider_failure",
+      "status": "PASS",
+      "detail": "One real collection exception becomes one visible catalog gap; successful menu retained."
+    },
+    {
+      "test": "all_menus_good",
+      "status": "PASS",
+      "detail": "Both successful source hashes survive catalog rendering; no fabricated provider errors."
+    },
+    {
+      "test": "missing_success_evidence",
+      "status": "PASS",
+      "detail": "A menu labeled successful still requires its source hash."
+    },
+    {
+      "test": "explicit_monotonic_phases",
+      "status": "PASS",
+      "detail": "Task wording cannot change phase ordinal; interrupted phase does not increase completion."
+    },
+    {
+      "test": "completion_success",
+      "status": "PASS",
+      "detail": {
+        "exception": null,
+        "success_printed": true,
+        "workflow_phases_completed": 21
+      }
+    },
+    {
+      "test": "completion_mandatory_failure",
+      "status": "PASS",
+      "detail": {
+        "exception": "OSError",
+        "success_printed": false,
+        "workflow_phases_completed": 19
+      }
+    },
+    {
+      "test": "completion_corrupt_readback",
+      "status": "PASS",
+      "detail": {
+        "exception": "ValueError",
+        "success_printed": false,
+        "workflow_phases_completed": 20
+      }
+    },
+    {
+      "test": "completion_progress_failure",
+      "status": "PASS",
+      "detail": {
+        "exception": null,
+        "success_printed": true,
+        "workflow_phases_completed": 21
+      }
+    },
+    {
+      "test": "completion_local_mirror_failure",
+      "status": "PASS",
+      "detail": {
+        "exception": null,
+        "success_printed": true,
+        "workflow_phases_completed": 21
+      }
+    }
+  ],
+  "network_calls": 0,
+  "provider_calls": 0,
+  "owner_main_started": false
+}

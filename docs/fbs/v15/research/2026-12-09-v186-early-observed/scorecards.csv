@@ -1,0 +1,10 @@
+lane,market,original_correct,original_graded,original_kalshi_correct,additional_observed,added_correct,added_kalshi_correct,observed_correct,observed_graded,observed_accuracy,observed_kalshi_correct,observed_kalshi_accuracy,missing,selection_exposed,independent_graded,original_positive_size_panel_unchanged
+t5d,spread,298,549,284,0,0,0,298,549,0.5428051,284,0.517304189,352,True,0,True
+t5d,total,343,647,314,0,0,0,343,647,0.530139104,314,0.485316847,254,True,0,True
+t5d,winner,510,672,508,0,0,0,510,672,0.758928571,508,0.755952381,229,True,0,True
+t1d,spread,329,616,298,0,0,0,329,616,0.534090909,298,0.483766234,285,True,0,True
+t1d,total,398,749,378,0,0,0,398,749,0.531375167,378,0.504672897,152,True,0,True
+t1d,winner,573,749,561,12,12,12,585,761,0.768725361,573,0.752956636,140,True,0,True
+t1h,spread,339,625,319,6,3,2,342,631,0.54199683,321,0.508716323,270,True,0,True
+t1h,total,411,759,392,1,1,1,412,760,0.542105263,393,0.517105263,141,True,0,True
+t1h,winner,579,759,571,12,12,12,591,771,0.766536965,583,0.75616083,130,True,0,True

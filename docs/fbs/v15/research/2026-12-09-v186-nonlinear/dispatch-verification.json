@@ -1,0 +1,122 @@
+{
+  "out": {
+    "rows": [
+      {
+        "away": "Away verification fixture",
+        "game_id": "verification_future_186",
+        "home": "Home verification fixture",
+        "kickoff_utc": "2026-12-10T17:32:33.293081+00:00",
+        "kind": "spread",
+        "line": "-3.5",
+        "market": "spread",
+        "no_gross_exact": "49/25",
+        "no_label": "Away verification fixture +3.5",
+        "no_team": "Away verification fixture",
+        "opposing_ticker": "VERIFICATION-FUTURE-SPREAD-186",
+        "quote_utc": "2026-12-09T23:30:33.293081+00:00",
+        "snapshot_utc": "2026-12-09T23:31:33.293081+00:00",
+        "source_sha256": "fixed_synthetic_fixture_not_real_market",
+        "status": "open",
+        "threshold": "",
+        "ticker": "VERIFICATION-FUTURE-SPREAD-186",
+        "yes_gross_exact": "2",
+        "yes_handicap": "-3.5",
+        "yes_label": "Home verification fixture -3.5",
+        "yes_team": "Home verification fixture",
+        "horizon_id": "t1d",
+        "horizon_model_id": "v186_nonlinear/hgb7/native/r0.5",
+        "horizon_model_name": "Earlier-week native-price gradient boosting \u00b7 50% residual correction",
+        "horizon_cutoff_utc": "2026-12-09T17:32:33.293081Z",
+        "horizon_issue_class": "Latest passed scheduled horizon",
+        "model_id": "v186_nonlinear/hgb7/native/r0.5",
+        "reviewed_model_id": "v186_nonlinear/hgb7/native/r0.5",
+        "pick": "Away verification fixture +3.5",
+        "reviewed_pick": "Away verification fixture +3.5",
+        "side": "NO",
+        "reviewed_side": "NO",
+        "probability": 0.53743221,
+        "reviewed_probability_yes": 0.462567793634,
+        "gross_payout": 1.96,
+        "buy_ask": "0.510204081632653061224490",
+        "component_ids": "Seven native quote and contract features",
+        "reviewed_component_class": "Native-price spread probability; no team-score head",
+        "reviewed_home_margin": "",
+        "reviewed_basis": "Fit native-price gradient boosting to truth minus native YES probability using only own earlier authenticated selected-contract settlements before Monday 00:00 Pacific. Add 0.5 times the fitted residual to current native probability; require 64 earlier rows, otherwise use the native market. Clip to [0.001,0.999], round to 12 decimals, then YES iff greater than 0.5.",
+        "reviewed_direct": true,
+        "reviewed_fallback": false,
+        "probability_source": "Earlier-settled native-price gradient boosting,50% residual correction",
+        "reviewed_probability_kind": "Fitted native spread probability",
+        "issued_utc": "2026-12-09T23:32:33.293081+00:00",
+        "reviewed_issued_utc": "2026-12-09T23:32:33.293081+00:00",
+        "forecast_utc": "2026-12-09T23:31:33.293081+00:00",
+        "reviewed_input_utc": "2026-12-09T23:31:33.293081+00:00",
+        "reviewed_quote_utc": "2026-12-09T23:30:33.293081+00:00",
+        "reviewed_fold_utc": "2026-12-07T08:00:00+00:00",
+        "reviewed_source_evidence": "fixed_synthetic_fixture_not_real_market | b312205349b49f877f065df0396bd8c106d8204107069b41756b94d93190e83c | 1d9312155234730bbd3eddc35a4507501bcedb50490c04f7e915a2d62eb490b6",
+        "horizon_status": "Issued",
+        "ranking_sha256": "37410b860ec01a31072ad7e9073399c0e2aeb93357b5b88413e4e9d1b1653532",
+        "horizon_registry_sha256": "37410b860ec01a31072ad7e9073399c0e2aeb93357b5b88413e4e9d1b1653532",
+        "horizon": "t1d",
+        "horizon_candidate_id": "v186_nonlinear/hgb7/native/r0.5",
+        "horizon_reference_utc": "2026-12-09T17:32:33.293081Z",
+        "horizon_model_features": "Seven authenticated native-pair features: normalized YES probability, log odds, overround, signed contract line, quote age, snapshot age and YES-side orientation.",
+        "horizon_selection_utc": "2026-12-09T23:32:33.293081+00:00",
+        "reviewed_selection_utc": "2026-12-09T23:32:33.293081+00:00",
+        "selection_utc": "2026-12-09T23:32:33.293081+00:00",
+        "issue_cutoff": "t1d",
+        "issue_class": "Latest passed scheduled horizon",
+        "issue_cutoff_utc": "2026-12-09T17:32:33.293081Z",
+        "model_name": "Earlier-week native-price gradient boosting \u00b7 50% residual correction"
+      }
+    ],
+    "checked_utc": "2026-12-09T23:32:33.293081+00:00",
+    "ranking_sha256": "37410b860ec01a31072ad7e9073399c0e2aeb93357b5b88413e4e9d1b1653532",
+    "horizon_registry_sha256": "37410b860ec01a31072ad7e9073399c0e2aeb93357b5b88413e4e9d1b1653532",
+    "ranked_panel": "2026 reviewed market policy at the latest applicable pregame horizon",
+    "reviewed_issue_time": "2026-12-09T23:32:33.293081+00:00"
+  },
+  "proof": {
+    "ranking_sha256": "37410b860ec01a31072ad7e9073399c0e2aeb93357b5b88413e4e9d1b1653532",
+    "selected_by_market": {
+      "winner": [],
+      "spread": [
+        "v186_nonlinear/hgb7/native/r0.5"
+      ],
+      "total": []
+    },
+    "selected_by_horizon": {
+      "t5d": {
+        "spread": "j148_99c2a395ee6c/gate515",
+        "total": "j148_99c2a395ee6c/point",
+        "winner": "j148_886b71389d4e/blend25"
+      },
+      "t1d": {
+        "spread": "v186_nonlinear/hgb7/native/r0.5",
+        "total": "j148_a57b871ec2a9/inverse_local",
+        "winner": "v184_x236/both_anchors"
+      },
+      "t1h": {
+        "spread": "j148_886b71389d4e/global",
+        "total": "j148_99c2a395ee6c/gate515",
+        "winner": "j148_b3b59c676851/gate550"
+      },
+      "near15": {
+        "spread": "j148_a57b871ec2a9/blend50",
+        "total": "arch/55ac7de67bb931ae9ca1",
+        "winner": "arch/b046e20696497a7a0929"
+      },
+      "exact": {
+        "spread": "j148_a57b871ec2a9/blend50",
+        "total": "arch/a130e3c28d512ca5dcd7",
+        "winner": "arch/b046e20696497a7a0929"
+      }
+    },
+    "issued_by_market": {
+      "spread": 1
+    },
+    "fixture_market_rows": 1,
+    "source_quote_utc": "2026-12-09T23:32:33.293081+00:00",
+    "issued_utc": "2026-12-09T23:32:33.293081+00:00"
+  },
+  "scope": "Exact forward186 routing; synthetic quote-admission fixture, not a market pick"
+}

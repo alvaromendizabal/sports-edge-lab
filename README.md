@@ -18,6 +18,8 @@ The board covers every fixture in the FBS-involved season, including FBS–FCS g
 All reported performance is validation performance. Current-season rankings are best observed after retrospective selection; independently confirmed best performance is identified separately. The completed main run, successor qualification and fresh quote capture have separate receipts.
 
 [Latest completed execution](docs/fbs/v15/execution-latest.md) · [V15 FBS owner rules](protocols/v15/fbs/owner.md) · [Preserved V156–V158 recovery](docs/fbs/v14/owner-status.md)
+
+[V186 validation update](docs/fbs/v15/research/v186/README.md) · [V186 guarded package and qualification](docs/fbs/v15/owner-runs/v186-qualified/README.md)
 <!-- /FBS_V15_VALIDATION -->
 
 [FBS full-season fixture ledger](docs/fbs/v15/current/season.csv) · [FBS historical model and source audit](docs/fbs/v15/research/v167-validation/final-audit/README.md)

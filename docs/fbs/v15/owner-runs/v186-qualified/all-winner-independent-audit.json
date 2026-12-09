@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "census": 901,
+  "paired_graded": 890,
+  "paired_model_correct": 695,
+  "paired_kalshi_correct": 692,
+  "football_fallback_graded": 11,
+  "football_fallback_correct": 11,
+  "composite_correct": 706,
+  "unchanged_source_columns": true,
+  "no_control_imputation": true,
+  "eleven_dated_input_clocks_verified": true,
+  "original_archive_sha256": "4f487c17a4dfd1d438b86ba5c690ac800ae29953fa55facfa5c20c77497b3d03",
+  "source_hash_rejection": true,
+  "retrospective_selection_exposed": true,
+  "original_issue_proven_for_eleven": false,
+  "independent_future_graded": 0,
+  "exact_t15": false,
+  "network_calls": 0,
+  "owner_main_started": false
+}

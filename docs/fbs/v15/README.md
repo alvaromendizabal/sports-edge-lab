@@ -31,3 +31,7 @@ Every FBS-involved fixture remains in the inventory, including FBS–FCS games, 
 [Reviewed five-cutoff scientific evidence](research/2026-12-08-v184-reviewed-frontier/README.md) · [Exact-clock versus market-wide proof](research/2026-12-08-v183-cutoff-recovery/exact-observed-ballot-ranking.md) · [Registered historical and cross-sport work](research/2026-12-08-v180-registered-receivers/README.md)
 
 The prior landing page is preserved as [README-pre-v185.md](README-pre-v185.md). Its dated scorecards retain their original cohorts and target definitions.
+
+## V186 validation update
+
+[Read the new validation, observed-price recovery and publication changes](research/v186/README.md). The current scorecards and issue ledger remain the maintained sources for model accuracy, fixture coverage and the latest quote clocks.

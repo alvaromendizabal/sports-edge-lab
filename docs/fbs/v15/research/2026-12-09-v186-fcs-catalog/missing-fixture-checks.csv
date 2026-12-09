@@ -1,0 +1,45 @@
+query_utc,game_id,horizon,kickoff_utc,native_teams,ncaaf_event_id,fcs_catalog_match,result
+2026-08-31T16:30:00Z,401858432,t5d,2026-09-05T16:30:00+00:00,Ball State / Ohio State,9bb89639201454f186964f5b86365760,False,No matching fixture in this queried catalog; no quote inferred
+2026-08-31T19:00:00Z,401856658,t5d,2026-09-05T19:00:00+00:00,Tennessee State / Georgia,6a210786327aaa1d1d7565f7b119f094,False,No matching fixture in this queried catalog; no quote inferred
+2026-08-31T23:00:00Z,401856668,t5d,2026-09-05T23:00:00+00:00,Missouri State / Texas A&M,19db717a66097e6d3fb887ae8cf3aaae,False,No matching fixture in this queried catalog; no quote inferred
+2026-09-04T16:30:00Z,401858432,t1d,2026-09-05T16:30:00+00:00,Ball State / Ohio State,9bb89639201454f186964f5b86365760,False,No matching fixture in this queried catalog; no quote inferred
+2026-09-04T19:00:00Z,401856658,t1d,2026-09-05T19:00:00+00:00,Tennessee State / Georgia,6a210786327aaa1d1d7565f7b119f094,False,No matching fixture in this queried catalog; no quote inferred
+2026-09-04T23:00:00Z,401856668,t1d,2026-09-05T23:00:00+00:00,Missouri State / Texas A&M,19db717a66097e6d3fb887ae8cf3aaae,False,No matching fixture in this queried catalog; no quote inferred
+2026-09-05T15:30:00Z,401858432,t1h,2026-09-05T16:30:00+00:00,Ball State / Ohio State,9bb89639201454f186964f5b86365760,False,No matching fixture in this queried catalog; no quote inferred
+2026-09-05T16:15:00Z,401858432,t15,2026-09-05T16:30:00+00:00,Ball State / Ohio State,9bb89639201454f186964f5b86365760,False,No matching fixture in this queried catalog; no quote inferred
+2026-09-05T18:00:00Z,401856658,t1h,2026-09-05T19:00:00+00:00,Tennessee State / Georgia,6a210786327aaa1d1d7565f7b119f094,False,No matching fixture in this queried catalog; no quote inferred
+2026-09-05T18:45:00Z,401856658,t15,2026-09-05T19:00:00+00:00,Tennessee State / Georgia,6a210786327aaa1d1d7565f7b119f094,False,No matching fixture in this queried catalog; no quote inferred
+2026-09-05T22:00:00Z,401856668,t1h,2026-09-05T23:00:00+00:00,Missouri State / Texas A&M,19db717a66097e6d3fb887ae8cf3aaae,False,No matching fixture in this queried catalog; no quote inferred
+2026-09-05T22:45:00Z,401856668,t15,2026-09-05T23:00:00+00:00,Missouri State / Texas A&M,19db717a66097e6d3fb887ae8cf3aaae,False,No matching fixture in this queried catalog; no quote inferred
+2026-09-06T23:00:00Z,401858220,t5d,2026-09-11T23:00:00+00:00,Norfolk State / Virginia,d70ad98172b9cd2090eb75ff32866e04,False,No matching fixture in this queried catalog; no quote inferred
+2026-09-08T00:00:00Z,401856789,t5d,2026-09-13T00:00:00+00:00,Grambling / TCU,9b246ebb525b38decbb86a8e6f23c76f,False,No matching fixture in this queried catalog; no quote inferred
+2026-09-10T23:00:00Z,401858220,t1d,2026-09-11T23:00:00+00:00,Norfolk State / Virginia,d70ad98172b9cd2090eb75ff32866e04,False,No matching fixture in this queried catalog; no quote inferred
+2026-09-11T22:00:00Z,401858220,t1h,2026-09-11T23:00:00+00:00,Norfolk State / Virginia,d70ad98172b9cd2090eb75ff32866e04,False,No matching fixture in this queried catalog; no quote inferred
+2026-09-11T22:45:00Z,401858220,t15,2026-09-11T23:00:00+00:00,Norfolk State / Virginia,d70ad98172b9cd2090eb75ff32866e04,False,No matching fixture in this queried catalog; no quote inferred
+2026-09-12T00:00:00Z,401856789,t1d,2026-09-13T00:00:00+00:00,Grambling / TCU,9b246ebb525b38decbb86a8e6f23c76f,False,No matching fixture in this queried catalog; no quote inferred
+2026-09-12T23:00:00Z,401856789,t1h,2026-09-13T00:00:00+00:00,Grambling / TCU,9b246ebb525b38decbb86a8e6f23c76f,False,No matching fixture in this queried catalog; no quote inferred
+2026-09-12T23:45:00Z,401856789,t15,2026-09-13T00:00:00+00:00,Grambling / TCU,9b246ebb525b38decbb86a8e6f23c76f,False,No matching fixture in this queried catalog; no quote inferred
+2026-09-14T02:30:00Z,401858455,t5d,2026-09-19T02:30:00+00:00,Oregon / Portland State,5658a82b80479ea42281da7d3e3e1337,False,No matching fixture in this queried catalog; no quote inferred
+2026-09-14T16:00:00Z,401858454,t5d,2026-09-19T16:00:00+00:00,Kent State / Ohio State,6eee31d7778965a3e617f10146619c1d,False,No matching fixture in this queried catalog; no quote inferred
+2026-09-14T16:00:00Z,401858456,t5d,2026-09-19T16:00:00+00:00,Buffalo / Penn State,36baf28c66c363255bb0cd88b6aaf914,False,No matching fixture in this queried catalog; no quote inferred
+2026-09-14T23:00:00Z,401856803,t5d,2026-09-19T23:00:00+00:00,Murray State / Oklahoma State,6c41bd5edc806bb66ae3038c8bfa3df0,False,No matching fixture in this queried catalog; no quote inferred
+2026-09-14T23:00:00Z,401862777,t5d,2026-09-19T23:00:00+00:00,Delaware State / South Florida,d72de7a6a2387f86edc530bbe90a7664,False,No matching fixture in this queried catalog; no quote inferred
+2026-09-18T02:30:00Z,401858455,t1d,2026-09-19T02:30:00+00:00,Oregon / Portland State,5658a82b80479ea42281da7d3e3e1337,False,No matching fixture in this queried catalog; no quote inferred
+2026-09-18T16:00:00Z,401858454,t1d,2026-09-19T16:00:00+00:00,Kent State / Ohio State,6eee31d7778965a3e617f10146619c1d,False,No matching fixture in this queried catalog; no quote inferred
+2026-09-18T16:00:00Z,401858456,t1d,2026-09-19T16:00:00+00:00,Buffalo / Penn State,36baf28c66c363255bb0cd88b6aaf914,False,No matching fixture in this queried catalog; no quote inferred
+2026-09-18T23:00:00Z,401856803,t1d,2026-09-19T23:00:00+00:00,Murray State / Oklahoma State,6c41bd5edc806bb66ae3038c8bfa3df0,False,No matching fixture in this queried catalog; no quote inferred
+2026-09-18T23:00:00Z,401862777,t1d,2026-09-19T23:00:00+00:00,Delaware State / South Florida,d72de7a6a2387f86edc530bbe90a7664,False,No matching fixture in this queried catalog; no quote inferred
+2026-09-19T01:30:00Z,401858455,t1h,2026-09-19T02:30:00+00:00,Oregon / Portland State,5658a82b80479ea42281da7d3e3e1337,False,No matching fixture in this queried catalog; no quote inferred
+2026-09-19T02:15:00Z,401858455,t15,2026-09-19T02:30:00+00:00,Oregon / Portland State,5658a82b80479ea42281da7d3e3e1337,False,No matching fixture in this queried catalog; no quote inferred
+2026-09-19T15:00:00Z,401858454,t1h,2026-09-19T16:00:00+00:00,Kent State / Ohio State,6eee31d7778965a3e617f10146619c1d,False,No matching fixture in this queried catalog; no quote inferred
+2026-09-19T15:00:00Z,401858456,t1h,2026-09-19T16:00:00+00:00,Buffalo / Penn State,36baf28c66c363255bb0cd88b6aaf914,False,No matching fixture in this queried catalog; no quote inferred
+2026-09-19T15:45:00Z,401858454,t15,2026-09-19T16:00:00+00:00,Kent State / Ohio State,6eee31d7778965a3e617f10146619c1d,False,No matching fixture in this queried catalog; no quote inferred
+2026-09-19T15:45:00Z,401858456,t15,2026-09-19T16:00:00+00:00,Buffalo / Penn State,36baf28c66c363255bb0cd88b6aaf914,False,No matching fixture in this queried catalog; no quote inferred
+2026-09-19T22:00:00Z,401856803,t1h,2026-09-19T23:00:00+00:00,Murray State / Oklahoma State,6c41bd5edc806bb66ae3038c8bfa3df0,False,No matching fixture in this queried catalog; no quote inferred
+2026-09-19T22:00:00Z,401862777,t1h,2026-09-19T23:00:00+00:00,Delaware State / South Florida,d72de7a6a2387f86edc530bbe90a7664,False,No matching fixture in this queried catalog; no quote inferred
+2026-09-19T22:45:00Z,401856803,t15,2026-09-19T23:00:00+00:00,Murray State / Oklahoma State,6c41bd5edc806bb66ae3038c8bfa3df0,False,No matching fixture in this queried catalog; no quote inferred
+2026-09-19T22:45:00Z,401862777,t15,2026-09-19T23:00:00+00:00,Delaware State / South Florida,d72de7a6a2387f86edc530bbe90a7664,False,No matching fixture in this queried catalog; no quote inferred
+2026-09-21T19:00:00Z,401858237,t5d,2026-09-26T19:00:00+00:00,Central Arkansas / Florida State,752cd9cc9331543601fd37f21b8c7430,False,No matching fixture in this queried catalog; no quote inferred
+2026-09-25T19:00:00Z,401858237,t1d,2026-09-26T19:00:00+00:00,Central Arkansas / Florida State,752cd9cc9331543601fd37f21b8c7430,False,No matching fixture in this queried catalog; no quote inferred
+2026-09-26T18:00:00Z,401858237,t1h,2026-09-26T19:00:00+00:00,Central Arkansas / Florida State,752cd9cc9331543601fd37f21b8c7430,False,No matching fixture in this queried catalog; no quote inferred
+2026-09-26T18:45:00Z,401858237,t15,2026-09-26T19:00:00+00:00,Central Arkansas / Florida State,752cd9cc9331543601fd37f21b8c7430,False,No matching fixture in this queried catalog; no quote inferred

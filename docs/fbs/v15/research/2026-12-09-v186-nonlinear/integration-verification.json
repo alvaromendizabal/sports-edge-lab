@@ -1,0 +1,32 @@
+{
+  "registration_id": "FBS_V186_NONLINEAR_RESIDUAL_FAMILY_INTERACTION_R1",
+  "base_panels": 12,
+  "reporting_panels": 18,
+  "registered_fixed_settings": 18,
+  "weekly_elections": 0,
+  "input_rows": 8805,
+  "decision_rows": 167295,
+  "scorecards": 342,
+  "ablations": 324,
+  "freezes": 180,
+  "small_weekly_calibrators": 1188,
+  "new_base_fits": 0,
+  "new_provider_calls": 0,
+  "independent_grades": 0,
+  "official_completed": 901,
+  "status": "COMPLETED_NONLINEAR_RECEIVING_VALIDATION",
+  "qualified_checks": {
+    "base_football_refits": 0,
+    "held_and_future_label_mutation_freezes": 180,
+    "independent_tree_max_residual_error": 0.0,
+    "mutated_refits_with_identical_exported_state": 1188,
+    "seconds": 137.53280201899906,
+    "small_weekly_calibrators": 1188
+  },
+  "verified_outputs": 8,
+  "bound_early_ballots": 162,
+  "promoted_historical_source_rows": 616,
+  "promoted_live_training_rows": 328,
+  "future_fixed_fixture_verified": true,
+  "promoted_model": "v186_nonlinear/hgb7/native/r0.5"
+}

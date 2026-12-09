@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "scope": "Actual release186 publication in disposable local Git repositories",
+  "checks": {
+    "reviewed_native_publication": false,
+    "actual_previous_production_view": true,
+    "actual_html_and_run_receipt": true,
+    "stale_legacy_board_preserved": true,
+    "newer_failed_acquisition_preserved": true,
+    "registered_bounds_preserved": true,
+    "published_contract_and_prices": true,
+    "different_contract_receives_independent_issue": true,
+    "same_contract_retains_newer_quote": true,
+    "real_legacy_rows": 9,
+    "real_legacy_columns": 45
+  },
+  "network_calls": 0,
+  "provider_calls": 0,
+  "owner_main_started": false
+}

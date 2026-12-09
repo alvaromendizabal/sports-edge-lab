@@ -4,26 +4,33 @@
 
 ## Latest verified completed main run
 
-The recovered completed production execution is **V184**, run `e4ed1f64a1c941ff94d7b553fb480a08`. Its subscribed Kalshi check occurred at **December 8, 2026, 7:59:16 p.m. Pacific** (`2026-12-09T03:59:16.491017+00:00`). The run evaluated nine registered studies, all nine restored from verified checkpoints.
+The completed production execution is **V185**, run `a027cf14c5c3440bb6f4223bdd5b2461`. Its subscribed Kalshi check occurred at **December 9, 2026, 3:08:02 p.m. Pacific** (`2026-12-09T23:08:02.833521+00:00`). It evaluated nine registered studies, all nine restored from verified checkpoints. Its current pregame issues were recorded at `2026-12-09T23:08:24.468216+00:00`.
 
-[Production execution and source counts](v184/e4ed1f64a1c941ff94d7b553fb480a08/execution.json) · [Registered weekly comparison](v184/e4ed1f64a1c941ff94d7b553fb480a08/weekly-validation.json) · [Latest execution record](../execution-latest.md)
+[Production execution and source counts](v185/a027cf14c5c3440bb6f4223bdd5b2461/execution.json) · [Registered weekly comparison](v185/a027cf14c5c3440bb6f4223bdd5b2461/weekly-validation.json) · [Latest execution record](../execution-latest.md)
+
+Later fresh quote captures and successor qualification retain their own receipts. They do not relabel this completed main execution.
 
 ## Next owner executable
 
-**V185 is natively qualified and installed in the owner SageMaker Space.** Final cold/resume qualification passed on December 9, 2026 at 2026-12-09T22:41:22.002502+00:00. The main owner run has not been launched.
+**Qualified and uploaded to the existing SageMaker owner Space and SHA-addressed S3 storage. The next main run has not been started; the owner launches it.**
 
-Executable SHA-256: `ac16231b4da287878cd7c9c19c0ceb5ea4eea3d09dd3c7848c875e0e1a924553`
+Executable SHA-256: `0181e6cfd4b23000ecc513a04eaa8d8ab6cbae04e0c0a26e8ec4d14ab2bd13ad`
 
 ```bash
-( set -e; printf '%s  %s\n' 'cb18981988c930963de80f8301f3d7ac1b35fc493d526d8528459b74c1a0c9b9' "$HOME/FBS_V185_LAUNCH.sh" | sha256sum -c -; bash "$HOME/FBS_V185_LAUNCH.sh" --cores auto --max-workers 42 --max-compute-cost-usd 200 )
+(
+  set -euo pipefail
+  cd "$HOME"
+  printf '%s  %s\n' '02ab977a3dc135c68dba37ebd9a28b5662da717dc7c408e74d3ee331e2180542' 'FBS_V186_LAUNCH.sh' | sha256sum -c -
+  bash ./FBS_V186_LAUNCH.sh --cores auto --max-workers 42 --max-compute-cost-usd 200 --max-wall-minutes 1440
+)
 ```
 
-[V185 qualification and installed-byte receipt](v185-qualified/README.md)
+[V186 qualification and installed-byte receipt](v186-qualified/README.md) · [V186 validation update](../research/v186/README.md)
 
-The owner launches the next main research run. Cold and resumed qualification are separate evidence from completion of that main run. The package should finish available work, save, publish and exit without waiting for a future game or settlement.
+The owner launches the next main research run. Cold and resumed qualification are distinct from completion of that run. Finish available work, save, publish and exit without waiting for a future game, market or settlement.
 
 ## Preserved recovery and prior releases
 
-[V156 production, V157 partial and V158 auxiliary-cache recovery](../../v14/owner-status.md) · [V184 qualification](v184-qualified/README.md) · [V183 recovery qualification](v183-qualified/README.md) · [V181 qualification](v181-qualified/README.md)
+[V156 production, V157 partial and V158 auxiliary-cache recovery](../../v14/owner-status.md) · [V185 qualification](v185-qualified/README.md) · [V184 qualification](v184-qualified/README.md) · [V183 recovery qualification](v183-qualified/README.md) · [V181 qualification](v181-qualified/README.md)
 
-The earlier owner landing page is preserved as [README-pre-v185.md](README-pre-v185.md). Immutable owner-run directories and their receipts remain in place.
+[Owner landing page before V186](README-pre-v186.md) · [Owner landing page before V185](README-pre-v185.md). Immutable owner-run directories and their receipts remain preserved.

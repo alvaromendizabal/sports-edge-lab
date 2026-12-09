@@ -1,0 +1,68 @@
+{
+  "status": "PASS",
+  "tests": [
+    {
+      "test": "missing_marker_appended_without_recompute_or_overwrite",
+      "status": "PASS"
+    },
+    {
+      "test": "existing_marker_verified_without_rewrite",
+      "status": "PASS"
+    },
+    {
+      "test": "corrupt_finished_executable_rejected",
+      "status": "PASS"
+    },
+    {
+      "test": "corrupt_finished_source_rejected",
+      "status": "PASS"
+    },
+    {
+      "test": "corrupt_committed_summary_rejected",
+      "status": "PASS"
+    },
+    {
+      "test": "corrupt_remaining_csv_rejected",
+      "status": "PASS"
+    },
+    {
+      "test": "corrupt_provider_receipt_rejected",
+      "status": "PASS"
+    },
+    {
+      "test": "existing_marker_bad_hash_rejected",
+      "status": "PASS"
+    },
+    {
+      "test": "current_marker_missing_hash_rejected",
+      "status": "PASS"
+    },
+    {
+      "test": "qualification_scoped_and_no_git_publication",
+      "status": "PASS"
+    },
+    {
+      "test": "legacy_no_hash_allowed_only_in_predecessor_validation",
+      "status": "PASS"
+    },
+    {
+      "test": "canonical_owner_quote_return_hashes_verified",
+      "status": "PASS"
+    },
+    {
+      "test": "recent_native_recovery_exits_without_new_intent",
+      "status": "PASS"
+    },
+    {
+      "test": "stale_native_recovery_starts_exactly_one_fresh_intent",
+      "status": "PASS"
+    },
+    {
+      "test": "cross_day_native_recovery_starts_exactly_one_fresh_intent",
+      "status": "PASS"
+    }
+  ],
+  "external_calls": 0,
+  "owner_main_started": false,
+  "real_provider_requests": 0
+}

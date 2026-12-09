@@ -27,3 +27,7 @@ Best observed means the highest reviewed retrospective 2026 result in the stated
 The previous current page is preserved as [README-pre-v185.md](README-pre-v185.md). Its V173 locked selections, broader observed-before-cutoff cohorts and subscription-only scorecards remain available under their original definitions. They must not be silently substituted for the five-cutoff comparisons above.
 
 [Earlier active-comparison receipt](active-comparison.json) · [Earlier V173 exact winner evidence](v173-exact-winner-scorecard.json) · [Subscription-only evidence](subscription-only-scorecards.json) · [V156–V158 recovery](../../v14/owner-status.md)
+
+## V186 validation update
+
+[Read the new validation, observed-price recovery and publication changes](../research/v186/README.md). The current scorecards and issue ledger remain the maintained sources for model accuracy, fixture coverage and the latest quote clocks.
