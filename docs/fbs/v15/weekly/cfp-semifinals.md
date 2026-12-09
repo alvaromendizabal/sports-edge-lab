@@ -1,5 +1,18 @@
 # CFP semifinals · CFP semifinals
 
+## Upcoming games and issued picks
+
+The Odds API checked Kalshi winner, spread, total and alternate-line markets on Dec 8, 19:08:40 Pacific. Kickoffs, quote observations, and issues below use Los Angeles time.
+
+### Coverage gaps
+
+| Fixture | Kickoff (PT) | Markets without an issued side | Latest provider evidence |
+|---|---|---|---|
+| College Football Playoff Semifinal at the Capital One Orange Bowl · TBD / TBD | Jan 14, 16:30:00 | winner, spread, total | Awaiting named participants |
+| College Football Playoff Semifinal at the Allstate Sugar Bowl · TBD / TBD | Jan 15, 16:30:00 | winner, spread, total | Awaiting named participants |
+
+[Open this week’s interactive game cards](https://sports-edge-lab-fbs.alv-mendizabal.chatgpt.site/#week-19) · [Today and the next seven days](../forward/week.md)
+
 [Open the live cutoff dashboard](https://sports-edge-lab-fbs.alv-mendizabal.chatgpt.site) · [Top five with features and decision rules](horizon-top-five.csv) · [Every contract, issue and coverage gap](horizon-fixtures.csv)
 
 | Forecast cutoff | Market | Season-selected policy | Correct / graded | Accuracy | Matched Kalshi | Missing finals | More correct for 70% |

@@ -1,5 +1,7 @@
 # FBS 2026 · five forecast cutoffs
 
+[Launch the qualified V183 executable](owner-runs/v183-qualified/) · [Paired validation counts and 95% intervals](research/2026-12-08-v183-cutoff-recovery/matched-validation.csv)
+
 [Open the live dashboard](https://sports-edge-lab-fbs.alv-mendizabal.chatgpt.site) · [Current five-cutoff results and all weeks](weekly/README.md) · [Science and model comparisons](research/2026-12-08-v183-cutoff-recovery/) · [Rolling picks](forward/week.md)
 
 ## Earlier published editions
