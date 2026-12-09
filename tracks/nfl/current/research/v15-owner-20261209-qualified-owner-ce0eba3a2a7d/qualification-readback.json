@@ -1,0 +1,208 @@
+{
+  "all_part_and_member_hashes_and_sizes_verified": true,
+  "canonical_s3_executable_bytes_and_sha256_verified": true,
+  "cold_warm_original_issue_files_equal": true,
+  "cold_warm_scientific_outputs_equal": true,
+  "covariance_files_reconstructed_and_compared": 13,
+  "driver_requested_wall_minutes": 30,
+  "driver_sha256": "65b93a8bdd3a99c8b383e9408b73bde474f29a473b0a93cc745bf2c46ba8e522",
+  "durable_final_receipt_exact_match": true,
+  "executable_effective_wall_minutes": 30,
+  "interpretation": "Native qualification only. No production main was launched and no season accuracy was improved by the new covariance study. The earlier bounded stops remain part of the audit trail.",
+  "native_fault_gates_passed": 14,
+  "native_fault_receipt_sha256": "86d6de7eb59f001f1851ec16550b61df37f3eb05793e25ac7fc8707e7ec02925",
+  "native_final_receipt_sha256": "36a40263f13e0283e80aaeb7c99dd576077faca2d072b96a91e492a10468d95c",
+  "original_budget_stops_preserved": [
+    {
+      "driver_requested_wall_minutes": 12,
+      "executable_effective_wall_minutes": 12,
+      "files": {
+        "native-qualification.log": {
+          "bytes": 78905,
+          "sha256": "fa32516d692d3b6b817098eb396d0ad49cd41898818ed27d68199b0bc942f771"
+        },
+        "qualification-attempts-7c94c96f0e6040ca8519bdf6268724e7.jsonl": {
+          "bytes": 1545,
+          "sha256": "76e6623b6fc46e6e44ac2b92e62ba1bfd9cd41c9b546ec9e90c56295432e0bed"
+        }
+      },
+      "observed_failure": "CHECKPOINT_REQUIRED_BUDGET_GUARD at 2026-12-09T22:12:46Z, 11/66 substages in historical source replay",
+      "package_sha256": "87664e75427501e63cbab0a189962f711eab08d03717b2d4fd97ecaef4cb85a1",
+      "qualified": false,
+      "read_utc": "2026-12-09T22:13:07.635464+00:00",
+      "schema": "NFL_INDEPENDENT_NATIVE_QUALIFICATION_STOP",
+      "series": "7c94c96f0e6040ca8519bdf6268724e7"
+    },
+    {
+      "driver_requested_wall_minutes": 30,
+      "executable_effective_wall_minutes": 12,
+      "files": {
+        "native-qualification-30m.log": {
+          "bytes": 117869,
+          "sha256": "089436b2606b6186411210eb00380705030804a10330adc071c91f834b4ebd08"
+        },
+        "qualification-attempts-7c94c96f0e6040ca8519bdf6268724e7.jsonl": {
+          "bytes": 3279,
+          "sha256": "8f626703c016f30f6b199cdc170d28e7c5753ac5286bf2eff9b83a3756e81a5b"
+        }
+      },
+      "observed_failure": "CHECKPOINT_REQUIRED_BUDGET_GUARD at 2026-12-09T22:25:58Z, 57/66 substages on entry to motion_owner.evaluate",
+      "package_sha256": "87664e75427501e63cbab0a189962f711eab08d03717b2d4fd97ecaef4cb85a1",
+      "qualified": false,
+      "read_utc": "2026-12-09T22:26:24.918092+00:00",
+      "schema": "NFL_INDEPENDENT_NATIVE_QUALIFICATION_STOP",
+      "series": "7c94c96f0e6040ca8519bdf6268724e7"
+    }
+  ],
+  "owner_main_launched": false,
+  "package_bytes": 98296541,
+  "package_sha256": "ce0eba3a2a7d79fd55991f949116d0e8876711fda0cbaf9ed80e02ff460d3341",
+  "phases": [
+    {
+      "all_part_and_member_hashes_and_sizes_verified": true,
+      "completed_stages": 7,
+      "completed_steps": 66,
+      "covariance_archived_file_hashes": {
+        "ablations.csv": "ff3c59a69430268f16ba69938800aa754a64051e82e9f05fedb5e42737d45bc4",
+        "candidate-fixture-votes.csv.gz": "89bc736857b8728dbcd078fdc9bc4f3fc07ebd02fdcfa6c8ee4f386265cf0b99",
+        "fixture-census.csv": "eba2811db557519f28c45a153299918c2a849b519f3432ebe6d940a03fa65b15",
+        "market-leaders.csv": "29e43713005c81c4dbbddcbaa35de554d98e839f5de38fa75a134d9a2fedf560",
+        "missing-fixtures.csv": "9317e5eafe2454389cc6beb5b41e1144985f30377195cd7928d8dfdfbed6552b",
+        "paired-improvements.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "registration.json": "f219713e410b128ee4d79277b4f92b00f24c3c41e07cebe27b06b83fe8aa6336",
+        "scorecards.csv": "058b448500e39f166a07f00e5a1e40da028e124d0f2deea3687d6247ab1801fa",
+        "top-five-game-ballots.csv.gz": "dc98112bd0a5037031cbb64d0d488a6f3161c0bf66bac4e0780fbd696137f33c",
+        "top-five-public.csv": "98bf8cc1a5f818e97156d620f9fb651b1d2a29597020305d9a3194c3ab359938",
+        "top-five.csv": "4d1aa2844160bd825c574ccadbebfe7e25714a9582b388fcccd96b36eb8f3380",
+        "verification.json": "658c4913556883c45fdc936692fa08e36aa7d294f59834a5d807daaf84442fe7",
+        "weekly-freezes.csv": "c5aea3c554ad1a993199bbce49085ac448801d07c0b922133b9dd3afd4c48c82"
+      },
+      "covariance_cache_reused": false,
+      "covariance_files_verified": 13,
+      "covariance_matches_independent_study_exactly": true,
+      "covariance_uncompressed_file_hashes": {
+        "ablations.csv": "ff3c59a69430268f16ba69938800aa754a64051e82e9f05fedb5e42737d45bc4",
+        "candidate-fixture-votes.csv.gz": "0a50419e31346321cde047a2580410e2d474da707ab0e06721a6d206ed5910af",
+        "fixture-census.csv": "eba2811db557519f28c45a153299918c2a849b519f3432ebe6d940a03fa65b15",
+        "market-leaders.csv": "29e43713005c81c4dbbddcbaa35de554d98e839f5de38fa75a134d9a2fedf560",
+        "missing-fixtures.csv": "9317e5eafe2454389cc6beb5b41e1144985f30377195cd7928d8dfdfbed6552b",
+        "paired-improvements.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "registration.json": "f219713e410b128ee4d79277b4f92b00f24c3c41e07cebe27b06b83fe8aa6336",
+        "scorecards.csv": "058b448500e39f166a07f00e5a1e40da028e124d0f2deea3687d6247ab1801fa",
+        "top-five-game-ballots.csv.gz": "213f15969dc9d37e45e2c9ec3180c7f4eaef0cd63240a79cdc4fb41018c74cf3",
+        "top-five-public.csv": "98bf8cc1a5f818e97156d620f9fb651b1d2a29597020305d9a3194c3ab359938",
+        "top-five.csv": "4d1aa2844160bd825c574ccadbebfe7e25714a9582b388fcccd96b36eb8f3380",
+        "verification.json": "658c4913556883c45fdc936692fa08e36aa7d294f59834a5d807daaf84442fe7",
+        "weekly-freezes.csv": "c5aea3c554ad1a993199bbce49085ac448801d07c0b922133b9dd3afd4c48c82"
+      },
+      "final_progress_sha256": "66b21be71a862fec9eb8b52e4477c8f351a3453a41d1fbaf2cb374a11f32d6b2",
+      "independent_proof_sha256": "832abd0307819bc8674b55889b447acbd3fdbe420d50d439a72798819505e80d",
+      "manifest_sha256": "60fc0f776d1bde997a378b3db4323aa79866c72f9fed01b549580991eba0b02c",
+      "one_and_five_day_issues_match_authenticated_original_package": true,
+      "original_issue_file_hashes": {
+        "public/price-hierarchy/upcoming-five-day.csv": "466f21573d63d3734f2177dafd0cd0bc4ff795ba96ea61ea970ddf7165f7ce49",
+        "public/reviewed-primary/champion-picks.csv": "012c468858a1ddfc8ca07e3e98dfb6c1146d29a5529764523cd79aeb2e6c29ca",
+        "public/reviewed-primary/current-team-winner-picks.csv": "5e3ee45a7fc8b5f4b8886a139fcf11f05fb7c99b260d196dfe5dc5dc4d36b514",
+        "public/weekly-disagreement/upcoming-one-day.csv": "de779caed8467e831938602ec905a76e85d4b419f7f82eb324929da2451ee2a0"
+      },
+      "package_sha256": "ce0eba3a2a7d79fd55991f949116d0e8876711fda0cbaf9ed80e02ff460d3341",
+      "parts": [
+        {
+          "bytes": 213444829,
+          "sha256": "bab993041feba0f4c1ea3b62844d4b4e341ddae70abfa97ddbf28cfa89f0aad8"
+        }
+      ],
+      "phase": "cold",
+      "production_baseline_verified": true,
+      "production_manifest_sha256": "bf0869dcce746ec7cbf934d0f5d9b48d46b97970abf242e3afa7beb9952c45b8",
+      "production_run_id": "20261209T205615Z-a27dbba309",
+      "qualification_series": "4c67e5f7b228462481094cdc989e80d5",
+      "run_id": "20261209T222910Z-85548844a6",
+      "scientific_task_failures": 0,
+      "total_stages": 7,
+      "total_steps": 66,
+      "verification_kind": "Independent local full-part download and byte-by-byte member verification",
+      "verified_member_count": 69790,
+      "verified_uncompressed_bytes": 389606365
+    },
+    {
+      "all_part_and_member_hashes_and_sizes_verified": true,
+      "completed_stages": 7,
+      "completed_steps": 66,
+      "covariance_archived_file_hashes": {
+        "ablations.csv": "ff3c59a69430268f16ba69938800aa754a64051e82e9f05fedb5e42737d45bc4",
+        "candidate-fixture-votes.csv.gz": "89bc736857b8728dbcd078fdc9bc4f3fc07ebd02fdcfa6c8ee4f386265cf0b99",
+        "fixture-census.csv": "eba2811db557519f28c45a153299918c2a849b519f3432ebe6d940a03fa65b15",
+        "market-leaders.csv": "29e43713005c81c4dbbddcbaa35de554d98e839f5de38fa75a134d9a2fedf560",
+        "missing-fixtures.csv": "9317e5eafe2454389cc6beb5b41e1144985f30377195cd7928d8dfdfbed6552b",
+        "paired-improvements.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "registration.json": "f219713e410b128ee4d79277b4f92b00f24c3c41e07cebe27b06b83fe8aa6336",
+        "scorecards.csv": "058b448500e39f166a07f00e5a1e40da028e124d0f2deea3687d6247ab1801fa",
+        "top-five-game-ballots.csv.gz": "dc98112bd0a5037031cbb64d0d488a6f3161c0bf66bac4e0780fbd696137f33c",
+        "top-five-public.csv": "98bf8cc1a5f818e97156d620f9fb651b1d2a29597020305d9a3194c3ab359938",
+        "top-five.csv": "4d1aa2844160bd825c574ccadbebfe7e25714a9582b388fcccd96b36eb8f3380",
+        "verification.json": "658c4913556883c45fdc936692fa08e36aa7d294f59834a5d807daaf84442fe7",
+        "weekly-freezes.csv": "c5aea3c554ad1a993199bbce49085ac448801d07c0b922133b9dd3afd4c48c82"
+      },
+      "covariance_cache_reused": true,
+      "covariance_files_verified": 13,
+      "covariance_matches_independent_study_exactly": true,
+      "covariance_uncompressed_file_hashes": {
+        "ablations.csv": "ff3c59a69430268f16ba69938800aa754a64051e82e9f05fedb5e42737d45bc4",
+        "candidate-fixture-votes.csv.gz": "0a50419e31346321cde047a2580410e2d474da707ab0e06721a6d206ed5910af",
+        "fixture-census.csv": "eba2811db557519f28c45a153299918c2a849b519f3432ebe6d940a03fa65b15",
+        "market-leaders.csv": "29e43713005c81c4dbbddcbaa35de554d98e839f5de38fa75a134d9a2fedf560",
+        "missing-fixtures.csv": "9317e5eafe2454389cc6beb5b41e1144985f30377195cd7928d8dfdfbed6552b",
+        "paired-improvements.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "registration.json": "f219713e410b128ee4d79277b4f92b00f24c3c41e07cebe27b06b83fe8aa6336",
+        "scorecards.csv": "058b448500e39f166a07f00e5a1e40da028e124d0f2deea3687d6247ab1801fa",
+        "top-five-game-ballots.csv.gz": "213f15969dc9d37e45e2c9ec3180c7f4eaef0cd63240a79cdc4fb41018c74cf3",
+        "top-five-public.csv": "98bf8cc1a5f818e97156d620f9fb651b1d2a29597020305d9a3194c3ab359938",
+        "top-five.csv": "4d1aa2844160bd825c574ccadbebfe7e25714a9582b388fcccd96b36eb8f3380",
+        "verification.json": "658c4913556883c45fdc936692fa08e36aa7d294f59834a5d807daaf84442fe7",
+        "weekly-freezes.csv": "c5aea3c554ad1a993199bbce49085ac448801d07c0b922133b9dd3afd4c48c82"
+      },
+      "final_progress_sha256": "be621687c21a967190870f69122e8552b5cdf086b63250632cbfa5cd6a48efd2",
+      "independent_proof_sha256": "f3637aa76bfe9e0ae086056953806331f68c31f5676ed457f6ce4b3898bce17d",
+      "manifest_sha256": "b37041bc8e48217d9d7a6a44c9c8184c92de6852cab5c4a22d13785f4ad424c1",
+      "one_and_five_day_issues_match_authenticated_original_package": true,
+      "original_issue_file_hashes": {
+        "public/price-hierarchy/upcoming-five-day.csv": "466f21573d63d3734f2177dafd0cd0bc4ff795ba96ea61ea970ddf7165f7ce49",
+        "public/reviewed-primary/champion-picks.csv": "012c468858a1ddfc8ca07e3e98dfb6c1146d29a5529764523cd79aeb2e6c29ca",
+        "public/reviewed-primary/current-team-winner-picks.csv": "5e3ee45a7fc8b5f4b8886a139fcf11f05fb7c99b260d196dfe5dc5dc4d36b514",
+        "public/weekly-disagreement/upcoming-one-day.csv": "de779caed8467e831938602ec905a76e85d4b419f7f82eb324929da2451ee2a0"
+      },
+      "package_sha256": "ce0eba3a2a7d79fd55991f949116d0e8876711fda0cbaf9ed80e02ff460d3341",
+      "parts": [
+        {
+          "bytes": 213423576,
+          "sha256": "ab489521664339737564dd2d0eb01a08eb69e5a73297b94dc4051bc17f1ebccf"
+        }
+      ],
+      "phase": "warm",
+      "production_baseline_verified": true,
+      "production_manifest_sha256": "bf0869dcce746ec7cbf934d0f5d9b48d46b97970abf242e3afa7beb9952c45b8",
+      "production_run_id": "20261209T205615Z-a27dbba309",
+      "qualification_series": "4c67e5f7b228462481094cdc989e80d5",
+      "run_id": "20261209T224533Z-c00b0c039c",
+      "scientific_task_failures": 0,
+      "total_stages": 7,
+      "total_steps": 66,
+      "verification_kind": "Independent local full-part download and byte-by-byte member verification",
+      "verified_member_count": 69790,
+      "verified_uncompressed_bytes": 388674601
+    }
+  ],
+  "private_original_receipt_sha256": "ae6812575187abd507035cbd6dcf2ff638ee4495d35f1d935100d99e65707799",
+  "production_pointer_after": {
+    "manifest_sha256": "bf0869dcce746ec7cbf934d0f5d9b48d46b97970abf242e3afa7beb9952c45b8",
+    "run_id": "20261209T205615Z-a27dbba309",
+    "status": "VERIFIED_PARTIAL_RESUMABLE"
+  },
+  "production_pointer_unchanged": true,
+  "qualification_compute_cap_usd": 2,
+  "qualification_series": "4c67e5f7b228462481094cdc989e80d5",
+  "schema": "NFL_V15_INDEPENDENT_NATIVE_QUALIFICATION_V1",
+  "status": "PASS",
+  "verified_utc": "2026-12-09T22:57:52.999162+00:00"
+}

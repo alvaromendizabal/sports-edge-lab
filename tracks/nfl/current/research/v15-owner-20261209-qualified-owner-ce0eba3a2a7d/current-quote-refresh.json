@@ -1,0 +1,62 @@
+{
+  "all_45_quote_issue_clocks_verified": true,
+  "authenticated_successful_responses": 32,
+  "bookmaker": "kalshi",
+  "cache_hits": 0,
+  "completed_utc": "2026-12-09T22:57:02.474869+00:00",
+  "current_issued_rows_sha256": "d56607a5bd4b704203c1fbed654e7f748abd66bce219e5171d0df12734c426da",
+  "future_waiting": false,
+  "historical_requests": 0,
+  "issue_clock_note": "Current quotes create new issues only where a complete native selection was issued. Retained rows preserve their original clocks.",
+  "latest_issue_utc": "2026-12-09T22:57:02.385718+00:00",
+  "latest_quote_utc": "2026-12-09T22:56:33Z",
+  "market_selection": "One spread and one total maximize the lower gross payout across both native sides, with no floor or cap.",
+  "new_current_rows": 42,
+  "new_estimator_fits": 0,
+  "owner_main_launched": false,
+  "package_sha256": "ce0eba3a2a7d79fd55991f949116d0e8876711fda0cbaf9ed80e02ff460d3341",
+  "provider": "The Odds API",
+  "provider_reported_credits": 85,
+  "retained": [
+    {
+      "game_id": "2026_14_LAC_LV",
+      "issue_utc": "2026-12-08T21:32:58.132836+00:00",
+      "market": "winner",
+      "pick": "LV",
+      "quote_utc": "2026-12-07T21:40:56+00:00",
+      "source_status": "Retained existing promoted issue"
+    },
+    {
+      "game_id": "2026_14_LAC_LV",
+      "issue_utc": "2026-12-08T21:32:58.132836+00:00",
+      "market": "spread",
+      "pick": "LAC +3.5",
+      "quote_utc": "2026-12-07T21:40:56+00:00",
+      "source_status": "Retained existing promoted issue"
+    },
+    {
+      "game_id": "2026_14_LAC_LV",
+      "issue_utc": "2026-12-08T21:32:58.132836+00:00",
+      "market": "total",
+      "pick": "Over 43.5",
+      "quote_utc": "2026-12-07T21:40:56+00:00",
+      "source_status": "Retained existing promoted issue"
+    }
+  ],
+  "retained_prior_rows": 3,
+  "retained_reason": "The current response supplied no replacement issue for the retained fixture; its original quote and issue remain visible.",
+  "rows": 45,
+  "run_id": "20261209T225650Z-current",
+  "schema": "NFL_V15_BOUNDED_CURRENT_ISSUES_PUBLIC_V2",
+  "source_archive_bytes": 149505,
+  "source_archive_members_verified": 40,
+  "source_archive_sha256": "384c037ecead9bd771b404f717a82a099f57ade629f705cf7bd0bcfa3ea9cf94",
+  "source_kind": "Authenticated current-only refresh after exact replacement qualification",
+  "source_production_run": "20261209T205615Z-a27dbba309",
+  "source_sha256": {
+    "champion_picks": "20200c420aafbdbfb91301211ab2f963491974372c58c75d1f04775100e936b3",
+    "current_team_winner_picks": "d9b2143c31b5962b95667bba8b20fd356717a66ff75ff67bfd83dafe96686e1b"
+  },
+  "upcoming_fixtures_today_plus_seven_pacific_dates": 15,
+  "wire_requests": 80
+}

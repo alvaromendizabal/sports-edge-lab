@@ -1,5 +1,5 @@
 {
-  "delivery_report_url": "https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-owner-20261209-return-closure/README.md",
+  "delivery_report_url": "https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-owner-20261209-qualified-owner-ce0eba3a2a7d/README.md",
   "latest_verified_return": {
     "report_url": "https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-owner-20261209-return-closure/README.md",
     "run_id": "20261209T205615Z-a27dbba309"
@@ -9,7 +9,7 @@
     "summary": "24 new fixed variants plus an earlier-week election were checked across all 42 populations. Five-day spreads improved from 100/181 to 101/181; one-day top five are 114, 113, 112, 112 and 111 out of 185. Exact T\u221215 leaders are unchanged. The one-game gain is observed; its week-bootstrap interval includes zero.",
     "title": "New reliability comparison: one additional five-day spread"
   },
-  "qualified_release_note": "The qualified 84c1 executable has now completed owner production. The completed run and its prior qualification are reported separately.",
+  "qualified_release_note": "The CE0 replacement passed exact native cold and warm qualification at 7/66 and final Space installation. The latest completed production remains 84c1 at 7/65.",
   "report_url": "https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-owner-20261209-price-reliability/README.md",
   "research": {
     "report_url": "https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-owner-20261209-covariance/README.md",
