@@ -1,0 +1,29 @@
+{
+  "sha256": "1beccb12bed5c7f4098af11f1b09ecd862220d234554f486aaaf0653fe8225b7",
+  "local_archive_readback": true,
+  "archive_member_hashes_verified": true,
+  "checkpoint": "20261209T032334Z-11da3e85c8",
+  "inputs_manifest_sha256": "dda43907c907aab3d336678033206855025e03bfce6da047477f006b7dce0a45",
+  "actual_issue_clocks_utc": [
+    "2026-12-09T02:14:35.729196+00:00",
+    "2026-12-09T02:19:53.117386+00:00",
+    "2026-12-09T04:02:28.708235+00:00",
+    "2026-12-09T04:03:08.207481+00:00",
+    "2026-12-09T04:04:56.250680+00:00"
+  ],
+  "early_one_day_or_hour_issues": 90,
+  "five_day_calls": 135,
+  "early_one_day_or_hour_fixture_count": 15,
+  "policy_replay_matches": 1122,
+  "policy_replay_checks": 1122,
+  "five_day_by_target": 9,
+  "source_digests": {
+    "early-reviewed-horizon-picks.csv": "cde971014d8fd688b1ded1c0f35d91590ad8633cfd3440de8cb7303cd71aeffc",
+    "archived-replay.json": "31047ceea97009c6e4ddcbc7aba000479d2b8086c3225ee41a1b0b2675c11703",
+    "issue_horizon_policies.py": "ac01cbd548e0a2b3c7adf5992e7ed074cf9b45fb63a56b4cb68aefe67b06ce8e",
+    "upcoming-five-day-reviewed.csv": "aaf837dc2024d7f2ebf7b8c54cb409989d7bf3c198a855d0a5487d5e7c5c2c80",
+    "upcoming-five-day-totals.csv": "fecac6db676b094c4ade94b9011639e47e5d0c52deeb1762b4d558c6dd666c4c",
+    "complete_strict_five_day.py": "05d0c65b3501dfc75550b147c79e3c8b6f93fc9d2e7c8c927998b4071227b38b",
+    "issue_residuals.py": "fd48359dbc57c4a148dab4b73097bd1d36c9097d2de775685e45832ffebcb7df"
+  }
+}
