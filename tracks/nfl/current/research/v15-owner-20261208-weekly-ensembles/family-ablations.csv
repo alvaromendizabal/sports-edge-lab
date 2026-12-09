@@ -1,0 +1,1009 @@
+population,deadline,market,without,full_correct,without_correct,graded,full_only,without_only,comparison_id
+nearest,T-15m,spread,Joint score,101,101,193,3,3,05e526450c6f
+nearest,T-15m,spread,Native residual,101,104,193,2,5,05e526450c6f
+nearest,T-15m,spread,Line movement,101,102,193,7,8,05e526450c6f
+nearest,T-15m,spread,Joint score,101,100,193,1,0,5d8e57dbec3d
+nearest,T-15m,spread,Native residual,101,101,193,1,1,5d8e57dbec3d
+nearest,T-15m,spread,Line movement,101,99,193,7,5,5d8e57dbec3d
+nearest,T-15m,spread,Joint score,100,101,193,3,4,72e8cc77bf67
+nearest,T-15m,spread,Native residual,100,103,193,2,5,72e8cc77bf67
+nearest,T-15m,spread,Line movement,100,102,193,7,9,72e8cc77bf67
+nearest,T-15m,spread,Joint score,101,100,193,2,1,12c2b4a739fe
+nearest,T-15m,spread,Native residual,101,102,193,2,3,12c2b4a739fe
+nearest,T-15m,spread,Line movement,101,100,193,6,5,12c2b4a739fe
+nearest,T-15m,spread,Joint score,99,101,193,3,5,7885596b9521
+nearest,T-15m,spread,Native residual,99,101,193,5,7,7885596b9521
+nearest,T-15m,spread,Line movement,99,100,193,7,8,7885596b9521
+nearest,T-15m,spread,Joint score,100,100,193,1,1,9bbe359f117b
+nearest,T-15m,spread,Native residual,100,100,193,1,1,9bbe359f117b
+nearest,T-15m,spread,Line movement,100,98,193,7,5,9bbe359f117b
+nearest,T-15m,spread,Joint score,101,101,193,3,3,c7d8f148bf33
+nearest,T-15m,spread,Native residual,101,101,193,4,4,c7d8f148bf33
+nearest,T-15m,spread,Line movement,101,100,193,9,8,c7d8f148bf33
+nearest,T-15m,spread,Joint score,100,101,193,1,2,459b6f714496
+nearest,T-15m,spread,Native residual,100,100,193,1,1,459b6f714496
+nearest,T-15m,spread,Line movement,100,99,193,6,5,459b6f714496
+nearest,T-15m,total,Joint score,103,100,193,13,10,05e526450c6f
+nearest,T-15m,total,Native residual,103,101,193,9,7,05e526450c6f
+nearest,T-15m,total,Line movement,103,104,193,11,12,05e526450c6f
+nearest,T-15m,total,Joint score,96,99,193,2,5,5d8e57dbec3d
+nearest,T-15m,total,Native residual,96,100,193,2,6,5d8e57dbec3d
+nearest,T-15m,total,Line movement,96,97,193,11,12,5d8e57dbec3d
+nearest,T-15m,total,Joint score,101,96,193,11,6,72e8cc77bf67
+nearest,T-15m,total,Native residual,101,103,193,7,9,72e8cc77bf67
+nearest,T-15m,total,Line movement,101,106,193,11,16,72e8cc77bf67
+nearest,T-15m,total,Joint score,96,98,193,2,4,12c2b4a739fe
+nearest,T-15m,total,Native residual,96,100,193,0,4,12c2b4a739fe
+nearest,T-15m,total,Line movement,96,98,193,8,10,12c2b4a739fe
+nearest,T-15m,total,Joint score,102,100,193,15,13,7885596b9521
+nearest,T-15m,total,Native residual,102,108,193,4,10,7885596b9521
+nearest,T-15m,total,Line movement,102,104,193,9,11,7885596b9521
+nearest,T-15m,total,Joint score,98,99,193,6,7,9bbe359f117b
+nearest,T-15m,total,Native residual,98,94,193,6,2,9bbe359f117b
+nearest,T-15m,total,Line movement,98,97,193,13,12,9bbe359f117b
+nearest,T-15m,total,Joint score,105,97,193,14,6,c7d8f148bf33
+nearest,T-15m,total,Native residual,105,103,193,10,8,c7d8f148bf33
+nearest,T-15m,total,Line movement,105,104,193,13,12,c7d8f148bf33
+nearest,T-15m,total,Joint score,97,99,193,2,4,459b6f714496
+nearest,T-15m,total,Native residual,97,99,193,3,5,459b6f714496
+nearest,T-15m,total,Line movement,97,98,193,11,12,459b6f714496
+nearest,T-15m,winner,Joint score,130,129,192,1,0,05e526450c6f
+nearest,T-15m,winner,Native residual,130,130,192,0,0,05e526450c6f
+nearest,T-15m,winner,Line movement,130,130,192,0,0,05e526450c6f
+nearest,T-15m,winner,Joint score,130,130,192,0,0,5d8e57dbec3d
+nearest,T-15m,winner,Native residual,130,130,192,0,0,5d8e57dbec3d
+nearest,T-15m,winner,Line movement,130,130,192,0,0,5d8e57dbec3d
+nearest,T-15m,winner,Joint score,130,130,192,0,0,72e8cc77bf67
+nearest,T-15m,winner,Native residual,130,130,192,0,0,72e8cc77bf67
+nearest,T-15m,winner,Line movement,130,130,192,0,0,72e8cc77bf67
+nearest,T-15m,winner,Joint score,130,130,192,0,0,12c2b4a739fe
+nearest,T-15m,winner,Native residual,130,130,192,0,0,12c2b4a739fe
+nearest,T-15m,winner,Line movement,130,130,192,0,0,12c2b4a739fe
+nearest,T-15m,winner,Joint score,130,130,192,0,0,7885596b9521
+nearest,T-15m,winner,Native residual,130,130,192,0,0,7885596b9521
+nearest,T-15m,winner,Line movement,130,130,192,0,0,7885596b9521
+nearest,T-15m,winner,Joint score,130,130,192,0,0,9bbe359f117b
+nearest,T-15m,winner,Native residual,130,130,192,0,0,9bbe359f117b
+nearest,T-15m,winner,Line movement,130,130,192,0,0,9bbe359f117b
+nearest,T-15m,winner,Joint score,130,130,192,0,0,c7d8f148bf33
+nearest,T-15m,winner,Native residual,130,130,192,0,0,c7d8f148bf33
+nearest,T-15m,winner,Line movement,130,130,192,0,0,c7d8f148bf33
+nearest,T-15m,winner,Joint score,130,130,192,0,0,459b6f714496
+nearest,T-15m,winner,Native residual,130,130,192,0,0,459b6f714496
+nearest,T-15m,winner,Line movement,130,130,192,0,0,459b6f714496
+nearest,T-1d,spread,Joint score,97,96,193,4,3,05e526450c6f
+nearest,T-1d,spread,Native residual,97,97,193,3,3,05e526450c6f
+nearest,T-1d,spread,Line movement,97,95,193,8,6,05e526450c6f
+nearest,T-1d,spread,Joint score,99,98,193,1,0,5d8e57dbec3d
+nearest,T-1d,spread,Native residual,99,95,193,4,0,5d8e57dbec3d
+nearest,T-1d,spread,Line movement,99,99,193,3,3,5d8e57dbec3d
+nearest,T-1d,spread,Joint score,95,95,193,3,3,72e8cc77bf67
+nearest,T-1d,spread,Native residual,95,97,193,3,5,72e8cc77bf67
+nearest,T-1d,spread,Line movement,95,96,193,7,8,72e8cc77bf67
+nearest,T-1d,spread,Joint score,98,98,193,0,0,12c2b4a739fe
+nearest,T-1d,spread,Native residual,98,100,193,0,2,12c2b4a739fe
+nearest,T-1d,spread,Line movement,98,96,193,4,2,12c2b4a739fe
+nearest,T-1d,spread,Joint score,99,96,193,5,2,7885596b9521
+nearest,T-1d,spread,Native residual,99,101,193,3,5,7885596b9521
+nearest,T-1d,spread,Line movement,99,101,193,3,5,7885596b9521
+nearest,T-1d,spread,Joint score,97,97,193,1,1,9bbe359f117b
+nearest,T-1d,spread,Native residual,97,97,193,2,2,9bbe359f117b
+nearest,T-1d,spread,Line movement,97,98,193,3,4,9bbe359f117b
+nearest,T-1d,spread,Joint score,96,96,193,2,2,c7d8f148bf33
+nearest,T-1d,spread,Native residual,96,97,193,3,4,c7d8f148bf33
+nearest,T-1d,spread,Line movement,96,97,193,6,7,c7d8f148bf33
+nearest,T-1d,spread,Joint score,97,98,193,1,2,459b6f714496
+nearest,T-1d,spread,Native residual,97,98,193,0,1,459b6f714496
+nearest,T-1d,spread,Line movement,97,95,193,3,1,459b6f714496
+nearest,T-1d,total,Joint score,104,96,193,11,3,05e526450c6f
+nearest,T-1d,total,Native residual,104,100,193,8,4,05e526450c6f
+nearest,T-1d,total,Line movement,104,105,193,8,9,05e526450c6f
+nearest,T-1d,total,Joint score,99,94,193,5,0,5d8e57dbec3d
+nearest,T-1d,total,Native residual,99,101,193,1,3,5d8e57dbec3d
+nearest,T-1d,total,Line movement,99,95,193,9,5,5d8e57dbec3d
+nearest,T-1d,total,Joint score,103,98,193,10,5,72e8cc77bf67
+nearest,T-1d,total,Native residual,103,99,193,7,3,72e8cc77bf67
+nearest,T-1d,total,Line movement,103,103,193,7,7,72e8cc77bf67
+nearest,T-1d,total,Joint score,97,94,193,5,2,12c2b4a739fe
+nearest,T-1d,total,Native residual,97,104,193,2,9,12c2b4a739fe
+nearest,T-1d,total,Line movement,97,96,193,8,7,12c2b4a739fe
+nearest,T-1d,total,Joint score,104,100,193,9,5,7885596b9521
+nearest,T-1d,total,Native residual,104,102,193,5,3,7885596b9521
+nearest,T-1d,total,Line movement,104,105,193,7,8,7885596b9521
+nearest,T-1d,total,Joint score,99,96,193,6,3,9bbe359f117b
+nearest,T-1d,total,Native residual,99,102,193,4,7,9bbe359f117b
+nearest,T-1d,total,Line movement,99,98,193,5,4,9bbe359f117b
+nearest,T-1d,total,Joint score,103,100,193,10,7,c7d8f148bf33
+nearest,T-1d,total,Native residual,103,102,193,3,2,c7d8f148bf33
+nearest,T-1d,total,Line movement,103,103,193,6,6,c7d8f148bf33
+nearest,T-1d,total,Joint score,99,95,193,7,3,459b6f714496
+nearest,T-1d,total,Native residual,99,101,193,5,7,459b6f714496
+nearest,T-1d,total,Line movement,99,99,193,6,6,459b6f714496
+nearest,T-1d,winner,Joint score,129,129,192,0,0,05e526450c6f
+nearest,T-1d,winner,Native residual,129,129,192,0,0,05e526450c6f
+nearest,T-1d,winner,Line movement,129,129,192,0,0,05e526450c6f
+nearest,T-1d,winner,Joint score,129,129,192,0,0,5d8e57dbec3d
+nearest,T-1d,winner,Native residual,129,129,192,0,0,5d8e57dbec3d
+nearest,T-1d,winner,Line movement,129,129,192,0,0,5d8e57dbec3d
+nearest,T-1d,winner,Joint score,129,129,192,0,0,72e8cc77bf67
+nearest,T-1d,winner,Native residual,129,129,192,0,0,72e8cc77bf67
+nearest,T-1d,winner,Line movement,129,129,192,0,0,72e8cc77bf67
+nearest,T-1d,winner,Joint score,129,129,192,0,0,12c2b4a739fe
+nearest,T-1d,winner,Native residual,129,129,192,0,0,12c2b4a739fe
+nearest,T-1d,winner,Line movement,129,129,192,0,0,12c2b4a739fe
+nearest,T-1d,winner,Joint score,129,129,192,0,0,7885596b9521
+nearest,T-1d,winner,Native residual,129,129,192,0,0,7885596b9521
+nearest,T-1d,winner,Line movement,129,129,192,0,0,7885596b9521
+nearest,T-1d,winner,Joint score,129,129,192,0,0,9bbe359f117b
+nearest,T-1d,winner,Native residual,129,129,192,0,0,9bbe359f117b
+nearest,T-1d,winner,Line movement,129,129,192,0,0,9bbe359f117b
+nearest,T-1d,winner,Joint score,129,129,192,0,0,c7d8f148bf33
+nearest,T-1d,winner,Native residual,129,129,192,0,0,c7d8f148bf33
+nearest,T-1d,winner,Line movement,129,129,192,0,0,c7d8f148bf33
+nearest,T-1d,winner,Joint score,129,129,192,0,0,459b6f714496
+nearest,T-1d,winner,Native residual,129,129,192,0,0,459b6f714496
+nearest,T-1d,winner,Line movement,129,129,192,0,0,459b6f714496
+nearest,T-1h,spread,Joint score,111,113,193,0,2,05e526450c6f
+nearest,T-1h,spread,Native residual,111,111,193,2,2,05e526450c6f
+nearest,T-1h,spread,Line movement,111,113,193,1,3,05e526450c6f
+nearest,T-1h,spread,Joint score,114,111,193,4,1,5d8e57dbec3d
+nearest,T-1h,spread,Native residual,114,113,193,1,0,5d8e57dbec3d
+nearest,T-1h,spread,Line movement,114,112,193,2,0,5d8e57dbec3d
+nearest,T-1h,spread,Joint score,111,113,193,0,2,72e8cc77bf67
+nearest,T-1h,spread,Native residual,111,111,193,2,2,72e8cc77bf67
+nearest,T-1h,spread,Line movement,111,113,193,1,3,72e8cc77bf67
+nearest,T-1h,spread,Joint score,115,111,193,4,0,12c2b4a739fe
+nearest,T-1h,spread,Native residual,115,114,193,1,0,12c2b4a739fe
+nearest,T-1h,spread,Line movement,115,112,193,3,0,12c2b4a739fe
+nearest,T-1h,spread,Joint score,111,111,193,1,1,7885596b9521
+nearest,T-1h,spread,Native residual,111,110,193,2,1,7885596b9521
+nearest,T-1h,spread,Line movement,111,112,193,0,1,7885596b9521
+nearest,T-1h,spread,Joint score,113,110,193,4,1,9bbe359f117b
+nearest,T-1h,spread,Native residual,113,111,193,2,0,9bbe359f117b
+nearest,T-1h,spread,Line movement,113,113,193,0,0,9bbe359f117b
+nearest,T-1h,spread,Joint score,111,110,193,2,1,c7d8f148bf33
+nearest,T-1h,spread,Native residual,111,110,193,2,1,c7d8f148bf33
+nearest,T-1h,spread,Line movement,111,113,193,0,2,c7d8f148bf33
+nearest,T-1h,spread,Joint score,114,111,193,4,1,459b6f714496
+nearest,T-1h,spread,Native residual,114,112,193,2,0,459b6f714496
+nearest,T-1h,spread,Line movement,114,112,193,2,0,459b6f714496
+nearest,T-1h,total,Joint score,112,108,193,5,1,05e526450c6f
+nearest,T-1h,total,Native residual,112,111,193,3,2,05e526450c6f
+nearest,T-1h,total,Line movement,112,113,193,3,4,05e526450c6f
+nearest,T-1h,total,Joint score,105,109,193,1,5,5d8e57dbec3d
+nearest,T-1h,total,Native residual,105,106,193,0,1,5d8e57dbec3d
+nearest,T-1h,total,Line movement,105,110,193,1,6,5d8e57dbec3d
+nearest,T-1h,total,Joint score,112,110,193,4,2,72e8cc77bf67
+nearest,T-1h,total,Native residual,112,111,193,3,2,72e8cc77bf67
+nearest,T-1h,total,Line movement,112,113,193,3,4,72e8cc77bf67
+nearest,T-1h,total,Joint score,105,109,193,0,4,12c2b4a739fe
+nearest,T-1h,total,Native residual,105,108,193,1,4,12c2b4a739fe
+nearest,T-1h,total,Line movement,105,110,193,2,7,12c2b4a739fe
+nearest,T-1h,total,Joint score,113,111,193,4,2,7885596b9521
+nearest,T-1h,total,Native residual,113,112,193,2,1,7885596b9521
+nearest,T-1h,total,Line movement,113,114,193,4,5,7885596b9521
+nearest,T-1h,total,Joint score,106,107,193,2,3,9bbe359f117b
+nearest,T-1h,total,Native residual,106,108,193,0,2,9bbe359f117b
+nearest,T-1h,total,Line movement,106,110,193,2,6,9bbe359f117b
+nearest,T-1h,total,Joint score,112,110,193,4,2,c7d8f148bf33
+nearest,T-1h,total,Native residual,112,112,193,2,2,c7d8f148bf33
+nearest,T-1h,total,Line movement,112,114,193,2,4,c7d8f148bf33
+nearest,T-1h,total,Joint score,105,109,193,1,5,459b6f714496
+nearest,T-1h,total,Native residual,105,107,193,0,2,459b6f714496
+nearest,T-1h,total,Line movement,105,111,193,1,7,459b6f714496
+nearest,T-1h,winner,Joint score,128,129,192,0,1,05e526450c6f
+nearest,T-1h,winner,Native residual,128,128,192,0,0,05e526450c6f
+nearest,T-1h,winner,Line movement,128,128,192,0,0,05e526450c6f
+nearest,T-1h,winner,Joint score,128,128,192,0,0,5d8e57dbec3d
+nearest,T-1h,winner,Native residual,128,128,192,0,0,5d8e57dbec3d
+nearest,T-1h,winner,Line movement,128,128,192,0,0,5d8e57dbec3d
+nearest,T-1h,winner,Joint score,128,129,192,0,1,72e8cc77bf67
+nearest,T-1h,winner,Native residual,128,128,192,0,0,72e8cc77bf67
+nearest,T-1h,winner,Line movement,128,128,192,0,0,72e8cc77bf67
+nearest,T-1h,winner,Joint score,128,128,192,0,0,12c2b4a739fe
+nearest,T-1h,winner,Native residual,128,128,192,0,0,12c2b4a739fe
+nearest,T-1h,winner,Line movement,128,128,192,0,0,12c2b4a739fe
+nearest,T-1h,winner,Joint score,128,129,192,0,1,7885596b9521
+nearest,T-1h,winner,Native residual,128,128,192,0,0,7885596b9521
+nearest,T-1h,winner,Line movement,128,128,192,0,0,7885596b9521
+nearest,T-1h,winner,Joint score,128,128,192,0,0,9bbe359f117b
+nearest,T-1h,winner,Native residual,128,128,192,0,0,9bbe359f117b
+nearest,T-1h,winner,Line movement,128,128,192,0,0,9bbe359f117b
+nearest,T-1h,winner,Joint score,128,129,192,0,1,c7d8f148bf33
+nearest,T-1h,winner,Native residual,128,128,192,0,0,c7d8f148bf33
+nearest,T-1h,winner,Line movement,128,128,192,0,0,c7d8f148bf33
+nearest,T-1h,winner,Joint score,128,128,192,0,0,459b6f714496
+nearest,T-1h,winner,Native residual,128,128,192,0,0,459b6f714496
+nearest,T-1h,winner,Line movement,128,128,192,0,0,459b6f714496
+nearest,T-5d,spread,Joint score,93,84,193,12,3,05e526450c6f
+nearest,T-5d,spread,Native residual,93,93,193,4,4,05e526450c6f
+nearest,T-5d,spread,Line movement,93,100,193,10,17,05e526450c6f
+nearest,T-5d,spread,Joint score,91,85,193,8,2,5d8e57dbec3d
+nearest,T-5d,spread,Native residual,91,92,193,2,3,5d8e57dbec3d
+nearest,T-5d,spread,Line movement,91,97,193,7,13,5d8e57dbec3d
+nearest,T-5d,spread,Joint score,90,85,193,9,4,72e8cc77bf67
+nearest,T-5d,spread,Native residual,90,91,193,2,3,72e8cc77bf67
+nearest,T-5d,spread,Line movement,90,100,193,10,20,72e8cc77bf67
+nearest,T-5d,spread,Joint score,89,88,193,6,5,12c2b4a739fe
+nearest,T-5d,spread,Native residual,89,90,193,2,3,12c2b4a739fe
+nearest,T-5d,spread,Line movement,89,99,193,4,14,12c2b4a739fe
+nearest,T-5d,spread,Joint score,89,85,193,8,4,7885596b9521
+nearest,T-5d,spread,Native residual,89,91,193,3,5,7885596b9521
+nearest,T-5d,spread,Line movement,89,96,193,8,15,7885596b9521
+nearest,T-5d,spread,Joint score,90,86,193,5,1,9bbe359f117b
+nearest,T-5d,spread,Native residual,90,91,193,2,3,9bbe359f117b
+nearest,T-5d,spread,Line movement,90,98,193,6,14,9bbe359f117b
+nearest,T-5d,spread,Joint score,90,86,193,5,1,c7d8f148bf33
+nearest,T-5d,spread,Native residual,90,92,193,1,3,c7d8f148bf33
+nearest,T-5d,spread,Line movement,90,95,193,12,17,c7d8f148bf33
+nearest,T-5d,spread,Joint score,89,88,193,3,2,459b6f714496
+nearest,T-5d,spread,Native residual,89,91,193,0,2,459b6f714496
+nearest,T-5d,spread,Line movement,89,97,193,6,14,459b6f714496
+nearest,T-5d,total,Joint score,97,96,193,2,1,05e526450c6f
+nearest,T-5d,total,Native residual,97,97,193,4,4,05e526450c6f
+nearest,T-5d,total,Line movement,97,98,193,17,18,05e526450c6f
+nearest,T-5d,total,Joint score,98,101,193,1,4,5d8e57dbec3d
+nearest,T-5d,total,Native residual,98,96,193,4,2,5d8e57dbec3d
+nearest,T-5d,total,Line movement,98,102,193,11,15,5d8e57dbec3d
+nearest,T-5d,total,Joint score,100,100,193,2,2,72e8cc77bf67
+nearest,T-5d,total,Native residual,100,97,193,5,2,72e8cc77bf67
+nearest,T-5d,total,Line movement,100,100,193,19,19,72e8cc77bf67
+nearest,T-5d,total,Joint score,99,99,193,0,0,12c2b4a739fe
+nearest,T-5d,total,Native residual,99,98,193,2,1,12c2b4a739fe
+nearest,T-5d,total,Line movement,99,102,193,15,18,12c2b4a739fe
+nearest,T-5d,total,Joint score,99,100,193,1,2,7885596b9521
+nearest,T-5d,total,Native residual,99,98,193,5,4,7885596b9521
+nearest,T-5d,total,Line movement,99,99,193,18,18,7885596b9521
+nearest,T-5d,total,Joint score,99,100,193,0,1,9bbe359f117b
+nearest,T-5d,total,Native residual,99,98,193,2,1,9bbe359f117b
+nearest,T-5d,total,Line movement,99,104,193,13,18,9bbe359f117b
+nearest,T-5d,total,Joint score,100,100,193,1,1,c7d8f148bf33
+nearest,T-5d,total,Native residual,100,98,193,4,2,c7d8f148bf33
+nearest,T-5d,total,Line movement,100,102,193,19,21,c7d8f148bf33
+nearest,T-5d,total,Joint score,98,99,193,0,1,459b6f714496
+nearest,T-5d,total,Native residual,98,98,193,2,2,459b6f714496
+nearest,T-5d,total,Line movement,98,103,193,11,16,459b6f714496
+nearest,T-5d,winner,Joint score,127,127,192,0,0,05e526450c6f
+nearest,T-5d,winner,Native residual,127,127,192,0,0,05e526450c6f
+nearest,T-5d,winner,Line movement,127,131,192,2,6,05e526450c6f
+nearest,T-5d,winner,Joint score,127,127,192,0,0,5d8e57dbec3d
+nearest,T-5d,winner,Native residual,127,127,192,0,0,5d8e57dbec3d
+nearest,T-5d,winner,Line movement,127,129,192,1,3,5d8e57dbec3d
+nearest,T-5d,winner,Joint score,127,127,192,0,0,72e8cc77bf67
+nearest,T-5d,winner,Native residual,127,127,192,0,0,72e8cc77bf67
+nearest,T-5d,winner,Line movement,127,129,192,1,3,72e8cc77bf67
+nearest,T-5d,winner,Joint score,127,127,192,0,0,12c2b4a739fe
+nearest,T-5d,winner,Native residual,127,127,192,0,0,12c2b4a739fe
+nearest,T-5d,winner,Line movement,127,126,192,1,0,12c2b4a739fe
+nearest,T-5d,winner,Joint score,127,127,192,0,0,7885596b9521
+nearest,T-5d,winner,Native residual,127,127,192,0,0,7885596b9521
+nearest,T-5d,winner,Line movement,127,130,192,2,5,7885596b9521
+nearest,T-5d,winner,Joint score,127,127,192,0,0,9bbe359f117b
+nearest,T-5d,winner,Native residual,127,127,192,0,0,9bbe359f117b
+nearest,T-5d,winner,Line movement,127,127,192,1,1,9bbe359f117b
+nearest,T-5d,winner,Joint score,127,127,192,0,0,c7d8f148bf33
+nearest,T-5d,winner,Native residual,127,127,192,0,0,c7d8f148bf33
+nearest,T-5d,winner,Line movement,127,127,192,1,1,c7d8f148bf33
+nearest,T-5d,winner,Joint score,127,127,192,0,0,459b6f714496
+nearest,T-5d,winner,Native residual,127,127,192,0,0,459b6f714496
+nearest,T-5d,winner,Line movement,127,127,192,0,0,459b6f714496
+ontime-first,T-15m,spread,Joint score,101,101,193,3,3,05e526450c6f
+ontime-first,T-15m,spread,Native residual,101,104,193,2,5,05e526450c6f
+ontime-first,T-15m,spread,Line movement,101,102,193,7,8,05e526450c6f
+ontime-first,T-15m,spread,Joint score,101,100,193,1,0,5d8e57dbec3d
+ontime-first,T-15m,spread,Native residual,101,101,193,1,1,5d8e57dbec3d
+ontime-first,T-15m,spread,Line movement,101,99,193,7,5,5d8e57dbec3d
+ontime-first,T-15m,spread,Joint score,100,101,193,3,4,72e8cc77bf67
+ontime-first,T-15m,spread,Native residual,100,103,193,2,5,72e8cc77bf67
+ontime-first,T-15m,spread,Line movement,100,102,193,7,9,72e8cc77bf67
+ontime-first,T-15m,spread,Joint score,101,100,193,2,1,12c2b4a739fe
+ontime-first,T-15m,spread,Native residual,101,102,193,2,3,12c2b4a739fe
+ontime-first,T-15m,spread,Line movement,101,100,193,6,5,12c2b4a739fe
+ontime-first,T-15m,spread,Joint score,99,101,193,3,5,7885596b9521
+ontime-first,T-15m,spread,Native residual,99,101,193,5,7,7885596b9521
+ontime-first,T-15m,spread,Line movement,99,100,193,7,8,7885596b9521
+ontime-first,T-15m,spread,Joint score,100,100,193,1,1,9bbe359f117b
+ontime-first,T-15m,spread,Native residual,100,100,193,1,1,9bbe359f117b
+ontime-first,T-15m,spread,Line movement,100,98,193,7,5,9bbe359f117b
+ontime-first,T-15m,spread,Joint score,101,101,193,3,3,c7d8f148bf33
+ontime-first,T-15m,spread,Native residual,101,101,193,4,4,c7d8f148bf33
+ontime-first,T-15m,spread,Line movement,101,100,193,9,8,c7d8f148bf33
+ontime-first,T-15m,spread,Joint score,100,101,193,1,2,459b6f714496
+ontime-first,T-15m,spread,Native residual,100,100,193,1,1,459b6f714496
+ontime-first,T-15m,spread,Line movement,100,99,193,6,5,459b6f714496
+ontime-first,T-15m,total,Joint score,103,100,193,13,10,05e526450c6f
+ontime-first,T-15m,total,Native residual,103,101,193,9,7,05e526450c6f
+ontime-first,T-15m,total,Line movement,103,104,193,11,12,05e526450c6f
+ontime-first,T-15m,total,Joint score,96,99,193,2,5,5d8e57dbec3d
+ontime-first,T-15m,total,Native residual,96,100,193,2,6,5d8e57dbec3d
+ontime-first,T-15m,total,Line movement,96,97,193,11,12,5d8e57dbec3d
+ontime-first,T-15m,total,Joint score,101,96,193,11,6,72e8cc77bf67
+ontime-first,T-15m,total,Native residual,101,103,193,7,9,72e8cc77bf67
+ontime-first,T-15m,total,Line movement,101,106,193,11,16,72e8cc77bf67
+ontime-first,T-15m,total,Joint score,96,98,193,2,4,12c2b4a739fe
+ontime-first,T-15m,total,Native residual,96,100,193,0,4,12c2b4a739fe
+ontime-first,T-15m,total,Line movement,96,98,193,8,10,12c2b4a739fe
+ontime-first,T-15m,total,Joint score,102,100,193,15,13,7885596b9521
+ontime-first,T-15m,total,Native residual,102,108,193,4,10,7885596b9521
+ontime-first,T-15m,total,Line movement,102,104,193,9,11,7885596b9521
+ontime-first,T-15m,total,Joint score,98,99,193,6,7,9bbe359f117b
+ontime-first,T-15m,total,Native residual,98,94,193,6,2,9bbe359f117b
+ontime-first,T-15m,total,Line movement,98,97,193,13,12,9bbe359f117b
+ontime-first,T-15m,total,Joint score,105,97,193,14,6,c7d8f148bf33
+ontime-first,T-15m,total,Native residual,105,103,193,10,8,c7d8f148bf33
+ontime-first,T-15m,total,Line movement,105,104,193,13,12,c7d8f148bf33
+ontime-first,T-15m,total,Joint score,97,99,193,2,4,459b6f714496
+ontime-first,T-15m,total,Native residual,97,99,193,3,5,459b6f714496
+ontime-first,T-15m,total,Line movement,97,98,193,11,12,459b6f714496
+ontime-first,T-15m,winner,Joint score,130,129,192,1,0,05e526450c6f
+ontime-first,T-15m,winner,Native residual,130,130,192,0,0,05e526450c6f
+ontime-first,T-15m,winner,Line movement,130,130,192,0,0,05e526450c6f
+ontime-first,T-15m,winner,Joint score,130,130,192,0,0,5d8e57dbec3d
+ontime-first,T-15m,winner,Native residual,130,130,192,0,0,5d8e57dbec3d
+ontime-first,T-15m,winner,Line movement,130,130,192,0,0,5d8e57dbec3d
+ontime-first,T-15m,winner,Joint score,130,130,192,0,0,72e8cc77bf67
+ontime-first,T-15m,winner,Native residual,130,130,192,0,0,72e8cc77bf67
+ontime-first,T-15m,winner,Line movement,130,130,192,0,0,72e8cc77bf67
+ontime-first,T-15m,winner,Joint score,130,130,192,0,0,12c2b4a739fe
+ontime-first,T-15m,winner,Native residual,130,130,192,0,0,12c2b4a739fe
+ontime-first,T-15m,winner,Line movement,130,130,192,0,0,12c2b4a739fe
+ontime-first,T-15m,winner,Joint score,130,130,192,0,0,7885596b9521
+ontime-first,T-15m,winner,Native residual,130,130,192,0,0,7885596b9521
+ontime-first,T-15m,winner,Line movement,130,130,192,0,0,7885596b9521
+ontime-first,T-15m,winner,Joint score,130,130,192,0,0,9bbe359f117b
+ontime-first,T-15m,winner,Native residual,130,130,192,0,0,9bbe359f117b
+ontime-first,T-15m,winner,Line movement,130,130,192,0,0,9bbe359f117b
+ontime-first,T-15m,winner,Joint score,130,130,192,0,0,c7d8f148bf33
+ontime-first,T-15m,winner,Native residual,130,130,192,0,0,c7d8f148bf33
+ontime-first,T-15m,winner,Line movement,130,130,192,0,0,c7d8f148bf33
+ontime-first,T-15m,winner,Joint score,130,130,192,0,0,459b6f714496
+ontime-first,T-15m,winner,Native residual,130,130,192,0,0,459b6f714496
+ontime-first,T-15m,winner,Line movement,130,130,192,0,0,459b6f714496
+ontime-first,T-1d,spread,Joint score,101,98,193,4,1,05e526450c6f
+ontime-first,T-1d,spread,Native residual,101,98,193,5,2,05e526450c6f
+ontime-first,T-1d,spread,Line movement,101,95,193,9,3,05e526450c6f
+ontime-first,T-1d,spread,Joint score,100,98,193,2,0,5d8e57dbec3d
+ontime-first,T-1d,spread,Native residual,100,98,193,3,1,5d8e57dbec3d
+ontime-first,T-1d,spread,Line movement,100,98,193,3,1,5d8e57dbec3d
+ontime-first,T-1d,spread,Joint score,96,98,193,1,3,72e8cc77bf67
+ontime-first,T-1d,spread,Native residual,96,97,193,2,3,72e8cc77bf67
+ontime-first,T-1d,spread,Line movement,96,97,193,7,8,72e8cc77bf67
+ontime-first,T-1d,spread,Joint score,100,99,193,2,1,12c2b4a739fe
+ontime-first,T-1d,spread,Native residual,100,101,193,0,1,12c2b4a739fe
+ontime-first,T-1d,spread,Line movement,100,96,193,4,0,12c2b4a739fe
+ontime-first,T-1d,spread,Joint score,101,98,193,4,1,7885596b9521
+ontime-first,T-1d,spread,Native residual,101,101,193,3,3,7885596b9521
+ontime-first,T-1d,spread,Line movement,101,101,193,5,5,7885596b9521
+ontime-first,T-1d,spread,Joint score,99,97,193,2,0,9bbe359f117b
+ontime-first,T-1d,spread,Native residual,99,100,193,1,2,9bbe359f117b
+ontime-first,T-1d,spread,Line movement,99,98,193,4,3,9bbe359f117b
+ontime-first,T-1d,spread,Joint score,99,98,193,2,1,c7d8f148bf33
+ontime-first,T-1d,spread,Native residual,99,100,193,2,3,c7d8f148bf33
+ontime-first,T-1d,spread,Line movement,99,100,193,6,7,c7d8f148bf33
+ontime-first,T-1d,spread,Joint score,100,99,193,2,1,459b6f714496
+ontime-first,T-1d,spread,Native residual,100,99,193,1,0,459b6f714496
+ontime-first,T-1d,spread,Line movement,100,96,193,4,0,459b6f714496
+ontime-first,T-1d,total,Joint score,102,101,193,4,3,05e526450c6f
+ontime-first,T-1d,total,Native residual,102,100,193,6,4,05e526450c6f
+ontime-first,T-1d,total,Line movement,102,105,193,4,7,05e526450c6f
+ontime-first,T-1d,total,Joint score,96,95,193,2,1,5d8e57dbec3d
+ontime-first,T-1d,total,Native residual,96,98,193,0,2,5d8e57dbec3d
+ontime-first,T-1d,total,Line movement,96,95,193,3,2,5d8e57dbec3d
+ontime-first,T-1d,total,Joint score,105,100,193,8,3,72e8cc77bf67
+ontime-first,T-1d,total,Native residual,105,101,193,6,2,72e8cc77bf67
+ontime-first,T-1d,total,Line movement,105,106,193,4,5,72e8cc77bf67
+ontime-first,T-1d,total,Joint score,95,94,193,3,2,12c2b4a739fe
+ontime-first,T-1d,total,Native residual,95,99,193,2,6,12c2b4a739fe
+ontime-first,T-1d,total,Line movement,95,95,193,4,4,12c2b4a739fe
+ontime-first,T-1d,total,Joint score,103,99,193,8,4,7885596b9521
+ontime-first,T-1d,total,Native residual,103,100,193,4,1,7885596b9521
+ontime-first,T-1d,total,Line movement,103,104,193,3,4,7885596b9521
+ontime-first,T-1d,total,Joint score,97,97,193,3,3,9bbe359f117b
+ontime-first,T-1d,total,Native residual,97,99,193,2,4,9bbe359f117b
+ontime-first,T-1d,total,Line movement,97,97,193,3,3,9bbe359f117b
+ontime-first,T-1d,total,Joint score,101,98,193,7,4,c7d8f148bf33
+ontime-first,T-1d,total,Native residual,101,99,193,3,1,c7d8f148bf33
+ontime-first,T-1d,total,Line movement,101,103,193,3,5,c7d8f148bf33
+ontime-first,T-1d,total,Joint score,98,96,193,4,2,459b6f714496
+ontime-first,T-1d,total,Native residual,98,99,193,3,4,459b6f714496
+ontime-first,T-1d,total,Line movement,98,98,193,3,3,459b6f714496
+ontime-first,T-1d,winner,Joint score,128,128,192,0,0,05e526450c6f
+ontime-first,T-1d,winner,Native residual,128,128,192,0,0,05e526450c6f
+ontime-first,T-1d,winner,Line movement,128,128,192,0,0,05e526450c6f
+ontime-first,T-1d,winner,Joint score,128,128,192,0,0,5d8e57dbec3d
+ontime-first,T-1d,winner,Native residual,128,128,192,0,0,5d8e57dbec3d
+ontime-first,T-1d,winner,Line movement,128,128,192,0,0,5d8e57dbec3d
+ontime-first,T-1d,winner,Joint score,128,128,192,0,0,72e8cc77bf67
+ontime-first,T-1d,winner,Native residual,128,128,192,0,0,72e8cc77bf67
+ontime-first,T-1d,winner,Line movement,128,128,192,0,0,72e8cc77bf67
+ontime-first,T-1d,winner,Joint score,128,128,192,0,0,12c2b4a739fe
+ontime-first,T-1d,winner,Native residual,128,128,192,0,0,12c2b4a739fe
+ontime-first,T-1d,winner,Line movement,128,128,192,0,0,12c2b4a739fe
+ontime-first,T-1d,winner,Joint score,128,128,192,0,0,7885596b9521
+ontime-first,T-1d,winner,Native residual,128,128,192,0,0,7885596b9521
+ontime-first,T-1d,winner,Line movement,128,128,192,0,0,7885596b9521
+ontime-first,T-1d,winner,Joint score,128,128,192,0,0,9bbe359f117b
+ontime-first,T-1d,winner,Native residual,128,128,192,0,0,9bbe359f117b
+ontime-first,T-1d,winner,Line movement,128,128,192,0,0,9bbe359f117b
+ontime-first,T-1d,winner,Joint score,128,128,192,0,0,c7d8f148bf33
+ontime-first,T-1d,winner,Native residual,128,128,192,0,0,c7d8f148bf33
+ontime-first,T-1d,winner,Line movement,128,128,192,0,0,c7d8f148bf33
+ontime-first,T-1d,winner,Joint score,128,128,192,0,0,459b6f714496
+ontime-first,T-1d,winner,Native residual,128,128,192,0,0,459b6f714496
+ontime-first,T-1d,winner,Line movement,128,128,192,0,0,459b6f714496
+ontime-first,T-1h,spread,Joint score,110,114,193,0,4,05e526450c6f
+ontime-first,T-1h,spread,Native residual,110,112,193,1,3,05e526450c6f
+ontime-first,T-1h,spread,Line movement,110,111,193,1,2,05e526450c6f
+ontime-first,T-1h,spread,Joint score,115,111,193,4,0,5d8e57dbec3d
+ontime-first,T-1h,spread,Native residual,115,114,193,1,0,5d8e57dbec3d
+ontime-first,T-1h,spread,Line movement,115,113,193,2,0,5d8e57dbec3d
+ontime-first,T-1h,spread,Joint score,112,114,193,2,4,72e8cc77bf67
+ontime-first,T-1h,spread,Native residual,112,112,193,1,1,72e8cc77bf67
+ontime-first,T-1h,spread,Line movement,112,111,193,3,2,72e8cc77bf67
+ontime-first,T-1h,spread,Joint score,115,111,193,4,0,12c2b4a739fe
+ontime-first,T-1h,spread,Native residual,115,114,193,1,0,12c2b4a739fe
+ontime-first,T-1h,spread,Line movement,115,112,193,3,0,12c2b4a739fe
+ontime-first,T-1h,spread,Joint score,111,109,193,3,1,7885596b9521
+ontime-first,T-1h,spread,Native residual,111,111,193,1,1,7885596b9521
+ontime-first,T-1h,spread,Line movement,111,113,193,0,2,7885596b9521
+ontime-first,T-1h,spread,Joint score,114,112,193,4,2,9bbe359f117b
+ontime-first,T-1h,spread,Native residual,114,113,193,1,0,9bbe359f117b
+ontime-first,T-1h,spread,Line movement,114,111,193,3,0,9bbe359f117b
+ontime-first,T-1h,spread,Joint score,111,110,193,3,2,c7d8f148bf33
+ontime-first,T-1h,spread,Native residual,111,111,193,1,1,c7d8f148bf33
+ontime-first,T-1h,spread,Line movement,111,112,193,0,1,c7d8f148bf33
+ontime-first,T-1h,spread,Joint score,115,112,193,4,1,459b6f714496
+ontime-first,T-1h,spread,Native residual,115,113,193,2,0,459b6f714496
+ontime-first,T-1h,spread,Line movement,115,111,193,4,0,459b6f714496
+ontime-first,T-1h,total,Joint score,110,110,193,2,2,05e526450c6f
+ontime-first,T-1h,total,Native residual,110,110,193,1,1,05e526450c6f
+ontime-first,T-1h,total,Line movement,110,111,193,2,3,05e526450c6f
+ontime-first,T-1h,total,Joint score,106,109,193,1,4,5d8e57dbec3d
+ontime-first,T-1h,total,Native residual,106,107,193,1,2,5d8e57dbec3d
+ontime-first,T-1h,total,Line movement,106,108,193,1,3,5d8e57dbec3d
+ontime-first,T-1h,total,Joint score,112,111,193,1,0,72e8cc77bf67
+ontime-first,T-1h,total,Native residual,112,108,193,4,0,72e8cc77bf67
+ontime-first,T-1h,total,Line movement,112,110,193,5,3,72e8cc77bf67
+ontime-first,T-1h,total,Joint score,105,109,193,1,5,12c2b4a739fe
+ontime-first,T-1h,total,Native residual,105,108,193,0,3,12c2b4a739fe
+ontime-first,T-1h,total,Line movement,105,110,193,0,5,12c2b4a739fe
+ontime-first,T-1h,total,Joint score,111,111,193,2,2,7885596b9521
+ontime-first,T-1h,total,Native residual,111,109,193,2,0,7885596b9521
+ontime-first,T-1h,total,Line movement,111,112,193,3,4,7885596b9521
+ontime-first,T-1h,total,Joint score,107,109,193,2,4,9bbe359f117b
+ontime-first,T-1h,total,Native residual,107,108,193,0,1,9bbe359f117b
+ontime-first,T-1h,total,Line movement,107,109,193,1,3,9bbe359f117b
+ontime-first,T-1h,total,Joint score,111,112,193,2,3,c7d8f148bf33
+ontime-first,T-1h,total,Native residual,111,111,193,1,1,c7d8f148bf33
+ontime-first,T-1h,total,Line movement,111,110,193,4,3,c7d8f148bf33
+ontime-first,T-1h,total,Joint score,107,109,193,2,4,459b6f714496
+ontime-first,T-1h,total,Native residual,107,108,193,0,1,459b6f714496
+ontime-first,T-1h,total,Line movement,107,108,193,2,3,459b6f714496
+ontime-first,T-1h,winner,Joint score,127,128,192,0,1,05e526450c6f
+ontime-first,T-1h,winner,Native residual,127,126,192,1,0,05e526450c6f
+ontime-first,T-1h,winner,Line movement,127,126,192,1,0,05e526450c6f
+ontime-first,T-1h,winner,Joint score,127,127,192,0,0,5d8e57dbec3d
+ontime-first,T-1h,winner,Native residual,127,127,192,0,0,5d8e57dbec3d
+ontime-first,T-1h,winner,Line movement,127,127,192,0,0,5d8e57dbec3d
+ontime-first,T-1h,winner,Joint score,127,128,192,0,1,72e8cc77bf67
+ontime-first,T-1h,winner,Native residual,127,126,192,1,0,72e8cc77bf67
+ontime-first,T-1h,winner,Line movement,127,126,192,1,0,72e8cc77bf67
+ontime-first,T-1h,winner,Joint score,127,127,192,0,0,12c2b4a739fe
+ontime-first,T-1h,winner,Native residual,127,127,192,0,0,12c2b4a739fe
+ontime-first,T-1h,winner,Line movement,127,127,192,0,0,12c2b4a739fe
+ontime-first,T-1h,winner,Joint score,127,128,192,0,1,7885596b9521
+ontime-first,T-1h,winner,Native residual,127,126,192,1,0,7885596b9521
+ontime-first,T-1h,winner,Line movement,127,126,192,1,0,7885596b9521
+ontime-first,T-1h,winner,Joint score,127,127,192,0,0,9bbe359f117b
+ontime-first,T-1h,winner,Native residual,127,127,192,0,0,9bbe359f117b
+ontime-first,T-1h,winner,Line movement,127,127,192,0,0,9bbe359f117b
+ontime-first,T-1h,winner,Joint score,127,128,192,0,1,c7d8f148bf33
+ontime-first,T-1h,winner,Native residual,127,126,192,1,0,c7d8f148bf33
+ontime-first,T-1h,winner,Line movement,127,126,192,1,0,c7d8f148bf33
+ontime-first,T-1h,winner,Joint score,127,127,192,0,0,459b6f714496
+ontime-first,T-1h,winner,Native residual,127,127,192,0,0,459b6f714496
+ontime-first,T-1h,winner,Line movement,127,127,192,0,0,459b6f714496
+ontime-first,T-5d,spread,Joint score,91,82,193,13,4,05e526450c6f
+ontime-first,T-5d,spread,Native residual,91,94,193,5,8,05e526450c6f
+ontime-first,T-5d,spread,Line movement,91,103,193,7,19,05e526450c6f
+ontime-first,T-5d,spread,Joint score,90,85,193,9,4,5d8e57dbec3d
+ontime-first,T-5d,spread,Native residual,90,90,193,2,2,5d8e57dbec3d
+ontime-first,T-5d,spread,Line movement,90,99,193,7,16,5d8e57dbec3d
+ontime-first,T-5d,spread,Joint score,92,84,193,12,4,72e8cc77bf67
+ontime-first,T-5d,spread,Native residual,92,89,193,5,2,72e8cc77bf67
+ontime-first,T-5d,spread,Line movement,92,104,193,9,21,72e8cc77bf67
+ontime-first,T-5d,spread,Joint score,89,87,193,7,5,12c2b4a739fe
+ontime-first,T-5d,spread,Native residual,89,88,193,2,1,12c2b4a739fe
+ontime-first,T-5d,spread,Line movement,89,99,193,5,15,12c2b4a739fe
+ontime-first,T-5d,spread,Joint score,89,83,193,10,4,7885596b9521
+ontime-first,T-5d,spread,Native residual,89,89,193,6,6,7885596b9521
+ontime-first,T-5d,spread,Line movement,89,97,193,7,15,7885596b9521
+ontime-first,T-5d,spread,Joint score,89,85,193,6,2,9bbe359f117b
+ontime-first,T-5d,spread,Native residual,89,89,193,2,2,9bbe359f117b
+ontime-first,T-5d,spread,Line movement,89,97,193,7,15,9bbe359f117b
+ontime-first,T-5d,spread,Joint score,90,85,193,8,3,c7d8f148bf33
+ontime-first,T-5d,spread,Native residual,90,90,193,4,4,c7d8f148bf33
+ontime-first,T-5d,spread,Line movement,90,95,193,10,15,c7d8f148bf33
+ontime-first,T-5d,spread,Joint score,89,87,193,3,1,459b6f714496
+ontime-first,T-5d,spread,Native residual,89,89,193,0,0,459b6f714496
+ontime-first,T-5d,spread,Line movement,89,95,193,8,14,459b6f714496
+ontime-first,T-5d,total,Joint score,96,99,193,1,4,05e526450c6f
+ontime-first,T-5d,total,Native residual,96,98,193,1,3,05e526450c6f
+ontime-first,T-5d,total,Line movement,96,102,193,14,20,05e526450c6f
+ontime-first,T-5d,total,Joint score,97,98,193,2,3,5d8e57dbec3d
+ontime-first,T-5d,total,Native residual,97,97,193,1,1,5d8e57dbec3d
+ontime-first,T-5d,total,Line movement,97,103,193,10,16,5d8e57dbec3d
+ontime-first,T-5d,total,Joint score,100,101,193,3,4,72e8cc77bf67
+ontime-first,T-5d,total,Native residual,100,97,193,5,2,72e8cc77bf67
+ontime-first,T-5d,total,Line movement,100,101,193,18,19,72e8cc77bf67
+ontime-first,T-5d,total,Joint score,100,100,193,1,1,12c2b4a739fe
+ontime-first,T-5d,total,Native residual,100,99,193,3,2,12c2b4a739fe
+ontime-first,T-5d,total,Line movement,100,104,193,11,15,12c2b4a739fe
+ontime-first,T-5d,total,Joint score,98,99,193,1,2,7885596b9521
+ontime-first,T-5d,total,Native residual,98,99,193,1,2,7885596b9521
+ontime-first,T-5d,total,Line movement,98,101,193,17,20,7885596b9521
+ontime-first,T-5d,total,Joint score,99,99,193,0,0,9bbe359f117b
+ontime-first,T-5d,total,Native residual,99,99,193,0,0,9bbe359f117b
+ontime-first,T-5d,total,Line movement,99,105,193,11,17,9bbe359f117b
+ontime-first,T-5d,total,Joint score,98,99,193,1,2,c7d8f148bf33
+ontime-first,T-5d,total,Native residual,98,98,193,1,1,c7d8f148bf33
+ontime-first,T-5d,total,Line movement,98,101,193,18,21,c7d8f148bf33
+ontime-first,T-5d,total,Joint score,98,99,193,0,1,459b6f714496
+ontime-first,T-5d,total,Native residual,98,99,193,0,1,459b6f714496
+ontime-first,T-5d,total,Line movement,98,102,193,13,17,459b6f714496
+ontime-first,T-5d,winner,Joint score,127,127,192,0,0,05e526450c6f
+ontime-first,T-5d,winner,Native residual,127,127,192,0,0,05e526450c6f
+ontime-first,T-5d,winner,Line movement,127,129,192,1,3,05e526450c6f
+ontime-first,T-5d,winner,Joint score,127,127,192,0,0,5d8e57dbec3d
+ontime-first,T-5d,winner,Native residual,127,127,192,0,0,5d8e57dbec3d
+ontime-first,T-5d,winner,Line movement,127,127,192,1,1,5d8e57dbec3d
+ontime-first,T-5d,winner,Joint score,127,127,192,0,0,72e8cc77bf67
+ontime-first,T-5d,winner,Native residual,127,127,192,0,0,72e8cc77bf67
+ontime-first,T-5d,winner,Line movement,127,128,192,1,2,72e8cc77bf67
+ontime-first,T-5d,winner,Joint score,127,127,192,0,0,12c2b4a739fe
+ontime-first,T-5d,winner,Native residual,127,127,192,0,0,12c2b4a739fe
+ontime-first,T-5d,winner,Line movement,127,126,192,1,0,12c2b4a739fe
+ontime-first,T-5d,winner,Joint score,127,127,192,0,0,7885596b9521
+ontime-first,T-5d,winner,Native residual,127,127,192,0,0,7885596b9521
+ontime-first,T-5d,winner,Line movement,127,128,192,1,2,7885596b9521
+ontime-first,T-5d,winner,Joint score,127,127,192,0,0,9bbe359f117b
+ontime-first,T-5d,winner,Native residual,127,127,192,0,0,9bbe359f117b
+ontime-first,T-5d,winner,Line movement,127,126,192,1,0,9bbe359f117b
+ontime-first,T-5d,winner,Joint score,127,127,192,0,0,c7d8f148bf33
+ontime-first,T-5d,winner,Native residual,127,127,192,0,0,c7d8f148bf33
+ontime-first,T-5d,winner,Line movement,127,127,192,1,1,c7d8f148bf33
+ontime-first,T-5d,winner,Joint score,127,127,192,0,0,459b6f714496
+ontime-first,T-5d,winner,Native residual,127,127,192,0,0,459b6f714496
+ontime-first,T-5d,winner,Line movement,127,127,192,0,0,459b6f714496
+strict,T-15m at/before,spread,Joint score,101,101,193,3,3,05e526450c6f
+strict,T-15m at/before,spread,Native residual,101,104,193,2,5,05e526450c6f
+strict,T-15m at/before,spread,Line movement,101,102,193,7,8,05e526450c6f
+strict,T-15m at/before,spread,Joint score,101,100,193,1,0,5d8e57dbec3d
+strict,T-15m at/before,spread,Native residual,101,101,193,1,1,5d8e57dbec3d
+strict,T-15m at/before,spread,Line movement,101,99,193,7,5,5d8e57dbec3d
+strict,T-15m at/before,spread,Joint score,100,101,193,3,4,72e8cc77bf67
+strict,T-15m at/before,spread,Native residual,100,103,193,2,5,72e8cc77bf67
+strict,T-15m at/before,spread,Line movement,100,102,193,7,9,72e8cc77bf67
+strict,T-15m at/before,spread,Joint score,101,100,193,2,1,12c2b4a739fe
+strict,T-15m at/before,spread,Native residual,101,102,193,2,3,12c2b4a739fe
+strict,T-15m at/before,spread,Line movement,101,100,193,6,5,12c2b4a739fe
+strict,T-15m at/before,spread,Joint score,99,101,193,3,5,7885596b9521
+strict,T-15m at/before,spread,Native residual,99,101,193,5,7,7885596b9521
+strict,T-15m at/before,spread,Line movement,99,100,193,7,8,7885596b9521
+strict,T-15m at/before,spread,Joint score,100,100,193,1,1,9bbe359f117b
+strict,T-15m at/before,spread,Native residual,100,100,193,1,1,9bbe359f117b
+strict,T-15m at/before,spread,Line movement,100,98,193,7,5,9bbe359f117b
+strict,T-15m at/before,spread,Joint score,101,101,193,3,3,c7d8f148bf33
+strict,T-15m at/before,spread,Native residual,101,101,193,4,4,c7d8f148bf33
+strict,T-15m at/before,spread,Line movement,101,100,193,9,8,c7d8f148bf33
+strict,T-15m at/before,spread,Joint score,100,101,193,1,2,459b6f714496
+strict,T-15m at/before,spread,Native residual,100,100,193,1,1,459b6f714496
+strict,T-15m at/before,spread,Line movement,100,99,193,6,5,459b6f714496
+strict,T-15m at/before,total,Joint score,103,100,193,13,10,05e526450c6f
+strict,T-15m at/before,total,Native residual,103,101,193,9,7,05e526450c6f
+strict,T-15m at/before,total,Line movement,103,104,193,11,12,05e526450c6f
+strict,T-15m at/before,total,Joint score,96,99,193,2,5,5d8e57dbec3d
+strict,T-15m at/before,total,Native residual,96,100,193,2,6,5d8e57dbec3d
+strict,T-15m at/before,total,Line movement,96,97,193,11,12,5d8e57dbec3d
+strict,T-15m at/before,total,Joint score,101,96,193,11,6,72e8cc77bf67
+strict,T-15m at/before,total,Native residual,101,103,193,7,9,72e8cc77bf67
+strict,T-15m at/before,total,Line movement,101,106,193,11,16,72e8cc77bf67
+strict,T-15m at/before,total,Joint score,96,98,193,2,4,12c2b4a739fe
+strict,T-15m at/before,total,Native residual,96,100,193,0,4,12c2b4a739fe
+strict,T-15m at/before,total,Line movement,96,98,193,8,10,12c2b4a739fe
+strict,T-15m at/before,total,Joint score,102,100,193,15,13,7885596b9521
+strict,T-15m at/before,total,Native residual,102,108,193,4,10,7885596b9521
+strict,T-15m at/before,total,Line movement,102,104,193,9,11,7885596b9521
+strict,T-15m at/before,total,Joint score,98,99,193,6,7,9bbe359f117b
+strict,T-15m at/before,total,Native residual,98,94,193,6,2,9bbe359f117b
+strict,T-15m at/before,total,Line movement,98,97,193,13,12,9bbe359f117b
+strict,T-15m at/before,total,Joint score,105,97,193,14,6,c7d8f148bf33
+strict,T-15m at/before,total,Native residual,105,103,193,10,8,c7d8f148bf33
+strict,T-15m at/before,total,Line movement,105,104,193,13,12,c7d8f148bf33
+strict,T-15m at/before,total,Joint score,97,99,193,2,4,459b6f714496
+strict,T-15m at/before,total,Native residual,97,99,193,3,5,459b6f714496
+strict,T-15m at/before,total,Line movement,97,98,193,11,12,459b6f714496
+strict,T-15m at/before,winner,Joint score,130,129,192,1,0,05e526450c6f
+strict,T-15m at/before,winner,Native residual,130,130,192,0,0,05e526450c6f
+strict,T-15m at/before,winner,Line movement,130,130,192,0,0,05e526450c6f
+strict,T-15m at/before,winner,Joint score,130,130,192,0,0,5d8e57dbec3d
+strict,T-15m at/before,winner,Native residual,130,130,192,0,0,5d8e57dbec3d
+strict,T-15m at/before,winner,Line movement,130,130,192,0,0,5d8e57dbec3d
+strict,T-15m at/before,winner,Joint score,130,130,192,0,0,72e8cc77bf67
+strict,T-15m at/before,winner,Native residual,130,130,192,0,0,72e8cc77bf67
+strict,T-15m at/before,winner,Line movement,130,130,192,0,0,72e8cc77bf67
+strict,T-15m at/before,winner,Joint score,130,130,192,0,0,12c2b4a739fe
+strict,T-15m at/before,winner,Native residual,130,130,192,0,0,12c2b4a739fe
+strict,T-15m at/before,winner,Line movement,130,130,192,0,0,12c2b4a739fe
+strict,T-15m at/before,winner,Joint score,130,130,192,0,0,7885596b9521
+strict,T-15m at/before,winner,Native residual,130,130,192,0,0,7885596b9521
+strict,T-15m at/before,winner,Line movement,130,130,192,0,0,7885596b9521
+strict,T-15m at/before,winner,Joint score,130,130,192,0,0,9bbe359f117b
+strict,T-15m at/before,winner,Native residual,130,130,192,0,0,9bbe359f117b
+strict,T-15m at/before,winner,Line movement,130,130,192,0,0,9bbe359f117b
+strict,T-15m at/before,winner,Joint score,130,130,192,0,0,c7d8f148bf33
+strict,T-15m at/before,winner,Native residual,130,130,192,0,0,c7d8f148bf33
+strict,T-15m at/before,winner,Line movement,130,130,192,0,0,c7d8f148bf33
+strict,T-15m at/before,winner,Joint score,130,130,192,0,0,459b6f714496
+strict,T-15m at/before,winner,Native residual,130,130,192,0,0,459b6f714496
+strict,T-15m at/before,winner,Line movement,130,130,192,0,0,459b6f714496
+strict,T-1d,spread,Joint score,95,94,185,4,3,05e526450c6f
+strict,T-1d,spread,Native residual,95,95,185,2,2,05e526450c6f
+strict,T-1d,spread,Line movement,95,92,185,7,4,05e526450c6f
+strict,T-1d,spread,Joint score,94,96,185,1,3,5d8e57dbec3d
+strict,T-1d,spread,Native residual,94,94,185,2,2,5d8e57dbec3d
+strict,T-1d,spread,Line movement,94,98,185,1,5,5d8e57dbec3d
+strict,T-1d,spread,Joint score,94,96,185,2,4,72e8cc77bf67
+strict,T-1d,spread,Native residual,94,92,185,2,0,72e8cc77bf67
+strict,T-1d,spread,Line movement,94,90,185,9,5,72e8cc77bf67
+strict,T-1d,spread,Joint score,97,97,185,1,1,12c2b4a739fe
+strict,T-1d,spread,Native residual,97,94,185,3,0,12c2b4a739fe
+strict,T-1d,spread,Line movement,97,96,185,4,3,12c2b4a739fe
+strict,T-1d,spread,Joint score,97,97,185,3,3,7885596b9521
+strict,T-1d,spread,Native residual,97,98,185,2,3,7885596b9521
+strict,T-1d,spread,Line movement,97,98,185,5,6,7885596b9521
+strict,T-1d,spread,Joint score,94,95,185,1,2,9bbe359f117b
+strict,T-1d,spread,Native residual,94,95,185,2,3,9bbe359f117b
+strict,T-1d,spread,Line movement,94,95,185,4,5,9bbe359f117b
+strict,T-1d,spread,Joint score,94,95,185,1,2,c7d8f148bf33
+strict,T-1d,spread,Native residual,94,95,185,2,3,c7d8f148bf33
+strict,T-1d,spread,Line movement,94,96,185,6,8,c7d8f148bf33
+strict,T-1d,spread,Joint score,95,96,185,0,1,459b6f714496
+strict,T-1d,spread,Native residual,95,96,185,0,1,459b6f714496
+strict,T-1d,spread,Line movement,95,93,185,5,3,459b6f714496
+strict,T-1d,total,Joint score,98,95,185,7,4,05e526450c6f
+strict,T-1d,total,Native residual,98,98,185,5,5,05e526450c6f
+strict,T-1d,total,Line movement,98,102,185,4,8,05e526450c6f
+strict,T-1d,total,Joint score,95,90,185,5,0,5d8e57dbec3d
+strict,T-1d,total,Native residual,95,96,185,3,4,5d8e57dbec3d
+strict,T-1d,total,Line movement,95,91,185,6,2,5d8e57dbec3d
+strict,T-1d,total,Joint score,99,96,185,7,4,72e8cc77bf67
+strict,T-1d,total,Native residual,99,97,185,5,3,72e8cc77bf67
+strict,T-1d,total,Line movement,99,103,185,3,7,72e8cc77bf67
+strict,T-1d,total,Joint score,94,90,185,6,2,12c2b4a739fe
+strict,T-1d,total,Native residual,94,95,185,4,5,12c2b4a739fe
+strict,T-1d,total,Line movement,94,98,185,2,6,12c2b4a739fe
+strict,T-1d,total,Joint score,97,96,185,5,4,7885596b9521
+strict,T-1d,total,Native residual,97,96,185,4,3,7885596b9521
+strict,T-1d,total,Line movement,97,100,185,4,7,7885596b9521
+strict,T-1d,total,Joint score,96,93,185,7,4,9bbe359f117b
+strict,T-1d,total,Native residual,96,97,185,3,4,9bbe359f117b
+strict,T-1d,total,Line movement,96,96,185,3,3,9bbe359f117b
+strict,T-1d,total,Joint score,98,94,185,7,3,c7d8f148bf33
+strict,T-1d,total,Native residual,98,94,185,6,2,c7d8f148bf33
+strict,T-1d,total,Line movement,98,99,185,4,5,c7d8f148bf33
+strict,T-1d,total,Joint score,98,93,185,7,2,459b6f714496
+strict,T-1d,total,Native residual,98,96,185,5,3,459b6f714496
+strict,T-1d,total,Line movement,98,99,185,4,5,459b6f714496
+strict,T-1d,winner,Joint score,123,123,185,0,0,05e526450c6f
+strict,T-1d,winner,Native residual,123,123,185,0,0,05e526450c6f
+strict,T-1d,winner,Line movement,123,123,185,0,0,05e526450c6f
+strict,T-1d,winner,Joint score,123,123,185,0,0,5d8e57dbec3d
+strict,T-1d,winner,Native residual,123,123,185,0,0,5d8e57dbec3d
+strict,T-1d,winner,Line movement,123,123,185,0,0,5d8e57dbec3d
+strict,T-1d,winner,Joint score,123,123,185,0,0,72e8cc77bf67
+strict,T-1d,winner,Native residual,123,123,185,0,0,72e8cc77bf67
+strict,T-1d,winner,Line movement,123,123,185,0,0,72e8cc77bf67
+strict,T-1d,winner,Joint score,123,123,185,0,0,12c2b4a739fe
+strict,T-1d,winner,Native residual,123,123,185,0,0,12c2b4a739fe
+strict,T-1d,winner,Line movement,123,123,185,0,0,12c2b4a739fe
+strict,T-1d,winner,Joint score,123,123,185,0,0,7885596b9521
+strict,T-1d,winner,Native residual,123,123,185,0,0,7885596b9521
+strict,T-1d,winner,Line movement,123,123,185,0,0,7885596b9521
+strict,T-1d,winner,Joint score,123,123,185,0,0,9bbe359f117b
+strict,T-1d,winner,Native residual,123,123,185,0,0,9bbe359f117b
+strict,T-1d,winner,Line movement,123,123,185,0,0,9bbe359f117b
+strict,T-1d,winner,Joint score,123,123,185,0,0,c7d8f148bf33
+strict,T-1d,winner,Native residual,123,123,185,0,0,c7d8f148bf33
+strict,T-1d,winner,Line movement,123,123,185,0,0,c7d8f148bf33
+strict,T-1d,winner,Joint score,123,123,185,0,0,459b6f714496
+strict,T-1d,winner,Native residual,123,123,185,0,0,459b6f714496
+strict,T-1d,winner,Line movement,123,123,185,0,0,459b6f714496
+strict,T-1h,spread,Joint score,111,114,191,0,3,05e526450c6f
+strict,T-1h,spread,Native residual,111,111,191,1,1,05e526450c6f
+strict,T-1h,spread,Line movement,111,112,191,1,2,05e526450c6f
+strict,T-1h,spread,Joint score,115,111,191,4,0,5d8e57dbec3d
+strict,T-1h,spread,Native residual,115,114,191,1,0,5d8e57dbec3d
+strict,T-1h,spread,Line movement,115,111,191,4,0,5d8e57dbec3d
+strict,T-1h,spread,Joint score,111,114,191,1,4,72e8cc77bf67
+strict,T-1h,spread,Native residual,111,111,191,1,1,72e8cc77bf67
+strict,T-1h,spread,Line movement,111,111,191,2,2,72e8cc77bf67
+strict,T-1h,spread,Joint score,115,111,191,4,0,12c2b4a739fe
+strict,T-1h,spread,Native residual,115,114,191,1,0,12c2b4a739fe
+strict,T-1h,spread,Line movement,115,112,191,3,0,12c2b4a739fe
+strict,T-1h,spread,Joint score,111,112,191,0,1,7885596b9521
+strict,T-1h,spread,Native residual,111,110,191,2,1,7885596b9521
+strict,T-1h,spread,Line movement,111,113,191,0,2,7885596b9521
+strict,T-1h,spread,Joint score,114,112,191,4,2,9bbe359f117b
+strict,T-1h,spread,Native residual,114,113,191,1,0,9bbe359f117b
+strict,T-1h,spread,Line movement,114,111,191,3,0,9bbe359f117b
+strict,T-1h,spread,Joint score,111,110,191,2,1,c7d8f148bf33
+strict,T-1h,spread,Native residual,111,110,191,1,0,c7d8f148bf33
+strict,T-1h,spread,Line movement,111,112,191,0,1,c7d8f148bf33
+strict,T-1h,spread,Joint score,114,112,191,4,2,459b6f714496
+strict,T-1h,spread,Native residual,114,113,191,1,0,459b6f714496
+strict,T-1h,spread,Line movement,114,112,191,2,0,459b6f714496
+strict,T-1h,total,Joint score,109,108,191,3,2,05e526450c6f
+strict,T-1h,total,Native residual,109,108,191,2,1,05e526450c6f
+strict,T-1h,total,Line movement,109,111,191,2,4,05e526450c6f
+strict,T-1h,total,Joint score,104,108,191,1,5,5d8e57dbec3d
+strict,T-1h,total,Native residual,104,107,191,0,3,5d8e57dbec3d
+strict,T-1h,total,Line movement,104,109,191,0,5,5d8e57dbec3d
+strict,T-1h,total,Joint score,112,109,191,4,1,72e8cc77bf67
+strict,T-1h,total,Native residual,112,108,191,4,0,72e8cc77bf67
+strict,T-1h,total,Line movement,112,110,191,4,2,72e8cc77bf67
+strict,T-1h,total,Joint score,105,108,191,2,5,12c2b4a739fe
+strict,T-1h,total,Native residual,105,108,191,1,4,12c2b4a739fe
+strict,T-1h,total,Line movement,105,108,191,0,3,12c2b4a739fe
+strict,T-1h,total,Joint score,110,109,191,2,1,7885596b9521
+strict,T-1h,total,Native residual,110,109,191,2,1,7885596b9521
+strict,T-1h,total,Line movement,110,113,191,2,5,7885596b9521
+strict,T-1h,total,Joint score,106,108,191,2,4,9bbe359f117b
+strict,T-1h,total,Native residual,106,107,191,0,1,9bbe359f117b
+strict,T-1h,total,Line movement,106,109,191,1,4,9bbe359f117b
+strict,T-1h,total,Joint score,110,109,191,2,1,c7d8f148bf33
+strict,T-1h,total,Native residual,110,109,191,2,1,c7d8f148bf33
+strict,T-1h,total,Line movement,110,110,191,3,3,c7d8f148bf33
+strict,T-1h,total,Joint score,106,108,191,2,4,459b6f714496
+strict,T-1h,total,Native residual,106,107,191,0,1,459b6f714496
+strict,T-1h,total,Line movement,106,107,191,2,3,459b6f714496
+strict,T-1h,winner,Joint score,122,123,185,0,1,05e526450c6f
+strict,T-1h,winner,Native residual,122,121,185,1,0,05e526450c6f
+strict,T-1h,winner,Line movement,122,121,185,1,0,05e526450c6f
+strict,T-1h,winner,Joint score,122,122,185,0,0,5d8e57dbec3d
+strict,T-1h,winner,Native residual,122,122,185,0,0,5d8e57dbec3d
+strict,T-1h,winner,Line movement,122,122,185,0,0,5d8e57dbec3d
+strict,T-1h,winner,Joint score,122,123,185,0,1,72e8cc77bf67
+strict,T-1h,winner,Native residual,122,121,185,1,0,72e8cc77bf67
+strict,T-1h,winner,Line movement,122,121,185,1,0,72e8cc77bf67
+strict,T-1h,winner,Joint score,122,122,185,0,0,12c2b4a739fe
+strict,T-1h,winner,Native residual,122,122,185,0,0,12c2b4a739fe
+strict,T-1h,winner,Line movement,122,122,185,0,0,12c2b4a739fe
+strict,T-1h,winner,Joint score,122,123,185,0,1,7885596b9521
+strict,T-1h,winner,Native residual,122,121,185,1,0,7885596b9521
+strict,T-1h,winner,Line movement,122,121,185,1,0,7885596b9521
+strict,T-1h,winner,Joint score,122,122,185,0,0,9bbe359f117b
+strict,T-1h,winner,Native residual,122,122,185,0,0,9bbe359f117b
+strict,T-1h,winner,Line movement,122,122,185,0,0,9bbe359f117b
+strict,T-1h,winner,Joint score,122,123,185,0,1,c7d8f148bf33
+strict,T-1h,winner,Native residual,122,121,185,1,0,c7d8f148bf33
+strict,T-1h,winner,Line movement,122,121,185,1,0,c7d8f148bf33
+strict,T-1h,winner,Joint score,122,122,185,0,0,459b6f714496
+strict,T-1h,winner,Native residual,122,122,185,0,0,459b6f714496
+strict,T-1h,winner,Line movement,122,122,185,0,0,459b6f714496
+strict,T-5d,spread,Joint score,85,77,181,13,5,05e526450c6f
+strict,T-5d,spread,Native residual,85,85,181,6,6,05e526450c6f
+strict,T-5d,spread,Line movement,85,95,181,8,18,05e526450c6f
+strict,T-5d,spread,Joint score,85,77,181,10,2,5d8e57dbec3d
+strict,T-5d,spread,Native residual,85,83,181,2,0,5d8e57dbec3d
+strict,T-5d,spread,Line movement,85,93,181,7,15,5d8e57dbec3d
+strict,T-5d,spread,Joint score,86,77,181,11,2,72e8cc77bf67
+strict,T-5d,spread,Native residual,86,84,181,5,3,72e8cc77bf67
+strict,T-5d,spread,Line movement,86,96,181,10,20,72e8cc77bf67
+strict,T-5d,spread,Joint score,82,79,181,6,3,12c2b4a739fe
+strict,T-5d,spread,Native residual,82,83,181,0,1,12c2b4a739fe
+strict,T-5d,spread,Line movement,82,94,181,6,18,12c2b4a739fe
+strict,T-5d,spread,Joint score,82,77,181,8,3,7885596b9521
+strict,T-5d,spread,Native residual,82,83,181,5,6,7885596b9521
+strict,T-5d,spread,Line movement,82,91,181,6,15,7885596b9521
+strict,T-5d,spread,Joint score,83,76,181,7,0,9bbe359f117b
+strict,T-5d,spread,Native residual,83,83,181,1,1,9bbe359f117b
+strict,T-5d,spread,Line movement,83,89,181,8,14,9bbe359f117b
+strict,T-5d,spread,Joint score,84,77,181,9,2,c7d8f148bf33
+strict,T-5d,spread,Native residual,84,82,181,5,3,c7d8f148bf33
+strict,T-5d,spread,Line movement,84,88,181,11,15,c7d8f148bf33
+strict,T-5d,spread,Joint score,82,80,181,3,1,459b6f714496
+strict,T-5d,spread,Native residual,82,83,181,0,1,459b6f714496
+strict,T-5d,spread,Line movement,82,89,181,7,14,459b6f714496
+strict,T-5d,total,Joint score,91,93,181,1,3,05e526450c6f
+strict,T-5d,total,Native residual,91,94,181,0,3,05e526450c6f
+strict,T-5d,total,Line movement,91,96,181,12,17,05e526450c6f
+strict,T-5d,total,Joint score,93,95,181,1,3,5d8e57dbec3d
+strict,T-5d,total,Native residual,93,93,181,1,1,5d8e57dbec3d
+strict,T-5d,total,Line movement,93,98,181,11,16,5d8e57dbec3d
+strict,T-5d,total,Joint score,94,96,181,2,4,72e8cc77bf67
+strict,T-5d,total,Native residual,94,93,181,3,2,72e8cc77bf67
+strict,T-5d,total,Line movement,94,95,181,16,17,72e8cc77bf67
+strict,T-5d,total,Joint score,95,95,181,1,1,12c2b4a739fe
+strict,T-5d,total,Native residual,95,95,181,1,1,12c2b4a739fe
+strict,T-5d,total,Line movement,95,99,181,12,16,12c2b4a739fe
+strict,T-5d,total,Joint score,95,95,181,3,3,7885596b9521
+strict,T-5d,total,Native residual,95,94,181,3,2,7885596b9521
+strict,T-5d,total,Line movement,95,97,181,14,16,7885596b9521
+strict,T-5d,total,Joint score,95,95,181,1,1,9bbe359f117b
+strict,T-5d,total,Native residual,95,95,181,1,1,9bbe359f117b
+strict,T-5d,total,Line movement,95,99,181,10,14,9bbe359f117b
+strict,T-5d,total,Joint score,94,95,181,2,3,c7d8f148bf33
+strict,T-5d,total,Native residual,94,94,181,2,2,c7d8f148bf33
+strict,T-5d,total,Line movement,94,96,181,15,17,c7d8f148bf33
+strict,T-5d,total,Joint score,95,95,181,1,1,459b6f714496
+strict,T-5d,total,Native residual,95,95,181,1,1,459b6f714496
+strict,T-5d,total,Line movement,95,98,181,10,13,459b6f714496
+strict,T-5d,winner,Joint score,122,122,184,0,0,05e526450c6f
+strict,T-5d,winner,Native residual,122,122,184,0,0,05e526450c6f
+strict,T-5d,winner,Line movement,122,124,184,1,3,05e526450c6f
+strict,T-5d,winner,Joint score,122,122,184,0,0,5d8e57dbec3d
+strict,T-5d,winner,Native residual,122,122,184,0,0,5d8e57dbec3d
+strict,T-5d,winner,Line movement,122,122,184,1,1,5d8e57dbec3d
+strict,T-5d,winner,Joint score,122,122,184,0,0,72e8cc77bf67
+strict,T-5d,winner,Native residual,122,122,184,0,0,72e8cc77bf67
+strict,T-5d,winner,Line movement,122,123,184,1,2,72e8cc77bf67
+strict,T-5d,winner,Joint score,122,122,184,0,0,12c2b4a739fe
+strict,T-5d,winner,Native residual,122,122,184,0,0,12c2b4a739fe
+strict,T-5d,winner,Line movement,122,121,184,1,0,12c2b4a739fe
+strict,T-5d,winner,Joint score,122,122,184,0,0,7885596b9521
+strict,T-5d,winner,Native residual,122,122,184,0,0,7885596b9521
+strict,T-5d,winner,Line movement,122,123,184,1,2,7885596b9521
+strict,T-5d,winner,Joint score,122,122,184,0,0,9bbe359f117b
+strict,T-5d,winner,Native residual,122,122,184,0,0,9bbe359f117b
+strict,T-5d,winner,Line movement,122,121,184,1,0,9bbe359f117b
+strict,T-5d,winner,Joint score,122,122,184,0,0,c7d8f148bf33
+strict,T-5d,winner,Native residual,122,122,184,0,0,c7d8f148bf33
+strict,T-5d,winner,Line movement,122,122,184,1,1,c7d8f148bf33
+strict,T-5d,winner,Joint score,122,122,184,0,0,459b6f714496
+strict,T-5d,winner,Native residual,122,122,184,0,0,459b6f714496
+strict,T-5d,winner,Line movement,122,122,184,0,0,459b6f714496
+strict,T-15m certified,spread,Joint score,91,91,178,3,3,05e526450c6f
+strict,T-15m certified,spread,Native residual,91,95,178,1,5,05e526450c6f
+strict,T-15m certified,spread,Line movement,91,92,178,7,8,05e526450c6f
+strict,T-15m certified,spread,Joint score,91,90,178,1,0,5d8e57dbec3d
+strict,T-15m certified,spread,Native residual,91,92,178,0,1,5d8e57dbec3d
+strict,T-15m certified,spread,Line movement,91,90,178,6,5,5d8e57dbec3d
+strict,T-15m certified,spread,Joint score,90,92,178,2,4,72e8cc77bf67
+strict,T-15m certified,spread,Native residual,90,94,178,1,5,72e8cc77bf67
+strict,T-15m certified,spread,Line movement,90,92,178,7,9,72e8cc77bf67
+strict,T-15m certified,spread,Joint score,91,90,178,2,1,12c2b4a739fe
+strict,T-15m certified,spread,Native residual,91,93,178,1,3,12c2b4a739fe
+strict,T-15m certified,spread,Line movement,91,91,178,5,5,12c2b4a739fe
+strict,T-15m certified,spread,Joint score,89,92,178,2,5,7885596b9521
+strict,T-15m certified,spread,Native residual,89,92,178,4,7,7885596b9521
+strict,T-15m certified,spread,Line movement,89,90,178,7,8,7885596b9521
+strict,T-15m certified,spread,Joint score,90,90,178,1,1,9bbe359f117b
+strict,T-15m certified,spread,Native residual,90,91,178,0,1,9bbe359f117b
+strict,T-15m certified,spread,Line movement,90,89,178,6,5,9bbe359f117b
+strict,T-15m certified,spread,Joint score,91,92,178,2,3,c7d8f148bf33
+strict,T-15m certified,spread,Native residual,91,92,178,3,4,c7d8f148bf33
+strict,T-15m certified,spread,Line movement,91,90,178,9,8,c7d8f148bf33
+strict,T-15m certified,spread,Joint score,90,91,178,1,2,459b6f714496
+strict,T-15m certified,spread,Native residual,90,91,178,0,1,459b6f714496
+strict,T-15m certified,spread,Line movement,90,90,178,5,5,459b6f714496
+strict,T-15m certified,total,Joint score,91,88,175,12,9,05e526450c6f
+strict,T-15m certified,total,Native residual,91,90,175,8,7,05e526450c6f
+strict,T-15m certified,total,Line movement,91,91,175,11,11,05e526450c6f
+strict,T-15m certified,total,Joint score,84,87,175,2,5,5d8e57dbec3d
+strict,T-15m certified,total,Native residual,84,89,175,1,6,5d8e57dbec3d
+strict,T-15m certified,total,Line movement,84,84,175,10,10,5d8e57dbec3d
+strict,T-15m certified,total,Joint score,90,85,175,10,5,72e8cc77bf67
+strict,T-15m certified,total,Native residual,90,92,175,7,9,72e8cc77bf67
+strict,T-15m certified,total,Line movement,90,93,175,11,14,72e8cc77bf67
+strict,T-15m certified,total,Joint score,84,86,175,2,4,12c2b4a739fe
+strict,T-15m certified,total,Native residual,84,88,175,0,4,12c2b4a739fe
+strict,T-15m certified,total,Line movement,84,85,175,8,9,12c2b4a739fe
+strict,T-15m certified,total,Joint score,90,88,175,14,12,7885596b9521
+strict,T-15m certified,total,Native residual,90,95,175,4,9,7885596b9521
+strict,T-15m certified,total,Line movement,90,91,175,9,10,7885596b9521
+strict,T-15m certified,total,Joint score,87,87,175,6,6,9bbe359f117b
+strict,T-15m certified,total,Native residual,87,83,175,6,2,9bbe359f117b
+strict,T-15m certified,total,Line movement,87,84,175,13,10,9bbe359f117b
+strict,T-15m certified,total,Joint score,93,86,175,12,5,c7d8f148bf33
+strict,T-15m certified,total,Native residual,93,92,175,9,8,c7d8f148bf33
+strict,T-15m certified,total,Line movement,93,91,175,13,11,c7d8f148bf33
+strict,T-15m certified,total,Joint score,85,87,175,2,4,459b6f714496
+strict,T-15m certified,total,Native residual,85,88,175,2,5,459b6f714496
+strict,T-15m certified,total,Line movement,85,85,175,11,11,459b6f714496
+strict,T-15m certified,winner,Joint score,129,128,191,1,0,05e526450c6f
+strict,T-15m certified,winner,Native residual,129,129,191,0,0,05e526450c6f
+strict,T-15m certified,winner,Line movement,129,129,191,0,0,05e526450c6f
+strict,T-15m certified,winner,Joint score,129,129,191,0,0,5d8e57dbec3d
+strict,T-15m certified,winner,Native residual,129,129,191,0,0,5d8e57dbec3d
+strict,T-15m certified,winner,Line movement,129,129,191,0,0,5d8e57dbec3d
+strict,T-15m certified,winner,Joint score,129,129,191,0,0,72e8cc77bf67
+strict,T-15m certified,winner,Native residual,129,129,191,0,0,72e8cc77bf67
+strict,T-15m certified,winner,Line movement,129,129,191,0,0,72e8cc77bf67
+strict,T-15m certified,winner,Joint score,129,129,191,0,0,12c2b4a739fe
+strict,T-15m certified,winner,Native residual,129,129,191,0,0,12c2b4a739fe
+strict,T-15m certified,winner,Line movement,129,129,191,0,0,12c2b4a739fe
+strict,T-15m certified,winner,Joint score,129,129,191,0,0,7885596b9521
+strict,T-15m certified,winner,Native residual,129,129,191,0,0,7885596b9521
+strict,T-15m certified,winner,Line movement,129,129,191,0,0,7885596b9521
+strict,T-15m certified,winner,Joint score,129,129,191,0,0,9bbe359f117b
+strict,T-15m certified,winner,Native residual,129,129,191,0,0,9bbe359f117b
+strict,T-15m certified,winner,Line movement,129,129,191,0,0,9bbe359f117b
+strict,T-15m certified,winner,Joint score,129,129,191,0,0,c7d8f148bf33
+strict,T-15m certified,winner,Native residual,129,129,191,0,0,c7d8f148bf33
+strict,T-15m certified,winner,Line movement,129,129,191,0,0,c7d8f148bf33
+strict,T-15m certified,winner,Joint score,129,129,191,0,0,459b6f714496
+strict,T-15m certified,winner,Native residual,129,129,191,0,0,459b6f714496
+strict,T-15m certified,winner,Line movement,129,129,191,0,0,459b6f714496
+strict,T-15m exact,spread,Joint score,100,100,192,3,3,05e526450c6f
+strict,T-15m exact,spread,Native residual,100,103,192,2,5,05e526450c6f
+strict,T-15m exact,spread,Line movement,100,101,192,7,8,05e526450c6f
+strict,T-15m exact,spread,Joint score,100,99,192,1,0,5d8e57dbec3d
+strict,T-15m exact,spread,Native residual,100,100,192,1,1,5d8e57dbec3d
+strict,T-15m exact,spread,Line movement,100,98,192,7,5,5d8e57dbec3d
+strict,T-15m exact,spread,Joint score,99,100,192,3,4,72e8cc77bf67
+strict,T-15m exact,spread,Native residual,99,102,192,2,5,72e8cc77bf67
+strict,T-15m exact,spread,Line movement,99,101,192,7,9,72e8cc77bf67
+strict,T-15m exact,spread,Joint score,100,99,192,2,1,12c2b4a739fe
+strict,T-15m exact,spread,Native residual,100,101,192,2,3,12c2b4a739fe
+strict,T-15m exact,spread,Line movement,100,99,192,6,5,12c2b4a739fe
+strict,T-15m exact,spread,Joint score,98,100,192,3,5,7885596b9521
+strict,T-15m exact,spread,Native residual,98,100,192,5,7,7885596b9521
+strict,T-15m exact,spread,Line movement,98,99,192,7,8,7885596b9521
+strict,T-15m exact,spread,Joint score,99,99,192,1,1,9bbe359f117b
+strict,T-15m exact,spread,Native residual,99,99,192,1,1,9bbe359f117b
+strict,T-15m exact,spread,Line movement,99,97,192,7,5,9bbe359f117b
+strict,T-15m exact,spread,Joint score,100,100,192,3,3,c7d8f148bf33
+strict,T-15m exact,spread,Native residual,100,100,192,4,4,c7d8f148bf33
+strict,T-15m exact,spread,Line movement,100,99,192,9,8,c7d8f148bf33
+strict,T-15m exact,spread,Joint score,99,100,192,1,2,459b6f714496
+strict,T-15m exact,spread,Native residual,99,99,192,1,1,459b6f714496
+strict,T-15m exact,spread,Line movement,99,98,192,6,5,459b6f714496
+strict,T-15m exact,total,Joint score,103,100,192,13,10,05e526450c6f
+strict,T-15m exact,total,Native residual,103,101,192,9,7,05e526450c6f
+strict,T-15m exact,total,Line movement,103,104,192,11,12,05e526450c6f
+strict,T-15m exact,total,Joint score,96,99,192,2,5,5d8e57dbec3d
+strict,T-15m exact,total,Native residual,96,100,192,2,6,5d8e57dbec3d
+strict,T-15m exact,total,Line movement,96,97,192,11,12,5d8e57dbec3d
+strict,T-15m exact,total,Joint score,101,96,192,11,6,72e8cc77bf67
+strict,T-15m exact,total,Native residual,101,103,192,7,9,72e8cc77bf67
+strict,T-15m exact,total,Line movement,101,106,192,11,16,72e8cc77bf67
+strict,T-15m exact,total,Joint score,96,98,192,2,4,12c2b4a739fe
+strict,T-15m exact,total,Native residual,96,100,192,0,4,12c2b4a739fe
+strict,T-15m exact,total,Line movement,96,98,192,8,10,12c2b4a739fe
+strict,T-15m exact,total,Joint score,102,100,192,15,13,7885596b9521
+strict,T-15m exact,total,Native residual,102,108,192,4,10,7885596b9521
+strict,T-15m exact,total,Line movement,102,104,192,9,11,7885596b9521
+strict,T-15m exact,total,Joint score,98,99,192,6,7,9bbe359f117b
+strict,T-15m exact,total,Native residual,98,94,192,6,2,9bbe359f117b
+strict,T-15m exact,total,Line movement,98,97,192,13,12,9bbe359f117b
+strict,T-15m exact,total,Joint score,105,97,192,14,6,c7d8f148bf33
+strict,T-15m exact,total,Native residual,105,103,192,10,8,c7d8f148bf33
+strict,T-15m exact,total,Line movement,105,104,192,13,12,c7d8f148bf33
+strict,T-15m exact,total,Joint score,97,99,192,2,4,459b6f714496
+strict,T-15m exact,total,Native residual,97,99,192,3,5,459b6f714496
+strict,T-15m exact,total,Line movement,97,98,192,11,12,459b6f714496
+strict,T-15m exact,winner,Joint score,129,128,191,1,0,05e526450c6f
+strict,T-15m exact,winner,Native residual,129,129,191,0,0,05e526450c6f
+strict,T-15m exact,winner,Line movement,129,129,191,0,0,05e526450c6f
+strict,T-15m exact,winner,Joint score,129,129,191,0,0,5d8e57dbec3d
+strict,T-15m exact,winner,Native residual,129,129,191,0,0,5d8e57dbec3d
+strict,T-15m exact,winner,Line movement,129,129,191,0,0,5d8e57dbec3d
+strict,T-15m exact,winner,Joint score,129,129,191,0,0,72e8cc77bf67
+strict,T-15m exact,winner,Native residual,129,129,191,0,0,72e8cc77bf67
+strict,T-15m exact,winner,Line movement,129,129,191,0,0,72e8cc77bf67
+strict,T-15m exact,winner,Joint score,129,129,191,0,0,12c2b4a739fe
+strict,T-15m exact,winner,Native residual,129,129,191,0,0,12c2b4a739fe
+strict,T-15m exact,winner,Line movement,129,129,191,0,0,12c2b4a739fe
+strict,T-15m exact,winner,Joint score,129,129,191,0,0,7885596b9521
+strict,T-15m exact,winner,Native residual,129,129,191,0,0,7885596b9521
+strict,T-15m exact,winner,Line movement,129,129,191,0,0,7885596b9521
+strict,T-15m exact,winner,Joint score,129,129,191,0,0,9bbe359f117b
+strict,T-15m exact,winner,Native residual,129,129,191,0,0,9bbe359f117b
+strict,T-15m exact,winner,Line movement,129,129,191,0,0,9bbe359f117b
+strict,T-15m exact,winner,Joint score,129,129,191,0,0,c7d8f148bf33
+strict,T-15m exact,winner,Native residual,129,129,191,0,0,c7d8f148bf33
+strict,T-15m exact,winner,Line movement,129,129,191,0,0,c7d8f148bf33
+strict,T-15m exact,winner,Joint score,129,129,191,0,0,459b6f714496
+strict,T-15m exact,winner,Native residual,129,129,191,0,0,459b6f714496
+strict,T-15m exact,winner,Line movement,129,129,191,0,0,459b6f714496
