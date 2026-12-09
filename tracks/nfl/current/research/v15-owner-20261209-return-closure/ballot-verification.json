@@ -1,0 +1,355 @@
+{
+  "all_public_scorecards_recounted": true,
+  "ballots_recounted": 39945,
+  "census_records": 8106,
+  "fixtures_per_population": 193,
+  "leaders": [
+    {
+      "control_correct": "100",
+      "correct": "116",
+      "deadline": "T-15m",
+      "graded": "193",
+      "market": "spread",
+      "population": "nearest"
+    },
+    {
+      "control_correct": "101",
+      "correct": "122",
+      "deadline": "T-15m",
+      "graded": "193",
+      "market": "total",
+      "population": "nearest"
+    },
+    {
+      "control_correct": "130",
+      "correct": "139",
+      "deadline": "T-15m",
+      "graded": "192",
+      "market": "winner",
+      "population": "nearest"
+    },
+    {
+      "control_correct": "99",
+      "correct": "110",
+      "deadline": "T-1d",
+      "graded": "193",
+      "market": "spread",
+      "population": "nearest"
+    },
+    {
+      "control_correct": "94",
+      "correct": "122",
+      "deadline": "T-1d",
+      "graded": "193",
+      "market": "total",
+      "population": "nearest"
+    },
+    {
+      "control_correct": "129",
+      "correct": "135",
+      "deadline": "T-1d",
+      "graded": "192",
+      "market": "winner",
+      "population": "nearest"
+    },
+    {
+      "control_correct": "109",
+      "correct": "122",
+      "deadline": "T-1h",
+      "graded": "193",
+      "market": "spread",
+      "population": "nearest"
+    },
+    {
+      "control_correct": "109",
+      "correct": "122",
+      "deadline": "T-1h",
+      "graded": "193",
+      "market": "total",
+      "population": "nearest"
+    },
+    {
+      "control_correct": "128",
+      "correct": "136",
+      "deadline": "T-1h",
+      "graded": "192",
+      "market": "winner",
+      "population": "nearest"
+    },
+    {
+      "control_correct": "90",
+      "correct": "111",
+      "deadline": "T-5d",
+      "graded": "193",
+      "market": "spread",
+      "population": "nearest"
+    },
+    {
+      "control_correct": "98",
+      "correct": "116",
+      "deadline": "T-5d",
+      "graded": "193",
+      "market": "total",
+      "population": "nearest"
+    },
+    {
+      "control_correct": "127",
+      "correct": "134",
+      "deadline": "T-5d",
+      "graded": "192",
+      "market": "winner",
+      "population": "nearest"
+    },
+    {
+      "control_correct": "100",
+      "correct": "116",
+      "deadline": "T-15m",
+      "graded": "193",
+      "market": "spread",
+      "population": "ontime-first"
+    },
+    {
+      "control_correct": "101",
+      "correct": "122",
+      "deadline": "T-15m",
+      "graded": "193",
+      "market": "total",
+      "population": "ontime-first"
+    },
+    {
+      "control_correct": "130",
+      "correct": "139",
+      "deadline": "T-15m",
+      "graded": "192",
+      "market": "winner",
+      "population": "ontime-first"
+    },
+    {
+      "control_correct": "101",
+      "correct": "111",
+      "deadline": "T-1d",
+      "graded": "193",
+      "market": "spread",
+      "population": "ontime-first"
+    },
+    {
+      "control_correct": "94",
+      "correct": "122",
+      "deadline": "T-1d",
+      "graded": "193",
+      "market": "total",
+      "population": "ontime-first"
+    },
+    {
+      "control_correct": "128",
+      "correct": "134",
+      "deadline": "T-1d",
+      "graded": "192",
+      "market": "winner",
+      "population": "ontime-first"
+    },
+    {
+      "control_correct": "109",
+      "correct": "122",
+      "deadline": "T-1h",
+      "graded": "193",
+      "market": "spread",
+      "population": "ontime-first"
+    },
+    {
+      "control_correct": "110",
+      "correct": "122",
+      "deadline": "T-1h",
+      "graded": "193",
+      "market": "total",
+      "population": "ontime-first"
+    },
+    {
+      "control_correct": "127",
+      "correct": "135",
+      "deadline": "T-1h",
+      "graded": "192",
+      "market": "winner",
+      "population": "ontime-first"
+    },
+    {
+      "control_correct": "88",
+      "correct": "109",
+      "deadline": "T-5d",
+      "graded": "193",
+      "market": "spread",
+      "population": "ontime-first"
+    },
+    {
+      "control_correct": "99",
+      "correct": "117",
+      "deadline": "T-5d",
+      "graded": "193",
+      "market": "total",
+      "population": "ontime-first"
+    },
+    {
+      "control_correct": "127",
+      "correct": "134",
+      "deadline": "T-5d",
+      "graded": "192",
+      "market": "winner",
+      "population": "ontime-first"
+    },
+    {
+      "control_correct": "100",
+      "correct": "116",
+      "deadline": "T-15m at/before",
+      "graded": "193",
+      "market": "spread",
+      "population": "strict"
+    },
+    {
+      "control_correct": "101",
+      "correct": "122",
+      "deadline": "T-15m at/before",
+      "graded": "193",
+      "market": "total",
+      "population": "strict"
+    },
+    {
+      "control_correct": "130",
+      "correct": "139",
+      "deadline": "T-15m at/before",
+      "graded": "192",
+      "market": "winner",
+      "population": "strict"
+    },
+    {
+      "control_correct": "97",
+      "correct": "114",
+      "deadline": "T-1d",
+      "graded": "185",
+      "market": "spread",
+      "population": "strict"
+    },
+    {
+      "control_correct": "91",
+      "correct": "120",
+      "deadline": "T-1d",
+      "graded": "185",
+      "market": "total",
+      "population": "strict"
+    },
+    {
+      "control_correct": "123",
+      "correct": "128",
+      "deadline": "T-1d",
+      "graded": "185",
+      "market": "winner",
+      "population": "strict"
+    },
+    {
+      "control_correct": "109",
+      "correct": "121",
+      "deadline": "T-1h",
+      "graded": "191",
+      "market": "spread",
+      "population": "strict"
+    },
+    {
+      "control_correct": "109",
+      "correct": "122",
+      "deadline": "T-1h",
+      "graded": "191",
+      "market": "total",
+      "population": "strict"
+    },
+    {
+      "control_correct": "122",
+      "correct": "130",
+      "deadline": "T-1h",
+      "graded": "185",
+      "market": "winner",
+      "population": "strict"
+    },
+    {
+      "control_correct": "81",
+      "correct": "101",
+      "deadline": "T-5d",
+      "graded": "181",
+      "market": "spread",
+      "population": "strict"
+    },
+    {
+      "control_correct": "95",
+      "correct": "112",
+      "deadline": "T-5d",
+      "graded": "181",
+      "market": "total",
+      "population": "strict"
+    },
+    {
+      "control_correct": "122",
+      "correct": "127",
+      "deadline": "T-5d",
+      "graded": "184",
+      "market": "winner",
+      "population": "strict"
+    },
+    {
+      "control_correct": "91",
+      "correct": "108",
+      "deadline": "T-15m certified",
+      "graded": "178",
+      "market": "spread",
+      "population": "strict"
+    },
+    {
+      "control_correct": "89",
+      "correct": "111",
+      "deadline": "T-15m certified",
+      "graded": "175",
+      "market": "total",
+      "population": "strict"
+    },
+    {
+      "control_correct": "129",
+      "correct": "138",
+      "deadline": "T-15m certified",
+      "graded": "191",
+      "market": "winner",
+      "population": "strict"
+    },
+    {
+      "control_correct": "99",
+      "correct": "115",
+      "deadline": "T-15m exact",
+      "graded": "192",
+      "market": "spread",
+      "population": "strict"
+    },
+    {
+      "control_correct": "101",
+      "correct": "122",
+      "deadline": "T-15m exact",
+      "graded": "192",
+      "market": "total",
+      "population": "strict"
+    },
+    {
+      "control_correct": "129",
+      "correct": "138",
+      "deadline": "T-15m exact",
+      "graded": "191",
+      "market": "winner",
+      "population": "strict"
+    }
+  ],
+  "populations": 42,
+  "rankings": 210,
+  "run_id": "20261209T205615Z-a27dbba309",
+  "sources": {
+    "fixture-census.csv": "eba2811db557519f28c45a153299918c2a849b519f3432ebe6d940a03fa65b15",
+    "top-five-game-ballots.csv.gz": "dc98112bd0a5037031cbb64d0d488a6f3161c0bf66bac4e0780fbd696137f33c",
+    "top-five-public.csv": "98bf8cc1a5f818e97156d620f9fb651b1d2a29597020305d9a3194c3ab359938",
+    "top-five.csv": "4d1aa2844160bd825c574ccadbebfe7e25714a9582b388fcccd96b36eb8f3380"
+  },
+  "top_five_same_game_contract_quote_control_and_outcome": true,
+  "zero_missing_ballot_rows": true
+}

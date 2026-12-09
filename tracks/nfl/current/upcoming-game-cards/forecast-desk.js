@@ -19,7 +19,49 @@
   const marketNames = {winner:"Winner", spread:"Spread", total:"Total"};
   const names = {"T-5d":"T−5 days", "T-1d":"T−1 day", "T-1h":"At or before T−1 hour", "T-15m":"T−15 minutes", "T-15m at/before":"At or just before T−15", "T-15m exact":"Exact T−15", "T-15m certified":"Certified exact T−15"};
   const percentScore = row => row.decision_score !== "" && row.decision_score !== undefined ? (100 * Number(row.decision_score)).toFixed(1) + "%" : null;
-  const retained = row => /retained|last known/i.test(row.source_status || "");
+  const retained = row => Array.isArray(data.quote_refresh?.retained)
+    ? data.quote_refresh.retained.some(saved=>saved.game_id===row.game_id && saved.market===row.market && saved.issue_utc===row.issue_utc)
+    : /retained|last known/i.test(row.source_status || "");
+  const digestPattern = /^[a-f0-9]{64}$/i;
+  const ownerFilename = /^[A-Za-z0-9][A-Za-z0-9_.-]*$/;
+
+  function deliveredFiles(qualification, delivery) {
+    const files = new Map();
+    const sources = [qualification.delivery_files, qualification.installed_execution_files, delivery.files];
+    if (delivery.executable) sources.push([delivery.executable]);
+    for (const source of sources) {
+      if (!Array.isArray(source)) continue;
+      for (const item of source) {
+        const file = typeof item === "string" ? {name:item} : item;
+        if (!file || !ownerFilename.test(file.name || "")) continue;
+        const earlier = files.get(file.name) || {name:file.name};
+        const merged = {...earlier};
+        if (file.bytes !== undefined && Number.isFinite(Number(file.bytes)) && Number(file.bytes) >= 0) merged.bytes = Number(file.bytes);
+        if (digestPattern.test(file.sha256 || "")) merged.sha256 = file.sha256;
+        if (file.role) merged.role = String(file.role);
+        files.set(file.name, merged);
+      }
+    }
+    return [...files.values()].sort((a,b)=>Number(!a.name.endsWith(".pyz"))-Number(!b.name.endsWith(".pyz")) || a.name.localeCompare(b.name));
+  }
+
+  function guardedOwnerCommand(qualification, delivery, files) {
+    if (delivery.guarded_command) return String(delivery.guarded_command);
+    if (qualification.guarded_command) return String(qualification.guarded_command);
+    // The delivered run_nfl launcher authenticates the executable internally.
+    // Its --run-owner mode is part of the verified owner launcher interface.
+    const launcher = files.find(file=>/^run_nfl_[a-f0-9]{12}\.py$/i.test(file.name) && digestPattern.test(file.sha256 || ""));
+    if (!launcher) return null;
+    const path = '"$HOME/' + launcher.name + '"';
+    return "printf '%s  %s\\n' '" + launcher.sha256 + "' " + path + " | sha256sum -c - &&\npython3 -u " + path + " --run-owner";
+  }
+
+  function receiptLink(label, href, cls="text-link") {
+    const link = make("a", label, cls);
+    link.href = href;
+    return link;
+  }
+
   const wilson = (c, n) => {
     c = +c; n = +n;
     if (!n) return "Unavailable";
@@ -126,18 +168,25 @@
       for (const v of [marketNames[m],r.correct+"/"+r.graded,pct(r.correct,r.graded),r.matched_control_correct+"/"+r.graded,wilson(r.correct,r.graded)]) tr.append(make("td",v));
       return tr;
     }));
-    const execution = by("execution-summary"), p=data.production;
-    execution.append(make("span","LATEST VERIFIED PRODUCTION RETURN","eyebrow"),make("h3",p.run_id||data.snapshot.source_run||"See verified owner receipt"));
+    const execution = by("execution-summary"), p=data.production || {};
+    execution.append(make("span","LATEST COMPLETED OWNER RUN","eyebrow"),make("h3",p.run_id||data.snapshot.source_run||"See verified owner receipt"));
     if (Object.keys(p).length) {
       const values = [
-        [p.stages_done ?? p.stages_completed ?? p.stages, p.stages_total ?? p.total_stages,"Stages"],
-        [p.substages_done ?? p.substages_completed ?? p.substages, p.substages_total ?? p.total_substages,"Substages"],
+        [p.stages_done ?? p.completed_stages ?? p.stages_completed ?? (typeof p.stages === "number" ? p.stages : undefined), p.stages_total ?? p.total_stages,"Stages"],
+        [p.substages_done ?? p.completed_substages ?? p.substages_completed ?? p.substages, p.substages_total ?? p.total_substages,"Substages"],
         [p.scientific_done ?? p.scientific_tasks_completed, p.scientific_total ?? p.scientific_tasks_total,"Scientific tasks"]
       ];
       const metrics = make("div",null,"progress-metrics");
       for (const [done,total,label] of values) if (done !== undefined) { const node=make("div");node.append(make("strong",total!==undefined?Number(done).toLocaleString("en-US")+" / "+Number(total).toLocaleString("en-US"):Number(done).toLocaleString("en-US")),make("span",label));metrics.append(node); }
       if (metrics.childElementCount) execution.append(metrics);
-      const track=make("div",null,"progress-track");track.append(make("i"));execution.append(track);
+      const completed=Number(values[1][0]), total=Number(values[1][1]);
+      if (Number.isFinite(completed) && Number.isFinite(total) && total > 0) {
+        const track=make("div",null,"progress-track"), fill=make("i");
+        track.setAttribute("role","progressbar");track.setAttribute("aria-label","Completed production substages");
+        track.setAttribute("aria-valuemin","0");track.setAttribute("aria-valuemax",String(total));track.setAttribute("aria-valuenow",String(completed));
+        fill.style.width=Math.max(0,Math.min(100,100*completed/total))+"%";
+        track.append(fill);execution.append(track);
+      }
       execution.append(make("p",p.summary||"Available scientific work completed. Outstanding source evidence is preserved for a later invocation."));
       if (Array.isArray(p.stages)) {
         const stages=make("div",null,"deadline-counts");
@@ -173,20 +222,54 @@
         execution.append(details);
       }
       if (p.completed_utc||p.verified_utc) execution.append(make("p","Completed / verified · "+time(p.completed_utc||p.verified_utc),"small"));
+      if (p.package_sha256) execution.append(make("p","Executable used · "+p.package_sha256,"delivery-hash"));
     } else execution.append(make("p","The recovered production return is byte-verified. Its published historical ballots and already-issued picks are bound to this dashboard’s evidence receipt."));
-    const q=data.qualification, release=by("release-summary");
-    release.append(make("b","Qualified executable and execution source"));
-    if (q.summary) release.append(make("p",q.summary));
-    if (q.sha256) release.append(make("p", "SHA-256 · "+q.sha256));
-    if (q.verified_utc) release.append(make("p","Verified · "+time(q.verified_utc)));
-    if (Array.isArray(q.delivery_files)) {
-      release.append(make("p","Delivered owner Space files"));
-      const files=make("ul");for(const name of q.delivery_files){const item=make("li");item.append(make("code",name));files.append(item);}release.append(files);
+    const productionLinks=make("div",null,"delivery-links");
+    productionLinks.append(receiptLink("Completed run receipt","current-production-receipt.json"),receiptLink("Stage and substage log","current-stage-progress.json"));
+    execution.append(productionLinks);
+
+    const q=data.qualification || {}, delivery=data.delivery || {}, release=by("release-summary");
+    const files=deliveredFiles(q,delivery), command=guardedOwnerCommand(q,delivery,files);
+    release.append(make("span","QUALIFIED PACKAGE FOR OWNER LAUNCH","eyebrow"),make("h3","Executable, source and launch command"));
+    if (p.package_sha256 && q.sha256) release.append(make("p",p.package_sha256===q.sha256 ? "The completed owner run above used these exact executable bytes. Use this package for the next invocation." : "The completed owner run above used a different executable. This is the qualified replacement for the next invocation.","small"));
+    if (delivery.qualification_summary || q.summary) release.append(make("p",delivery.qualification_summary || q.summary));
+    if (q.sha256) release.append(make("p", "Executable SHA-256 · "+q.sha256,"delivery-hash"));
+    if (q.verified_utc) release.append(make("p","Qualification verified · "+time(q.verified_utc),"small"));
+    const installedAt=delivery.verified_utc || q.space_installation_utc;
+    if (installedAt) release.append(make("p","Owner Space readback · "+time(installedAt),"small"));
+    if (files.length) {
+      release.append(make("h4","Files in your Space"));
+      const list=make("ul",null,"delivery-files");
+      for (const file of files) {
+        const item=make("li"), heading=make("div",null,"delivery-file-heading");
+        heading.append(make("code",file.name));
+        if (file.bytes !== undefined) heading.append(make("span",file.bytes.toLocaleString("en-US")+" bytes","small"));
+        item.append(heading);
+        if (file.role) item.append(make("span",file.role,"small"));
+        if (file.sha256) item.append(make("code","SHA-256 · "+file.sha256,"delivery-hash"));
+        list.append(item);
+      }
+      release.append(list);
     }
-    const link=make("a","Open the qualification receipt");link.href="qualified-owner.json";release.append(link);
-    const delivery=make("a","Open owner delivery and execution-code details","text-link");
-    delivery.href=data.cycle?.report_url || "https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-owner-20261209-direct-delivery/README.md";
-    release.append(make("br"),delivery);
+    if (command) {
+      const launch=make("section",null,"owner-launch");
+      launch.append(make("h4","Run in your SageMaker Space terminal"),make("p","This checks the guarded launcher’s SHA-256. The launcher verifies the executable before starting the next main run.","small"));
+      const pre=make("pre"), code=make("code",command);pre.append(code);launch.append(pre);
+      const copy=make("button","Copy launch command","button dark");copy.type="button";
+      const status=make("span","","copy-status");status.setAttribute("role","status");status.setAttribute("aria-live","polite");
+      copy.addEventListener("click",async()=>{
+        try {await navigator.clipboard.writeText(command);status.textContent="Command copied.";}
+        catch {status.textContent="Select and copy the command above.";}
+      });
+      launch.append(copy,status);release.append(launch);
+    }
+    const links=make("div",null,"delivery-links");
+    links.append(receiptLink("Qualification receipt","qualified-owner.json"));
+    const deliveryUrl=delivery.report_url || q.delivery_report_url || data.cycle?.delivery_report_url;
+    if (deliveryUrl) links.append(receiptLink("Execution files and delivery details",deliveryUrl));
+    else links.append(receiptLink("Installed file hashes","qualified-owner.json"));
+    links.append(receiptLink("Latest completed run status","current-production-receipt.json"));
+    release.append(links);
   }
 
   function drawDeadlines() {
@@ -229,3 +312,4 @@
   if (document.body.dataset.page==="desk") drawDesk();
   if (document.body.dataset.page==="deadlines") drawDeadlines();
 })();
+

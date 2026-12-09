@@ -1,0 +1,30 @@
+{
+  "files": [
+    {
+      "bytes": 92654162,
+      "name": "NFL_V15_FULL_OWNER_84c1feec77d5.pyz",
+      "role": "Qualified executable",
+      "sha256": "84c1feec77d5d4043789c0aa5ffdf70306ba8c758e09b90924c59a34aeb9cb25"
+    },
+    {
+      "bytes": 24633,
+      "name": "run_nfl_84c1feec77d5.py",
+      "sha256": "5793a149523d5ab8f02100c8c999a3aa939fcedad5425c9df42ec6d59ac9a2a3"
+    },
+    {
+      "bytes": 12576,
+      "name": "qualify_nfl_84c1feec77d5.py",
+      "sha256": "ab7328933490f2827b5d07e9dbaefdb9b94af2747e14e3eedf2d2ad39fe1aa7a"
+    },
+    {
+      "bytes": 714995,
+      "name": "NFL_V15_84c1feec77d5_Source.zip",
+      "sha256": "d572142bd674f4ba1e1b5cc6a10e0fa8843f55d5308ad1c9f75e38bdbd574eda"
+    }
+  ],
+  "qualification_summary": "Cold and warm owner-Space qualification each passed 7/7 stages and 65/65 substages with zero execution failures. Both full return archives were independently authenticated. Study outputs and original issue bytes match; 14 native fault/adapter checks passed. Qualification and subsequent production retain separate receipts.",
+  "receipt_note": "Installation metadata comes from the existing native release receipt. This publication does not assert a newly qualified executable.",
+  "report_url": "https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-owner-20261209-return-closure/README.md",
+  "schema": "NFL_V15_OWNER_DELIVERY_DISPLAY_V1",
+  "verified_utc": "2026-12-09T19:15:39.524947+00:00"
+}

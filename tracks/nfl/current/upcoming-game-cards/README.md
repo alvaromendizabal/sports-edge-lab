@@ -1,3 +1,11 @@
+# Current NFL picks — December 9 owner return
+
+[Forecast desk](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/) · [Latest 45 selections and their clocks](current-issued-picks.csv) · [Completed owner run and verification](../research/v15-owner-20261209-return-closure/README.md) · [Execution files and command](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/#execution)
+
+The newest published owner return completed 7/7 stages and 65/65 substages with zero execution failures. The current quote is December 9 at 12:56:34 p.m. Pacific; the corresponding issue is 12:56:49.725054 p.m. The final check retained those original clocks. Current-season historical leaders are unchanged. The dated earlier report follows.
+
+---
+
 # NFL picks · December 9–16, 2026
 
 ## Current board and verified owner release

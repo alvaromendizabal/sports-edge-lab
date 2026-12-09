@@ -1,0 +1,61 @@
+{
+  "all_45_quote_issue_clocks_verified": true,
+  "authenticated_successful_responses": 32,
+  "bookmaker": "kalshi",
+  "completed_utc": "2026-12-09T21:54:51.800718+00:00",
+  "future_waiting": false,
+  "historical_requests": 0,
+  "initial_driver_wire_attempt_count": "Not retained after preparation error; individual successful receipts authenticated",
+  "issue_clock_note": "Current quotes create new issues only where a complete native selection was issued. Retained rows preserve their original clocks.",
+  "latest_issue_utc": "2026-12-09T21:54:51.711482+00:00",
+  "latest_quote_utc": "2026-12-09T21:53:01Z",
+  "market_selection": "One spread and one total maximize the lower gross payout across both native sides, with no floor or cap.",
+  "new_current_rows": 42,
+  "new_estimator_fits": 0,
+  "new_quote_requests_during_resume": 0,
+  "owner_main_launched": false,
+  "package_sha256": "84c1feec77d5d4043789c0aa5ffdf70306ba8c758e09b90924c59a34aeb9cb25",
+  "preparation_repair": "Restored teams from verified away/home fixture identities; reused captured prices without new requests",
+  "provider": "The Odds API",
+  "provider_reported_credits_on_retained_responses": 85,
+  "retained": [
+    {
+      "game_id": "2026_14_LAC_LV",
+      "issue_utc": "2026-12-08T21:32:58.132836+00:00",
+      "market": "winner",
+      "pick": "LV",
+      "quote_utc": "2026-12-07T21:40:56+00:00",
+      "source_status": "Retained existing promoted issue"
+    },
+    {
+      "game_id": "2026_14_LAC_LV",
+      "issue_utc": "2026-12-08T21:32:58.132836+00:00",
+      "market": "spread",
+      "pick": "LAC +3.5",
+      "quote_utc": "2026-12-07T21:40:56+00:00",
+      "source_status": "Retained existing promoted issue"
+    },
+    {
+      "game_id": "2026_14_LAC_LV",
+      "issue_utc": "2026-12-08T21:32:58.132836+00:00",
+      "market": "total",
+      "pick": "Over 43.5",
+      "quote_utc": "2026-12-07T21:40:56+00:00",
+      "source_status": "Retained existing promoted issue"
+    }
+  ],
+  "retained_prior_rows": 3,
+  "retained_reason": "The current response supplied no replacement issue for the retained fixture; its original quote and issue remain visible.",
+  "rows": 45,
+  "run_id": "20261209T215327Z-current",
+  "schema": "NFL_V15_BOUNDED_CURRENT_ISSUES_PUBLIC_V1",
+  "source_archive_members_verified": 40,
+  "source_archive_sha256": "c6262d940d778c3a60e788203b810fdcd784b13c03bef2caa6dbfc87fcb019aa",
+  "source_kind": "Authenticated current-only quote refresh after completed production",
+  "source_production_run": "20261209T205615Z-a27dbba309",
+  "source_sha256": {
+    "champion_picks": "a2c30a3d1e784e423db63c49d00f7155b3433c26ebea16666efa7afee3e6a825",
+    "current_team_winner_picks": "7545591ad8d3d7a4ba733e4aa63e662c5588cfd042d8f7db3897580cce174592"
+  },
+  "upcoming_fixtures_today_plus_seven_pacific_dates": 15
+}

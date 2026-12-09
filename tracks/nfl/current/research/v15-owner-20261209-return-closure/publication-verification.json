@@ -1,0 +1,32 @@
+{
+  "all_current_aliases_match": true,
+  "browser_checks": [
+    "Root routes to forecast desk",
+    "Forecast desk renders 45 current decisions and three retained labels",
+    "All six cutoff labels and top-five selection render",
+    "All 18 week controls render",
+    "Execution panel displays 7/7 stages and 65/65 substages",
+    "Installed names, byte counts, hashes and guarded command render"
+  ],
+  "completed_stages": 7,
+  "completed_substages": 65,
+  "current_fixture_count": 15,
+  "current_pick_rows": 45,
+  "immutable_early_issue_sha256": {
+    "five-day-preview-picks.csv": "86dee618dc43eef9c1c71b7dbde4f90d8d4969201e32955160e6ba55c9bb58d4",
+    "five-day-preview-receipt.json": "58d16d88be1f910ba69cd92d1a752cd239fb4f4a1e036d15da56e7d726fe408c",
+    "one-day-preview-picks.csv": "5b8d02f5cbdddc78b103873b2e021700141bdf4c26045da5cdfd8c9b9932acbb",
+    "one-day-preview-receipt.json": "bf2a4a6078688cddc327efbbedbe694357d0d571b9e781dc5772e567798fa0c1"
+  },
+  "latest_issue_utc": "2026-12-09T21:54:51.711482+00:00",
+  "latest_quote_utc": "2026-12-09T21:53:01Z",
+  "matched_leader_ballots": 7989,
+  "matched_ranked_ballots": 39945,
+  "new_current_rows": 42,
+  "new_study_scorecards": 1050,
+  "new_study_top_five_changes": 0,
+  "ranked_populations": 42,
+  "retained_original_rows": 3,
+  "schema": "NFL_DASHBOARD_PUBLICATION_VERIFICATION_V1",
+  "verified_production_members": 106959
+}
