@@ -1,0 +1,10 @@
+population,deadline,market,game,original_quote,repriced_quote,components_changed,components_repriced,ensemble_changes,weekly_side_before,weekly_side_after,frozen_max_correct,updated_max_correct,graded,evidence
+strict,T-15m at/before,winner,2026_13_DAL_SEA,2026-12-07T21:40:56+00:00,2026-12-08T00:55:36Z,2,381,0,NO,NO,131,131,192,Retrospective actual quote; no new exact grade
+strict,T-15m at/before,spread,2026_13_DAL_SEA,2026-12-08T00:55:36Z,2026-12-08T00:55:36Z,0,381,0,YES,YES,106,106,193,Retrospective actual quote; no new exact grade
+strict,T-15m at/before,total,2026_13_DAL_SEA,2026-12-08T00:55:36Z,2026-12-08T00:55:36Z,0,381,0,YES,YES,108,108,193,Retrospective actual quote; no new exact grade
+ontime-first,T-15m,winner,2026_13_DAL_SEA,2026-12-08T00:15:36Z,2026-12-08T00:55:36Z,1,381,0,NO,NO,131,131,192,Retrospective actual quote; no new exact grade
+ontime-first,T-15m,spread,2026_13_DAL_SEA,2026-12-08T00:55:36Z,2026-12-08T00:55:36Z,0,381,0,YES,YES,106,106,193,Retrospective actual quote; no new exact grade
+ontime-first,T-15m,total,2026_13_DAL_SEA,2026-12-08T00:55:36Z,2026-12-08T00:55:36Z,0,381,0,YES,YES,108,108,193,Retrospective actual quote; no new exact grade
+nearest,T-15m,winner,2026_13_DAL_SEA,2026-12-08T00:15:36Z,2026-12-08T00:55:36Z,1,381,0,NO,NO,131,131,192,Retrospective actual quote; no new exact grade
+nearest,T-15m,spread,2026_13_DAL_SEA,2026-12-08T00:55:36Z,2026-12-08T00:55:36Z,0,381,0,YES,YES,106,106,193,Retrospective actual quote; no new exact grade
+nearest,T-15m,total,2026_13_DAL_SEA,2026-12-08T00:55:36Z,2026-12-08T00:55:36Z,0,381,0,YES,YES,108,108,193,Retrospective actual quote; no new exact grade

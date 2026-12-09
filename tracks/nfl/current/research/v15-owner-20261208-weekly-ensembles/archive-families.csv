@@ -1,0 +1,693 @@
+market,view,family,settings,distinct_ballots,correct,graded,control_correct
+spread,all_three_certified,2025 bank and portfolio,35,31,94,165,85
+spread,all_three_certified,All eligible fixed and nested past-only recipes,1,1,88,165,85
+spread,all_three_certified,Fixed Kalshi,1,1,85,165,85
+spread,all_three_certified,Monday committees,8,7,90,165,85
+spread,all_three_certified,N231 and archived family pool,9,7,88,165,85
+spread,all_three_certified,N231 score laws,3,1,80,165,85
+spread,all_three_certified,Native archive ensemble transfers,10,10,80,165,85
+spread,all_three_certified,Native archive representative pool,4,3,82,165,85
+spread,all_three_certified,Numerical donor receivers,37,17,87,165,85
+spread,all_three_certified,Previously registered incumbent,1,1,86,165,85
+spread,all_three_certified,Prior-law and weekly archive,13,10,87,165,85
+spread,all_three_certified,Sports fallback,21,21,94,165,85
+spread,all_three_certified,Weekly incumbent by registered source,1,1,79,165,85
+spread,all_three_certified,Weekly policy by settled outcomes,1,1,86,165,85
+spread,all_three_certified,airport-taf,6,4,76,165,85
+spread,all_three_certified,catboost,40,35,88,165,85
+spread,all_three_certified,catboost plus alternate prices,120,98,93,165,85
+spread,all_three_certified,catboost plus price gate,1080,288,93,165,85
+spread,all_three_certified,close-gate-held,1,1,81,165,85
+spread,all_three_certified,compact-held-picks,6,6,86,165,85
+spread,all_three_certified,drive-profile,46,39,83,165,85
+spread,all_three_certified,extra_trees,60,54,90,165,85
+spread,all_three_certified,extra_trees plus alternate prices,180,159,93,165,85
+spread,all_three_certified,extra_trees plus price gate,1620,577,94,165,85
+spread,all_three_certified,football_control/huber_ridge/calibrated,1120,209,96,165,85
+spread,all_three_certified,frontier-held-picks,6,5,85,165,85
+spread,all_three_certified,hist_gradient,60,50,92,165,85
+spread,all_three_certified,hist_gradient plus alternate prices,180,146,95,165,85
+spread,all_three_certified,hist_gradient plus price gate,1620,529,96,165,85
+spread,all_three_certified,huber_ridge,60,50,92,165,85
+spread,all_three_certified,huber_ridge plus alternate prices,180,147,95,165,85
+spread,all_three_certified,huber_ridge plus price gate,1620,529,99,165,85
+spread,all_three_certified,joint-score,19,16,81,165,85
+spread,all_three_certified,late-receivers,13,7,85,165,85
+spread,all_three_certified,menu-consensus,9,9,87,165,85
+spread,all_three_certified,native-curve-held,2,2,82,165,85
+spread,all_three_certified,opponent-scores,15,12,77,165,85
+spread,all_three_certified,paired-review,1,1,88,165,85
+spread,all_three_certified,point-residual,37,19,86,165,85
+spread,all_three_certified,private/public/qb-error-decisions.csv,1,1,83,165,85
+spread,all_three_certified,private/public/qb-score-decisions.csv,4,4,76,165,85
+spread,all_three_certified,probability-stack,4,4,87,165,85
+spread,all_three_certified,quote-timing,6,4,87,165,85
+spread,all_three_certified,ridge,60,49,92,165,85
+spread,all_three_certified,ridge plus alternate prices,180,145,95,165,85
+spread,all_three_certified,ridge plus price gate,1620,514,98,165,85
+spread,all_three_certified,schedule-heads,22,22,80,165,85
+spread,all_three_certified,season-score-decisions,1,1,73,165,85
+spread,all_three_certified,source-confidence,1,1,88,165,85
+spread,all_three_certified,team-held-picks,2,2,90,165,85
+spread,all_three_certified,team-residual,28,27,95,165,85
+spread,all_three_certified,tensorflow,40,38,89,165,85
+spread,all_three_certified,tensorflow plus alternate prices,120,105,94,165,85
+spread,all_three_certified,tensorflow plus price gate,1080,294,94,165,85
+spread,all_three_certified,torch,40,33,89,165,85
+spread,all_three_certified,torch plus alternate prices,120,90,94,165,85
+spread,all_three_certified,torch plus price gate,1080,261,94,165,85
+spread,all_three_certified,transfer-held-picks,2,2,79,165,85
+spread,all_three_certified,transfer-pool-held,2,1,76,165,85
+spread,all_three_certified,weekly-experts,9,8,80,165,85
+spread,all_three_certified,xgboost,40,32,91,165,85
+spread,all_three_certified,xgboost plus alternate prices,120,91,96,165,85
+spread,all_three_certified,xgboost plus price gate,1080,255,96,165,85
+spread,certified,2025 bank and portfolio,35,31,103,178,91
+spread,certified,All eligible fixed and nested past-only recipes,1,1,95,178,91
+spread,certified,Fixed Kalshi,1,1,91,178,91
+spread,certified,Monday committees,8,7,97,178,91
+spread,certified,N231 and archived family pool,9,7,94,178,91
+spread,certified,N231 score laws,3,1,88,178,91
+spread,certified,Native archive ensemble transfers,10,10,88,178,91
+spread,certified,Native archive representative pool,4,3,92,178,91
+spread,certified,Numerical donor receivers,37,17,93,178,91
+spread,certified,Previously registered incumbent,1,1,92,178,91
+spread,certified,Prior-law and weekly archive,13,10,93,178,91
+spread,certified,Sports fallback,21,21,104,178,91
+spread,certified,Weekly incumbent by registered source,1,1,86,178,91
+spread,certified,Weekly policy by settled outcomes,1,1,92,178,91
+spread,certified,airport-taf,6,4,81,178,91
+spread,certified,catboost,40,35,93,178,91
+spread,certified,catboost plus alternate prices,120,99,98,178,91
+spread,certified,catboost plus price gate,1080,288,98,178,91
+spread,certified,close-gate-held,1,1,90,178,91
+spread,certified,compact-held-picks,6,6,93,178,91
+spread,certified,drive-profile,46,39,91,178,91
+spread,certified,extra_trees,60,54,98,178,91
+spread,certified,extra_trees plus alternate prices,180,159,101,178,91
+spread,certified,extra_trees plus price gate,1620,577,103,178,91
+spread,certified,football_control/huber_ridge/calibrated,1120,218,105,178,91
+spread,certified,frontier-held-picks,6,5,91,178,91
+spread,certified,hist_gradient,60,50,99,178,91
+spread,certified,hist_gradient plus alternate prices,180,146,102,178,91
+spread,certified,hist_gradient plus price gate,1620,529,104,178,91
+spread,certified,huber_ridge,60,50,100,178,91
+spread,certified,huber_ridge plus alternate prices,180,147,103,178,91
+spread,certified,huber_ridge plus price gate,1620,532,108,178,91
+spread,certified,joint-score,19,16,88,178,91
+spread,certified,late-receivers,13,7,92,178,91
+spread,certified,menu-consensus,9,9,94,178,91
+spread,certified,native-curve-held,2,2,88,178,91
+spread,certified,opponent-scores,15,12,82,178,91
+spread,certified,paired-review,1,1,96,178,91
+spread,certified,point-residual,37,19,93,178,91
+spread,certified,private/public/qb-error-decisions.csv,1,1,88,178,91
+spread,certified,private/public/qb-score-decisions.csv,4,4,82,178,91
+spread,certified,probability-stack,4,4,95,178,91
+spread,certified,quote-timing,6,5,94,178,91
+spread,certified,ridge,60,49,100,178,91
+spread,certified,ridge plus alternate prices,180,145,103,178,91
+spread,certified,ridge plus price gate,1620,526,107,178,91
+spread,certified,schedule-heads,22,22,87,178,91
+spread,certified,season-score-decisions,1,1,82,178,91
+spread,certified,source-confidence,1,1,96,178,91
+spread,certified,team-held-picks,2,2,97,178,91
+spread,certified,team-residual,28,27,102,178,91
+spread,certified,tensorflow,40,38,94,178,91
+spread,certified,tensorflow plus alternate prices,120,106,99,178,91
+spread,certified,tensorflow plus price gate,1080,294,99,178,91
+spread,certified,torch,40,35,94,178,91
+spread,certified,torch plus alternate prices,120,95,99,178,91
+spread,certified,torch plus price gate,1080,273,99,178,91
+spread,certified,transfer-held-picks,2,2,88,178,91
+spread,certified,transfer-pool-held,2,1,87,178,91
+spread,certified,weekly-experts,9,8,88,178,91
+spread,certified,xgboost,40,32,96,178,91
+spread,certified,xgboost plus alternate prices,120,93,101,178,91
+spread,certified,xgboost plus price gate,1080,255,101,178,91
+spread,exact,2025 bank and portfolio,35,31,109,192,99
+spread,exact,All eligible fixed and nested past-only recipes,1,1,103,192,99
+spread,exact,Fixed Kalshi,1,1,99,192,99
+spread,exact,Monday committees,8,7,102,192,99
+spread,exact,N231 and archived family pool,9,7,102,192,99
+spread,exact,N231 score laws,3,1,94,192,99
+spread,exact,Native archive ensemble transfers,10,10,94,192,99
+spread,exact,Native archive representative pool,4,3,97,192,99
+spread,exact,Numerical donor receivers,37,18,101,192,99
+spread,exact,Previously registered incumbent,1,1,99,192,99
+spread,exact,Prior-law and weekly archive,13,10,101,192,99
+spread,exact,Sports fallback,21,21,106,192,99
+spread,exact,Weekly incumbent by registered source,1,1,94,192,99
+spread,exact,Weekly policy by settled outcomes,1,1,99,192,99
+spread,exact,airport-taf,6,4,87,192,99
+spread,exact,catboost,40,35,101,192,99
+spread,exact,catboost plus alternate prices,120,99,110,192,99
+spread,exact,catboost plus price gate,1080,288,110,192,99
+spread,exact,close-gate-held,1,1,97,192,99
+spread,exact,compact-held-picks,6,6,103,192,99
+spread,exact,drive-profile,46,39,97,192,99
+spread,exact,extra_trees,60,54,104,192,99
+spread,exact,extra_trees plus alternate prices,180,160,107,192,99
+spread,exact,extra_trees plus price gate,1620,673,110,192,99
+spread,exact,football_control/huber_ridge/calibrated,1120,236,112,192,99
+spread,exact,frontier-held-picks,6,5,99,192,99
+spread,exact,hist_gradient,60,51,104,192,99
+spread,exact,hist_gradient plus alternate prices,180,149,107,192,99
+spread,exact,hist_gradient plus price gate,1620,619,111,192,99
+spread,exact,huber_ridge,60,52,106,192,99
+spread,exact,huber_ridge plus alternate prices,180,151,109,192,99
+spread,exact,huber_ridge plus price gate,1620,628,115,192,99
+spread,exact,joint-score,19,16,95,192,99
+spread,exact,late-receivers,13,7,99,192,99
+spread,exact,menu-consensus,9,9,105,192,99
+spread,exact,native-curve-held,2,2,96,192,99
+spread,exact,opponent-scores,15,12,88,192,99
+spread,exact,paired-review,1,1,103,192,99
+spread,exact,point-residual,37,19,102,192,99
+spread,exact,private/public/qb-error-decisions.csv,1,1,95,192,99
+spread,exact,private/public/qb-score-decisions.csv,4,4,91,192,99
+spread,exact,probability-stack,4,4,103,192,99
+spread,exact,quote-timing,6,6,101,192,99
+spread,exact,ridge,60,51,105,192,99
+spread,exact,ridge plus alternate prices,180,149,108,192,99
+spread,exact,ridge plus price gate,1620,619,113,192,99
+spread,exact,schedule-heads,22,22,92,192,99
+spread,exact,season-score-decisions,1,1,87,192,99
+spread,exact,source-confidence,1,1,103,192,99
+spread,exact,team-held-picks,2,2,106,192,99
+spread,exact,team-residual,28,27,107,192,99
+spread,exact,tensorflow,40,38,102,192,99
+spread,exact,tensorflow plus alternate prices,120,106,111,192,99
+spread,exact,tensorflow plus price gate,1080,294,111,192,99
+spread,exact,torch,40,35,102,192,99
+spread,exact,torch plus alternate prices,120,95,111,192,99
+spread,exact,torch plus price gate,1080,273,111,192,99
+spread,exact,transfer-held-picks,2,2,93,192,99
+spread,exact,transfer-pool-held,2,1,91,192,99
+spread,exact,weekly-experts,9,8,96,192,99
+spread,exact,xgboost,40,32,104,192,99
+spread,exact,xgboost plus alternate prices,120,93,113,192,99
+spread,exact,xgboost plus price gate,1080,255,113,192,99
+spread,observed,2025 bank and portfolio,35,31,110,193,100
+spread,observed,All eligible fixed and nested past-only recipes,1,1,104,193,100
+spread,observed,Fixed Kalshi,1,1,100,193,100
+spread,observed,Monday committees,8,7,103,193,100
+spread,observed,N231 and archived family pool,9,7,102,193,100
+spread,observed,N231 score laws,3,1,95,193,100
+spread,observed,Native archive ensemble transfers,10,10,95,193,100
+spread,observed,Native archive representative pool,4,3,98,193,100
+spread,observed,Numerical donor receivers,37,18,102,193,100
+spread,observed,Previously registered incumbent,1,1,100,193,100
+spread,observed,Prior-law and weekly archive,13,10,102,193,100
+spread,observed,Sports fallback,21,21,106,193,100
+spread,observed,Weekly incumbent by registered source,1,1,95,193,100
+spread,observed,Weekly policy by settled outcomes,1,1,100,193,100
+spread,observed,airport-taf,6,4,87,193,100
+spread,observed,catboost,40,35,102,193,100
+spread,observed,catboost plus alternate prices,120,99,111,193,100
+spread,observed,catboost plus price gate,1080,288,111,193,100
+spread,observed,close-gate-held,1,1,98,193,100
+spread,observed,compact-held-picks,6,6,104,193,100
+spread,observed,drive-profile,46,39,97,193,100
+spread,observed,extra_trees,60,54,105,193,100
+spread,observed,extra_trees plus alternate prices,180,160,108,193,100
+spread,observed,extra_trees plus price gate,1620,673,111,193,100
+spread,observed,football_control/huber_ridge/calibrated,1120,239,113,193,100
+spread,observed,frontier-held-picks,6,5,100,193,100
+spread,observed,hist_gradient,60,51,105,193,100
+spread,observed,hist_gradient plus alternate prices,180,149,108,193,100
+spread,observed,hist_gradient plus price gate,1620,619,112,193,100
+spread,observed,huber_ridge,60,52,107,193,100
+spread,observed,huber_ridge plus alternate prices,180,151,110,193,100
+spread,observed,huber_ridge plus price gate,1620,628,116,193,100
+spread,observed,joint-score,19,16,96,193,100
+spread,observed,late-receivers,13,7,100,193,100
+spread,observed,menu-consensus,9,9,106,193,100
+spread,observed,native-curve-held,2,2,97,193,100
+spread,observed,opponent-scores,15,12,88,193,100
+spread,observed,paired-review,1,1,104,193,100
+spread,observed,point-residual,37,19,103,193,100
+spread,observed,private/public/qb-error-decisions.csv,1,1,96,193,100
+spread,observed,private/public/qb-score-decisions.csv,4,4,92,193,100
+spread,observed,probability-stack,4,4,104,193,100
+spread,observed,quote-timing,6,6,102,193,100
+spread,observed,ridge,60,51,106,193,100
+spread,observed,ridge plus alternate prices,180,149,109,193,100
+spread,observed,ridge plus price gate,1620,619,114,193,100
+spread,observed,schedule-heads,22,22,92,193,100
+spread,observed,season-score-decisions,1,1,88,193,100
+spread,observed,source-confidence,1,1,104,193,100
+spread,observed,team-held-picks,2,2,107,193,100
+spread,observed,team-residual,28,27,108,193,100
+spread,observed,tensorflow,40,38,103,193,100
+spread,observed,tensorflow plus alternate prices,120,106,112,193,100
+spread,observed,tensorflow plus price gate,1080,294,112,193,100
+spread,observed,torch,40,35,103,193,100
+spread,observed,torch plus alternate prices,120,95,112,193,100
+spread,observed,torch plus price gate,1080,273,112,193,100
+spread,observed,transfer-held-picks,2,2,94,193,100
+spread,observed,transfer-pool-held,2,1,92,193,100
+spread,observed,weekly-experts,9,8,97,193,100
+spread,observed,xgboost,40,32,105,193,100
+spread,observed,xgboost plus alternate prices,120,93,114,193,100
+spread,observed,xgboost plus price gate,1080,255,114,193,100
+total,all_three_certified,2025 bank and portfolio,35,30,92,165,83
+total,all_three_certified,All eligible fixed and nested past-only recipes,1,1,89,165,83
+total,all_three_certified,Fixed Kalshi,1,1,83,165,83
+total,all_three_certified,Monday committees,8,7,95,165,83
+total,all_three_certified,N231 and archived family pool,9,7,90,165,83
+total,all_three_certified,N231 score laws,3,2,83,165,83
+total,all_three_certified,Native archive ensemble transfers,10,10,92,165,83
+total,all_three_certified,Native archive representative pool,4,3,85,165,83
+total,all_three_certified,Numerical donor receivers,37,19,97,165,83
+total,all_three_certified,Previously registered incumbent,1,1,83,165,83
+total,all_three_certified,Prior-law and weekly archive,13,10,98,165,83
+total,all_three_certified,Sports fallback,9,9,73,165,83
+total,all_three_certified,Weekly incumbent by registered source,1,1,86,165,83
+total,all_three_certified,Weekly policy by settled outcomes,1,1,83,165,83
+total,all_three_certified,airport-taf,6,6,78,165,83
+total,all_three_certified,close-gate-held,1,1,85,165,83
+total,all_three_certified,compact-held-picks,6,5,90,165,83
+total,all_three_certified,drive-profile,46,34,81,165,83
+total,all_three_certified,extra_trees,80,61,102,165,83
+total,all_three_certified,extra_trees plus alternate prices,120,79,86,165,83
+total,all_three_certified,extra_trees plus price gate,2160,658,104,165,83
+total,all_three_certified,football_control/extra_trees/raw,2240,471,103,165,83
+total,all_three_certified,frontier-held-picks,6,5,89,165,83
+total,all_three_certified,hist_gradient,80,65,101,165,83
+total,all_three_certified,hist_gradient plus alternate prices,120,91,87,165,83
+total,all_three_certified,hist_gradient plus price gate,2160,698,103,165,83
+total,all_three_certified,huber_ridge,80,65,101,165,83
+total,all_three_certified,huber_ridge plus alternate prices,120,85,85,165,83
+total,all_three_certified,huber_ridge plus price gate,2160,690,103,165,83
+total,all_three_certified,joint-score,19,19,87,165,83
+total,all_three_certified,late-receivers,13,7,91,165,83
+total,all_three_certified,menu-consensus,9,9,85,165,83
+total,all_three_certified,native-curve-held,2,2,86,165,83
+total,all_three_certified,opponent-scores,15,12,88,165,83
+total,all_three_certified,paired-review,1,1,96,165,83
+total,all_three_certified,point-residual,37,36,93,165,83
+total,all_three_certified,private/public/qb-error-decisions.csv,1,1,78,165,83
+total,all_three_certified,private/public/qb-score-decisions.csv,4,4,85,165,83
+total,all_three_certified,probability-stack,4,4,96,165,83
+total,all_three_certified,quote-timing,6,4,83,165,83
+total,all_three_certified,ridge,80,63,102,165,83
+total,all_three_certified,ridge plus alternate prices,120,81,84,165,83
+total,all_three_certified,ridge plus price gate,2160,680,103,165,83
+total,all_three_certified,schedule-heads,22,20,81,165,83
+total,all_three_certified,season-score-decisions,1,1,70,165,83
+total,all_three_certified,source-confidence,1,1,79,165,83
+total,all_three_certified,team-held-picks,2,2,81,165,83
+total,all_three_certified,team-residual,28,26,92,165,83
+total,all_three_certified,transfer-held-picks,2,2,81,165,83
+total,all_three_certified,transfer-pool-held,2,1,75,165,83
+total,all_three_certified,weekly-experts,9,7,84,165,83
+total,certified,2025 bank and portfolio,35,30,98,175,89
+total,certified,All eligible fixed and nested past-only recipes,1,1,95,175,89
+total,certified,Fixed Kalshi,1,1,89,175,89
+total,certified,Monday committees,8,7,100,175,89
+total,certified,N231 and archived family pool,9,7,96,175,89
+total,certified,N231 score laws,3,2,87,175,89
+total,certified,Native archive ensemble transfers,10,10,98,175,89
+total,certified,Native archive representative pool,4,3,91,175,89
+total,certified,Numerical donor receivers,37,19,103,175,89
+total,certified,Previously registered incumbent,1,1,88,175,89
+total,certified,Prior-law and weekly archive,13,10,105,175,89
+total,certified,Sports fallback,9,9,78,175,89
+total,certified,Weekly incumbent by registered source,1,1,92,175,89
+total,certified,Weekly policy by settled outcomes,1,1,88,175,89
+total,certified,airport-taf,6,6,81,175,89
+total,certified,close-gate-held,1,1,90,175,89
+total,certified,compact-held-picks,6,5,96,175,89
+total,certified,drive-profile,46,35,87,175,89
+total,certified,extra_trees,80,62,110,175,89
+total,certified,extra_trees plus alternate prices,120,79,93,175,89
+total,certified,extra_trees plus price gate,2160,667,111,175,89
+total,certified,football_control/extra_trees/raw,2240,476,111,175,89
+total,certified,frontier-held-picks,6,5,95,175,89
+total,certified,hist_gradient,80,65,108,175,89
+total,certified,hist_gradient plus alternate prices,120,91,94,175,89
+total,certified,hist_gradient plus price gate,2160,698,109,175,89
+total,certified,huber_ridge,80,65,108,175,89
+total,certified,huber_ridge plus alternate prices,120,85,92,175,89
+total,certified,huber_ridge plus price gate,2160,696,109,175,89
+total,certified,joint-score,19,19,94,175,89
+total,certified,late-receivers,13,7,97,175,89
+total,certified,menu-consensus,9,9,91,175,89
+total,certified,native-curve-held,2,2,93,175,89
+total,certified,opponent-scores,15,12,93,175,89
+total,certified,paired-review,1,1,101,175,89
+total,certified,point-residual,37,36,98,175,89
+total,certified,private/public/qb-error-decisions.csv,1,1,84,175,89
+total,certified,private/public/qb-score-decisions.csv,4,4,91,175,89
+total,certified,probability-stack,4,4,101,175,89
+total,certified,quote-timing,6,4,89,175,89
+total,certified,ridge,80,63,109,175,89
+total,certified,ridge plus alternate prices,120,82,91,175,89
+total,certified,ridge plus price gate,2160,686,109,175,89
+total,certified,schedule-heads,22,20,85,175,89
+total,certified,season-score-decisions,1,1,74,175,89
+total,certified,source-confidence,1,1,84,175,89
+total,certified,team-held-picks,2,2,86,175,89
+total,certified,team-residual,28,26,98,175,89
+total,certified,transfer-held-picks,2,2,86,175,89
+total,certified,transfer-pool-held,2,1,79,175,89
+total,certified,weekly-experts,9,7,90,175,89
+total,exact,2025 bank and portfolio,35,30,107,192,101
+total,exact,All eligible fixed and nested past-only recipes,1,1,107,192,101
+total,exact,Fixed Kalshi,1,1,101,192,101
+total,exact,Monday committees,8,7,110,192,101
+total,exact,N231 and archived family pool,9,7,107,192,101
+total,exact,N231 score laws,3,2,97,192,101
+total,exact,Native archive ensemble transfers,10,10,109,192,101
+total,exact,Native archive representative pool,4,3,102,192,101
+total,exact,Numerical donor receivers,37,19,112,192,101
+total,exact,Previously registered incumbent,1,1,100,192,101
+total,exact,Prior-law and weekly archive,13,10,118,192,101
+total,exact,Sports fallback,9,9,85,192,101
+total,exact,Weekly incumbent by registered source,1,1,105,192,101
+total,exact,Weekly policy by settled outcomes,1,1,100,192,101
+total,exact,airport-taf,6,6,90,192,101
+total,exact,close-gate-held,1,1,97,192,101
+total,exact,compact-held-picks,6,5,107,192,101
+total,exact,drive-profile,46,36,95,192,101
+total,exact,extra_trees,80,62,122,192,101
+total,exact,extra_trees plus alternate prices,120,81,104,192,101
+total,exact,extra_trees plus price gate,2160,667,122,192,101
+total,exact,football_control/extra_trees/raw,2240,492,121,192,101
+total,exact,frontier-held-picks,6,5,106,192,101
+total,exact,hist_gradient,80,65,119,192,101
+total,exact,hist_gradient plus alternate prices,120,92,106,192,101
+total,exact,hist_gradient plus price gate,2160,698,119,192,101
+total,exact,huber_ridge,80,66,120,192,101
+total,exact,huber_ridge plus alternate prices,120,89,102,192,101
+total,exact,huber_ridge plus price gate,2160,720,121,192,101
+total,exact,joint-score,19,19,106,192,101
+total,exact,late-receivers,13,7,108,192,101
+total,exact,menu-consensus,9,9,103,192,101
+total,exact,native-curve-held,2,2,105,192,101
+total,exact,opponent-scores,15,12,101,192,101
+total,exact,paired-review,1,1,111,192,101
+total,exact,point-residual,37,36,107,192,101
+total,exact,private/public/qb-error-decisions.csv,1,1,90,192,101
+total,exact,private/public/qb-score-decisions.csv,4,4,99,192,101
+total,exact,probability-stack,4,4,111,192,101
+total,exact,quote-timing,6,4,101,192,101
+total,exact,ridge,80,63,119,192,101
+total,exact,ridge plus alternate prices,120,84,101,192,101
+total,exact,ridge plus price gate,2160,695,121,192,101
+total,exact,schedule-heads,22,20,92,192,101
+total,exact,season-score-decisions,1,1,80,192,101
+total,exact,source-confidence,1,1,96,192,101
+total,exact,team-held-picks,2,2,95,192,101
+total,exact,team-residual,28,26,107,192,101
+total,exact,transfer-held-picks,2,2,93,192,101
+total,exact,transfer-pool-held,2,1,85,192,101
+total,exact,weekly-experts,9,7,100,192,101
+total,observed,2025 bank and portfolio,35,30,107,193,101
+total,observed,All eligible fixed and nested past-only recipes,1,1,107,193,101
+total,observed,Fixed Kalshi,1,1,101,193,101
+total,observed,Monday committees,8,7,111,193,101
+total,observed,N231 and archived family pool,9,7,107,193,101
+total,observed,N231 score laws,3,2,98,193,101
+total,observed,Native archive ensemble transfers,10,10,109,193,101
+total,observed,Native archive representative pool,4,3,102,193,101
+total,observed,Numerical donor receivers,37,19,113,193,101
+total,observed,Previously registered incumbent,1,1,101,193,101
+total,observed,Prior-law and weekly archive,13,10,118,193,101
+total,observed,Sports fallback,9,9,85,193,101
+total,observed,Weekly incumbent by registered source,1,1,105,193,101
+total,observed,Weekly policy by settled outcomes,1,1,101,193,101
+total,observed,airport-taf,6,6,91,193,101
+total,observed,close-gate-held,1,1,97,193,101
+total,observed,compact-held-picks,6,5,107,193,101
+total,observed,drive-profile,46,36,96,193,101
+total,observed,extra_trees,80,62,122,193,101
+total,observed,extra_trees plus alternate prices,120,81,104,193,101
+total,observed,extra_trees plus price gate,2160,667,122,193,101
+total,observed,football_control/extra_trees/raw,2240,507,121,193,101
+total,observed,frontier-held-picks,6,5,106,193,101
+total,observed,hist_gradient,80,65,119,193,101
+total,observed,hist_gradient plus alternate prices,120,92,106,193,101
+total,observed,hist_gradient plus price gate,2160,698,119,193,101
+total,observed,huber_ridge,80,66,120,193,101
+total,observed,huber_ridge plus alternate prices,120,89,102,193,101
+total,observed,huber_ridge plus price gate,2160,720,121,193,101
+total,observed,joint-score,19,19,106,193,101
+total,observed,late-receivers,13,7,108,193,101
+total,observed,menu-consensus,9,9,103,193,101
+total,observed,native-curve-held,2,2,105,193,101
+total,observed,opponent-scores,15,12,101,193,101
+total,observed,paired-review,1,1,112,193,101
+total,observed,point-residual,37,36,107,193,101
+total,observed,private/public/qb-error-decisions.csv,1,1,90,193,101
+total,observed,private/public/qb-score-decisions.csv,4,4,99,193,101
+total,observed,probability-stack,4,4,112,193,101
+total,observed,quote-timing,6,4,101,193,101
+total,observed,ridge,80,63,119,193,101
+total,observed,ridge plus alternate prices,120,84,101,193,101
+total,observed,ridge plus price gate,2160,695,121,193,101
+total,observed,schedule-heads,22,20,92,193,101
+total,observed,season-score-decisions,1,1,80,193,101
+total,observed,source-confidence,1,1,96,193,101
+total,observed,team-held-picks,2,2,95,193,101
+total,observed,team-residual,28,26,107,193,101
+total,observed,transfer-held-picks,2,2,93,193,101
+total,observed,transfer-pool-held,2,1,85,193,101
+total,observed,weekly-experts,9,7,100,193,101
+winner,all_three_certified,2025 bank and portfolio,35,24,118,165,109
+winner,all_three_certified,All eligible fixed and nested past-only recipes,1,1,116,165,109
+winner,all_three_certified,Fixed Kalshi,1,1,109,165,109
+winner,all_three_certified,Monday committees,8,7,116,165,109
+winner,all_three_certified,N231 and archived family pool,9,6,110,165,109
+winner,all_three_certified,N231 score laws,3,2,106,165,109
+winner,all_three_certified,Native archive ensemble transfers,10,8,111,165,109
+winner,all_three_certified,Native archive representative pool,4,4,111,165,109
+winner,all_three_certified,Numerical donor receivers,37,17,110,165,109
+winner,all_three_certified,Previously registered incumbent,1,1,109,165,109
+winner,all_three_certified,Prior-law and weekly archive,13,9,110,165,109
+winner,all_three_certified,Sports fallback,17,17,102,165,109
+winner,all_three_certified,Weekly incumbent by registered source,1,1,105,165,109
+winner,all_three_certified,Weekly policy by settled outcomes,1,1,109,165,109
+winner,all_three_certified,airport-taf,6,4,102,165,109
+winner,all_three_certified,catboost,40,37,110,165,109
+winner,all_three_certified,catboost plus alternate prices,120,78,110,165,109
+winner,all_three_certified,catboost plus price gate,1080,145,112,165,109
+winner,all_three_certified,compact-held-picks,6,6,109,165,109
+winner,all_three_certified,drive-profile,46,25,107,165,109
+winner,all_three_certified,extra_trees,40,40,111,165,109
+winner,all_three_certified,extra_trees plus alternate prices,120,47,111,165,109
+winner,all_three_certified,extra_trees plus price gate,1080,167,113,165,109
+winner,all_three_certified,frontier-held-picks,6,5,109,165,109
+winner,all_three_certified,hist_gradient,40,40,111,165,109
+winner,all_three_certified,hist_gradient plus alternate prices,120,46,111,165,109
+winner,all_three_certified,hist_gradient plus price gate,1080,183,113,165,109
+winner,all_three_certified,huber_ridge,40,40,110,165,109
+winner,all_three_certified,huber_ridge plus alternate prices,120,47,110,165,109
+winner,all_three_certified,huber_ridge plus price gate,1080,167,112,165,109
+winner,all_three_certified,joint-score,19,5,110,165,109
+winner,all_three_certified,late-receivers,13,7,110,165,109
+winner,all_three_certified,menu-consensus,9,7,109,165,109
+winner,all_three_certified,opponent-scores,15,12,109,165,109
+winner,all_three_certified,paired-review,1,1,117,165,109
+winner,all_three_certified,private/public/qb-error-decisions.csv,1,1,107,165,109
+winner,all_three_certified,private/public/qb-score-decisions.csv,4,4,106,165,109
+winner,all_three_certified,probability-stack,4,4,110,165,109
+winner,all_three_certified,quote-timing,6,1,109,165,109
+winner,all_three_certified,ridge,40,40,111,165,109
+winner,all_three_certified,ridge plus alternate prices,120,46,111,165,109
+winner,all_three_certified,ridge plus price gate,1080,171,112,165,109
+winner,all_three_certified,schedule-heads,22,22,109,165,109
+winner,all_three_certified,season-score-decisions,1,1,100,165,109
+winner,all_three_certified,source-confidence,1,1,106,165,109
+winner,all_three_certified,team-held-picks,2,2,112,165,109
+winner,all_three_certified,team-residual,28,18,118,165,109
+winner,all_three_certified,tensorflow,40,36,111,165,109
+winner,all_three_certified,tensorflow plus alternate prices,120,76,111,165,109
+winner,all_three_certified,tensorflow plus price gate,1080,186,113,165,109
+winner,all_three_certified,torch,40,37,110,165,109
+winner,all_three_certified,torch plus alternate prices,120,78,110,165,109
+winner,all_three_certified,torch plus price gate,1080,182,113,165,109
+winner,all_three_certified,transfer-held-picks,2,2,113,165,109
+winner,all_three_certified,transfer-pool-held,2,1,108,165,109
+winner,all_three_certified,weekly-experts,9,8,109,165,109
+winner,all_three_certified,xgboost,40,31,113,165,109
+winner,all_three_certified,xgboost plus alternate prices,120,66,113,165,109
+winner,all_three_certified,xgboost plus price gate,1080,110,113,165,109
+winner,certified,2025 bank and portfolio,35,24,138,191,129
+winner,certified,All eligible fixed and nested past-only recipes,1,1,136,191,129
+winner,certified,Fixed Kalshi,1,1,129,191,129
+winner,certified,Monday committees,8,7,136,191,129
+winner,certified,N231 and archived family pool,9,6,130,191,129
+winner,certified,N231 score laws,3,2,125,191,129
+winner,certified,Native archive ensemble transfers,10,8,131,191,129
+winner,certified,Native archive representative pool,4,4,131,191,129
+winner,certified,Numerical donor receivers,37,17,130,191,129
+winner,certified,Previously registered incumbent,1,1,129,191,129
+winner,certified,Prior-law and weekly archive,13,9,130,191,129
+winner,certified,Sports fallback,17,17,120,191,129
+winner,certified,Weekly incumbent by registered source,1,1,125,191,129
+winner,certified,Weekly policy by settled outcomes,1,1,129,191,129
+winner,certified,airport-taf,6,4,121,191,129
+winner,certified,catboost,40,37,130,191,129
+winner,certified,catboost plus alternate prices,120,78,130,191,129
+winner,certified,catboost plus price gate,1080,148,132,191,129
+winner,certified,compact-held-picks,6,6,129,191,129
+winner,certified,drive-profile,46,28,127,191,129
+winner,certified,extra_trees,40,40,130,191,129
+winner,certified,extra_trees plus alternate prices,120,47,130,191,129
+winner,certified,extra_trees plus price gate,1080,168,133,191,129
+winner,certified,frontier-held-picks,6,5,129,191,129
+winner,certified,hist_gradient,40,40,130,191,129
+winner,certified,hist_gradient plus alternate prices,120,46,130,191,129
+winner,certified,hist_gradient plus price gate,1080,186,133,191,129
+winner,certified,huber_ridge,40,40,130,191,129
+winner,certified,huber_ridge plus alternate prices,120,47,130,191,129
+winner,certified,huber_ridge plus price gate,1080,173,132,191,129
+winner,certified,joint-score,19,5,130,191,129
+winner,certified,late-receivers,13,7,130,191,129
+winner,certified,menu-consensus,9,7,128,191,129
+winner,certified,opponent-scores,15,12,129,191,129
+winner,certified,paired-review,1,1,137,191,129
+winner,certified,private/public/qb-error-decisions.csv,1,1,127,191,129
+winner,certified,private/public/qb-score-decisions.csv,4,4,126,191,129
+winner,certified,probability-stack,4,4,130,191,129
+winner,certified,quote-timing,6,1,129,191,129
+winner,certified,ridge,40,40,130,191,129
+winner,certified,ridge plus alternate prices,120,46,130,191,129
+winner,certified,ridge plus price gate,1080,174,132,191,129
+winner,certified,schedule-heads,22,22,128,191,129
+winner,certified,season-score-decisions,1,1,119,191,129
+winner,certified,source-confidence,1,1,126,191,129
+winner,certified,team-held-picks,2,2,132,191,129
+winner,certified,team-residual,28,18,138,191,129
+winner,certified,tensorflow,40,36,131,191,129
+winner,certified,tensorflow plus alternate prices,120,76,131,191,129
+winner,certified,tensorflow plus price gate,1080,189,133,191,129
+winner,certified,torch,40,37,130,191,129
+winner,certified,torch plus alternate prices,120,78,130,191,129
+winner,certified,torch plus price gate,1080,182,133,191,129
+winner,certified,transfer-held-picks,2,2,132,191,129
+winner,certified,transfer-pool-held,2,1,127,191,129
+winner,certified,weekly-experts,9,8,129,191,129
+winner,certified,xgboost,40,32,133,191,129
+winner,certified,xgboost plus alternate prices,120,68,133,191,129
+winner,certified,xgboost plus price gate,1080,113,133,191,129
+winner,exact,2025 bank and portfolio,35,24,138,191,129
+winner,exact,All eligible fixed and nested past-only recipes,1,1,136,191,129
+winner,exact,Fixed Kalshi,1,1,129,191,129
+winner,exact,Monday committees,8,7,136,191,129
+winner,exact,N231 and archived family pool,9,6,130,191,129
+winner,exact,N231 score laws,3,2,125,191,129
+winner,exact,Native archive ensemble transfers,10,8,131,191,129
+winner,exact,Native archive representative pool,4,4,131,191,129
+winner,exact,Numerical donor receivers,37,17,130,191,129
+winner,exact,Previously registered incumbent,1,1,129,191,129
+winner,exact,Prior-law and weekly archive,13,9,130,191,129
+winner,exact,Sports fallback,17,17,120,191,129
+winner,exact,Weekly incumbent by registered source,1,1,125,191,129
+winner,exact,Weekly policy by settled outcomes,1,1,129,191,129
+winner,exact,airport-taf,6,4,121,191,129
+winner,exact,catboost,40,37,130,191,129
+winner,exact,catboost plus alternate prices,120,78,130,191,129
+winner,exact,catboost plus price gate,1080,148,132,191,129
+winner,exact,compact-held-picks,6,6,129,191,129
+winner,exact,drive-profile,46,28,127,191,129
+winner,exact,extra_trees,40,40,130,191,129
+winner,exact,extra_trees plus alternate prices,120,47,130,191,129
+winner,exact,extra_trees plus price gate,1080,168,133,191,129
+winner,exact,frontier-held-picks,6,5,129,191,129
+winner,exact,hist_gradient,40,40,130,191,129
+winner,exact,hist_gradient plus alternate prices,120,46,130,191,129
+winner,exact,hist_gradient plus price gate,1080,186,133,191,129
+winner,exact,huber_ridge,40,40,130,191,129
+winner,exact,huber_ridge plus alternate prices,120,47,130,191,129
+winner,exact,huber_ridge plus price gate,1080,173,132,191,129
+winner,exact,joint-score,19,5,130,191,129
+winner,exact,late-receivers,13,7,130,191,129
+winner,exact,menu-consensus,9,7,128,191,129
+winner,exact,opponent-scores,15,12,129,191,129
+winner,exact,paired-review,1,1,137,191,129
+winner,exact,private/public/qb-error-decisions.csv,1,1,127,191,129
+winner,exact,private/public/qb-score-decisions.csv,4,4,126,191,129
+winner,exact,probability-stack,4,4,130,191,129
+winner,exact,quote-timing,6,1,129,191,129
+winner,exact,ridge,40,40,130,191,129
+winner,exact,ridge plus alternate prices,120,46,130,191,129
+winner,exact,ridge plus price gate,1080,174,132,191,129
+winner,exact,schedule-heads,22,22,128,191,129
+winner,exact,season-score-decisions,1,1,119,191,129
+winner,exact,source-confidence,1,1,126,191,129
+winner,exact,team-held-picks,2,2,132,191,129
+winner,exact,team-residual,28,18,138,191,129
+winner,exact,tensorflow,40,36,131,191,129
+winner,exact,tensorflow plus alternate prices,120,76,131,191,129
+winner,exact,tensorflow plus price gate,1080,189,133,191,129
+winner,exact,torch,40,37,130,191,129
+winner,exact,torch plus alternate prices,120,78,130,191,129
+winner,exact,torch plus price gate,1080,182,133,191,129
+winner,exact,transfer-held-picks,2,2,132,191,129
+winner,exact,transfer-pool-held,2,1,127,191,129
+winner,exact,weekly-experts,9,8,129,191,129
+winner,exact,xgboost,40,32,133,191,129
+winner,exact,xgboost plus alternate prices,120,68,133,191,129
+winner,exact,xgboost plus price gate,1080,113,133,191,129
+winner,observed,2025 bank and portfolio,35,24,139,192,130
+winner,observed,All eligible fixed and nested past-only recipes,1,1,137,192,130
+winner,observed,Fixed Kalshi,1,1,130,192,130
+winner,observed,Monday committees,8,7,137,192,130
+winner,observed,N231 and archived family pool,9,6,131,192,130
+winner,observed,N231 score laws,3,2,126,192,130
+winner,observed,Native archive ensemble transfers,10,8,132,192,130
+winner,observed,Native archive representative pool,4,4,132,192,130
+winner,observed,Numerical donor receivers,37,17,131,192,130
+winner,observed,Previously registered incumbent,1,1,130,192,130
+winner,observed,Prior-law and weekly archive,13,9,131,192,130
+winner,observed,Sports fallback,17,17,120,192,130
+winner,observed,Weekly incumbent by registered source,1,1,126,192,130
+winner,observed,Weekly policy by settled outcomes,1,1,130,192,130
+winner,observed,airport-taf,6,4,122,192,130
+winner,observed,catboost,40,37,131,192,130
+winner,observed,catboost plus alternate prices,120,78,131,192,130
+winner,observed,catboost plus price gate,1080,148,133,192,130
+winner,observed,compact-held-picks,6,6,130,192,130
+winner,observed,drive-profile,46,28,128,192,130
+winner,observed,extra_trees,40,40,131,192,130
+winner,observed,extra_trees plus alternate prices,120,47,131,192,130
+winner,observed,extra_trees plus price gate,1080,168,134,192,130
+winner,observed,frontier-held-picks,6,5,130,192,130
+winner,observed,hist_gradient,40,40,131,192,130
+winner,observed,hist_gradient plus alternate prices,120,46,131,192,130
+winner,observed,hist_gradient plus price gate,1080,186,134,192,130
+winner,observed,huber_ridge,40,40,131,192,130
+winner,observed,huber_ridge plus alternate prices,120,47,131,192,130
+winner,observed,huber_ridge plus price gate,1080,173,133,192,130
+winner,observed,joint-score,19,5,131,192,130
+winner,observed,late-receivers,13,7,131,192,130
+winner,observed,menu-consensus,9,7,129,192,130
+winner,observed,opponent-scores,15,12,130,192,130
+winner,observed,paired-review,1,1,138,192,130
+winner,observed,private/public/qb-error-decisions.csv,1,1,128,192,130
+winner,observed,private/public/qb-score-decisions.csv,4,4,127,192,130
+winner,observed,probability-stack,4,4,131,192,130
+winner,observed,quote-timing,6,1,130,192,130
+winner,observed,ridge,40,40,131,192,130
+winner,observed,ridge plus alternate prices,120,46,131,192,130
+winner,observed,ridge plus price gate,1080,174,133,192,130
+winner,observed,schedule-heads,22,22,129,192,130
+winner,observed,season-score-decisions,1,1,120,192,130
+winner,observed,source-confidence,1,1,127,192,130
+winner,observed,team-held-picks,2,2,133,192,130
+winner,observed,team-residual,28,18,139,192,130
+winner,observed,tensorflow,40,36,132,192,130
+winner,observed,tensorflow plus alternate prices,120,76,132,192,130
+winner,observed,tensorflow plus price gate,1080,189,134,192,130
+winner,observed,torch,40,37,131,192,130
+winner,observed,torch plus alternate prices,120,78,131,192,130
+winner,observed,torch plus price gate,1080,182,134,192,130
+winner,observed,transfer-held-picks,2,2,133,192,130
+winner,observed,transfer-pool-held,2,1,128,192,130
+winner,observed,weekly-experts,9,8,130,192,130
+winner,observed,xgboost,40,32,134,192,130
+winner,observed,xgboost plus alternate prices,120,68,134,192,130
+winner,observed,xgboost plus price gate,1080,113,134,192,130

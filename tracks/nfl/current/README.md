@@ -1,3 +1,9 @@
+## December 8 · full archive replay and weekly family ensembles
+
+The replay checked 36,228 historical settings on their archived native contracts. A weekly ensemble ranked fifth on strict five-day spreads at 99/181. The 42 season leaders remain in service. The report includes 15 separately issued challenger picks and 237 remaining fixture-market records. Local cold and warm runs of the repaired owner executable each completed 7/7 stages and 63/63 substages with zero execution failures. Native owner qualification for this digest is pending.
+
+[Research and source clocks](https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-owner-20261208-weekly-ensembles/README.md) · [All deadlines](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/all-deadlines.html) · [All weeks](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/weekly-matchups.html)
+
 ## NFL · December 8, 8:45 p.m. Pacific board and qualified owner release
 
 Fifteen games have 45 dated winner, spread and total issues. The new strict one-day spread leader went 106/185 against 97/185 for Kalshi on those same contracts. The owner release `f9193fd33489` completed cold and warm SageMaker qualification in 7/7 stages and 61/61 substages.

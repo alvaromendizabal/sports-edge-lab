@@ -1,5 +1,7 @@
 # NFL picks · December 8–15, 2026
 
+[All deadlines, controls and top-five model inputs](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/all-deadlines.html) · [Full archive replay and weekly ensembles](../research/v15-owner-20261208-weekly-ensembles/README.md) · [All 79 remaining fixtures and source status](../research/v15-owner-20261208-weekly-ensembles/remaining-season.csv) · [15 separately issued five-day challenger spreads](../research/v15-owner-20261208-weekly-ensembles/five-day-challenger.csv)
+
 [Forecast desk](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/) · [All 18 weeks](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/weekly-matchups.html) · [Season scorecard and top five by deadline](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/season-review.html) · [45 issued picks with quote and issue times](current-issued-picks.csv) · [Following week and missing markets](following-week-availability.csv)
 
 The December 8, 8:45 p.m. Pacific refresh used The Odds API with Kalshi as the bookmaker. The lookup included alternate spreads and totals. All 15 fixtures in the eight-date window have three issued picks. Forty-two decisions use the latest returned offers. The three Chargers–Raiders decisions retain their last verified prices and original issue clocks. The refresh changed zero sides. On spreads and totals each policy picks a side of the observed native contract that maximizes the lower of its two payouts.
