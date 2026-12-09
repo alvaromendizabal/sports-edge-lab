@@ -32,6 +32,14 @@ input,select,.filterbar>span{font-size:.875rem}
 .deadline-counts>span,.footer p,.footer b{font-size:.8125rem}
 .footer-links{font-size:.875rem}.release-panel code{font-size:.8125rem}
 .stage-history{margin-top:24px;padding-top:20px;border-top:1px solid var(--line)}
+.preview-ticket{margin-top:22px;padding:17px;background:#f0f7f3;border:1px solid #c9e2d5;border-radius:11px;min-width:0}
+.preview-heading{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;font-size:.875rem;line-height:1.5}
+.preview-choice{display:flex;justify-content:space-between;gap:15px;align-items:baseline;margin:11px 0 8px;line-height:1.4}
+.preview-choice strong{font-size:1.2rem;letter-spacing:-.025em}.preview-choice>span{font-size:.875rem;color:var(--teal);font-weight:650}
+.preview-clock{font-size:.875rem;color:var(--ink);margin-top:11px}.preview-ticket details{margin-top:12px}
+.preview-ticket .retained-note{font-size:.8125rem;color:#855b12;margin-top:10px}.preview-ticket .ticket-detail,.preview-ticket .sourceentry{border-bottom:0;padding-bottom:0}
+.model-details{margin-top:12px;font-size:.8125rem}.model-details summary{font-size:.875rem;color:var(--teal);font-weight:600}
+.model-catalog>p{margin-top:15px}.model-catalog>summary{font-size:.875rem}
 .stage-history>summary,.stage-group>summary{font-size:.875rem;font-weight:650;color:var(--ink)}
 .stage-history>p{margin:12px 0}.stage-history>.text-link{display:inline-block;margin-top:15px}
 .stage-group{border-top:1px solid var(--line);padding:14px 0}.stage-group>summary{color:var(--teal)}

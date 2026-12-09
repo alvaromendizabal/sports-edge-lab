@@ -55,6 +55,26 @@ The **42 new selections** use quotes observed at **1:11:11 a.m. Pacific**, and w
 
 The current winner issues use team residuals; current spreads use calibrated Huber/Ridge; current totals use reversed Extra Trees. The one-day historical comparison now has the disagreement-calibrated leader shown above. Dated point-score estimates retain their own original score-model issue times. The ordinary 2025-calibrated T−120 total model scored 118/192 exact; the promoted reversed policy's 122/192 includes 114/180 direct decisions and 8/12 fallbacks. The old Week 1 totals display **6 / 6 / 11** counted the weekly selector, fixed control and ordinary reviewed model, each out of 16. [Model roles and fallback evidence](../v15-owner-20261209-direct-delivery/README.md)
 
+## Fifteen newly issued one-day spread previews
+
+The new **114/185 one-day policy now supplies 15 separately issued spread forecasts**, visible beside the current three-market selections on the forecast desk and weekly view. Its selection clock is **December 9, 1:27:26.868093 a.m. Pacific**, and all 15 original issue clocks are **1:27:27.251322 a.m. Pacific**. These are early previews issued before their one-day targets. They are not exact one-day snapshots or independent settled results. [All 15 previews and clocks](../../upcoming-game-cards/one-day-preview-picks.csv) · [First-issue receipt](../../upcoming-game-cards/one-day-preview-receipt.json)
+
+Fourteen forecasts use the authenticated **1:11:11 a.m. Pacific** quotes from the existing capture. The new Chargers–Raiders policy issue uses the earlier **December 7, 1:40:56 p.m. Pacific quote**, available at **1:41:11.385574 p.m. Pacific**. This newly issued policy forecast has its own December 9 issue time; the three current primary Chargers–Raiders picks continue to retain their older December 8 issue clocks. The new model made no additional provider requests. The source and issue clocks remain distinct, and the separate previews do not replace any of the 45 current primary selections. [Preserved primary picks](../../upcoming-game-cards/current-issued-picks.csv)
+
+The selected one-day policy combines the **joint-score and native-market-residual weekly decisions** with earlier-settled reliability of their agreement or disagreement with the same-contract shorter-payout control. It omits the line-movement family. Each forecast retains its training information freeze, earlier eligible settlement count, selection time, issue time and nominal target. Its current independent settled record remains **0**. [Coarse model descriptions and provenance](../../upcoming-game-cards/reviewed-model-details.json)
+
+The top-five view now distinguishes the variants by their input families, smoothing strength and treatment of earlier weeks. The complete model-description catalog covers all **24 fixed variants plus the separate earlier-week election**. Light smoothing responds more to the observed context outcomes; strong smoothing stays closer to earlier control reliability when that context has little evidence. Recent weighting emphasizes nearer earlier weeks, while all-history weighting treats eligible earlier weeks equally. Every fit still excludes held and later settlements. Exact numerical settings and private transforms remain in the owner package.
+
+| Strict one-day spread rank | Correct / graded | Input families | Smoothing and earlier-week weighting |
+|---|---:|---|---|
+| 1 | 114/185 | Joint score + native market residual | Light smoothing; recent earlier weeks emphasized |
+| 2 | 112/185 | Earlier-week election among the 24 variants | Context, smoothing and history weighting follow the variant elected before the held week |
+| 3 | 110/185 | Joint score + native market residual | Moderate smoothing; recent earlier weeks emphasized |
+| 4 | 110/185 | Joint score + native market residual + line movement | Light smoothing; all eligible earlier weeks weighted equally |
+| 5 | 109/185 | Joint score + native market residual + line movement | Light smoothing; recent earlier weeks emphasized |
+
+All five use the same **185 contracts** and **97/185 shorter-payout control**. The table describes observed historical validation and the registered weekly fitting process. Current-season selection exposure remains, including for the promoted fixed variant. [Complete ranked evidence](top-five.csv)
+
 ## Completed production and visible progress
 
 The newest verified production return is **`20261209T082658Z-44f441377d`**, completed at **12:43:16 a.m. Pacific on December 9**. Its manifest is `c400a83b388bbd9180d51e2aae5929369d20f03d8b737641b2336fa5446a1e46`. Verification checked all **44,597 members**. The run finished **7/7 stages, 63/63 substages and 29,418/29,418 scientific task records with zero execution failures**. [Verified production receipt](verified-production.json)
@@ -65,16 +85,31 @@ The source register preserves **44 evidence gaps and 631 deferred historical-sou
 
 ## Owner executable and execution code
 
-**`4838e957030c` is the last independently qualified owner executable at this publication.** Native cold and warm qualification each completed 7/7 stages and 63/63 substages without failure. The complete executable was independently read back and matched this SHA-256:
+**`ae9796249c1c` is the current independently qualified owner executable.** Native cold and warm qualification each completed **7/7 stages and 64/64 substages with zero execution failures**, verified on **December 9, 1:52:02 AM Pacific**. The study outputs and original issued records matched across both native passes. The production pointer remained unchanged, and no main owner run was launched by this qualification. The complete uploaded executable was independently read back and matched this SHA-256:
 
 ```text
-4838e957030cd4198624281f8fb0d0d2cd981c134b7273aafc0ffb5621287f6d
+ae9796249c1c6fa3dd5900be09063551f74ec98b91012acdfffae740f43502ff
 ```
 
-The privately delivered files are **`NFL_V15_FULL_OWNER_4838e957030c.pyz`**, **`run_nfl_4838e957030c.py`** and **`NFL_V15_4838e957030c_Source.zip`**. The owner Space contains the executable, SHA-256-guarded launcher and execution source. The owner launches the next main run. This public report supplies filenames and evidence; private execution paths, runtime archives and active recipes remain in owner storage. A successor package receives its own qualification receipt before becoming the qualified release. [Exact qualification proof](../../upcoming-game-cards/qualified-owner.json)
+The owner Space contains six verified deliverables:
+
+| Delivered file | Purpose |
+|---|---|
+| `NFL_V15_FULL_OWNER_ae9796249c1c.pyz` | Complete owner executable |
+| `run_nfl_ae9796249c1c.py` | SHA-256-guarded launcher |
+| `NFL_V15_ae9796249c1c_Source.zip` | Complete execution source |
+| `NFL_V15_ae9796249c1c_RUN.md` | Owner run instructions |
+| `Validation_Results_ae9796249c1c.zip` | Validation evidence and results |
+| `NFL_V15_ae9796249c1c_Receipt.json` | Exact delivery receipt and hashes |
+
+The executable package contains **174 runtime Python modules across 407 members**. The validation-results ZIP contains **579 members**. The owner launches the next main run. These filenames identify the delivered owner files; private execution paths, runtime archives and active recipes remain in owner storage. [Exact native qualification proof](qualification.json)
+
+The new qualification has **64 substages** because the new registered study is incorporated into the owner package. The last completed production remains **`20261209T082658Z-44f441377d`**, with its actual **63/63-substage** history and original completion time. Package qualification does not rewrite production, quote or forecast issue clocks. [Original completed production progress](../../upcoming-game-cards/current-stage-progress.json)
 
 ## Publication verification
 
 The renderer bound all **39,945 merged top-five ballots**, including **7,989 leader ballots**, to the previously published fixture, native ticker and quote clock. It synchronized all 42 population summaries, 210 top-five rows and 2,730 weekly rank rows. The strict one-day spread summary, five models, 193-fixture ledger and weekly results now agree on **114/185**. Prior issues were preserved. [Source-binding receipt](../../upcoming-game-cards/forecast-desk-source-verification.json)
 
 The board window uses the actual publication/capture date independently of issue times. Retained issues are identified by their explicit source disposition; a fresh quote with a different timestamp is not mislabeled merely because another fixture has a newer quote. Source publication, website deployment, quote acquisition, scientific validation and native executable qualification remain separately verifiable events. [Publication boundary](../../../../../docs/PUBLICATION_BOUNDARY.md)
+
+The separate preview publication matches all 15 original issue identities and clocks to their authenticated spread contracts. All 45 primary selections remain byte-identical to the preceding publication, as do all 8,106 historical ledger rows. Only descriptive metadata changed in the 210 historical top-five records. The model descriptions cover 24 fixed variants and the separate weekly election. Local source checks verify links, publication scope, syntax and deterministic generation; hosted browser validation is reported separately. [Preview publication review](preview-publication-review.json)

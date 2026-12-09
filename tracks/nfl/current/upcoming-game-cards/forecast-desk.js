@@ -27,6 +27,21 @@
     return (100*(center-radius)).toFixed(1)+"–"+(100*(center+radius)).toFixed(1)+"%";
   };
 
+  function previewTicket(row) {
+    const box=make("section",null,"preview-ticket"), header=make("div",null,"preview-heading");
+    header.append(make("b","One-day spread preview"),make("span","Early issue","pill green"));
+    const choice=make("div",null,"preview-choice");choice.append(make("strong",row.pick),make("span",row.pick_gross+"×"));
+    box.append(header,choice,make("p","New one-day policy · "+row.validation_correct+"/"+row.validation_graded+" historical; matched control "+row.matched_control_correct+"/"+row.validation_graded+".","small"));
+    box.append(make("p","Issued "+time(row.issue_utc),"preview-clock"));
+    const details=make("details");details.append(make("summary","Preview model, source and target clocks"));
+    const info=make("div",null,"ticket-detail");
+    for(const [label,value] of [["Model",row.model_name],["Inputs","Joint-score and native-residual weekly choices; earlier-settled disagreement reliability"],["Estimate",(100*Number(row.model_probability)).toFixed(1)+"% · "+row.probability_basis],["Shorter-payout control",row.fixed_control],["Quote",time(row.quote_utc)],["Received",time(row.quote_available_utc)],["Quote disposition",row.quote_status],["Selected",time(row.selection_utc)],["One-day target",time(row.target_utc)],["Feature freeze",time(row.feature_freeze_utc)],["Earlier eligible settlements",row.prior_settled]]) info.append(make("span",label+" · "+value));
+    info.append(make("span","Early preview: issued before the one-day target. This is not an exact one-day quote or an independent settled grade."));
+    details.append(info);box.append(details);
+    if(/retained|older|prior/i.test(row.quote_status)) box.append(make("p","New policy issue uses an earlier authenticated quote. "+row.quote_status,"retained-note"));
+    return box;
+  }
+
   function gameCard(entry) {
     const group = entry.issues, first = group[0] || entry.fixture, card = make("article", null, "game-card");
     card.dataset.game = first.game_id;
@@ -66,6 +81,8 @@
     const clocks = make("p", null, "card-clock");
     clocks.append(make("span",quotes.size===1 ? "Quote "+shortTime(first.quote_utc) : group.length ? "Separate quote clocks shown below" : "No authenticated market issue for this fixture"),make("br"),make("span",issues.size===1 ? "Issued "+shortTime(first.issue_utc) : group.length ? "Separate original issue clocks shown below" : "The official fixture remains in the board"));
     card.append(tickets,clocks,details);
+    const preview=(data.previews||[]).find(r=>r.game_id===first.game_id);
+    if(preview) card.append(previewTicket(preview));
     if (score) {
       const note = make("p","Point-model issue · "+time(score.forecast_issued_utc),"card-clock");
       details.append(note);
@@ -91,7 +108,8 @@
       by("desk-picks").replaceChildren(...matches.map(gameCard));
       if (!matches.length) by("desk-picks").append(make("p","No matchups match these filters.","empty"));
       const picks = matches.reduce((s,g)=>s+g.issues.length,0);
-      by("pick-count").textContent=matches.length+(matches.length===1?" game · ":" games · ")+picks+(picks===1?" issued pick":" issued picks");
+      const previews=(data.previews||[]).filter(r=>matches.some(g=>g.fixture.game_id===r.game_id)).length;
+      by("pick-count").textContent=matches.length+(matches.length===1?" game · ":" games · ")+picks+(picks===1?" current pick":" current picks")+(previews?" + "+previews+" one-day preview"+(previews===1?"":"s"):"");
     }
     by("desk-day").addEventListener("change",render);
     by("desk-search").addEventListener("input",render);
@@ -156,6 +174,10 @@
     if (q.summary) release.append(make("p",q.summary));
     if (q.sha256) release.append(make("p", "SHA-256 · "+q.sha256));
     if (q.verified_utc) release.append(make("p","Verified · "+time(q.verified_utc)));
+    if (Array.isArray(q.delivery_files)) {
+      release.append(make("p","Delivered owner Space files"));
+      const files=make("ul");for(const name of q.delivery_files){const item=make("li");item.append(make("code",name));files.append(item);}release.append(files);
+    }
     const link=make("a","Open the qualification receipt");link.href="qualified-owner.json";release.append(link);
     const delivery=make("a","Open owner delivery and execution-code details","text-link");
     delivery.href=data.cycle?.report_url || "https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-owner-20261209-direct-delivery/README.md";
@@ -187,7 +209,7 @@
         ["Verified price coverage",row.priced+"/"+row.fixtures,row.graded+" graded · "+row.ungraded+" ungraded",row.later+" later pregame prices",row.missing_price+" fixtures without a qualifying price"]
       ];
       by("deadline-metrics").replaceChildren(...cards.map(([title,value,count,note,detail])=>{const card=make("article",null,"scorecard");card.append(make("span",title),make("div",value,"metric-main smaller"),make("p",count),make("p",note,"small"),make("p",detail,"model-name"));return card;}));
-      by("deadline-ranks").replaceChildren(...ranks.map(r=>{const tr=make("tr"),rank=make("td"),model=make("td");rank.append(make("span",r.rank,"rank-badge"));model.append(make("strong",r.model),make("small",r.inputs),make("small","Distinct vote record · "+r.vote_record));tr.append(rank,model,make("td",r.correct+"/"+r.graded),make("td",pct(r.correct,r.graded)),make("td",r.control_correct+"/"+r.graded),make("td",r.independent_graded));return tr;}));
+      by("deadline-ranks").replaceChildren(...ranks.map(r=>{const tr=make("tr"),rank=make("td"),model=make("td");rank.append(make("span",r.rank,"rank-badge"));model.append(make("strong",r.model),make("small",r.inputs),make("small","Distinct vote record · "+r.vote_record));const description=data.model_details?.ranked_ballots?.[r.vote_record];if(description){const detail=make("details",null,"model-details");detail.append(make("summary","Feature families and weekly training"));for(const field of ["inputs","smoothing","history","training","selection"])if(description[field])detail.append(make("small",description[field]));model.append(detail);}tr.append(rank,model,make("td",r.correct+"/"+r.graded),make("td",pct(r.correct,r.graded)),make("td",r.control_correct+"/"+r.graded),make("td",r.independent_graded));return tr;}));
       by("deadline-ledger").href="season-review.html?"+new URLSearchParams({basis:rule,deadline:horizon,market:market}).toString();
       const params=new URLSearchParams({basis:rule,deadline:horizon,market:market});
       if (location.protocol!=="file:") history.replaceState(null,"","?"+params.toString()+location.hash);
@@ -197,6 +219,7 @@
     const hs=["T-5d","T-1d","T-1h","T-15m at/before","T-15m exact","T-15m certified"];
     by("coverage-summary").replaceChildren(...hs.map(h=>{const tr=make("tr");tr.append(make("td",names[h]));for(const m of markets){const r=data.coverage.find(x=>x.price_rule==="strict"&&x.deadline===h&&x.market===m),td=make("td",null,"coverage-cell");td.append(make("b",r.correct+"/"+r.graded+" · "+pct(r.correct,r.graded)),make("small","Kalshi "+r.matched_control_correct+"/"+r.graded),make("small",r.priced+"/193 priced · "+r.ungraded+" ungraded"));tr.append(td);}return tr;}));
     by("early-gaps").replaceChildren(...data.gaps.map(r=>{const tr=make("tr");for(const v of [r.game_id.split("_").slice(-2).join(" at "),marketNames[r.market],names[r.deadline],r.finding])tr.append(make("td",v));return tr;}));
+    if(by("variant-catalog")) by("variant-catalog").replaceChildren(...(data.model_details?.variants||[]).map(r=>{const tr=make("tr");for(const value of [r.label,r.inputs,r.smoothing,r.history])tr.append(make("td",value));return tr;}));
   }
   if (document.body.dataset.page==="desk") drawDesk();
   if (document.body.dataset.page==="deadlines") drawDeadlines();
