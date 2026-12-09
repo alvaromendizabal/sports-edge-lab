@@ -1,0 +1,37 @@
+{
+  "estimators": "Continuous location correction using clipped actual minus implied point residuals, or empirical probability that a shifted residual crosses this contract. League, similar implied margin/total, team-matched, or both. Home and away residuals oriented toward the target side. Matched teams receive one vote per donor game, including a rematch. Weights use half-life in NFL weeks; market probability/zero deviation contributes fixed pseudo-observations. Direct and sign-reflected error diagnostics.",
+  "evaluation": "Probabilities fixed before grading the held week. Season-wide ranks retrospectively selected on 2026. Settled independent forward grades start at zero.",
+  "freeze": "Weekly election uses only own-market eligible earlier settled contracts (minimum 32), deterministic declaration order on tied counts, with shorter-payout fallback. Exact/certified inherit at/before 15 nominees.",
+  "grid": {
+    "direction": [
+      "direct",
+      "reverse"
+    ],
+    "estimate": [
+      "tail",
+      "location"
+    ],
+    "market_prior_games": [
+      4,
+      16
+    ],
+    "pool": [
+      "league",
+      "regime",
+      "team",
+      "team+regime"
+    ],
+    "week_half_life": [
+      3,
+      12
+    ],
+    "yes_threshold": [
+      0.45,
+      0.5,
+      0.55
+    ]
+  },
+  "inputs": "Per game: two gross payouts, YES and NO line labels and threshold, teams, official kickoff, source quote timestamp. For donors: actual final score, native settlement time, original target and quote clocks. All donor outcomes must be earlier than the earliest actual or nominal decision in the target week for that horizon and population. The at/before 15 pool trains exact and certified variants.",
+  "scale": "Historical 2020\u201325 standard deviation of league score margins/totals multiplied by sqrt(3)/pi, fixed before 2026. A logistic score probability converts each priced native threshold to its implied score center. Winner margin starts at zero. Opposing team YES offers are treated as separate actual tickets with one native orientation.",
+  "study": "Market-implied score residual calibration on earlier native NFL contracts"
+}

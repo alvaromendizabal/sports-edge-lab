@@ -1,0 +1,547 @@
+population,deadline,market,week,freeze_utc,prior_settled,latest_used_settlement,nominated,held_count,inherits
+nearest,T-15m,spread,1,2026-09-10T00:05:00Z,0,,Fixed shorter payout,16,T-15m
+nearest,T-15m,spread,2,2026-09-18T00:00:00Z,16,2026-09-15T03:21:48.512017Z,Fixed shorter payout,16,T-15m
+nearest,T-15m,spread,3,2026-09-25T00:00:00Z,32,2026-09-22T03:15:28.426833Z,Native residual / team / 3wk / shrink 4 / location / reverse / YES 0.5,16,T-15m
+nearest,T-15m,spread,4,2026-10-02T00:00:00Z,48,2026-09-29T03:19:26.536427Z,Native residual / league / 3wk / shrink 4 / location / reverse / YES 0.45,16,T-15m
+nearest,T-15m,spread,5,2026-10-09T00:00:00Z,64,2026-10-06T03:35:27.248015Z,Native residual / league / 3wk / shrink 16 / tail / reverse / YES 0.55,15,T-15m
+nearest,T-15m,spread,6,2026-10-16T00:00:00Z,79,2026-10-13T03:51:49.678425Z,Native residual / league / 3wk / shrink 4 / tail / reverse / YES 0.5,14,T-15m
+nearest,T-15m,spread,7,2026-10-23T00:00:00Z,93,2026-10-20T03:27:34.585924Z,Native residual / team / 3wk / shrink 4 / location / reverse / YES 0.5,14,T-15m
+nearest,T-15m,spread,8,2026-10-30T00:00:00Z,107,2026-10-27T03:23:15.076226Z,Native residual / team / 3wk / shrink 4 / location / reverse / YES 0.5,14,T-15m
+nearest,T-15m,spread,9,2026-11-06T01:00:00Z,121,2026-11-03T04:31:22.438212Z,Native residual / team / 3wk / shrink 4 / location / reverse / YES 0.5,15,T-15m
+nearest,T-15m,spread,10,2026-11-13T01:00:00Z,136,2026-11-10T04:31:46.475985Z,Native residual / regime / 12wk / shrink 16 / location / direct / YES 0.5,14,T-15m
+nearest,T-15m,spread,11,2026-11-20T01:00:00Z,150,2026-11-17T04:27:19.694342Z,Native residual / regime / 12wk / shrink 16 / location / direct / YES 0.5,13,T-15m
+nearest,T-15m,spread,12,2026-11-26T00:45:00Z,163,2026-11-24T04:25:30.028581Z,Native residual / regime / 3wk / shrink 4 / location / direct / YES 0.5,16,T-15m
+nearest,T-15m,spread,13,2026-12-04T01:00:00Z,179,2026-12-01T04:21:25.925510Z,Native residual / regime / 12wk / shrink 16 / location / direct / YES 0.5,14,T-15m
+nearest,T-15m,total,1,2026-09-10T00:05:00Z,0,,Fixed shorter payout,16,T-15m
+nearest,T-15m,total,2,2026-09-18T00:00:00Z,16,2026-09-15T03:31:48.488657Z,Fixed shorter payout,16,T-15m
+nearest,T-15m,total,3,2026-09-25T00:00:00Z,32,2026-09-22T03:25:28.253412Z,Native residual / league / 3wk / shrink 4 / tail / reverse / YES 0.45,16,T-15m
+nearest,T-15m,total,4,2026-10-02T00:00:00Z,48,2026-09-29T03:17:26.475467Z,Native residual / league / 3wk / shrink 4 / tail / reverse / YES 0.45,16,T-15m
+nearest,T-15m,total,5,2026-10-09T00:00:00Z,64,2026-10-06T02:59:37.153096Z,Native residual / league / 3wk / shrink 4 / tail / reverse / YES 0.45,15,T-15m
+nearest,T-15m,total,6,2026-10-16T00:00:00Z,79,2026-10-13T03:23:29.624725Z,Native residual / league / 3wk / shrink 4 / tail / reverse / YES 0.45,14,T-15m
+nearest,T-15m,total,7,2026-10-23T00:00:00Z,93,2026-10-20T03:27:21.846395Z,Native residual / league / 12wk / shrink 4 / location / reverse / YES 0.45,14,T-15m
+nearest,T-15m,total,8,2026-10-30T00:00:00Z,107,2026-10-27T02:36:45.008538Z,Native residual / league / 12wk / shrink 4 / location / reverse / YES 0.45,14,T-15m
+nearest,T-15m,total,9,2026-11-06T01:00:00Z,121,2026-11-03T04:17:32.395661Z,Native residual / league / 3wk / shrink 16 / tail / reverse / YES 0.45,15,T-15m
+nearest,T-15m,total,10,2026-11-13T01:00:00Z,136,2026-11-10T04:31:21.321202Z,Native residual / regime / 12wk / shrink 4 / tail / reverse / YES 0.45,14,T-15m
+nearest,T-15m,total,11,2026-11-20T01:00:00Z,150,2026-11-17T03:55:29.621741Z,Native residual / regime / 12wk / shrink 4 / tail / reverse / YES 0.45,13,T-15m
+nearest,T-15m,total,12,2026-11-26T00:45:00Z,163,2026-11-24T04:23:24.130514Z,Native residual / regime / 12wk / shrink 4 / tail / reverse / YES 0.45,16,T-15m
+nearest,T-15m,total,13,2026-12-04T01:00:00Z,179,2026-12-01T03:29:30.883040Z,Native residual / regime / 12wk / shrink 4 / tail / reverse / YES 0.45,14,T-15m
+nearest,T-15m,winner,1,2026-09-10T00:05:00Z,0,,Fixed shorter payout,16,T-15m
+nearest,T-15m,winner,2,2026-09-18T00:00:00Z,16,2026-09-15T03:21:19.283583Z,Fixed shorter payout,16,T-15m
+nearest,T-15m,winner,3,2026-09-25T00:00:00Z,32,2026-09-22T03:17:29.041617Z,Native residual / league / 3wk / shrink 4 / tail / direct / YES 0.45,16,T-15m
+nearest,T-15m,winner,4,2026-10-02T00:00:00Z,48,2026-09-29T03:17:27.725952Z,Native residual / league / 3wk / shrink 4 / tail / direct / YES 0.45,16,T-15m
+nearest,T-15m,winner,5,2026-10-09T00:00:00Z,64,2026-10-06T03:35:57.820756Z,Native residual / league / 3wk / shrink 4 / tail / direct / YES 0.45,14,T-15m
+nearest,T-15m,winner,6,2026-10-16T00:00:00Z,78,2026-10-13T03:53:55.667276Z,Native residual / league / 3wk / shrink 4 / tail / direct / YES 0.45,14,T-15m
+nearest,T-15m,winner,7,2026-10-23T00:00:00Z,92,2026-10-20T03:27:17.884432Z,Native residual / league / 3wk / shrink 4 / tail / direct / YES 0.45,14,T-15m
+nearest,T-15m,winner,8,2026-10-30T00:00:00Z,106,2026-10-27T03:25:05.872032Z,Native residual / league / 3wk / shrink 4 / tail / direct / YES 0.45,14,T-15m
+nearest,T-15m,winner,9,2026-11-06T01:00:00Z,120,2026-11-03T04:30:33.474287Z,Native residual / team+regime / 12wk / shrink 16 / location / reverse / YES 0.45,15,T-15m
+nearest,T-15m,winner,10,2026-11-13T01:00:00Z,135,2026-11-10T04:33:27.491118Z,Native residual / team+regime / 12wk / shrink 16 / location / reverse / YES 0.45,14,T-15m
+nearest,T-15m,winner,11,2026-11-20T01:00:00Z,149,2026-11-17T04:30:25.686232Z,Native residual / team+regime / 12wk / shrink 16 / location / reverse / YES 0.45,13,T-15m
+nearest,T-15m,winner,12,2026-11-26T00:45:00Z,162,2026-11-24T04:25:19.938238Z,Native residual / regime / 3wk / shrink 4 / location / reverse / YES 0.45,16,T-15m
+nearest,T-15m,winner,13,2026-12-04T01:00:00Z,178,2026-12-01T04:23:21.765104Z,Native residual / regime / 3wk / shrink 4 / location / reverse / YES 0.45,14,T-15m
+nearest,T-1d,spread,1,2026-09-09T00:20:00Z,0,,Fixed shorter payout,16,T-1d
+nearest,T-1d,spread,2,2026-09-17T00:15:00Z,16,2026-09-15T03:21:48.548191Z,Fixed shorter payout,16,T-1d
+nearest,T-1d,spread,3,2026-09-24T00:15:00Z,32,2026-09-22T03:15:28.426833Z,Native residual / team / 3wk / shrink 4 / location / reverse / YES 0.55,16,T-1d
+nearest,T-1d,spread,4,2026-10-01T00:15:00Z,48,2026-09-29T03:19:26.536427Z,Native residual / team / 3wk / shrink 4 / location / reverse / YES 0.55,16,T-1d
+nearest,T-1d,spread,5,2026-10-08T00:15:00Z,64,2026-10-06T03:35:27.248015Z,Native residual / team / 3wk / shrink 16 / tail / reverse / YES 0.55,15,T-1d
+nearest,T-1d,spread,6,2026-10-15T00:15:00Z,79,2026-10-13T03:51:49.678425Z,Native residual / team / 3wk / shrink 16 / tail / reverse / YES 0.55,14,T-1d
+nearest,T-1d,spread,7,2026-10-22T00:15:00Z,93,2026-10-20T03:27:34.585924Z,Native residual / team / 3wk / shrink 16 / tail / reverse / YES 0.55,14,T-1d
+nearest,T-1d,spread,8,2026-10-29T00:15:00Z,107,2026-10-27T03:23:15.076226Z,Native residual / team / 3wk / shrink 16 / tail / reverse / YES 0.55,14,T-1d
+nearest,T-1d,spread,9,2026-11-05T01:15:00Z,121,2026-11-03T04:31:22.438212Z,Native residual / team / 3wk / shrink 16 / tail / reverse / YES 0.55,15,T-1d
+nearest,T-1d,spread,10,2026-11-12T01:15:00Z,136,2026-11-10T04:31:46.475985Z,Native residual / team / 12wk / shrink 16 / tail / reverse / YES 0.55,14,T-1d
+nearest,T-1d,spread,11,2026-11-19T01:15:00Z,150,2026-11-17T04:27:19.616181Z,Native residual / league / 12wk / shrink 4 / location / direct / YES 0.45,13,T-1d
+nearest,T-1d,spread,12,2026-11-25T01:00:00Z,163,2026-11-24T04:25:30.028581Z,Native residual / team+regime / 3wk / shrink 4 / tail / reverse / YES 0.55,16,T-1d
+nearest,T-1d,spread,13,2026-12-03T01:15:00Z,179,2026-12-01T04:21:25.925510Z,Native residual / team+regime / 3wk / shrink 4 / tail / reverse / YES 0.55,14,T-1d
+nearest,T-1d,total,1,2026-09-09T00:20:00Z,0,,Fixed shorter payout,16,T-1d
+nearest,T-1d,total,2,2026-09-17T00:15:00Z,16,2026-09-15T03:31:48.476172Z,Fixed shorter payout,16,T-1d
+nearest,T-1d,total,3,2026-09-24T00:15:00Z,32,2026-09-22T03:25:28.253412Z,Native residual / league / 3wk / shrink 4 / location / reverse / YES 0.5,16,T-1d
+nearest,T-1d,total,4,2026-10-01T00:15:00Z,48,2026-09-29T03:17:26.483982Z,Native residual / regime / 12wk / shrink 4 / location / reverse / YES 0.5,16,T-1d
+nearest,T-1d,total,5,2026-10-08T00:15:00Z,64,2026-10-06T02:59:37.153096Z,Native residual / team+regime / 3wk / shrink 16 / location / direct / YES 0.5,15,T-1d
+nearest,T-1d,total,6,2026-10-15T00:15:00Z,79,2026-10-13T03:23:29.636684Z,Native residual / regime / 3wk / shrink 16 / location / direct / YES 0.5,14,T-1d
+nearest,T-1d,total,7,2026-10-22T00:15:00Z,93,2026-10-20T03:27:21.820913Z,Native residual / regime / 3wk / shrink 16 / location / direct / YES 0.5,14,T-1d
+nearest,T-1d,total,8,2026-10-29T00:15:00Z,107,2026-10-27T02:36:45.008538Z,Native residual / regime / 3wk / shrink 16 / location / direct / YES 0.5,14,T-1d
+nearest,T-1d,total,9,2026-11-05T01:15:00Z,121,2026-11-03T04:17:32.395661Z,Native residual / regime / 3wk / shrink 16 / location / direct / YES 0.5,15,T-1d
+nearest,T-1d,total,10,2026-11-12T01:15:00Z,136,2026-11-10T04:31:21.288318Z,Native residual / team / 12wk / shrink 4 / tail / reverse / YES 0.45,14,T-1d
+nearest,T-1d,total,11,2026-11-19T01:15:00Z,150,2026-11-17T03:55:29.599445Z,Native residual / team / 12wk / shrink 4 / tail / reverse / YES 0.45,13,T-1d
+nearest,T-1d,total,12,2026-11-25T01:00:00Z,163,2026-11-24T04:23:24.130514Z,Native residual / team+regime / 12wk / shrink 4 / tail / reverse / YES 0.45,16,T-1d
+nearest,T-1d,total,13,2026-12-03T01:15:00Z,179,2026-12-01T03:29:30.883040Z,Native residual / team+regime / 12wk / shrink 4 / tail / reverse / YES 0.45,14,T-1d
+nearest,T-1d,winner,1,2026-09-09T00:20:00Z,0,,Fixed shorter payout,16,T-1d
+nearest,T-1d,winner,2,2026-09-17T00:15:00Z,16,2026-09-15T03:21:19.283583Z,Fixed shorter payout,16,T-1d
+nearest,T-1d,winner,3,2026-09-24T00:15:00Z,32,2026-09-22T03:17:29.041617Z,Native residual / league / 3wk / shrink 4 / tail / direct / YES 0.45,16,T-1d
+nearest,T-1d,winner,4,2026-10-01T00:15:00Z,48,2026-09-29T03:17:27.725952Z,Native residual / league / 3wk / shrink 4 / location / reverse / YES 0.5,16,T-1d
+nearest,T-1d,winner,5,2026-10-08T00:15:00Z,64,2026-10-06T03:35:57.820756Z,Native residual / team / 12wk / shrink 4 / tail / direct / YES 0.55,14,T-1d
+nearest,T-1d,winner,6,2026-10-15T00:15:00Z,78,2026-10-13T03:53:55.667276Z,Native residual / league / 3wk / shrink 4 / location / reverse / YES 0.5,14,T-1d
+nearest,T-1d,winner,7,2026-10-22T00:15:00Z,92,2026-10-20T03:27:17.884432Z,Native residual / team / 12wk / shrink 4 / tail / direct / YES 0.55,14,T-1d
+nearest,T-1d,winner,8,2026-10-29T00:15:00Z,106,2026-10-27T03:25:05.872032Z,Native residual / team / 3wk / shrink 4 / tail / reverse / YES 0.45,14,T-1d
+nearest,T-1d,winner,9,2026-11-05T01:15:00Z,120,2026-11-03T04:30:33.474287Z,Native residual / team / 3wk / shrink 16 / tail / reverse / YES 0.45,15,T-1d
+nearest,T-1d,winner,10,2026-11-12T01:15:00Z,135,2026-11-10T04:33:27.491118Z,Native residual / team / 3wk / shrink 16 / tail / reverse / YES 0.45,14,T-1d
+nearest,T-1d,winner,11,2026-11-19T01:15:00Z,149,2026-11-17T04:30:25.686232Z,Native residual / team / 3wk / shrink 16 / tail / reverse / YES 0.45,13,T-1d
+nearest,T-1d,winner,12,2026-11-25T01:00:00Z,162,2026-11-24T04:25:19.938238Z,Native residual / team / 3wk / shrink 16 / tail / reverse / YES 0.45,16,T-1d
+nearest,T-1d,winner,13,2026-12-03T01:15:00Z,178,2026-12-01T04:23:21.765104Z,Native residual / league / 12wk / shrink 16 / tail / direct / YES 0.5,14,T-1d
+nearest,T-1h,spread,1,2026-09-09T23:20:00Z,0,,Fixed shorter payout,16,T-1h
+nearest,T-1h,spread,2,2026-09-17T23:15:00Z,16,2026-09-15T03:21:48.512017Z,Fixed shorter payout,16,T-1h
+nearest,T-1h,spread,3,2026-09-24T23:15:00Z,32,2026-09-22T03:15:28.426833Z,Native residual / team / 3wk / shrink 4 / location / reverse / YES 0.55,16,T-1h
+nearest,T-1h,spread,4,2026-10-01T23:15:00Z,48,2026-09-29T03:19:26.536427Z,Native residual / team / 3wk / shrink 4 / location / reverse / YES 0.55,16,T-1h
+nearest,T-1h,spread,5,2026-10-08T23:15:00Z,64,2026-10-06T03:35:27.248015Z,Native residual / team+regime / 3wk / shrink 4 / location / reverse / YES 0.55,15,T-1h
+nearest,T-1h,spread,6,2026-10-15T23:15:00Z,79,2026-10-13T03:51:49.678425Z,Native residual / team+regime / 3wk / shrink 4 / location / reverse / YES 0.55,14,T-1h
+nearest,T-1h,spread,7,2026-10-22T23:15:00Z,93,2026-10-20T03:27:34.585924Z,Native residual / team+regime / 12wk / shrink 16 / location / reverse / YES 0.55,14,T-1h
+nearest,T-1h,spread,8,2026-10-29T23:15:00Z,107,2026-10-27T03:23:15.076226Z,Native residual / team / 12wk / shrink 4 / location / reverse / YES 0.55,14,T-1h
+nearest,T-1h,spread,9,2026-11-06T00:15:00Z,121,2026-11-03T04:31:22.438212Z,Native residual / league / 3wk / shrink 16 / location / reverse / YES 0.55,15,T-1h
+nearest,T-1h,spread,10,2026-11-13T00:15:00Z,136,2026-11-10T04:31:46.475985Z,Native residual / league / 3wk / shrink 16 / location / reverse / YES 0.55,14,T-1h
+nearest,T-1h,spread,11,2026-11-20T00:15:00Z,150,2026-11-17T04:27:19.616181Z,Native residual / league / 3wk / shrink 16 / location / reverse / YES 0.55,13,T-1h
+nearest,T-1h,spread,12,2026-11-26T00:00:00Z,163,2026-11-24T04:25:30.028581Z,Native residual / league / 3wk / shrink 16 / location / reverse / YES 0.55,16,T-1h
+nearest,T-1h,spread,13,2026-12-04T00:15:00Z,179,2026-12-01T04:21:25.925510Z,Native residual / league / 3wk / shrink 16 / location / reverse / YES 0.55,14,T-1h
+nearest,T-1h,total,1,2026-09-09T23:20:00Z,0,,Fixed shorter payout,16,T-1h
+nearest,T-1h,total,2,2026-09-17T23:15:00Z,16,2026-09-15T03:31:48.488657Z,Fixed shorter payout,16,T-1h
+nearest,T-1h,total,3,2026-09-24T23:15:00Z,32,2026-09-22T03:25:28.253412Z,Native residual / league / 3wk / shrink 4 / tail / direct / YES 0.55,16,T-1h
+nearest,T-1h,total,4,2026-10-01T23:15:00Z,48,2026-09-29T03:17:26.475467Z,Native residual / team+regime / 3wk / shrink 4 / tail / reverse / YES 0.55,16,T-1h
+nearest,T-1h,total,5,2026-10-08T23:15:00Z,64,2026-10-06T02:59:37.153096Z,Native residual / team / 12wk / shrink 16 / location / reverse / YES 0.45,15,T-1h
+nearest,T-1h,total,6,2026-10-15T23:15:00Z,79,2026-10-13T03:23:29.624725Z,Native residual / league / 12wk / shrink 16 / location / reverse / YES 0.45,14,T-1h
+nearest,T-1h,total,7,2026-10-22T23:15:00Z,93,2026-10-20T03:27:21.846395Z,Native residual / regime / 3wk / shrink 16 / location / reverse / YES 0.45,14,T-1h
+nearest,T-1h,total,8,2026-10-29T23:15:00Z,107,2026-10-27T02:36:45.008538Z,Native residual / team / 12wk / shrink 16 / location / reverse / YES 0.45,14,T-1h
+nearest,T-1h,total,9,2026-11-06T00:15:00Z,121,2026-11-03T04:17:32.395661Z,Native residual / team+regime / 12wk / shrink 4 / location / reverse / YES 0.5,15,T-1h
+nearest,T-1h,total,10,2026-11-13T00:15:00Z,136,2026-11-10T04:31:21.321202Z,Native residual / team / 12wk / shrink 4 / location / reverse / YES 0.5,14,T-1h
+nearest,T-1h,total,11,2026-11-20T00:15:00Z,150,2026-11-17T03:55:29.599445Z,Native residual / regime / 3wk / shrink 16 / location / reverse / YES 0.45,13,T-1h
+nearest,T-1h,total,12,2026-11-26T00:00:00Z,163,2026-11-24T04:23:24.130514Z,Native residual / team / 12wk / shrink 4 / tail / reverse / YES 0.45,16,T-1h
+nearest,T-1h,total,13,2026-12-04T00:15:00Z,179,2026-12-01T03:29:30.883040Z,Native residual / regime / 3wk / shrink 16 / location / reverse / YES 0.45,14,T-1h
+nearest,T-1h,winner,1,2026-09-09T23:20:00Z,0,,Fixed shorter payout,16,T-1h
+nearest,T-1h,winner,2,2026-09-17T23:15:00Z,16,2026-09-15T03:21:19.283583Z,Fixed shorter payout,16,T-1h
+nearest,T-1h,winner,3,2026-09-24T23:15:00Z,32,2026-09-22T03:17:29.041617Z,Native residual / league / 3wk / shrink 4 / tail / direct / YES 0.5,16,T-1h
+nearest,T-1h,winner,4,2026-10-01T23:15:00Z,48,2026-09-29T03:17:27.725952Z,Native residual / league / 3wk / shrink 4 / location / reverse / YES 0.5,16,T-1h
+nearest,T-1h,winner,5,2026-10-08T23:15:00Z,64,2026-10-06T03:35:57.820756Z,Native residual / team / 12wk / shrink 4 / tail / direct / YES 0.55,14,T-1h
+nearest,T-1h,winner,6,2026-10-15T23:15:00Z,78,2026-10-13T03:53:55.667276Z,Native residual / team / 12wk / shrink 4 / tail / direct / YES 0.55,14,T-1h
+nearest,T-1h,winner,7,2026-10-22T23:15:00Z,92,2026-10-20T03:27:17.884432Z,Native residual / team / 12wk / shrink 4 / tail / direct / YES 0.55,14,T-1h
+nearest,T-1h,winner,8,2026-10-29T23:15:00Z,106,2026-10-27T03:25:05.872032Z,Native residual / league / 3wk / shrink 16 / location / reverse / YES 0.5,14,T-1h
+nearest,T-1h,winner,9,2026-11-06T00:15:00Z,120,2026-11-03T04:30:33.474287Z,Native residual / league / 3wk / shrink 16 / location / reverse / YES 0.5,15,T-1h
+nearest,T-1h,winner,10,2026-11-13T00:15:00Z,135,2026-11-10T04:33:27.491118Z,Native residual / league / 3wk / shrink 16 / location / reverse / YES 0.5,14,T-1h
+nearest,T-1h,winner,11,2026-11-20T00:15:00Z,149,2026-11-17T04:30:25.686232Z,Native residual / team / 3wk / shrink 16 / location / reverse / YES 0.45,13,T-1h
+nearest,T-1h,winner,12,2026-11-26T00:00:00Z,162,2026-11-24T04:25:19.938238Z,Native residual / league / 3wk / shrink 16 / location / reverse / YES 0.45,16,T-1h
+nearest,T-1h,winner,13,2026-12-04T00:15:00Z,178,2026-12-01T04:23:21.765104Z,Native residual / team+regime / 3wk / shrink 16 / tail / direct / YES 0.5,14,T-1h
+nearest,T-5d,spread,1,2026-09-05T00:20:00Z,0,,Fixed shorter payout,16,T-5d
+nearest,T-5d,spread,2,2026-09-13T00:15:00Z,2,2026-09-11T03:37:33.783252Z,Fixed shorter payout,16,T-5d
+nearest,T-5d,spread,3,2026-09-17T23:15:36Z,16,2026-09-15T03:21:48.548191Z,Fixed shorter payout,16,T-5d
+nearest,T-5d,spread,4,2026-09-27T00:15:00Z,33,2026-09-25T03:23:28.332144Z,Native residual / league / 3wk / shrink 16 / location / direct / YES 0.5,16,T-5d
+nearest,T-5d,spread,5,2026-10-04T00:15:00Z,49,2026-10-02T03:52:04.254708Z,Native residual / team / 3wk / shrink 4 / tail / direct / YES 0.55,15,T-5d
+nearest,T-5d,spread,6,2026-10-11T00:15:00Z,65,2026-10-09T03:25:28.704389Z,Native residual / team / 3wk / shrink 4 / tail / direct / YES 0.55,14,T-5d
+nearest,T-5d,spread,7,2026-10-18T00:15:00Z,80,2026-10-16T03:37:21.878730Z,Native residual / league / 3wk / shrink 16 / tail / reverse / YES 0.55,14,T-5d
+nearest,T-5d,spread,8,2026-10-25T00:15:00Z,94,2026-10-23T03:29:23.711304Z,Native residual / league / 3wk / shrink 16 / tail / reverse / YES 0.55,14,T-5d
+nearest,T-5d,spread,9,2026-11-01T01:15:00Z,108,2026-10-30T03:47:18.664259Z,Native residual / team / 12wk / shrink 4 / tail / direct / YES 0.55,15,T-5d
+nearest,T-5d,spread,10,2026-11-08T01:15:00Z,122,2026-11-06T04:11:47.067884Z,Native residual / team / 12wk / shrink 4 / tail / direct / YES 0.55,14,T-5d
+nearest,T-5d,spread,11,2026-11-15T01:15:00Z,137,2026-11-13T04:23:19.723750Z,Native residual / team+regime / 3wk / shrink 4 / location / direct / YES 0.55,13,T-5d
+nearest,T-5d,spread,12,2026-11-21T01:00:00Z,151,2026-11-20T04:11:29.162739Z,Native residual / team+regime / 12wk / shrink 4 / location / direct / YES 0.5,16,T-5d
+nearest,T-5d,spread,13,2026-11-29T01:15:00Z,168,2026-11-27T23:05:20.956010Z,Native residual / league / 3wk / shrink 4 / tail / reverse / YES 0.55,14,T-5d
+nearest,T-5d,total,1,2026-09-05T00:20:00Z,0,,Fixed shorter payout,16,T-5d
+nearest,T-5d,total,2,2026-09-13T00:15:00Z,2,2026-09-11T03:49:23.891760Z,Fixed shorter payout,16,T-5d
+nearest,T-5d,total,3,2026-09-17T23:15:36Z,16,2026-09-15T03:31:48.476172Z,Fixed shorter payout,16,T-5d
+nearest,T-5d,total,4,2026-09-27T00:15:00Z,33,2026-09-25T03:14:38.140455Z,Native residual / league / 3wk / shrink 4 / tail / direct / YES 0.45,16,T-5d
+nearest,T-5d,total,5,2026-10-04T00:15:00Z,49,2026-10-02T03:15:43.994668Z,Native residual / league / 3wk / shrink 4 / tail / direct / YES 0.5,15,T-5d
+nearest,T-5d,total,6,2026-10-11T00:15:00Z,65,2026-10-09T03:25:28.769974Z,Native residual / regime / 3wk / shrink 4 / tail / direct / YES 0.5,14,T-5d
+nearest,T-5d,total,7,2026-10-18T00:15:00Z,80,2026-10-16T03:37:21.918760Z,Native residual / regime / 3wk / shrink 4 / tail / direct / YES 0.5,14,T-5d
+nearest,T-5d,total,8,2026-10-25T00:15:00Z,94,2026-10-23T03:22:38.492274Z,Native residual / team / 12wk / shrink 16 / tail / reverse / YES 0.45,14,T-5d
+nearest,T-5d,total,9,2026-11-01T01:15:00Z,108,2026-10-30T03:40:23.587397Z,Native residual / team+regime / 12wk / shrink 16 / tail / reverse / YES 0.5,15,T-5d
+nearest,T-5d,total,10,2026-11-08T01:15:00Z,122,2026-11-06T04:11:37.061384Z,Native residual / team+regime / 12wk / shrink 16 / tail / reverse / YES 0.5,14,T-5d
+nearest,T-5d,total,11,2026-11-15T01:15:00Z,137,2026-11-13T04:23:24.663650Z,Native residual / team+regime / 12wk / shrink 16 / tail / reverse / YES 0.5,13,T-5d
+nearest,T-5d,total,12,2026-11-21T01:00:00Z,151,2026-11-20T04:11:24.124211Z,Native residual / team+regime / 12wk / shrink 16 / tail / reverse / YES 0.5,16,T-5d
+nearest,T-5d,total,13,2026-11-29T01:15:00Z,168,2026-11-27T23:05:21.101383Z,Native residual / team / 12wk / shrink 4 / tail / reverse / YES 0.45,14,T-5d
+nearest,T-5d,winner,1,2026-09-05T00:20:00Z,0,,Fixed shorter payout,16,T-5d
+nearest,T-5d,winner,2,2026-09-13T00:15:00Z,2,2026-09-11T03:30:54.380751Z,Fixed shorter payout,16,T-5d
+nearest,T-5d,winner,3,2026-09-17T23:15:36Z,16,2026-09-15T03:21:19.283583Z,Fixed shorter payout,16,T-5d
+nearest,T-5d,winner,4,2026-09-27T00:15:00Z,33,2026-09-25T03:23:29.072400Z,Native residual / league / 3wk / shrink 4 / tail / direct / YES 0.45,16,T-5d
+nearest,T-5d,winner,5,2026-10-04T00:15:00Z,49,2026-10-02T03:49:24.854029Z,Native residual / league / 3wk / shrink 4 / tail / reverse / YES 0.5,14,T-5d
+nearest,T-5d,winner,6,2026-10-11T00:15:00Z,65,2026-10-09T03:24:39.483978Z,Native residual / team / 3wk / shrink 4 / tail / direct / YES 0.55,14,T-5d
+nearest,T-5d,winner,7,2026-10-18T00:15:00Z,79,2026-10-16T03:39:17.969269Z,Native residual / team / 3wk / shrink 4 / tail / direct / YES 0.55,14,T-5d
+nearest,T-5d,winner,8,2026-10-25T00:15:00Z,93,2026-10-23T03:28:49.428859Z,Native residual / regime / 12wk / shrink 16 / location / direct / YES 0.5,14,T-5d
+nearest,T-5d,winner,9,2026-11-01T01:15:00Z,107,2026-10-30T03:33:24.269021Z,Native residual / regime / 12wk / shrink 16 / location / direct / YES 0.5,15,T-5d
+nearest,T-5d,winner,10,2026-11-08T01:15:00Z,121,2026-11-06T04:13:17.751720Z,Native residual / team / 3wk / shrink 4 / tail / direct / YES 0.55,14,T-5d
+nearest,T-5d,winner,11,2026-11-15T01:15:00Z,136,2026-11-13T04:25:30.802824Z,Native residual / team / 3wk / shrink 4 / tail / direct / YES 0.55,13,T-5d
+nearest,T-5d,winner,12,2026-11-21T01:00:00Z,150,2026-11-20T04:13:24.731602Z,Native residual / team+regime / 3wk / shrink 4 / location / reverse / YES 0.45,16,T-5d
+nearest,T-5d,winner,13,2026-11-29T01:15:00Z,167,2026-11-27T22:59:21.759761Z,Native residual / league / 3wk / shrink 16 / location / direct / YES 0.5,14,T-5d
+ontime-first,T-15m,spread,1,2026-09-10T00:05:00Z,0,,Fixed shorter payout,16,T-15m
+ontime-first,T-15m,spread,2,2026-09-18T00:00:00Z,16,2026-09-15T03:21:48.512017Z,Fixed shorter payout,16,T-15m
+ontime-first,T-15m,spread,3,2026-09-25T00:00:00Z,32,2026-09-22T03:15:28.426833Z,Native residual / team / 3wk / shrink 4 / location / reverse / YES 0.5,16,T-15m
+ontime-first,T-15m,spread,4,2026-10-02T00:00:00Z,48,2026-09-29T03:19:26.536427Z,Native residual / league / 3wk / shrink 4 / location / reverse / YES 0.45,16,T-15m
+ontime-first,T-15m,spread,5,2026-10-09T00:00:00Z,64,2026-10-06T03:35:27.248015Z,Native residual / league / 3wk / shrink 16 / tail / reverse / YES 0.55,15,T-15m
+ontime-first,T-15m,spread,6,2026-10-16T00:00:00Z,79,2026-10-13T03:51:49.678425Z,Native residual / league / 3wk / shrink 4 / tail / reverse / YES 0.5,14,T-15m
+ontime-first,T-15m,spread,7,2026-10-23T00:00:00Z,93,2026-10-20T03:27:34.585924Z,Native residual / team / 3wk / shrink 4 / location / reverse / YES 0.5,14,T-15m
+ontime-first,T-15m,spread,8,2026-10-30T00:00:00Z,107,2026-10-27T03:23:15.076226Z,Native residual / team / 3wk / shrink 4 / location / reverse / YES 0.5,14,T-15m
+ontime-first,T-15m,spread,9,2026-11-06T01:00:00Z,121,2026-11-03T04:31:22.438212Z,Native residual / team / 3wk / shrink 4 / location / reverse / YES 0.5,15,T-15m
+ontime-first,T-15m,spread,10,2026-11-13T01:00:00Z,136,2026-11-10T04:31:46.475985Z,Native residual / regime / 12wk / shrink 16 / location / direct / YES 0.5,14,T-15m
+ontime-first,T-15m,spread,11,2026-11-20T01:00:00Z,150,2026-11-17T04:27:19.694342Z,Native residual / regime / 12wk / shrink 16 / location / direct / YES 0.5,13,T-15m
+ontime-first,T-15m,spread,12,2026-11-26T00:45:00Z,163,2026-11-24T04:25:30.028581Z,Native residual / regime / 3wk / shrink 4 / location / direct / YES 0.5,16,T-15m
+ontime-first,T-15m,spread,13,2026-12-04T01:00:00Z,179,2026-12-01T04:21:25.925510Z,Native residual / regime / 12wk / shrink 16 / location / direct / YES 0.5,14,T-15m
+ontime-first,T-15m,total,1,2026-09-10T00:05:00Z,0,,Fixed shorter payout,16,T-15m
+ontime-first,T-15m,total,2,2026-09-18T00:00:00Z,16,2026-09-15T03:31:48.488657Z,Fixed shorter payout,16,T-15m
+ontime-first,T-15m,total,3,2026-09-25T00:00:00Z,32,2026-09-22T03:25:28.253412Z,Native residual / league / 3wk / shrink 4 / tail / reverse / YES 0.45,16,T-15m
+ontime-first,T-15m,total,4,2026-10-02T00:00:00Z,48,2026-09-29T03:17:26.475467Z,Native residual / league / 3wk / shrink 4 / tail / reverse / YES 0.45,16,T-15m
+ontime-first,T-15m,total,5,2026-10-09T00:00:00Z,64,2026-10-06T02:59:37.153096Z,Native residual / league / 3wk / shrink 4 / tail / reverse / YES 0.45,15,T-15m
+ontime-first,T-15m,total,6,2026-10-16T00:00:00Z,79,2026-10-13T03:23:29.624725Z,Native residual / league / 3wk / shrink 4 / tail / reverse / YES 0.45,14,T-15m
+ontime-first,T-15m,total,7,2026-10-23T00:00:00Z,93,2026-10-20T03:27:21.846395Z,Native residual / league / 12wk / shrink 4 / location / reverse / YES 0.45,14,T-15m
+ontime-first,T-15m,total,8,2026-10-30T00:00:00Z,107,2026-10-27T02:36:45.008538Z,Native residual / league / 12wk / shrink 4 / location / reverse / YES 0.45,14,T-15m
+ontime-first,T-15m,total,9,2026-11-06T01:00:00Z,121,2026-11-03T04:17:32.395661Z,Native residual / league / 3wk / shrink 16 / tail / reverse / YES 0.45,15,T-15m
+ontime-first,T-15m,total,10,2026-11-13T01:00:00Z,136,2026-11-10T04:31:21.321202Z,Native residual / regime / 12wk / shrink 4 / tail / reverse / YES 0.45,14,T-15m
+ontime-first,T-15m,total,11,2026-11-20T01:00:00Z,150,2026-11-17T03:55:29.621741Z,Native residual / regime / 12wk / shrink 4 / tail / reverse / YES 0.45,13,T-15m
+ontime-first,T-15m,total,12,2026-11-26T00:45:00Z,163,2026-11-24T04:23:24.130514Z,Native residual / regime / 12wk / shrink 4 / tail / reverse / YES 0.45,16,T-15m
+ontime-first,T-15m,total,13,2026-12-04T01:00:00Z,179,2026-12-01T03:29:30.883040Z,Native residual / regime / 12wk / shrink 4 / tail / reverse / YES 0.45,14,T-15m
+ontime-first,T-15m,winner,1,2026-09-10T00:05:00Z,0,,Fixed shorter payout,16,T-15m
+ontime-first,T-15m,winner,2,2026-09-18T00:00:00Z,16,2026-09-15T03:21:19.283583Z,Fixed shorter payout,16,T-15m
+ontime-first,T-15m,winner,3,2026-09-25T00:00:00Z,32,2026-09-22T03:17:29.041617Z,Native residual / league / 3wk / shrink 4 / tail / direct / YES 0.45,16,T-15m
+ontime-first,T-15m,winner,4,2026-10-02T00:00:00Z,48,2026-09-29T03:17:27.725952Z,Native residual / league / 3wk / shrink 4 / tail / direct / YES 0.45,16,T-15m
+ontime-first,T-15m,winner,5,2026-10-09T00:00:00Z,64,2026-10-06T03:35:57.820756Z,Native residual / league / 3wk / shrink 4 / tail / direct / YES 0.45,14,T-15m
+ontime-first,T-15m,winner,6,2026-10-16T00:00:00Z,78,2026-10-13T03:53:55.667276Z,Native residual / league / 3wk / shrink 4 / tail / direct / YES 0.45,14,T-15m
+ontime-first,T-15m,winner,7,2026-10-23T00:00:00Z,92,2026-10-20T03:27:17.884432Z,Native residual / league / 3wk / shrink 4 / tail / direct / YES 0.45,14,T-15m
+ontime-first,T-15m,winner,8,2026-10-30T00:00:00Z,106,2026-10-27T03:25:05.872032Z,Native residual / league / 3wk / shrink 4 / tail / direct / YES 0.45,14,T-15m
+ontime-first,T-15m,winner,9,2026-11-06T01:00:00Z,120,2026-11-03T04:30:33.474287Z,Native residual / team+regime / 12wk / shrink 16 / location / reverse / YES 0.45,15,T-15m
+ontime-first,T-15m,winner,10,2026-11-13T01:00:00Z,135,2026-11-10T04:33:27.491118Z,Native residual / team+regime / 12wk / shrink 16 / location / reverse / YES 0.45,14,T-15m
+ontime-first,T-15m,winner,11,2026-11-20T01:00:00Z,149,2026-11-17T04:30:25.686232Z,Native residual / team+regime / 12wk / shrink 16 / location / reverse / YES 0.45,13,T-15m
+ontime-first,T-15m,winner,12,2026-11-26T00:45:00Z,162,2026-11-24T04:25:19.938238Z,Native residual / regime / 3wk / shrink 4 / location / reverse / YES 0.45,16,T-15m
+ontime-first,T-15m,winner,13,2026-12-04T01:00:00Z,178,2026-12-01T04:23:21.765104Z,Native residual / regime / 3wk / shrink 4 / location / reverse / YES 0.45,14,T-15m
+ontime-first,T-1d,spread,1,2026-09-09T00:15:36Z,0,,Fixed shorter payout,16,T-1d
+ontime-first,T-1d,spread,2,2026-09-17T00:10:36Z,16,2026-09-15T03:21:48.548191Z,Fixed shorter payout,16,T-1d
+ontime-first,T-1d,spread,3,2026-09-17T23:15:36Z,16,2026-09-15T03:21:48.548191Z,Fixed shorter payout,16,T-1d
+ontime-first,T-1d,spread,4,2026-10-01T00:10:36Z,48,2026-09-29T03:19:26.536427Z,Native residual / team / 3wk / shrink 4 / location / reverse / YES 0.55,16,T-1d
+ontime-first,T-1d,spread,5,2026-10-08T00:10:36Z,64,2026-10-06T03:35:27.248015Z,Native residual / league / 3wk / shrink 16 / location / reverse / YES 0.55,15,T-1d
+ontime-first,T-1d,spread,6,2026-10-15T00:10:36Z,79,2026-10-13T03:51:49.678425Z,Native residual / team / 3wk / shrink 16 / tail / reverse / YES 0.55,14,T-1d
+ontime-first,T-1d,spread,7,2026-10-22T00:10:36Z,93,2026-10-20T03:27:34.585924Z,Native residual / team / 3wk / shrink 16 / tail / reverse / YES 0.55,14,T-1d
+ontime-first,T-1d,spread,8,2026-10-29T00:10:36Z,107,2026-10-27T03:23:15.076226Z,Native residual / team / 3wk / shrink 16 / tail / reverse / YES 0.55,14,T-1d
+ontime-first,T-1d,spread,9,2026-11-05T01:10:36Z,121,2026-11-03T04:31:22.438212Z,Native residual / league / 3wk / shrink 16 / location / reverse / YES 0.55,15,T-1d
+ontime-first,T-1d,spread,10,2026-11-12T01:10:36Z,136,2026-11-10T04:31:46.475985Z,Native residual / league / 3wk / shrink 16 / location / reverse / YES 0.55,14,T-1d
+ontime-first,T-1d,spread,11,2026-11-19T01:10:36Z,150,2026-11-17T04:27:19.616181Z,Native residual / regime / 12wk / shrink 16 / location / direct / YES 0.5,13,T-1d
+ontime-first,T-1d,spread,12,2026-11-25T00:55:36Z,163,2026-11-24T04:25:30.028581Z,Native residual / league / 12wk / shrink 4 / tail / reverse / YES 0.55,16,T-1d
+ontime-first,T-1d,spread,13,2026-11-25T00:26:58Z,163,2026-11-24T04:25:30.028581Z,Native residual / league / 12wk / shrink 4 / tail / reverse / YES 0.55,14,T-1d
+ontime-first,T-1d,total,1,2026-09-09T00:15:36Z,0,,Fixed shorter payout,16,T-1d
+ontime-first,T-1d,total,2,2026-09-17T00:10:36Z,16,2026-09-15T03:31:48.476172Z,Fixed shorter payout,16,T-1d
+ontime-first,T-1d,total,3,2026-09-17T23:15:36Z,16,2026-09-15T03:31:48.476172Z,Fixed shorter payout,16,T-1d
+ontime-first,T-1d,total,4,2026-10-01T00:10:36Z,48,2026-09-29T03:17:26.483982Z,Native residual / league / 3wk / shrink 4 / location / reverse / YES 0.5,16,T-1d
+ontime-first,T-1d,total,5,2026-10-08T00:10:36Z,64,2026-10-06T02:59:37.153096Z,Native residual / regime / 3wk / shrink 16 / tail / reverse / YES 0.5,15,T-1d
+ontime-first,T-1d,total,6,2026-10-15T00:10:36Z,79,2026-10-13T03:23:29.636684Z,Native residual / team+regime / 12wk / shrink 16 / tail / direct / YES 0.5,14,T-1d
+ontime-first,T-1d,total,7,2026-10-22T00:10:36Z,93,2026-10-20T03:27:21.820913Z,Native residual / team+regime / 12wk / shrink 16 / tail / direct / YES 0.5,14,T-1d
+ontime-first,T-1d,total,8,2026-10-29T00:10:36Z,107,2026-10-27T02:36:45.008538Z,Native residual / team+regime / 12wk / shrink 16 / tail / direct / YES 0.5,14,T-1d
+ontime-first,T-1d,total,9,2026-11-05T01:10:36Z,121,2026-11-03T04:17:32.395661Z,Native residual / team / 12wk / shrink 4 / tail / reverse / YES 0.45,15,T-1d
+ontime-first,T-1d,total,10,2026-11-12T01:10:36Z,136,2026-11-10T04:31:21.288318Z,Native residual / team / 12wk / shrink 4 / tail / reverse / YES 0.45,14,T-1d
+ontime-first,T-1d,total,11,2026-11-19T01:10:36Z,150,2026-11-17T03:55:29.599445Z,Native residual / team / 12wk / shrink 4 / tail / reverse / YES 0.45,13,T-1d
+ontime-first,T-1d,total,12,2026-11-25T00:55:36Z,163,2026-11-24T04:23:24.130514Z,Native residual / team / 12wk / shrink 4 / tail / reverse / YES 0.45,16,T-1d
+ontime-first,T-1d,total,13,2026-11-25T00:26:58Z,163,2026-11-24T04:23:24.130514Z,Native residual / team / 12wk / shrink 4 / tail / reverse / YES 0.45,14,T-1d
+ontime-first,T-1d,winner,1,2026-09-09T00:15:36Z,0,,Fixed shorter payout,16,T-1d
+ontime-first,T-1d,winner,2,2026-09-17T00:10:36Z,16,2026-09-15T03:21:19.283583Z,Fixed shorter payout,16,T-1d
+ontime-first,T-1d,winner,3,2026-09-17T23:15:36Z,16,2026-09-15T03:21:19.283583Z,Fixed shorter payout,16,T-1d
+ontime-first,T-1d,winner,4,2026-10-01T00:10:36Z,48,2026-09-29T03:17:27.725952Z,Native residual / team+regime / 3wk / shrink 16 / tail / direct / YES 0.55,16,T-1d
+ontime-first,T-1d,winner,5,2026-10-08T00:10:36Z,64,2026-10-06T03:35:57.820756Z,Native residual / team / 12wk / shrink 4 / tail / direct / YES 0.55,14,T-1d
+ontime-first,T-1d,winner,6,2026-10-15T00:10:36Z,78,2026-10-13T03:53:55.667276Z,Native residual / team+regime / 3wk / shrink 16 / tail / direct / YES 0.55,14,T-1d
+ontime-first,T-1d,winner,7,2026-10-22T00:10:36Z,92,2026-10-20T03:27:17.884432Z,Native residual / league / 3wk / shrink 4 / tail / reverse / YES 0.45,14,T-1d
+ontime-first,T-1d,winner,8,2026-10-29T00:10:36Z,106,2026-10-27T03:25:05.872032Z,Native residual / team / 12wk / shrink 16 / tail / reverse / YES 0.45,14,T-1d
+ontime-first,T-1d,winner,9,2026-11-05T01:10:36Z,120,2026-11-03T04:30:33.474287Z,Native residual / league / 3wk / shrink 4 / tail / reverse / YES 0.45,15,T-1d
+ontime-first,T-1d,winner,10,2026-11-12T01:10:36Z,135,2026-11-10T04:33:27.491118Z,Native residual / league / 3wk / shrink 4 / tail / reverse / YES 0.45,14,T-1d
+ontime-first,T-1d,winner,11,2026-11-19T01:10:36Z,149,2026-11-17T04:30:25.686232Z,Native residual / team / 3wk / shrink 16 / tail / reverse / YES 0.45,13,T-1d
+ontime-first,T-1d,winner,12,2026-11-25T00:55:36Z,162,2026-11-24T04:25:19.938238Z,Native residual / team / 3wk / shrink 16 / tail / reverse / YES 0.45,16,T-1d
+ontime-first,T-1d,winner,13,2026-11-25T00:26:58Z,162,2026-11-24T04:25:19.938238Z,Native residual / team / 3wk / shrink 16 / tail / reverse / YES 0.45,14,T-1d
+ontime-first,T-1h,spread,1,2026-09-09T23:15:36Z,0,,Fixed shorter payout,16,T-1h
+ontime-first,T-1h,spread,2,2026-09-17T23:10:36Z,16,2026-09-15T03:21:48.512017Z,Fixed shorter payout,16,T-1h
+ontime-first,T-1h,spread,3,2026-09-17T23:15:36Z,16,2026-09-15T03:21:48.512017Z,Fixed shorter payout,16,T-1h
+ontime-first,T-1h,spread,4,2026-10-01T23:10:36Z,48,2026-09-29T03:19:26.536427Z,Native residual / league / 3wk / shrink 4 / tail / reverse / YES 0.45,16,T-1h
+ontime-first,T-1h,spread,5,2026-10-08T23:10:36Z,64,2026-10-06T03:35:27.248015Z,Native residual / league / 3wk / shrink 4 / location / direct / YES 0.55,15,T-1h
+ontime-first,T-1h,spread,6,2026-10-15T23:10:36Z,79,2026-10-13T03:51:49.678425Z,Native residual / league / 3wk / shrink 4 / location / direct / YES 0.55,14,T-1h
+ontime-first,T-1h,spread,7,2026-10-22T23:10:36Z,93,2026-10-20T03:27:34.585924Z,Native residual / league / 3wk / shrink 4 / location / direct / YES 0.55,14,T-1h
+ontime-first,T-1h,spread,8,2026-10-29T23:10:36Z,107,2026-10-27T03:23:15.076226Z,Native residual / regime / 3wk / shrink 16 / location / direct / YES 0.5,14,T-1h
+ontime-first,T-1h,spread,9,2026-11-06T00:10:36Z,121,2026-11-03T04:31:22.438212Z,Native residual / league / 3wk / shrink 16 / location / reverse / YES 0.55,15,T-1h
+ontime-first,T-1h,spread,10,2026-11-13T00:10:37Z,136,2026-11-10T04:31:46.475985Z,Native residual / regime / 3wk / shrink 16 / location / direct / YES 0.5,14,T-1h
+ontime-first,T-1h,spread,11,2026-11-20T00:10:36Z,150,2026-11-17T04:27:19.616181Z,Native residual / regime / 3wk / shrink 16 / location / direct / YES 0.5,13,T-1h
+ontime-first,T-1h,spread,12,2026-11-25T05:16:40Z,163,2026-11-24T04:25:30.028581Z,Native residual / regime / 12wk / shrink 16 / tail / reverse / YES 0.45,16,T-1h
+ontime-first,T-1h,spread,13,2026-11-25T00:26:58Z,163,2026-11-24T04:25:30.028581Z,Native residual / regime / 12wk / shrink 16 / tail / reverse / YES 0.45,14,T-1h
+ontime-first,T-1h,total,1,2026-09-09T23:15:36Z,0,,Fixed shorter payout,16,T-1h
+ontime-first,T-1h,total,2,2026-09-17T23:10:36Z,16,2026-09-15T03:31:48.488657Z,Fixed shorter payout,16,T-1h
+ontime-first,T-1h,total,3,2026-09-17T23:15:36Z,16,2026-09-15T03:31:48.488657Z,Fixed shorter payout,16,T-1h
+ontime-first,T-1h,total,4,2026-10-01T23:10:36Z,48,2026-09-29T03:17:26.475467Z,Native residual / league / 3wk / shrink 4 / tail / direct / YES 0.55,16,T-1h
+ontime-first,T-1h,total,5,2026-10-08T23:10:36Z,64,2026-10-06T02:59:37.153096Z,Native residual / team / 3wk / shrink 16 / location / reverse / YES 0.45,15,T-1h
+ontime-first,T-1h,total,6,2026-10-15T23:10:36Z,79,2026-10-13T03:23:29.624725Z,Native residual / regime / 3wk / shrink 16 / location / reverse / YES 0.45,14,T-1h
+ontime-first,T-1h,total,7,2026-10-22T23:10:36Z,93,2026-10-20T03:27:21.846395Z,Native residual / regime / 3wk / shrink 16 / location / reverse / YES 0.45,14,T-1h
+ontime-first,T-1h,total,8,2026-10-29T23:10:36Z,107,2026-10-27T02:36:45.008538Z,Native residual / regime / 3wk / shrink 16 / location / reverse / YES 0.45,14,T-1h
+ontime-first,T-1h,total,9,2026-11-06T00:10:36Z,121,2026-11-03T04:17:32.395661Z,Native residual / regime / 3wk / shrink 16 / location / reverse / YES 0.45,15,T-1h
+ontime-first,T-1h,total,10,2026-11-13T00:10:37Z,136,2026-11-10T04:31:21.321202Z,Native residual / regime / 3wk / shrink 16 / location / reverse / YES 0.45,14,T-1h
+ontime-first,T-1h,total,11,2026-11-20T00:10:36Z,150,2026-11-17T03:55:29.599445Z,Native residual / regime / 3wk / shrink 16 / location / reverse / YES 0.45,13,T-1h
+ontime-first,T-1h,total,12,2026-11-25T05:16:40Z,163,2026-11-24T04:23:24.130514Z,Native residual / regime / 3wk / shrink 16 / location / reverse / YES 0.45,16,T-1h
+ontime-first,T-1h,total,13,2026-11-25T00:26:58Z,163,2026-11-24T04:23:24.130514Z,Native residual / regime / 3wk / shrink 16 / location / reverse / YES 0.45,14,T-1h
+ontime-first,T-1h,winner,1,2026-09-09T23:15:36Z,0,,Fixed shorter payout,16,T-1h
+ontime-first,T-1h,winner,2,2026-09-17T23:10:36Z,16,2026-09-15T03:21:19.283583Z,Fixed shorter payout,16,T-1h
+ontime-first,T-1h,winner,3,2026-09-17T23:15:36Z,16,2026-09-15T03:21:19.283583Z,Fixed shorter payout,16,T-1h
+ontime-first,T-1h,winner,4,2026-10-01T23:10:36Z,48,2026-09-29T03:17:27.725952Z,Native residual / league / 3wk / shrink 4 / location / reverse / YES 0.5,16,T-1h
+ontime-first,T-1h,winner,5,2026-10-08T23:10:36Z,64,2026-10-06T03:35:57.820756Z,Native residual / team / 12wk / shrink 4 / tail / direct / YES 0.55,14,T-1h
+ontime-first,T-1h,winner,6,2026-10-15T23:10:36Z,78,2026-10-13T03:53:55.667276Z,Native residual / league / 3wk / shrink 4 / tail / reverse / YES 0.45,14,T-1h
+ontime-first,T-1h,winner,7,2026-10-22T23:10:36Z,92,2026-10-20T03:27:17.884432Z,Native residual / league / 3wk / shrink 4 / tail / reverse / YES 0.45,14,T-1h
+ontime-first,T-1h,winner,8,2026-10-29T23:10:36Z,106,2026-10-27T03:25:05.872032Z,Native residual / league / 3wk / shrink 4 / tail / reverse / YES 0.45,14,T-1h
+ontime-first,T-1h,winner,9,2026-11-06T00:10:36Z,120,2026-11-03T04:30:33.474287Z,Native residual / league / 3wk / shrink 4 / tail / reverse / YES 0.45,15,T-1h
+ontime-first,T-1h,winner,10,2026-11-13T00:10:37Z,135,2026-11-10T04:33:27.491118Z,Native residual / league / 3wk / shrink 4 / tail / reverse / YES 0.45,14,T-1h
+ontime-first,T-1h,winner,11,2026-11-20T00:10:36Z,149,2026-11-17T04:30:25.686232Z,Native residual / league / 3wk / shrink 4 / tail / reverse / YES 0.45,13,T-1h
+ontime-first,T-1h,winner,12,2026-11-25T05:16:40Z,162,2026-11-24T04:25:19.938238Z,Native residual / league / 3wk / shrink 4 / tail / direct / YES 0.55,16,T-1h
+ontime-first,T-1h,winner,13,2026-11-25T00:26:58Z,162,2026-11-24T04:25:19.938238Z,Native residual / league / 3wk / shrink 4 / tail / direct / YES 0.55,14,T-1h
+ontime-first,T-5d,spread,1,2026-09-05T00:15:38Z,0,,Fixed shorter payout,16,T-5d
+ontime-first,T-5d,spread,2,2026-09-10T10:30:36Z,1,2026-09-10T03:53:25.661387Z,Fixed shorter payout,16,T-5d
+ontime-first,T-5d,spread,3,2026-09-17T23:15:36Z,16,2026-09-15T03:21:48.548191Z,Fixed shorter payout,16,T-5d
+ontime-first,T-5d,spread,4,2026-09-27T00:10:36Z,33,2026-09-25T03:23:28.332144Z,Native residual / league / 3wk / shrink 16 / tail / direct / YES 0.45,16,T-5d
+ontime-first,T-5d,spread,5,2026-10-04T00:10:36Z,49,2026-10-02T03:52:04.254708Z,Native residual / team / 3wk / shrink 4 / tail / direct / YES 0.55,15,T-5d
+ontime-first,T-5d,spread,6,2026-10-11T00:10:36Z,65,2026-10-09T03:25:28.704389Z,Native residual / league / 12wk / shrink 16 / tail / reverse / YES 0.55,14,T-5d
+ontime-first,T-5d,spread,7,2026-10-18T00:10:36Z,80,2026-10-16T03:37:21.878730Z,Native residual / league / 12wk / shrink 16 / tail / reverse / YES 0.55,14,T-5d
+ontime-first,T-5d,spread,8,2026-10-25T00:10:36Z,94,2026-10-23T03:29:23.711304Z,Native residual / league / 12wk / shrink 16 / tail / reverse / YES 0.55,14,T-5d
+ontime-first,T-5d,spread,9,2026-11-01T01:10:36Z,108,2026-10-30T03:47:18.664259Z,Native residual / league / 12wk / shrink 16 / tail / reverse / YES 0.55,15,T-5d
+ontime-first,T-5d,spread,10,2026-11-08T01:10:36Z,122,2026-11-06T04:11:47.067884Z,Native residual / league / 12wk / shrink 16 / tail / reverse / YES 0.55,14,T-5d
+ontime-first,T-5d,spread,11,2026-11-15T01:10:36Z,137,2026-11-13T04:23:19.723750Z,Native residual / team+regime / 3wk / shrink 4 / location / direct / YES 0.55,13,T-5d
+ontime-first,T-5d,spread,12,2026-11-21T00:55:36Z,151,2026-11-20T04:11:29.162739Z,Native residual / team+regime / 12wk / shrink 4 / location / direct / YES 0.5,16,T-5d
+ontime-first,T-5d,spread,13,2026-11-25T00:26:58Z,163,2026-11-24T04:25:30.028581Z,Native residual / league / 3wk / shrink 4 / tail / reverse / YES 0.55,14,T-5d
+ontime-first,T-5d,total,1,2026-09-05T00:15:38Z,0,,Fixed shorter payout,16,T-5d
+ontime-first,T-5d,total,2,2026-09-10T10:30:36Z,1,2026-09-10T03:53:55.614511Z,Fixed shorter payout,16,T-5d
+ontime-first,T-5d,total,3,2026-09-17T23:15:36Z,16,2026-09-15T03:31:48.476172Z,Fixed shorter payout,16,T-5d
+ontime-first,T-5d,total,4,2026-09-27T00:10:36Z,33,2026-09-25T03:14:38.140455Z,Native residual / league / 3wk / shrink 4 / tail / direct / YES 0.5,16,T-5d
+ontime-first,T-5d,total,5,2026-10-04T00:10:36Z,49,2026-10-02T03:15:43.994668Z,Native residual / league / 3wk / shrink 4 / tail / direct / YES 0.5,15,T-5d
+ontime-first,T-5d,total,6,2026-10-11T00:10:36Z,65,2026-10-09T03:25:28.769974Z,Native residual / regime / 3wk / shrink 4 / tail / direct / YES 0.5,14,T-5d
+ontime-first,T-5d,total,7,2026-10-18T00:10:36Z,80,2026-10-16T03:37:21.918760Z,Native residual / regime / 3wk / shrink 4 / tail / direct / YES 0.5,14,T-5d
+ontime-first,T-5d,total,8,2026-10-25T00:10:36Z,94,2026-10-23T03:22:38.492274Z,Native residual / team / 12wk / shrink 4 / tail / reverse / YES 0.45,14,T-5d
+ontime-first,T-5d,total,9,2026-11-01T01:10:36Z,108,2026-10-30T03:40:23.587397Z,Native residual / team / 12wk / shrink 4 / tail / reverse / YES 0.45,15,T-5d
+ontime-first,T-5d,total,10,2026-11-08T01:10:36Z,122,2026-11-06T04:11:37.061384Z,Native residual / team / 12wk / shrink 4 / tail / reverse / YES 0.45,14,T-5d
+ontime-first,T-5d,total,11,2026-11-15T01:10:36Z,137,2026-11-13T04:23:24.663650Z,Native residual / team / 12wk / shrink 4 / tail / reverse / YES 0.45,13,T-5d
+ontime-first,T-5d,total,12,2026-11-21T00:55:36Z,151,2026-11-20T04:11:24.124211Z,Native residual / team / 12wk / shrink 4 / tail / reverse / YES 0.45,16,T-5d
+ontime-first,T-5d,total,13,2026-11-25T00:26:58Z,163,2026-11-24T04:23:24.130514Z,Native residual / team / 12wk / shrink 4 / tail / reverse / YES 0.45,14,T-5d
+ontime-first,T-5d,winner,1,2026-09-05T00:15:38Z,0,,Fixed shorter payout,16,T-5d
+ontime-first,T-5d,winner,2,2026-09-10T10:30:36Z,1,2026-09-10T03:29:46.365354Z,Fixed shorter payout,16,T-5d
+ontime-first,T-5d,winner,3,2026-09-17T23:15:36Z,16,2026-09-15T03:21:19.283583Z,Fixed shorter payout,16,T-5d
+ontime-first,T-5d,winner,4,2026-09-27T00:10:36Z,33,2026-09-25T03:23:29.072400Z,Native residual / league / 3wk / shrink 4 / tail / direct / YES 0.45,16,T-5d
+ontime-first,T-5d,winner,5,2026-10-04T00:10:36Z,49,2026-10-02T03:49:24.854029Z,Native residual / league / 12wk / shrink 16 / tail / reverse / YES 0.55,14,T-5d
+ontime-first,T-5d,winner,6,2026-10-11T00:10:36Z,65,2026-10-09T03:24:39.483978Z,Native residual / team / 3wk / shrink 4 / tail / direct / YES 0.55,14,T-5d
+ontime-first,T-5d,winner,7,2026-10-18T00:10:36Z,79,2026-10-16T03:39:17.969269Z,Native residual / team / 3wk / shrink 4 / tail / direct / YES 0.55,14,T-5d
+ontime-first,T-5d,winner,8,2026-10-25T00:10:36Z,93,2026-10-23T03:28:49.428859Z,Native residual / team / 3wk / shrink 4 / tail / direct / YES 0.55,14,T-5d
+ontime-first,T-5d,winner,9,2026-11-01T01:10:36Z,107,2026-10-30T03:33:24.269021Z,Native residual / team / 3wk / shrink 4 / tail / direct / YES 0.55,15,T-5d
+ontime-first,T-5d,winner,10,2026-11-08T01:10:36Z,121,2026-11-06T04:13:17.751720Z,Native residual / team / 3wk / shrink 4 / tail / direct / YES 0.55,14,T-5d
+ontime-first,T-5d,winner,11,2026-11-15T01:10:36Z,136,2026-11-13T04:25:30.802824Z,Native residual / team / 3wk / shrink 4 / tail / direct / YES 0.55,13,T-5d
+ontime-first,T-5d,winner,12,2026-11-21T00:55:36Z,150,2026-11-20T04:13:24.731602Z,Native residual / team+regime / 3wk / shrink 4 / location / reverse / YES 0.45,16,T-5d
+ontime-first,T-5d,winner,13,2026-11-25T00:26:58Z,162,2026-11-24T04:25:19.938238Z,Native residual / team / 3wk / shrink 4 / tail / direct / YES 0.55,14,T-5d
+strict,T-15m at/before,spread,1,2026-09-10T00:05:00Z,0,,Fixed shorter payout,16,T-15m at/before
+strict,T-15m at/before,spread,2,2026-09-18T00:00:00Z,16,2026-09-15T03:21:48.512017Z,Fixed shorter payout,16,T-15m at/before
+strict,T-15m at/before,spread,3,2026-09-25T00:00:00Z,32,2026-09-22T03:15:28.426833Z,Native residual / team / 3wk / shrink 4 / location / reverse / YES 0.5,16,T-15m at/before
+strict,T-15m at/before,spread,4,2026-10-02T00:00:00Z,48,2026-09-29T03:19:26.536427Z,Native residual / league / 3wk / shrink 4 / location / reverse / YES 0.45,16,T-15m at/before
+strict,T-15m at/before,spread,5,2026-10-09T00:00:00Z,64,2026-10-06T03:35:27.248015Z,Native residual / league / 3wk / shrink 16 / tail / reverse / YES 0.55,15,T-15m at/before
+strict,T-15m at/before,spread,6,2026-10-16T00:00:00Z,79,2026-10-13T03:51:49.678425Z,Native residual / league / 3wk / shrink 4 / tail / reverse / YES 0.5,14,T-15m at/before
+strict,T-15m at/before,spread,7,2026-10-23T00:00:00Z,93,2026-10-20T03:27:34.585924Z,Native residual / team / 3wk / shrink 4 / location / reverse / YES 0.5,14,T-15m at/before
+strict,T-15m at/before,spread,8,2026-10-30T00:00:00Z,107,2026-10-27T03:23:15.076226Z,Native residual / team / 3wk / shrink 4 / location / reverse / YES 0.5,14,T-15m at/before
+strict,T-15m at/before,spread,9,2026-11-06T01:00:00Z,121,2026-11-03T04:31:22.438212Z,Native residual / team / 3wk / shrink 4 / location / reverse / YES 0.5,15,T-15m at/before
+strict,T-15m at/before,spread,10,2026-11-13T01:00:00Z,136,2026-11-10T04:31:46.475985Z,Native residual / regime / 12wk / shrink 16 / location / direct / YES 0.5,14,T-15m at/before
+strict,T-15m at/before,spread,11,2026-11-20T01:00:00Z,150,2026-11-17T04:27:19.694342Z,Native residual / regime / 12wk / shrink 16 / location / direct / YES 0.5,13,T-15m at/before
+strict,T-15m at/before,spread,12,2026-11-26T00:45:00Z,163,2026-11-24T04:25:30.028581Z,Native residual / regime / 3wk / shrink 4 / location / direct / YES 0.5,16,T-15m at/before
+strict,T-15m at/before,spread,13,2026-12-04T01:00:00Z,179,2026-12-01T04:21:25.925510Z,Native residual / regime / 12wk / shrink 16 / location / direct / YES 0.5,14,T-15m at/before
+strict,T-15m at/before,total,1,2026-09-10T00:05:00Z,0,,Fixed shorter payout,16,T-15m at/before
+strict,T-15m at/before,total,2,2026-09-18T00:00:00Z,16,2026-09-15T03:31:48.488657Z,Fixed shorter payout,16,T-15m at/before
+strict,T-15m at/before,total,3,2026-09-25T00:00:00Z,32,2026-09-22T03:25:28.253412Z,Native residual / league / 3wk / shrink 4 / tail / reverse / YES 0.45,16,T-15m at/before
+strict,T-15m at/before,total,4,2026-10-02T00:00:00Z,48,2026-09-29T03:17:26.475467Z,Native residual / league / 3wk / shrink 4 / tail / reverse / YES 0.45,16,T-15m at/before
+strict,T-15m at/before,total,5,2026-10-09T00:00:00Z,64,2026-10-06T02:59:37.153096Z,Native residual / league / 3wk / shrink 4 / tail / reverse / YES 0.45,15,T-15m at/before
+strict,T-15m at/before,total,6,2026-10-16T00:00:00Z,79,2026-10-13T03:23:29.624725Z,Native residual / league / 3wk / shrink 4 / tail / reverse / YES 0.45,14,T-15m at/before
+strict,T-15m at/before,total,7,2026-10-23T00:00:00Z,93,2026-10-20T03:27:21.846395Z,Native residual / league / 12wk / shrink 4 / location / reverse / YES 0.45,14,T-15m at/before
+strict,T-15m at/before,total,8,2026-10-30T00:00:00Z,107,2026-10-27T02:36:45.008538Z,Native residual / league / 12wk / shrink 4 / location / reverse / YES 0.45,14,T-15m at/before
+strict,T-15m at/before,total,9,2026-11-06T01:00:00Z,121,2026-11-03T04:17:32.395661Z,Native residual / league / 3wk / shrink 16 / tail / reverse / YES 0.45,15,T-15m at/before
+strict,T-15m at/before,total,10,2026-11-13T01:00:00Z,136,2026-11-10T04:31:21.321202Z,Native residual / regime / 12wk / shrink 4 / tail / reverse / YES 0.45,14,T-15m at/before
+strict,T-15m at/before,total,11,2026-11-20T01:00:00Z,150,2026-11-17T03:55:29.621741Z,Native residual / regime / 12wk / shrink 4 / tail / reverse / YES 0.45,13,T-15m at/before
+strict,T-15m at/before,total,12,2026-11-26T00:45:00Z,163,2026-11-24T04:23:24.130514Z,Native residual / regime / 12wk / shrink 4 / tail / reverse / YES 0.45,16,T-15m at/before
+strict,T-15m at/before,total,13,2026-12-04T01:00:00Z,179,2026-12-01T03:29:30.883040Z,Native residual / regime / 12wk / shrink 4 / tail / reverse / YES 0.45,14,T-15m at/before
+strict,T-15m at/before,winner,1,2026-09-10T00:05:00Z,0,,Fixed shorter payout,16,T-15m at/before
+strict,T-15m at/before,winner,2,2026-09-18T00:00:00Z,16,2026-09-15T03:21:19.283583Z,Fixed shorter payout,16,T-15m at/before
+strict,T-15m at/before,winner,3,2026-09-25T00:00:00Z,32,2026-09-22T03:17:29.041617Z,Native residual / league / 3wk / shrink 4 / tail / direct / YES 0.45,16,T-15m at/before
+strict,T-15m at/before,winner,4,2026-10-02T00:00:00Z,48,2026-09-29T03:17:27.725952Z,Native residual / league / 3wk / shrink 4 / tail / direct / YES 0.45,16,T-15m at/before
+strict,T-15m at/before,winner,5,2026-10-09T00:00:00Z,64,2026-10-06T03:35:57.820756Z,Native residual / league / 3wk / shrink 4 / tail / direct / YES 0.45,14,T-15m at/before
+strict,T-15m at/before,winner,6,2026-10-16T00:00:00Z,78,2026-10-13T03:53:55.667276Z,Native residual / league / 3wk / shrink 4 / tail / direct / YES 0.45,14,T-15m at/before
+strict,T-15m at/before,winner,7,2026-10-23T00:00:00Z,92,2026-10-20T03:27:17.884432Z,Native residual / league / 3wk / shrink 4 / tail / direct / YES 0.45,14,T-15m at/before
+strict,T-15m at/before,winner,8,2026-10-30T00:00:00Z,106,2026-10-27T03:25:05.872032Z,Native residual / league / 3wk / shrink 4 / tail / direct / YES 0.45,14,T-15m at/before
+strict,T-15m at/before,winner,9,2026-11-06T01:00:00Z,120,2026-11-03T04:30:33.474287Z,Native residual / team+regime / 12wk / shrink 16 / location / reverse / YES 0.45,15,T-15m at/before
+strict,T-15m at/before,winner,10,2026-11-13T01:00:00Z,135,2026-11-10T04:33:27.491118Z,Native residual / team+regime / 12wk / shrink 16 / location / reverse / YES 0.45,14,T-15m at/before
+strict,T-15m at/before,winner,11,2026-11-20T01:00:00Z,149,2026-11-17T04:30:25.686232Z,Native residual / team+regime / 12wk / shrink 16 / location / reverse / YES 0.45,13,T-15m at/before
+strict,T-15m at/before,winner,12,2026-11-26T00:45:00Z,162,2026-11-24T04:25:19.938238Z,Native residual / regime / 3wk / shrink 4 / location / reverse / YES 0.45,16,T-15m at/before
+strict,T-15m at/before,winner,13,2026-12-04T01:00:00Z,178,2026-12-01T04:23:21.765104Z,Native residual / regime / 3wk / shrink 4 / location / reverse / YES 0.45,14,T-15m at/before
+strict,T-1d,spread,1,2026-09-09T00:15:36Z,0,,Fixed shorter payout,16,T-1d
+strict,T-1d,spread,2,2026-09-17T00:10:36Z,16,2026-09-15T03:21:48.548191Z,Fixed shorter payout,16,T-1d
+strict,T-1d,spread,3,2026-09-17T23:15:36Z,16,2026-09-15T03:21:48.548191Z,Fixed shorter payout,15,T-1d
+strict,T-1d,spread,4,2026-10-01T00:10:36Z,47,2026-09-29T03:19:26.536427Z,Native residual / team / 3wk / shrink 4 / location / reverse / YES 0.55,15,T-1d
+strict,T-1d,spread,5,2026-10-08T00:10:36Z,62,2026-10-06T03:35:27.248015Z,Native residual / league / 3wk / shrink 16 / location / reverse / YES 0.55,14,T-1d
+strict,T-1d,spread,6,2026-10-15T00:10:36Z,76,2026-10-13T03:51:49.678425Z,Native residual / team / 3wk / shrink 16 / tail / reverse / YES 0.55,13,T-1d
+strict,T-1d,spread,7,2026-10-22T00:10:36Z,89,2026-10-20T03:27:34.585924Z,Native residual / team / 3wk / shrink 16 / tail / reverse / YES 0.55,14,T-1d
+strict,T-1d,spread,8,2026-10-29T00:10:36Z,103,2026-10-27T03:23:15.076226Z,Native residual / team / 3wk / shrink 16 / tail / reverse / YES 0.55,13,T-1d
+strict,T-1d,spread,9,2026-11-05T01:10:36Z,116,2026-11-03T04:31:22.438212Z,Native residual / league / 3wk / shrink 16 / location / reverse / YES 0.55,14,T-1d
+strict,T-1d,spread,10,2026-11-12T01:10:36Z,130,2026-11-10T04:31:46.475985Z,Native residual / league / 3wk / shrink 16 / location / reverse / YES 0.55,14,T-1d
+strict,T-1d,spread,11,2026-11-19T01:10:36Z,144,2026-11-17T04:27:19.616181Z,Native residual / league / 3wk / shrink 4 / tail / direct / YES 0.45,12,T-1d
+strict,T-1d,spread,12,2026-11-25T00:55:36Z,156,2026-11-24T04:25:30.028581Z,Native residual / league / 12wk / shrink 4 / tail / reverse / YES 0.55,16,T-1d
+strict,T-1d,spread,13,2026-11-25T00:26:58Z,156,2026-11-24T04:25:30.028581Z,Native residual / league / 12wk / shrink 4 / tail / reverse / YES 0.55,13,T-1d
+strict,T-1d,total,1,2026-09-09T00:15:36Z,0,,Fixed shorter payout,16,T-1d
+strict,T-1d,total,2,2026-09-17T00:10:36Z,16,2026-09-15T03:31:48.476172Z,Fixed shorter payout,16,T-1d
+strict,T-1d,total,3,2026-09-17T23:15:36Z,16,2026-09-15T03:31:48.476172Z,Fixed shorter payout,15,T-1d
+strict,T-1d,total,4,2026-10-01T00:10:36Z,47,2026-09-29T03:17:26.483982Z,Native residual / league / 3wk / shrink 4 / location / direct / YES 0.5,15,T-1d
+strict,T-1d,total,5,2026-10-08T00:10:36Z,62,2026-10-06T02:59:37.153096Z,Native residual / team+regime / 3wk / shrink 16 / tail / direct / YES 0.5,14,T-1d
+strict,T-1d,total,6,2026-10-15T00:10:36Z,76,2026-10-13T03:23:29.636684Z,Native residual / team+regime / 3wk / shrink 16 / tail / direct / YES 0.5,13,T-1d
+strict,T-1d,total,7,2026-10-22T00:10:36Z,89,2026-10-20T03:27:21.820913Z,Native residual / team+regime / 3wk / shrink 16 / tail / direct / YES 0.5,14,T-1d
+strict,T-1d,total,8,2026-10-29T00:10:36Z,103,2026-10-27T02:36:45.008538Z,Native residual / team / 12wk / shrink 4 / tail / reverse / YES 0.45,13,T-1d
+strict,T-1d,total,9,2026-11-05T01:10:36Z,116,2026-11-03T04:17:32.395661Z,Native residual / team / 12wk / shrink 4 / tail / reverse / YES 0.45,14,T-1d
+strict,T-1d,total,10,2026-11-12T01:10:36Z,130,2026-11-10T04:31:21.288318Z,Native residual / team / 12wk / shrink 16 / tail / reverse / YES 0.5,14,T-1d
+strict,T-1d,total,11,2026-11-19T01:10:36Z,144,2026-11-17T03:55:29.599445Z,Native residual / team / 12wk / shrink 4 / tail / reverse / YES 0.45,12,T-1d
+strict,T-1d,total,12,2026-11-25T00:55:36Z,156,2026-11-24T04:23:24.130514Z,Native residual / team+regime / 12wk / shrink 4 / tail / reverse / YES 0.45,16,T-1d
+strict,T-1d,total,13,2026-11-25T00:26:58Z,156,2026-11-24T04:23:24.130514Z,Native residual / team+regime / 12wk / shrink 4 / tail / reverse / YES 0.45,13,T-1d
+strict,T-1d,winner,1,2026-09-09T00:15:36Z,0,,Fixed shorter payout,16,T-1d
+strict,T-1d,winner,2,2026-09-17T00:10:36Z,16,2026-09-15T03:21:19.283583Z,Fixed shorter payout,16,T-1d
+strict,T-1d,winner,3,2026-09-17T23:15:36Z,16,2026-09-15T03:21:19.283583Z,Fixed shorter payout,16,T-1d
+strict,T-1d,winner,4,2026-10-01T00:10:36Z,48,2026-09-29T03:17:27.725952Z,Native residual / team+regime / 3wk / shrink 16 / tail / direct / YES 0.55,15,T-1d
+strict,T-1d,winner,5,2026-10-08T00:10:36Z,63,2026-10-06T03:35:57.820756Z,Native residual / team / 12wk / shrink 4 / tail / direct / YES 0.55,13,T-1d
+strict,T-1d,winner,6,2026-10-15T00:10:36Z,76,2026-10-13T03:53:55.667276Z,Native residual / team+regime / 3wk / shrink 16 / tail / direct / YES 0.55,13,T-1d
+strict,T-1d,winner,7,2026-10-22T00:10:36Z,89,2026-10-20T03:27:17.884432Z,Native residual / team / 12wk / shrink 4 / tail / direct / YES 0.55,14,T-1d
+strict,T-1d,winner,8,2026-10-29T00:10:36Z,103,2026-10-27T03:25:05.872032Z,Native residual / team / 12wk / shrink 16 / tail / reverse / YES 0.45,13,T-1d
+strict,T-1d,winner,9,2026-11-05T01:10:36Z,116,2026-11-03T04:30:33.474287Z,Native residual / league / 3wk / shrink 4 / tail / reverse / YES 0.45,14,T-1d
+strict,T-1d,winner,10,2026-11-12T01:10:36Z,130,2026-11-10T04:33:27.491118Z,Native residual / league / 3wk / shrink 4 / tail / reverse / YES 0.45,13,T-1d
+strict,T-1d,winner,11,2026-11-19T01:10:36Z,143,2026-11-16T04:31:25.214069Z,Native residual / team / 3wk / shrink 16 / tail / reverse / YES 0.45,12,T-1d
+strict,T-1d,winner,12,2026-11-25T00:55:36Z,155,2026-11-24T04:25:19.938238Z,Native residual / league / 12wk / shrink 4 / tail / direct / YES 0.5,16,T-1d
+strict,T-1d,winner,13,2026-11-25T00:26:58Z,155,2026-11-24T04:25:19.938238Z,Native residual / league / 12wk / shrink 4 / tail / direct / YES 0.5,14,T-1d
+strict,T-1h,spread,1,2026-09-09T23:15:36Z,0,,Fixed shorter payout,16,T-1h
+strict,T-1h,spread,2,2026-09-17T23:10:36Z,16,2026-09-15T03:21:48.512017Z,Fixed shorter payout,16,T-1h
+strict,T-1h,spread,3,2026-09-17T23:15:36Z,16,2026-09-15T03:21:48.512017Z,Fixed shorter payout,15,T-1h
+strict,T-1h,spread,4,2026-10-01T23:10:36Z,47,2026-09-29T03:19:26.536427Z,Native residual / regime / 3wk / shrink 16 / tail / direct / YES 0.5,16,T-1h
+strict,T-1h,spread,5,2026-10-08T23:10:36Z,63,2026-10-06T03:35:27.248015Z,Native residual / league / 12wk / shrink 16 / tail / direct / YES 0.55,15,T-1h
+strict,T-1h,spread,6,2026-10-15T23:10:36Z,78,2026-10-13T03:51:49.678425Z,Native residual / league / 12wk / shrink 16 / tail / direct / YES 0.55,14,T-1h
+strict,T-1h,spread,7,2026-10-22T23:10:36Z,92,2026-10-20T03:27:34.585924Z,Native residual / league / 12wk / shrink 16 / tail / direct / YES 0.55,14,T-1h
+strict,T-1h,spread,8,2026-10-29T23:10:36Z,106,2026-10-27T03:23:15.076226Z,Native residual / regime / 3wk / shrink 16 / location / direct / YES 0.5,14,T-1h
+strict,T-1h,spread,9,2026-11-06T00:10:36Z,120,2026-11-03T04:31:22.438212Z,Native residual / league / 3wk / shrink 16 / location / reverse / YES 0.55,15,T-1h
+strict,T-1h,spread,10,2026-11-13T00:10:37Z,135,2026-11-10T04:31:46.475985Z,Native residual / regime / 3wk / shrink 16 / location / direct / YES 0.5,14,T-1h
+strict,T-1h,spread,11,2026-11-20T00:10:36Z,149,2026-11-17T04:27:19.616181Z,Native residual / regime / 3wk / shrink 16 / location / direct / YES 0.5,13,T-1h
+strict,T-1h,spread,12,2026-11-25T05:16:40Z,162,2026-11-24T04:25:30.028581Z,Native residual / league / 3wk / shrink 16 / location / reverse / YES 0.55,16,T-1h
+strict,T-1h,spread,13,2026-11-25T00:26:58Z,162,2026-11-24T04:25:30.028581Z,Native residual / league / 3wk / shrink 16 / location / reverse / YES 0.55,13,T-1h
+strict,T-1h,total,1,2026-09-09T23:15:36Z,0,,Fixed shorter payout,16,T-1h
+strict,T-1h,total,2,2026-09-17T23:10:36Z,16,2026-09-15T03:31:48.488657Z,Fixed shorter payout,16,T-1h
+strict,T-1h,total,3,2026-09-17T23:15:36Z,16,2026-09-15T03:31:48.488657Z,Fixed shorter payout,15,T-1h
+strict,T-1h,total,4,2026-10-01T23:10:36Z,47,2026-09-29T03:17:26.475467Z,Native residual / league / 3wk / shrink 4 / tail / direct / YES 0.55,16,T-1h
+strict,T-1h,total,5,2026-10-08T23:10:36Z,63,2026-10-06T02:59:37.153096Z,Native residual / team / 3wk / shrink 16 / location / reverse / YES 0.45,15,T-1h
+strict,T-1h,total,6,2026-10-15T23:10:36Z,78,2026-10-13T03:23:29.624725Z,Native residual / league / 3wk / shrink 4 / tail / direct / YES 0.5,13,T-1h
+strict,T-1h,total,7,2026-10-22T23:10:36Z,91,2026-10-20T03:27:21.846395Z,Native residual / regime / 3wk / shrink 16 / location / reverse / YES 0.45,14,T-1h
+strict,T-1h,total,8,2026-10-29T23:10:36Z,105,2026-10-27T02:36:45.008538Z,Native residual / team / 12wk / shrink 16 / location / reverse / YES 0.45,14,T-1h
+strict,T-1h,total,9,2026-11-06T00:10:36Z,119,2026-11-03T04:17:32.395661Z,Native residual / team / 12wk / shrink 16 / location / reverse / YES 0.45,15,T-1h
+strict,T-1h,total,10,2026-11-13T00:10:37Z,134,2026-11-10T04:31:21.321202Z,Native residual / team+regime / 12wk / shrink 4 / location / reverse / YES 0.5,14,T-1h
+strict,T-1h,total,11,2026-11-20T00:10:36Z,148,2026-11-17T03:55:29.599445Z,Native residual / team+regime / 12wk / shrink 4 / tail / reverse / YES 0.45,13,T-1h
+strict,T-1h,total,12,2026-11-25T05:16:40Z,161,2026-11-24T04:23:24.130514Z,Native residual / team+regime / 12wk / shrink 4 / tail / reverse / YES 0.45,16,T-1h
+strict,T-1h,total,13,2026-11-25T00:26:58Z,161,2026-11-24T04:23:24.130514Z,Native residual / team+regime / 12wk / shrink 4 / tail / reverse / YES 0.45,14,T-1h
+strict,T-1h,winner,1,2026-09-09T23:15:36Z,0,,Fixed shorter payout,16,T-1h
+strict,T-1h,winner,2,2026-09-17T23:10:36Z,16,2026-09-15T03:21:19.283583Z,Fixed shorter payout,16,T-1h
+strict,T-1h,winner,3,2026-09-17T23:15:36Z,16,2026-09-15T03:21:19.283583Z,Fixed shorter payout,16,T-1h
+strict,T-1h,winner,4,2026-10-01T23:10:36Z,48,2026-09-29T03:17:27.725952Z,Native residual / league / 3wk / shrink 4 / location / reverse / YES 0.5,15,T-1h
+strict,T-1h,winner,5,2026-10-08T23:10:36Z,63,2026-10-06T03:35:57.820756Z,Native residual / team / 12wk / shrink 4 / tail / direct / YES 0.55,13,T-1h
+strict,T-1h,winner,6,2026-10-15T23:10:36Z,76,2026-10-13T03:53:55.667276Z,Native residual / league / 3wk / shrink 4 / tail / reverse / YES 0.45,13,T-1h
+strict,T-1h,winner,7,2026-10-22T23:10:36Z,89,2026-10-20T03:27:17.884432Z,Native residual / league / 3wk / shrink 4 / tail / reverse / YES 0.45,14,T-1h
+strict,T-1h,winner,8,2026-10-29T23:10:36Z,103,2026-10-27T03:25:05.872032Z,Native residual / league / 3wk / shrink 4 / tail / reverse / YES 0.45,13,T-1h
+strict,T-1h,winner,9,2026-11-06T00:10:36Z,116,2026-11-03T04:30:33.474287Z,Native residual / league / 3wk / shrink 4 / tail / reverse / YES 0.45,14,T-1h
+strict,T-1h,winner,10,2026-11-13T00:10:37Z,130,2026-11-10T04:33:27.491118Z,Native residual / league / 3wk / shrink 4 / tail / reverse / YES 0.45,13,T-1h
+strict,T-1h,winner,11,2026-11-20T00:10:36Z,143,2026-11-16T04:31:25.214069Z,Native residual / league / 3wk / shrink 4 / tail / reverse / YES 0.45,12,T-1h
+strict,T-1h,winner,12,2026-11-25T05:16:40Z,155,2026-11-24T04:25:19.938238Z,Native residual / league / 3wk / shrink 4 / tail / reverse / YES 0.45,16,T-1h
+strict,T-1h,winner,13,2026-11-25T00:26:58Z,155,2026-11-24T04:25:19.938238Z,Native residual / league / 3wk / shrink 4 / tail / reverse / YES 0.45,14,T-1h
+strict,T-5d,spread,1,2026-09-05T00:15:38Z,0,,Fixed shorter payout,16,T-5d
+strict,T-5d,spread,2,2026-09-10T10:30:36Z,1,2026-09-10T03:53:25.661387Z,Fixed shorter payout,15,T-5d
+strict,T-5d,spread,3,2026-09-17T23:15:36Z,16,2026-09-15T03:21:48.548191Z,Fixed shorter payout,15,T-5d
+strict,T-5d,spread,4,2026-09-27T00:10:36Z,32,2026-09-25T03:23:28.332144Z,Native residual / league / 3wk / shrink 16 / tail / direct / YES 0.45,15,T-5d
+strict,T-5d,spread,5,2026-10-04T00:10:36Z,47,2026-10-02T03:52:04.254708Z,Native residual / team / 3wk / shrink 4 / tail / direct / YES 0.55,13,T-5d
+strict,T-5d,spread,6,2026-10-11T00:10:36Z,62,2026-10-09T03:25:28.704389Z,Native residual / league / 12wk / shrink 16 / tail / reverse / YES 0.55,13,T-5d
+strict,T-5d,spread,7,2026-10-18T00:10:36Z,75,2026-10-16T03:37:21.878730Z,Native residual / league / 12wk / shrink 16 / tail / reverse / YES 0.55,14,T-5d
+strict,T-5d,spread,8,2026-10-25T00:10:36Z,88,2026-10-23T03:29:23.711304Z,Native residual / league / 12wk / shrink 16 / tail / reverse / YES 0.55,13,T-5d
+strict,T-5d,spread,9,2026-11-01T01:10:36Z,102,2026-10-30T03:47:18.664259Z,Native residual / league / 12wk / shrink 16 / tail / reverse / YES 0.55,14,T-5d
+strict,T-5d,spread,10,2026-11-08T01:10:36Z,115,2026-11-06T04:11:47.067884Z,Native residual / league / 12wk / shrink 16 / tail / reverse / YES 0.55,13,T-5d
+strict,T-5d,spread,11,2026-11-15T01:10:36Z,129,2026-11-13T04:23:19.723750Z,Native residual / team+regime / 3wk / shrink 4 / location / direct / YES 0.55,12,T-5d
+strict,T-5d,spread,12,2026-11-21T00:55:36Z,142,2026-11-20T04:11:29.162739Z,Native residual / team+regime / 12wk / shrink 4 / location / direct / YES 0.5,15,T-5d
+strict,T-5d,spread,13,2026-11-25T00:26:58Z,153,2026-11-24T04:25:30.028581Z,Native residual / league / 3wk / shrink 16 / tail / reverse / YES 0.55,13,T-5d
+strict,T-5d,total,1,2026-09-05T00:15:38Z,0,,Fixed shorter payout,16,T-5d
+strict,T-5d,total,2,2026-09-10T10:30:36Z,1,2026-09-10T03:53:55.614511Z,Fixed shorter payout,15,T-5d
+strict,T-5d,total,3,2026-09-17T23:15:36Z,16,2026-09-15T03:31:48.476172Z,Fixed shorter payout,15,T-5d
+strict,T-5d,total,4,2026-09-27T00:10:36Z,32,2026-09-25T03:14:38.140455Z,Native residual / league / 3wk / shrink 4 / tail / direct / YES 0.5,15,T-5d
+strict,T-5d,total,5,2026-10-04T00:10:36Z,47,2026-10-02T03:15:43.994668Z,Native residual / regime / 3wk / shrink 4 / tail / direct / YES 0.5,13,T-5d
+strict,T-5d,total,6,2026-10-11T00:10:36Z,62,2026-10-09T03:25:28.769974Z,Native residual / regime / 3wk / shrink 4 / tail / direct / YES 0.5,13,T-5d
+strict,T-5d,total,7,2026-10-18T00:10:36Z,75,2026-10-16T03:37:21.918760Z,Native residual / regime / 3wk / shrink 4 / tail / direct / YES 0.5,14,T-5d
+strict,T-5d,total,8,2026-10-25T00:10:36Z,88,2026-10-23T03:22:38.492274Z,Native residual / regime / 12wk / shrink 4 / location / direct / YES 0.5,13,T-5d
+strict,T-5d,total,9,2026-11-01T01:10:36Z,102,2026-10-30T03:40:23.587397Z,Native residual / team / 12wk / shrink 4 / tail / reverse / YES 0.45,14,T-5d
+strict,T-5d,total,10,2026-11-08T01:10:36Z,115,2026-11-06T04:11:37.061384Z,Native residual / team / 12wk / shrink 4 / tail / reverse / YES 0.45,13,T-5d
+strict,T-5d,total,11,2026-11-15T01:10:36Z,129,2026-11-13T04:23:24.663650Z,Native residual / team / 12wk / shrink 4 / tail / reverse / YES 0.45,12,T-5d
+strict,T-5d,total,12,2026-11-21T00:55:36Z,142,2026-11-20T04:11:24.124211Z,Native residual / team / 12wk / shrink 4 / tail / reverse / YES 0.45,15,T-5d
+strict,T-5d,total,13,2026-11-25T00:26:58Z,153,2026-11-24T04:23:24.130514Z,Native residual / team / 12wk / shrink 4 / tail / reverse / YES 0.45,13,T-5d
+strict,T-5d,winner,1,2026-09-05T00:15:38Z,0,,Fixed shorter payout,16,T-5d
+strict,T-5d,winner,2,2026-09-10T10:30:36Z,1,2026-09-10T03:29:46.365354Z,Fixed shorter payout,16,T-5d
+strict,T-5d,winner,3,2026-09-17T23:15:36Z,16,2026-09-15T03:21:19.283583Z,Fixed shorter payout,16,T-5d
+strict,T-5d,winner,4,2026-09-27T00:10:36Z,33,2026-09-25T03:23:29.072400Z,Native residual / league / 3wk / shrink 4 / tail / direct / YES 0.45,15,T-5d
+strict,T-5d,winner,5,2026-10-04T00:10:36Z,49,2026-10-02T03:49:24.854029Z,Native residual / league / 12wk / shrink 16 / tail / reverse / YES 0.55,13,T-5d
+strict,T-5d,winner,6,2026-10-11T00:10:36Z,64,2026-10-09T03:24:39.483978Z,Native residual / team / 3wk / shrink 4 / tail / direct / YES 0.55,13,T-5d
+strict,T-5d,winner,7,2026-10-18T00:10:36Z,77,2026-10-16T03:39:17.969269Z,Native residual / team / 3wk / shrink 4 / tail / direct / YES 0.55,14,T-5d
+strict,T-5d,winner,8,2026-10-25T00:10:36Z,90,2026-10-23T03:28:49.428859Z,Native residual / regime / 3wk / shrink 16 / tail / direct / YES 0.45,13,T-5d
+strict,T-5d,winner,9,2026-11-01T01:10:36Z,104,2026-10-30T03:33:24.269021Z,Native residual / team / 3wk / shrink 4 / tail / direct / YES 0.55,14,T-5d
+strict,T-5d,winner,10,2026-11-08T01:10:36Z,117,2026-11-06T04:13:17.751720Z,Native residual / team / 3wk / shrink 4 / tail / direct / YES 0.55,13,T-5d
+strict,T-5d,winner,11,2026-11-15T01:10:36Z,131,2026-11-13T04:25:30.802824Z,Native residual / team / 3wk / shrink 4 / tail / direct / YES 0.55,12,T-5d
+strict,T-5d,winner,12,2026-11-21T00:55:36Z,144,2026-11-20T04:13:24.731602Z,Native residual / team+regime / 3wk / shrink 4 / location / reverse / YES 0.45,15,T-5d
+strict,T-5d,winner,13,2026-11-25T00:26:58Z,155,2026-11-24T04:25:19.938238Z,Native residual / league / 3wk / shrink 16 / location / direct / YES 0.5,14,T-5d
+strict,T-15m certified,spread,1,2026-09-10T00:05:00Z,0,,Fixed shorter payout,15,T-15m at/before
+strict,T-15m certified,spread,2,2026-09-18T00:00:00Z,16,2026-09-15T03:21:48.512017Z,Fixed shorter payout,13,T-15m at/before
+strict,T-15m certified,spread,3,2026-09-25T00:00:00Z,32,2026-09-22T03:15:28.426833Z,Native residual / team / 3wk / shrink 4 / location / reverse / YES 0.5,15,T-15m at/before
+strict,T-15m certified,spread,4,2026-10-02T00:00:00Z,48,2026-09-29T03:19:26.536427Z,Native residual / league / 3wk / shrink 4 / location / reverse / YES 0.45,14,T-15m at/before
+strict,T-15m certified,spread,5,2026-10-09T00:00:00Z,64,2026-10-06T03:35:27.248015Z,Native residual / league / 3wk / shrink 16 / tail / reverse / YES 0.55,14,T-15m at/before
+strict,T-15m certified,spread,6,2026-10-16T00:00:00Z,79,2026-10-13T03:51:49.678425Z,Native residual / league / 3wk / shrink 4 / tail / reverse / YES 0.5,12,T-15m at/before
+strict,T-15m certified,spread,7,2026-10-23T00:00:00Z,93,2026-10-20T03:27:34.585924Z,Native residual / team / 3wk / shrink 4 / location / reverse / YES 0.5,14,T-15m at/before
+strict,T-15m certified,spread,8,2026-10-30T00:00:00Z,107,2026-10-27T03:23:15.076226Z,Native residual / team / 3wk / shrink 4 / location / reverse / YES 0.5,14,T-15m at/before
+strict,T-15m certified,spread,9,2026-11-06T01:00:00Z,121,2026-11-03T04:31:22.438212Z,Native residual / team / 3wk / shrink 4 / location / reverse / YES 0.5,12,T-15m at/before
+strict,T-15m certified,spread,10,2026-11-13T01:00:00Z,136,2026-11-10T04:31:46.475985Z,Native residual / regime / 12wk / shrink 16 / location / direct / YES 0.5,14,T-15m at/before
+strict,T-15m certified,spread,11,2026-11-20T01:00:00Z,150,2026-11-17T04:27:19.694342Z,Native residual / regime / 12wk / shrink 16 / location / direct / YES 0.5,13,T-15m at/before
+strict,T-15m certified,spread,12,2026-11-26T00:45:00Z,163,2026-11-24T04:25:30.028581Z,Native residual / regime / 3wk / shrink 4 / location / direct / YES 0.5,16,T-15m at/before
+strict,T-15m certified,spread,13,2026-12-04T01:00:00Z,179,2026-12-01T04:21:25.925510Z,Native residual / regime / 12wk / shrink 16 / location / direct / YES 0.5,12,T-15m at/before
+strict,T-15m certified,total,1,2026-09-10T00:05:00Z,0,,Fixed shorter payout,12,T-15m at/before
+strict,T-15m certified,total,2,2026-09-18T00:00:00Z,16,2026-09-15T03:31:48.488657Z,Fixed shorter payout,15,T-15m at/before
+strict,T-15m certified,total,3,2026-09-25T00:00:00Z,32,2026-09-22T03:25:28.253412Z,Native residual / league / 3wk / shrink 4 / tail / reverse / YES 0.45,16,T-15m at/before
+strict,T-15m certified,total,4,2026-10-02T00:00:00Z,48,2026-09-29T03:17:26.475467Z,Native residual / league / 3wk / shrink 4 / tail / reverse / YES 0.45,14,T-15m at/before
+strict,T-15m certified,total,5,2026-10-09T00:00:00Z,64,2026-10-06T02:59:37.153096Z,Native residual / league / 3wk / shrink 4 / tail / reverse / YES 0.45,13,T-15m at/before
+strict,T-15m certified,total,6,2026-10-16T00:00:00Z,79,2026-10-13T03:23:29.624725Z,Native residual / league / 3wk / shrink 4 / tail / reverse / YES 0.45,13,T-15m at/before
+strict,T-15m certified,total,7,2026-10-23T00:00:00Z,93,2026-10-20T03:27:21.846395Z,Native residual / league / 12wk / shrink 4 / location / reverse / YES 0.45,14,T-15m at/before
+strict,T-15m certified,total,8,2026-10-30T00:00:00Z,107,2026-10-27T02:36:45.008538Z,Native residual / league / 12wk / shrink 4 / location / reverse / YES 0.45,14,T-15m at/before
+strict,T-15m certified,total,9,2026-11-06T01:00:00Z,121,2026-11-03T04:17:32.395661Z,Native residual / league / 3wk / shrink 16 / tail / reverse / YES 0.45,12,T-15m at/before
+strict,T-15m certified,total,10,2026-11-13T01:00:00Z,136,2026-11-10T04:31:21.321202Z,Native residual / regime / 12wk / shrink 4 / tail / reverse / YES 0.45,12,T-15m at/before
+strict,T-15m certified,total,11,2026-11-20T01:00:00Z,150,2026-11-17T03:55:29.621741Z,Native residual / regime / 12wk / shrink 4 / tail / reverse / YES 0.45,13,T-15m at/before
+strict,T-15m certified,total,12,2026-11-26T00:45:00Z,163,2026-11-24T04:23:24.130514Z,Native residual / regime / 12wk / shrink 4 / tail / reverse / YES 0.45,15,T-15m at/before
+strict,T-15m certified,total,13,2026-12-04T01:00:00Z,179,2026-12-01T03:29:30.883040Z,Native residual / regime / 12wk / shrink 4 / tail / reverse / YES 0.45,12,T-15m at/before
+strict,T-15m certified,winner,1,2026-09-10T00:05:00Z,0,,Fixed shorter payout,16,T-15m at/before
+strict,T-15m certified,winner,2,2026-09-18T00:00:00Z,16,2026-09-15T03:21:19.283583Z,Fixed shorter payout,16,T-15m at/before
+strict,T-15m certified,winner,3,2026-09-25T00:00:00Z,32,2026-09-22T03:17:29.041617Z,Native residual / league / 3wk / shrink 4 / tail / direct / YES 0.45,16,T-15m at/before
+strict,T-15m certified,winner,4,2026-10-02T00:00:00Z,48,2026-09-29T03:17:27.725952Z,Native residual / league / 3wk / shrink 4 / tail / direct / YES 0.45,16,T-15m at/before
+strict,T-15m certified,winner,5,2026-10-09T00:00:00Z,64,2026-10-06T03:35:57.820756Z,Native residual / league / 3wk / shrink 4 / tail / direct / YES 0.45,14,T-15m at/before
+strict,T-15m certified,winner,6,2026-10-16T00:00:00Z,78,2026-10-13T03:53:55.667276Z,Native residual / league / 3wk / shrink 4 / tail / direct / YES 0.45,14,T-15m at/before
+strict,T-15m certified,winner,7,2026-10-23T00:00:00Z,92,2026-10-20T03:27:17.884432Z,Native residual / league / 3wk / shrink 4 / tail / direct / YES 0.45,14,T-15m at/before
+strict,T-15m certified,winner,8,2026-10-30T00:00:00Z,106,2026-10-27T03:25:05.872032Z,Native residual / league / 3wk / shrink 4 / tail / direct / YES 0.45,14,T-15m at/before
+strict,T-15m certified,winner,9,2026-11-06T01:00:00Z,120,2026-11-03T04:30:33.474287Z,Native residual / team+regime / 12wk / shrink 16 / location / reverse / YES 0.45,15,T-15m at/before
+strict,T-15m certified,winner,10,2026-11-13T01:00:00Z,135,2026-11-10T04:33:27.491118Z,Native residual / team+regime / 12wk / shrink 16 / location / reverse / YES 0.45,14,T-15m at/before
+strict,T-15m certified,winner,11,2026-11-20T01:00:00Z,149,2026-11-17T04:30:25.686232Z,Native residual / team+regime / 12wk / shrink 16 / location / reverse / YES 0.45,13,T-15m at/before
+strict,T-15m certified,winner,12,2026-11-26T00:45:00Z,162,2026-11-24T04:25:19.938238Z,Native residual / regime / 3wk / shrink 4 / location / reverse / YES 0.45,16,T-15m at/before
+strict,T-15m certified,winner,13,2026-12-04T01:00:00Z,178,2026-12-01T04:23:21.765104Z,Native residual / regime / 3wk / shrink 4 / location / reverse / YES 0.45,13,T-15m at/before
+strict,T-15m exact,spread,1,2026-09-10T00:05:00Z,0,,Fixed shorter payout,16,T-15m at/before
+strict,T-15m exact,spread,2,2026-09-18T00:00:00Z,16,2026-09-15T03:21:48.512017Z,Fixed shorter payout,16,T-15m at/before
+strict,T-15m exact,spread,3,2026-09-25T00:00:00Z,32,2026-09-22T03:15:28.426833Z,Native residual / team / 3wk / shrink 4 / location / reverse / YES 0.5,16,T-15m at/before
+strict,T-15m exact,spread,4,2026-10-02T00:00:00Z,48,2026-09-29T03:19:26.536427Z,Native residual / league / 3wk / shrink 4 / location / reverse / YES 0.45,16,T-15m at/before
+strict,T-15m exact,spread,5,2026-10-09T00:00:00Z,64,2026-10-06T03:35:27.248015Z,Native residual / league / 3wk / shrink 16 / tail / reverse / YES 0.55,15,T-15m at/before
+strict,T-15m exact,spread,6,2026-10-16T00:00:00Z,79,2026-10-13T03:51:49.678425Z,Native residual / league / 3wk / shrink 4 / tail / reverse / YES 0.5,14,T-15m at/before
+strict,T-15m exact,spread,7,2026-10-23T00:00:00Z,93,2026-10-20T03:27:34.585924Z,Native residual / team / 3wk / shrink 4 / location / reverse / YES 0.5,14,T-15m at/before
+strict,T-15m exact,spread,8,2026-10-30T00:00:00Z,107,2026-10-27T03:23:15.076226Z,Native residual / team / 3wk / shrink 4 / location / reverse / YES 0.5,14,T-15m at/before
+strict,T-15m exact,spread,9,2026-11-06T01:00:00Z,121,2026-11-03T04:31:22.438212Z,Native residual / team / 3wk / shrink 4 / location / reverse / YES 0.5,15,T-15m at/before
+strict,T-15m exact,spread,10,2026-11-13T01:00:00Z,136,2026-11-10T04:31:46.475985Z,Native residual / regime / 12wk / shrink 16 / location / direct / YES 0.5,14,T-15m at/before
+strict,T-15m exact,spread,11,2026-11-20T01:00:00Z,150,2026-11-17T04:27:19.694342Z,Native residual / regime / 12wk / shrink 16 / location / direct / YES 0.5,13,T-15m at/before
+strict,T-15m exact,spread,12,2026-11-26T00:45:00Z,163,2026-11-24T04:25:30.028581Z,Native residual / regime / 3wk / shrink 4 / location / direct / YES 0.5,16,T-15m at/before
+strict,T-15m exact,spread,13,2026-12-04T01:00:00Z,179,2026-12-01T04:21:25.925510Z,Native residual / regime / 12wk / shrink 16 / location / direct / YES 0.5,13,T-15m at/before
+strict,T-15m exact,total,1,2026-09-10T00:05:00Z,0,,Fixed shorter payout,16,T-15m at/before
+strict,T-15m exact,total,2,2026-09-18T00:00:00Z,16,2026-09-15T03:31:48.488657Z,Fixed shorter payout,16,T-15m at/before
+strict,T-15m exact,total,3,2026-09-25T00:00:00Z,32,2026-09-22T03:25:28.253412Z,Native residual / league / 3wk / shrink 4 / tail / reverse / YES 0.45,16,T-15m at/before
+strict,T-15m exact,total,4,2026-10-02T00:00:00Z,48,2026-09-29T03:17:26.475467Z,Native residual / league / 3wk / shrink 4 / tail / reverse / YES 0.45,16,T-15m at/before
+strict,T-15m exact,total,5,2026-10-09T00:00:00Z,64,2026-10-06T02:59:37.153096Z,Native residual / league / 3wk / shrink 4 / tail / reverse / YES 0.45,15,T-15m at/before
+strict,T-15m exact,total,6,2026-10-16T00:00:00Z,79,2026-10-13T03:23:29.624725Z,Native residual / league / 3wk / shrink 4 / tail / reverse / YES 0.45,14,T-15m at/before
+strict,T-15m exact,total,7,2026-10-23T00:00:00Z,93,2026-10-20T03:27:21.846395Z,Native residual / league / 12wk / shrink 4 / location / reverse / YES 0.45,14,T-15m at/before
+strict,T-15m exact,total,8,2026-10-30T00:00:00Z,107,2026-10-27T02:36:45.008538Z,Native residual / league / 12wk / shrink 4 / location / reverse / YES 0.45,14,T-15m at/before
+strict,T-15m exact,total,9,2026-11-06T01:00:00Z,121,2026-11-03T04:17:32.395661Z,Native residual / league / 3wk / shrink 16 / tail / reverse / YES 0.45,15,T-15m at/before
+strict,T-15m exact,total,10,2026-11-13T01:00:00Z,136,2026-11-10T04:31:21.321202Z,Native residual / regime / 12wk / shrink 4 / tail / reverse / YES 0.45,14,T-15m at/before
+strict,T-15m exact,total,11,2026-11-20T01:00:00Z,150,2026-11-17T03:55:29.621741Z,Native residual / regime / 12wk / shrink 4 / tail / reverse / YES 0.45,13,T-15m at/before
+strict,T-15m exact,total,12,2026-11-26T00:45:00Z,163,2026-11-24T04:23:24.130514Z,Native residual / regime / 12wk / shrink 4 / tail / reverse / YES 0.45,16,T-15m at/before
+strict,T-15m exact,total,13,2026-12-04T01:00:00Z,179,2026-12-01T03:29:30.883040Z,Native residual / regime / 12wk / shrink 4 / tail / reverse / YES 0.45,13,T-15m at/before
+strict,T-15m exact,winner,1,2026-09-10T00:05:00Z,0,,Fixed shorter payout,16,T-15m at/before
+strict,T-15m exact,winner,2,2026-09-18T00:00:00Z,16,2026-09-15T03:21:19.283583Z,Fixed shorter payout,16,T-15m at/before
+strict,T-15m exact,winner,3,2026-09-25T00:00:00Z,32,2026-09-22T03:17:29.041617Z,Native residual / league / 3wk / shrink 4 / tail / direct / YES 0.45,16,T-15m at/before
+strict,T-15m exact,winner,4,2026-10-02T00:00:00Z,48,2026-09-29T03:17:27.725952Z,Native residual / league / 3wk / shrink 4 / tail / direct / YES 0.45,16,T-15m at/before
+strict,T-15m exact,winner,5,2026-10-09T00:00:00Z,64,2026-10-06T03:35:57.820756Z,Native residual / league / 3wk / shrink 4 / tail / direct / YES 0.45,14,T-15m at/before
+strict,T-15m exact,winner,6,2026-10-16T00:00:00Z,78,2026-10-13T03:53:55.667276Z,Native residual / league / 3wk / shrink 4 / tail / direct / YES 0.45,14,T-15m at/before
+strict,T-15m exact,winner,7,2026-10-23T00:00:00Z,92,2026-10-20T03:27:17.884432Z,Native residual / league / 3wk / shrink 4 / tail / direct / YES 0.45,14,T-15m at/before
+strict,T-15m exact,winner,8,2026-10-30T00:00:00Z,106,2026-10-27T03:25:05.872032Z,Native residual / league / 3wk / shrink 4 / tail / direct / YES 0.45,14,T-15m at/before
+strict,T-15m exact,winner,9,2026-11-06T01:00:00Z,120,2026-11-03T04:30:33.474287Z,Native residual / team+regime / 12wk / shrink 16 / location / reverse / YES 0.45,15,T-15m at/before
+strict,T-15m exact,winner,10,2026-11-13T01:00:00Z,135,2026-11-10T04:33:27.491118Z,Native residual / team+regime / 12wk / shrink 16 / location / reverse / YES 0.45,14,T-15m at/before
+strict,T-15m exact,winner,11,2026-11-20T01:00:00Z,149,2026-11-17T04:30:25.686232Z,Native residual / team+regime / 12wk / shrink 16 / location / reverse / YES 0.45,13,T-15m at/before
+strict,T-15m exact,winner,12,2026-11-26T00:45:00Z,162,2026-11-24T04:25:19.938238Z,Native residual / regime / 3wk / shrink 4 / location / reverse / YES 0.45,16,T-15m at/before
+strict,T-15m exact,winner,13,2026-12-04T01:00:00Z,178,2026-12-01T04:23:21.765104Z,Native residual / regime / 3wk / shrink 4 / location / reverse / YES 0.45,13,T-15m at/before

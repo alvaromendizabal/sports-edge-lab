@@ -1,0 +1,31 @@
+{
+  "data_sha256": {
+    "historical-scores.json.gz": "428191703af8ed6eeb507c9320197e49298bfe1e88c1f4d7f72ae619e60fc4ae",
+    "previous-selected.csv.gz": "450a32750f6a37e86ad2ee2a9fb00ad76bddabda451b790a82b65725dc22c899",
+    "previous-top-five.csv": "56368f08a199cdb7a25794aac932125d88a989dcdf561d35c10dd9c7496b3ae4",
+    "signed-study.json.gz": "9e9799efb07fb675c2d5e1b29ebc0572889d0b33b070cbc36789011323e38f4c"
+  },
+  "donor_games_2020_25": 1693,
+  "finite_strategies": 192,
+  "game_market_panels": 42,
+  "improved_panels": 8,
+  "independent_graded": 0,
+  "injected_future_donor_checks": 126,
+  "mutated_outcome_probability_checks": 24192,
+  "new_top_five_placements": 47,
+  "output_sha256": {
+    "candidate-fixture-votes.csv.gz": "83fe8429c53b2606ce844547d448fc181d536942e53cb5351d5d9e782956db14",
+    "combined-top-five.csv": "ab8021610f8db69ea254ee3e53abd056f8ec3b5d85733a154d93936e40382f0e",
+    "leader-comparison.csv": "c03420e6323a094eb57d82b7f0d7790d3c7aab8017a0621920208289297cfcb5",
+    "new-rank-placements.csv": "0ce842fe4e781b5cdd555b74c0896912de4f8a91fb6aed530936fbc27aa50152",
+    "repriced.csv": "fc5de48bf6a6244077035174d0c7fedd98d30f866c00e2e3e5b975e8a5869c67",
+    "scorecards.csv": "b5f2ec77ce3fc200bb71b33c06f86e9b04dacb8b653208ea0366ef85725dd08d",
+    "selected-fixture-picks.csv.gz": "203a1f62f5bf829d58368ababc0cea365380ab8da9b8e626d8b6733585de17bf",
+    "weekly-freezes.csv": "3dd95d51331ec9f1d4249c9395213c0739f85e570d25a1b042986896c7730c79"
+  },
+  "ranked_settings": 210,
+  "registration_sha256": "63aa9b9495dcaa0bd4e5de1f14bfb39e641f4f5e8ffe6e8e150162d954aeaa35",
+  "repriced": 7989,
+  "scorecards": 8106,
+  "weekly_freezes": 546
+}
