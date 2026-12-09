@@ -1,0 +1,43 @@
+population,deadline,market,prior_policy,correct,graded,control_correct
+strict,T-5d,spread,Frontier / available sport median / sport 0.25 / YES 0.5,98,181,81
+strict,T-5d,total,"team scoring, form and rest | 48 analogues | expanding | sport 0.25 | reverse sport",112,181,95
+strict,T-1d,spread,Xraw / original / sport 0.5 / YES 0.4 / max price confidence 0.515 / fixed,105,185,97
+strict,T-1d,total,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / alternate half,120,185,91
+strict,T-1h,spread,N231issued / original / sport 1 / YES 0.4 / max price confidence 0.515 / alternate half,121,191,109
+strict,T-1h,total,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / alternate half,122,191,109
+strict,T-5d,winner,N231issued / earlier-settled market-offset ridge16,125,184,122
+strict,T-1d,winner,Team residual / 0d / 2 / 2,128,185,123
+strict,T-1h,winner,Team residual / 28d / 2 / 1,130,185,122
+strict,T-15m at/before,spread,Confidence / Alternate-curve half-market / 0.525 / spread|football_control/huber_ridge/calibrated|3/4|1/2|ORIGINAL,116,193,100
+strict,T-15m exact,spread,Confidence / Alternate-curve half-market / 0.525 / spread|football_control/huber_ridge/calibrated|3/4|1/2|ORIGINAL,115,192,99
+strict,T-15m certified,spread,Confidence / Alternate-curve half-market / 0.525 / spread|football_control/huber_ridge/calibrated|3/4|1/2|ORIGINAL,108,178,91
+strict,T-15m at/before,total,total|football_control/extra_trees/raw|1|9/20|INVERTED_NEGATIVE_CONTROL,122,193,101
+strict,T-15m exact,total,total|football_control/extra_trees/raw|1|9/20|INVERTED_NEGATIVE_CONTROL,122,192,101
+strict,T-15m at/before,winner,team-residual / Sensitivity / 0 / 2 / 1.0,139,192,130
+strict,T-15m exact,winner,team-residual / Sensitivity / 0 / 2 / 1.0,138,191,129
+strict,T-15m certified,winner,team-residual / Sensitivity / 0 / 2 / 1.0,138,191,129
+strict,T-15m certified,total,Confidence / Fixed Kalshi / 0.515 / total|football_control/extra_trees/raw|1|9/20|INVERTED_NEGATIVE_CONTROL,111,175,89
+ontime-first,T-5d,spread,Earlier-settled weekly team residual selector,107,193,88
+ontime-first,T-5d,total,team scoring and form | 48 analogues | prior seasons | sport 1 | reverse sport,113,193,99
+ontime-first,T-1d,spread,Xraw / original / sport 0.5 / YES 0.4 / max price confidence 0.515 / fixed,111,193,101
+ontime-first,T-1d,total,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.65 / alternate half,122,193,94
+ontime-first,T-1h,spread,N231issued / original / sport 1 / YES 0.4 / max price confidence 0.515 / alternate half,122,193,109
+ontime-first,T-1h,total,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / alternate half,122,193,110
+ontime-first,T-15m,spread,Confidence / Alternate-curve half-market / 0.525 / spread|football_control/huber_ridge/calibrated|3/4|1/2|ORIGINAL / other books: frozen sports selector,116,193,100
+ontime-first,T-15m,total,Confidence / Fixed Kalshi / 0.515 / total|football_control/extra_trees/raw|1|9/20|INVERTED_NEGATIVE_CONTROL / other books: frozen sports selector,122,193,101
+ontime-first,T-5d,winner,Team residual / 0d / 2 / 2,131,192,127
+ontime-first,T-1d,winner,Team residual / 0d / 2 / 2,134,192,128
+ontime-first,T-1h,winner,Team residual / 0d / 2 / 2,135,192,127
+ontime-first,T-15m,winner,2025 bank and portfolio / team residual 0d/2/1 / other books: frozen sports selector,139,192,130
+nearest,T-5d,spread,Earlier-settled weekly team residual selector,105,193,90
+nearest,T-5d,total,team scoring and form | 48 analogues | prior seasons | sport 1 | reverse sport,113,193,98
+nearest,T-1d,spread,Xraw / original / sport 0.5 / YES 0.4 / max price confidence 0.515 / fixed,109,193,99
+nearest,T-1d,total,N202 / inverted / sport 0.75 / YES 0.45,122,193,94
+nearest,T-1h,spread,N231issued / original / sport 1 / YES 0.4 / max price confidence 0.515 / alternate half,122,193,109
+nearest,T-1h,total,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.55 / alternate half,122,193,109
+nearest,T-15m,spread,Confidence / Alternate-curve half-market / 0.525 / spread|football_control/huber_ridge/calibrated|3/4|1/2|ORIGINAL / other books: frozen sports selector,116,193,100
+nearest,T-15m,total,Confidence / Fixed Kalshi / 0.515 / total|football_control/extra_trees/raw|1|9/20|INVERTED_NEGATIVE_CONTROL / other books: frozen sports selector,122,193,101
+nearest,T-5d,winner,Team residual / 0d / 2 / 2,131,192,127
+nearest,T-1d,winner,Team residual / 0d / 2 / 2,135,192,129
+nearest,T-1h,winner,Team residual / 0d / 2 / 2,136,192,128
+nearest,T-15m,winner,2025 bank and portfolio / team residual 0d/2/1 / other books: frozen sports selector,139,192,130

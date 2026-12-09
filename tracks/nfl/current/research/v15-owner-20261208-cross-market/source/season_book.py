@@ -34,6 +34,14 @@ def build(site,validation,out,frontier=None):
     historic={v:read(site/(v+'-coverage.csv')) for v in ('ontime-first','nearest')}
     for r in historic['nearest']+historic['ontime-first']+winner:
         if r['quote_utc'] and r['ticker']: offers[r['game_id'],r['ticker'],stamp(r['quote_utc'])]=r
+    if frontier:
+        native=frontier.parent/'prod-data/signed-study.json.gz'
+        if native.is_file():
+            import hashlib
+            proof=json.loads((frontier/'verification.json').read_text())
+            assert hashlib.sha256(native.read_bytes()).hexdigest()==proof['input_sha256']['signed-study.json.gz']
+            with gzip.open(native,'rt') as f:
+                for r in json.load(f)['rows']:offers[r['game_id'],r['ticker'],stamp(r['quote_utc'])]=r
     for r in read(site/'all-games-and-exceptions.csv'):
         q,t=r['quote_utc'],r['target_utc']; offer=offers.get((r['game_id'],r['ticker'],stamp(q))) if q else None
         key=('strict',r['deadline'],r['market'])

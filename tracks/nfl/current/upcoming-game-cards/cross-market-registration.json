@@ -1,0 +1,34 @@
+{
+  "anchors": "Latest verified quotes of other two market types no later than target actual quote and no older than 7 days; optionally add latest target-market quote at least 1 hour older. Each quote records full contract orientation and strike. At equal snapshot time prefer a single binary ticker and then lexical ticker. Inputs ignore settlement, cohort designation and correctness.",
+  "configs": {
+    "anchors": [
+      "none",
+      "other",
+      "path",
+      "other+path"
+    ],
+    "base": [
+      "league",
+      "team"
+    ],
+    "direction": [
+      "direct",
+      "reverse"
+    ],
+    "sport_weight": [
+      0.25,
+      0.65,
+      1.0
+    ],
+    "threshold": [
+      0.45,
+      0.5,
+      0.55
+    ]
+  },
+  "method": "Leave-the-target-out Kalshi cross-market entropy updating of a joint historical NFL final score distribution, with separate earlier same-market anchor and fixed source ablations.",
+  "reweighting": "Three deterministic alternating proportional-fitting sweeps for the contract event indicators, each multiplying weights by the square root of the target/prior event-mass ratio with per-side multiplier clipped to [1/3,3]. Winner ties contribute one half during reweighting. Score prior and reweighting include all historical two-team outcomes together.",
+  "score_prior": "All prior seasons since 2020 and earlier weeks whose outcomes are known before the weekly lock. Recenter archived paired integer scores on recent team offense/opponent defense, 8 earlier games with 4 league-mean pseudo-games, or use the empirical league score pairs. Keep ties in the prior and condition out ties when pricing a winner.",
+  "validation": "Historical 2026 validation only. Full-season ranking is retrospective. Zero independently issued forward grades for this study.",
+  "weekly": "Elect separately for each horizon/market/selection using earlier-week identical-ticket outcomes strictly settled before the first nominal weekly decision or observed quote, whichever is earlier. Use the shorter-payout control before there are 32 eligible outcomes. Exact and certified inherit the at-or-before-15-minute election."
+}

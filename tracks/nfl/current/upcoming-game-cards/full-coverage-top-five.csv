@@ -7,8 +7,8 @@ rank,selection,deadline,market,candidate,correct,graded,kalshi_correct,accuracy,
 1,ontime-first,T-5d,spread,Earlier-settled weekly team residual selector,107,193,88,0.55440415,41,22,Retained
 2,ontime-first,T-5d,spread,Team residual / 28d / 2 / 0.5,106,193,88,0.5492228,41,23,Retained
 3,ontime-first,T-5d,spread,Frontier / available sport median / sport 0.25 / YES 0.5,105,193,88,0.54404145,36,19,Retained
-4,ontime-first,T-5d,spread,Team residual / 0d / 8 / 1,104,193,88,0.5388601,42,26,Retained
-5,ontime-first,T-5d,spread,Team residual / 28d / 8 / 1,104,193,88,0.5388601,38,22,Retained
+4,ontime-first,T-5d,spread,Joint score / team / other / direct / weight 0.65 / YES 0.5,105,193,88,0.54404145,41,24,Cross-market score study
+5,ontime-first,T-5d,spread,Team residual / 0d / 8 / 1,104,193,88,0.5388601,42,26,Retained
 1,ontime-first,T-5d,total,team scoring and form | 48 analogues | prior seasons | sport 1 | reverse sport,113,193,99,0.58549223,56,42,Historical NFL discrete score analogues
 2,ontime-first,T-5d,total,"team scoring, form and rest | 48 analogues | expanding | sport 0.25 | reverse sport",113,193,99,0.58549223,44,30,Historical NFL discrete score analogues
 3,ontime-first,T-5d,total,"team scoring, form and rest | 48 analogues | prior seasons | sport 0.25 | reverse sport",112,193,99,0.58031088,43,30,Historical NFL discrete score analogues
@@ -79,11 +79,11 @@ rank,selection,deadline,market,candidate,correct,graded,kalshi_correct,accuracy,
 3,nearest,T-1d,winner,Team residual / 84d / 2 / 2,133,192,129,0.69270833,18,14,Retained
 4,nearest,T-1d,winner,N231issued / original / sport 0.5 / YES 0.6 / max price confidence 0.7 / prior logistic,133,192,129,0.69270833,4,0,Retained
 5,nearest,T-1d,winner,Xbeta / original / sport 0.5 / YES 0.4 / max price confidence 0.55 / alternate half,133,192,129,0.69270833,5,1,Retained
-1,nearest,T-1d,spread,Xraw / original / sport 0.5 / YES 0.4 / max price confidence 0.515 / fixed,109,193,99,0.56476684,19,9,Retained
-2,nearest,T-1d,spread,N202 / original / sport 0.25 / YES 0.4 / max price confidence 0.515 / fixed,108,193,99,0.55958549,18,9,Retained
-3,nearest,T-1d,spread,Xbeta / original / sport 0.75 / YES 0.4 / max price confidence 0.515 / fixed,108,193,99,0.55958549,19,10,Retained
-4,nearest,T-1d,spread,N202 / original / sport 0.5 / YES 0.45 / max price confidence 0.515 / fixed,107,193,99,0.55440415,17,9,Retained
-5,nearest,T-1d,spread,Xraw / original / sport 0.5 / YES 0.4 / max price confidence 0.515 / alternate half,107,193,99,0.55440415,26,18,Retained
+1,nearest,T-1d,spread,Joint score / team / none / reverse / weight 0.65 / YES 0.5,110,193,99,0.56994819,49,38,Cross-market score study
+2,nearest,T-1d,spread,Xraw / original / sport 0.5 / YES 0.4 / max price confidence 0.515 / fixed,109,193,99,0.56476684,19,9,Retained
+3,nearest,T-1d,spread,Joint score / team / other+path / reverse / weight 0.65 / YES 0.5,109,193,99,0.56476684,63,53,Cross-market score study
+4,nearest,T-1d,spread,N202 / original / sport 0.25 / YES 0.4 / max price confidence 0.515 / fixed,108,193,99,0.55958549,18,9,Retained
+5,nearest,T-1d,spread,Xbeta / original / sport 0.75 / YES 0.4 / max price confidence 0.515 / fixed,108,193,99,0.55958549,19,10,Retained
 1,nearest,T-1d,total,N202 / inverted / sport 0.75 / YES 0.45,122,193,94,0.63212435,66,38,Retained
 2,nearest,T-1d,total,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.65 / alternate half,121,193,94,0.62694301,65,38,Retained
 3,nearest,T-1d,total,N202 / inverted / sport 0.75 / YES 0.45 / max price confidence 0.7 / prior logistic,121,193,94,0.62694301,67,40,Retained
