@@ -1,0 +1,211 @@
+population,deadline,market,rank,model,inputs,vote_record,correct,graded,accuracy,control_correct,independent_graded
+nearest,T-15m,spread,1,Calibrated Huber/Ridge · alternate-line fallback,"Opponent-adjusted scoring margins, recent team form, the signed line and the two-sided market price.",b7b613d04eab,116,193,0.60103627,100,0
+nearest,T-15m,spread,2,Calibrated Huber/Ridge · weekly calibration,"Opponent-adjusted scoring margins, recent team form, the signed line and the two-sided market price.",7a47bf34c84e,116,193,0.60103627,100,0
+nearest,T-15m,spread,3,Market residuals · regime,"Earlier settled scoring errors relative to the market-implied margin or total, grouped by regime.",1c1714d846d6,116,193,0.60103627,100,0
+nearest,T-15m,spread,4,N202 · archived forecast,"The saved pregame forecast, signed two-sided price and contract threshold.",001582949c4c,115,193,0.59585492,100,0
+nearest,T-15m,spread,5,Calibrated Huber/Ridge · alternate-line fallback,"Opponent-adjusted scoring margins, recent team form, the signed line and the two-sided market price.",cbb1bf59af4e,115,193,0.59585492,100,0
+nearest,T-15m,total,1,Reversed Extra Trees · shorter-payout fallback,"Archived team scoring and form, the model score distribution, the posted total and the two-sided price.",c7b715993914,122,193,0.63212435,101,0
+nearest,T-15m,total,2,Reversed Extra Trees · shorter-payout fallback,"Archived team scoring and form, the model score distribution, the posted total and the two-sided price.",d430acda2384,122,193,0.63212435,101,0
+nearest,T-15m,total,3,Reversed Extra Trees · alternate-line fallback,"Archived team scoring and form, the model score distribution, the posted total and the two-sided price.",bb8b9bd1f703,121,193,0.62694301,101,0
+nearest,T-15m,total,4,Reversed Extra Trees · alternate-line fallback,"Archived team scoring and form, the model score distribution, the posted total and the two-sided price.",9057aeae6d2a,121,193,0.62694301,101,0
+nearest,T-15m,total,5,Calibrated Huber/Ridge · shorter-payout fallback,"Opponent-adjusted scoring margins, recent team form, the signed line and the two-sided market price.",c463b6d3d915,121,193,0.62694301,101,0
+nearest,T-15m,winner,1,Team-residual winner model,Earlier settled team results relative to paired market prices.,975bd68ce468,139,192,0.72395833,130,0
+nearest,T-15m,winner,2,Previously deployed weekly policy,"Previously settled weeks, eligible archived forecast rules and the current native price.",3accb9db3f6f,138,192,0.71875,130,0
+nearest,T-15m,winner,3,Earlier-settled weekly election,"Previously settled weeks, eligible archived forecast rules and the current native price.",b72de40ea1c3,137,192,0.71354167,130,0
+nearest,T-15m,winner,4,Team-residual winner model,Earlier settled team results relative to paired market prices.,1fe87d3003db,136,192,0.70833333,130,0
+nearest,T-15m,winner,5,Team-residual winner model,Earlier settled team results relative to paired market prices.,3b1981933fdf,136,192,0.70833333,130,0
+nearest,T-1d,spread,1,Joint score distribution,Earlier team scores and current native prices from the other markets.,8a5e9d658d6f,110,193,0.56994819,99,0
+nearest,T-1d,spread,2,Xraw · archived forecast,"The saved pregame forecast, signed two-sided price and contract threshold.",783dedd13db7,109,193,0.56476684,99,0
+nearest,T-1d,spread,3,Joint score distribution,Earlier team scores and current native prices from the other markets.,73e0a3db96f7,109,193,0.56476684,99,0
+nearest,T-1d,spread,4,Pregame line movement,"Earlier and current paired prices, elapsed time and the change in the implied point margin or total.",dbaae91a78b9,109,193,0.56476684,99,0
+nearest,T-1d,spread,5,N202 · archived forecast,"The saved pregame forecast, signed two-sided price and contract threshold.",a8d81a71ab14,108,193,0.55958549,99,0
+nearest,T-1d,total,1,N202 · archived forecast,"The saved pregame forecast, signed two-sided price and contract threshold.",e8f08f1da8e9,122,193,0.63212435,94,0
+nearest,T-1d,total,2,N202 · archived forecast · alternate-line fallback,"The saved pregame forecast, signed two-sided price and contract threshold.",9f42ef2c9931,121,193,0.62694301,94,0
+nearest,T-1d,total,3,N202 · archived forecast,"The saved pregame forecast, signed two-sided price and contract threshold.",24982e5c1881,121,193,0.62694301,94,0
+nearest,T-1d,total,4,N202 · archived forecast · alternate-line fallback,"The saved pregame forecast, signed two-sided price and contract threshold.",b62d0a42f0a7,120,193,0.62176166,94,0
+nearest,T-1d,total,5,N202 · archived forecast,"The saved pregame forecast, signed two-sided price and contract threshold.",ec3aea9ad59d,120,193,0.62176166,94,0
+nearest,T-1d,winner,1,Team-residual winner model,Earlier settled team results relative to paired market prices.,674c83539071,135,192,0.703125,129,0
+nearest,T-1d,winner,2,Team-residual winner model,Earlier settled team results relative to paired market prices.,bdc357822145,133,192,0.69270833,129,0
+nearest,T-1d,winner,3,Team-residual winner model,Earlier settled team results relative to paired market prices.,65dd59522041,133,192,0.69270833,129,0
+nearest,T-1d,winner,4,N231issued · archived forecast,"The saved pregame forecast, signed two-sided price and contract threshold.",04f8cc900041,133,192,0.69270833,129,0
+nearest,T-1d,winner,5,Xbeta · archived forecast · alternate-line fallback,"The saved pregame forecast, signed two-sided price and contract threshold.",56c45a5da452,133,192,0.69270833,129,0
+nearest,T-1h,spread,1,N231issued · archived forecast · alternate-line fallback,"The saved pregame forecast, signed two-sided price and contract threshold.",f12a681d882c,122,193,0.63212435,109,0
+nearest,T-1h,spread,2,N231issued · archived forecast · alternate-line fallback,"The saved pregame forecast, signed two-sided price and contract threshold.",4c349074c64a,121,193,0.62694301,109,0
+nearest,T-1h,spread,3,N231issued · archived forecast · alternate-line fallback,"The saved pregame forecast, signed two-sided price and contract threshold.",e907298c3902,121,193,0.62694301,109,0
+nearest,T-1h,spread,4,N231issued · archived forecast · alternate-line fallback,"The saved pregame forecast, signed two-sided price and contract threshold.",2f6d3b414408,121,193,0.62694301,109,0
+nearest,T-1h,spread,5,N231issued · archived forecast · alternate-line fallback,"The saved pregame forecast, signed two-sided price and contract threshold.",2162e2ccbd7e,121,193,0.62694301,109,0
+nearest,T-1h,total,1,N202 · archived forecast · alternate-line fallback,"The saved pregame forecast, signed two-sided price and contract threshold.",48587a40c86c,122,193,0.63212435,109,0
+nearest,T-1h,total,2,N202 · archived forecast · alternate-line fallback,"The saved pregame forecast, signed two-sided price and contract threshold.",82a2dab91c04,120,193,0.62176166,109,0
+nearest,T-1h,total,3,N202 · archived forecast · alternate-line fallback,"The saved pregame forecast, signed two-sided price and contract threshold.",a904cf91e5ae,119,193,0.61658031,109,0
+nearest,T-1h,total,4,N202 · archived forecast · alternate-line fallback,"The saved pregame forecast, signed two-sided price and contract threshold.",648aead6d7aa,119,193,0.61658031,109,0
+nearest,T-1h,total,5,N202 · archived forecast · alternate-line fallback,"The saved pregame forecast, signed two-sided price and contract threshold.",06452d0470c9,118,193,0.61139896,109,0
+nearest,T-1h,winner,1,Team-residual winner model,Earlier settled team results relative to paired market prices.,83ac69355627,136,192,0.70833333,128,0
+nearest,T-1h,winner,2,Team-residual winner model,Earlier settled team results relative to paired market prices.,1ccc659a47f2,135,192,0.703125,128,0
+nearest,T-1h,winner,3,Team-residual winner model,Earlier settled team results relative to paired market prices.,9b530d08fdbe,134,192,0.69791667,128,0
+nearest,T-1h,winner,4,Team-residual winner model,Earlier settled team results relative to paired market prices.,1d0a67a160b2,133,192,0.69270833,128,0
+nearest,T-1h,winner,5,Team-residual winner model,Earlier settled team results relative to paired market prices.,006ef2f2fe05,133,192,0.69270833,128,0
+nearest,T-5d,spread,1,Market residuals · team,"Earlier settled scoring errors relative to the market-implied margin or total, grouped by team.",ed4c2aa31979,111,193,0.57512953,90,0
+nearest,T-5d,spread,2,Market residuals · team,"Earlier settled scoring errors relative to the market-implied margin or total, grouped by team.",643886ab0536,108,193,0.55958549,90,0
+nearest,T-5d,spread,3,Market residuals · regime,"Earlier settled scoring errors relative to the market-implied margin or total, grouped by regime.",30078abbe307,107,193,0.55440415,90,0
+nearest,T-5d,spread,4,Market residuals · team and regime,"Earlier settled scoring errors relative to the market-implied margin or total, grouped by team and regime.",17fff30ea0a8,107,193,0.55440415,90,0
+nearest,T-5d,spread,5,Market residuals · league,"Earlier settled scoring errors relative to the market-implied margin or total, grouped by league.",87aeeef45c76,106,193,0.5492228,90,0
+nearest,T-5d,total,1,Market residuals · team,"Earlier settled scoring errors relative to the market-implied margin or total, grouped by team.",4f2659a291e7,116,193,0.60103627,98,0
+nearest,T-5d,total,2,Market residuals · team and regime,"Earlier settled scoring errors relative to the market-implied margin or total, grouped by team and regime.",018ff94edc5c,115,193,0.59585492,98,0
+nearest,T-5d,total,3,Market residuals · team,"Earlier settled scoring errors relative to the market-implied margin or total, grouped by team.",570e80987d8e,114,193,0.59067358,98,0
+nearest,T-5d,total,4,Market residuals · team and regime,"Earlier settled scoring errors relative to the market-implied margin or total, grouped by team and regime.",cfd9bbcffaea,114,193,0.59067358,98,0
+nearest,T-5d,total,5,Historical score analogues,Prior-season games with similar team scoring and form.,a233985a36df,113,193,0.58549223,98,0
+nearest,T-5d,winner,1,Market residuals · team and regime,"Earlier settled scoring errors relative to the market-implied margin or total, grouped by team and regime.",37fc33e677e2,134,192,0.69791667,127,0
+nearest,T-5d,winner,2,Market residuals · league,"Earlier settled scoring errors relative to the market-implied margin or total, grouped by league.",dae717be78fa,133,192,0.69270833,127,0
+nearest,T-5d,winner,3,Market residuals · regime,"Earlier settled scoring errors relative to the market-implied margin or total, grouped by regime.",3f0df00141b9,133,192,0.69270833,127,0
+nearest,T-5d,winner,4,Market residuals · team,"Earlier settled scoring errors relative to the market-implied margin or total, grouped by team.",80fde0d62503,133,192,0.69270833,127,0
+nearest,T-5d,winner,5,Market residuals · league,"Earlier settled scoring errors relative to the market-implied margin or total, grouped by league.",4a23c8d00147,132,192,0.6875,127,0
+ontime-first,T-15m,spread,1,Calibrated Huber/Ridge · alternate-line fallback,"Opponent-adjusted scoring margins, recent team form, the signed line and the two-sided market price.",b7b613d04eab,116,193,0.60103627,100,0
+ontime-first,T-15m,spread,2,Calibrated Huber/Ridge · weekly calibration,"Opponent-adjusted scoring margins, recent team form, the signed line and the two-sided market price.",7a47bf34c84e,116,193,0.60103627,100,0
+ontime-first,T-15m,spread,3,Market residuals · regime,"Earlier settled scoring errors relative to the market-implied margin or total, grouped by regime.",1c1714d846d6,116,193,0.60103627,100,0
+ontime-first,T-15m,spread,4,N202 · archived forecast,"The saved pregame forecast, signed two-sided price and contract threshold.",001582949c4c,115,193,0.59585492,100,0
+ontime-first,T-15m,spread,5,Calibrated Huber/Ridge · alternate-line fallback,"Opponent-adjusted scoring margins, recent team form, the signed line and the two-sided market price.",cbb1bf59af4e,115,193,0.59585492,100,0
+ontime-first,T-15m,total,1,Reversed Extra Trees · shorter-payout fallback,"Archived team scoring and form, the model score distribution, the posted total and the two-sided price.",c7b715993914,122,193,0.63212435,101,0
+ontime-first,T-15m,total,2,Reversed Extra Trees · shorter-payout fallback,"Archived team scoring and form, the model score distribution, the posted total and the two-sided price.",d430acda2384,122,193,0.63212435,101,0
+ontime-first,T-15m,total,3,Reversed Extra Trees · alternate-line fallback,"Archived team scoring and form, the model score distribution, the posted total and the two-sided price.",bb8b9bd1f703,121,193,0.62694301,101,0
+ontime-first,T-15m,total,4,Reversed Extra Trees · alternate-line fallback,"Archived team scoring and form, the model score distribution, the posted total and the two-sided price.",9057aeae6d2a,121,193,0.62694301,101,0
+ontime-first,T-15m,total,5,Calibrated Huber/Ridge · shorter-payout fallback,"Opponent-adjusted scoring margins, recent team form, the signed line and the two-sided market price.",c463b6d3d915,121,193,0.62694301,101,0
+ontime-first,T-15m,winner,1,Team-residual winner model,Earlier settled team results relative to paired market prices.,975bd68ce468,139,192,0.72395833,130,0
+ontime-first,T-15m,winner,2,Previously deployed weekly policy,"Previously settled weeks, eligible archived forecast rules and the current native price.",3accb9db3f6f,138,192,0.71875,130,0
+ontime-first,T-15m,winner,3,Earlier-settled weekly election,"Previously settled weeks, eligible archived forecast rules and the current native price.",b72de40ea1c3,137,192,0.71354167,130,0
+ontime-first,T-15m,winner,4,Team-residual winner model,Earlier settled team results relative to paired market prices.,1fe87d3003db,136,192,0.70833333,130,0
+ontime-first,T-15m,winner,5,Team-residual winner model,Earlier settled team results relative to paired market prices.,3b1981933fdf,136,192,0.70833333,130,0
+ontime-first,T-1d,spread,1,Xraw · archived forecast,"The saved pregame forecast, signed two-sided price and contract threshold.",8132f4bf334a,111,193,0.57512953,101,0
+ontime-first,T-1d,spread,2,N202 · archived forecast,"The saved pregame forecast, signed two-sided price and contract threshold.",0c8babeaeec7,110,193,0.56994819,101,0
+ontime-first,T-1d,spread,3,Xbeta · archived forecast,"The saved pregame forecast, signed two-sided price and contract threshold.",9d9d9bf9e361,110,193,0.56994819,101,0
+ontime-first,T-1d,spread,4,Market residuals · league,"Earlier settled scoring errors relative to the market-implied margin or total, grouped by league.",b04463e5e69f,110,193,0.56994819,101,0
+ontime-first,T-1d,spread,5,Pregame line movement,"Earlier and current paired prices, elapsed time and the change in the implied point margin or total.",29e51652d6a9,110,193,0.56994819,101,0
+ontime-first,T-1d,total,1,N202 · archived forecast · alternate-line fallback,"The saved pregame forecast, signed two-sided price and contract threshold.",0ab37c57cac0,122,193,0.63212435,94,0
+ontime-first,T-1d,total,2,N202 · archived forecast,"The saved pregame forecast, signed two-sided price and contract threshold.",2d75e3bdb8f0,121,193,0.62694301,94,0
+ontime-first,T-1d,total,3,N202 · archived forecast · alternate-line fallback,"The saved pregame forecast, signed two-sided price and contract threshold.",2c1c84930fa7,121,193,0.62694301,94,0
+ontime-first,T-1d,total,4,N202 · archived forecast · alternate-line fallback,"The saved pregame forecast, signed two-sided price and contract threshold.",cf3d96024f9a,120,193,0.62176166,94,0
+ontime-first,T-1d,total,5,N202 · archived forecast,"The saved pregame forecast, signed two-sided price and contract threshold.",36927ad97a8e,120,193,0.62176166,94,0
+ontime-first,T-1d,winner,1,Team-residual winner model,Earlier settled team results relative to paired market prices.,7088557403ce,134,192,0.69791667,128,0
+ontime-first,T-1d,winner,2,Team-residual winner model,Earlier settled team results relative to paired market prices.,0f0ea0131ef5,133,192,0.69270833,128,0
+ontime-first,T-1d,winner,3,Team-residual winner model,Earlier settled team results relative to paired market prices.,260c87155894,132,192,0.6875,128,0
+ontime-first,T-1d,winner,4,Team-residual winner model,Earlier settled team results relative to paired market prices.,af7912d0ad34,132,192,0.6875,128,0
+ontime-first,T-1d,winner,5,Xbeta · archived forecast · alternate-line fallback,"The saved pregame forecast, signed two-sided price and contract threshold.",893dca120de0,132,192,0.6875,128,0
+ontime-first,T-1h,spread,1,N231issued · archived forecast · alternate-line fallback,"The saved pregame forecast, signed two-sided price and contract threshold.",be6852b4f251,122,193,0.63212435,109,0
+ontime-first,T-1h,spread,2,N231issued · archived forecast · alternate-line fallback,"The saved pregame forecast, signed two-sided price and contract threshold.",23a69fa632de,121,193,0.62694301,109,0
+ontime-first,T-1h,spread,3,N231issued · archived forecast · alternate-line fallback,"The saved pregame forecast, signed two-sided price and contract threshold.",91b615a18590,121,193,0.62694301,109,0
+ontime-first,T-1h,spread,4,N231issued · archived forecast · alternate-line fallback,"The saved pregame forecast, signed two-sided price and contract threshold.",d0418ebedb88,121,193,0.62694301,109,0
+ontime-first,T-1h,spread,5,N231issued · archived forecast · alternate-line fallback,"The saved pregame forecast, signed two-sided price and contract threshold.",6fab268b1c0e,121,193,0.62694301,109,0
+ontime-first,T-1h,total,1,N202 · archived forecast · alternate-line fallback,"The saved pregame forecast, signed two-sided price and contract threshold.",2c24a2a33bca,122,193,0.63212435,110,0
+ontime-first,T-1h,total,2,N202 · archived forecast · alternate-line fallback,"The saved pregame forecast, signed two-sided price and contract threshold.",ee45b788f023,120,193,0.62176166,110,0
+ontime-first,T-1h,total,3,N202 · archived forecast · alternate-line fallback,"The saved pregame forecast, signed two-sided price and contract threshold.",877d4c469db4,119,193,0.61658031,110,0
+ontime-first,T-1h,total,4,Historical score analogues,Prior-season games with similar team scoring and form.,1cb19e50d527,119,193,0.61658031,110,0
+ontime-first,T-1h,total,5,N202 · archived forecast · alternate-line fallback,"The saved pregame forecast, signed two-sided price and contract threshold.",898438b5df20,118,193,0.61139896,110,0
+ontime-first,T-1h,winner,1,Team-residual winner model,Earlier settled team results relative to paired market prices.,6012444fce53,135,192,0.703125,127,0
+ontime-first,T-1h,winner,2,Team-residual winner model,Earlier settled team results relative to paired market prices.,2481ce9f8cc7,134,192,0.69791667,127,0
+ontime-first,T-1h,winner,3,Team-residual winner model,Earlier settled team results relative to paired market prices.,dec51cf1456b,133,192,0.69270833,127,0
+ontime-first,T-1h,winner,4,Market residuals · league,"Earlier settled scoring errors relative to the market-implied margin or total, grouped by league.",c7a27ff3b585,133,192,0.69270833,127,0
+ontime-first,T-1h,winner,5,Team-residual winner model,Earlier settled team results relative to paired market prices.,372a5a039301,132,192,0.6875,127,0
+ontime-first,T-5d,spread,1,Market residuals · team,"Earlier settled scoring errors relative to the market-implied margin or total, grouped by team.",823290ab8c9d,109,193,0.56476684,88,0
+ontime-first,T-5d,spread,2,Team residuals,Earlier settled team results relative to paired market prices.,8da9694ccca3,107,193,0.55440415,88,0
+ontime-first,T-5d,spread,3,Market residuals · regime,"Earlier settled scoring errors relative to the market-implied margin or total, grouped by regime.",1f0481423b2c,107,193,0.55440415,88,0
+ontime-first,T-5d,spread,4,Market residuals · team and regime,"Earlier settled scoring errors relative to the market-implied margin or total, grouped by team and regime.",efa072b644d6,107,193,0.55440415,88,0
+ontime-first,T-5d,spread,5,Market residuals · team and regime,"Earlier settled scoring errors relative to the market-implied margin or total, grouped by team and regime.",347ee59eed64,107,193,0.55440415,88,0
+ontime-first,T-5d,total,1,Market residuals · team,"Earlier settled scoring errors relative to the market-implied margin or total, grouped by team.",b1a458a7fdac,117,193,0.60621762,99,0
+ontime-first,T-5d,total,2,Market residuals · team and regime,"Earlier settled scoring errors relative to the market-implied margin or total, grouped by team and regime.",3685eacb0e0e,117,193,0.60621762,99,0
+ontime-first,T-5d,total,3,Market residuals · team,"Earlier settled scoring errors relative to the market-implied margin or total, grouped by team.",43078bb747a3,115,193,0.59585492,99,0
+ontime-first,T-5d,total,4,Market residuals · team and regime,"Earlier settled scoring errors relative to the market-implied margin or total, grouped by team and regime.",91184fd1b3f4,114,193,0.59067358,99,0
+ontime-first,T-5d,total,5,Historical score analogues,Prior-season games with similar team scoring and form.,fbe1e3414387,113,193,0.58549223,99,0
+ontime-first,T-5d,winner,1,Market residuals · team and regime,"Earlier settled scoring errors relative to the market-implied margin or total, grouped by team and regime.",add816309110,134,192,0.69791667,127,0
+ontime-first,T-5d,winner,2,Market residuals · league,"Earlier settled scoring errors relative to the market-implied margin or total, grouped by league.",61c556346f09,132,192,0.6875,127,0
+ontime-first,T-5d,winner,3,Market residuals · league,"Earlier settled scoring errors relative to the market-implied margin or total, grouped by league.",0592fe6169fc,132,192,0.6875,127,0
+ontime-first,T-5d,winner,4,Market residuals · league,"Earlier settled scoring errors relative to the market-implied margin or total, grouped by league.",6633781a4c41,132,192,0.6875,127,0
+ontime-first,T-5d,winner,5,Market residuals · regime,"Earlier settled scoring errors relative to the market-implied margin or total, grouped by regime.",9d60d26065e9,132,192,0.6875,127,0
+strict,T-15m at/before,spread,1,Calibrated Huber/Ridge · alternate-line fallback,"Opponent-adjusted scoring margins, recent team form, the signed line and the two-sided market price.",b7b613d04eab,116,193,0.60103627,100,0
+strict,T-15m at/before,spread,2,Calibrated Huber/Ridge · weekly calibration,"Opponent-adjusted scoring margins, recent team form, the signed line and the two-sided market price.",7a47bf34c84e,116,193,0.60103627,100,0
+strict,T-15m at/before,spread,3,Market residuals · regime,"Earlier settled scoring errors relative to the market-implied margin or total, grouped by regime.",1c1714d846d6,116,193,0.60103627,100,0
+strict,T-15m at/before,spread,4,Calibrated Huber/Ridge · alternate-line fallback,"Opponent-adjusted scoring margins, recent team form, the signed line and the two-sided market price.",cbb1bf59af4e,115,193,0.59585492,100,0
+strict,T-15m at/before,spread,5,Calibrated Huber/Ridge · weekly calibration,"Opponent-adjusted scoring margins, recent team form, the signed line and the two-sided market price.",042af33151f3,115,193,0.59585492,100,0
+strict,T-15m at/before,total,1,Reversed Extra Trees,"Archived team scoring and form, the model score distribution, the posted total and the two-sided price.",d430acda2384,122,193,0.63212435,101,0
+strict,T-15m at/before,total,2,Reversed Extra Trees · shorter-payout fallback,"Archived team scoring and form, the model score distribution, the posted total and the two-sided price.",c7b715993914,122,193,0.63212435,101,0
+strict,T-15m at/before,total,3,Reversed Extra Trees,"Archived team scoring and form, the model score distribution, the posted total and the two-sided price.",1f9bbcb39b92,121,193,0.62694301,101,0
+strict,T-15m at/before,total,4,Reversed Extra Trees · alternate-line fallback,"Archived team scoring and form, the model score distribution, the posted total and the two-sided price.",bb8b9bd1f703,121,193,0.62694301,101,0
+strict,T-15m at/before,total,5,Reversed Extra Trees · alternate-line fallback,"Archived team scoring and form, the model score distribution, the posted total and the two-sided price.",9057aeae6d2a,121,193,0.62694301,101,0
+strict,T-15m at/before,winner,1,Team-residual winner model,Earlier settled team results relative to paired market prices.,c12f3bb87fd4,139,192,0.72395833,130,0
+strict,T-15m at/before,winner,2,Previously deployed weekly policy,"Previously settled weeks, eligible archived forecast rules and the current native price.",4695d9df0204,138,192,0.71875,130,0
+strict,T-15m at/before,winner,3,Earlier-settled weekly election,"Previously settled weeks, eligible archived forecast rules and the current native price.",a4e4228da1c6,137,192,0.71354167,130,0
+strict,T-15m at/before,winner,4,Team-residual winner model,Earlier settled team results relative to paired market prices.,53901d475779,136,192,0.70833333,130,0
+strict,T-15m at/before,winner,5,Team-residual winner model,Earlier settled team results relative to paired market prices.,363e27260ea1,136,192,0.70833333,130,0
+strict,T-1d,spread,1,Pregame line movement,"Earlier and current paired prices, elapsed time and the change in the implied point margin or total.",acd8ed54a793,106,185,0.57297297,97,0
+strict,T-1d,spread,2,Xraw · archived forecast,"The saved pregame forecast, signed two-sided price and contract threshold.",58cfcddd9bad,105,185,0.56756757,97,0
+strict,T-1d,spread,3,Market residuals · league,"Earlier settled scoring errors relative to the market-implied margin or total, grouped by league.",9ae065947846,105,185,0.56756757,97,0
+strict,T-1d,spread,4,Pregame line movement,"Earlier and current paired prices, elapsed time and the change in the implied point margin or total.",79cfd0cb9141,105,185,0.56756757,97,0
+strict,T-1d,spread,5,Pregame line movement,"Earlier and current paired prices, elapsed time and the change in the implied point margin or total.",0b9b5db10d18,105,185,0.56756757,97,0
+strict,T-1d,total,1,N202 · archived forecast · alternate-line fallback,"The saved pregame forecast, signed two-sided price and contract threshold.",cdbf26fb7efe,120,185,0.64864865,91,0
+strict,T-1d,total,2,N202 · archived forecast · alternate-line fallback,"The saved pregame forecast, signed two-sided price and contract threshold.",fead128b1c3f,119,185,0.64324324,91,0
+strict,T-1d,total,3,N202 · archived forecast,"The saved pregame forecast, signed two-sided price and contract threshold.",301304a47886,119,185,0.64324324,91,0
+strict,T-1d,total,4,N202 · archived forecast,"The saved pregame forecast, signed two-sided price and contract threshold.",16bdbb12f97f,118,185,0.63783784,91,0
+strict,T-1d,total,5,N202 · archived forecast,"The saved pregame forecast, signed two-sided price and contract threshold.",a08feee8003a,118,185,0.63783784,91,0
+strict,T-1d,winner,1,Team-residual winner model,Earlier settled team results relative to paired market prices.,c9e8d5abfeaf,128,185,0.69189189,123,0
+strict,T-1d,winner,2,Team-residual winner model,Earlier settled team results relative to paired market prices.,32a4e12369a0,128,185,0.69189189,123,0
+strict,T-1d,winner,3,Market residuals · league,"Earlier settled scoring errors relative to the market-implied margin or total, grouped by league.",c2034972ce06,128,185,0.69189189,123,0
+strict,T-1d,winner,4,Team-residual winner model,Earlier settled team results relative to paired market prices.,b8138d86885d,127,185,0.68648649,123,0
+strict,T-1d,winner,5,Team-residual winner model,Earlier settled team results relative to paired market prices.,8ca99519a44c,127,185,0.68648649,123,0
+strict,T-1h,spread,1,N231issued · archived forecast · alternate-line fallback,"The saved pregame forecast, signed two-sided price and contract threshold.",b4e3a3f26c10,121,191,0.63350785,109,0
+strict,T-1h,spread,2,Alternate-price curve,The offered adjacent strikes and two-sided prices.,685fd8aa458f,120,191,0.62827225,109,0
+strict,T-1h,spread,3,N231issued · archived forecast · alternate-line fallback,"The saved pregame forecast, signed two-sided price and contract threshold.",0f3b80949c62,120,191,0.62827225,109,0
+strict,T-1h,spread,4,N231issued · archived forecast · alternate-line fallback,"The saved pregame forecast, signed two-sided price and contract threshold.",8cd04bb03d8c,120,191,0.62827225,109,0
+strict,T-1h,spread,5,N231issued · archived forecast · alternate-line fallback,"The saved pregame forecast, signed two-sided price and contract threshold.",0ac4c5da1d43,120,191,0.62827225,109,0
+strict,T-1h,total,1,N202 · archived forecast · alternate-line fallback,"The saved pregame forecast, signed two-sided price and contract threshold.",a6171c243a05,122,191,0.63874346,109,0
+strict,T-1h,total,2,N202 · archived forecast · alternate-line fallback,"The saved pregame forecast, signed two-sided price and contract threshold.",88eacdfe3199,120,191,0.62827225,109,0
+strict,T-1h,total,3,N202 · archived forecast · alternate-line fallback,"The saved pregame forecast, signed two-sided price and contract threshold.",f2331a4d2e0b,119,191,0.62303665,109,0
+strict,T-1h,total,4,Historical score analogues,Prior-season games with similar team scoring and form.,5500b986ca67,119,191,0.62303665,109,0
+strict,T-1h,total,5,N202 · archived forecast · alternate-line fallback,"The saved pregame forecast, signed two-sided price and contract threshold.",1dffca0f83b4,118,191,0.61780105,109,0
+strict,T-1h,winner,1,Team-residual winner model,Earlier settled team results relative to paired market prices.,62148789ea05,130,185,0.7027027,122,0
+strict,T-1h,winner,2,Team-residual winner model,Earlier settled team results relative to paired market prices.,2228f6b7d094,129,185,0.6972973,122,0
+strict,T-1h,winner,3,Team-residual winner model,Earlier settled team results relative to paired market prices.,476bd3749c3c,128,185,0.69189189,122,0
+strict,T-1h,winner,4,Team-residual winner model,Earlier settled team results relative to paired market prices.,e1ee8773877c,128,185,0.69189189,122,0
+strict,T-1h,winner,5,Team-residual winner model,Earlier settled team results relative to paired market prices.,8df4f4a9918c,128,185,0.69189189,122,0
+strict,T-5d,spread,1,Market residuals · team,"Earlier settled scoring errors relative to the market-implied margin or total, grouped by team.",384adba3b931,100,181,0.55248619,81,0
+strict,T-5d,spread,2,Market residuals · league,"Earlier settled scoring errors relative to the market-implied margin or total, grouped by league.",6c9f58473027,99,181,0.54696133,81,0
+strict,T-5d,spread,3,Market residuals · regime,"Earlier settled scoring errors relative to the market-implied margin or total, grouped by regime.",d83f872c9b91,99,181,0.54696133,81,0
+strict,T-5d,spread,4,Market residuals · team and regime,"Earlier settled scoring errors relative to the market-implied margin or total, grouped by team and regime.",7db626d0c111,99,181,0.54696133,81,0
+strict,T-5d,spread,5,Median of archived score models,Available pregame score forecasts and the signed market price.,c1204142bb7e,98,181,0.54143646,81,0
+strict,T-5d,total,1,Historical score analogues,"Prior-season games with similar team scoring and form, including rest.",76054fdaba8a,112,181,0.61878453,95,0
+strict,T-5d,total,2,Historical score analogues,"Prior-season games with similar team scoring and form, including rest.",30066771e727,111,181,0.61325967,95,0
+strict,T-5d,total,3,Historical score analogues,Prior-season games with similar team scoring and form.,9b8071af0cb6,109,181,0.60220994,95,0
+strict,T-5d,total,4,Market residuals · team,"Earlier settled scoring errors relative to the market-implied margin or total, grouped by team.",05deb5baf443,108,181,0.59668508,95,0
+strict,T-5d,total,5,Historical score analogues,Prior-season games with similar team scoring and form.,8ca78edbaa5d,107,181,0.59116022,95,0
+strict,T-5d,winner,1,Market residuals · league,"Earlier settled scoring errors relative to the market-implied margin or total, grouped by league.",e446720013fc,127,184,0.69021739,122,0
+strict,T-5d,winner,2,Market residuals · regime,"Earlier settled scoring errors relative to the market-implied margin or total, grouped by regime.",eaedf3c826e6,127,184,0.69021739,122,0
+strict,T-5d,winner,3,Market residuals · team,"Earlier settled scoring errors relative to the market-implied margin or total, grouped by team.",ca0b9d82d4f0,127,184,0.69021739,122,0
+strict,T-5d,winner,4,Market residuals · team and regime,"Earlier settled scoring errors relative to the market-implied margin or total, grouped by team and regime.",2a42bf06a272,127,184,0.69021739,122,0
+strict,T-5d,winner,5,Market residuals · team and regime,"Earlier settled scoring errors relative to the market-implied margin or total, grouped by team and regime.",559f0c65a2fe,127,184,0.69021739,122,0
+strict,T-15m certified,spread,1,Calibrated Huber/Ridge · alternate-line fallback,"Opponent-adjusted scoring margins, recent team form, the signed line and the two-sided market price.",db6f61c3b97a,108,178,0.60674157,91,0
+strict,T-15m certified,spread,2,Calibrated Huber/Ridge · weekly calibration,"Opponent-adjusted scoring margins, recent team form, the signed line and the two-sided market price.",f627b409b3f6,108,178,0.60674157,91,0
+strict,T-15m certified,spread,3,Confidence · archived forecast · alternate-line fallback,"The saved pregame forecast, signed two-sided price and contract threshold.",aa766d7835c7,107,178,0.6011236,91,0
+strict,T-15m certified,spread,4,Earlier-settled weekly election · weekly calibration,"Previously settled weeks, eligible archived forecast rules and the current native price.",a70df93b101c,107,178,0.6011236,91,0
+strict,T-15m certified,spread,5,Market residuals · regime,"Earlier settled scoring errors relative to the market-implied margin or total, grouped by regime.",ec97488205b2,107,178,0.6011236,91,0
+strict,T-15m certified,total,1,Reversed Extra Trees · shorter-payout fallback,"Archived team scoring and form, the model score distribution, the posted total and the two-sided price.",9e251fa66da1,111,175,0.63428571,89,0
+strict,T-15m certified,total,2,Reversed Extra Trees · weekly calibration,"Archived team scoring and form, the model score distribution, the posted total and the two-sided price.",fa6d578c2f91,111,175,0.63428571,89,0
+strict,T-15m certified,total,3,Reversed Extra Trees,"Archived team scoring and form, the model score distribution, the posted total and the two-sided price.",0e02adefcbf1,110,175,0.62857143,89,0
+strict,T-15m certified,total,4,Reversed Extra Trees · alternate-line fallback,"Archived team scoring and form, the model score distribution, the posted total and the two-sided price.",9d35fb46b7ef,110,175,0.62857143,89,0
+strict,T-15m certified,total,5,Reversed Extra Trees · shorter-payout fallback,"Archived team scoring and form, the model score distribution, the posted total and the two-sided price.",760d0d66c1cc,110,175,0.62857143,89,0
+strict,T-15m certified,winner,1,Team-residual winner model,Earlier settled team results relative to paired market prices.,f7915044f9c2,138,191,0.72251309,129,0
+strict,T-15m certified,winner,2,Previously deployed weekly policy,"Previously settled weeks, eligible archived forecast rules and the current native price.",255a48d25999,137,191,0.71727749,129,0
+strict,T-15m certified,winner,3,Earlier-settled weekly election,"Previously settled weeks, eligible archived forecast rules and the current native price.",c1b180df8c0b,136,191,0.71204188,129,0
+strict,T-15m certified,winner,4,Team-residual winner model,Earlier settled team results relative to paired market prices.,ccb877d3fe18,135,191,0.70680628,129,0
+strict,T-15m certified,winner,5,Team-residual winner model,Earlier settled team results relative to paired market prices.,44a3a2f185f5,135,191,0.70680628,129,0
+strict,T-15m exact,spread,1,Calibrated Huber/Ridge · alternate-line fallback,"Opponent-adjusted scoring margins, recent team form, the signed line and the two-sided market price.",31f5558a255a,115,192,0.59895833,99,0
+strict,T-15m exact,spread,2,Calibrated Huber/Ridge · weekly calibration,"Opponent-adjusted scoring margins, recent team form, the signed line and the two-sided market price.",158c104fe280,115,192,0.59895833,99,0
+strict,T-15m exact,spread,3,Market residuals · regime,"Earlier settled scoring errors relative to the market-implied margin or total, grouped by regime.",a4ff5cdd0e24,115,192,0.59895833,99,0
+strict,T-15m exact,spread,4,Calibrated Huber/Ridge · alternate-line fallback,"Opponent-adjusted scoring margins, recent team form, the signed line and the two-sided market price.",8675ec3a7093,114,192,0.59375,99,0
+strict,T-15m exact,spread,5,Calibrated Huber/Ridge · weekly calibration,"Opponent-adjusted scoring margins, recent team form, the signed line and the two-sided market price.",fea857163448,114,192,0.59375,99,0
+strict,T-15m exact,total,1,Reversed Extra Trees,"Archived team scoring and form, the model score distribution, the posted total and the two-sided price.",00899bbfce25,122,192,0.63541667,101,0
+strict,T-15m exact,total,2,Reversed Extra Trees · shorter-payout fallback,"Archived team scoring and form, the model score distribution, the posted total and the two-sided price.",7307a194ccd5,122,192,0.63541667,101,0
+strict,T-15m exact,total,3,Reversed Extra Trees,"Archived team scoring and form, the model score distribution, the posted total and the two-sided price.",3c136ecdeda7,121,192,0.63020833,101,0
+strict,T-15m exact,total,4,Reversed Extra Trees · alternate-line fallback,"Archived team scoring and form, the model score distribution, the posted total and the two-sided price.",0755290f700a,121,192,0.63020833,101,0
+strict,T-15m exact,total,5,Reversed Extra Trees · alternate-line fallback,"Archived team scoring and form, the model score distribution, the posted total and the two-sided price.",e7e1ef03e754,121,192,0.63020833,101,0
+strict,T-15m exact,winner,1,Team-residual winner model,Earlier settled team results relative to paired market prices.,f7915044f9c2,138,191,0.72251309,129,0
+strict,T-15m exact,winner,2,Previously deployed weekly policy,"Previously settled weeks, eligible archived forecast rules and the current native price.",255a48d25999,137,191,0.71727749,129,0
+strict,T-15m exact,winner,3,Earlier-settled weekly election,"Previously settled weeks, eligible archived forecast rules and the current native price.",c1b180df8c0b,136,191,0.71204188,129,0
+strict,T-15m exact,winner,4,Team-residual winner model,Earlier settled team results relative to paired market prices.,ccb877d3fe18,135,191,0.70680628,129,0
+strict,T-15m exact,winner,5,Team-residual winner model,Earlier settled team results relative to paired market prices.,44a3a2f185f5,135,191,0.70680628,129,0
