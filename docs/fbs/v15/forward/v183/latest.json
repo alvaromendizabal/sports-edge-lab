@@ -18,21 +18,23 @@
   "reported_errors": 0,
   "retained_references_restored": 0,
   "source_manifest": "06511ffedbeecfb500082dae9f8f932843a4fbba90ad929b76cdcdc2d9596c01",
-  "ranking_sha256": "97ce592fe9c4953584eace7cc6aeba1c0379722e29f10ecb05ed932912ce6471",
-  "ranked_panel": "Frozen five-day reviewed model for each market, selected 2026-12-08T22:33:52.745146Z",
-  "reviewed_issue_time": "2026-12-09T03:11:39.888393+00:00",
+  "ranking_sha256": "47be2f2272a2b1429ea7778080c3a378814a780b2f36feea892f8c125e9dc58e",
+  "ranked_panel": "Repriced 198-setting five-day review, selected 2026-12-09T03:17:09Z",
+  "reviewed_issue_time": "2026-12-09T03:18:19.353617+00:00",
+  "horizon_registry_sha256": "47be2f2272a2b1429ea7778080c3a378814a780b2f36feea892f8c125e9dc58e",
   "fixtures_in_window": 3,
   "issued_in_window": 9,
   "missing_live_in_window": 0,
   "start_date_pt": "2026-12-08",
   "end_date_pt": "2026-12-15",
-  "policy_selection_utc": "2026-12-08T22:33:52.745146Z",
+  "previous_issue_commit": "2c7b78142afbd064999291fc50ebd76218804fe0",
+  "policy_selection_utc": "2026-12-09T03:17:09Z",
   "policy_ids": {
     "winner": "j148_886b71389d4e/blend25",
-    "spread": "j148_d9eb3e276103/point",
+    "spread": "j148_99c2a395ee6c/gate515",
     "total": "j148_99c2a395ee6c/point"
   },
-  "remaining_csv_sha256": "5fbc0313baee17b0ee5d313dff8b28f509201212f3c4cd57cdad16e4c3b2b16e",
-  "sha256": "5fbc0313baee17b0ee5d313dff8b28f509201212f3c4cd57cdad16e4c3b2b16e",
-  "immutable_path": "docs/fbs/v15/forward/v183/editions/5fbc0313baee17b0ee5d313dff8b28f509201212f3c4cd57cdad16e4c3b2b16e/"
+  "remaining_csv_sha256": "066e84ff4ac228703dd3d9f3c3e6103f0f2d23e5b0a2344d97f37543a40c0a84",
+  "sha256": "066e84ff4ac228703dd3d9f3c3e6103f0f2d23e5b0a2344d97f37543a40c0a84",
+  "immutable_path": "docs/fbs/v15/forward/v183/editions/066e84ff4ac228703dd3d9f3c3e6103f0f2d23e5b0a2344d97f37543a40c0a84/"
 }
