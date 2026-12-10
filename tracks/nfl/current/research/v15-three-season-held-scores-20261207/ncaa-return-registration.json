@@ -1,9 +1,0 @@
-{
-  "id": "NFL_V15_NCAA_FIVE_MINUTE_PREDECESSOR_R1",
-  "origin": [
-    "NCAA_V15_NCAAM_EARLIER_QUOTE_SAME_CONTRACT_RECEIVER_R1",
-    "NCAA_V15_NCAAW_EARLIER_QUOTE_SAME_CONTRACT_RECEIVER_R1"
-  ],
-  "locked_method": "All current NFL grades, same target and shorter-payout control. For each native exact cutoff target, admit the latest verified paired The Odds API Kalshi predecessor whose update and snapshot are both strictly before the T−15 cutoff, each no more than 300 seconds earlier. Require update <= snapshot, identical signed terms, game, kickoff, market, ticker, cutoff, and native settlement. Use the shorter payout on this earlier pair, no minimum move. Native NO on ties. All other rows retain the original fixed control, including earlier observed targets. Exact and certified subpopulations published in addition to observed. The two NCAA divisions tested the same rule; count one unique procedure. Fixed for each week, no fitting or independent new issues.",
-  "extra_scope": "Two newly registered NCAA prior-four tournament equal-market studies require four already-played team games in the same tournament. NFL playoffs have at most four games for one team; none of the NFL 2026 current regular-season fixtures has inputs for a direct call. Verify zero qualifying fixtures and publish matched-control full-denominator rows for this additional operator. These plans are prospective specifications for retrospective tests on a season whose aggregate results have already been observed."
-}

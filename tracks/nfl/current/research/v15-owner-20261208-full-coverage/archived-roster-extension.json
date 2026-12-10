@@ -1,6 +1,0 @@
-{
-  "study": "Full sports and source-matched archived roster on closest-pregame contracts",
-  "parent": "cf48eded6828c2c8ba7dfbcd4429aecb452ed403",
-  "policy": "For each archived candidate, use the original pregame vote only where ticker, source hash, snapshot, purchase prices, settlement identity and its certified decision deadline all match the observed state. Else use the registered fixed shorter-payout side or the strictly earlier-settled complete sports-roster weekly choice. Evaluate the two alternatives as separately named policies on the same cohort. Retain the standard as-of sports-law families repriced to each observed line. Freeze selector weights on earlier settled games. When no original certificate matches, do not give that setting direct credit. Weekly selectors in sealed T-15 archive follow original scopes.",
-  "report": "Ordered by paired correct count; collapse exact duplicate decision vectors in displayed top five. Publish ties, direct count, original versus fallback and settlement clocks. Original native data include one official tied game. All strict and closest populations are separately indicated. Complete-cohort coverage does not change the deadline of a quote."
-}

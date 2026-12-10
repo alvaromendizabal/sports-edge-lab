@@ -1,4 +1,0 @@
-design,table,issued_rows,original_clocks_preserved,new_issues,as_of_utc,new_decision_issue_utc
-native,frontier-future.csv,130,104,26,2026-12-08T23:15:00Z,2026-12-08T23:18:48.681175Z
-two-team YES,frontier-team-yes-future.csv,60,1,59,2026-12-08T23:15:00Z,2026-12-08T23:18:48.681175Z
-native,frontier-live-inference.csv.gz,7950,0,7950,2026-12-08T23:15:00Z,2026-12-08T23:18:48.681175Z

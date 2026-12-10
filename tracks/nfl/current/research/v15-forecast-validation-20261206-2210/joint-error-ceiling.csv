@@ -1,6 +1,0 @@
-market,population,graded,incumbent_correct,kalshi_correct,both_correct,incumbent_only,kalshi_only,both_wrong,perfect_disagreement_choice_correct,perfect_disagreement_choice_pct,correct_needed_for_70,joint_misses_still_needed_for_70,qb_joint_misses_corrected,qb_joint_correct_lost,ncaa_joint_misses_corrected,ncaa_joint_correct_lost
-winner,verified winner,191,132,129,128,4,1,58,133,69.63,134,1,3,6,,
-spread,best observed,192,106,99,80,26,19,67,125,65.1,135,10,23,36,21,25
-spread,proven market-wide best,178,97,91,72,25,19,62,116,65.17,125,9,21,35,21,24
-total,best observed,192,107,101,74,33,27,58,134,69.79,135,1,32,47,26,30
-total,proven market-wide best,175,96,89,64,32,25,54,121,69.14,123,2,30,40,26,26

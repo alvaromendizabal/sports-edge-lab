@@ -1,171 +1,171 @@
 {
-  "independent_receipt_sha256": "b230b574491ad3cb2b38d44fc5bc1f7c3653bbfd050271f1f76ee09843be4bff",
+  "independent_receipt_sha256": "0ec1550a790261ff077e1edc07e08bcc33f281d1a12b3435c9f515eaec5ac797",
   "panels": [
     {
-      "control_correct": 94,
+      "control_correct": 95,
       "cutoff_key": "T15_BEFORE",
       "design": "native",
       "eligible_unresolved_bounds": {
         "control_range": [
-          0.5053763440860215,
-          0.510752688172043
+          0.5080213903743316,
+          0.5133689839572193
         ],
-        "graded": 185,
-        "known_eligible_binary_population": 186,
+        "graded": 186,
+        "known_eligible_binary_population": 187,
         "leader_range": [
-          0.5860215053763441,
-          0.5913978494623656
+          0.5882352941176471,
+          0.5935828877005348
         ],
         "ordinary_range": [
-          0.5376344086021505,
-          0.543010752688172
+          0.5401069518716578,
+          0.5454545454545454
         ],
         "scope": "Bounds apply only to already eligible binary outcomes with unresolved settlement. Unpriced, unknown eligibility and ties are excluded; whole-season accuracy remains unavailable when those finals are absent.",
         "unresolved_binary": 1
       },
       "final_fixtures": 193,
-      "graded": 185,
+      "graded": 186,
       "market": "spread",
-      "missing_finals": 8,
+      "missing_finals": 7,
       "ordinary": {
         "additional_correct_for_70": 30,
         "alias": "NFL-V16-S-3f3111ac9a",
-        "ballot_sha256": "5c0d7652c315509fac63ce9f58297f60ad1d79f8c45efd975260e93016e5770d",
-        "brier": 0.24979853815518402,
-        "brier_graded": 185,
-        "control_correct": 94,
-        "correct": 100,
-        "direct": 174,
+        "ballot_sha256": "9e5593bd70183a478af450f1f5071c7b0e309fc15dba71511dfb8c2255bdb63f",
+        "brier": 0.24974788487804428,
+        "brier_graded": 186,
+        "control_correct": 95,
+        "correct": 101,
+        "direct": 175,
         "display_name": "Linear model policy",
         "fallback": 11,
         "family": "Linear model",
-        "graded": 185,
+        "graded": 186,
         "independent_forward_graded": 0,
-        "manifest_sha256": "ddabd99df5b0bb698139a6c76b828a419463b2bf8e820e9752925be0beced6ab",
-        "missing_finals": 8,
+        "manifest_sha256": "f7a9a9111f5da71736e2cfdb7ff839d4da054efed3b1970155b6719262f8005f",
+        "missing_finals": 7,
         "wilson95": [
-          0.46863275133852766,
-          0.6107989586984223
+          0.47127367574310397,
+          0.613007176813513
         ]
       },
       "outcome_dispositions": {
-        "graded_final": 185,
+        "graded_final": 186,
         "other_ungraded_final": 0,
-        "pending_fixtures": 79,
+        "pending_fixtures": 92,
         "tied_or_nonbinary_final": 0,
-        "unpriced_final": 7,
+        "unpriced_final": 6,
         "unresolved_binary_final": 1,
         "unresolved_eligibility_final": 0
       },
       "paired_new_vs_retained": {
         "new_only_correct": 23,
         "retained_only_correct": 28,
-        "same_contract_graded": 185
+        "same_contract_graded": 186
       },
       "panel": "native|spread|T15_BEFORE",
-      "quoted_final": 186,
+      "quoted_final": 187,
       "received": {
         "additional_correct_for_70": 26,
         "alias": "NFL-V16-S-7c9fd77768",
-        "ballot_sha256": "03cfc81a4ac887c2da648c9443048e17d2ca09947184db271d083a1dec1df8b9",
+        "ballot_sha256": "3e95d2718f700a0fbab9b9e3b9114dfa5c2a7963099f5d2b3e538e3ecf640609",
         "brier": null,
         "brier_graded": 0,
-        "control_correct": 94,
-        "correct": 104,
-        "direct": 174,
+        "control_correct": 95,
+        "correct": 105,
+        "direct": 175,
         "display_name": "Age-aware ensemble",
         "fallback": 11,
         "family": "Cross-family ensemble",
-        "graded": 185,
+        "graded": 186,
         "independent_forward_graded": 0,
-        "manifest_sha256": "ddabd99df5b0bb698139a6c76b828a419463b2bf8e820e9752925be0beced6ab",
-        "missing_finals": 8,
+        "manifest_sha256": "f7a9a9111f5da71736e2cfdb7ff839d4da054efed3b1970155b6719262f8005f",
+        "missing_finals": 7,
         "wilson95": [
-          0.49012650219127946,
-          0.6316687865320438
+          0.4926680889672008,
+          0.6337531898677249
         ]
       },
       "retained": {
         "additional_correct_for_70": 21,
         "alias": "NFL-V16-S-123ba97683",
-        "ballot_sha256": "46be1f850c363d28ae21c63c8e119c4c432719fba368ec9c92eeb88cfe3b1568",
+        "ballot_sha256": "530237d9fe40f083ce4c7049761e2eed73c7687f32d472dab60f858fdd3651b7",
         "brier": null,
         "brier_graded": 0,
-        "control_correct": 94,
-        "correct": 109,
-        "direct": 185,
+        "control_correct": 95,
+        "correct": 110,
+        "direct": 186,
         "display_name": "Saved football score policy",
         "fallback": 0,
         "family": "Score distribution",
-        "graded": 185,
+        "graded": 186,
         "independent_forward_graded": 0,
-        "manifest_sha256": "ddabd99df5b0bb698139a6c76b828a419463b2bf8e820e9752925be0beced6ab",
-        "missing_finals": 8,
+        "manifest_sha256": "f7a9a9111f5da71736e2cfdb7ff839d4da054efed3b1970155b6719262f8005f",
+        "missing_finals": 7,
         "wilson95": [
-          0.5171820341062585,
-          0.6575677279750314
+          0.5195972977059278,
+          0.6594995139768833
         ]
       },
       "strongest_unflipped_policy": {
         "additional_correct_for_70": 26,
         "alias": "NFL-V16-S-1c294a3430",
-        "ballot_sha256": "e970d2c91f799e9442017e41baa095bb14ce41aa2c2130ad92c402072f052ffc",
-        "brier": 0.24965342592546633,
-        "brier_graded": 185,
-        "control_correct": 94,
-        "correct": 104,
-        "direct": 149,
+        "ballot_sha256": "a1b70571098f9edcfe9aaaa14ef49c9a5fcbc364706118df7f4e7abef740b1cb",
+        "brier": 0.24964278704604134,
+        "brier_graded": 186,
+        "control_correct": 95,
+        "correct": 105,
+        "direct": 150,
         "display_name": "Extra Trees policy",
         "fallback": 36,
         "family": "Extra Trees",
-        "graded": 185,
+        "graded": 186,
         "independent_forward_graded": 0,
-        "manifest_sha256": "ddabd99df5b0bb698139a6c76b828a419463b2bf8e820e9752925be0beced6ab",
-        "missing_finals": 8,
+        "manifest_sha256": "f7a9a9111f5da71736e2cfdb7ff839d4da054efed3b1970155b6719262f8005f",
+        "missing_finals": 7,
         "wilson95": [
-          0.49012650219127946,
-          0.6316687865320438
+          0.4926680889672008,
+          0.6337531898677249
         ]
       },
       "unrestricted": {
         "additional_correct_for_70": 21,
         "alias": "NFL-V16-S-123ba97683",
-        "ballot_sha256": "46be1f850c363d28ae21c63c8e119c4c432719fba368ec9c92eeb88cfe3b1568",
+        "ballot_sha256": "530237d9fe40f083ce4c7049761e2eed73c7687f32d472dab60f858fdd3651b7",
         "brier": null,
         "brier_graded": 0,
-        "control_correct": 94,
-        "correct": 109,
-        "direct": 185,
+        "control_correct": 95,
+        "correct": 110,
+        "direct": 186,
         "display_name": "Saved football score policy",
         "fallback": 0,
         "family": "Score distribution",
-        "graded": 185,
+        "graded": 186,
         "independent_forward_graded": 0,
-        "manifest_sha256": "ddabd99df5b0bb698139a6c76b828a419463b2bf8e820e9752925be0beced6ab",
-        "missing_finals": 8,
+        "manifest_sha256": "f7a9a9111f5da71736e2cfdb7ff839d4da054efed3b1970155b6719262f8005f",
+        "missing_finals": 7,
         "wilson95": [
-          0.5171820341062585,
-          0.6575677279750314
+          0.5195972977059278,
+          0.6594995139768833
         ]
       },
       "weekly": {
         "additional_correct_for_70": 36,
-        "control_correct": 94,
-        "correct": 94,
-        "graded": 185,
+        "control_correct": 95,
+        "correct": 95,
+        "graded": 186,
         "independent_forward_graded": 0,
         "paired_week_interval": {
           "blocks": 13,
           "interval": [
-            -0.08995905099628504,
-            0.08809437068221064
+            -0.08995829970406241,
+            0.0879163582531458
           ],
           "replicates": 2000,
           "scope": "Paired week-block percentile interval; retrospective search not adjusted"
         },
         "wilson95": [
-          0.4366392398653691,
-          0.5792471021420209
+          0.4394261759633426,
+          0.5816440371758116
         ]
       }
     },
@@ -219,7 +219,7 @@
       "outcome_dispositions": {
         "graded_final": 192,
         "other_ungraded_final": 0,
-        "pending_fixtures": 79,
+        "pending_fixtures": 92,
         "tied_or_nonbinary_final": 0,
         "unpriced_final": 1,
         "unresolved_binary_final": 0,
@@ -338,170 +338,170 @@
       }
     },
     {
-      "control_correct": 99,
+      "control_correct": 100,
       "cutoff_key": "T15_PREFERRED",
       "design": "native",
       "eligible_unresolved_bounds": {
         "control_range": [
-          0.515625,
-          0.515625
+          0.5181347150259067,
+          0.5181347150259067
         ],
-        "graded": 192,
-        "known_eligible_binary_population": 192,
+        "graded": 193,
+        "known_eligible_binary_population": 193,
         "leader_range": [
-          0.5885416666666666,
-          0.5885416666666666
+          0.5906735751295337,
+          0.5906735751295337
         ],
         "ordinary_range": [
-          0.5416666666666666,
-          0.5416666666666666
+          0.5440414507772021,
+          0.5440414507772021
         ],
         "scope": "Bounds apply only to already eligible binary outcomes with unresolved settlement. Unpriced, unknown eligibility and ties are excluded; whole-season accuracy remains unavailable when those finals are absent.",
         "unresolved_binary": 0
       },
       "final_fixtures": 193,
-      "graded": 192,
+      "graded": 193,
       "market": "spread",
-      "missing_finals": 1,
+      "missing_finals": 0,
       "ordinary": {
         "additional_correct_for_70": 31,
         "alias": "NFL-V16-S-3f3111ac9a",
-        "ballot_sha256": "37d71eed34e4e8886bf38a02ad861739ea2ba7d4bd775fd0cb6e13dbe7797d27",
-        "brier": 0.24938702160860146,
-        "brier_graded": 192,
-        "control_correct": 99,
-        "correct": 104,
-        "direct": 181,
+        "ballot_sha256": "7dbe1089b21a3e66d6065c213b524937613d2ddc113f257bddfdb85f2cc0beb0",
+        "brier": 0.2493403377070397,
+        "brier_graded": 193,
+        "control_correct": 100,
+        "correct": 105,
+        "direct": 182,
         "display_name": "Linear model policy",
         "fallback": 11,
         "family": "Linear model",
-        "graded": 192,
+        "graded": 193,
         "independent_forward_graded": 0,
-        "manifest_sha256": "59fefbdfe59c609f101a38e79ff836f2d722b5b14f04852d32e437fcbf2db15e",
-        "missing_finals": 1,
+        "manifest_sha256": "526e4a91a4479501e340cf89d86ce557e1a6dd1ce9a91ef0e428856c20991ae7",
+        "missing_finals": 0,
         "wilson95": [
-          0.47106111474978773,
-          0.6106376230779827
+          0.47359920599709066,
+          0.6127647139913586
         ]
       },
       "outcome_dispositions": {
-        "graded_final": 192,
+        "graded_final": 193,
         "other_ungraded_final": 0,
-        "pending_fixtures": 79,
+        "pending_fixtures": 92,
         "tied_or_nonbinary_final": 0,
-        "unpriced_final": 1,
+        "unpriced_final": 0,
         "unresolved_binary_final": 0,
         "unresolved_eligibility_final": 0
       },
       "paired_new_vs_retained": {
         "new_only_correct": 22,
         "retained_only_correct": 29,
-        "same_contract_graded": 192
+        "same_contract_graded": 193
       },
       "panel": "native|spread|T15_PREFERRED",
-      "quoted_final": 192,
+      "quoted_final": 193,
       "received": {
         "additional_correct_for_70": 29,
         "alias": "NFL-V16-S-c2f73d2603",
-        "ballot_sha256": "4c80802691c34b2df5c33697377aa3dcfa74f3bd0e7faea3688988f0e028a037",
+        "ballot_sha256": "bf28e81d9b178c889ad9e43738046963582080ad595a59bad694cbb314df8838",
         "brier": null,
         "brier_graded": 0,
-        "control_correct": 99,
-        "correct": 106,
-        "direct": 181,
+        "control_correct": 100,
+        "correct": 107,
+        "direct": 182,
         "display_name": "Age-aware ensemble",
         "fallback": 11,
         "family": "Cross-family ensemble",
-        "graded": 192,
+        "graded": 193,
         "independent_forward_graded": 0,
-        "manifest_sha256": "59fefbdfe59c609f101a38e79ff836f2d722b5b14f04852d32e437fcbf2db15e",
-        "missing_finals": 1,
+        "manifest_sha256": "526e4a91a4479501e340cf89d86ce557e1a6dd1ce9a91ef0e428856c20991ae7",
+        "missing_finals": 0,
         "wilson95": [
-          0.48140813449710274,
-          0.6207152877876104
+          0.4839000765477363,
+          0.6227847657909358
         ]
       },
       "retained": {
         "additional_correct_for_70": 22,
         "alias": "NFL-V16-S-123ba97683",
-        "ballot_sha256": "98be7bd5dd01743b9855496cfda812973314d4ca57630b273646e987c7d1918a",
+        "ballot_sha256": "2f5368f224d067a3d7bf5e1d0948785cd8f20cae795d46e7af2c095517ebf0d5",
         "brier": null,
         "brier_graded": 0,
-        "control_correct": 99,
-        "correct": 113,
-        "direct": 192,
+        "control_correct": 100,
+        "correct": 114,
+        "direct": 193,
         "display_name": "Saved football score policy",
         "fallback": 0,
         "family": "Score distribution",
-        "graded": 192,
+        "graded": 193,
         "independent_forward_graded": 0,
-        "manifest_sha256": "59fefbdfe59c609f101a38e79ff836f2d722b5b14f04852d32e437fcbf2db15e",
-        "missing_finals": 1,
+        "manifest_sha256": "526e4a91a4479501e340cf89d86ce557e1a6dd1ce9a91ef0e428856c20991ae7",
+        "missing_finals": 0,
         "wilson95": [
-          0.5178627054629683,
-          0.6557471124210439
+          0.5201904637158082,
+          0.6576176068486456
         ]
       },
       "strongest_unflipped_policy": {
         "additional_correct_for_70": 23,
         "alias": "NFL-V16-S-4ef0561ab0",
-        "ballot_sha256": "d890d2278a7fe3c662a58be6a31c37a82448d41e2bbe5e5c29eaf4269b3bab8b",
-        "brier": 0.2463138373718734,
-        "brier_graded": 192,
-        "control_correct": 99,
-        "correct": 112,
+        "ballot_sha256": "9b1318b8c13877c96e714d1700e606cd906bd08c3255769ca2576ad204c18ae4",
+        "brier": 0.24621191670440856,
+        "brier_graded": 193,
+        "control_correct": 100,
+        "correct": 113,
         "direct": 116,
         "display_name": "Robust linear model policy",
-        "fallback": 76,
+        "fallback": 77,
         "family": "Robust linear model",
-        "graded": 192,
+        "graded": 193,
         "independent_forward_graded": 0,
-        "manifest_sha256": "59fefbdfe59c609f101a38e79ff836f2d722b5b14f04852d32e437fcbf2db15e",
-        "missing_finals": 1,
+        "manifest_sha256": "526e4a91a4479501e340cf89d86ce557e1a6dd1ce9a91ef0e428856c20991ae7",
+        "missing_finals": 0,
         "wilson95": [
-          0.5126317983630375,
-          0.6507656772925035
+          0.5149832602250421,
+          0.6526643491642998
         ]
       },
       "unrestricted": {
         "additional_correct_for_70": 22,
         "alias": "NFL-V16-S-123ba97683",
-        "ballot_sha256": "98be7bd5dd01743b9855496cfda812973314d4ca57630b273646e987c7d1918a",
+        "ballot_sha256": "2f5368f224d067a3d7bf5e1d0948785cd8f20cae795d46e7af2c095517ebf0d5",
         "brier": null,
         "brier_graded": 0,
-        "control_correct": 99,
-        "correct": 113,
-        "direct": 192,
+        "control_correct": 100,
+        "correct": 114,
+        "direct": 193,
         "display_name": "Saved football score policy",
         "fallback": 0,
         "family": "Score distribution",
-        "graded": 192,
+        "graded": 193,
         "independent_forward_graded": 0,
-        "manifest_sha256": "59fefbdfe59c609f101a38e79ff836f2d722b5b14f04852d32e437fcbf2db15e",
-        "missing_finals": 1,
+        "manifest_sha256": "526e4a91a4479501e340cf89d86ce557e1a6dd1ce9a91ef0e428856c20991ae7",
+        "missing_finals": 0,
         "wilson95": [
-          0.5178627054629683,
-          0.6557471124210439
+          0.5201904637158082,
+          0.6576176068486456
         ]
       },
       "weekly": {
         "additional_correct_for_70": 34,
-        "control_correct": 99,
-        "correct": 101,
-        "graded": 192,
+        "control_correct": 100,
+        "correct": 102,
+        "graded": 193,
         "independent_forward_graded": 0,
         "paired_week_interval": {
           "blocks": 13,
           "interval": [
-            -0.08334424083769633,
-            0.10362694300518134
+            -0.08287364383247932,
+            0.10218744776867772
           ],
           "replicates": 2000,
           "scope": "Paired week-block percentile interval; retrospective search not adjusted"
         },
         "wilson95": [
-          0.45559699344140986,
-          0.5954647177009467
+          0.45820365382637884,
+          0.5976788826367351
         ]
       }
     },
@@ -555,7 +555,7 @@
       "outcome_dispositions": {
         "graded_final": 182,
         "other_ungraded_final": 0,
-        "pending_fixtures": 79,
+        "pending_fixtures": 92,
         "tied_or_nonbinary_final": 0,
         "unpriced_final": 9,
         "unresolved_binary_final": 2,
@@ -723,7 +723,7 @@
       "outcome_dispositions": {
         "graded_final": 185,
         "other_ungraded_final": 0,
-        "pending_fixtures": 79,
+        "pending_fixtures": 92,
         "tied_or_nonbinary_final": 0,
         "unpriced_final": 6,
         "unresolved_binary_final": 2,
@@ -891,7 +891,7 @@
       "outcome_dispositions": {
         "graded_final": 186,
         "other_ungraded_final": 0,
-        "pending_fixtures": 79,
+        "pending_fixtures": 92,
         "tied_or_nonbinary_final": 0,
         "unpriced_final": 6,
         "unresolved_binary_final": 1,
@@ -1059,7 +1059,7 @@
       "outcome_dispositions": {
         "graded_final": 185,
         "other_ungraded_final": 0,
-        "pending_fixtures": 79,
+        "pending_fixtures": 92,
         "tied_or_nonbinary_final": 0,
         "unpriced_final": 6,
         "unresolved_binary_final": 2,
@@ -1227,7 +1227,7 @@
       "outcome_dispositions": {
         "graded_final": 178,
         "other_ungraded_final": 0,
-        "pending_fixtures": 79,
+        "pending_fixtures": 92,
         "tied_or_nonbinary_final": 0,
         "unpriced_final": 15,
         "unresolved_binary_final": 0,
@@ -1395,7 +1395,7 @@
       "outcome_dispositions": {
         "graded_final": 193,
         "other_ungraded_final": 0,
-        "pending_fixtures": 79,
+        "pending_fixtures": 92,
         "tied_or_nonbinary_final": 0,
         "unpriced_final": 0,
         "unresolved_binary_final": 0,
@@ -1519,165 +1519,165 @@
       "design": "native",
       "eligible_unresolved_bounds": {
         "control_range": [
-          0.5243243243243243,
-          0.5297297297297298
+          0.521505376344086,
+          0.5268817204301075
         ],
-        "graded": 184,
-        "known_eligible_binary_population": 185,
+        "graded": 185,
+        "known_eligible_binary_population": 186,
         "leader_range": [
-          0.6324324324324324,
-          0.6378378378378379
+          0.6290322580645161,
+          0.6344086021505376
         ],
         "ordinary_range": [
-          0.4918918918918919,
-          0.4972972972972973
+          0.4946236559139785,
+          0.5
         ],
         "scope": "Bounds apply only to already eligible binary outcomes with unresolved settlement. Unpriced, unknown eligibility and ties are excluded; whole-season accuracy remains unavailable when those finals are absent.",
         "unresolved_binary": 1
       },
       "final_fixtures": 193,
-      "graded": 184,
+      "graded": 185,
       "market": "total",
-      "missing_finals": 9,
+      "missing_finals": 8,
       "ordinary": {
         "additional_correct_for_70": 38,
         "alias": "NFL-V16-T-0a19f2d94f",
-        "ballot_sha256": "0e10379b3fcda6427a1c557a7c462425aabc08dadd713460abb5eccb79e48f24",
-        "brier": 0.27079086778748473,
-        "brier_graded": 184,
+        "ballot_sha256": "d3e817aef3fbf2d6f7b18d6b4c166e7d38698b948ef8b1ef89f909cf4544bf19",
+        "brier": 0.26980418829998104,
+        "brier_graded": 185,
         "control_correct": 97,
-        "correct": 91,
-        "direct": 173,
+        "correct": 92,
+        "direct": 174,
         "display_name": "Robust linear model policy",
         "fallback": 11,
         "family": "Robust linear model",
-        "graded": 184,
+        "graded": 185,
         "independent_forward_graded": 0,
-        "manifest_sha256": "b8249df683ee70b9f7d2f37f0145695e9d3f80bf1a890b6eb24d01e09330b129",
-        "missing_finals": 9,
+        "manifest_sha256": "6c0f160fb208b156b3c439f5f71c1ef8821e9490dc4400dbc4fd54e39e1bc839",
+        "missing_finals": 8,
         "wilson95": [
-          0.4231778111848097,
-          0.5661749120502184
+          0.4260401795314001,
+          0.5686643731328034
         ]
       },
       "outcome_dispositions": {
-        "graded_final": 184,
+        "graded_final": 185,
         "other_ungraded_final": 0,
-        "pending_fixtures": 79,
+        "pending_fixtures": 92,
         "tied_or_nonbinary_final": 0,
-        "unpriced_final": 8,
+        "unpriced_final": 7,
         "unresolved_binary_final": 1,
         "unresolved_eligibility_final": 0
       },
       "paired_new_vs_retained": {
         "new_only_correct": 18,
         "retained_only_correct": 24,
-        "same_contract_graded": 184
+        "same_contract_graded": 185
       },
       "panel": "native|total|T15_BEFORE",
-      "quoted_final": 185,
+      "quoted_final": 186,
       "received": {
-        "additional_correct_for_70": 18,
+        "additional_correct_for_70": 19,
         "alias": "NFL-V16-T-605c7f4e7a",
-        "ballot_sha256": "803e05c229bca749efd939de7f0d2cb02403b3a0edabf4db9ce07a69fc2d0eec",
+        "ballot_sha256": "3b00334a9478d1c5e2c27dd763296feaf5416ce8fe5c2f165034555e4c866444",
         "brier": null,
         "brier_graded": 0,
         "control_correct": 97,
         "correct": 111,
-        "direct": 173,
+        "direct": 174,
         "display_name": "Age-aware ensemble",
         "fallback": 11,
         "family": "Cross-family ensemble",
-        "graded": 184,
+        "graded": 185,
         "independent_forward_graded": 0,
-        "manifest_sha256": "b8249df683ee70b9f7d2f37f0145695e9d3f80bf1a890b6eb24d01e09330b129",
-        "missing_finals": 9,
+        "manifest_sha256": "6c0f160fb208b156b3c439f5f71c1ef8821e9490dc4400dbc4fd54e39e1bc839",
+        "missing_finals": 8,
         "wilson95": [
-          0.5311560316556331,
-          0.6711422268788328
+          0.5280638704515012,
+          0.6678676809729754
         ]
       },
       "retained": {
-        "additional_correct_for_70": 12,
+        "additional_correct_for_70": 13,
         "alias": "NFL-V16-T-57dd0c14bd",
-        "ballot_sha256": "065c9e86500baa4ac0413dc01c8373c9638acf95be170b4e37e6f9ce6d189dfa",
+        "ballot_sha256": "78f89dc18f0e4dd036299e41c421cf103d81fc486f26faea69645853e2945b65",
         "brier": null,
         "brier_graded": 0,
         "control_correct": 97,
         "correct": 117,
-        "direct": 173,
+        "direct": 174,
         "display_name": "Extra Trees policy",
         "fallback": 11,
         "family": "Extra Trees",
-        "graded": 184,
+        "graded": 185,
         "independent_forward_graded": 0,
-        "manifest_sha256": "b8249df683ee70b9f7d2f37f0145695e9d3f80bf1a890b6eb24d01e09330b129",
-        "missing_finals": 9,
+        "manifest_sha256": "6c0f160fb208b156b3c439f5f71c1ef8821e9490dc4400dbc4fd54e39e1bc839",
+        "missing_finals": 8,
         "wilson95": [
-          0.5642227730552749,
-          0.7019591460690224
+          0.5609195026726044,
+          0.6985574167814321
         ]
       },
       "strongest_unflipped_policy": {
-        "additional_correct_for_70": 27,
+        "additional_correct_for_70": 28,
         "alias": "NFL-V16-T-060733e487",
-        "ballot_sha256": "18b6c6ffafc6ac14db90def80f3c6383e973d10c04260cebb97c41a96f85836d",
-        "brier": 0.2549521002798059,
-        "brier_graded": 184,
+        "ballot_sha256": "5da96aac2551834708711c62179638eac5427588d5c49865dd14061e8f0416ed",
+        "brier": 0.2549801722374391,
+        "brier_graded": 185,
         "control_correct": 97,
         "correct": 102,
-        "direct": 183,
+        "direct": 184,
         "display_name": "Gradient boosting policy",
         "fallback": 1,
         "family": "Gradient boosting",
-        "graded": 184,
+        "graded": 185,
         "independent_forward_graded": 0,
-        "manifest_sha256": "b8249df683ee70b9f7d2f37f0145695e9d3f80bf1a890b6eb24d01e09330b129",
-        "missing_finals": 9,
+        "manifest_sha256": "6c0f160fb208b156b3c439f5f71c1ef8821e9490dc4400dbc4fd54e39e1bc839",
+        "missing_finals": 8,
         "wilson95": [
-          0.48214865465320533,
-          0.6243241129965135
+          0.4793630381639272,
+          0.6212504612162094
         ]
       },
       "unrestricted": {
-        "additional_correct_for_70": 12,
+        "additional_correct_for_70": 13,
         "alias": "NFL-V16-T-57dd0c14bd",
-        "ballot_sha256": "065c9e86500baa4ac0413dc01c8373c9638acf95be170b4e37e6f9ce6d189dfa",
+        "ballot_sha256": "78f89dc18f0e4dd036299e41c421cf103d81fc486f26faea69645853e2945b65",
         "brier": null,
         "brier_graded": 0,
         "control_correct": 97,
         "correct": 117,
-        "direct": 173,
+        "direct": 174,
         "display_name": "Extra Trees policy",
         "fallback": 11,
         "family": "Extra Trees",
-        "graded": 184,
+        "graded": 185,
         "independent_forward_graded": 0,
-        "manifest_sha256": "b8249df683ee70b9f7d2f37f0145695e9d3f80bf1a890b6eb24d01e09330b129",
-        "missing_finals": 9,
+        "manifest_sha256": "6c0f160fb208b156b3c439f5f71c1ef8821e9490dc4400dbc4fd54e39e1bc839",
+        "missing_finals": 8,
         "wilson95": [
-          0.5642227730552749,
-          0.7019591460690224
+          0.5609195026726044,
+          0.6985574167814321
         ]
       },
       "weekly": {
-        "additional_correct_for_70": 24,
+        "additional_correct_for_70": 25,
         "control_correct": 97,
         "correct": 105,
-        "graded": 184,
+        "graded": 185,
         "independent_forward_graded": 0,
         "paired_week_interval": {
           "blocks": 13,
           "interval": [
-            -0.02185792349726776,
-            0.12568384074941452
+            -0.021624559341950646,
+            0.125
           ],
           "replicates": 2000,
           "scope": "Paired week-block percentile interval; retrospective search not adjusted"
         },
         "wilson95": [
-          0.4984073094691672,
-          0.6400072884754673
+          0.4955207497799992,
+          0.6368654336149173
         ]
       }
     },
@@ -1731,7 +1731,7 @@
       "outcome_dispositions": {
         "graded_final": 192,
         "other_ungraded_final": 0,
-        "pending_fixtures": 79,
+        "pending_fixtures": 92,
         "tied_or_nonbinary_final": 0,
         "unpriced_final": 1,
         "unresolved_binary_final": 0,
@@ -1855,165 +1855,165 @@
       "design": "native",
       "eligible_unresolved_bounds": {
         "control_range": [
-          0.5260416666666666,
-          0.5260416666666666
+          0.5233160621761658,
+          0.5233160621761658
         ],
-        "graded": 192,
-        "known_eligible_binary_population": 192,
+        "graded": 193,
+        "known_eligible_binary_population": 193,
         "leader_range": [
-          0.6302083333333334,
-          0.6302083333333334
+          0.6269430051813472,
+          0.6269430051813472
         ],
         "ordinary_range": [
-          0.5,
-          0.5
+          0.5025906735751295,
+          0.5025906735751295
         ],
         "scope": "Bounds apply only to already eligible binary outcomes with unresolved settlement. Unpriced, unknown eligibility and ties are excluded; whole-season accuracy remains unavailable when those finals are absent.",
         "unresolved_binary": 0
       },
       "final_fixtures": 193,
-      "graded": 192,
+      "graded": 193,
       "market": "total",
-      "missing_finals": 1,
+      "missing_finals": 0,
       "ordinary": {
         "additional_correct_for_70": 39,
         "alias": "NFL-V16-T-775410eb0c",
-        "ballot_sha256": "9246e9c3bde883beaaffa2d7b38ce5c96bc2979ed35c26966ede16d5f6cd0a6f",
-        "brier": 0.2581055549431361,
-        "brier_graded": 192,
+        "ballot_sha256": "fd55b3690338f12f7254761aeb50684636586d13d36bf98e60a49e696ad96b4d",
+        "brier": 0.25750446682944717,
+        "brier_graded": 193,
         "control_correct": 101,
-        "correct": 96,
-        "direct": 181,
+        "correct": 97,
+        "direct": 182,
         "display_name": "Extra Trees policy",
         "fallback": 11,
         "family": "Extra Trees",
-        "graded": 192,
+        "graded": 193,
         "independent_forward_graded": 0,
-        "manifest_sha256": "8f36c2d56806cd8b1552146668217efbd81316ed9ba27d7529a7bbf488eb7ff1",
-        "missing_finals": 1,
+        "manifest_sha256": "1170601ad6754c01edec60da46924dec5274c34a7406c5a3b837f323ee65d024",
+        "missing_finals": 0,
         "wilson95": [
-          0.42997295867531937,
-          0.5700270413246806
+          0.4326920965203874,
+          0.5723881340671685
         ]
       },
       "outcome_dispositions": {
-        "graded_final": 192,
+        "graded_final": 193,
         "other_ungraded_final": 0,
-        "pending_fixtures": 79,
+        "pending_fixtures": 92,
         "tied_or_nonbinary_final": 0,
-        "unpriced_final": 1,
+        "unpriced_final": 0,
         "unresolved_binary_final": 0,
         "unresolved_eligibility_final": 0
       },
       "paired_new_vs_retained": {
         "new_only_correct": 16,
         "retained_only_correct": 22,
-        "same_contract_graded": 192
+        "same_contract_graded": 193
       },
       "panel": "native|total|T15_PREFERRED",
-      "quoted_final": 192,
+      "quoted_final": 193,
       "received": {
-        "additional_correct_for_70": 20,
+        "additional_correct_for_70": 21,
         "alias": "NFL-V16-T-0bb37c2986",
-        "ballot_sha256": "5e33c8af798d06ff563d203009ad63f5b872ebd56099741cd233ed301edd9aaf",
+        "ballot_sha256": "972a0b6be27c5d03d19e8fc26935916d6a319ad1da49d8770009dea657401fa8",
         "brier": null,
         "brier_graded": 0,
         "control_correct": 101,
         "correct": 115,
-        "direct": 181,
+        "direct": 182,
         "display_name": "Age-aware ensemble",
         "fallback": 11,
         "family": "Cross-family ensemble",
-        "graded": 192,
+        "graded": 193,
         "independent_forward_graded": 0,
-        "manifest_sha256": "8f36c2d56806cd8b1552146668217efbd81316ed9ba27d7529a7bbf488eb7ff1",
-        "missing_finals": 1,
+        "manifest_sha256": "1170601ad6754c01edec60da46924dec5274c34a7406c5a3b837f323ee65d024",
+        "missing_finals": 0,
         "wilson95": [
-          0.5283479854036718,
-          0.6656865169372833
+          0.5254053924389498,
+          0.6625631393006156
         ]
       },
       "retained": {
-        "additional_correct_for_70": 14,
+        "additional_correct_for_70": 15,
         "alias": "NFL-V16-T-de9df322aa",
-        "ballot_sha256": "a9c43b5a640c3af6f8e836731e085ee172414a5b7caf2c1c849c02ec59a1898e",
+        "ballot_sha256": "16457219201594ebbe292df0dadc97eea8163e157d42bbeb66cfab82627aa62c",
         "brier": null,
         "brier_graded": 0,
         "control_correct": 101,
         "correct": 121,
         "direct": 90,
         "display_name": "Robust linear model policy",
-        "fallback": 102,
+        "fallback": 103,
         "family": "Robust linear model",
-        "graded": 192,
+        "graded": 193,
         "independent_forward_graded": 0,
-        "manifest_sha256": "8f36c2d56806cd8b1552146668217efbd81316ed9ba27d7529a7bbf488eb7ff1",
-        "missing_finals": 1,
+        "manifest_sha256": "1170601ad6754c01edec60da46924dec5274c34a7406c5a3b837f323ee65d024",
+        "missing_finals": 0,
         "wilson95": [
-          0.5599952030091881,
-          0.6953133527025948
+          0.5568599658047878,
+          0.6920713329854474
         ]
       },
       "strongest_unflipped_policy": {
-        "additional_correct_for_70": 29,
+        "additional_correct_for_70": 30,
         "alias": "NFL-V16-T-060733e487",
-        "ballot_sha256": "314585599c6ee2b70dc0dfb90a57eefbac83e268d0ea578768d5975a5d7edeb5",
-        "brier": 0.254394593666458,
-        "brier_graded": 192,
+        "ballot_sha256": "8a8651323073d1436598a150d209ac6847ee3494b03047bffc89b00b5728adb0",
+        "brier": 0.254424390654932,
+        "brier_graded": 193,
         "control_correct": 101,
         "correct": 106,
-        "direct": 192,
+        "direct": 193,
         "display_name": "Gradient boosting policy",
         "fallback": 0,
         "family": "Gradient boosting",
-        "graded": 192,
+        "graded": 193,
         "independent_forward_graded": 0,
-        "manifest_sha256": "8f36c2d56806cd8b1552146668217efbd81316ed9ba27d7529a7bbf488eb7ff1",
-        "missing_finals": 1,
+        "manifest_sha256": "1170601ad6754c01edec60da46924dec5274c34a7406c5a3b837f323ee65d024",
+        "missing_finals": 0,
         "wilson95": [
-          0.48140813449710274,
-          0.6207152877876104
+          0.4787459109370805,
+          0.61777847022648
         ]
       },
       "unrestricted": {
-        "additional_correct_for_70": 14,
+        "additional_correct_for_70": 15,
         "alias": "NFL-V16-T-de9df322aa",
-        "ballot_sha256": "a9c43b5a640c3af6f8e836731e085ee172414a5b7caf2c1c849c02ec59a1898e",
+        "ballot_sha256": "16457219201594ebbe292df0dadc97eea8163e157d42bbeb66cfab82627aa62c",
         "brier": null,
         "brier_graded": 0,
         "control_correct": 101,
         "correct": 121,
         "direct": 90,
         "display_name": "Robust linear model policy",
-        "fallback": 102,
+        "fallback": 103,
         "family": "Robust linear model",
-        "graded": 192,
+        "graded": 193,
         "independent_forward_graded": 0,
-        "manifest_sha256": "8f36c2d56806cd8b1552146668217efbd81316ed9ba27d7529a7bbf488eb7ff1",
-        "missing_finals": 1,
+        "manifest_sha256": "1170601ad6754c01edec60da46924dec5274c34a7406c5a3b837f323ee65d024",
+        "missing_finals": 0,
         "wilson95": [
-          0.5599952030091881,
-          0.6953133527025948
+          0.5568599658047878,
+          0.6920713329854474
         ]
       },
       "weekly": {
-        "additional_correct_for_70": 26,
+        "additional_correct_for_70": 27,
         "control_correct": 101,
         "correct": 109,
-        "graded": 192,
+        "graded": 193,
         "independent_forward_graded": 0,
         "paired_week_interval": {
           "blocks": 13,
           "interval": [
-            -0.03608714812242935,
-            0.1139931572426222
+            -0.035897435897435895,
+            0.11341675124192076
           ],
           "replicates": 2000,
           "scope": "Paired week-block percentile interval; retrospective search not adjusted"
         },
         "wilson95": [
-          0.49698551032613225,
-          0.6357749386439948
+          0.4942308877461517,
+          0.6327748769427439
         ]
       }
     },
@@ -2067,7 +2067,7 @@
       "outcome_dispositions": {
         "graded_final": 183,
         "other_ungraded_final": 0,
-        "pending_fixtures": 79,
+        "pending_fixtures": 92,
         "tied_or_nonbinary_final": 0,
         "unpriced_final": 9,
         "unresolved_binary_final": 1,
@@ -2235,7 +2235,7 @@
       "outcome_dispositions": {
         "graded_final": 185,
         "other_ungraded_final": 0,
-        "pending_fixtures": 79,
+        "pending_fixtures": 92,
         "tied_or_nonbinary_final": 0,
         "unpriced_final": 7,
         "unresolved_binary_final": 1,
@@ -2403,7 +2403,7 @@
       "outcome_dispositions": {
         "graded_final": 185,
         "other_ungraded_final": 0,
-        "pending_fixtures": 79,
+        "pending_fixtures": 92,
         "tied_or_nonbinary_final": 0,
         "unpriced_final": 7,
         "unresolved_binary_final": 1,
@@ -2571,7 +2571,7 @@
       "outcome_dispositions": {
         "graded_final": 185,
         "other_ungraded_final": 0,
-        "pending_fixtures": 79,
+        "pending_fixtures": 92,
         "tied_or_nonbinary_final": 0,
         "unpriced_final": 7,
         "unresolved_binary_final": 1,
@@ -2739,7 +2739,7 @@
       "outcome_dispositions": {
         "graded_final": 178,
         "other_ungraded_final": 0,
-        "pending_fixtures": 79,
+        "pending_fixtures": 92,
         "tied_or_nonbinary_final": 0,
         "unpriced_final": 15,
         "unresolved_binary_final": 0,
@@ -2907,7 +2907,7 @@
       "outcome_dispositions": {
         "graded_final": 193,
         "other_ungraded_final": 0,
-        "pending_fixtures": 79,
+        "pending_fixtures": 92,
         "tied_or_nonbinary_final": 0,
         "unpriced_final": 0,
         "unresolved_binary_final": 0,
@@ -3075,7 +3075,7 @@
       "outcome_dispositions": {
         "graded_final": 27,
         "other_ungraded_final": 0,
-        "pending_fixtures": 79,
+        "pending_fixtures": 92,
         "tied_or_nonbinary_final": 0,
         "unpriced_final": 166,
         "unresolved_binary_final": 0,
@@ -3243,7 +3243,7 @@
       "outcome_dispositions": {
         "graded_final": 191,
         "other_ungraded_final": 0,
-        "pending_fixtures": 79,
+        "pending_fixtures": 92,
         "tied_or_nonbinary_final": 1,
         "unpriced_final": 1,
         "unresolved_binary_final": 0,
@@ -3411,7 +3411,7 @@
       "outcome_dispositions": {
         "graded_final": 192,
         "other_ungraded_final": 0,
-        "pending_fixtures": 79,
+        "pending_fixtures": 92,
         "tied_or_nonbinary_final": 1,
         "unpriced_final": 0,
         "unresolved_binary_final": 0,
@@ -3556,7 +3556,7 @@
       "outcome_dispositions": {
         "graded_final": 27,
         "other_ungraded_final": 0,
-        "pending_fixtures": 79,
+        "pending_fixtures": 92,
         "tied_or_nonbinary_final": 0,
         "unpriced_final": 166,
         "unresolved_binary_final": 0,
@@ -3724,7 +3724,7 @@
       "outcome_dispositions": {
         "graded_final": 27,
         "other_ungraded_final": 0,
-        "pending_fixtures": 79,
+        "pending_fixtures": 92,
         "tied_or_nonbinary_final": 0,
         "unpriced_final": 166,
         "unresolved_binary_final": 0,
@@ -3892,7 +3892,7 @@
       "outcome_dispositions": {
         "graded_final": 27,
         "other_ungraded_final": 0,
-        "pending_fixtures": 79,
+        "pending_fixtures": 92,
         "tied_or_nonbinary_final": 0,
         "unpriced_final": 166,
         "unresolved_binary_final": 0,
@@ -4060,7 +4060,7 @@
       "outcome_dispositions": {
         "graded_final": 27,
         "other_ungraded_final": 0,
-        "pending_fixtures": 79,
+        "pending_fixtures": 92,
         "tied_or_nonbinary_final": 0,
         "unpriced_final": 166,
         "unresolved_binary_final": 0,
@@ -4205,7 +4205,7 @@
       "outcome_dispositions": {
         "graded_final": 14,
         "other_ungraded_final": 0,
-        "pending_fixtures": 79,
+        "pending_fixtures": 92,
         "tied_or_nonbinary_final": 0,
         "unpriced_final": 179,
         "unresolved_binary_final": 0,
@@ -4373,7 +4373,7 @@
       "outcome_dispositions": {
         "graded_final": 192,
         "other_ungraded_final": 0,
-        "pending_fixtures": 79,
+        "pending_fixtures": 92,
         "tied_or_nonbinary_final": 1,
         "unpriced_final": 0,
         "unresolved_binary_final": 0,
@@ -4541,7 +4541,7 @@
       "outcome_dispositions": {
         "graded_final": 183,
         "other_ungraded_final": 0,
-        "pending_fixtures": 79,
+        "pending_fixtures": 92,
         "tied_or_nonbinary_final": 0,
         "unpriced_final": 10,
         "unresolved_binary_final": 0,
@@ -4680,7 +4680,7 @@
       "outcome_dispositions": {
         "graded_final": 0,
         "other_ungraded_final": 0,
-        "pending_fixtures": 79,
+        "pending_fixtures": 92,
         "tied_or_nonbinary_final": 0,
         "unpriced_final": 193,
         "unresolved_binary_final": 0,
@@ -4757,7 +4757,7 @@
       "outcome_dispositions": {
         "graded_final": 183,
         "other_ungraded_final": 0,
-        "pending_fixtures": 79,
+        "pending_fixtures": 92,
         "tied_or_nonbinary_final": 0,
         "unpriced_final": 10,
         "unresolved_binary_final": 0,
@@ -4925,7 +4925,7 @@
       "outcome_dispositions": {
         "graded_final": 182,
         "other_ungraded_final": 0,
-        "pending_fixtures": 79,
+        "pending_fixtures": 92,
         "tied_or_nonbinary_final": 0,
         "unpriced_final": 11,
         "unresolved_binary_final": 0,
@@ -5093,7 +5093,7 @@
       "outcome_dispositions": {
         "graded_final": 183,
         "other_ungraded_final": 0,
-        "pending_fixtures": 79,
+        "pending_fixtures": 92,
         "tied_or_nonbinary_final": 0,
         "unpriced_final": 10,
         "unresolved_binary_final": 0,
@@ -5261,7 +5261,7 @@
       "outcome_dispositions": {
         "graded_final": 183,
         "other_ungraded_final": 0,
-        "pending_fixtures": 79,
+        "pending_fixtures": 92,
         "tied_or_nonbinary_final": 0,
         "unpriced_final": 10,
         "unresolved_binary_final": 0,
@@ -5429,7 +5429,7 @@
       "outcome_dispositions": {
         "graded_final": 183,
         "other_ungraded_final": 0,
-        "pending_fixtures": 79,
+        "pending_fixtures": 92,
         "tied_or_nonbinary_final": 0,
         "unpriced_final": 10,
         "unresolved_binary_final": 0,
@@ -5597,7 +5597,7 @@
       "outcome_dispositions": {
         "graded_final": 180,
         "other_ungraded_final": 0,
-        "pending_fixtures": 79,
+        "pending_fixtures": 92,
         "tied_or_nonbinary_final": 0,
         "unpriced_final": 13,
         "unresolved_binary_final": 0,
@@ -5765,7 +5765,7 @@
       "outcome_dispositions": {
         "graded_final": 183,
         "other_ungraded_final": 0,
-        "pending_fixtures": 79,
+        "pending_fixtures": 92,
         "tied_or_nonbinary_final": 0,
         "unpriced_final": 10,
         "unresolved_binary_final": 0,
@@ -5892,5 +5892,5 @@
     "positive": 123
   },
   "schema": "NFL_V16_PUBLIC_ASSESSMENT_V1",
-  "scientific_receipt_sha256": "a22f73cd65fb7bb045e2734eba7b875505d2030a6d9be74b653c8f6819987d64"
+  "scientific_receipt_sha256": "270c0bed0e8336822cb673027ef103eb23aacf0de037f7e7a92f82b0fa2b1e5e"
 }

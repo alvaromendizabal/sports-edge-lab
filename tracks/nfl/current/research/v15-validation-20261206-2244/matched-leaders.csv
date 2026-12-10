@@ -1,6 +1,0 @@
-market,population,final_fixtures,verified_two_sided,menu_proven,game_ties_omitted,graded,policy,correct,wrong,accuracy,wilson_95_lower,wilson_95_upper,direct,fallback,model_missing_on_graded,matched_kalshi_correct,both_correct,model_only_correct,kalshi_only_correct,both_wrong,delta,n_nfl_weeks,paired_week_95_lower,paired_week_95_upper,additional_correct_for_70
-winner,verified winner,192,192,192,1,191,team-validation / NFL_V15_TEAM_RESIDUAL_20261206_R1 / penalty 36,132,59,0.691099,0.622346,0.752318,127,64,0,129,128,4,1,58,0.015707,13,-0.010256,0.043478,2
-spread,best observed,192,192,178,0,192,team-validation / NFL_V15_TEAM_RESIDUAL_20261206_R1 / penalty 36,106,86,0.552083,0.481408,0.620715,128,64,0,99,80,26,19,67,0.036458,13,-0.010526,0.090909,29
-spread,proven market-wide best,192,192,178,0,178,team-validation / NFL_V15_TEAM_RESIDUAL_20261206_R1 / penalty 36,97,81,0.544944,0.47161,0.616379,121,57,0,91,72,25,19,62,0.033708,13,-0.021858,0.096045,28
-total,best observed,192,192,175,0,192,compact-validation / sport-plus-market,107,85,0.557292,0.4865929878889996,0.6257427766241848,128,64,0,101,74,33,27,58,0.03125,13,-0.058511,0.112821,28
-total,proven market-wide best,192,192,175,0,175,compact-validation / sport-plus-market,96,79,0.548571,0.4745874956123045,0.6204687632221985,118,57,0,89,64,32,25,54,0.04,13,-0.062857,0.131868,27

@@ -1,7 +1,0 @@
-{
-  "id": "NFL_V15_FBS_CONDITIONAL_PRICE_GRID_R1",
-  "parent": "FBS_V170_CONDITIONAL_TICK_CONTROL_R1_RECEIVING_PROOF",
-  "scope": "All 31 original NFL 2026 unresolved menus and 45 reported rival tickers. Preserve the existing certified market and compared observed target counts. Bound possible correct controls across feasible selected strikes, plus the coarse full-season upper bound on existing models for which certified scores are published.",
-  "procedure": "Bind each rival to archived official scheduled game, exact native T-15 incumbent and known rival quote bounds, source fingerprints and authenticated Kalshi market terms, grid, lifecycle and settlement. For verified cent grids enumerate native ask pairs in the closed intervals allowing a non-crossed or locked book (YES+NO >=1) and strictly better lexicographic max/min/ticker rank. Intersect the possible shorter-payout control side with the native settled outcome where the signed label agrees with the official score. Unverified grid, terms or settlement retains all feasible outcomes. Use observed incumbent as a possible winning strike; do not issue missing quotes. Two implementations must agree before publication.",
-  "grading": "Return source coverage, rival control-side or grade uncertainty reduced, unique possible fixture-control grades, and separately identified marketwide target candidates if no feasible rival remains. No new forecast or original issue. No actual historical target modified by the derived proof."
-}

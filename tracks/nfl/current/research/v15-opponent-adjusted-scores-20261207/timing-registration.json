@@ -1,9 +1,0 @@
-{
-  "id": "NFL_V15_CONSECUTIVE_PAIRED_OBSERVATIONS_R1",
-  "registered_configuration_sha256": "bac75c18a88772c5cb00556909dde3054209842467eaf414a89c73a02fe83646",
-  "study": "Same-ticker earlier paid-to-exact quote timing comparison",
-  "source_ledger_sha256": "543c31632413cec5fa009baf5dc0a4102f66d3382eb029c2cc2210dda8e3b65a",
-  "contracts": "All 2026 verified historical target contracts. Only the earlier paid pair on the identical settled ticker before its final selected quote is eligible as a timing feature. Preserve actual update, snapshot, outcome and cutoff clocks.",
-  "policies": "Fixed control, earlier state, equal time average, continuation, reversal, and an earlier-settled weekly choice. Near-ties in probability change or missing earlier paired quotes use the original matched control. Report every tested rule including fallback and direct coverage.",
-  "status": "Retrospective challenger. All 2026 outcomes previously studied; no new independent issues."
-}

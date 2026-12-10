@@ -1,4 +1,0 @@
-{
-  "registered_utc": "2026-12-08T16:23:16.838516+00:00",
-  "change": "Add a stricter sensitivity to the literal NCAA receiving replay. A component can act only if its recorded NFL component freeze is at or before Monday lock. Otherwise that held-row component uses the sealed market fallback. The preseason point-error parameters were fixed from 2025, and use their documented dated preseason score publication as their fit lock. For archive candidates use the earlier NFL hold lock or original earlier model input, applying the conservative NFL freeze to all three signed fallback variants. Subsidiary results are named by policy. No grades viewed for the new portfolio before this amendment."
-}

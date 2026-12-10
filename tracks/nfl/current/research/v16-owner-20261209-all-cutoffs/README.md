@@ -1,6 +1,6 @@
 # NFL V16: all-cutoff validation review
 
-The sealed review retains **272 official fixture slots** and **193 completed fixtures**. Every market and cutoff keeps the full fixture census; accuracy is reported only on its explicit contract-specific binary graded population.
+The sealed review retains **285 official fixture slots** and **193 completed fixtures**. Every market and cutoff keeps the full fixture census; accuracy is reported only on its explicit contract-specific binary graded population.
 
 The native single-ticker winner contract and the separate opposing-team YES design have independent target manifests and controls. The preferred fifteen-minute view uses verified exact state first, otherwise the closest strictly earlier usable observation. It never substitutes a later quote.
 
@@ -24,8 +24,8 @@ The native single-ticker winner contract and the separate opposing-team YES desi
 | T30M | spread | 109/186 (58.60%) | 101/186 (54.30%) | 98/186 | 91/186 (48.92%) | 22 |
 | T30M | total | 119/185 (64.32%) | 92/185 (49.73%) | 98/185 | 106/185 (57.30%) | 11 |
 | T15_BEFORE | winner | 19/27 (70.37%) | 18/27 (66.67%) | 18/27 | 18/27 (66.67%) | 0 |
-| T15_BEFORE | spread | 109/185 (58.92%) | 100/185 (54.05%) | 94/185 | 94/185 (50.81%) | 21 |
-| T15_BEFORE | total | 117/184 (63.59%) | 91/184 (49.46%) | 97/184 | 105/184 (57.07%) | 12 |
+| T15_BEFORE | spread | 110/186 (59.14%) | 101/186 (54.30%) | 95/186 | 95/186 (51.08%) | 21 |
+| T15_BEFORE | total | 117/185 (63.24%) | 92/185 (49.73%) | 97/185 | 105/185 (56.76%) | 13 |
 | T15_EXACT | winner | 134/191 (70.16%) | 130/191 (68.06%) | 129/191 | 128/191 (67.02%) | 0 |
 | T15_EXACT | spread | 113/192 (58.85%) | 104/192 (54.17%) | 99/192 | 101/192 (52.60%) | 22 |
 | T15_EXACT | total | 121/192 (63.02%) | 96/192 (50.00%) | 101/192 | 109/192 (56.77%) | 14 |
@@ -33,8 +33,8 @@ The native single-ticker winner contract and the separate opposing-team YES desi
 | T5M | spread | 114/193 (59.07%) | 105/193 (54.40%) | 105/193 | 99/193 (51.30%) | 22 |
 | T5M | total | 121/193 (62.69%) | 96/193 (49.74%) | 96/193 | 107/193 (55.44%) | 15 |
 | T15_PREFERRED | winner | 135/192 (70.31%) | 131/192 (68.23%) | 130/192 | 129/192 (67.19%) | 0 |
-| T15_PREFERRED | spread | 113/192 (58.85%) | 104/192 (54.17%) | 99/192 | 101/192 (52.60%) | 22 |
-| T15_PREFERRED | total | 121/192 (63.02%) | 96/192 (50.00%) | 101/192 | 109/192 (56.77%) | 14 |
+| T15_PREFERRED | spread | 114/193 (59.07%) | 105/193 (54.40%) | 100/193 | 102/193 (52.85%) | 22 |
+| T15_PREFERRED | total | 121/193 (62.69%) | 97/193 (50.26%) | 101/193 | 109/193 (56.48%) | 15 |
 
 ## Separate opposing-team YES winner design
 
@@ -66,4 +66,4 @@ Reported intervals include Wilson accuracy bounds and paired 2,000-replicate wee
 
 Every missing final, void/tie, absent quote, unavailable feature input and incomplete menu remains in the separate coverage evidence. The aggregate JSON reports disjoint graded, tied/nonbinary, unpriced, unresolved binary, unresolved eligibility and pending counts. Worst/best accuracy bounds add only known eligible binary outcomes with unresolved settlement; unknown market eligibility and the winner tie are not added to that denominator. Circa remains under its own authentic contest-line ledger.
 
-Scientific receipt SHA-256: `a22f73cd65fb7bb045e2734eba7b875505d2030a6d9be74b653c8f6819987d64`. Independent verification receipt SHA-256: `b230b574491ad3cb2b38d44fc5bc1f7c3653bbfd050271f1f76ee09843be4bff`.
+Scientific receipt SHA-256: `270c0bed0e8336822cb673027ef103eb23aacf0de037f7e7a92f82b0fa2b1e5e`. Independent verification receipt SHA-256: `0ec1550a790261ff077e1edc07e08bcc33f281d1a12b3435c9f515eaec5ac797`.
