@@ -52,15 +52,16 @@ Across all graded outright outcomes the highest record was 704/901.
 
 The preseason winner rule scored 616/816, the weekly rule scored 618/816, and Kalshi scored 620/816.
 
-**Picks · 2026-12-08 through 2026-12-15, Pacific**
+**Picks · 2026-12-09 through 2026-12-16, Pacific**
 
-No FBS-involved game is scheduled for 2026-12-08.
+No FBS-involved game is scheduled for 2026-12-09.
 
 | Game | T−15 Pacific | Winner | Spread | Total | Issue |
 |---|---|---|---|---|---|
-| Navy vs Army | Dec 12, 11:45 AM PST | Navy Midshipmen 55.0% · quoted Dec 08 19:59:14 PST · issued Dec 08 19:59:31 PST | Army Black Knights +2.5 65.5% · quoted Dec 08 19:59:14 PST · issued Dec 08 19:59:31 PST | Over 37.5 — · quoted Dec 08 19:59:14 PST · issued Dec 08 19:59:31 PST | live pair |
-| Kennesaw State vs Tulsa | Dec 15, 02:15 PM PST | Tulsa Golden Hurricane 67.1% · quoted Dec 08 19:59:14 PST · issued Dec 08 19:59:31 PST | Kennesaw State Owls +7.5 51.9% · quoted Dec 08 19:59:14 PST · issued Dec 08 19:59:31 PST | Over 52.5 — · quoted Dec 08 19:59:14 PST · issued Dec 08 19:59:31 PST | live pair |
-| Buffalo vs North Texas | Dec 15, 05:45 PM PST | North Texas Mean Green 75.7% · quoted Dec 08 19:59:14 PST · issued Dec 08 19:59:31 PST | North Texas Mean Green -11.5 51.9% · quoted Dec 08 19:59:14 PST · issued Dec 08 19:59:31 PST | Under 58.5 — · quoted Dec 08 19:59:14 PST · issued Dec 08 19:59:31 PST | live pair |
+| Navy vs Army | Dec 12, 11:45 AM PST | Navy Midshipmen — · quoted Dec 09 16:10:19 PST · issued Dec 09 16:10:47 PST | Army Black Knights +2.5 — · quoted Dec 09 16:10:19 PST · issued Dec 09 16:10:47 PST | Over 37.5 — · quoted Dec 09 16:10:19 PST · issued Dec 09 16:10:47 PST | Pending |
+| Kennesaw State vs Tulsa | Dec 15, 02:15 PM PST | Tulsa Golden Hurricane — · quoted Dec 09 16:10:19 PST · issued Dec 09 16:10:47 PST | Tulsa Golden Hurricane -6.5 — · quoted Dec 09 16:10:19 PST · issued Dec 09 16:10:47 PST | Over 53.5 — · quoted Dec 09 16:10:19 PST · issued Dec 09 16:10:47 PST | Pending |
+| Buffalo vs North Texas | Dec 15, 05:45 PM PST | North Texas Mean Green — · quoted Dec 09 16:10:19 PST · issued Dec 09 16:10:47 PST | North Texas Mean Green -11.5 — · quoted Dec 09 16:10:19 PST · issued Dec 09 16:10:47 PST | Under 58.5 — · quoted Dec 09 16:10:19 PST · issued Dec 09 16:10:47 PST | Pending |
+| South Alabama vs Fresno State | Dec 16, 04:15 PM PST | Fresno State Bulldogs — · quoted Dec 09 16:10:19 PST · issued Dec 09 16:10:47 PST | no reported live pair; no two-sided Kalshi price with a frozen issue is available | no reported live pair; no two-sided Kalshi price with a frozen issue is available | Pending |
 
 **Six registered V160 challenger methods** · Best of six registered challengers on held-out games. The choice among the six uses 2026 validation outcomes.
 
