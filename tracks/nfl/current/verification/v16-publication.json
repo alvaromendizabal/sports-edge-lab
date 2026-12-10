@@ -1,1 +1,77 @@
-{"aggregate_report_sha256":"0a22f164e0e39fbf5fed6d110b9a4add9cac4893c03ea8a6625051b86341509e","comparison_outcomes":{"all_population_summaries":{"Fixed Kalshi control":{"negative":26,"null":19,"positive":7,"unavailable":20},"Original R1 weekly comparison":{"negative":35,"null":7,"positive":10,"unavailable":20},"Prior R2 cutoff comparison":{"negative":9,"null":8,"positive":35,"unavailable":20},"Prior R2 shared-clock comparison":{"negative":12,"null":12,"positive":28,"unavailable":20},"Retained unrestricted leader":{"negative":52,"null":0,"positive":0,"unavailable":20}},"observed_views":{"Fixed Kalshi control":{"negative":10,"null":7,"positive":1,"unavailable":0},"Original R1 weekly comparison":{"negative":13,"null":1,"positive":4,"unavailable":0},"Prior R2 cutoff comparison":{"negative":3,"null":1,"positive":14,"unavailable":0},"Prior R2 shared-clock comparison":{"negative":6,"null":3,"positive":9,"unavailable":0},"Retained unrestricted leader":{"negative":18,"null":0,"positive":0,"unavailable":0}},"standard_observed_views":{"Fixed Kalshi control":{"negative":8,"null":7,"positive":1,"unavailable":0},"Original R1 weekly comparison":{"negative":11,"null":1,"positive":4,"unavailable":0},"Prior R2 cutoff comparison":{"negative":3,"null":1,"positive":12,"unavailable":0},"Prior R2 shared-clock comparison":{"negative":6,"null":2,"positive":8,"unavailable":0},"Retained unrestricted leader":{"negative":16,"null":0,"positive":0,"unavailable":0}}},"comparison_scope":"Eight standard cutoffs plus the overlapping preferred-fifteen view; evidence populations overlap. Unavailable populations are not ties.","completed_metadata_receipt_sha256":"ae263e6da60ac20c35a22f3e8277804cfd5928df1248f09f3d547734d855a0c8","coverage_rows":10260,"final_custody_receipt_sha256":"39530f360348ed062c650176b56f9cb194987f827640305524aa191a562d8d24","fixtures":285,"forecast_as_of_utc":"2026-12-10T18:22:12.544733Z","immutable_issue_values_sha256":"e3faaa30454d5199218626bbf1f4a9208dd01f08236187bd35902b2beb39d30e","independent_recount_sha256":"e1b1e6f1102aee7b7dad330f214dabe7f19ae94eb0d450954b2ea7448fbfd90b","known_source_commit":"998e29945c4b666b3428c0f894f349b317a4430f","native_entry_gates_passed":12,"panels":36,"presentation_only_rendering_fix":{"new_href":"#view","old_href":"#board","original_issue_clocks_changed":false,"qualified_executable_changed":false,"receipt_sha256":"96786d578c65c0b216d8f89e0f60a4a63f137bfa2144fdd2e7933d438adc43dc","status":"PASS"},"private_candidate_grids_published":false,"production_completed_utc":"2026-12-10T17:40:16.933121Z","public_boundary_receipt_sha256":"3236eaf95edc56b2e6bcf4487fbaec97351df85ff89d87ff71a5f5eb0c3b2a90","public_files":[{"bytes":433,"path":"README.md","sha256":"82f4d5b543f75d8e79c77cc664cf3cca472d93b331fa6a3be89d9161d3621400"},{"bytes":1563901,"path":"coverage.csv","sha256":"24943436a07b846dfd7aed14b5188232b3e376bd14fafc36c97248a16215bf58"},{"bytes":10048829,"path":"data.json","sha256":"2ad9a217b1643ae033a2a1188047dc670f039e7a75aa6b98496a425a80ad6730"},{"bytes":10120899,"path":"index.html","sha256":"7487e2adc9d1eb17a3a5f6da737014eeeceb9a108326fbe68136428fbaccd43b"},{"bytes":11662,"path":"selected-issues.csv","sha256":"1e9120830bd5665f63195ab496b0e677c32420c0809b0de9f60608e9fcc4d840"}],"publication_commit_recorded_separately":true,"publication_reissues_forecasts":false,"publication_utc":"2026-12-10T19:52:57.513764+00:00","qualification_notice_sha256":"3cf8b2477c5d0ef1a53f822ce42b3894a02a7c28c41bc451c77cf2e3cb9d0170","research":{"current_leader_panels_changed":0,"current_panels":18,"historical_panels":18,"historical_targets_unchanged":true,"independent_forward_graded":0,"new_base_fits":0,"new_comparisons":2,"original_prior_144_summaries_preserved":true,"original_weekly_locks_preserved":true,"population_summaries":72,"retained_prior_comparisons":4,"selection_exposed":true,"total_additive_comparisons":6},"schema":"NFL_V16_R3_PUBLICATION_EVIDENCE_V1","scientific_receipt_sha256":"fa3505e47de39221f8cc4f8dc1c48eead857d29d44c26b45fc79b98097e354aa","selected_early_weekly_groups":10,"selected_early_weekly_picks":50,"selected_issued_by_market":{"spread":15,"total":15,"winner":30},"source_production":"20261210T172106Z-ad6e6d7c10","source_production_status":"VERIFIED_PARTIAL_RESUMABLE","status":"PASS","successor_owner_main_launched_by_preparation":false,"successor_package_sha256":"9eee895edfbde4f31d5537e4ecec4e26b604ad9b0816d8bd1a505334c89cf7de","successor_qualified_at_utc":"2026-12-10T19:51:48.908199+00:00"}
+{
+  "amended_total_1h": {
+    "alias": "NFL-V16-T-0bfe7e1141",
+    "control_correct": 110,
+    "correct": 122,
+    "direct": 104,
+    "fallback": 87,
+    "family": "Extra Trees",
+    "fixtures": 193,
+    "graded": 191,
+    "groups": [
+      "market information",
+      "rest",
+      "team form"
+    ],
+    "name": "Extra Trees policy",
+    "probability_comparable": false,
+    "rank": 1,
+    "source": "retained",
+    "wilson_high": 0.7035129236798645,
+    "wilson_low": 0.5685031057667949
+  },
+  "corrected_panel_summary_sha256": "60716a52ac94359ef6fd74840589eb1a53e5c87f82244b3c9a6e7f3e457160f2",
+  "coverage_changes_separate": true,
+  "coverage_rows": 10260,
+  "dashboard_verification_sha256": "1fbdb4c0b6f51d2fb59fe2d515d2c6b348d72f3d87f42ddd42aaccc59ce10bcd",
+  "finals": 193,
+  "fixture_count": 285,
+  "fixtures": 285,
+  "forecast_as_of_utc": "2026-12-10T20:58:48.494203Z",
+  "market_cutoff_cells": 6840,
+  "original_current_issues": 60,
+  "panels": 36,
+  "private_candidate_grids_published": false,
+  "private_tokens_checked": 13331,
+  "production_completed_utc": "2026-12-10T21:05:37.886893Z",
+  "public_files": [
+    {
+      "bytes": 433,
+      "path": "README.md",
+      "sha256": "82f4d5b543f75d8e79c77cc664cf3cca472d93b331fa6a3be89d9161d3621400"
+    },
+    {
+      "bytes": 1563901,
+      "path": "coverage.csv",
+      "sha256": "0dcb653415b64da03a03810765ba3ff110aba02357e4494b4c7baf156be581ea"
+    },
+    {
+      "bytes": 11447322,
+      "path": "data.json",
+      "sha256": "8136f50abc161a835763de1f2b31b11ab85bac0ea3bcf6469327bc840481b6e4"
+    },
+    {
+      "bytes": 11875970,
+      "path": "index.html",
+      "sha256": "9e34b1dea2b27c4fcaed426b668f78e272af9e0f0ba8030f62d9244f8bc5408d"
+    },
+    {
+      "bytes": 11663,
+      "path": "selected-issues.csv",
+      "sha256": "07b0c552a57376b66b4bbcdea4c847e10010405ada5015a89a8ef7cb3ffba594"
+    }
+  ],
+  "publication_reissues_forecasts": false,
+  "publication_utc": "2026-12-10T21:27:47.345015Z",
+  "repricing_calculated_utc": "2026-12-10T21:44:56.055670+00:00",
+  "return_manifest_sha256": "9d2a01ba3c4f531852cad2eebef3397474c5e438e839b03ab22998df6494491f",
+  "revision": "Combined reviewed model rerank and amended contract replays",
+  "schema": "NFL_V16_R4_PUBLICATION_RECEIPT",
+  "selected_public_issues": 110,
+  "source_commit": "fc7ce76c1337f5134642fae07dc613fb46087952",
+  "source_production": "20261210T204228Z-9cb6a91cd0",
+  "source_receiving_test_sha256": "7efb98df6acd43058c3f7877b73870dd1d72667e417d8b44414b812f62687370",
+  "status": "PASS",
+  "team_logos_bundled": 32,
+  "weekly_selected_issues": 50
+}

@@ -1,0 +1,89 @@
+{
+  "corrected_cutoff_review": {
+    "calculated_at": "2026-12-10T21:44:56.055670+00:00",
+    "earlier_only_fit_states": 3091,
+    "edition": "NFL_V16_REGISTERED_R4_CORRECTED_CUTOFF_REPLAY",
+    "grade_label": "Retrospective season validation, chronological out-of-week fitting, same observed Kalshi contracts and fixed control",
+    "historical_panel_count": 36,
+    "independent_forward_graded": 0,
+    "net_grades_added_across_overlapping_views": 177,
+    "new_model_leader_panels": 0,
+    "new_model_top_five_panels": 0,
+    "new_settings_per_market": 12,
+    "nonempty_panel_count": 35,
+    "observed_eligible_only": true,
+    "official_finals": 193,
+    "preview_label": "Dated pregame calculation from authenticated saved book. Separate original issues retain their true times.",
+    "preview_panel_count": 36,
+    "selection_completed_at": "2026-12-10T21:45:25.474937+00:00",
+    "selection_exposed": true,
+    "source_run": "20261210T204228Z-9cb6a91cd0"
+  },
+  "one_hour_totals": {
+    "corrected_leader": {
+      "alias": "NFL-V16-T-0bfe7e1141",
+      "control_correct": 110,
+      "correct": 122,
+      "direct": 104,
+      "direct_correct": 70,
+      "fallback": 87,
+      "fallback_correct": 52,
+      "family": "Extra Trees",
+      "feature_groups": [
+        "market information",
+        "rest",
+        "team form"
+      ],
+      "graded": 191,
+      "independent_forward_graded": 0,
+      "name": "Extra Trees policy",
+      "probability_comparable": false,
+      "selection_exposed": true,
+      "source": "retained"
+    },
+    "matched_control_correct": 110,
+    "new_best": {
+      "alias": "NFL-V16-T-4046de0162",
+      "correct": 109,
+      "direct": 139,
+      "direct_correct": 80,
+      "fallback": 52,
+      "fallback_correct": 29,
+      "graded": 191,
+      "probability_comparable": true,
+      "source": "new"
+    },
+    "original_leader_regraded": {
+      "alias": "NFL-V16-T-d12aca3ba6",
+      "correct": 117,
+      "direct": 52,
+      "graded": 191
+    },
+    "ungraded": 2,
+    "weekly_locked": {
+      "basis": "Original earlier-only weekly policy election and lock; replay on amended contracts; independent issues graded separately",
+      "control_correct": 110,
+      "correct": 111,
+      "graded": 191
+    }
+  },
+  "original_one_hour_test": {
+    "control_correct": 106,
+    "cutoff": "T1H",
+    "earlier_only_fitted_states": 111,
+    "gains_vs_incumbent": 12,
+    "graded": 185,
+    "incumbent_correct": 122,
+    "independent_forward_graded": 0,
+    "losses_vs_incumbent": 25,
+    "new_candidate_settings": 12,
+    "qualification_sha256": "b60ac2ca0ebbc7c23af47bd4e23de1d45289868722351f4f819d40b95c11f51a",
+    "receiving_market": "NFL totals",
+    "schema": "NFL_V16_R4_PUBLIC_FINDINGS",
+    "selection_exposed": true,
+    "source_production": "20261210T204228Z-9cb6a91cd0",
+    "study_scope": "One-hour native totals on the original 185 matched games in the 193-final snapshot, before subsequent source repairs.",
+    "top_new_correct": 109
+  },
+  "panel_review_sha256": "60716a52ac94359ef6fd74840589eb1a53e5c87f82244b3c9a6e7f3e457160f2"
+}
