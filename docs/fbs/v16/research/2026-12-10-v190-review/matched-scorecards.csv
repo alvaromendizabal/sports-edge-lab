@@ -1,0 +1,36 @@
+cohort,cutoff,cutoff_label,market,official_finals,graded,model_correct,kalshi_correct,model_accuracy,kalshi_accuracy,missing,distinct_complete_ballots,complete_policies,top_five_available,exact_time_verified,full_menu_certified,positive_size_verified,selection_exposed,independent_graded
+primary,t5d,T−5 days,spread,901,549,301,286,0.54826958,0.52094718,352,284,367,5,0,0,549,True,0
+primary,t5d,T−5 days,total,901,647,352,313,0.54404946,0.48377125,254,304,368,5,0,0,647,True,0
+primary,t5d,T−5 days,winner,901,0,,0,,,901,0,0,0,0,0,0,True,0
+primary,t1d,T−1 day,spread,901,890,499,481,0.56067416,0.54044944,11,323,367,5,0,0,294,True,0
+primary,t1d,T−1 day,total,901,890,491,462,0.55168539,0.51910112,11,323,368,5,0,0,346,True,0
+primary,t1d,T−1 day,winner,901,830,639,631,0.76987952,0.76024096,71,286,367,5,0,0,0,True,0
+primary,t1h,At or before T−1 hour,spread,901,899,524,514,0.58286986,0.57174638,2,320,367,5,0,0,297,True,0
+primary,t1h,At or before T−1 hour,total,901,899,491,469,0.5461624,0.52169077,2,329,368,5,0,0,353,True,0
+primary,t1h,At or before T−1 hour,winner,901,841,649,644,0.77170036,0.76575505,60,289,367,5,0,0,0,True,0
+primary,t45m,At or before T−45 minutes,spread,901,899,516,498,0.57397108,0.55394883,2,328,367,5,0,0,601,True,0
+primary,t45m,At or before T−45 minutes,total,901,899,485,458,0.53948832,0.50945495,2,331,368,5,0,0,733,True,0
+primary,t45m,At or before T−45 minutes,winner,901,841,649,644,0.77170036,0.76575505,60,292,367,5,0,0,0,True,0
+primary,t30m,At or before T−30 minutes,spread,901,899,515,503,0.57285873,0.55951057,2,326,367,5,0,0,430,True,0
+primary,t30m,At or before T−30 minutes,total,901,899,487,458,0.54171301,0.50945495,2,335,368,5,0,0,550,True,0
+primary,t30m,At or before T−30 minutes,winner,901,841,649,646,0.77170036,0.76813317,60,304,367,5,0,0,0,True,0
+primary,before15,Strictly before T−15,spread,901,900,524,506,0.58222222,0.56222222,1,330,367,5,0,0,602,True,0
+primary,before15,Strictly before T−15,total,901,900,485,453,0.53888889,0.50333333,1,334,368,5,0,0,722,True,0
+primary,before15,Strictly before T−15,winner,901,841,649,646,0.77170036,0.76813317,60,306,367,5,0,0,0,True,0
+primary,exact,Exact native T−15,spread,901,897,498,458,0.55518395,0.51059086,4,306,367,5,897,658,0,True,0
+primary,exact,Exact native T−15,total,901,892,485,444,0.54372197,0.49775785,9,312,368,5,892,606,0,True,0
+primary,exact,Exact native T−15,winner,901,816,623,620,0.76348039,0.75980392,85,279,367,5,816,816,0,True,0
+primary,t5m,At or before T−5 minutes,spread,901,901,497,461,0.55160932,0.51165372,0,327,367,5,0,292,500,True,0
+primary,t5m,At or before T−5 minutes,total,901,901,475,448,0.52719201,0.49722531,0,325,368,5,0,199,613,True,0
+primary,t5m,At or before T−5 minutes,winner,901,852,657,654,0.77112676,0.76760563,49,294,367,5,0,815,0,True,0
+primary,preferred15,Preferred T−15,spread,901,901,498,460,0.5527192,0.51054384,0,313,367,5,897,658,2,True,0
+primary,preferred15,Preferred T−15,total,901,901,486,447,0.53940067,0.49611543,0,312,368,5,892,606,2,True,0
+primary,preferred15,Preferred T−15,winner,901,852,657,654,0.77112676,0.76760563,49,286,367,5,816,816,0,True,0
+opposing_yes,t5d,T−5 days,winner,901,675,511,509,0.75703704,0.75407407,226,281,367,5,0,0,646,True,0
+opposing_yes,t1d,T−1 day,winner,901,749,573,561,0.76502003,0.74899866,152,285,367,5,0,0,704,True,0
+opposing_yes,t1h,At or before T−1 hour,winner,901,759,579,574,0.76284585,0.75625823,142,299,367,5,0,0,711,True,0
+opposing_yes,t45m,At or before T−45 minutes,winner,901,759,579,574,0.76284585,0.75625823,142,298,367,5,0,0,712,True,0
+opposing_yes,t30m,At or before T−30 minutes,winner,901,759,578,575,0.76152833,0.75757576,142,299,367,5,0,0,712,True,0
+opposing_yes,before15,Strictly before T−15,winner,901,761,580,577,0.76215506,0.75821288,140,297,367,5,0,0,710,True,0
+opposing_yes,exact,Exact native T−15,winner,901,0,,0,,,901,0,0,0,0,0,0,True,0
+opposing_yes,t5m,At or before T−5 minutes,winner,901,761,580,576,0.76215506,0.75689882,140,300,367,5,0,0,715,True,0

@@ -1,0 +1,11 @@
+{
+  "executable_sha256": "8fea338bab3d6beca1904e3bed2ebdf6a94c0c1bd5daa43a6740130385b72eb5",
+  "owner_started": false,
+  "public_data_sha256": "09c954f8cc15287ddcb7ff9ddabf8ac936fc02cd44fc58ef25ba4c394e82f30c",
+  "registry_sha256": "c6d707b8d1c6530db52c819e2223494ed5a379b8905440611186d4519a668f90",
+  "release": "V190",
+  "report_path": "docs/fbs/v16/research/2026-12-10-v190-review/",
+  "schema": "fbs.v190.public-research-pointer.v1",
+  "source_board_commit": "1a2b245c9677333d7a1957741ea6ff1b54e55809",
+  "source_checked_utc": "2026-12-10T18:59:20.463420+00:00"
+}

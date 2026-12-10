@@ -1,0 +1,3 @@
+cohort,cutoff,market,prior_graded,current_graded,prior_model_correct,current_model_correct,prior_kalshi_correct,current_kalshi_correct,prior_policy_ref,current_policy_ref,counts_scope
+opposing_yes,t5d,winner,674,675,510,511,508,509,policy-c97fe22f8415,policy-c97fe22f8415,Each edition's sealed target population; target changes are shown explicitly
+opposing_yes,t1d,winner,749,749,571,573,561,561,policy-596a03b621af,policy-b5333897ba22,Each edition's sealed target population; target changes are shown explicitly

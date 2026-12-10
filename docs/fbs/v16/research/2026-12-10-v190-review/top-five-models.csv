@@ -1,0 +1,166 @@
+cohort,cutoff,market,rank,policy_ref,policy_name,correct,graded,kalshi_correct,accuracy,direct,fallback,direct_correct,fallback_correct,brier,model_only,kalshi_only,both_correct,both_wrong,selection_exposed,independent_graded
+primary,t5d,spread,1,policy-9913c5149b3e,Reviewed football policy · 9B3E,301,549,286,0.54826958,486,63,271,30,0.24924319,71,56,230,192,True,0
+primary,t5d,spread,2,policy-c2476bf85534,Reviewed football policy · 5534,299,549,286,0.54462659,486,63,269,30,0.24905372,91,78,208,172,True,0
+primary,t5d,spread,3,policy-dec21f9ad7a2,Reviewed football policy · D7A2,299,549,286,0.54462659,281,268,157,142,0.24998492,54,41,245,209,True,0
+primary,t5d,spread,4,policy-357b70be7670,Linear football policy · 7670,298,549,286,0.5428051,271,278,146,152,0.26312431,70,58,228,193,True,0
+primary,t5d,spread,5,policy-eb7a886d0004,Linear football policy · 0004,298,549,286,0.5428051,549,0,298,0,,140,128,158,123,True,0
+primary,t5d,total,1,policy-3bf17217c4e1,Linear football policy · C4E1,352,647,313,0.54404946,515,132,286,66,0.24922815,165,126,187,169,True,0
+primary,t5d,total,2,policy-414772487878,Reviewed football policy · 7878,351,647,313,0.54250386,559,88,308,43,0.24974363,241,203,110,93,True,0
+primary,t5d,total,3,policy-081a099d6fce,Gradient-boosted policy · 6FCE,350,647,313,0.54095827,515,132,284,66,0.24895284,155,118,195,179,True,0
+primary,t5d,total,4,policy-5b5cabca3b03,Reviewed football policy · 3B03,349,647,313,0.53941267,559,88,306,43,0.24976693,219,183,130,115,True,0
+primary,t5d,total,5,policy-467a5e271876,Gradient-boosted policy · 1876,349,647,313,0.53941267,515,132,283,66,0.25176711,171,135,178,163,True,0
+primary,t1d,spread,1,policy-eca6f01950f9,Market-informed policy · 50F9,499,890,481,0.56067416,580,310,295,204,0.25612543,154,136,345,255,True,0
+primary,t1d,spread,2,policy-545ceb385012,Linear football policy · 5012,498,890,481,0.55955056,580,310,294,204,0.26888464,157,140,341,252,True,0
+primary,t1d,spread,3,policy-9947670625c3,Gradient-boosted policy · 25C3,496,890,481,0.55730337,791,99,430,66,0.24215732,132,117,364,277,True,0
+primary,t1d,spread,4,policy-f0adf0fa5730,Tree-ensemble policy · 5730,496,890,481,0.55730337,580,310,292,204,0.26537233,150,135,346,259,True,0
+primary,t1d,spread,5,policy-fc63a1e61e9d,Reviewed football policy · 1E9D,495,890,481,0.55617978,782,108,425,70,0.24181213,95,81,400,314,True,0
+primary,t1d,total,1,policy-414772487878,Reviewed football policy · 7878,491,890,462,0.55168539,791,99,440,51,0.24853392,179,150,312,249,True,0
+primary,t1d,total,2,policy-0a4badee90fc,Reviewed football policy · 90FC,490,890,462,0.5505618,791,99,439,51,0.24801027,170,142,320,258,True,0
+primary,t1d,total,3,policy-f97d758aec74,Reviewed football policy · EC74,485,890,462,0.54494382,791,99,434,51,0.24773817,162,139,323,266,True,0
+primary,t1d,total,4,policy-8f532c450123,Reviewed football policy · 0123,483,890,462,0.54269663,791,99,432,51,0.24813811,148,127,335,280,True,0
+primary,t1d,total,5,policy-5b5cabca3b03,Reviewed football policy · 3B03,482,890,462,0.54157303,791,99,431,51,0.24862362,166,146,316,262,True,0
+primary,t1d,winner,1,policy-596a03b621af,Linear football policy · 21AF,639,830,631,0.76987952,66,764,36,603,0.16355188,19,11,620,180,True,0
+primary,t1d,winner,2,policy-b094e2793f5b,Tree-ensemble policy · 3F5B,639,830,631,0.76987952,66,764,36,603,0.1638403,19,11,620,180,True,0
+primary,t1d,winner,3,policy-3f106457c158,Linear football policy · C158,639,830,631,0.76987952,66,764,36,603,0.1640395,17,9,622,182,True,0
+primary,t1d,winner,4,policy-299b856ffb3f,Linear football policy · FB3F,638,830,631,0.7686747,66,764,35,603,0.16554849,19,12,619,180,True,0
+primary,t1d,winner,5,policy-511f325f5719,Linear football policy · 5719,638,830,631,0.7686747,830,0,638,0,0.16503943,19,12,619,180,True,0
+primary,t1h,spread,1,policy-9ff1fb85bfe1,Tree-ensemble policy · BFE1,524,899,514,0.58286986,387,512,215,309,0.23923072,86,76,438,299,True,0
+primary,t1h,spread,2,policy-74cacf9d7203,Tree-ensemble policy · 7203,522,899,514,0.58064516,899,0,522,0,0.24048136,136,128,386,249,True,0
+primary,t1h,spread,3,policy-3b5cb95e3cb3,Tree-ensemble policy · 3CB3,519,899,514,0.57730812,899,0,519,0,,136,131,383,249,True,0
+primary,t1h,spread,4,policy-c422eca0924c,Tree-ensemble policy · 924C,519,899,514,0.57730812,899,0,519,0,0.23959227,114,109,405,271,True,0
+primary,t1h,spread,5,policy-ce72500bc78f,Reviewed football policy · C78F,519,899,514,0.57730812,643,256,379,140,0.24010902,33,28,486,352,True,0
+primary,t1h,total,1,policy-7ccf404e79bd,Linear football policy · 79BD,491,899,469,0.5461624,538,361,286,205,0.24976686,141,119,350,289,True,0
+primary,t1h,total,2,policy-492de98385c5,Reviewed football policy · 85C5,489,899,469,0.54393771,598,301,339,150,0.24633319,50,30,439,380,True,0
+primary,t1h,total,3,policy-5ab054f8d6d7,Linear football policy · D6D7,486,899,469,0.54060067,899,0,486,0,0.24809319,199,182,287,231,True,0
+primary,t1h,total,4,policy-831fe0190148,Reviewed football policy · 0148,485,899,469,0.53948832,598,301,335,150,0.24717934,37,21,448,393,True,0
+primary,t1h,total,5,policy-a25632562b82,Reviewed football policy · 2B82,485,899,469,0.53948832,899,0,485,0,0.24831199,35,19,450,395,True,0
+primary,t1h,winner,1,policy-bc1159c01c22,Forecast ensemble · 1C22,649,841,644,0.77170036,835,6,644,5,0.16259418,14,9,635,183,True,0
+primary,t1h,winner,2,policy-a09e1e2ef362,Tree-ensemble policy · F362,648,841,644,0.7705113,27,814,18,630,0.16183334,6,2,642,191,True,0
+primary,t1h,winner,3,policy-b094e2793f5b,Tree-ensemble policy · 3F5B,648,841,644,0.7705113,72,769,42,606,0.16295151,16,12,632,181,True,0
+primary,t1h,winner,4,policy-f0adf0fa5730,Tree-ensemble policy · 5730,647,841,644,0.76932224,40,801,25,622,0.16116393,5,2,642,192,True,0
+primary,t1h,winner,5,policy-af65e0cd7096,Market-informed policy · 7096,647,841,644,0.76932224,841,0,647,0,,16,13,631,181,True,0
+primary,t45m,spread,1,policy-74cacf9d7203,Tree-ensemble policy · 7203,516,899,498,0.57397108,899,0,516,0,0.24215887,153,135,363,248,True,0
+primary,t45m,spread,2,policy-c422eca0924c,Tree-ensemble policy · 924C,514,899,498,0.57174638,899,0,514,0,0.24120044,139,123,375,262,True,0
+primary,t45m,spread,3,policy-1be1e12aea84,Tree-ensemble policy · EA84,513,899,498,0.57063404,899,0,513,0,0.24138641,82,67,431,319,True,0
+primary,t45m,spread,4,policy-414772487878,Reviewed football policy · 7878,513,899,498,0.57063404,800,99,450,63,0.24537516,129,114,384,272,True,0
+primary,t45m,spread,5,policy-5b5cabca3b03,Reviewed football policy · 3B03,512,899,498,0.56952169,800,99,449,63,0.24518032,118,104,394,283,True,0
+primary,t45m,total,1,policy-9c40591a2b6d,Reviewed football policy · 2B6D,485,899,458,0.53948832,800,99,437,48,0.25145658,189,162,296,252,True,0
+primary,t45m,total,2,policy-0d52435030e6,Reviewed football policy · 30E6,484,899,458,0.53837597,800,99,436,48,0.25215669,192,166,292,249,True,0
+primary,t45m,total,3,policy-48b213dda1ec,Reviewed football policy · A1EC,483,899,458,0.53726363,800,99,435,48,0.25251406,188,163,295,253,True,0
+primary,t45m,total,4,policy-ffdc591fe692,Reviewed football policy · E692,482,899,458,0.53615128,899,0,482,0,0.24888743,76,52,406,365,True,0
+primary,t45m,total,5,policy-69a3453343ed,Reviewed football policy · 43ED,481,899,458,0.53503893,800,99,433,48,0.25228674,188,165,293,253,True,0
+primary,t45m,winner,1,policy-bc1159c01c22,Forecast ensemble · 1C22,649,841,644,0.77170036,835,6,644,5,0.16259863,14,9,635,183,True,0
+primary,t45m,winner,2,policy-a09e1e2ef362,Tree-ensemble policy · F362,648,841,644,0.7705113,27,814,18,630,0.16183928,6,2,642,191,True,0
+primary,t45m,winner,3,policy-b094e2793f5b,Tree-ensemble policy · 3F5B,648,841,644,0.7705113,72,769,42,606,0.16295745,16,12,632,181,True,0
+primary,t45m,winner,4,policy-780466caa853,Reviewed football policy · A853,648,841,644,0.7705113,753,88,569,79,0.16312087,5,1,643,192,True,0
+primary,t45m,winner,5,policy-414772487878,Reviewed football policy · 7878,648,841,644,0.7705113,753,88,569,79,0.16358689,8,4,640,189,True,0
+primary,t30m,spread,1,policy-1be1e12aea84,Tree-ensemble policy · EA84,515,899,503,0.57285873,899,0,515,0,0.24164,83,71,432,313,True,0
+primary,t30m,spread,2,policy-74cacf9d7203,Tree-ensemble policy · 7203,514,899,503,0.57174638,899,0,514,0,0.24243022,153,142,361,243,True,0
+primary,t30m,spread,3,policy-9ff1fb85bfe1,Tree-ensemble policy · BFE1,512,899,503,0.56952169,391,508,218,294,0.24077484,89,80,423,307,True,0
+primary,t30m,spread,4,policy-c422eca0924c,Tree-ensemble policy · 924C,511,899,503,0.56840934,899,0,511,0,0.24142842,133,125,378,263,True,0
+primary,t30m,spread,5,policy-3b5cb95e3cb3,Tree-ensemble policy · 3CB3,510,899,503,0.567297,899,0,510,0,,154,147,356,242,True,0
+primary,t30m,total,1,policy-0d52435030e6,Reviewed football policy · 30E6,487,899,458,0.54171301,800,99,438,49,0.25173912,192,163,295,249,True,0
+primary,t30m,total,2,policy-9c40591a2b6d,Reviewed football policy · 2B6D,486,899,458,0.54060067,800,99,437,49,0.25096498,190,162,296,251,True,0
+primary,t30m,total,3,policy-48b213dda1ec,Reviewed football policy · A1EC,484,899,458,0.53837597,800,99,435,49,0.25213942,190,164,294,251,True,0
+primary,t30m,total,4,policy-d46eb0635456,Linear football policy · 5456,480,899,458,0.53392659,899,0,480,0,0.2487747,143,121,337,298,True,0
+primary,t30m,total,5,policy-1f02531b9194,Reviewed football policy · 9194,479,899,458,0.53281424,785,114,421,58,0.24858873,131,110,348,310,True,0
+primary,t30m,winner,1,policy-bc1159c01c22,Forecast ensemble · 1C22,649,841,646,0.77170036,835,6,644,5,0.1625857,12,9,637,183,True,0
+primary,t30m,winner,2,policy-b094e2793f5b,Tree-ensemble policy · 3F5B,649,841,646,0.77170036,69,772,41,608,0.16262799,14,11,635,181,True,0
+primary,t30m,winner,3,policy-dec21f9ad7a2,Reviewed football policy · D7A2,648,841,646,0.7705113,722,119,548,100,0.16287599,4,2,644,191,True,0
+primary,t30m,winner,4,policy-0ca13b4dd0ce,Tree-ensemble policy · D0CE,647,841,646,0.76932224,841,0,647,0,0.16339372,8,7,639,187,True,0
+primary,t30m,winner,5,policy-a09e1e2ef362,Tree-ensemble policy · F362,647,841,646,0.76932224,25,816,17,630,0.16179075,3,2,644,192,True,0
+primary,before15,spread,1,policy-1be1e12aea84,Tree-ensemble policy · EA84,524,900,506,0.58222222,900,0,524,0,0.24144063,85,67,439,309,True,0
+primary,before15,spread,2,policy-74cacf9d7203,Tree-ensemble policy · 7203,517,900,506,0.57444444,900,0,517,0,0.24250075,154,143,363,240,True,0
+primary,before15,spread,3,policy-c422eca0924c,Tree-ensemble policy · 924C,514,900,506,0.57111111,900,0,514,0,0.24127047,133,125,381,261,True,0
+primary,before15,spread,4,policy-3b5cb95e3cb3,Tree-ensemble policy · 3CB3,512,900,506,0.56888889,900,0,512,0,,152,146,360,242,True,0
+primary,before15,spread,5,policy-331327d4a98e,Tree-ensemble policy · A98E,512,900,506,0.56888889,900,0,512,0,0.24189714,146,140,366,248,True,0
+primary,before15,total,1,policy-9c40591a2b6d,Reviewed football policy · 2B6D,485,900,453,0.53888889,801,99,436,49,0.2512296,189,157,296,258,True,0
+primary,before15,total,2,policy-0d52435030e6,Reviewed football policy · 30E6,484,900,453,0.53777778,801,99,435,49,0.25198427,192,161,292,255,True,0
+primary,before15,total,3,policy-48b213dda1ec,Reviewed football policy · A1EC,483,900,453,0.53666667,801,99,434,49,0.25236795,191,161,292,256,True,0
+primary,before15,total,4,policy-d46eb0635456,Linear football policy · 5456,479,900,453,0.53222222,900,0,479,0,0.24872795,140,114,339,307,True,0
+primary,before15,total,5,policy-67d155fc7103,Linear football policy · 7103,479,900,453,0.53222222,900,0,479,0,0.24913523,188,162,291,259,True,0
+primary,before15,winner,1,policy-bc1159c01c22,Forecast ensemble · 1C22,649,841,646,0.77170036,835,6,644,5,0.16253088,12,9,637,183,True,0
+primary,before15,winner,2,policy-b094e2793f5b,Tree-ensemble policy · 3F5B,649,841,646,0.77170036,69,772,41,608,0.16263676,14,11,635,181,True,0
+primary,before15,winner,3,policy-dec21f9ad7a2,Reviewed football policy · D7A2,648,841,646,0.7705113,722,119,548,100,0.16289555,4,2,644,191,True,0
+primary,before15,winner,4,policy-0ca13b4dd0ce,Tree-ensemble policy · D0CE,647,841,646,0.76932224,841,0,647,0,0.16340072,8,7,639,187,True,0
+primary,before15,winner,5,policy-a09e1e2ef362,Tree-ensemble policy · F362,647,841,646,0.76932224,25,816,17,630,0.16179952,3,2,644,192,True,0
+primary,exact,spread,1,policy-c422eca0924c,Tree-ensemble policy · 924C,498,897,458,0.55518395,897,0,498,0,0.24650765,178,138,320,261,True,0
+primary,exact,spread,2,policy-3b5cb95e3cb3,Tree-ensemble policy · 3CB3,494,897,458,0.55072464,897,0,494,0,,200,164,294,239,True,0
+primary,exact,spread,3,policy-74cacf9d7203,Tree-ensemble policy · 7203,494,897,458,0.55072464,897,0,494,0,0.24682792,198,162,296,241,True,0
+primary,exact,spread,4,policy-331327d4a98e,Tree-ensemble policy · A98E,492,897,458,0.54849498,897,0,492,0,0.24680534,193,159,299,246,True,0
+primary,exact,spread,5,policy-b2ed1d1326ca,Tree-ensemble policy · 26CA,492,897,458,0.54849498,874,23,477,15,0.24793901,197,163,295,242,True,0
+primary,exact,total,1,policy-4610e2576413,Linear football policy · 6413,485,892,444,0.54372197,793,99,433,52,0.24925461,205,164,280,243,True,0
+primary,exact,total,2,policy-5c1f2e093f9b,Linear football policy · 3F9B,481,892,444,0.53923767,793,99,429,52,0.24859562,166,129,315,282,True,0
+primary,exact,total,3,policy-d1132252ce22,Linear football policy · CE22,481,892,444,0.53923767,793,99,429,52,0.24886167,176,139,305,272,True,0
+primary,exact,total,4,policy-dfa5aa25085c,Market-informed policy · 085C,475,892,444,0.53251121,793,99,423,52,0.25132793,204,173,271,244,True,0
+primary,exact,total,5,policy-99c4f0a43bd5,Tree-ensemble policy · 3BD5,474,892,444,0.53139013,892,0,474,0,0.24987826,194,164,280,254,True,0
+primary,exact,winner,1,policy-806c803379ef,Tree-ensemble policy · 79EF,623,816,620,0.76348039,41,775,26,597,0.16716244,9,6,614,187,True,0
+primary,exact,winner,2,policy-bc1159c01c22,Forecast ensemble · 1C22,623,816,620,0.76348039,809,7,617,6,0.16742622,13,10,610,183,True,0
+primary,exact,winner,3,policy-153a7c32d3b1,Reviewed football policy · D3B1,623,816,620,0.76348039,737,79,553,70,0.17099842,11,8,612,185,True,0
+primary,exact,winner,4,policy-b094e2793f5b,Tree-ensemble policy · 3F5B,622,816,620,0.7622549,75,741,44,578,0.16784924,14,12,608,182,True,0
+primary,exact,winner,5,policy-0ca13b4dd0ce,Tree-ensemble policy · D0CE,621,816,620,0.76102941,816,0,621,0,0.16834927,8,7,613,188,True,0
+primary,t5m,spread,1,policy-74cacf9d7203,Tree-ensemble policy · 7203,497,901,461,0.55160932,901,0,497,0,0.24756969,201,165,296,239,True,0
+primary,t5m,spread,2,policy-c422eca0924c,Tree-ensemble policy · 924C,496,901,461,0.55049945,901,0,496,0,0.24722534,178,143,318,262,True,0
+primary,t5m,spread,3,policy-3b5cb95e3cb3,Tree-ensemble policy · 3CB3,492,901,461,0.54605993,901,0,492,0,,200,169,292,240,True,0
+primary,t5m,spread,4,policy-b2ed1d1326ca,Tree-ensemble policy · 26CA,491,901,461,0.54495006,883,18,481,10,0.24842462,198,168,293,242,True,0
+primary,t5m,spread,5,policy-331327d4a98e,Tree-ensemble policy · A98E,490,901,461,0.54384018,901,0,490,0,0.24762726,194,165,296,246,True,0
+primary,t5m,total,1,policy-ee4f2c40d34f,Reviewed football policy · D34F,475,901,448,0.52719201,790,111,415,60,,185,158,290,268,True,0
+primary,t5m,total,2,policy-99c4f0a43bd5,Tree-ensemble policy · 3BD5,474,901,448,0.52608213,901,0,474,0,0.25098634,199,173,275,254,True,0
+primary,t5m,total,3,policy-ca6207b9578b,Tree-ensemble policy · 578B,473,901,448,0.52497225,901,0,473,0,,283,258,190,170,True,0
+primary,t5m,total,4,policy-cf84f9eb93f7,Tree-ensemble policy · 93F7,473,901,448,0.52497225,881,20,460,13,0.25220699,208,183,265,245,True,0
+primary,t5m,total,5,policy-5ab054f8d6d7,Linear football policy · D6D7,473,901,448,0.52497225,901,0,473,0,0.25030009,214,189,259,239,True,0
+primary,t5m,winner,1,policy-806c803379ef,Tree-ensemble policy · 79EF,657,852,654,0.77112676,41,811,26,631,0.16199264,9,6,648,189,True,0
+primary,t5m,winner,2,policy-bc1159c01c22,Forecast ensemble · 1C22,657,852,654,0.77112676,844,8,650,7,0.16207128,13,10,644,185,True,0
+primary,t5m,winner,3,policy-b094e2793f5b,Tree-ensemble policy · 3F5B,656,852,654,0.76995305,75,777,44,612,0.16265042,14,12,642,184,True,0
+primary,t5m,winner,4,policy-153a7c32d3b1,Reviewed football policy · D3B1,656,852,654,0.76995305,760,92,573,83,0.16539831,10,8,646,188,True,0
+primary,t5m,winner,5,policy-0ca13b4dd0ce,Tree-ensemble policy · D0CE,655,852,654,0.76877934,852,0,655,0,0.16324396,8,7,647,190,True,0
+primary,preferred15,spread,1,policy-c422eca0924c,Tree-ensemble policy · 924C,498,901,460,0.5527192,901,0,498,0,0.24668581,178,140,320,263,True,0
+primary,preferred15,spread,2,policy-3b5cb95e3cb3,Tree-ensemble policy · 3CB3,494,901,460,0.54827969,901,0,494,0,,200,166,294,241,True,0
+primary,preferred15,spread,3,policy-74cacf9d7203,Tree-ensemble policy · 7203,494,901,460,0.54827969,901,0,494,0,0.24714911,198,164,296,243,True,0
+primary,preferred15,spread,4,policy-331327d4a98e,Tree-ensemble policy · A98E,492,901,460,0.54605993,901,0,492,0,0.24707311,193,161,299,248,True,0
+primary,preferred15,spread,5,policy-b2ed1d1326ca,Tree-ensemble policy · 26CA,492,901,460,0.54605993,878,23,477,15,0.2482973,197,165,295,244,True,0
+primary,preferred15,total,1,policy-4610e2576413,Linear football policy · 6413,486,901,447,0.53940067,802,99,434,52,0.24892543,207,168,279,247,True,0
+primary,preferred15,total,2,policy-f8d89c68c635,Linear football policy · C635,479,901,447,0.53163152,802,99,427,52,0.24956154,200,168,279,254,True,0
+primary,preferred15,total,3,policy-99c4f0a43bd5,Tree-ensemble policy · 3BD5,479,901,447,0.53163152,901,0,479,0,0.24991658,197,165,282,257,True,0
+primary,preferred15,total,4,policy-081a099d6fce,Gradient-boosted policy · 6FCE,478,901,447,0.53052164,802,99,426,52,0.24998727,162,131,316,292,True,0
+primary,preferred15,total,5,policy-e607eba2abea,Market-informed policy · ABEA,478,901,447,0.53052164,802,99,426,52,0.2507488,221,190,257,233,True,0
+primary,preferred15,winner,1,policy-806c803379ef,Tree-ensemble policy · 79EF,657,852,654,0.77112676,41,811,26,631,0.16199264,9,6,648,189,True,0
+primary,preferred15,winner,2,policy-bc1159c01c22,Forecast ensemble · 1C22,657,852,654,0.77112676,844,8,650,7,0.16207128,13,10,644,185,True,0
+primary,preferred15,winner,3,policy-b094e2793f5b,Tree-ensemble policy · 3F5B,656,852,654,0.76995305,75,777,44,612,0.16265042,14,12,642,184,True,0
+primary,preferred15,winner,4,policy-153a7c32d3b1,Reviewed football policy · D3B1,656,852,654,0.76995305,760,92,573,83,0.16539831,10,8,646,188,True,0
+primary,preferred15,winner,5,policy-0ca13b4dd0ce,Tree-ensemble policy · D0CE,655,852,654,0.76877934,852,0,655,0,0.16324396,8,7,647,190,True,0
+opposing_yes,t5d,winner,1,policy-c97fe22f8415,Tree-ensemble policy · 8415,511,675,509,0.75703704,675,0,511,0,0.16792983,6,4,505,160,True,0
+opposing_yes,t5d,winner,2,policy-1f02531b9194,Reviewed football policy · 9194,511,675,509,0.75703704,563,112,413,98,0.16799763,4,2,507,162,True,0
+opposing_yes,t5d,winner,3,policy-e607eba2abea,Market-informed policy · ABEA,511,675,509,0.75703704,531,144,384,127,0.17148641,11,9,500,155,True,0
+opposing_yes,t5d,winner,4,policy-9ff1fb85bfe1,Tree-ensemble policy · BFE1,510,675,509,0.75555556,11,664,8,502,0.16683151,3,2,507,163,True,0
+opposing_yes,t5d,winner,5,policy-cb09347970db,Reviewed football policy · 70DB,510,675,509,0.75555556,675,0,510,0,0.16705398,1,0,509,165,True,0
+opposing_yes,t1d,winner,1,policy-b5333897ba22,Market-informed policy · BA22,573,749,561,0.76502003,695,54,524,49,0.16553111,27,15,546,161,True,0
+opposing_yes,t1d,winner,2,policy-95846d9b1c2f,Market-informed policy · 1C2F,572,749,561,0.76368491,695,54,523,49,0.16507977,26,15,546,162,True,0
+opposing_yes,t1d,winner,3,policy-596a03b621af,Linear football policy · 21AF,571,749,561,0.7623498,57,692,32,539,0.1649674,20,10,551,168,True,0
+opposing_yes,t1d,winner,4,policy-ac710a5663c1,Market-informed policy · 63C1,571,749,561,0.7623498,695,54,522,49,0.16514562,22,12,549,166,True,0
+opposing_yes,t1d,winner,5,policy-b094e2793f5b,Tree-ensemble policy · 3F5B,571,749,561,0.7623498,57,692,32,539,0.16530906,19,9,552,169,True,0
+opposing_yes,t1h,winner,1,policy-b094e2793f5b,Tree-ensemble policy · 3F5B,579,759,574,0.76284585,66,693,40,539,0.16532895,17,12,562,168,True,0
+opposing_yes,t1h,winner,2,policy-af65e0cd7096,Market-informed policy · 7096,578,759,574,0.76152833,759,0,578,0,,15,11,563,170,True,0
+opposing_yes,t1h,winner,3,policy-fc63a1e61e9d,Reviewed football policy · 1E9D,578,759,574,0.76152833,686,73,513,65,0.16634609,6,2,572,179,True,0
+opposing_yes,t1h,winner,4,policy-aaf5dea85fe5,Forecast ensemble · 5FE5,578,759,574,0.76152833,704,55,528,50,0.16716084,16,12,562,169,True,0
+opposing_yes,t1h,winner,5,policy-806c803379ef,Tree-ensemble policy · 79EF,577,759,574,0.7602108,37,722,24,553,0.16494409,10,7,567,175,True,0
+opposing_yes,t45m,winner,1,policy-b094e2793f5b,Tree-ensemble policy · 3F5B,579,759,574,0.76284585,66,693,40,539,0.16520883,17,12,562,168,True,0
+opposing_yes,t45m,winner,2,policy-0ca13b4dd0ce,Tree-ensemble policy · D0CE,578,759,574,0.76152833,759,0,578,0,0.1658547,10,6,568,175,True,0
+opposing_yes,t45m,winner,3,policy-af65e0cd7096,Market-informed policy · 7096,578,759,574,0.76152833,759,0,578,0,,15,11,563,170,True,0
+opposing_yes,t45m,winner,4,policy-aaf5dea85fe5,Forecast ensemble · 5FE5,578,759,574,0.76152833,704,55,528,50,0.16714928,16,12,562,169,True,0
+opposing_yes,t45m,winner,5,policy-806c803379ef,Tree-ensemble policy · 79EF,577,759,574,0.7602108,36,723,24,553,0.16469348,10,7,567,175,True,0
+opposing_yes,t30m,winner,1,policy-0ca13b4dd0ce,Tree-ensemble policy · D0CE,578,759,575,0.76152833,759,0,578,0,0.16585615,10,7,568,174,True,0
+opposing_yes,t30m,winner,2,policy-b094e2793f5b,Tree-ensemble policy · 3F5B,578,759,575,0.76152833,65,694,40,538,0.16509123,15,12,563,169,True,0
+opposing_yes,t30m,winner,3,policy-af65e0cd7096,Market-informed policy · 7096,578,759,575,0.76152833,759,0,578,0,,14,11,564,170,True,0
+opposing_yes,t30m,winner,4,policy-aaf5dea85fe5,Forecast ensemble · 5FE5,578,759,575,0.76152833,704,55,528,50,0.16715057,15,12,563,169,True,0
+opposing_yes,t30m,winner,5,policy-2a26b4b28540,Forecast ensemble · 8540,577,759,575,0.7602108,704,55,527,50,0.16719784,14,12,563,170,True,0
+opposing_yes,before15,winner,1,policy-b094e2793f5b,Tree-ensemble policy · 3F5B,580,761,577,0.76215506,65,696,40,540,0.16456677,15,12,565,169,True,0
+opposing_yes,before15,winner,2,policy-0ca13b4dd0ce,Tree-ensemble policy · D0CE,579,761,577,0.760841,761,0,579,0,0.16540638,9,7,570,175,True,0
+opposing_yes,before15,winner,3,policy-af65e0cd7096,Market-informed policy · 7096,579,761,577,0.760841,761,0,579,0,,14,12,565,170,True,0
+opposing_yes,before15,winner,4,policy-aaf5dea85fe5,Forecast ensemble · 5FE5,579,761,577,0.760841,705,56,528,51,0.16675504,16,14,563,168,True,0
+opposing_yes,before15,winner,5,policy-806c803379ef,Tree-ensemble policy · 79EF,578,761,577,0.75952694,35,726,23,555,0.16446965,8,7,570,176,True,0
+opposing_yes,t5m,winner,1,policy-b094e2793f5b,Tree-ensemble policy · 3F5B,580,761,576,0.76215506,67,694,40,540,0.16466496,15,11,565,170,True,0
+opposing_yes,t5m,winner,2,policy-806c803379ef,Tree-ensemble policy · 79EF,579,761,576,0.760841,36,725,24,555,0.1641881,9,6,570,176,True,0
+opposing_yes,t5m,winner,3,policy-af65e0cd7096,Market-informed policy · 7096,579,761,576,0.760841,761,0,579,0,,14,11,565,171,True,0
+opposing_yes,t5m,winner,4,policy-aaf5dea85fe5,Forecast ensemble · 5FE5,579,761,576,0.760841,705,56,528,51,0.1666954,16,13,563,169,True,0
+opposing_yes,t5m,winner,5,policy-8f532c450123,Reviewed football policy · 0123,578,761,576,0.75952694,705,56,527,51,0.16490246,4,2,574,181,True,0
