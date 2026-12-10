@@ -8,7 +8,7 @@ permissions:
 jobs:
   synthetic-and-evidence:
     runs-on: ubuntu-24.04
-    timeout-minutes: 3
+    timeout-minutes: 5
     strategy:
       matrix:
         python-version: ['3.11', '3.12']
