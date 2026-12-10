@@ -205,7 +205,7 @@ def main():
     for name in FILES:
         value=(root/name).read_text();require(not PRIVATE.search(value) and not MODEL.search(value),'Restricted delivered bytes in '+name)
     validate_csvs(root,data)
-    proof=json.loads((args.publication_receipt or root/'verification/v16-r2-publication.json').read_bytes());public_values(proof)
+    proof=json.loads((args.publication_receipt or root/'verification/v16-publication.json').read_bytes());public_values(proof)
     require(proof.get('status')=='PASS' and proof.get('source_production')==data['meta'].get('source_production'),'Completed publication provenance differs')
     require(proof.get('forecast_as_of_utc')==data['meta']['as_of_utc'],'Publication changed the forecast edition clock')
     validate_completed_operations(data)

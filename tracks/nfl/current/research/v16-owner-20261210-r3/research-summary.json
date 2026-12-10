@@ -1,0 +1,1996 @@
+{
+  "actual_receipt_sha256": "fa3505e47de39221f8cc4f8dc1c48eead857d29d44c26b45fc79b98097e354aa",
+  "changed_current_leader_panels": 0,
+  "completed_utc": "2026-12-10T18:21:42.666969+00:00",
+  "derived_observed_views": 2,
+  "entirely_fallback_observed_views": [
+    {
+      "cutoff": "T5D",
+      "graded": 178,
+      "market": "spread"
+    },
+    {
+      "cutoff": "T5D",
+      "graded": 178,
+      "market": "total"
+    },
+    {
+      "cutoff": "T1H",
+      "graded": 185,
+      "market": "total"
+    },
+    {
+      "cutoff": "T45M",
+      "graded": 185,
+      "market": "total"
+    },
+    {
+      "cutoff": "T30M",
+      "graded": 185,
+      "market": "total"
+    },
+    {
+      "cutoff": "T15_BEFORE",
+      "graded": 185,
+      "market": "total"
+    }
+  ],
+  "independent_recount_sha256": "e1b1e6f1102aee7b7dad330f214dabe7f19ae94eb0d450954b2ea7448fbfd90b",
+  "interpretation": [
+    "The new comparison does not replace any current selected leader. All 52 nonempty population summaries remain below the retained unrestricted leader on correct count.",
+    "Against fixed Kalshi, the 18 observed views contain one positive, seven tied and ten negative point differences; every paired week-block interval for those observed comparisons includes zero.",
+    "Several gains against the earlier unsuccessful comparison come from retaining fixed control; six observed views contain no direct candidate calls.",
+    "The eight standard cutoffs and the derived preferred-fifteen view overlap, as do the observed, exact, certified and all-three populations. These are not independent trials.",
+    "All results are selection-exposed retrospective validation. Reported intervals use the existing paired week-block method and are unadjusted for repeated retrospective search.",
+    "The unchanged source-feature age and historical market-coverage limits remain. No refreshed sports feature pipeline or new historical source admission is claimed."
+  ],
+  "model_fits": 0,
+  "new_independent_forward_grades": 0,
+  "new_policy_count": 2,
+  "nonempty_population_summaries": 52,
+  "observed_views": 18,
+  "original_prior_144_summaries_preserved": true,
+  "outcomes": {
+    "all_population_summaries": {
+      "Fixed Kalshi control": {
+        "negative": 26,
+        "null": 19,
+        "positive": 7,
+        "unavailable": 20
+      },
+      "Original R1 weekly comparison": {
+        "negative": 35,
+        "null": 7,
+        "positive": 10,
+        "unavailable": 20
+      },
+      "Prior R2 cutoff comparison": {
+        "negative": 9,
+        "null": 8,
+        "positive": 35,
+        "unavailable": 20
+      },
+      "Prior R2 shared-clock comparison": {
+        "negative": 12,
+        "null": 12,
+        "positive": 28,
+        "unavailable": 20
+      },
+      "Retained unrestricted leader": {
+        "negative": 52,
+        "null": 0,
+        "positive": 0,
+        "unavailable": 20
+      }
+    },
+    "observed_views": {
+      "Fixed Kalshi control": {
+        "negative": 10,
+        "null": 7,
+        "positive": 1,
+        "unavailable": 0
+      },
+      "Original R1 weekly comparison": {
+        "negative": 13,
+        "null": 1,
+        "positive": 4,
+        "unavailable": 0
+      },
+      "Prior R2 cutoff comparison": {
+        "negative": 3,
+        "null": 1,
+        "positive": 14,
+        "unavailable": 0
+      },
+      "Prior R2 shared-clock comparison": {
+        "negative": 6,
+        "null": 3,
+        "positive": 9,
+        "unavailable": 0
+      },
+      "Retained unrestricted leader": {
+        "negative": 18,
+        "null": 0,
+        "positive": 0,
+        "unavailable": 0
+      }
+    },
+    "standard_observed_views": {
+      "Fixed Kalshi control": {
+        "negative": 8,
+        "null": 7,
+        "positive": 1,
+        "unavailable": 0
+      },
+      "Original R1 weekly comparison": {
+        "negative": 11,
+        "null": 1,
+        "positive": 4,
+        "unavailable": 0
+      },
+      "Prior R2 cutoff comparison": {
+        "negative": 3,
+        "null": 1,
+        "positive": 12,
+        "unavailable": 0
+      },
+      "Prior R2 shared-clock comparison": {
+        "negative": 6,
+        "null": 2,
+        "positive": 8,
+        "unavailable": 0
+      },
+      "Retained unrestricted leader": {
+        "negative": 16,
+        "null": 0,
+        "positive": 0,
+        "unavailable": 0
+      }
+    }
+  },
+  "population_summaries": 72,
+  "retained_policy_count": 4,
+  "rows": [
+    {
+      "brier": 0.2513886412362383,
+      "comparisons": {
+        "Fixed Kalshi control": {
+          "changed_calls": 0,
+          "correct": 80,
+          "graded": 178,
+          "paired_gains": 0,
+          "paired_losses": 0,
+          "paired_net_gain": 0,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Original R1 weekly comparison": {
+          "changed_calls": 43,
+          "correct": 79,
+          "graded": 178,
+          "paired_gains": 22,
+          "paired_losses": 21,
+          "paired_net_gain": 1,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.05203068288748488,
+              0.06358996433403022
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Prior R2 cutoff comparison": {
+          "changed_calls": 4,
+          "correct": 82,
+          "graded": 178,
+          "paired_gains": 1,
+          "paired_losses": 3,
+          "paired_net_gain": -2,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.03550295857988166,
+              0.0
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Prior R2 shared-clock comparison": {
+          "changed_calls": 4,
+          "correct": 82,
+          "graded": 178,
+          "paired_gains": 1,
+          "paired_losses": 3,
+          "paired_net_gain": -2,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.03550295857988166,
+              0.0
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Retained unrestricted leader": {
+          "changed_calls": 76,
+          "correct": 96,
+          "graded": 178,
+          "paired_gains": 30,
+          "paired_losses": 46,
+          "paired_net_gain": -16,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.19048307184145333,
+              0.0
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        }
+      },
+      "correct": 80,
+      "cutoff": "T5D",
+      "derived_view": false,
+      "direct": 0,
+      "direct_correct": 0,
+      "fallback": 178,
+      "fallback_correct": 80,
+      "final_fixtures": 193,
+      "graded": 178,
+      "log_loss": 0.6959206488625488,
+      "market": "spread",
+      "missing_finals": 15
+    },
+    {
+      "brier": 0.24667439272741884,
+      "comparisons": {
+        "Fixed Kalshi control": {
+          "changed_calls": 67,
+          "correct": 94,
+          "graded": 182,
+          "paired_gains": 36,
+          "paired_losses": 31,
+          "paired_net_gain": 5,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.059782608695652176,
+              0.11351351351351352
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Original R1 weekly comparison": {
+          "changed_calls": 45,
+          "correct": 84,
+          "graded": 182,
+          "paired_gains": 30,
+          "paired_losses": 15,
+          "paired_net_gain": 15,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.016395694469464962,
+              0.1854032357094615
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Prior R2 cutoff comparison": {
+          "changed_calls": 26,
+          "correct": 95,
+          "graded": 182,
+          "paired_gains": 15,
+          "paired_losses": 11,
+          "paired_net_gain": 4,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.026455026455026454,
+              0.07065217391304347
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Prior R2 shared-clock comparison": {
+          "changed_calls": 13,
+          "correct": 100,
+          "graded": 182,
+          "paired_gains": 6,
+          "paired_losses": 7,
+          "paired_net_gain": -1,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.07104800936768149,
+              0.04838709677419355
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Retained unrestricted leader": {
+          "changed_calls": 52,
+          "correct": 107,
+          "graded": 182,
+          "paired_gains": 22,
+          "paired_losses": 30,
+          "paired_net_gain": -8,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.12568384074941452,
+              0.03910614525139665
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        }
+      },
+      "correct": 99,
+      "cutoff": "T1D",
+      "derived_view": false,
+      "direct": 139,
+      "direct_correct": 76,
+      "fallback": 43,
+      "fallback_correct": 23,
+      "final_fixtures": 193,
+      "graded": 182,
+      "log_loss": 0.6864434829593306,
+      "market": "spread",
+      "missing_finals": 11
+    },
+    {
+      "brier": 0.25000586271441166,
+      "comparisons": {
+        "Fixed Kalshi control": {
+          "changed_calls": 72,
+          "correct": 98,
+          "graded": 185,
+          "paired_gains": 36,
+          "paired_losses": 36,
+          "paired_net_gain": 0,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.09340659340659341,
+              0.10217829593267867
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Original R1 weekly comparison": {
+          "changed_calls": 49,
+          "correct": 95,
+          "graded": 185,
+          "paired_gains": 26,
+          "paired_losses": 23,
+          "paired_net_gain": 3,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.07369395711500974,
+              0.10270270270270271
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Prior R2 cutoff comparison": {
+          "changed_calls": 25,
+          "correct": 91,
+          "graded": 185,
+          "paired_gains": 16,
+          "paired_losses": 9,
+          "paired_net_gain": 7,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.021505376344086023,
+              0.10419407894736828
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Prior R2 shared-clock comparison": {
+          "changed_calls": 17,
+          "correct": 101,
+          "graded": 185,
+          "paired_gains": 7,
+          "paired_losses": 10,
+          "paired_net_gain": -3,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.07693370165745857,
+              0.03208556149732621
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Retained unrestricted leader": {
+          "changed_calls": 95,
+          "correct": 111,
+          "graded": 185,
+          "paired_gains": 41,
+          "paired_losses": 54,
+          "paired_net_gain": -13,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.19357078853046594,
+              0.04787874047104331
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        }
+      },
+      "correct": 98,
+      "cutoff": "T1H",
+      "derived_view": false,
+      "direct": 142,
+      "direct_correct": 76,
+      "fallback": 43,
+      "fallback_correct": 22,
+      "final_fixtures": 193,
+      "graded": 185,
+      "log_loss": 0.6931907947478158,
+      "market": "spread",
+      "missing_finals": 8
+    },
+    {
+      "brier": 0.24763602964458284,
+      "comparisons": {
+        "Fixed Kalshi control": {
+          "changed_calls": 29,
+          "correct": 101,
+          "graded": 185,
+          "paired_gains": 12,
+          "paired_losses": 17,
+          "paired_net_gain": -5,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.09290893532696812,
+              0.02116683552853764
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Original R1 weekly comparison": {
+          "changed_calls": 38,
+          "correct": 100,
+          "graded": 185,
+          "paired_gains": 17,
+          "paired_losses": 21,
+          "paired_net_gain": -4,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.09551159454936647,
+              0.047885209334248384
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Prior R2 cutoff comparison": {
+          "changed_calls": 54,
+          "correct": 92,
+          "graded": 185,
+          "paired_gains": 29,
+          "paired_losses": 25,
+          "paired_net_gain": 4,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.03685190369540873,
+              0.08197847234732474
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Prior R2 shared-clock comparison": {
+          "changed_calls": 40,
+          "correct": 94,
+          "graded": 185,
+          "paired_gains": 21,
+          "paired_losses": 19,
+          "paired_net_gain": 2,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.05979077571869803,
+              0.08196721311475409
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Retained unrestricted leader": {
+          "changed_calls": 82,
+          "correct": 110,
+          "graded": 185,
+          "paired_gains": 34,
+          "paired_losses": 48,
+          "paired_net_gain": -14,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.1896551724137931,
+              0.03626943005181347
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        }
+      },
+      "correct": 96,
+      "cutoff": "T45M",
+      "derived_view": false,
+      "direct": 49,
+      "direct_correct": 23,
+      "fallback": 136,
+      "fallback_correct": 73,
+      "final_fixtures": 193,
+      "graded": 185,
+      "log_loss": 0.6884187372294267,
+      "market": "spread",
+      "missing_finals": 8
+    },
+    {
+      "brier": 0.2482554928304365,
+      "comparisons": {
+        "Fixed Kalshi control": {
+          "changed_calls": 26,
+          "correct": 98,
+          "graded": 186,
+          "paired_gains": 12,
+          "paired_losses": 14,
+          "paired_net_gain": -2,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.06666666666666667,
+              0.03076923076923077
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Original R1 weekly comparison": {
+          "changed_calls": 41,
+          "correct": 91,
+          "graded": 186,
+          "paired_gains": 23,
+          "paired_losses": 18,
+          "paired_net_gain": 5,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.06951871657754011,
+              0.11290550391835245
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Prior R2 cutoff comparison": {
+          "changed_calls": 51,
+          "correct": 93,
+          "graded": 186,
+          "paired_gains": 27,
+          "paired_losses": 24,
+          "paired_net_gain": 3,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.0427807486631016,
+              0.07183174802073242
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Prior R2 shared-clock comparison": {
+          "changed_calls": 40,
+          "correct": 90,
+          "graded": 186,
+          "paired_gains": 23,
+          "paired_losses": 17,
+          "paired_net_gain": 6,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.04146162819086889,
+              0.10215053763440861
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Retained unrestricted leader": {
+          "changed_calls": 81,
+          "correct": 109,
+          "graded": 186,
+          "paired_gains": 34,
+          "paired_losses": 47,
+          "paired_net_gain": -13,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.17978909559771597,
+              0.03833135139726449
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        }
+      },
+      "correct": 96,
+      "cutoff": "T30M",
+      "derived_view": false,
+      "direct": 50,
+      "direct_correct": 25,
+      "fallback": 136,
+      "fallback_correct": 71,
+      "final_fixtures": 193,
+      "graded": 186,
+      "log_loss": 0.6896603786730368,
+      "market": "spread",
+      "missing_finals": 7
+    },
+    {
+      "brier": 0.25618383019887114,
+      "comparisons": {
+        "Fixed Kalshi control": {
+          "changed_calls": 59,
+          "correct": 95,
+          "graded": 186,
+          "paired_gains": 28,
+          "paired_losses": 31,
+          "paired_net_gain": -3,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.08602150537634409,
+              0.048919725588025625
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Original R1 weekly comparison": {
+          "changed_calls": 47,
+          "correct": 95,
+          "graded": 186,
+          "paired_gains": 22,
+          "paired_losses": 25,
+          "paired_net_gain": -3,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.11640873015873016,
+              0.07488418729013793
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Prior R2 cutoff comparison": {
+          "changed_calls": 44,
+          "correct": 92,
+          "graded": 186,
+          "paired_gains": 22,
+          "paired_losses": 22,
+          "paired_net_gain": 0,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.05699481865284974,
+              0.04864864864864865
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Prior R2 shared-clock comparison": {
+          "changed_calls": 36,
+          "correct": 92,
+          "graded": 186,
+          "paired_gains": 18,
+          "paired_losses": 18,
+          "paired_net_gain": 0,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.06111111111111111,
+              0.05434782608695652
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Retained unrestricted leader": {
+          "changed_calls": 94,
+          "correct": 110,
+          "graded": 186,
+          "paired_gains": 38,
+          "paired_losses": 56,
+          "paired_net_gain": -18,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.22404371584699453,
+              0.0270496753736976
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        }
+      },
+      "correct": 92,
+      "cutoff": "T15_BEFORE",
+      "derived_view": false,
+      "direct": 114,
+      "direct_correct": 55,
+      "fallback": 72,
+      "fallback_correct": 37,
+      "final_fixtures": 193,
+      "graded": 186,
+      "log_loss": 0.7061601750261578,
+      "market": "spread",
+      "missing_finals": 7
+    },
+    {
+      "brier": 0.24863532526793575,
+      "comparisons": {
+        "Fixed Kalshi control": {
+          "changed_calls": 26,
+          "correct": 99,
+          "graded": 192,
+          "paired_gains": 12,
+          "paired_losses": 14,
+          "paired_net_gain": -2,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.08376963350785341,
+              0.05789473684210526
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Original R1 weekly comparison": {
+          "changed_calls": 44,
+          "correct": 101,
+          "graded": 192,
+          "paired_gains": 20,
+          "paired_losses": 24,
+          "paired_net_gain": -4,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.08333333333333333,
+              0.03215406922606183
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Prior R2 cutoff comparison": {
+          "changed_calls": 59,
+          "correct": 90,
+          "graded": 192,
+          "paired_gains": 33,
+          "paired_losses": 26,
+          "paired_net_gain": 7,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.045477975632614805,
+              0.1210720010686614
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Prior R2 shared-clock comparison": {
+          "changed_calls": 50,
+          "correct": 93,
+          "graded": 192,
+          "paired_gains": 27,
+          "paired_losses": 23,
+          "paired_net_gain": 4,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.0625,
+              0.11341675124192076
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Retained unrestricted leader": {
+          "changed_calls": 84,
+          "correct": 113,
+          "graded": 192,
+          "paired_gains": 34,
+          "paired_losses": 50,
+          "paired_net_gain": -16,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.19047619047619047,
+              0.020621227498531045
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        }
+      },
+      "correct": 97,
+      "cutoff": "T15_EXACT",
+      "derived_view": false,
+      "direct": 54,
+      "direct_correct": 26,
+      "fallback": 138,
+      "fallback_correct": 71,
+      "final_fixtures": 193,
+      "graded": 192,
+      "log_loss": 0.6904069238172738,
+      "market": "spread",
+      "missing_finals": 1
+    },
+    {
+      "brier": 0.2524111456972453,
+      "comparisons": {
+        "Fixed Kalshi control": {
+          "changed_calls": 25,
+          "correct": 105,
+          "graded": 193,
+          "paired_gains": 8,
+          "paired_losses": 17,
+          "paired_net_gain": -9,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.10160427807486631,
+              0.0
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Original R1 weekly comparison": {
+          "changed_calls": 55,
+          "correct": 99,
+          "graded": 193,
+          "paired_gains": 26,
+          "paired_losses": 29,
+          "paired_net_gain": -3,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.140625,
+              0.09137055837563451
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Prior R2 cutoff comparison": {
+          "changed_calls": 71,
+          "correct": 87,
+          "graded": 193,
+          "paired_gains": 40,
+          "paired_losses": 31,
+          "paired_net_gain": 9,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.04021120832589343,
+              0.12953367875647667
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Prior R2 shared-clock comparison": {
+          "changed_calls": 65,
+          "correct": 89,
+          "graded": 193,
+          "paired_gains": 36,
+          "paired_losses": 29,
+          "paired_net_gain": 7,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.04688113547120419,
+              0.1256544502617801
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Retained unrestricted leader": {
+          "changed_calls": 74,
+          "correct": 114,
+          "graded": 193,
+          "paired_gains": 28,
+          "paired_losses": 46,
+          "paired_net_gain": -18,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.2,
+              0.0
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        }
+      },
+      "correct": 96,
+      "cutoff": "T5M",
+      "derived_view": false,
+      "direct": 53,
+      "direct_correct": 22,
+      "fallback": 140,
+      "fallback_correct": 74,
+      "final_fixtures": 193,
+      "graded": 193,
+      "log_loss": 0.6980955080181825,
+      "market": "spread",
+      "missing_finals": 0
+    },
+    {
+      "brier": 0.2485925361660666,
+      "comparisons": {
+        "Fixed Kalshi control": {
+          "changed_calls": 26,
+          "correct": 100,
+          "graded": 193,
+          "paired_gains": 12,
+          "paired_losses": 14,
+          "paired_net_gain": -2,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.08333333333333333,
+              0.05759920088178557
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Original R1 weekly comparison": {
+          "changed_calls": 44,
+          "correct": 102,
+          "graded": 193,
+          "paired_gains": 20,
+          "paired_losses": 24,
+          "paired_net_gain": -4,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.08333333333333333,
+              0.03198335791025873
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Prior R2 cutoff comparison": {
+          "changed_calls": 59,
+          "correct": 91,
+          "graded": 193,
+          "paired_gains": 33,
+          "paired_losses": 26,
+          "paired_net_gain": 7,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.04524343657060814,
+              0.12025880003328596
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Prior R2 shared-clock comparison": {
+          "changed_calls": 50,
+          "correct": 94,
+          "graded": 193,
+          "paired_gains": 27,
+          "paired_losses": 23,
+          "paired_net_gain": 4,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.06217616580310881,
+              0.1134020618556701
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Retained unrestricted leader": {
+          "changed_calls": 84,
+          "correct": 114,
+          "graded": 193,
+          "paired_gains": 34,
+          "paired_losses": 50,
+          "paired_net_gain": -16,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.18919630156472264,
+              0.020618556701030927
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        }
+      },
+      "correct": 98,
+      "cutoff": "T15_PREFERRED",
+      "derived_view": true,
+      "direct": 55,
+      "direct_correct": 27,
+      "fallback": 138,
+      "fallback_correct": 71,
+      "final_fixtures": 193,
+      "graded": 193,
+      "log_loss": 0.6903213896315893,
+      "market": "spread",
+      "missing_finals": 0
+    },
+    {
+      "brier": 0.24854896629941461,
+      "comparisons": {
+        "Fixed Kalshi control": {
+          "changed_calls": 0,
+          "correct": 95,
+          "graded": 178,
+          "paired_gains": 0,
+          "paired_losses": 0,
+          "paired_net_gain": 0,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Original R1 weekly comparison": {
+          "changed_calls": 54,
+          "correct": 95,
+          "graded": 178,
+          "paired_gains": 27,
+          "paired_losses": 27,
+          "paired_net_gain": 0,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.07345676040061634,
+              0.08573905862923191
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Prior R2 cutoff comparison": {
+          "changed_calls": 8,
+          "correct": 97,
+          "graded": 178,
+          "paired_gains": 3,
+          "paired_losses": 5,
+          "paired_net_gain": -2,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.03550295857988166,
+              0.0
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Prior R2 shared-clock comparison": {
+          "changed_calls": 9,
+          "correct": 96,
+          "graded": 178,
+          "paired_gains": 4,
+          "paired_losses": 5,
+          "paired_net_gain": -1,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.01775147928994083,
+              0.0
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Retained unrestricted leader": {
+          "changed_calls": 79,
+          "correct": 100,
+          "graded": 178,
+          "paired_gains": 37,
+          "paired_losses": 42,
+          "paired_net_gain": -5,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.10795838452088452,
+              0.06704852175004702
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        }
+      },
+      "correct": 95,
+      "cutoff": "T5D",
+      "derived_view": false,
+      "direct": 0,
+      "direct_correct": 0,
+      "fallback": 178,
+      "fallback_correct": 95,
+      "final_fixtures": 193,
+      "graded": 178,
+      "log_loss": 0.690242127793707,
+      "market": "total",
+      "missing_finals": 15
+    },
+    {
+      "brier": 0.254174235409337,
+      "comparisons": {
+        "Fixed Kalshi control": {
+          "changed_calls": 14,
+          "correct": 91,
+          "graded": 183,
+          "paired_gains": 4,
+          "paired_losses": 10,
+          "paired_net_gain": -6,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.07104800936768149,
+              0.0
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Original R1 weekly comparison": {
+          "changed_calls": 64,
+          "correct": 105,
+          "graded": 183,
+          "paired_gains": 22,
+          "paired_losses": 42,
+          "paired_net_gain": -20,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.20654486586493986,
+              -0.022985221674876866
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Prior R2 cutoff comparison": {
+          "changed_calls": 62,
+          "correct": 89,
+          "graded": 183,
+          "paired_gains": 29,
+          "paired_losses": 33,
+          "paired_net_gain": -4,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.11049723756906077,
+              0.05714657738095236
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Prior R2 shared-clock comparison": {
+          "changed_calls": 53,
+          "correct": 88,
+          "graded": 183,
+          "paired_gains": 25,
+          "paired_losses": 28,
+          "paired_net_gain": -3,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.07609735091470658,
+              0.03933139719418521
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Retained unrestricted leader": {
+          "changed_calls": 88,
+          "correct": 119,
+          "graded": 183,
+          "paired_gains": 27,
+          "paired_losses": 61,
+          "paired_net_gain": -34,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.2673891762368137,
+              -0.10224250483559011
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        }
+      },
+      "correct": 85,
+      "cutoff": "T1D",
+      "derived_view": false,
+      "direct": 38,
+      "direct_correct": 13,
+      "fallback": 145,
+      "fallback_correct": 72,
+      "final_fixtures": 193,
+      "graded": 183,
+      "log_loss": 0.7018432512478534,
+      "market": "total",
+      "missing_finals": 10
+    },
+    {
+      "brier": 0.2464787796644349,
+      "comparisons": {
+        "Fixed Kalshi control": {
+          "changed_calls": 0,
+          "correct": 106,
+          "graded": 185,
+          "paired_gains": 0,
+          "paired_losses": 0,
+          "paired_net_gain": 0,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Original R1 weekly comparison": {
+          "changed_calls": 47,
+          "correct": 111,
+          "graded": 185,
+          "paired_gains": 21,
+          "paired_losses": 26,
+          "paired_net_gain": -5,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.09393569674647022,
+              0.0327913889389299
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Prior R2 cutoff comparison": {
+          "changed_calls": 71,
+          "correct": 87,
+          "graded": 185,
+          "paired_gains": 45,
+          "paired_losses": 26,
+          "paired_net_gain": 19,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              0.01694915254237288,
+              0.18716577540106952
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Prior R2 shared-clock comparison": {
+          "changed_calls": 67,
+          "correct": 95,
+          "graded": 185,
+          "paired_gains": 39,
+          "paired_losses": 28,
+          "paired_net_gain": 11,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.016666666666666666,
+              0.15222594819611443
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Retained unrestricted leader": {
+          "changed_calls": 40,
+          "correct": 122,
+          "graded": 185,
+          "paired_gains": 12,
+          "paired_losses": 28,
+          "paired_net_gain": -16,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.16489361702127658,
+              -0.005555555555555556
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        }
+      },
+      "correct": 106,
+      "cutoff": "T1H",
+      "derived_view": false,
+      "direct": 0,
+      "direct_correct": 0,
+      "fallback": 185,
+      "fallback_correct": 106,
+      "final_fixtures": 193,
+      "graded": 185,
+      "log_loss": 0.6860470938385524,
+      "market": "total",
+      "missing_finals": 8
+    },
+    {
+      "brier": 0.24893741801895378,
+      "comparisons": {
+        "Fixed Kalshi control": {
+          "changed_calls": 0,
+          "correct": 103,
+          "graded": 185,
+          "paired_gains": 0,
+          "paired_losses": 0,
+          "paired_net_gain": 0,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Original R1 weekly comparison": {
+          "changed_calls": 36,
+          "correct": 109,
+          "graded": 185,
+          "paired_gains": 15,
+          "paired_losses": 21,
+          "paired_net_gain": -6,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.0898891266868795,
+              0.032432432432432434
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Prior R2 cutoff comparison": {
+          "changed_calls": 76,
+          "correct": 85,
+          "graded": 185,
+          "paired_gains": 47,
+          "paired_losses": 29,
+          "paired_net_gain": 18,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              0.016666666666666666,
+              0.18092736409319313
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Prior R2 shared-clock comparison": {
+          "changed_calls": 73,
+          "correct": 86,
+          "graded": 185,
+          "paired_gains": 45,
+          "paired_losses": 28,
+          "paired_net_gain": 17,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              0.016040647400159293,
+              0.1875
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Retained unrestricted leader": {
+          "changed_calls": 41,
+          "correct": 118,
+          "graded": 185,
+          "paired_gains": 13,
+          "paired_losses": 28,
+          "paired_net_gain": -15,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.15846994535519127,
+              0.0053475935828877
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        }
+      },
+      "correct": 103,
+      "cutoff": "T45M",
+      "derived_view": false,
+      "direct": 0,
+      "direct_correct": 0,
+      "fallback": 185,
+      "fallback_correct": 103,
+      "final_fixtures": 193,
+      "graded": 185,
+      "log_loss": 0.6910265158752199,
+      "market": "total",
+      "missing_finals": 8
+    },
+    {
+      "brier": 0.24885448233665985,
+      "comparisons": {
+        "Fixed Kalshi control": {
+          "changed_calls": 0,
+          "correct": 98,
+          "graded": 185,
+          "paired_gains": 0,
+          "paired_losses": 0,
+          "paired_net_gain": 0,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Original R1 weekly comparison": {
+          "changed_calls": 40,
+          "correct": 106,
+          "graded": 185,
+          "paired_gains": 16,
+          "paired_losses": 24,
+          "paired_net_gain": -8,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.11049796452457109,
+              0.026881720430107527
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Prior R2 cutoff comparison": {
+          "changed_calls": 74,
+          "correct": 86,
+          "graded": 185,
+          "paired_gains": 43,
+          "paired_losses": 31,
+          "paired_net_gain": 12,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.02128522139160437,
+              0.1534595575818979
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Prior R2 shared-clock comparison": {
+          "changed_calls": 72,
+          "correct": 84,
+          "graded": 185,
+          "paired_gains": 43,
+          "paired_losses": 29,
+          "paired_net_gain": 14,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              0.0052903091060985796,
+              0.1693121693121693
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Retained unrestricted leader": {
+          "changed_calls": 49,
+          "correct": 119,
+          "graded": 185,
+          "paired_gains": 14,
+          "paired_losses": 35,
+          "paired_net_gain": -21,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.20879741727199355,
+              -0.021161236424394332
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        }
+      },
+      "correct": 98,
+      "cutoff": "T30M",
+      "derived_view": false,
+      "direct": 0,
+      "direct_correct": 0,
+      "fallback": 185,
+      "fallback_correct": 98,
+      "final_fixtures": 193,
+      "graded": 185,
+      "log_loss": 0.6908605021857839,
+      "market": "total",
+      "missing_finals": 8
+    },
+    {
+      "brier": 0.24944296846798894,
+      "comparisons": {
+        "Fixed Kalshi control": {
+          "changed_calls": 0,
+          "correct": 97,
+          "graded": 185,
+          "paired_gains": 0,
+          "paired_losses": 0,
+          "paired_net_gain": 0,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Original R1 weekly comparison": {
+          "changed_calls": 62,
+          "correct": 105,
+          "graded": 185,
+          "paired_gains": 27,
+          "paired_losses": 35,
+          "paired_net_gain": -8,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.1229222898750863,
+              0.022222222222222223
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Prior R2 cutoff comparison": {
+          "changed_calls": 85,
+          "correct": 76,
+          "graded": 185,
+          "paired_gains": 53,
+          "paired_losses": 32,
+          "paired_net_gain": 21,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              0.027468774395003902,
+              0.20419129651522827
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Prior R2 shared-clock comparison": {
+          "changed_calls": 80,
+          "correct": 89,
+          "graded": 185,
+          "paired_gains": 44,
+          "paired_losses": 36,
+          "paired_net_gain": 8,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.03825136612021858,
+              0.13829787234042554
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Retained unrestricted leader": {
+          "changed_calls": 80,
+          "correct": 117,
+          "graded": 185,
+          "paired_gains": 30,
+          "paired_losses": 50,
+          "paired_net_gain": -20,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.20555555555555555,
+              -0.005494505494505495
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        }
+      },
+      "correct": 97,
+      "cutoff": "T15_BEFORE",
+      "derived_view": false,
+      "direct": 0,
+      "direct_correct": 0,
+      "fallback": 185,
+      "fallback_correct": 97,
+      "final_fixtures": 193,
+      "graded": 185,
+      "log_loss": 0.6920369361972306,
+      "market": "total",
+      "missing_finals": 8
+    },
+    {
+      "brier": 0.2571774226807441,
+      "comparisons": {
+        "Fixed Kalshi control": {
+          "changed_calls": 76,
+          "correct": 101,
+          "graded": 192,
+          "paired_gains": 33,
+          "paired_losses": 43,
+          "paired_net_gain": -10,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.14893617021276595,
+              0.0425531914893617
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Original R1 weekly comparison": {
+          "changed_calls": 94,
+          "correct": 109,
+          "graded": 192,
+          "paired_gains": 38,
+          "paired_losses": 56,
+          "paired_net_gain": -18,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.17012187224783712,
+              -0.03547339933252971
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Prior R2 cutoff comparison": {
+          "changed_calls": 28,
+          "correct": 85,
+          "graded": 192,
+          "paired_gains": 17,
+          "paired_losses": 11,
+          "paired_net_gain": 6,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.021393249381864182,
+              0.09183673469387756
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Prior R2 shared-clock comparison": {
+          "changed_calls": 22,
+          "correct": 91,
+          "graded": 192,
+          "paired_gains": 11,
+          "paired_losses": 11,
+          "paired_net_gain": 0,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.03665403692477266,
+              0.04145077720207254
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Retained unrestricted leader": {
+          "changed_calls": 96,
+          "correct": 121,
+          "graded": 192,
+          "paired_gains": 33,
+          "paired_losses": 63,
+          "paired_net_gain": -30,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.22461222947056025,
+              -0.09728833425262003
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        }
+      },
+      "correct": 91,
+      "cutoff": "T15_EXACT",
+      "derived_view": false,
+      "direct": 151,
+      "direct_correct": 69,
+      "fallback": 41,
+      "fallback_correct": 22,
+      "final_fixtures": 193,
+      "graded": 192,
+      "log_loss": 0.7077444862698692,
+      "market": "total",
+      "missing_finals": 1
+    },
+    {
+      "brier": 0.2572982850561485,
+      "comparisons": {
+        "Fixed Kalshi control": {
+          "changed_calls": 77,
+          "correct": 96,
+          "graded": 193,
+          "paired_gains": 35,
+          "paired_losses": 42,
+          "paired_net_gain": -7,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.13568957352206057,
+              0.0652536231884056
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Original R1 weekly comparison": {
+          "changed_calls": 92,
+          "correct": 107,
+          "graded": 193,
+          "paired_gains": 37,
+          "paired_losses": 55,
+          "paired_net_gain": -18,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.1691561423650976,
+              -0.03173363095238102
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Prior R2 cutoff comparison": {
+          "changed_calls": 18,
+          "correct": 87,
+          "graded": 193,
+          "paired_gains": 10,
+          "paired_losses": 8,
+          "paired_net_gain": 2,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.03208556149732621,
+              0.06030150753768844
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Prior R2 shared-clock comparison": {
+          "changed_calls": 13,
+          "correct": 90,
+          "graded": 193,
+          "paired_gains": 6,
+          "paired_losses": 7,
+          "paired_net_gain": -1,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.016042780748663103,
+              0.0
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Retained unrestricted leader": {
+          "changed_calls": 120,
+          "correct": 121,
+          "graded": 193,
+          "paired_gains": 44,
+          "paired_losses": 76,
+          "paired_net_gain": -32,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.272274923085227,
+              -0.06562805474095813
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        }
+      },
+      "correct": 89,
+      "cutoff": "T5M",
+      "derived_view": false,
+      "direct": 150,
+      "direct_correct": 68,
+      "fallback": 43,
+      "fallback_correct": 21,
+      "final_fixtures": 193,
+      "graded": 193,
+      "log_loss": 0.7079803746447434,
+      "market": "total",
+      "missing_finals": 0
+    },
+    {
+      "brier": 0.25658114354250805,
+      "comparisons": {
+        "Fixed Kalshi control": {
+          "changed_calls": 77,
+          "correct": 101,
+          "graded": 193,
+          "paired_gains": 34,
+          "paired_losses": 43,
+          "paired_net_gain": -9,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.140015625,
+              0.043249118683901265
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Original R1 weekly comparison": {
+          "changed_calls": 95,
+          "correct": 109,
+          "graded": 193,
+          "paired_gains": 39,
+          "paired_losses": 56,
+          "paired_net_gain": -17,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.1658291457286432,
+              -0.026448101055430936
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Prior R2 cutoff comparison": {
+          "changed_calls": 28,
+          "correct": 86,
+          "graded": 193,
+          "paired_gains": 17,
+          "paired_losses": 11,
+          "paired_net_gain": 6,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.02127659574468085,
+              0.09137055837563451
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Prior R2 shared-clock comparison": {
+          "changed_calls": 22,
+          "correct": 92,
+          "graded": 193,
+          "paired_gains": 11,
+          "paired_losses": 11,
+          "paired_net_gain": 0,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.03664921465968586,
+              0.04124245499706209
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        },
+        "Retained unrestricted leader": {
+          "changed_calls": 97,
+          "correct": 121,
+          "graded": 193,
+          "paired_gains": 34,
+          "paired_losses": 63,
+          "paired_net_gain": -29,
+          "paired_week_interval": {
+            "blocks": 13,
+            "interval": [
+              -0.21622318194483145,
+              -0.09135902168897099
+            ],
+            "replicates": 2000,
+            "scope": "Paired week-block percentile interval; retrospective search not adjusted"
+          }
+        }
+      },
+      "correct": 92,
+      "cutoff": "T15_PREFERRED",
+      "derived_view": true,
+      "direct": 152,
+      "direct_correct": 70,
+      "fallback": 41,
+      "fallback_correct": 22,
+      "final_fixtures": 193,
+      "graded": 193,
+      "log_loss": 0.7065289062742298,
+      "market": "total",
+      "missing_finals": 0
+    }
+  ],
+  "schema": "NFL_V16_R3_PUBLIC_SAFE_COMPARISON_AGGREGATES_V1",
+  "standard_observed_views": 16,
+  "status": "COMPLETED_RETROSPECTIVE_REVIEW",
+  "total_review_policy_count": 6,
+  "unavailable_population_summaries": 20
+}
