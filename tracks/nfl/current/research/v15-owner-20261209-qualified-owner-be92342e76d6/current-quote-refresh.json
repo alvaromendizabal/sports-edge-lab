@@ -1,0 +1,75 @@
+{
+  "all_dated_future_fixtures": 55,
+  "authenticated_http_200": 32,
+  "cache_hits": 0,
+  "capture_checked_utc": "2026-12-10T01:33:07.090492+00:00",
+  "capture_completed_utc": "2026-12-10T01:33:07.090492+00:00",
+  "completed_utc": "2026-12-10T01:33:07.429794+00:00",
+  "direct_event_http_404": 48,
+  "dispositions_sha256": "b2163bf4782894f7f188c262d43254ec66f61bca83237486eba1b873a537ff45",
+  "earlier_quote_rows": 3,
+  "football_input_refresh_claimed": false,
+  "fresh_quote_rows": 57,
+  "future_market_disposition_rows": 237,
+  "historical_requests": 0,
+  "issued_fixtures": 30,
+  "issued_rows": 60,
+  "latest_issue_utc": "2026-12-10T01:33:07.251300+00:00",
+  "latest_quote_utc": "2026-12-10T01:32:59Z",
+  "native_qualification_sha256": "6fb6f3920027a1df575467124083c054ed7afc0882084f16590f26427c8fde4d",
+  "near_term_earlier_quote_rows": 3,
+  "near_term_fixtures": 15,
+  "near_term_fresh_quote_rows": 42,
+  "near_term_rows": 45,
+  "new_current_rows": 60,
+  "new_estimator_fits": 0,
+  "new_issue_rows": 60,
+  "original_issue_edition_preserved": true,
+  "owner_main_launched": false,
+  "package_sha256": "be92342e76d6c1686af3df946d0a2fe0ea6e90e6d2615dc11ece2459ee522093",
+  "provenance_sha256": "69b756fa5236fa67b398f605266ed22ce94d2281f833a47d0ea3c479823cf502",
+  "provider_catalog_events": 31,
+  "provider_observed_fixtures": 31,
+  "provider_reported_credits": 85,
+  "published_issues_sha256": "1b2b78b65da82cb6c38249d1a0b916c1b3afc31f9ba5628d4a359fc9197e43a9",
+  "retained": [
+    {
+      "game_id": "2026_14_LAC_LV",
+      "issue_utc": "2026-12-10T01:33:07.251300+00:00",
+      "market": "winner",
+      "quote_utc": "2026-12-07T21:40:56+00:00"
+    },
+    {
+      "game_id": "2026_14_LAC_LV",
+      "issue_utc": "2026-12-10T01:33:07.251300+00:00",
+      "market": "spread",
+      "quote_utc": "2026-12-07T21:40:56+00:00"
+    },
+    {
+      "game_id": "2026_14_LAC_LV",
+      "issue_utc": "2026-12-10T01:33:07.251300+00:00",
+      "market": "total",
+      "quote_utc": "2026-12-07T21:40:56+00:00"
+    }
+  ],
+  "retained_clock_note": "These selections have a new recorded issue and an earlier authenticated quote. Earlier published issue editions remain immutable.",
+  "retained_prior_rows": 0,
+  "retained_reason": "The latest capture supplied no replacement paired book for these particular selections. The market-disposition table retains each exact provider response and reason.",
+  "run_id": "20261210T013255Z-active-be92342e76d6",
+  "scheduled_waiting": false,
+  "schema": "NFL_PUBLIC_ALL_FUTURE_ISSUED_BOARD_V2",
+  "selected_winner_designs": {
+    "same_native_ticker_yes_no_pair": 1,
+    "two_independently_purchasable_team_yes_contracts": 29
+  },
+  "source_production": "20261209T232042Z-72da06a173",
+  "source_sha256": {
+    "capture_receipt": "a9ea975eec2c1223205fdcad3e4743ff2404864032eab5ab914336645cb02702",
+    "champion_picks": "f9aad186f14fff0acecc5e70818766b957bd688c753ba9d94af03ca18c0b5086",
+    "current_team_winner_picks": "235d9650efa83de2e52b8eac21ddc94cce7660160b0faa252d02042db53e701d",
+    "issuance_receipt": "261178e8a7fe98ff7bc152490fb8a8e92dd1f6ba3635a443d36e51dd66efa5ec",
+    "observations": "c6176f5d5b424775f810ae7f16a7e3d70f633de0f350998cf2c4093aa93d0679",
+    "provider_receipt": "0f16e231f3823d18bbddc8efb7eeed9710d1c68953393966ee9a0968ebb158db"
+  },
+  "wire_requests": 80
+}

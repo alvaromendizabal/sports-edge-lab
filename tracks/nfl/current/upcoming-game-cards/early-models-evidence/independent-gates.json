@@ -1,0 +1,22 @@
+{
+  "checks": {
+    "candidate_vectors": 39171,
+    "earlier_only_weekly_elections": 117,
+    "independent_early_curve_probabilities": 1190,
+    "independently_rebuilt_decisions": 5886988,
+    "ranking_rows_regraded": 59523,
+    "top_five_panels": 13,
+    "weekly_decisions": 1190,
+    "winner_runtime_probability_checks": 76
+  },
+  "forward_graded": 0,
+  "max_independent_curve_probability_error": 0.0,
+  "model_fits": 0,
+  "provider_requests": 0,
+  "receipt_sha256": "7a851bd12c63b075706161ea235ae7c9b576efb13ccdc862f67c7246702cfd7e",
+  "runtime_seconds": 30.17709811199893,
+  "schema": "NFL_ALL_T_INDEPENDENT_GATES_V1",
+  "status": "PASS",
+  "verification_source_sha256": "9a5edfd712f6952446b34fba0c4793050b9cbdf657866675bcdc5e295f91aec6",
+  "verified_utc": "2026-12-10T00:50:51.350756+00:00"
+}

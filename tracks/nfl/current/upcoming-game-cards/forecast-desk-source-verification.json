@@ -1,7 +1,11 @@
 {
   "checked_leader_ballots": 7989,
   "checked_ranked_ballots": 39945,
+  "current_issue_native_qualification_sha256": "6fb6f3920027a1df575467124083c054ed7afc0882084f16590f26427c8fde4d",
+  "current_issue_utc": "2026-12-10T01:33:07.251300+00:00",
   "current_issued_rows": 60,
+  "current_issues_sha256": "1b2b78b65da82cb6c38249d1a0b916c1b3afc31f9ba5628d4a359fc9197e43a9",
+  "issued_executable_sha256": "be92342e76d6c1686af3df946d0a2fe0ea6e90e6d2615dc11ece2459ee522093",
   "one_day_preview_issue_utc": "2026-12-09T17:45:42.532662+00:00",
   "one_day_preview_receipt_sha256": "bf2a4a6078688cddc327efbbedbe694357d0d571b9e781dc5772e567798fa0c1",
   "one_day_preview_rows": 15,
@@ -10,16 +14,18 @@
   "original_contract_and_quote_clocks_preserved": true,
   "original_issues_preserved": true,
   "panels": 42,
-  "quote_capture_completed_utc": "2026-12-10T00:05:38.480551+00:00",
-  "quote_capture_run_id": "20261210T000211Z-all-future-capture",
+  "prior_issue_edition": "prior-issues/20261210T000536Z/current-issued-picks.csv",
+  "quote_capture_completed_utc": "2026-12-10T01:33:07.090492+00:00",
+  "quote_capture_receipt_sha256": "8f9e9e97651701f47e2b33a61d0035e81fb45ac143e827a2de95a008250d66b6",
+  "quote_capture_run_id": "20261210T013255Z-active-be92342e76d6",
   "ranking_class": "Separate registered comparison on the verified production targets",
   "ranking_registration_sha256": "4d4829882996b34befeed02ce630e52e9ac3a0151de705b2a3e67d75b39a67ac",
   "ranking_source_manifest_sha256": "0eb609474e8237b7bfcc08c17c840289d49a3446466c2105fc3e0e97ccbcc006",
   "source_run": "20261209T232042Z-72da06a173",
   "source_sha256": {
     "ballots": "dc98112bd0a5037031cbb64d0d488a6f3161c0bf66bac4e0780fbd696137f33c",
-    "champion": "9ebc43cde8b4cfe3bfcca66fbf3a7e5b145b8d0a0d248542f08f59040868be02",
+    "champion": "f9aad186f14fff0acecc5e70818766b957bd688c753ba9d94af03ca18c0b5086",
     "ranks": "4d1aa2844160bd825c574ccadbebfe7e25714a9582b388fcccd96b36eb8f3380",
-    "winner": "6e3a88642e9599099a8d8ff863f9be6bc9e191c96d763a6cae2f03b3b155f603"
+    "winner": "235d9650efa83de2e52b8eac21ddc94cce7660160b0faa252d02042db53e701d"
   }
 }

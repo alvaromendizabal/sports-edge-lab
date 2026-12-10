@@ -1,3 +1,23 @@
+<!-- NFL_ACTIVE_BE9_EDITION -->
+# NFL 2026 · current forecasts and reviewed models
+
+## December 9, 5:33 p.m. Pacific · qualified BE9 and current policy picks
+
+The [current NFL forecast desk](upcoming-game-cards/index.html) has **45 near-term winner/spread/total picks plus 15 additional Week 15 winners**, all 79 future fixtures and 237 market dispositions, and the actual issue clock **5:33:07 p.m. Pacific**. All 18 weekly pages now default to the **current selected recipes**, with the original archived ballots available separately.
+
+The current winner quote-recency policy's observed replay is **139/192** against 130/192 for the same-contract control. Exact-T−15 selected spreads score **112/192** against 99/192, and totals score **121/192** against 101/192. The winner's mixed population is not wholly exact or certified. These remain retrospective, selection-exposed results, with no independent settled forward grades; the spread and total 70% goals remain unmet.
+
+The exact **BE9 executable and readable source are installed and qualified**: cold and warm each passed **7/7 stages and 68/68 substages**, all **14 native fault gates**, and independent authentication of both 72,848-member returns. The latest completed production remains the separate CE0 run at **7/7 and 66/66**. The owner launches the next main.
+
+[Guarded command, execution file hashes and qualification](research/v15-owner-20261209-qualified-owner-be92342e76d6/README.md) · [All weeks and current historical picks](upcoming-game-cards/weekly-matchups.html?basis=active) · [Top five and all 48 original fitted-model descriptions](upcoming-game-cards/current-models.html) · [Restored five-day, one-day and one-hour comparison](upcoming-game-cards/early-models.html) · [Preserved broader all-deadline leaders](upcoming-game-cards/all-deadlines.html)
+
+The recovered catalogue includes 19,537 T−15 settings and 39,171 early-deadline setting combinations. The two selected spread/total policies improve by one correct pick over their actual preceding restored-input recipes; the early comparison creates no new all-family record. New quotes retain the authentic **November 24, 6:39 p.m. Pacific football feature snapshot**. Each card exposes the actual model, probability, fallback and separate source clocks.
+
+## Earlier dated editions
+
+The entries below preserve earlier models, counts, execution status and issue clocks at their original dates. They do not replace the current receipts linked above.
+<!-- END_NFL_ACTIVE_BE9_EDITION -->
+
 ## December 8 · full archive replay and weekly family ensembles
 
 ## December 9, 4:05 p.m. Pacific · verified production and current recipes

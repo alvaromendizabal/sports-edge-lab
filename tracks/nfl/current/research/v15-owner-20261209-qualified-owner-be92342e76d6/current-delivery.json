@@ -1,0 +1,64 @@
+{
+  "all_installed_file_hashes_and_sizes_verified": true,
+  "executable_sha256": "be92342e76d6c1686af3df946d0a2fe0ea6e90e6d2615dc11ece2459ee522093",
+  "files": [
+    {
+      "bytes": 104588574,
+      "name": "NFL_V15_FULL_OWNER_be92342e76d6.pyz",
+      "role": "Qualified owner executable",
+      "sha256": "be92342e76d6c1686af3df946d0a2fe0ea6e90e6d2615dc11ece2459ee522093"
+    },
+    {
+      "bytes": 756144,
+      "name": "NFL_V15_be92342e76d6_Source.zip",
+      "role": "Complete runtime Python source and delivery tools",
+      "sha256": "914fd9fedc2bc37f21211848be98a7b3969013895488ee67f2c6266bd06b822d"
+    },
+    {
+      "bytes": 6000,
+      "name": "RUN_NFL_OWNER.sh",
+      "role": "Native owner launcher",
+      "sha256": "c45b979bdf8e265e59aa1782115c83fd4e580b973d4f8e41658c9f3caa3ebf8d"
+    },
+    {
+      "bytes": 2627,
+      "name": "prepare_runnable_source.py",
+      "role": "SHA-256 guarded execution helper",
+      "sha256": "fdcc255e3046cc3175228787e02db581e8ee8ab25004fdf952c8dfb917fa29f5"
+    },
+    {
+      "bytes": 12957,
+      "name": "qualify_nfl_be92342e76d6.py",
+      "role": "SHA-256 guarded execution helper",
+      "sha256": "07f0048fdc10c3324c08a73dbdbc73116aa71bae4bd8b3c24b35da42828de6c6"
+    },
+    {
+      "bytes": 2347,
+      "name": "run_from_source.py",
+      "role": "SHA-256 guarded execution helper",
+      "sha256": "a52e9123a6cb68cea358c65901d53fea46793d72f6483b88c10802929c8bfe0d"
+    },
+    {
+      "bytes": 25871,
+      "name": "run_nfl_be92342e76d6.py",
+      "role": "SHA-256 guarded execution helper",
+      "sha256": "d45508ab1a0626b9afe26cf70e4715aef46e0a73f95588d434619a6cbeb60ed1"
+    }
+  ],
+  "guarded_command": "(\n  set -e\n  cd \"$HOME/NFL_V15_DELIVERY_20261209_be92342e76d6\"\n  printf '%s\\n' \\\n    'be92342e76d6c1686af3df946d0a2fe0ea6e90e6d2615dc11ece2459ee522093  NFL_V15_FULL_OWNER_be92342e76d6.pyz' \\\n    'c45b979bdf8e265e59aa1782115c83fd4e580b973d4f8e41658c9f3caa3ebf8d  RUN_NFL_OWNER.sh' \\\n    | sha256sum -c -\n  bash ./RUN_NFL_OWNER.sh\n)",
+  "installed_execution_file_count": 7,
+  "native_source_python_modules": 189,
+  "native_source_verified_payloads": 458,
+  "outer_owner_bundle_separate_receipt": true,
+  "owner_launches_next_main": true,
+  "owner_main_launched": false,
+  "production_pointer_unchanged": true,
+  "qualification_summary": "Cold and warm owner-Space qualification each passed 7/7 stages and 68/68 substages with zero execution failures. Both 72,848-member returns were independently authenticated; 22 scientific and issue comparison fields matched, including all four active issue CSVs. All 14 native fault gates passed. Production remains the separately completed CE0 run; the owner launches the next main.",
+  "qualification_verified_utc": "2026-12-10T01:34:49.389609+00:00",
+  "report_url": "https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-owner-20261209-qualified-owner-be92342e76d6/README.md",
+  "schema": "NFL_V15_OWNER_EXECUTION_DELIVERY_PUBLIC_V3",
+  "scope_note": "This authenticates the installed executable, readable source and exact native qualification. The immutable outer owner bundle and final bundle installation use separate later receipts, after publication evidence is available.",
+  "space_readback_receipt_sha256": "761fa304c1d1eb3f5269ea2abe41921d6626be9d711643821ad995323ea1e03e",
+  "status": "QUALIFIED_EXECUTION_FILES_INSTALLED",
+  "verified_utc": "2026-12-10T01:04:24.256382+00:00"
+}

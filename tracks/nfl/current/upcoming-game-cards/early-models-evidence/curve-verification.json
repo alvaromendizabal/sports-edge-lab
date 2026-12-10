@@ -1,0 +1,15 @@
+{
+  "current_issuer_formula_checks": 384,
+  "direct_curve_checks": 575,
+  "held_2026_outcomes_used_for_scale": 0,
+  "max_current_issuer_error": 0.0,
+  "max_independent_formula_error": 0.0,
+  "max_saved_probability_error": 4.999712865938477e-10,
+  "preseason_games": 1693,
+  "preseason_scales": {
+    "spread": 7.813624530690843,
+    "total": 7.596855108394341
+  },
+  "saved_T15_probability_checks": 578,
+  "status": "PASS"
+}

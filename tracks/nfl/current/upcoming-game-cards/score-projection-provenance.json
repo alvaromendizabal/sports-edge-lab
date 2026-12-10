@@ -1,0 +1,142 @@
+{
+  "note": "Archived N231 score-distribution means are separate from currently issued market policies. Blend, reversal, threshold and fallback rules do not supply a coherent replacement point score law. No issue times or values changed.",
+  "omitted_references": [
+    {
+      "game_id": "2026_14_PIT_JAX",
+      "reason": "Saved point-score CSV and original source-check clock differ; optional legacy reference omitted. Current policy issues are unaffected.",
+      "score_csv_clock": "2026-12-08T05:45:08.809832+00:00",
+      "source_check_clock": "2026-12-08T05:44:34.496243+00:00"
+    }
+  ],
+  "rows": [
+    {
+      "current_reviewed_policy_projection": false,
+      "game_id": "2026_14_MIN_NE",
+      "margin_model_id": "N231/presence_freshness_append/proportional_odds/expanded/conditional_cdf/raw",
+      "original_forecast_issue_utc": "2026-12-06T19:54:59.192546+00:00",
+      "role": "Archived N231 score-distribution reference",
+      "source_document_sha256": "43b4765c7e6fcaa1a82369c7db7ee934ba94f862695f42ed4d8eb8980efa3f11",
+      "total_model_id": "N231/beaten_lost_control/lightgbm/expanded/conditional_cdf/raw"
+    },
+    {
+      "current_reviewed_policy_projection": false,
+      "game_id": "2026_14_ATL_CLE",
+      "margin_model_id": "N231/presence_freshness_append/proportional_odds/expanded/conditional_cdf/raw",
+      "original_forecast_issue_utc": "2026-12-06T19:54:59.192546+00:00",
+      "role": "Archived N231 score-distribution reference",
+      "source_document_sha256": "43b4765c7e6fcaa1a82369c7db7ee934ba94f862695f42ed4d8eb8980efa3f11",
+      "total_model_id": "N231/beaten_lost_control/lightgbm/expanded/conditional_cdf/raw"
+    },
+    {
+      "current_reviewed_policy_projection": false,
+      "game_id": "2026_14_CHI_MIA",
+      "margin_model_id": "N231/presence_freshness_append/proportional_odds/expanded/conditional_cdf/raw",
+      "original_forecast_issue_utc": "2026-12-06T19:54:59.192546+00:00",
+      "role": "Archived N231 score-distribution reference",
+      "source_document_sha256": "43b4765c7e6fcaa1a82369c7db7ee934ba94f862695f42ed4d8eb8980efa3f11",
+      "total_model_id": "N231/beaten_lost_control/lightgbm/expanded/conditional_cdf/raw"
+    },
+    {
+      "current_reviewed_policy_projection": false,
+      "game_id": "2026_14_DEN_NYJ",
+      "margin_model_id": "N231/presence_freshness_append/proportional_odds/expanded/conditional_cdf/raw",
+      "original_forecast_issue_utc": "2026-12-06T19:54:59.192546+00:00",
+      "role": "Archived N231 score-distribution reference",
+      "source_document_sha256": "43b4765c7e6fcaa1a82369c7db7ee934ba94f862695f42ed4d8eb8980efa3f11",
+      "total_model_id": "N231/beaten_lost_control/lightgbm/expanded/conditional_cdf/raw"
+    },
+    {
+      "current_reviewed_policy_projection": false,
+      "game_id": "2026_14_HOU_WAS",
+      "margin_model_id": "N231/presence_freshness_append/proportional_odds/expanded/conditional_cdf/raw",
+      "original_forecast_issue_utc": "2026-12-06T19:54:59.192546+00:00",
+      "role": "Archived N231 score-distribution reference",
+      "source_document_sha256": "43b4765c7e6fcaa1a82369c7db7ee934ba94f862695f42ed4d8eb8980efa3f11",
+      "total_model_id": "N231/beaten_lost_control/lightgbm/expanded/conditional_cdf/raw"
+    },
+    {
+      "current_reviewed_policy_projection": false,
+      "game_id": "2026_14_IND_PHI",
+      "margin_model_id": "N231/presence_freshness_append/proportional_odds/expanded/conditional_cdf/raw",
+      "original_forecast_issue_utc": "2026-12-06T19:54:59.192546+00:00",
+      "role": "Archived N231 score-distribution reference",
+      "source_document_sha256": "43b4765c7e6fcaa1a82369c7db7ee934ba94f862695f42ed4d8eb8980efa3f11",
+      "total_model_id": "N231/beaten_lost_control/lightgbm/expanded/conditional_cdf/raw"
+    },
+    {
+      "current_reviewed_policy_projection": false,
+      "game_id": "2026_14_KC_CIN",
+      "margin_model_id": "N231/presence_freshness_append/proportional_odds/expanded/conditional_cdf/raw",
+      "original_forecast_issue_utc": "2026-12-06T19:54:59.192546+00:00",
+      "role": "Archived N231 score-distribution reference",
+      "source_document_sha256": "43b4765c7e6fcaa1a82369c7db7ee934ba94f862695f42ed4d8eb8980efa3f11",
+      "total_model_id": "N231/beaten_lost_control/lightgbm/expanded/conditional_cdf/raw"
+    },
+    {
+      "current_reviewed_policy_projection": false,
+      "game_id": "2026_14_NO_CAR",
+      "margin_model_id": "N231/presence_freshness_append/proportional_odds/expanded/conditional_cdf/raw",
+      "original_forecast_issue_utc": "2026-12-06T19:54:59.192546+00:00",
+      "role": "Archived N231 score-distribution reference",
+      "source_document_sha256": "43b4765c7e6fcaa1a82369c7db7ee934ba94f862695f42ed4d8eb8980efa3f11",
+      "total_model_id": "N231/beaten_lost_control/lightgbm/expanded/conditional_cdf/raw"
+    },
+    {
+      "current_reviewed_policy_projection": false,
+      "game_id": "2026_14_TB_BAL",
+      "margin_model_id": "N231/presence_freshness_append/proportional_odds/expanded/conditional_cdf/raw",
+      "original_forecast_issue_utc": "2026-12-06T19:54:59.192546+00:00",
+      "role": "Archived N231 score-distribution reference",
+      "source_document_sha256": "43b4765c7e6fcaa1a82369c7db7ee934ba94f862695f42ed4d8eb8980efa3f11",
+      "total_model_id": "N231/beaten_lost_control/lightgbm/expanded/conditional_cdf/raw"
+    },
+    {
+      "current_reviewed_policy_projection": false,
+      "game_id": "2026_14_TEN_DET",
+      "margin_model_id": "N231/presence_freshness_append/proportional_odds/expanded/conditional_cdf/raw",
+      "original_forecast_issue_utc": "2026-12-06T19:54:59.192546+00:00",
+      "role": "Archived N231 score-distribution reference",
+      "source_document_sha256": "43b4765c7e6fcaa1a82369c7db7ee934ba94f862695f42ed4d8eb8980efa3f11",
+      "total_model_id": "N231/beaten_lost_control/lightgbm/expanded/conditional_cdf/raw"
+    },
+    {
+      "current_reviewed_policy_projection": false,
+      "game_id": "2026_14_LAC_LV",
+      "margin_model_id": "N231/presence_freshness_append/proportional_odds/expanded/conditional_cdf/raw",
+      "original_forecast_issue_utc": "2026-12-06T19:54:59.192546+00:00",
+      "role": "Archived N231 score-distribution reference",
+      "source_document_sha256": "43b4765c7e6fcaa1a82369c7db7ee934ba94f862695f42ed4d8eb8980efa3f11",
+      "total_model_id": "N231/beaten_lost_control/lightgbm/expanded/conditional_cdf/raw"
+    },
+    {
+      "current_reviewed_policy_projection": false,
+      "game_id": "2026_14_LA_SF",
+      "margin_model_id": "N231/presence_freshness_append/proportional_odds/expanded/conditional_cdf/raw",
+      "original_forecast_issue_utc": "2026-12-06T19:54:59.192546+00:00",
+      "role": "Archived N231 score-distribution reference",
+      "source_document_sha256": "43b4765c7e6fcaa1a82369c7db7ee934ba94f862695f42ed4d8eb8980efa3f11",
+      "total_model_id": "N231/beaten_lost_control/lightgbm/expanded/conditional_cdf/raw"
+    },
+    {
+      "current_reviewed_policy_projection": false,
+      "game_id": "2026_14_NYG_SEA",
+      "margin_model_id": "N231/presence_freshness_append/proportional_odds/expanded/conditional_cdf/raw",
+      "original_forecast_issue_utc": "2026-12-06T19:54:59.192546+00:00",
+      "role": "Archived N231 score-distribution reference",
+      "source_document_sha256": "43b4765c7e6fcaa1a82369c7db7ee934ba94f862695f42ed4d8eb8980efa3f11",
+      "total_model_id": "N231/beaten_lost_control/lightgbm/expanded/conditional_cdf/raw"
+    },
+    {
+      "current_reviewed_policy_projection": false,
+      "game_id": "2026_14_BUF_GB",
+      "margin_model_id": "N231/presence_freshness_append/proportional_odds/expanded/conditional_cdf/raw",
+      "original_forecast_issue_utc": "2026-12-06T19:54:59.192546+00:00",
+      "role": "Archived N231 score-distribution reference",
+      "source_document_sha256": "43b4765c7e6fcaa1a82369c7db7ee934ba94f862695f42ed4d8eb8980efa3f11",
+      "total_model_id": "N231/beaten_lost_control/lightgbm/expanded/conditional_cdf/raw"
+    }
+  ],
+  "schema": "NFL_ARCHIVED_POINT_SCORE_PROVENANCE_V1",
+  "score_projection_csv_sha256": "b1a23dc86bf8a73e7aa5c41e6c3dff3aa984721cb012076ab1255cc007c046b4",
+  "source_sha256": "7b5db74db6f554fa1b918e166160938087f9320620bd5d73bc65c9e28126a134"
+}
