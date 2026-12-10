@@ -38,9 +38,9 @@ Across all graded outright outcomes the highest record was 704/901.
 
 The preseason winner rule scored 616/816, the weekly rule scored 618/816, and Kalshi scored 620/816.
 
-**Picks · 2026-12-09 through 2026-12-16, Pacific**
+**Picks · 2026-12-10 through 2026-12-17, Pacific**
 
-No FBS-involved game is scheduled for 2026-12-09.
+No FBS-involved game is scheduled for 2026-12-10.
 
 | Game | T−15 Pacific | Winner | Spread | Total | Issue |
 |---|---|---|---|---|---|
