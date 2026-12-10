@@ -12,4 +12,4 @@ Public selected outputs are rounded and policies use stable coarse aliases. Full
 
 On opening the online board, one bounded check loads a newer hash-verified immutable analytical edition when available. The self-contained saved edition also works offline. No watcher or scheduled waiting is installed.
 
-Public analytical payload SHA-256: `2f632c136402565f99b5cd9b59039a4865739d9cc84e9dc6983e9a55467874da`.
+Public analytical payload SHA-256: `6ffb0f0fbba9f71ed30ea1cd958b600814664ee2c233b8e600f77528728b7052`.
