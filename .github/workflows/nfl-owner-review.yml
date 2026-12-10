@@ -35,8 +35,8 @@ jobs:
         run: python -m unittest discover -s tracks/nfl -p 'test_*.py' -v
       - name: Validate the current selected slate and both forecast clocks
         run: |
-          python tracks/nfl/current/validate_snapshot.py
-          node --check tracks/nfl/current/app.js
+          python tracks/nfl/current/validate_snapshot.py --self-test --javascript-out "${RUNNER_TEMP}/nfl-v16-public.js"
+          node --check "${RUNNER_TEMP}/nfl-v16-public.js"
       - name: Check the published review against its aggregate evidence
         run: |
           python tracks/nfl/contracts.py --check-review
@@ -107,6 +107,7 @@ jobs:
           path: ${{ runner.temp }}/nfl-review-screenshots/*.png
           if-no-files-found: error
           retention-days: 14
+
 
 
 

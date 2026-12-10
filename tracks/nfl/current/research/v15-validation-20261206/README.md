@@ -2,7 +2,7 @@
 
 # NFL · T−15 validation and upcoming picks
 
-**December 6, 7:06 p.m. Pacific.** The expanded owner run finished and the board was refreshed. [Latest matched results](../v15-validation-191-20261206/README.md) · [Current picks](../v15-validation-191-20261206/weekly-picks.md)
+**December 6, 7:06 p.m. Pacific.** The expanded owner run finished and the board was refreshed. [Latest matched results](../v15-validation-191-20261206/README.md) · Current picks (unavailable public artifact; original target: `../v15-validation-191-20261206/weekly-picks.md`)
 
 **Earlier December 6 update.** The 6:31 p.m. Pacific refresh provides three named forecast directions for all 27 games on the Dec 6–13 board. The linked update also records the production incident and additional held-out challengers. [Current board and research](../v15-repair-20261206/README.md)
 
@@ -22,11 +22,11 @@ All picks in this scorecard come from a retrospective weekly validation. A week'
 
 On weeks 5–13, after warmup, winners scored 84/126 against 88/126 for Kalshi, spreads 59/127 against 64/127, and totals 73/127 against 69/127. Applying the separately registered reversal to the total model gave 74/127. The selected strike and the native meaning of Over and Under were identical in both tests. The one additional correct decision does not establish a forward advantage.
 
-[All 272 fixtures](all-fixtures.csv) · [Missing, pending and tied games by market](missing-games.csv) · [Today and the next seven days](upcoming.md) · [Matched validation tables, settings, uncertainty and fallback counts](validation.md) · [Phone-friendly scorecard](index.html) · [Earlier-season coverage](historical.md) · [Detroit–Atlanta selection and settlement](detroit-atlanta.md)
+All 272 fixtures (unavailable public artifact; original target: `all-fixtures.csv`) · Missing, pending and tied games by market (unavailable public artifact; original target: `missing-games.csv`) · Today and the next seven days (unavailable public artifact; original target: `upcoming.md`) · Matched validation tables, settings, uncertainty and fallback counts (unavailable public artifact; original target: `validation.md`) · [Phone-friendly scorecard](index.html) · Earlier-season coverage (unavailable public artifact; original target: `historical.md`) · Detroit–Atlanta selection and settlement (unavailable public artifact; original target: `detroit-atlanta.md`)
 
 ## What the previously issued score forecasts picked
 
-Eleven December 6 finals had score forecasts saved before kickoff minus 15 minutes. Reconstructing their sides at the selected cutoff lines gave **7/11 winners, 3/11 spreads and 7/11 totals**. The matched market picked 7/11, 3/11 and 8/11. Seven distributions had been issued December 4 and four were updated on December 6 before the cutoff. Their side replays were published after settlement. These games also appear in the season count. [All matched results, direct and fallback](issued-forecast-validation.md) · [Game-level decisions and clocks](sunday-validation-games.csv)
+Eleven December 6 finals had score forecasts saved before kickoff minus 15 minutes. Reconstructing their sides at the selected cutoff lines gave **7/11 winners, 3/11 spreads and 7/11 totals**. The matched market picked 7/11, 3/11 and 8/11. Seven distributions had been issued December 4 and four were updated on December 6 before the cutoff. Their side replays were published after settlement. These games also appear in the season count. All matched results, direct and fallback (unavailable public artifact; original target: `issued-forecast-validation.md`) · Game-level decisions and clocks (unavailable public artifact; original target: `sunday-validation-games.csv`)
 
 ## How the contract is chosen
 

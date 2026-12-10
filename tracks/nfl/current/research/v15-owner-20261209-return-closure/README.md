@@ -2,13 +2,13 @@
 
 The completed owner run `20261209T205615Z-a27dbba309` finished its final verified return step at **1:16:48 p.m. Pacific**. It completed **7/7 stages, 65/65 substages and 29,420/29,420 scientific tasks**, with **zero execution failures and zero new estimator fits**. The task accounting records **324 newly completed task records and 29,096 reused records**. These are work counters, not new games or accuracy improvements.
 
-[Current forecast desk](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/) · [Completed production receipt](current-production-receipt.json) · [Every completed substage](current-stage-progress.json) · [Independent return verification](return-verification.json)
+[Current forecast desk](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/) · Completed production receipt (unavailable public artifact; original target: `current-production-receipt.json`) · Every completed substage (unavailable public artifact; original target: `current-stage-progress.json`) · Independent return verification (unavailable public artifact; original target: `return-verification.json`)
 
 ## What has been verified
 
 Independent recovery checked all **106,959 return members**, including their recorded sizes and SHA-256 hashes. The verified production executable is `84c1feec77d5d4043789c0aa5ffdf70306ba8c758e09b90924c59a34aeb9cb25`. This is a completed production return from the already qualified package; this publication does not announce a newly qualified executable.
 
-The historical recount checked **39,945 ranked ballots**, **210 ranking rows**, **42 populations**, and **8,106 fixture/population records**. Every population retains all **193 completed fixtures**, and the top five use the same game, native contract, quote, fixed control and outcome within each panel. The published leaders are unchanged. [Independent ballot recount](ballot-verification.json) · [Dashboard source bindings](forecast-desk-source-verification.json)
+The historical recount checked **39,945 ranked ballots**, **210 ranking rows**, **42 populations**, and **8,106 fixture/population records**. Every population retains all **193 completed fixtures**, and the top five use the same game, native contract, quote, fixed control and outcome within each panel. The published leaders are unchanged. Independent ballot recount (unavailable public artifact; original target: `ballot-verification.json`) · Dashboard source bindings (unavailable public artifact; original target: `forecast-desk-source-verification.json`)
 
 | Population | Winner | Spread | Total |
 |---|---:|---:|---:|
@@ -24,7 +24,7 @@ The publication contains **45 selected winner, spread and total decisions for 15
 
 The three retained Chargers–Raiders selections preserve their December 7 quote and December 8 issue. The separate one-day and five-day preview files retain their existing original issue clocks and hashes. No historical or preview issue was backdated by publication.
 
-[Latest selected picks and clocks](../../upcoming-game-cards/current-issued-picks.csv) · [Quote and issue receipt](current-quote-refresh.json) · [All 18 weekly boards](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/weekly-matchups.html) · [All deadlines and top five](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/all-deadlines.html)
+Latest selected picks and clocks (unavailable public artifact; original target: `../../upcoming-game-cards/current-issued-picks.csv`) · Quote and issue receipt (unavailable public artifact; original target: `current-quote-refresh.json`) · [All 18 weekly boards](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/weekly-matchups.html) · [All deadlines and top five](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/all-deadlines.html)
 
 ## Why the return remains resumable
 
@@ -36,12 +36,12 @@ A bounded refresh completed **2026-12-09 21:54:51 UTC** after the production ret
 
 The current board now uses **21:53:01 UTC** quotes and the original **21:54:51.711482 UTC** issue time for **42 selections across 14 fixtures**. It retains three prior selections for the remaining fixture with their original Dec 7 quote and Dec 8 issue. The current-only archive’s 40 members were independently verified. Production completion, latest price refresh and immutable early-deadline first issues remain separate records.
 
-[Current quote refresh](current-quote-refresh.json) · [Current issues with all clocks](../../upcoming-game-cards/current-issued-picks.csv)
+Current quote refresh (unavailable public artifact; original target: `current-quote-refresh.json`) · Current issues with all clocks (unavailable public artifact; original target: `../../upcoming-game-cards/current-issued-picks.csv`)
 
 ## Execution files and next invocation
 
 The forecast desk now shows the actual installed filenames, byte counts, SHA-256 hashes and guarded launch command from the existing qualification receipt. It distinguishes the completed production run from the package to use for the next owner invocation. The same qualified executable remains available; the owner starts the next main run.
 
-[Installed execution-file metadata](../../upcoming-game-cards/current-delivery.json) · [Existing native qualification](../../upcoming-game-cards/qualified-owner.json) · [Launch command on the dashboard](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/#execution)
+Installed execution-file metadata (unavailable public artifact; original target: `../../upcoming-game-cards/current-delivery.json`) · Existing native qualification (unavailable public artifact; original target: `../../upcoming-game-cards/qualified-owner.json`) · [Launch command on the dashboard](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/#execution)
 
 The executable, source archive, model bodies and licensed source responses remain in the private owner delivery. This public update contains derived picks, rounded display estimates, aggregate results and verification evidence only. The publication starts no main run and schedules no waiting. The separately authenticated current-only quote purchase is recorded above. GitHub source publication and hosted deployment are recorded separately.

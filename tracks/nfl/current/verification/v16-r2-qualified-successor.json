@@ -1,0 +1,20 @@
+{
+  "actual_missing_executable_recovery_verified": true,
+  "app_name": "NFL_V16_FULL_OWNER_fc40bc0793a5.pyz",
+  "cloud_return_parts_read_back_and_reconstructed": true,
+  "completed_utc": "2026-12-10T08:32:27.041257+00:00",
+  "durable_qualification_sha256": "7297d9f200d4edbe8d0962d713996b74f485ef69bef906f1403d9c10664658fa",
+  "future_waiting": false,
+  "launcher_sha256": "d78c059c54c3a90117380ef46fc564dd41f66ea3a3c1410cf1504a8c95121fc7",
+  "native_gate_count": 12,
+  "native_gate_status": "PASS",
+  "native_qualification_sha256": "45d5c387535d5a2a7b482ef12557570408fcca0bda7825329f179dc45b9b31d0",
+  "new_provider_requests": 0,
+  "owner_main_launched": false,
+  "package_sha256": "fc40bc0793a573cc7d624547ac2ff1e22b0a5f725952fcc8afa9cb5e1408e2b0",
+  "production_pointers_unchanged": true,
+  "release_role": "Qualified successor awaiting owner launch; does not replace completed production source",
+  "schema": "NFL_V16_PUBLIC_RELEASE_QUALIFICATION_NOTICE_V1",
+  "source_production_run": "20261210T071053Z-1dfe743973",
+  "status": "QUALIFIED_UPLOADED_AND_DURABLE_RECOVERY_VERIFIED"
+}

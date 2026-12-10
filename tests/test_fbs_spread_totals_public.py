@@ -381,6 +381,21 @@ class ExactStaticExportTests(unittest.TestCase):
         (self.canonical / "terms.html").write_text(
             '<!doctype html><a href="https://github.com/alvaromendizabal/sports-edge-lab/tree/main/docs/fbs">Invented terms</a>')
         (self.canonical / "weekly.csv").write_bytes(b'game_id,status\ninvented-1,fixture\n')
+        # This invented repository has one explicitly withheld fixture artifact.
+        # Pin its exact bytes; never borrow the production exclusion inventory.
+        excluded_path = "docs/fbs/invented-withheld-fixture.txt"
+        excluded_raw = b"Invented fixture-only excluded export artifact.\n"
+        (self.repo / excluded_path).write_bytes(excluded_raw)
+        excluded_identity = {
+            "git_blob_sha1": hashlib.sha1(
+                b"blob " + str(len(excluded_raw)).encode() + b"\0" + excluded_raw
+            ).hexdigest(),
+            "bytes": len(excluded_raw),
+        }
+        (self.helpers / "public_export_exclusions.json").write_text(json.dumps({
+            "schema": "FBS_STATIC_EXPORT_EXCLUDED_BLOBS_V1",
+            "files": {excluded_path: excluded_identity},
+        }, indent=2) + "\n")
         self._git("init", "--quiet")
         self.commit = self._commit()
 
@@ -395,7 +410,8 @@ class ExactStaticExportTests(unittest.TestCase):
         return self._git("rev-parse", "HEAD").decode().strip()
 
     def _export(self):
-        with patch.object(export_site, "ROOT", self.repo), patch.object(export_site, "HERE", self.helpers):
+        with patch.object(export_site, "ROOT", self.repo), patch.object(export_site, "HERE", self.helpers), \
+                patch.object(export_site, "EXCLUSIONS", self.helpers / "public_export_exclusions.json"):
             return export_site.export(self.commit, self.output)
 
     def test_small_relative_homepage_preserves_all_canonical_route_hashes(self):

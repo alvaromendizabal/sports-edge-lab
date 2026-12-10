@@ -1,31 +1,31 @@
 ## NFL · December 7 validation and pregame picks
 
-[Qualified NFL owner package, command and progress](current/research/v15-release-ef4acc6b1310/README.md) · [Live game cards](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/)
+Qualified NFL owner package, command and progress (unavailable public artifact; original target: `current/research/v15-release-ef4acc6b1310/README.md`) · [Live game cards](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/)
 
 [2026 historical validation using the nearest pregame market state](current/research/v15-nearest-pregame-20261207/README.md). All 192 finals have an observation at the 15-minute reference, yielding 575 binary grades and one winner tie.
 
-[Open all upcoming NFL game cards](current/upcoming-game-cards/README.md)
+Open all upcoming NFL game cards (unavailable public artifact; original target: `current/upcoming-game-cards/README.md`)
 
 Across 192 completed 2026 games, the weekly selector scored **125/191 winners, 94/192 spreads and 105/192 totals** against matched Kalshi controls of 129, 99 and 101. The December 7 owner return recovered 18 historical grades, bringing production to 117 matched 2025 game-markets. A subsequent replay recovered six playoff contracts, for 123 graded markets across 68 of 285 games. The two December 7–14 boards use native quotes from 1:40:56 p.m. Pacific.
 
-[Research chapter](current/research/v15-20261207-1322/README.md) · [Saved-model board](current/research/v15-20261207-1341/latest-pregame.md) · [Frozen leader board](current/research/v15-20261207-1341/frozen-leader-pregame.md) · [All fixtures](current/research/v15-validation/season-fixtures.csv)
+[Research chapter](current/research/v15-20261207-1322/README.md) · Saved-model board (unavailable public artifact; original target: `current/research/v15-20261207-1341/latest-pregame.md`) · Frozen leader board (unavailable public artifact; original target: `current/research/v15-20261207-1341/frozen-leader-pregame.md`) · All fixtures (unavailable public artifact; original target: `current/research/v15-validation/season-fixtures.csv`)
 
 <!-- NFL_V14_CURRENT -->
 ## NFL · 2026 season on Kalshi
 
-**[Season scorecard through 189 verified finals](current/research/r11-20261206/season-to-date.md)** · [December 6–14 picks](current/research/r11-20261206/upcoming.md)
+**Season scorecard through 189 verified finals (unavailable public artifact; original target: `current/research/r11-20261206/season-to-date.md`)** · December 6–14 picks (unavailable public artifact; original target: `current/research/r11-20261206/upcoming.md`)
 
 Through 189 verified finals as of December 6 at 4:16 p.m. Pacific, the retrospective policies recorded **132/188 winners (70.21%), 84/143 spreads (58.74%) and 90/164 totals (54.88%)**. The totals inversion diagnostic scored 104/164 (63.41%).
 
-[Current owner results and downloads](current/research/owner-latest/) · [All games and three-market coverage](current/research/owner-latest/all-games.csv) · [Upcoming T−15 deadlines](current/research/owner-latest/next-seven-days.csv) · [Model previews at observed lines](current/research/owner-latest/retained-input-model-preview.csv)
+Current owner results and downloads (unavailable public artifact; original target: `current/research/owner-latest/`) · All games and three-market coverage (unavailable public artifact; original target: `current/research/owner-latest/all-games.csv`) · Upcoming T−15 deadlines (unavailable public artifact; original target: `current/research/owner-latest/next-seven-days.csv`) · Model previews at observed lines (unavailable public artifact; original target: `current/research/owner-latest/retained-input-model-preview.csv`)
 
-[December 6 results from 1,760 comparisons, Kalshi benchmarks and game-by-game grades](current/research/r11-20261206/season-results.md)
+December 6 results from 1,760 comparisons, Kalshi benchmarks and game-by-game grades (unavailable public artifact; original target: `current/research/r11-20261206/season-results.md`)
 
-[Historical target coverage and verified 2025 spread](current/research/r11-20261206/historical-validation.md)
+Historical target coverage and verified 2025 spread (unavailable public artifact; original target: `current/research/r11-20261206/historical-validation.md`)
 
-[December 6–14 picks for all 28 games, including signed lines and T−15 deadlines](current/research/r11-20261206/upcoming.md)
+December 6–14 picks for all 28 games, including signed lines and T−15 deadlines (unavailable public artifact; original target: `current/research/r11-20261206/upcoming.md`)
 
-[Sunday cutoff results and settled contract example](current/research/r11-20261206/sunday-cutoff-evidence.md)
+Sunday cutoff results and settled contract example (unavailable public artifact; original target: `current/research/r11-20261206/sunday-cutoff-evidence.md`)
 
 <!-- END_NFL_V14_CURRENT -->
 
@@ -82,7 +82,7 @@ A bounded source diagnostic verified **9 files, 4 authentic sample contracts and
 
 [Sanitized R13 readiness and dated R11 progress](r13-readiness-status.json) · [R13 readiness dashboard](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/n222r13/) · [Mobile status card](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/n222r13/status-card.png) · [Preserved R8 weekly replay](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research/n222r8/)
 
-**Publication status:** Site version 100 deployed successfully on December 3 at 6:48 p.m. Pacific. [Native deployment and R13 asset receipt](current/publication-n222r13-v100.json). The root page, R13 route, evidence JSON and status graphic returned HTTP 200; JSON and PNG bytes matched exactly. Hosted HTML includes added metadata; parsed visible text matches the source for both pages. Interactive browser verification remains pending in exact-head GitHub CI; local browser execution was unavailable. This source update refreshes no current predictions or live prices and issues no new Shareable game picks or Circa selections. The linked weekly boards retain their original clocks; all earlier dated evidence below is preserved.
+**Publication status:** Site version 100 deployed successfully on December 3 at 6:48 p.m. Pacific. Native deployment and R13 asset receipt (unavailable public artifact; original target: `current/publication-n222r13-v100.json`). The root page, R13 route, evidence JSON and status graphic returned HTTP 200; JSON and PNG bytes matched exactly. Hosted HTML includes added metadata; parsed visible text matches the source for both pages. Interactive browser verification remains pending in exact-head GitHub CI; local browser execution was unavailable. This source update refreshes no current predictions or live prices and issues no new Shareable game picks or Circa selections. The linked weekly boards retain their original clocks; all earlier dated evidence below is preserved.
 <!-- NFL_R13_CURRENT_STATUS_END -->
 
 ---
@@ -155,14 +155,14 @@ The completed N194 owner compared 45 league decisions and retained all nine equa
 
 The [official Circa model cards](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/circa/#n194-circa) compare 46,019 validated policies. The two side-probability objectives now choose distinct policies. The [all-games view](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/all-games/) shows all 16 selections and matched annual records. No contest entry was submitted. [18 phone graphics](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/#cards) · [Dated N193 edition](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/archive/n193/).
 
-[Current public release receipt](current/publication.json)
+Current public release receipt (unavailable public artifact; original target: `current/publication.json`)
 
 <!-- NFL_CURRENT_SLATE_20261120_START -->
 # Archived NFL slate dashboard · November 20, 2026
 
 [Week 11 browser dashboard source](current/research-history.html) · [Saved selected data](current/data.json) · [Dashboard methodology](current/README.md)
 
-**November 20 publication state.** [Open the Week 11 archive](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research-history.html) · [Subsequent Week 11 publication receipt](current/publication-n175.json). All seven current application assets returned HTTP 200 anonymously and matched the browser-tested preview bytes. The production browser reopen was blocked by unavailable tool connection/context and remains explicitly unverified.
+**November 20 publication state.** [Open the Week 11 archive](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/research-history.html) · Subsequent Week 11 publication receipt (unavailable public artifact; original target: `current/publication-n175.json`). All seven current application assets returned HTTP 200 anonymously and matched the browser-tested preview bytes. The production browser reopen was blocked by unavailable tool connection/context and remains explicitly unverified.
 
 The dashboard includes 12 upcoming games, 24 exact-line Circa sides and six phone cards. Default forecasts retain November 16 inputs with R18-selected T120 models. Current T60 matchup values remain unavailable. All 216 newer R20 fits were audited without training; none improved the incumbent in 14 same-clock, same-cohort comparisons. Original source, compilation and selection clocks remain separate from publication time.
 

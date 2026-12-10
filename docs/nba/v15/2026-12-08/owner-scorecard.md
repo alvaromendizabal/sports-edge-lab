@@ -92,7 +92,7 @@ The table ranks the settings in this study on the largest matched population for
 
 [Every method and timing lane](../owner-runs/20261208T232911.106689Z-1a2440/archive-continuous/scorecards.csv) · [Archived families and model identifiers](../owner-runs/20261208T232911.106689Z-1a2440/archive-continuous/families.csv) · [Every matched decision](../owner-runs/20261208T232911.106689Z-1a2440/archive-continuous/decisions.csv.gz) · [Weekly family choices](../owner-runs/20261208T232911.106689Z-1a2440/shareable/weekly-family-weeks.csv) · [Weekly family selections per game](../owner-runs/20261208T232911.106689Z-1a2440/shareable/weekly-family-games.csv.gz)
 
-[December 8 full-season result and missing-input index](../../2026-12-08/season-results.md)
+December 8 full-season result and missing-input index (unavailable public artifact; original target: `../../2026-12-08/season-results.md`)
 
 # NBA owner return
 

@@ -1,0 +1,714 @@
+{
+  "schema": "NFL_V16_R2_PUBLIC_SAFE_ACTUAL_COMPARISON_V1",
+  "status": "PASS",
+  "comparison_basis": "Identical ordinary candidate roster and existing saved ballots; only the weekly election clock changes",
+  "evidence_class": "Retrospective, selection-exposed validation; no independent forward results",
+  "receipt_sha256": "c31616205c88a35fc78d72c4f5ee4a0f6d2e56a3fb78711a522b88cf05bb11c1",
+  "independent_audit_sha256": "15a9fec223ed78fcf540d6cbf5fd9337e1b44cd6192a6b31535f6fc744d1d325",
+  "computed_utc": "2026-12-10T08:04:59.781956+00:00",
+  "independent_audit": {
+    "schema": "NFL_V16_ACTUAL_SELECTOR_INDEPENDENT_RECOUNT_V1",
+    "status": "PASS",
+    "reviewed_utc": "2026-12-10T08:07:38.983127+00:00",
+    "selector_receipt_sha256": "c31616205c88a35fc78d72c4f5ee4a0f6d2e56a3fb78711a522b88cf05bb11c1",
+    "source_sha256": "63a46f7de3bfb220c9d9b5388d6a285768b392e593869ebe9a0dcdd6898caa24",
+    "historical_panels": 18,
+    "final_census_per_panel": 193,
+    "official_fixture_union_per_panel": 285,
+    "original_values_compared": 105719040,
+    "independently_reconstructed_election_states": 828,
+    "current_top_five_picks_checked": 20,
+    "original_weekly_locks_and_decisions_unchanged": true,
+    "common_population_metrics_recounted": true,
+    "independent_forward_graded": 0,
+    "proven_future_superiority_claimed": false,
+    "owner_main_launched": false,
+    "scope": "Actual saved-vector review, not a new owner main or native executable qualification"
+  },
+  "comparisons": [
+    {
+      "market": "spread",
+      "cut": "T5D",
+      "n": 178,
+      "h": 82,
+      "shared": 82,
+      "control": 80,
+      "R1": 79,
+      "delta": 0,
+      "gains": 0,
+      "losses": 0,
+      "interval": [
+        0,
+        0
+      ],
+      "direct": [
+        12,
+        13
+      ],
+      "fallback": [
+        166,
+        165
+      ],
+      "history_fallback": [
+        31,
+        31
+      ],
+      "stale_fallback": [
+        11,
+        0
+      ],
+      "leader": "NFL-V16-S-c0bbabfd07",
+      "leader_correct": 96,
+      "ordinary_correct": 85,
+      "leader_direct": 178,
+      "leader_fallback": 0,
+      "top5short": 0
+    },
+    {
+      "market": "spread",
+      "cut": "T1D",
+      "n": 182,
+      "h": 95,
+      "shared": 100,
+      "control": 94,
+      "R1": 84,
+      "delta": -5,
+      "gains": 13,
+      "losses": 18,
+      "interval": [
+        -0.0847457627118644,
+        0.025530343716433833
+      ],
+      "direct": [
+        154,
+        140
+      ],
+      "fallback": [
+        28,
+        42
+      ],
+      "history_fallback": [
+        16,
+        32
+      ],
+      "stale_fallback": [
+        12,
+        0
+      ],
+      "leader": "NFL-V16-S-3f3111ac9a",
+      "leader_correct": 107,
+      "ordinary_correct": 107,
+      "leader_direct": 170,
+      "leader_fallback": 12,
+      "top5short": 0
+    },
+    {
+      "market": "spread",
+      "cut": "T1H",
+      "n": 185,
+      "h": 91,
+      "shared": 101,
+      "control": 98,
+      "R1": 95,
+      "delta": -10,
+      "gains": 13,
+      "losses": 23,
+      "interval": [
+        -0.13115832614322692,
+        0.016304347826086956
+      ],
+      "direct": [
+        157,
+        145
+      ],
+      "fallback": [
+        28,
+        40
+      ],
+      "history_fallback": [
+        16,
+        32
+      ],
+      "stale_fallback": [
+        12,
+        0
+      ],
+      "leader": "NFL-V16-S-123ba97683",
+      "leader_correct": 111,
+      "ordinary_correct": 104,
+      "leader_direct": 185,
+      "leader_fallback": 0,
+      "top5short": 0
+    },
+    {
+      "market": "spread",
+      "cut": "T45M",
+      "n": 185,
+      "h": 92,
+      "shared": 94,
+      "control": 101,
+      "R1": 100,
+      "delta": -2,
+      "gains": 19,
+      "losses": 21,
+      "interval": [
+        -0.04891972558802566,
+        0.03723404255319149
+      ],
+      "direct": [
+        157,
+        145
+      ],
+      "fallback": [
+        28,
+        40
+      ],
+      "history_fallback": [
+        16,
+        32
+      ],
+      "stale_fallback": [
+        12,
+        0
+      ],
+      "leader": "NFL-V16-S-123ba97683",
+      "leader_correct": 110,
+      "ordinary_correct": 101,
+      "leader_direct": 185,
+      "leader_fallback": 0,
+      "top5short": 0
+    },
+    {
+      "market": "spread",
+      "cut": "T30M",
+      "n": 186,
+      "h": 93,
+      "shared": 90,
+      "control": 98,
+      "R1": 91,
+      "delta": 3,
+      "gains": 20,
+      "losses": 17,
+      "interval": [
+        -0.026741561727330228,
+        0.06315789473684211
+      ],
+      "direct": [
+        158,
+        145
+      ],
+      "fallback": [
+        28,
+        41
+      ],
+      "history_fallback": [
+        16,
+        32
+      ],
+      "stale_fallback": [
+        12,
+        0
+      ],
+      "leader": "NFL-V16-S-123ba97683",
+      "leader_correct": 109,
+      "ordinary_correct": 101,
+      "leader_direct": 186,
+      "leader_fallback": 0,
+      "top5short": 0
+    },
+    {
+      "market": "spread",
+      "cut": "T15_BEFORE",
+      "n": 186,
+      "h": 92,
+      "shared": 92,
+      "control": 95,
+      "R1": 95,
+      "delta": 0,
+      "gains": 13,
+      "losses": 13,
+      "interval": [
+        -0.021164021164021163,
+        0.021505376344086023
+      ],
+      "direct": [
+        158,
+        149
+      ],
+      "fallback": [
+        28,
+        37
+      ],
+      "history_fallback": [
+        16,
+        32
+      ],
+      "stale_fallback": [
+        12,
+        0
+      ],
+      "leader": "NFL-V16-S-123ba97683",
+      "leader_correct": 110,
+      "ordinary_correct": 101,
+      "leader_direct": 186,
+      "leader_fallback": 0,
+      "top5short": 0
+    },
+    {
+      "market": "spread",
+      "cut": "T15_EXACT",
+      "n": 192,
+      "h": 90,
+      "shared": 93,
+      "control": 99,
+      "R1": 101,
+      "delta": -3,
+      "gains": 12,
+      "losses": 15,
+      "interval": [
+        -0.03646310536649215,
+        0
+      ],
+      "direct": [
+        170,
+        156
+      ],
+      "fallback": [
+        22,
+        36
+      ],
+      "history_fallback": [
+        16,
+        32
+      ],
+      "stale_fallback": [
+        0,
+        0
+      ],
+      "leader": "NFL-V16-S-123ba97683",
+      "leader_correct": 113,
+      "ordinary_correct": 104,
+      "leader_direct": 192,
+      "leader_fallback": 0,
+      "top5short": 0
+    },
+    {
+      "market": "spread",
+      "cut": "T5M",
+      "n": 193,
+      "h": 87,
+      "shared": 89,
+      "control": 105,
+      "R1": 99,
+      "delta": -2,
+      "gains": 10,
+      "losses": 12,
+      "interval": [
+        -0.04568527918781726,
+        0.021393249381864165
+      ],
+      "direct": [
+        165,
+        157
+      ],
+      "fallback": [
+        28,
+        36
+      ],
+      "history_fallback": [
+        16,
+        32
+      ],
+      "stale_fallback": [
+        12,
+        0
+      ],
+      "leader": "NFL-V16-S-1c54de26d3",
+      "leader_correct": 114,
+      "ordinary_correct": 105,
+      "leader_direct": 155,
+      "leader_fallback": 38,
+      "top5short": 0
+    },
+    {
+      "market": "spread",
+      "cut": "T15_PREFERRED",
+      "n": 193,
+      "h": 91,
+      "shared": 94,
+      "control": 100,
+      "R1": 102,
+      "delta": -3,
+      "gains": 12,
+      "losses": 15,
+      "interval": [
+        -0.036458333333333336,
+        0
+      ],
+      "direct": [
+        171,
+        157
+      ],
+      "fallback": [
+        22,
+        36
+      ],
+      "history_fallback": [
+        16,
+        32
+      ],
+      "stale_fallback": [
+        0,
+        0
+      ],
+      "leader": "NFL-V16-S-123ba97683",
+      "leader_correct": 114,
+      "ordinary_correct": 105,
+      "leader_direct": 193,
+      "leader_fallback": 0,
+      "top5short": 0
+    },
+    {
+      "market": "total",
+      "cut": "T5D",
+      "n": 178,
+      "h": 97,
+      "shared": 96,
+      "control": 95,
+      "R1": 95,
+      "delta": 1,
+      "gains": 1,
+      "losses": 0,
+      "interval": [
+        0,
+        0.01775147928994083
+      ],
+      "direct": [
+        12,
+        13
+      ],
+      "fallback": [
+        166,
+        165
+      ],
+      "history_fallback": [
+        31,
+        31
+      ],
+      "stale_fallback": [
+        11,
+        0
+      ],
+      "leader": "NFL-V16-T-ba76c443a7",
+      "leader_correct": 100,
+      "ordinary_correct": 99,
+      "leader_direct": 178,
+      "leader_fallback": 0,
+      "top5short": 0
+    },
+    {
+      "market": "total",
+      "cut": "T1D",
+      "n": 183,
+      "h": 89,
+      "shared": 88,
+      "control": 91,
+      "R1": 105,
+      "delta": 1,
+      "gains": 20,
+      "losses": 19,
+      "interval": [
+        -0.0481283422459893,
+        0.06285714285714286
+      ],
+      "direct": [
+        155,
+        141
+      ],
+      "fallback": [
+        28,
+        42
+      ],
+      "history_fallback": [
+        16,
+        32
+      ],
+      "stale_fallback": [
+        12,
+        0
+      ],
+      "leader": "NFL-V16-T-bab30618d5",
+      "leader_correct": 119,
+      "ordinary_correct": 99,
+      "leader_direct": 156,
+      "leader_fallback": 27,
+      "top5short": 0
+    },
+    {
+      "market": "total",
+      "cut": "T1H",
+      "n": 185,
+      "h": 87,
+      "shared": 95,
+      "control": 106,
+      "R1": 111,
+      "delta": -8,
+      "gains": 11,
+      "losses": 19,
+      "interval": [
+        -0.09845841429188255,
+        0.00543552506533618
+      ],
+      "direct": [
+        156,
+        144
+      ],
+      "fallback": [
+        29,
+        41
+      ],
+      "history_fallback": [
+        16,
+        32
+      ],
+      "stale_fallback": [
+        13,
+        0
+      ],
+      "leader": "NFL-V16-T-d12aca3ba6",
+      "leader_correct": 122,
+      "ordinary_correct": 96,
+      "leader_direct": 87,
+      "leader_fallback": 98,
+      "top5short": 0
+    },
+    {
+      "market": "total",
+      "cut": "T45M",
+      "n": 185,
+      "h": 85,
+      "shared": 86,
+      "control": 103,
+      "R1": 109,
+      "delta": -1,
+      "gains": 21,
+      "losses": 22,
+      "interval": [
+        -0.08064923427826654,
+        0.06667597765363123
+      ],
+      "direct": [
+        156,
+        144
+      ],
+      "fallback": [
+        29,
+        41
+      ],
+      "history_fallback": [
+        16,
+        32
+      ],
+      "stale_fallback": [
+        13,
+        0
+      ],
+      "leader": "NFL-V16-T-d12aca3ba6",
+      "leader_correct": 118,
+      "ordinary_correct": 92,
+      "leader_direct": 85,
+      "leader_fallback": 100,
+      "top5short": 0
+    },
+    {
+      "market": "total",
+      "cut": "T30M",
+      "n": 185,
+      "h": 86,
+      "shared": 84,
+      "control": 98,
+      "R1": 106,
+      "delta": 2,
+      "gains": 18,
+      "losses": 16,
+      "interval": [
+        -0.06283549187103885,
+        0.07603537532355471
+      ],
+      "direct": [
+        157,
+        144
+      ],
+      "fallback": [
+        28,
+        41
+      ],
+      "history_fallback": [
+        16,
+        32
+      ],
+      "stale_fallback": [
+        12,
+        0
+      ],
+      "leader": "NFL-V16-T-64f5243a44",
+      "leader_correct": 119,
+      "ordinary_correct": 92,
+      "leader_direct": 92,
+      "leader_fallback": 93,
+      "top5short": 0
+    },
+    {
+      "market": "total",
+      "cut": "T15_BEFORE",
+      "n": 185,
+      "h": 76,
+      "shared": 89,
+      "control": 97,
+      "R1": 105,
+      "delta": -13,
+      "gains": 20,
+      "losses": 33,
+      "interval": [
+        -0.1290367886915549,
+        -0.01098901098901099
+      ],
+      "direct": [
+        157,
+        144
+      ],
+      "fallback": [
+        28,
+        41
+      ],
+      "history_fallback": [
+        16,
+        32
+      ],
+      "stale_fallback": [
+        12,
+        0
+      ],
+      "leader": "NFL-V16-T-57dd0c14bd",
+      "leader_correct": 117,
+      "ordinary_correct": 92,
+      "leader_direct": 174,
+      "leader_fallback": 11,
+      "top5short": 0
+    },
+    {
+      "market": "total",
+      "cut": "T15_EXACT",
+      "n": 192,
+      "h": 85,
+      "shared": 91,
+      "control": 101,
+      "R1": 109,
+      "delta": -6,
+      "gains": 21,
+      "losses": 27,
+      "interval": [
+        -0.09895833333333333,
+        0.035897435897435895
+      ],
+      "direct": [
+        166,
+        151
+      ],
+      "fallback": [
+        26,
+        41
+      ],
+      "history_fallback": [
+        16,
+        32
+      ],
+      "stale_fallback": [
+        0,
+        0
+      ],
+      "leader": "NFL-V16-T-de9df322aa",
+      "leader_correct": 121,
+      "ordinary_correct": 96,
+      "leader_direct": 90,
+      "leader_fallback": 102,
+      "top5short": 0
+    },
+    {
+      "market": "total",
+      "cut": "T5M",
+      "n": 193,
+      "h": 87,
+      "shared": 90,
+      "control": 96,
+      "R1": 107,
+      "delta": -3,
+      "gains": 13,
+      "losses": 16,
+      "interval": [
+        -0.06186368249559319,
+        0.026041666666666668
+      ],
+      "direct": [
+        165,
+        152
+      ],
+      "fallback": [
+        28,
+        41
+      ],
+      "history_fallback": [
+        16,
+        32
+      ],
+      "stale_fallback": [
+        12,
+        0
+      ],
+      "leader": "NFL-V16-T-aa8d0f9187",
+      "leader_correct": 121,
+      "ordinary_correct": 96,
+      "leader_direct": 183,
+      "leader_fallback": 10,
+      "top5short": 0
+    },
+    {
+      "market": "total",
+      "cut": "T15_PREFERRED",
+      "n": 193,
+      "h": 86,
+      "shared": 92,
+      "control": 101,
+      "R1": 109,
+      "delta": -6,
+      "gains": 21,
+      "losses": 27,
+      "interval": [
+        -0.0984569834310767,
+        0.03571428571428571
+      ],
+      "direct": [
+        167,
+        152
+      ],
+      "fallback": [
+        26,
+        41
+      ],
+      "history_fallback": [
+        16,
+        32
+      ],
+      "stale_fallback": [
+        0,
+        0
+      ],
+      "leader": "NFL-V16-T-de9df322aa",
+      "leader_correct": 121,
+      "ordinary_correct": 97,
+      "leader_direct": 90,
+      "leader_fallback": 103,
+      "top5short": 0
+    }
+  ]
+}

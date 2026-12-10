@@ -39,10 +39,10 @@ The 2025 rows replay the model fitted on 2024 data. They have no verified origin
 
 These rows deduplicate the source studies by game and market. A verified native target at exactly T−15 has zero distance and takes precedence at equal observation time. On 2026 targets the registered weekly selector uses earlier-week settlements available before the first held decision. Original candidate votes apply only to a matching authenticated contract, price and decision clock. Changed targets use the registered shorter-payout fallback. The 2026 evaluation followed design exposure. The 2025 model remains fixed throughout that held-out season.
 
-[Source-only counts, clock offsets and 70% gaps](subscription-validation.csv) · [Combined paired model and control scores](closest-pregame-validation.csv)
+Source-only counts, clock offsets and 70% gaps (unavailable public artifact; original target: `subscription-validation.csv`) · Combined paired model and control scores (unavailable public artifact; original target: `closest-pregame-validation.csv`)
 
 ## Fixture coverage and clocks
 
-[2024 fixture ledger](coverage-2024.csv) · [2025 fixture ledger](coverage-2025.csv) · [2026 fixture ledger](coverage-2026.csv)
+2024 fixture ledger (unavailable public artifact; original target: `coverage-2024.csv`) · 2025 fixture ledger (unavailable public artifact; original target: `coverage-2025.csv`) · 2026 fixture ledger (unavailable public artifact; original target: `coverage-2026.csv`)
 
 The three ledgers contain 2,286 fixture-market entries. The combined 2025 grades cover 188 distinct games. A blank quote-update field on a retained native row means its exact cutoff state was verified but an individual exchange update time was unavailable. The weekly freeze refers to the registered 2026 selector. An original forecast timestamp identifies its underlying model issue. Historical contract decisions were reconstructed, so their original contract-pick issue timestamps are blank. Each missing primary grade and each missing subscription comparison has its own reason.

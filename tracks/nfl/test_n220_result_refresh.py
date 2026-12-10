@@ -1,15 +1,22 @@
 """Independent publication contracts for the unmodified v90 forecast issue."""
 from pathlib import Path
 import hashlib,json,re,unittest
+from legacy_publication_fixtures import historical_root_or_defer
 
 HERE=Path(__file__).resolve().parent
 BASE=HERE/'current'
 STAGE=BASE
-OLD=json.loads((BASE/'week-12-field-notes/n219/week-12-picks.json').read_text())
-NEW=json.loads((STAGE/'week-12-field-notes/n220/week-12-picks.json').read_text())
-HTML=(STAGE/'week-12-field-notes/n220/index.html').read_text()
+OLD=NEW=HTML=None
 
 class ResultEditionContracts(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        global BASE, STAGE, OLD, NEW, HTML
+        BASE=historical_root_or_defer(cls,'N220');STAGE=BASE
+        OLD=json.loads((BASE/'week-12-field-notes/n219/week-12-picks.json').read_text())
+        NEW=json.loads((STAGE/'week-12-field-notes/n220/week-12-picks.json').read_text())
+        HTML=(STAGE/'week-12-field-notes/n220/index.html').read_text()
+
     def test_issued_forecasts_unmodified(self):
         def without_grades(value):
             if isinstance(value,dict):return {k:without_grades(v)for k,v in value.items()if k!='result'}

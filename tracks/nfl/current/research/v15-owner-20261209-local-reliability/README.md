@@ -44,6 +44,6 @@ The owner adapter reuses the already authenticated covariance input capsule, add
 
 ## Public evidence
 
-[Matched market leaders](market-leaders.csv) · [Verification](verification.json) · [Independent reconstruction](independent-review.json)
+Matched market leaders (unavailable public artifact; original target: `market-leaders.csv`) · Verification (unavailable public artifact; original target: `verification.json`) · Independent reconstruction (unavailable public artifact; original target: `independent-review.json`)
 
 The owner delivery retains the complete implementation, ballots, frozen training transforms and adapter evidence privately. No new executable qualification is claimed by this study report.

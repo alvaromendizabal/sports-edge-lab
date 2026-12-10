@@ -1,10 +1,10 @@
 # NFL historical validation · nearest pregame market snapshot
 
-[Open the current interactive game cards](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/) · [Read the GitHub game cards](../../upcoming-game-cards/README.md)
+[Open the current interactive game cards](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/) · Read the GitHub game cards (unavailable public artifact; original target: `../../upcoming-game-cards/README.md`)
 
 The primary scorecard covers **all 192 completed games, all 576 game-markets and 575 binary grades**. For each fixture and market, the closest verified snapshot happened to fall exactly 15 minutes before kickoff. The Giants–Commanders tie accounts for the ungraded outright result. Every final has an observed spread and total.
 
-[All 576 market observations, reference clocks, selected timestamps, tickers and settlements](nearest-pregame-census.csv) · [All 272 regular-season fixtures](../v15-validation/season-fixtures.csv) · [Current pregame game cards](../../upcoming-game-cards/README.md)
+All 576 market observations, reference clocks, selected timestamps, tickers and settlements (unavailable public artifact; original target: `nearest-pregame-census.csv`) · All 272 regular-season fixtures (unavailable public artifact; original target: `../v15-validation/season-fixtures.csv`) · Current pregame game cards (unavailable public artifact; original target: `../../upcoming-game-cards/README.md`)
 
 ## Earlier-settled weekly rule
 
@@ -18,7 +18,7 @@ The primary scorecard covers **all 192 completed games, all 576 game-markets and
 
 The rule was frozen once per market and held week using earlier settlements. Its retrospective reconstruction used 39 market-week freezes. The independent 15-game prospective panel has zero settled games. Fourteen spread menus and seventeen total menus have a potentially better rival whose price remains unresolved. A binary winner tie and an unresolved market-wide ranking have different effects on the denominator.
 
-[Freeze dates and latest eligible earlier settlements](../v15-20261207-midday/weekly-freezes.csv) · [Original forecasts, side decisions and issue clocks](../v15-20261207-midday/completed-issue-clocks.csv) · [Original independent cohort](../v15-20261207-1322/frozen-leader-receipt.json)
+Freeze dates and latest eligible earlier settlements (unavailable public artifact; original target: `../v15-20261207-midday/weekly-freezes.csv`) · Original forecasts, side decisions and issue clocks (unavailable public artifact; original target: `../v15-20261207-midday/completed-issue-clocks.csv`) · Original independent cohort (unavailable public artifact; original target: `../v15-20261207-1322/frozen-leader-receipt.json`)
 
 ## Choosing the historical snapshot
 
@@ -34,11 +34,11 @@ Thirty of 39 archived forecast streams supplied verifiable issue and publication
 
 On its 28 direct decisions per market, N048 current rolling scored 21 winners against 23 for the control, 10 spreads against 10, and 16 totals against 15. Full-panel rows include the registered fallback wherever a stream had no eligible archived prediction.
 
-[All archived streams and direct coverage](legacy-source-coverage.csv) · [Original issue and witness clocks](legacy-original-clocks.csv) · [Matched direct and full-population results](legacy-scorecard.csv)
+All archived streams and direct coverage (unavailable public artifact; original target: `legacy-source-coverage.csv`) · Original issue and witness clocks (unavailable public artifact; original target: `legacy-original-clocks.csv`) · Matched direct and full-population results (unavailable public artifact; original target: `legacy-scorecard.csv`)
 
 The search examined 1,040 saved settings, including 880 original settings and 160 inverted-total negative controls. It evaluated 1,760 setting scores, 193 ablation rows and 1,560 weekly freezes. After reviewing results, the best fixed original winner setting was XGBoost at **133/191 (69.6%)**, one correct call below 70%. The top fixed original observed spread and total counts were 106/192 and 107/192. Their certified counts were 100/178 and 95/175. These post-review maxima have different eligibility from the registered held-week rule and the frozen forward panel.
 
-The FBS-inspired opponent comparison produced 128/191 winners, 94/192 observed spreads for its best-opponent routing and 97/192 for pooled opponents. Both methods scored 101/192 observed totals. Its matched controls scored 129, 99 and 101 respectively. The 70% goal remains open in all three markets. [Matched controls, held-week and fixed original settings, and opponent routing](matched-archive-review.csv)
+The FBS-inspired opponent comparison produced 128/191 winners, 94/192 observed spreads for its best-opponent routing and 97/192 for pooled opponents. Both methods scored 101/192 observed totals. Its matched controls scored 129, 99 and 101 respectively. The 70% goal remains open in all three markets. Matched controls, held-week and fixed original settings, and opponent routing (unavailable public artifact; original target: `matched-archive-review.csv`)
 
 ## Combined historical sources and the 2025 return
 
@@ -57,14 +57,14 @@ The provider returned paired market menus for 182 completed 2026 games. One Ariz
 
 Of the 362 selected 2026 provider observations, 358 followed the 15-minute reference by up to 36 seconds and four preceded it. The earliest preceded that reference by 259,464 seconds (three days, 4 minutes and 24 seconds). Every selected observation preceded the official kickoff. Each clocked census retains the provider observation, bookmaker update, original kickoff witness and settlement. The exact native state remains closest for each 2026 primary market.
 
-[Full provider supplement with the all-season census, source clocks and scores](../v15-odds-api-nearest-pregame-20261207/README.md) · [Primary registered selector](registered-nearest-scores.csv) · [All 39 held-week freezes](registered-nearest-weekly-freezes.csv) · [Earlier 182-menu candidate review](https://github.com/alvaromendizabal/sports-edge-lab/blob/1baa3e6a9fa54523b60d38a3bbef600ff298af28/tracks/nfl/current/research/v15-nearest-pregame-20261207/README.md#new-source-comparison-and-2025-return)
+[Full provider supplement with the all-season census, source clocks and scores](../v15-odds-api-nearest-pregame-20261207/README.md) · Primary registered selector (unavailable public artifact; original target: `registered-nearest-scores.csv`) · All 39 held-week freezes (unavailable public artifact; original target: `registered-nearest-weekly-freezes.csv`) · [Earlier 182-menu candidate review](https://github.com/alvaromendizabal/sports-edge-lab/blob/1baa3e6a9fa54523b60d38a3bbef600ff298af28/tracks/nfl/current/research/v15-nearest-pregame-20261207/README.md#new-source-comparison-and-2025-return)
 
-[Interactive game cards](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/) · [GitHub game-card deck](../../upcoming-game-cards/README.md) · [Qualified owner release](../v15-release-ef4acc6b1310/README.md)
+[Interactive game cards](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/) · GitHub game-card deck (unavailable public artifact; original target: `../../upcoming-game-cards/README.md`) · Qualified owner release (unavailable public artifact; original target: `../v15-release-ef4acc6b1310/README.md`)
 
 ## Full policy audit and verified 2025 checkpoint
 
-The weekly policy audit replayed 1,040 saved settings, including 160 inverse-total negative controls. The fixed settings produced 1,760 market and population scores. The earlier-settlement comparisons produced 193 ablation and transfer scores and 1,560 weekly freeze records. Candidate identifiers are consistent across the score and freeze files. [Fixed settings](fixed-settings.csv) · [Weekly ablations and transfers](weekly-ablations.csv) · [Weekly policy freezes](weekly-policy-freezes.csv)
+The weekly policy audit replayed 1,040 saved settings, including 160 inverse-total negative controls. The fixed settings produced 1,760 market and population scores. The earlier-settlement comparisons produced 193 ablation and transfer scores and 1,560 weekly freeze records. Candidate identifiers are consistent across the score and freeze files. Fixed settings (unavailable public artifact; original target: `fixed-settings.csv`) · Weekly ablations and transfers (unavailable public artifact; original target: `weekly-ablations.csv`) · Weekly policy freezes (unavailable public artifact; original target: `weekly-policy-freezes.csv`)
 
-The December 7, 4:04 p.m. Pacific checkpoint from the ongoing owner run contributed 69 additional historical grades beyond the previously verified 123. Replaying the source evidence recovered all 192 grades across 128 games. The 2025 frozen model scored 74/119 winners against 83/119 for Kalshi, 20/42 spreads against 20/42, and 16/31 totals against 18/31. The ledger accounts for all 855 game-markets in the 285-game schedule, including the reason for each ungraded entry. [2025 fixture-by-market coverage](prior-season-coverage.csv) · [2025 observed and certified scores](prior-season-scores.csv)
+The December 7, 4:04 p.m. Pacific checkpoint from the ongoing owner run contributed 69 additional historical grades beyond the previously verified 123. Replaying the source evidence recovered all 192 grades across 128 games. The 2025 frozen model scored 74/119 winners against 83/119 for Kalshi, 20/42 spreads against 20/42, and 16/31 totals against 18/31. The ledger accounts for all 855 game-markets in the 285-game schedule, including the reason for each ungraded entry. 2025 fixture-by-market coverage (unavailable public artifact; original target: `prior-season-coverage.csv`) · 2025 observed and certified scores (unavailable public artifact; original target: `prior-season-scores.csv`)
 
-The highest individual inverted totals setting after reviewing all outcomes scored 122/192 (63.5%). Its weekly frozen selector scored 106/192 (55.2%) against 101/192. The direction was suggested after inspecting earlier 2026 results and remains a negative control. The original-direction fixed totals high was 107/192. [Inverted settings key](inverted-settings.csv)
+The highest individual inverted totals setting after reviewing all outcomes scored 122/192 (63.5%). Its weekly frozen selector scored 106/192 (55.2%) against 101/192. The direction was suggested after inspecting earlier 2026 results and remains a negative control. The original-direction fixed totals high was 107/192. Inverted settings key (unavailable public artifact; original target: `inverted-settings.csv`)

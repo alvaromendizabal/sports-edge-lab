@@ -15,4 +15,4 @@ Pacific schedule for 2026-12-07 through 2026-12-14, inclusive. All listed decisi
 | 2026-12-13 | No scheduled FBS game | | | | | |
 | 2026-12-14 | No scheduled FBS game | | | | | |
 
-[401862844 issue history](../forward/401862844/) · [Schedule, issues and deadlines](next-seven-days.csv)
+401862844 issue history (unavailable public artifact; original target: `../forward/401862844/`) · [Schedule, issues and deadlines](next-seven-days.csv)

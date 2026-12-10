@@ -6,4 +6,4 @@ The 2025 regular-season panel had 134 winners, 135 spreads and 120 totals. The 2
 
 The replay checked 993 signed historical contracts, 45 earlier-phase selection records, 1,734 current held decisions and 30 scorecards. The 2026 cohort had been examined in earlier studies. This receiver supplied zero original forward issues or new fits.
 
-[30 scorecards](scorecards.csv) · [Every prior choice](choices.csv) · [Registration](registration.json) · [Verification](verification.json)
+30 scorecards (unavailable public artifact; original target: `scorecards.csv`) · Every prior choice (unavailable public artifact; original target: `choices.csv`) · Registration (unavailable public artifact; original target: `registration.json`) · Verification (unavailable public artifact; original target: `verification.json`)

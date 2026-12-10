@@ -6,4 +6,4 @@ In an earlier registered replay, the initial four weeks supplied history. The fo
 
 The current validation scorecard evaluates winners, spreads and totals. It shows every-week coverage, observed versus certified line selection, the fixed market benchmark, missing inputs and issue timing. Historical ranking on 2024 and 2025 remains provisional. Preserve obsolete exploratory reports in the version history.
 
-[Validation scorecard](../../../tracks/nfl/current/research/v15-validation-20261206/README.md) · [Fixture coverage](../../../tracks/nfl/current/research/v15-validation-20261206/all-fixtures.csv) · [Picks and T−15 deadlines](../../../tracks/nfl/current/research/v15-validation-20261206/upcoming.md).
+[Validation scorecard](../../../tracks/nfl/current/research/v15-validation-20261206/README.md) · Fixture coverage (unavailable public artifact; original target: `../../../tracks/nfl/current/research/v15-validation-20261206/all-fixtures.csv`) · Picks and T−15 deadlines (unavailable public artifact; original target: `../../../tracks/nfl/current/research/v15-validation-20261206/upcoming.md`).

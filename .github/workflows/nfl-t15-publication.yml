@@ -1,10 +1,10 @@
-name: NFL T15 snapshot verification
+name: NFL dated snapshot and current V16 verification
 on:
   pull_request:
-    paths: ['tracks/nfl/current/research/t15-20261206/**', 'tracks/nfl/current/research/forecast-board-20261206/**', '.github/workflows/nfl-t15-publication.yml']
+    paths: ['tracks/nfl/current/research/t15-20261206/**', 'tracks/nfl/current/research/forecast-board-20261206/**', 'tracks/nfl/retired_snapshot_checks.py', 'tracks/nfl/test_retired_snapshot_checks.py', '.github/workflows/nfl-t15-publication.yml']
   push:
     branches: [main]
-    paths: ['tracks/nfl/current/research/t15-20261206/**', 'tracks/nfl/current/research/forecast-board-20261206/**', '.github/workflows/nfl-t15-publication.yml']
+    paths: ['tracks/nfl/current/research/t15-20261206/**', 'tracks/nfl/current/research/forecast-board-20261206/**', 'tracks/nfl/retired_snapshot_checks.py', 'tracks/nfl/test_retired_snapshot_checks.py', '.github/workflows/nfl-t15-publication.yml']
 permissions:
   contents: read
 jobs:
@@ -14,18 +14,24 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
-      - name: Check coverage, arithmetic and public boundary
+      - name: Verify strict dated archive and retirement boundaries
+        run: python -m unittest tracks.nfl.test_retired_snapshot_checks -v
+      - name: Run original dated verification or record exact public withdrawals
+        run: python tracks/nfl/retired_snapshot_checks.py --phase verify
+      - name: Check current V16 coverage, arithmetic, original clocks and public boundary
         run: |
-          python tracks/nfl/current/research/t15-20261206/verify.py
-          python tracks/nfl/current/research/forecast-board-20261206/verify.py
+          python tracks/nfl/current/validate_snapshot.py --self-test --javascript-out "${RUNNER_TEMP}/nfl-v16-public.js"
+          node --check "${RUNNER_TEMP}/nfl-v16-public.js"
       - name: Install pinned browser
         run: |
           npm install --prefix "${RUNNER_TEMP}/nfl-t15-browser" --ignore-scripts --no-audit --no-fund playwright@1.62.1
           node "${RUNNER_TEMP}/nfl-t15-browser/node_modules/playwright/cli.js" install --with-deps chromium
-      - name: Check mobile and desktop report
+      - name: Run original dated browser checks or record exact public withdrawals
         env:
           PLAYWRIGHT_MODULE_DIR: ${{ runner.temp }}/nfl-t15-browser/node_modules/playwright
-        run: |
-          node tracks/nfl/current/research/t15-20261206/browser.cjs
-          node tracks/nfl/current/research/forecast-board-20261206/browser.cjs
-
+        run: python tracks/nfl/retired_snapshot_checks.py --phase browser
+      - name: Check current V16 mobile and desktop report
+        env:
+          PLAYWRIGHT_MODULE_DIR: ${{ runner.temp }}/nfl-t15-browser/node_modules/playwright
+          NFL_CURRENT_EVIDENCE: ${{ runner.temp }}/nfl-v16-current-candidate
+        run: node tracks/nfl/current/test_live_browser.cjs

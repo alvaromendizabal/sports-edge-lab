@@ -266,6 +266,16 @@ class PublicEvidenceTests(unittest.TestCase):
         self.assertIn("B010 real execution pending", html)
         self.assertIn("235 basketball scorecards and 120 overlap specifications", html)
         self.assertNotIn("<script", html)
+        self.checked_review_navigation(html)
+
+    def checked_review_navigation(self, html):
+        # The already-committed Game Center banner has exactly one reviewed
+        # external destination. All other navigation retains the local-only gate.
+        banner = html.split('</style></head><body>\n', 1)[1].split(
+            '<!-- NBA CURRENT SPREAD TOTALS NAVIGATION BEGIN -->', 1)[0]
+        self.assertEqual(hashlib.sha256(banner.encode()).hexdigest(),
+                         'c9a5d1a340636a9ea3370c3157ae4088e130275c8076226f36c97ce8479f4fdb')
+        game_center = 'https://sports-edge-lab-nba.alv-mendizabal.chatgpt.site/'
         class Links(HTMLParser):
             def __init__(self):
                 super().__init__(); self.targets = []; self.headings = 0
@@ -275,10 +285,24 @@ class PublicEvidenceTests(unittest.TestCase):
                 if tag == "h1": self.headings += 1
         parser = Links(); parser.feed(html)
         self.assertEqual(parser.headings, 1)
+        self.assertEqual(parser.targets.count(game_center), 1)
         for target in parser.targets:
             # Full repository navigation is additionally checked by the existing hygiene workflow.
-            self.assertFalse(target.startswith(("http:", "https:", "//")))
+            if target != game_center:
+                self.assertFalse(target.startswith(("http:", "https:", "//")))
             self.assertFalse("?" in target)
+
+    def test_review_navigation_rejects_new_or_duplicate_external_links(self):
+        html = render(self.data)
+        for target in (
+            'https://sports-edge-lab-nba.alv-mendizabal.chatgpt.site/',
+            'https://unreviewed.example.invalid/',
+            '//unreviewed.example.invalid/',
+            'http://sports-edge-lab-nba.alv-mendizabal.chatgpt.site/',
+        ):
+            mutated = html.replace('</body>', '<a href="' + target + '">Invented fixture</a></body>')
+            with self.subTest(target=target), self.assertRaises(AssertionError):
+                self.checked_review_navigation(mutated)
 
 
 if __name__ == "__main__":

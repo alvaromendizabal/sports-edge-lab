@@ -1,12 +1,14 @@
 """Export an exact Git commit's public FBS tree with small root navigation.
 
-All historical FBS routes remain. No other owner's files, private owner package,
-provider cache, model state or credentials are read. This does not deploy a Site.
+Reviewed historical FBS routes remain. Explicitly excluded source/archive assets
+are retained in Git and represented by inactive text in this derived export.
+No excluded body, private package or credential is read. This does not deploy a Site.
 """
 from __future__ import annotations
 import argparse
 import hashlib
 import html
+from html.parser import HTMLParser
 import importlib.util
 import json
 from pathlib import Path
@@ -14,7 +16,7 @@ import posixpath
 import re
 import struct
 import subprocess
-from urllib.parse import urlsplit
+from urllib.parse import unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parents[3]
 HERE = Path(__file__).resolve().parent
@@ -46,6 +48,247 @@ REVIEWED_TEXT_ASSETS = {
 }
 BOARD = "docs/fbs/spread-totals/"
 HOME_TARGET = "spread-totals/"
+EXCLUSIONS = HERE / "public_export_exclusions.json"
+UNAVAILABLE = "unavailable in this public snapshot"
+
+
+def public_kind(name):
+    return Path(name).suffix in ALLOWED or Path(name).name == ".nojekyll" or name in REVIEWED_TEXT_ASSETS
+
+
+def load_exclusions():
+    manifest = json.loads(EXCLUSIONS.read_bytes())
+    require(manifest.get("schema") == "FBS_STATIC_EXPORT_EXCLUDED_BLOBS_V1", "unknown exclusion manifest")
+    files = manifest["files"]
+    require(files and all(n.startswith("docs/fbs/") and not public_kind(n) for n in files), "exclusion scope differs")
+    for identity in files.values():
+        require(re.fullmatch(r"[0-9a-f]{40}", identity["git_blob_sha1"]) and isinstance(identity["bytes"], int) and identity["bytes"] >= 0,
+                "excluded identity is not exact")
+    return files
+
+
+def select_public_names(entries, excluded):
+    """Authenticate exclusions with Git metadata without opening their bodies."""
+    names = set(entries)
+    require(names and all(n.startswith("docs/fbs/") for n in names), "FBS public tree missing")
+    unreviewed = {n for n in names if not public_kind(n)}
+    require(unreviewed == set(excluded), "unreviewed public file type or exclusion inventory drift")
+    for name, identity in excluded.items():
+        require(entries[name] == identity, "excluded source identity changed: " + name)
+    return sorted(names - unreviewed)
+
+
+def load_navigation():
+    # The exact helper pin already covers this manifest. Invented trees may
+    # declare no dispositions; their unknown outside links still fail closed.
+    rules = json.loads(EXCLUSIONS.read_bytes()).get("navigation_dispositions", [])
+    require(type(rules) is list, "navigation dispositions must be a finite list")
+    return rules
+
+
+def git_blob_entries(commit, paths):
+    if not paths:
+        return {}
+    lines = subprocess.check_output(["git", "ls-tree", "-r", "-l", commit, "--", *paths],
+                                    cwd=ROOT, text=True).splitlines()
+    entries = {}
+    for line in lines:
+        fields, name = line.split("\t", 1)
+        mode, kind, blob, size = fields.split()
+        require(kind == "blob" and mode in {"100644", "100755"}, "nonregular navigation member")
+        entries[name] = {"git_blob_sha1": blob, "bytes": int(size)}
+    return entries
+
+
+def prepare_navigation(rules, entries, outside):
+    """Bind only the reviewed source/target pairs; never open outside bodies."""
+    result = {}
+    for rule in rules:
+        expected = {"source", "source_identity", "target", "resolved", "action", "occurrences", "target_identity"}
+        if rule.get("action") == "LOCAL_INDEX":
+            expected |= {"destination", "replacement"}
+        require(set(rule) == expected and rule.get("action") in {"INERT", "LOCAL_INDEX"},
+                "unknown navigation disposition")
+        source, target = rule["source"], rule["target"]
+        parsed = urlsplit(target)
+        require(source.startswith("docs/fbs/") and source.endswith(".html") and
+                not (parsed.scheme or parsed.netloc or parsed.query or parsed.fragment),
+                "navigation disposition escaped its reviewed relative scope")
+        require(type(rule["occurrences"]) is int and rule["occurrences"] > 0,
+                "navigation occurrence count is not exact")
+        require(entries.get(source) == rule["source_identity"], "navigation source identity changed: " + source)
+        resolved = target_source(target, source)
+        require(resolved == rule["resolved"] and not resolved.startswith(("../", "/")),
+                "navigation target resolution changed")
+        if rule["action"] == "INERT":
+            require(not resolved.startswith("docs/fbs/") and not public_kind(resolved),
+                    "inert disposition is not a reviewed outside payload")
+            require(outside.get(resolved) == rule["target_identity"],
+                    "inert target identity changed: " + resolved)
+        else:
+            destination = rule["destination"]
+            require(destination == resolved + "/index.html" and destination.startswith("docs/fbs/") and
+                    public_kind(destination) and entries.get(destination) == rule["target_identity"],
+                    "local index identity changed: " + destination)
+            require(rule["replacement"] == posixpath.relpath(destination, posixpath.dirname(source)),
+                    "local index replacement changed")
+        require((source, target) not in result, "duplicate navigation disposition")
+        result[source, target] = rule
+    return result
+
+
+def navigation_for_commit(commit, entries=None):
+    rules = load_navigation()
+    if entries is None:
+        entries = git_blob_entries(commit, ["docs/fbs"])
+    outside_names = sorted({r["resolved"] for r in rules if r.get("action") == "INERT"})
+    return prepare_navigation(rules, entries, git_blob_entries(commit, outside_names))
+
+
+def target_source(target, source):
+    parsed = urlsplit(html.unescape(target))
+    path = unquote(parsed.path).replace("\\", "/")
+    if parsed.netloc:
+        host = (parsed.hostname or "").lower()
+        if host not in {"github.com", "www.github.com", "raw.githubusercontent.com", "api.github.com"}:
+            return None
+        prefix = "/repos/alvaromendizabal/sports-edge-lab/" if host == "api.github.com" else "/alvaromendizabal/sports-edge-lab/"
+        if not path.startswith(prefix):
+            return None
+        marker = "/docs/fbs/"
+        return posixpath.normpath("docs/fbs/" + path.split(marker, 1)[1]) if marker in path else None
+    if parsed.scheme or not path:
+        return None
+    if path.startswith("/docs/fbs/"):
+        return posixpath.normpath(path.lstrip("/"))
+    return posixpath.normpath(posixpath.join(posixpath.dirname(source), path))
+
+
+def public_html(raw, source, excluded, link=None, navigation=None):
+    """Keep labels and historical paths as text, never as new archive/code links."""
+    navigation = navigation or {}
+    applicable = {target: rule for (name, target), rule in navigation.items() if name == source}
+    if applicable:
+        identity = {"git_blob_sha1": hashlib.sha1(b"blob " + str(len(raw)).encode() + b"\0" + raw).hexdigest(),
+                    "bytes": len(raw)}
+        require(all(rule["source_identity"] == identity for rule in applicable.values()),
+                "navigation source body changed: " + source)
+    seen = {target: 0 for target in applicable}
+    def check_resources(attrs):
+        for key, value in attrs:
+            if value and key in {"href", "src", "poster", "data", "action", "srcset"}:
+                targets = [part.strip().split()[0] for part in value.split(',') if part.strip()] if key == "srcset" else [value]
+                for target in targets:
+                    require(target_source(target, source) not in excluded, "excluded body used as an active resource: " + source)
+    class Projection(HTMLParser):
+        def __init__(self):
+            super().__init__(convert_charrefs=False)
+            self.parts, self.anchors, self.changed = [], [], 0
+        def handle_starttag(self, tag, attrs):
+            attrs_dict = dict(attrs)
+            target = attrs_dict.get("href")
+            rule = applicable.get(target)
+            if rule:
+                require(tag == "a", "reviewed navigation became an active resource")
+                seen[target] += 1
+            blocked = target is not None and (target_source(target, source) in excluded or
+                                              rule and rule["action"] == "INERT")
+            if tag == "a":
+                self.anchors.append(target if blocked else None)
+                if blocked:
+                    self.changed += 1
+                    self.parts.append('<span class="unavailable-public-asset">')
+                    return
+            check_resources(attrs)
+            original = self.get_starttag_text()
+            if target is not None and (link is not None or rule):
+                rewritten = rule["replacement"] if rule and rule["action"] == "LOCAL_INDEX" else link(target, source)
+                if rewritten != target:
+                    original = re.sub(r'''\bhref\s*=\s*(?:"[^"]*"|'[^']*'|[^\s>]+)''',
+                        lambda match: 'href="' + html.escape(rewritten, quote=True) + '"', original, count=1, flags=re.I)
+                    self.changed += 1
+            self.parts.append(original)
+        def handle_startendtag(self, tag, attrs):
+            if tag == "a":
+                self.handle_starttag(tag, attrs)
+                self.handle_endtag(tag)
+            else:
+                check_resources(attrs)
+                self.parts.append(self.get_starttag_text())
+        def handle_endtag(self, tag):
+            target = self.anchors.pop() if tag == "a" and self.anchors else None
+            if target is not None:
+                self.parts.append(' <span class="unavailable-public-note">(<code>' + html.escape(target) + '</code> — ' + UNAVAILABLE + ')</span></span>')
+            else:
+                self.parts.append('</' + tag + '>')
+        def handle_data(self, data):self.parts.append(data)
+        def handle_entityref(self, name):self.parts.append('&' + name + ';')
+        def handle_charref(self, name):self.parts.append('&#' + name + ';')
+        def handle_comment(self, data):self.parts.append('<!--' + data + '-->')
+        def handle_decl(self, decl):self.parts.append('<!' + decl + '>')
+        def handle_pi(self, data):self.parts.append('<?' + data + '>')
+    projection = Projection()
+    projection.feed(raw.decode());projection.close()
+    require(all(seen[target] == rule["occurrences"] for target, rule in applicable.items()),
+            "reviewed navigation occurrence count changed: " + source)
+    require(not projection.anchors, "unclosed anchor in static projection: " + source)
+    return (''.join(projection.parts).encode() if projection.changed else raw), projection.changed
+
+
+def public_markdown(raw, source, excluded):
+    """Remove active inline/reference/autolinks to the exact excluded inventory."""
+    body = raw.decode()
+    changes = 0
+    def inert(label, target):
+        return label + ' (`' + target.replace('`', '&#96;') + '` — ' + UNAVAILABLE + ')'
+    def inline(match):
+        nonlocal changes
+        target = match.group(2).strip('<>')
+        if target_source(target, source) in excluded:
+            changes += 1
+            return inert(match.group(1), target)
+        return match.group(0)
+    body = re.sub(r'''!?\[([^\]\n]*)\]\(\s*(<[^>\n]+>|[^\s)]+)(?:\s+["'][^\n]*?["'])?\s*\)''', inline, body)
+    def remaining_destination(match):
+        nonlocal changes
+        target = match.group(1).strip('<>')
+        if target_source(target, source) in excluded:
+            changes += 1
+            return '] — ' + inert('Retained source path', target)
+        return match.group(0)
+    body = re.sub(r'''\]\(\s*(<[^>\n]+>|[^\s)]+)(?:\s+["'][^\n]*?["'])?\s*\)''', remaining_destination, body)
+    references = {}
+    def definition(match):
+        nonlocal changes
+        target = match.group(2).strip('<>')
+        if target_source(target, source) in excluded:
+            references[match.group(1).strip().lower()] = target
+            changes += 1
+            return inert('Reference ' + match.group(1), target)
+        return match.group(0)
+    body = re.sub(r'''(?m)^ {0,3}\[([^\]\n]+)\]:\s*(<[^>\n]+>|\S+)(?:\s+["'][^\n]*?["'])?\s*$''', definition, body)
+    def reference(match):
+        nonlocal changes
+        key = (match.group(2) or match.group(1)).strip().lower()
+        if key in references:
+            changes += 1
+            return inert(match.group(1), references[key])
+        return match.group(0)
+    body = re.sub(r'!?\[([^\]\n]+)\](?:\[([^\]\n]*)\])?(?!\()', reference, body)
+    def automatic(match):
+        nonlocal changes
+        value = match.group(0)
+        if value.startswith('`'):
+            return value
+        target = value.strip('<>').rstrip('.,;:!?)')
+        suffix = value.strip('<>')[len(target):]
+        if target_source(target, source) in excluded:
+            changes += 1
+            return inert('Retained source path', target) + suffix
+        return value
+    body = re.sub(r'`[^`\n]*`|<?https?://[^\s<>`]+>?', automatic, body)
+    rendered, html_changes = public_html(body.encode(), source, excluded)
+    return rendered, changes + html_changes
 
 
 def homepage():
@@ -80,12 +323,28 @@ def committed(commit, path):
     return subprocess.check_output(["git", "show", f"{commit}:{path}"], cwd=ROOT)
 
 
+def public_link(target, source, commit, sources, excluded):
+    parsed = urlsplit(html.unescape(target))
+    if parsed.scheme or parsed.netloc:
+        return target.replace(REPO + "/tree/main/", REPO + "/tree/" + commit + "/")
+    if not parsed.path:
+        return target
+    resolved = posixpath.normpath(posixpath.join(posixpath.dirname(source), parsed.path))
+    if resolved in sources:
+        return target
+    require(not resolved.startswith(("../", "/")), "navigation escaped repository")
+    require(public_kind(resolved) and resolved not in excluded,
+            "outside target is not a reviewed public type: " + source + " -> " + target)
+    subprocess.run(["git", "cat-file", "-e", f"{commit}:{resolved}"], cwd=ROOT, check=True, stdout=subprocess.DEVNULL)
+    return REPO + "/blob/" + commit + "/" + resolved + ("#" + parsed.fragment if parsed.fragment else "")
+
+
 def export(commit, output):
     require(re.fullmatch(r"[0-9a-f]{40}", commit), "full exact source commit required")
     subprocess.run(["git", "cat-file", "-e", commit + "^{commit}"], cwd=ROOT, check=True)
     output = Path(output).resolve()
     require(not output.exists() or not any(output.iterdir()), "export destination must be empty")
-    for name in ("build_board.py", "board.html.in", "export_site.py", "render_phone_cards.py"):
+    for name in ("build_board.py", "board.html.in", "export_site.py", "render_phone_cards.py", "public_export_exclusions.json"):
         rel = "examples/fbs_contracts/spread_totals/" + name
         require(committed(commit, rel) == (ROOT / rel).read_bytes(), "helper differs from exact commit: " + rel)
     spec = importlib.util.spec_from_file_location("fbs_spread_totals_exact_export", HERE / "build_board.py")
@@ -105,30 +364,27 @@ def export(commit, output):
             require(len(raw) == item["bytes"] and hashlib.sha256(raw).hexdigest() == item["sha256"], "graphic bytes changed")
             require(raw[:8] == b"\x89PNG\r\n\x1a\n" and struct.unpack(">II", raw[16:24]) == (1290, 2796),
                     "phone graphic dimensions changed")
-    names = subprocess.check_output(["git", "ls-tree", "-r", "--name-only", commit, "docs/fbs"], cwd=ROOT, text=True).splitlines()
-    require(names and all(n.startswith("docs/fbs/") for n in names), "FBS public tree missing")
-    require(all(Path(n).suffix in ALLOWED or Path(n).name == ".nojekyll" or n in REVIEWED_TEXT_ASSETS
-                for n in names), "unreviewed public file type")
+    tree = subprocess.check_output(["git", "ls-tree", "-r", "-l", commit, "docs/fbs"], cwd=ROOT, text=True).splitlines()
+    entries = {}
+    for line in tree:
+        fields, name = line.split("\t", 1)
+        mode, kind, blob, size = fields.split()
+        require(kind == "blob" and mode in {"100644", "100755"}, "nonregular public tree member")
+        entries[name] = {"git_blob_sha1": blob, "bytes": int(size)}
+    excluded = load_exclusions()
+    names = select_public_names(entries, excluded)
+    navigation = navigation_for_commit(commit, entries)
     for name in set(names).intersection(REVIEWED_TEXT_ASSETS):
         require(hashlib.sha256(committed(commit, name)).hexdigest() == REVIEWED_TEXT_ASSETS[name],
                 "reviewed public text bytes changed: " + name)
     sources = set(names)
 
     def link(target, source):
-        parsed = urlsplit(html.unescape(target))
-        if parsed.scheme or parsed.netloc:
-            return target.replace(REPO + "/tree/main/", REPO + "/tree/" + commit + "/")
-        if not parsed.path:
-            return target
-        resolved = posixpath.normpath(posixpath.join(posixpath.dirname(source), parsed.path))
-        if resolved in sources:
-            return target
-        require(not resolved.startswith(("../", "/")), "navigation escaped repository")
-        subprocess.run(["git", "cat-file", "-e", f"{commit}:{resolved}"], cwd=ROOT, check=True, stdout=subprocess.DEVNULL)
-        return REPO + "/blob/" + commit + "/" + resolved + ("#" + parsed.fragment if parsed.fragment else "")
+        return public_link(target, source, commit, sources, excluded)
 
     output.mkdir(parents=True, exist_ok=True)
     records = {}
+    projection_changes = 0
 
     def write(name, raw, source):
         target = output / name
@@ -139,8 +395,12 @@ def export(commit, output):
     for source in names:
         name = source.removeprefix("docs/fbs/")
         raw = committed(commit, source)
-        if name.endswith(".html") and not source.startswith(BOARD):
-            raw = re.sub(r'href="([^"]+)"', lambda m: 'href="' + link(m.group(1), source) + '"', raw.decode()).encode()
+        if name.endswith(".html"):
+            raw, changed = public_html(raw, source, excluded, None if source.startswith(BOARD) else link, navigation)
+            projection_changes += changed
+        elif name.endswith(".md"):
+            raw, changed = public_markdown(raw, source, excluded)
+            projection_changes += changed
         write(name, raw, source)
     previous = (output / "index.html").read_bytes()
     write("retained-index-before-spread-totals.html", previous, "docs/fbs/index.html")
@@ -157,6 +417,13 @@ def export(commit, output):
                "source_json_sha256": hashlib.sha256(data_raw).hexdigest(), "science_sha256": digest,
                "release": data["release"], "clocks": data["clocks"], "population": data["population"],
                "public_files": [records[n] for n in sorted(records)], "owner_runs_started": 0,
+               "excluded_public_assets": {"count": len(excluded), "manifest_sha256": hashlib.sha256(EXCLUSIONS.read_bytes()).hexdigest(),
+                   "source_blob_metadata_verified": True, "excluded_bodies_read_or_copied": 0,
+                   "new_links_to_excluded_sources": 0, "derived_navigation_transformations": projection_changes},
+               "reviewed_navigation": {"pairs": len(navigation),
+                   "inert_pairs": sum(r["action"] == "INERT" for r in navigation.values()),
+                   "local_index_pairs": sum(r["action"] == "LOCAL_INDEX" for r in navigation.values()),
+                   "source_and_target_identities_verified": True, "outside_payload_bodies_read": 0},
                "new_model_fits": 0, "new_provider_calls": 0, "production_model_promoted": False}
     (output / "published-snapshot.json").write_text(json.dumps(receipt, indent=2, sort_keys=True) + "\n")
     for item in records.values():

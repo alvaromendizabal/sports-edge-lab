@@ -8,7 +8,7 @@ This is new inference with retained inputs, not a complete feature refresh. Dece
 
 The native board contains 34 model picks and 34 matched market-control picks: 20 winners, 7 spreads and 7 totals. All 27 games and 81 market rows remain visible in the downloads. Seven games had already passed their T−15 deadline. Twenty-six Week 14 spread/total rows lack a native target at this observation; model point estimates do not invent those contracts.
 
-[Measured T−15 results](../t15-20261206/) · [All native preview rows](current-model-native-preview.csv) · [Issue/input clocks](current-model-native-preview.json)
+[Measured T−15 results](../t15-20261206/) · All native preview rows (unavailable public artifact; original target: `current-model-native-preview.csv`) · Issue/input clocks (unavailable public artifact; original target: `current-model-native-preview.json`)
 
 ## Current model picks at observed native lines
 
@@ -83,7 +83,7 @@ Margin is away minus home. Expected point centers do not establish an available 
 | New York Giants at Seattle Seahawks | Dec 13, 01:10 PM PST | Seattle Seahawks | 75.8% | -8.5 | 42.8 |
 | Buffalo Bills at Green Bay Packers | Dec 13, 05:05 PM PST | Buffalo Bills | 65.5% | +4.7 | 45.1 |
 
-[Point/winner forecast CSV](current-score-forecasts.csv) · [Full forecast provenance](current-score-forecasts.json)
+Point/winner forecast CSV (unavailable public artifact; original target: `current-score-forecasts.csv`) · Full forecast provenance (unavailable public artifact; original target: `current-score-forecasts.json`)
 
 ## Matched market control
 
@@ -119,7 +119,7 @@ These use the same observations and native contracts as the model previews. Both
 | New York Giants at Seattle Seahawks | Dec 13, 01:10 PM PST | Seattle Seahawks | No native target at observation | No native target at observation |
 | Buffalo Bills at Green Bay Packers | Dec 13, 05:05 PM PST | Buffalo Bills | No native target at observation | No native target at observation |
 
-[All market-control rows](current-matched-market-controls.csv) · [Matched observation records](current-matched-market-controls.json)
+All market-control rows (unavailable public artifact; original target: `current-matched-market-controls.csv`) · Matched observation records (unavailable public artifact; original target: `current-matched-market-controls.json`)
 
 ## Original December 4 issues
 
@@ -146,12 +146,12 @@ Original winner probabilities include tie mass. Expected scores combine separate
 
 The source board hash and pointer/receipt match; all 19 original native probabilities were independently reproduced from their pinned distributions with zero numerical difference and the same selected sides. Full independent return-member reconstruction remains unverified. No current-target accuracy is credited.
 
-[Original point forecasts](archived-dec4-forecasts.csv) · [Original native picks and missing rows](archived-dec4-native-picks.csv) · [Archive provenance](archived-dec4-forecasts.json)
+Original point forecasts (unavailable public artifact; original target: `archived-dec4-forecasts.csv`) · Original native picks and missing rows (unavailable public artifact; original target: `archived-dec4-native-picks.csv`) · Archive provenance (unavailable public artifact; original target: `archived-dec4-forecasts.json`)
 
 No preview or recovered early issue is relabeled as a sealed T−15 pick. Displayed payouts are rounded; qualification was performed on exact source values. Source publication is separate from hosted deployment and live capture.
 
 
 ## Earlier preview snapshot
 
-[11:31 market / 11:36 frozen-model snapshot](preview-1131.md) remains preserved. Its 33 market and 17 model previews are not mixed with this newer observation.
+11:31 market / 11:36 frozen-model snapshot (unavailable public artifact; original target: `preview-1131.md`) remains preserved. Its 33 market and 17 model previews are not mixed with this newer observation.
 

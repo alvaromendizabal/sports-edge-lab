@@ -1,6 +1,6 @@
 # NFL upcoming game cards · December 7–14, 2026
 
-[Open the latest interactive dashboard](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/) · [All 48 markets and clocks](picks.csv) · [Validation chapter](../v15-nearest-pregame-20261207/README.md)
+[Open the latest interactive dashboard](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/) · All 48 markets and clocks (unavailable public artifact; original target: `picks.csv`) · [Validation chapter](../v15-nearest-pregame-20261207/README.md)
 
 Authenticated Odds API snapshots on December 7 at 3:59 p.m. Pacific included 355 paired spread and 266 paired total tickers across 14 games. The new choices were issued at 4:03:12 p.m. Los Angeles Chargers–Las Vegas had no Kalshi bookmaker, and Pittsburgh–Jacksonville offered only a winner. The two missing Pittsburgh lines remain open.
 

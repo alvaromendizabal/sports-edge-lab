@@ -1,6 +1,6 @@
 # NFL · all 27 dated winner and score forecasts
 
-[Current native-line picks](README.md) · [All 27 forecast CSV](all-27-dated-forecasts.csv) · [Original clocks and probability bases](all-27-dated-forecasts.json)
+[Current native-line picks](README.md) · All 27 forecast CSV (unavailable public artifact; original target: `all-27-dated-forecasts.csv`) · Original clocks and probability bases (unavailable public artifact; original target: `all-27-dated-forecasts.json`)
 
 This board combines 20 new December 6 retained-input forecasts with 7 original December 4 as-issued forecasts. Every original issue preceded its fixture’s T−15 deadline, but none is presented as an exact-T−15 forecast or added to measured accuracy. Winner probabilities excluding ties are calculated consistently from the authenticated score laws; original unconditional winner probability and tie mass are preserved separately. These score forecasts do not establish a native spread or total contract. Inputs retain their original partial-update and legacy clocks; winner probabilities are not separately calibrated. The existing 34 native-line previews and measured results are unchanged.
 

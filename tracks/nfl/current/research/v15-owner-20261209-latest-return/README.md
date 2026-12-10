@@ -4,7 +4,7 @@ The owner’s newer completed production is **20261209T172840Z-cfe73e3751**, man
 
 A separate bounded current-only refresh finished at **10:03:55 a.m. Pacific**: **16 requests, 70 provider-reported credits, no historical requests**. The December 9–16 board contains **45 issued selections for 15 fixtures**, with **42 new selections and three retained Chargers–Raiders selections**. Fresh quotes are stamped **10:03:32 a.m. Pacific**; fresh decisions are issued **10:03:55 a.m.** The three retained selections keep their December 7 quote and December 8 issue. No main run or future wait was started by this preparation.
 
-[Current picks and clocks](../../upcoming-game-cards/current-issued-picks.csv) · [Quote receipt](current-quote-refresh.json) · [Production receipt](current-production-receipt.json) · [All completed stages](current-stage-progress.json) · [Live forecast desk](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/)
+Current picks and clocks (unavailable public artifact; original target: `../../upcoming-game-cards/current-issued-picks.csv`) · Quote receipt (unavailable public artifact; original target: `current-quote-refresh.json`) · Production receipt (unavailable public artifact; original target: `current-production-receipt.json`) · All completed stages (unavailable public artifact; original target: `current-stage-progress.json`) · [Live forecast desk](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/)
 
 ## Historical validation
 
