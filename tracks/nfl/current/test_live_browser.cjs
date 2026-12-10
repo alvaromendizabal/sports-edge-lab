@@ -52,7 +52,22 @@ async function checkGame(page){
   const group=D.weekly_rankings.find(g=>g.market==='spread'&&g.design==='native');
   await page.locator('#rank-week').selectOption(group.week_key);await page.locator('#rank-market').selectOption(group.market);await page.locator('#rank-design').selectOption('native');
   const pick=group.picks[0];await page.locator('#weekly-rankings > .card').nth(group.cutoff==='T5D'?0:1).locator('.rank-list li').first().locator('button.link').click();
-  await page.locator('#game-cutoff').waitFor();assert.ok(page.url().endsWith('game='+encodeURIComponent(pick.game_id)));
+  await page.locator('#game-cutoff').waitFor();assert.equal(new URLSearchParams(new URL(page.url()).hash.slice(1)).get('game'),pick.game_id);
+  if(D.repricing){
+    assert.equal(await page.locator('#issue-view').inputValue(),'research');
+    await page.locator('.market-tabs button').filter({hasText:'Total'}).click();
+    await page.locator('#game-cutoff').selectOption('T1H');
+    const ranked=D.repricing.panels['total|T1H'].records.observed;
+    for(const item of ranked){
+      await page.locator('#game-model').selectOption('rank-'+item.rank);
+      const row=page.locator('#game-panels .ballot');
+      assert.equal(await row.count(),1);
+      assert.equal(await row.getAttribute('data-model'),item.alias);
+      assert.ok((await row.innerText()).includes(item.correct+'/'+item.graded));
+      assert.ok((await row.innerText()).includes('Matched Kalshi '+item.control_correct+'/'+item.graded));
+    }
+    await page.locator('#issue-view').selectOption('cutoffs');
+  }
   let comparisons=0,modelSwitches=0;
   for(const market of Object.keys(labels)){
     await page.locator('.market-tabs button').filter({hasText:new RegExp('^'+labels[market]+'$')}).click();
@@ -81,18 +96,22 @@ async function checkGame(page){
       const row=page.locator('#game-panels .ballot');assert.equal(await row.getAttribute('data-model'),record.model);
       assert.ok((await row.locator('.metric').innerText()).startsWith(record.record.correct+'/'+record.record.graded));
       assert.ok((await row.innerText()).includes('Matched Kalshi '+record.record.control_correct+'/'+record.record.graded));
-      assert.equal(await row.locator('.own-pick').innerText(),'Private model ballot','An aggregate comparison substituted another model’s own pick');
+      const approved=D.cleared_issue_index?.[publicKey(market,'T15_PREFERRED')]?.[pick.game_id]?.[record.model];
+      assert.equal(await row.locator('.own-pick').innerText(),approved?.pick||'Owner comparison','Public ballot must exactly match the authorized game, design, cutoff and alias');
+      if(!approved)assert.equal(await row.locator('a').filter({hasText:'View this model’s pick'}).count(),1,'Missing owner comparison link');
       await page.locator('#game-model').selectOption('top');
       await page.waitForFunction(n=>document.querySelectorAll('#game-panels .ballot').length===n,ranked.length);modelSwitches++;
     }
     await page.locator('#game-model').selectOption('all');
     await page.waitForFunction(n=>document.querySelectorAll('#game-panels .ballot').length===n,ranked.length);
     assert.deepEqual(await page.locator('#game-panels .ballot').evaluateAll(nodes=>nodes.map(x=>x.dataset.model)),ranked.map(r=>r.model),'The public all-model filter exposed a candidate grid');
-    const unreviewed=await page.locator('#game-model option').evaluateAll((options,ids)=>options.map(x=>x.value).find(x=>!['top','all',...ids].includes(x)),ranked.map(r=>r.model));
-    assert.ok(unreviewed,'No registry-only model is available to check the empty comparison state');
-    await page.locator('#game-model').selectOption(unreviewed);
-    await page.waitForFunction(()=>document.querySelectorAll('#game-panels .ballot').length===0&&document.querySelector('#game-panels .inline-empty'));
-    assert.ok((await page.locator('#game-panels .inline-empty').innerText()).includes('No reviewed candidate'));
+    const aliases=await page.locator('#game-model option').evaluateAll(options=>options.map(x=>x.value).filter(v=>!['top','all'].includes(v)&&!/^rank-[1-5]$/.test(v)));
+    assert.deepEqual([...aliases].sort(),ranked.map(r=>r.model).sort(),'Model picker must contain exactly the five reviewed aliases for this cutoff');
+    for(const record of ranked){
+      await page.locator('#game-model').selectOption('rank-'+record.rank);
+      await page.waitForFunction(id=>document.querySelectorAll('#game-panels .ballot').length===1&&document.querySelector('#game-panels .ballot').dataset.model===id,record.model);
+      modelSwitches++;
+    }
     await page.locator('#game-model').selectOption('top');modelSwitches+=2;
     await page.locator('#issue-view').selectOption('latest');
     const issue=D.current_issues[pick.game_id]?.[market];
@@ -147,7 +166,9 @@ async function checkPerformance(page){
       const weeklyPicks=await checkWeekly(page);await noOverflow(page,'weekly ranking controls');
       await page.screenshot({path:path.join(evidence,viewport.name+'-weekly.png'),fullPage:false});
       const game=await checkGame(page),matchedPopulations=await checkPerformance(page);
-      await nav(page,'coverage');const tables=page.locator('#view table');assert.equal(await tables.nth(0).locator('tbody tr').count(),24);assert.equal(await tables.nth(1).locator('tbody tr').count(),8);
+      await nav(page,'coverage');const tables=page.locator('#view table');const offset=D.repricing?1:0;
+      if(D.repricing)assert.equal(await tables.nth(0).locator('tbody tr').count(),32);
+      assert.equal(await tables.nth(offset).locator('tbody tr').count(),24);assert.equal(await tables.nth(offset+1).locator('tbody tr').count(),8);
       assert.ok((await page.locator('#view').innerText()).includes('Separate two-team-YES winner population'));
       await noOverflow(page,'coverage');
       await nav(page,'circa');assert.ok((await page.locator('#view').innerText()).includes(D.circa.summary));assert.ok((await page.locator('#view').innerText()).includes('cover-plus-half-push'));

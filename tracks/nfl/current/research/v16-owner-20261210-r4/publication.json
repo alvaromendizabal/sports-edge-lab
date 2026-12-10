@@ -1,7 +1,29 @@
 {
+  "amended_total_1h": {
+    "alias": "NFL-V16-T-0bfe7e1141",
+    "control_correct": 110,
+    "correct": 122,
+    "direct": 104,
+    "fallback": 87,
+    "family": "Extra Trees",
+    "fixtures": 193,
+    "graded": 191,
+    "groups": [
+      "market information",
+      "rest",
+      "team form"
+    ],
+    "name": "Extra Trees policy",
+    "probability_comparable": false,
+    "rank": 1,
+    "source": "retained",
+    "wilson_high": 0.7035129236798645,
+    "wilson_low": 0.5685031057667949
+  },
+  "corrected_panel_summary_sha256": "60716a52ac94359ef6fd74840589eb1a53e5c87f82244b3c9a6e7f3e457160f2",
   "coverage_changes_separate": true,
   "coverage_rows": 10260,
-  "dashboard_verification_sha256": "8f1c3668f63ee614fc3f083959cc575e9d40edce7340e0883ff78fc0068364c3",
+  "dashboard_verification_sha256": "1fbdb4c0b6f51d2fb59fe2d515d2c6b348d72f3d87f42ddd42aaccc59ce10bcd",
   "finals": 193,
   "fixture_count": 285,
   "fixtures": 285,
@@ -24,14 +46,14 @@
       "sha256": "0dcb653415b64da03a03810765ba3ff110aba02357e4494b4c7baf156be581ea"
     },
     {
-      "bytes": 10120084,
+      "bytes": 11447322,
       "path": "data.json",
-      "sha256": "bb0448a33304443dd211b32f5f1b0b9ac1e8641eaebd19c4ce84882e627a098c"
+      "sha256": "8136f50abc161a835763de1f2b31b11ab85bac0ea3bcf6469327bc840481b6e4"
     },
     {
-      "bytes": 10536998,
+      "bytes": 11875970,
       "path": "index.html",
-      "sha256": "85e06a623ebb36823a843b9a150f8e2a9818156b3b462422043ffc5e79f5ff65"
+      "sha256": "9e34b1dea2b27c4fcaed426b668f78e272af9e0f0ba8030f62d9244f8bc5408d"
     },
     {
       "bytes": 11663,
@@ -41,12 +63,14 @@
   ],
   "publication_reissues_forecasts": false,
   "publication_utc": "2026-12-10T21:27:47.345015Z",
+  "repricing_calculated_utc": "2026-12-10T21:44:56.055670+00:00",
   "return_manifest_sha256": "9d2a01ba3c4f531852cad2eebef3397474c5e438e839b03ab22998df6494491f",
+  "revision": "Combined reviewed model rerank and amended contract replays",
   "schema": "NFL_V16_R4_PUBLICATION_RECEIPT",
   "selected_public_issues": 110,
   "source_commit": "fc7ce76c1337f5134642fae07dc613fb46087952",
   "source_production": "20261210T204228Z-9cb6a91cd0",
-  "source_receiving_test_sha256": "986917df1f3cf16b2b6ee9f7efbf063b1a7da2b16c3cd27443c589e12ee8d1b2",
+  "source_receiving_test_sha256": "7efb98df6acd43058c3f7877b73870dd1d72667e417d8b44414b812f62687370",
   "status": "PASS",
   "team_logos_bundled": 32,
   "weekly_selected_issues": 50
