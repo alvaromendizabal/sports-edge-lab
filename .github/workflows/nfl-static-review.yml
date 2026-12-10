@@ -142,27 +142,18 @@ jobs:
           print(json.dumps({'fixture':'privacy-sanitized N089 runtime projection','html_sha256':fixture['html_sha256'],'new_model_fits':0}))
           PYFIXTURE
           node tracks/nfl/circa_million_2026/test_current_n089_browser.cjs
-      - name: Verify current published assets and real desktop and mobile interactions
-        env:
-          PLAYWRIGHT_MODULE_DIR: ${{ runner.temp }}/nfl-static-browser/node_modules/playwright
-          NFL_CURRENT_EVIDENCE: ${{ runner.temp }}/nfl-static-evidence/current-online
-          NFL_CURRENT_PR_HEAD: ${{ github.event.pull_request.head.sha || github.sha }}
+      # V16 current is a self-contained public projection. The removed N210/N211
+      # current-runtime files are superseded here; the dated N088 and Circa
+      # fixture assertions above retain their original scope and bytes.
+      - name: Verify V16 public files, matched cohorts, original clocks and privacy
         run: |
-          python tracks/nfl/current/validate_snapshot.py
-          node tracks/nfl/current/test_live_browser.cjs
-      - name: Verify N210 saved forecasts and phone board at both viewport sizes
+          python tracks/nfl/current/validate_snapshot.py --self-test --javascript-out "${RUNNER_TEMP}/nfl-v16-public.js"
+          node --check "${RUNNER_TEMP}/nfl-v16-public.js"
+      - name: Verify current V16 public desktop and phone interactions
         env:
           PLAYWRIGHT_MODULE_DIR: ${{ runner.temp }}/nfl-static-browser/node_modules/playwright
-          NFL_CURRENT_EVIDENCE: ${{ runner.temp }}/nfl-static-evidence/n210-source
-          NFL_N210_VERIFY_HOSTED: "1"
-        run: node tracks/nfl/current/test_n210_browser.cjs
-      - name: Verify N211 preserved issues, comparisons and phone board
-        if: always()
-        env:
-          PLAYWRIGHT_MODULE_DIR: ${{ runner.temp }}/nfl-static-browser/node_modules/playwright
-          NFL_CURRENT_EVIDENCE: ${{ runner.temp }}/nfl-static-evidence/n211-source
-          NFL_N211_VERIFY_HOSTED: "1"
-        run: node tracks/nfl/current/test_n211_browser.cjs
+          NFL_CURRENT_EVIDENCE: ${{ runner.temp }}/nfl-static-evidence/v16-current-candidate
+        run: node tracks/nfl/current/test_live_browser.cjs
       - name: Preserve exact public bundle and browser evidence
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
@@ -175,4 +166,5 @@ jobs:
             tracks/nfl/current
           if-no-files-found: error
           retention-days: 14
+
 
