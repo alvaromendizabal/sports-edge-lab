@@ -2,7 +2,7 @@
 
 Source checked 2026-12-10T17:23:12.667955+00:00. Selected values are rounded for analytical display.
 
-[Open the complete season dashboard](https://sports-edge-lab-fbs.alv-mendizabal.chatgpt.site/) · [V16 definitions and coverage](../../v16/README.md)
+[Open the complete season dashboard](https://sports-edge-lab-fbs.alv-mendizabal.chatgpt.site/) · [V16 definitions and coverage](../../../../../v16/README.md)
 
 | Fixture | Market | Pick | Confidence | Gross | Quote UTC | Issued UTC |
 |---|---|---|---:|---:|---|---|
