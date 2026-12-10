@@ -71,6 +71,14 @@ No FBS-involved game is scheduled for 2026-12-09.
 
 [FBS full-season fixture ledger](docs/fbs/v15/current/season.csv) · [FBS historical model and source audit](docs/fbs/v15/research/v167-validation/final-audit/README.md)
 
+<!-- SHARED_V16_OWNER_PROTOCOL -->
+## V16 · Sports Edge Lab owner guides
+
+Use the current season schedule to cover every completed and upcoming game. Compare winner, spread and total policies at five pregame cutoffs. Publish the reviewed leaders’ weekly picks and qualify each owner with progress visible in the terminal.
+
+[V16 guide](protocols/v16/README.md) · [Copy a short project prompt](protocols/v16/short-prompts.md) · [Live execution and owner delivery](protocols/v16/execution.md)
+<!-- /SHARED_V16_OWNER_PROTOCOL -->
+
 <!-- SHARED_V15_OWNER_PROTOCOL -->
 ## V15 · Full-season Kalshi spreads and totals
 
