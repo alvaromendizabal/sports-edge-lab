@@ -1,0 +1,51 @@
+{
+  "schema": "NFL_V16_FINAL4_PUBLICATION_CLOSURE_R1",
+  "status": "PASS",
+  "edition": "Final4 verified boards",
+  "as_of_utc": "2026-12-10T05:07:23.461679Z",
+  "primary_official_fixtures": 285,
+  "completed_fixtures": 193,
+  "official_cutoffs": 8,
+  "separate_preferred_15_composite": true,
+  "panels": 36,
+  "own_candidate_aliases": 13325,
+  "selected_issued_rows": 60,
+  "selected_by_market": {
+    "spread": 15,
+    "total": 15,
+    "winner": 30
+  },
+  "original_issue_times": [
+    "2026-12-10T04:55:13.500405Z",
+    "2026-12-10T05:07:23.461679Z"
+  ],
+  "quote_times": [
+    "2026-12-07T21:40:56Z",
+    "2026-12-10T04:18:39Z",
+    "2026-12-10T04:18:40Z"
+  ],
+  "final4_new_issue_contexts": 4,
+  "final4_reused_issue_contexts": 32,
+  "prepublication_status": "PREPUBLICATION_VERIFIED",
+  "prepublication_elapsed_seconds": 284.32935452399397,
+  "public_boundary_sha256": "612dbb29a1960b139accaf25171834ec95e58efad3bd0953f9e1399b9a6df46b",
+  "public_data_sha256": "3019609fbeaa664fe41c6436fd54cc0d314237c97956abe72c76fe6c369fed2e",
+  "selected_issues_sha256": "f1969a1e4f2beb02fc874f5a7867ed9a5df7a9d13b736f22df53a970a26a0422",
+  "operations_snapshot_scope": "The operations panel is the original 05:07 issue-time snapshot. Final4 board preparation subsequently completed and verified; the successor executable qualification is a separate receipt.",
+  "independent_forward_settled": 0,
+  "owner_main_launched": false,
+  "executable_qualification_claimed": false,
+  "new_issue_from_publication": false,
+  "scheduled_waiting": false,
+  "privacy": {
+    "positive_allowlist": true,
+    "private_candidate_ballots_public": false,
+    "exact_active_recipes_public": false,
+    "features_public": false
+  },
+  "ui_verification": {
+    "actual_prior_R1_desktop_observed": true,
+    "final4_browser_validation_completed": false,
+    "limitation": "The browser session stopped responding after the earlier large native preview; source, own-ballot runtime, offline packaging and publication readbacks are verified separately. No phone interaction pass is claimed."
+  }
+}

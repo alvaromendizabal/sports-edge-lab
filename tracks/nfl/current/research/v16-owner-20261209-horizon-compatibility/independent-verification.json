@@ -1,0 +1,382 @@
+{
+  "all_four_population_definitions_verified": true,
+  "all_noneligible_horizons_unchanged": true,
+  "completed_utc": "2026-12-10T05:09:48.039684+00:00",
+  "current_own_ballots_verified": true,
+  "new_issues": 0,
+  "original_R1_numeric_values_unchanged": 13766640,
+  "original_early_weekly_track_unchanged": true,
+  "owner_main_launched": false,
+  "panels": [
+    {
+      "baseline_own_candidates_unchanged": 3019,
+      "control_correct": 129,
+      "current_own_rows": 56,
+      "graded": 191,
+      "independently_verified_populations": {
+        "all_three": {
+          "control_correct": 129,
+          "distinct_top_ballots": 5,
+          "graded": 191,
+          "leader_correct": 138,
+          "population_sha256": "485327849c206638156fcdfe4fe8b674127f072caed149222638d55f472d3c66"
+        },
+        "certified": {
+          "control_correct": 129,
+          "distinct_top_ballots": 5,
+          "graded": 191,
+          "leader_correct": 138,
+          "population_sha256": "485327849c206638156fcdfe4fe8b674127f072caed149222638d55f472d3c66"
+        },
+        "exact": {
+          "control_correct": 129,
+          "distinct_top_ballots": 5,
+          "graded": 191,
+          "leader_correct": 138,
+          "population_sha256": "485327849c206638156fcdfe4fe8b674127f072caed149222638d55f472d3c66"
+        },
+        "observed": {
+          "control_correct": 129,
+          "distinct_top_ballots": 5,
+          "graded": 191,
+          "leader_correct": 138,
+          "population_sha256": "485327849c206638156fcdfe4fe8b674127f072caed149222638d55f472d3c66"
+        }
+      },
+      "leader_alias": "NFL-V16-W-LEGACY-T15",
+      "legacy_correct": 138,
+      "panel": "native|winner|T15_EXACT",
+      "top_five_distinct": 5
+    },
+    {
+      "baseline_own_candidates_unchanged": 3019,
+      "control_correct": 130,
+      "current_own_rows": 56,
+      "graded": 192,
+      "independently_verified_populations": {
+        "all_three": {
+          "control_correct": 130,
+          "distinct_top_ballots": 5,
+          "graded": 192,
+          "leader_correct": 139,
+          "population_sha256": "3eabd9f66e207ae1673f88620a6213cf2a34fac6be1e98b8471d36ccfd80ebd9"
+        },
+        "certified": {
+          "control_correct": 129,
+          "distinct_top_ballots": 5,
+          "graded": 191,
+          "leader_correct": 138,
+          "population_sha256": "362893f826cf9cca5f0c1d8f13ab2b6f23a8f11194e1cf2fa46bd44313770597"
+        },
+        "exact": {
+          "control_correct": 129,
+          "distinct_top_ballots": 5,
+          "graded": 191,
+          "leader_correct": 138,
+          "population_sha256": "362893f826cf9cca5f0c1d8f13ab2b6f23a8f11194e1cf2fa46bd44313770597"
+        },
+        "observed": {
+          "control_correct": 130,
+          "distinct_top_ballots": 5,
+          "graded": 192,
+          "leader_correct": 139,
+          "population_sha256": "3eabd9f66e207ae1673f88620a6213cf2a34fac6be1e98b8471d36ccfd80ebd9"
+        }
+      },
+      "leader_alias": "NFL-V16-W-LEGACY-T15",
+      "legacy_correct": 139,
+      "panel": "native|winner|T15_PREFERRED",
+      "top_five_distinct": 5
+    },
+    {
+      "baseline_own_candidates_unchanged": 3019,
+      "control_correct": 123,
+      "current_own_rows": 56,
+      "graded": 183,
+      "independently_verified_populations": {
+        "all_three": {
+          "control_correct": 0,
+          "distinct_top_ballots": 0,
+          "graded": 0,
+          "leader_correct": null,
+          "population_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "certified": {
+          "control_correct": 0,
+          "distinct_top_ballots": 0,
+          "graded": 0,
+          "leader_correct": null,
+          "population_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "exact": {
+          "control_correct": 0,
+          "distinct_top_ballots": 0,
+          "graded": 0,
+          "leader_correct": null,
+          "population_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "observed": {
+          "control_correct": 123,
+          "distinct_top_ballots": 5,
+          "graded": 183,
+          "leader_correct": 132,
+          "population_sha256": "2f6ddf0920d60bf24e05273a86be9621c89ee3b877c586a89c8c9be59aae5b5e"
+        }
+      },
+      "leader_alias": "NFL-V16-W-LEGACY-TWO-YES-T15",
+      "legacy_correct": 132,
+      "panel": "two_yes|winner|T15_BEFORE",
+      "top_five_distinct": 5
+    },
+    {
+      "baseline_own_candidates_unchanged": 3019,
+      "control_correct": 123,
+      "current_own_rows": 56,
+      "graded": 183,
+      "independently_verified_populations": {
+        "all_three": {
+          "control_correct": 0,
+          "distinct_top_ballots": 0,
+          "graded": 0,
+          "leader_correct": null,
+          "population_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "certified": {
+          "control_correct": 0,
+          "distinct_top_ballots": 0,
+          "graded": 0,
+          "leader_correct": null,
+          "population_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "exact": {
+          "control_correct": 0,
+          "distinct_top_ballots": 0,
+          "graded": 0,
+          "leader_correct": null,
+          "population_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "observed": {
+          "control_correct": 123,
+          "distinct_top_ballots": 5,
+          "graded": 183,
+          "leader_correct": 132,
+          "population_sha256": "a2af0a3b9e4a99d986329ccbe81064a90f671fa2aca99a1318b977fb59134c87"
+        }
+      },
+      "leader_alias": "NFL-V16-W-LEGACY-TWO-YES-T15",
+      "legacy_correct": 132,
+      "panel": "two_yes|winner|T15_PREFERRED",
+      "top_five_distinct": 5
+    }
+  ],
+  "provider_requests": 0,
+  "receipt_sha256": "e9262e00522058f2b93f4cb69c6d5d945918689c454f80fe08fbc9f40de9bd79",
+  "schema": "NFL_V16_DESIGN_SPECIFIC_COMPATIBILITY_INDEPENDENT_GATES_V1",
+  "scope_proofs": [
+    {
+      "all_four_population_definitions_verified": true,
+      "all_noneligible_horizons_unchanged": true,
+      "base_receipt_sha256": "ed04ac8a1d63bf01c987be713f5a7b708fcd75425d4de2fd262e64dcb9e53e0b",
+      "completed_utc": "2026-12-10T05:09:44.323927+00:00",
+      "current_own_ballots_verified": true,
+      "eligible_design": "native",
+      "new_issues": 0,
+      "original_R1_numeric_values_unchanged": 6883320,
+      "original_early_weekly_track_unchanged": true,
+      "owner_main_launched": false,
+      "panels": [
+        {
+          "baseline_own_candidates_unchanged": 3019,
+          "control_correct": 129,
+          "current_own_rows": 56,
+          "graded": 191,
+          "independently_verified_populations": {
+            "all_three": {
+              "control_correct": 129,
+              "distinct_top_ballots": 5,
+              "graded": 191,
+              "leader_correct": 138,
+              "population_sha256": "485327849c206638156fcdfe4fe8b674127f072caed149222638d55f472d3c66"
+            },
+            "certified": {
+              "control_correct": 129,
+              "distinct_top_ballots": 5,
+              "graded": 191,
+              "leader_correct": 138,
+              "population_sha256": "485327849c206638156fcdfe4fe8b674127f072caed149222638d55f472d3c66"
+            },
+            "exact": {
+              "control_correct": 129,
+              "distinct_top_ballots": 5,
+              "graded": 191,
+              "leader_correct": 138,
+              "population_sha256": "485327849c206638156fcdfe4fe8b674127f072caed149222638d55f472d3c66"
+            },
+            "observed": {
+              "control_correct": 129,
+              "distinct_top_ballots": 5,
+              "graded": 191,
+              "leader_correct": 138,
+              "population_sha256": "485327849c206638156fcdfe4fe8b674127f072caed149222638d55f472d3c66"
+            }
+          },
+          "leader_alias": "NFL-V16-W-LEGACY-T15",
+          "legacy_correct": 138,
+          "panel": "native|winner|T15_EXACT",
+          "top_five_distinct": 5
+        },
+        {
+          "baseline_own_candidates_unchanged": 3019,
+          "control_correct": 130,
+          "current_own_rows": 56,
+          "graded": 192,
+          "independently_verified_populations": {
+            "all_three": {
+              "control_correct": 130,
+              "distinct_top_ballots": 5,
+              "graded": 192,
+              "leader_correct": 139,
+              "population_sha256": "3eabd9f66e207ae1673f88620a6213cf2a34fac6be1e98b8471d36ccfd80ebd9"
+            },
+            "certified": {
+              "control_correct": 129,
+              "distinct_top_ballots": 5,
+              "graded": 191,
+              "leader_correct": 138,
+              "population_sha256": "362893f826cf9cca5f0c1d8f13ab2b6f23a8f11194e1cf2fa46bd44313770597"
+            },
+            "exact": {
+              "control_correct": 129,
+              "distinct_top_ballots": 5,
+              "graded": 191,
+              "leader_correct": 138,
+              "population_sha256": "362893f826cf9cca5f0c1d8f13ab2b6f23a8f11194e1cf2fa46bd44313770597"
+            },
+            "observed": {
+              "control_correct": 130,
+              "distinct_top_ballots": 5,
+              "graded": 192,
+              "leader_correct": 139,
+              "population_sha256": "3eabd9f66e207ae1673f88620a6213cf2a34fac6be1e98b8471d36ccfd80ebd9"
+            }
+          },
+          "leader_alias": "NFL-V16-W-LEGACY-T15",
+          "legacy_correct": 139,
+          "panel": "native|winner|T15_PREFERRED",
+          "top_five_distinct": 5
+        }
+      ],
+      "provider_requests": 0,
+      "receipt_sha256": "5ee7a64fa40a9eb8584f223c88f540f4b73364c4a132d91d91b8e9f93a34b1d7",
+      "schema": "NFL_V16_HORIZON_COMPATIBILITY_INDEPENDENT_GATES_V1",
+      "selection_exposure_disclosed": true,
+      "source_clocks_and_old_ballots_reproduced": true,
+      "source_sha256": "4a1cecbfa44f93631d937416d735d11020b41148baa4bff3a49d376468a39703",
+      "status": "PASS"
+    },
+    {
+      "all_four_population_definitions_verified": true,
+      "all_noneligible_horizons_unchanged": true,
+      "base_receipt_sha256": "e83cf1572da43ccad0b06f28d0d4338ae9d3928ead5fa90c0a6b9fa44649606c",
+      "completed_utc": "2026-12-10T05:09:48.022770+00:00",
+      "current_own_ballots_verified": true,
+      "eligible_design": "two_yes",
+      "new_issues": 0,
+      "original_R1_numeric_values_unchanged": 6883320,
+      "original_early_weekly_track_unchanged": true,
+      "owner_main_launched": false,
+      "panels": [
+        {
+          "baseline_own_candidates_unchanged": 3019,
+          "control_correct": 123,
+          "current_own_rows": 56,
+          "graded": 183,
+          "independently_verified_populations": {
+            "all_three": {
+              "control_correct": 0,
+              "distinct_top_ballots": 0,
+              "graded": 0,
+              "leader_correct": null,
+              "population_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+            },
+            "certified": {
+              "control_correct": 0,
+              "distinct_top_ballots": 0,
+              "graded": 0,
+              "leader_correct": null,
+              "population_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+            },
+            "exact": {
+              "control_correct": 0,
+              "distinct_top_ballots": 0,
+              "graded": 0,
+              "leader_correct": null,
+              "population_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+            },
+            "observed": {
+              "control_correct": 123,
+              "distinct_top_ballots": 5,
+              "graded": 183,
+              "leader_correct": 132,
+              "population_sha256": "2f6ddf0920d60bf24e05273a86be9621c89ee3b877c586a89c8c9be59aae5b5e"
+            }
+          },
+          "leader_alias": "NFL-V16-W-LEGACY-TWO-YES-T15",
+          "legacy_correct": 132,
+          "panel": "two_yes|winner|T15_BEFORE",
+          "top_five_distinct": 5
+        },
+        {
+          "baseline_own_candidates_unchanged": 3019,
+          "control_correct": 123,
+          "current_own_rows": 56,
+          "graded": 183,
+          "independently_verified_populations": {
+            "all_three": {
+              "control_correct": 0,
+              "distinct_top_ballots": 0,
+              "graded": 0,
+              "leader_correct": null,
+              "population_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+            },
+            "certified": {
+              "control_correct": 0,
+              "distinct_top_ballots": 0,
+              "graded": 0,
+              "leader_correct": null,
+              "population_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+            },
+            "exact": {
+              "control_correct": 0,
+              "distinct_top_ballots": 0,
+              "graded": 0,
+              "leader_correct": null,
+              "population_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+            },
+            "observed": {
+              "control_correct": 123,
+              "distinct_top_ballots": 5,
+              "graded": 183,
+              "leader_correct": 132,
+              "population_sha256": "a2af0a3b9e4a99d986329ccbe81064a90f671fa2aca99a1318b977fb59134c87"
+            }
+          },
+          "leader_alias": "NFL-V16-W-LEGACY-TWO-YES-T15",
+          "legacy_correct": 132,
+          "panel": "two_yes|winner|T15_PREFERRED",
+          "top_five_distinct": 5
+        }
+      ],
+      "provider_requests": 0,
+      "receipt_sha256": "e9262e00522058f2b93f4cb69c6d5d945918689c454f80fe08fbc9f40de9bd79",
+      "schema": "NFL_V16_HORIZON_COMPATIBILITY_INDEPENDENT_GATES_V1",
+      "selection_exposure_disclosed": true,
+      "source_clocks_and_old_ballots_reproduced": true,
+      "source_sha256": "4a1cecbfa44f93631d937416d735d11020b41148baa4bff3a49d376468a39703",
+      "status": "PASS"
+    }
+  ],
+  "source_clocks_and_old_ballots_reproduced": true,
+  "source_sha256": "4a1cecbfa44f93631d937416d735d11020b41148baa4bff3a49d376468a39703",
+  "status": "PASS"
+}

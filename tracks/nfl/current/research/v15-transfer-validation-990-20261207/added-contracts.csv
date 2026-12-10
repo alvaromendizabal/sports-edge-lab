@@ -1,3 +1,0 @@
-game,market,ticker,yes_label,no_label,quote_utc,market_update_utc,cutoff_utc,kickoff_utc,receipt_utc,settlement_utc,all_16_selected,settled,grade,price_population,original_issue_utc
-2025_13_NYG_NE,spread,KXNFLSPREAD-25DEC01NYGNE-NE6,NE -6.5,NYG +6.5,2025-12-01T23:45:37Z,2025-12-01T23:33:25Z,2025-12-02T01:00:00Z,2025-12-02T01:15:00Z,2026-12-08T02:43:59.173041Z,2025-12-02T04:36:04.210144Z,YES,YES,correct,provider_observed,
-2025_13_NYG_NE,total,KXNFLTOTAL-25DEC01NYGNE-46,Over 46.5,Under 46.5,2025-12-01T23:45:37Z,2025-12-01T23:33:25Z,2025-12-02T01:00:00Z,2025-12-02T01:15:00Z,2026-12-08T02:43:59.173041Z,2025-12-02T04:36:00.567276Z,NO,YES,incorrect,provider_observed,

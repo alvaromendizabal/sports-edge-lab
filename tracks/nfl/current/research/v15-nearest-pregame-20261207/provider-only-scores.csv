@@ -1,7 +1,0 @@
-season,market,population,fixtures,graded,correct,wrong,control_correct,direct,fallback,model_only,control_only,accuracy,wilson_95,additional_correct_for_70,added_to_native_exact
-2025,winner,nearest acquired pregame provider snapshot with same-contract pairs,285,0,0,0,0,0,0,0,0,,,,0
-2025,spread,nearest acquired pregame provider snapshot with same-contract pairs,285,0,0,0,0,0,0,0,0,,,,0
-2025,total,nearest acquired pregame provider snapshot with same-contract pairs,285,0,0,0,0,0,0,0,0,,,,0
-2026,winner,nearest acquired pregame provider snapshot with same-contract pairs,192,0,0,0,0,0,0,0,0,,,,0
-2026,spread,nearest acquired pregame provider snapshot with same-contract pairs,192,182,95,87,95,11,171,2,2,0.521978021978022,"[0.44970535685083635, 0.5933420882712915]",33,0
-2026,total,nearest acquired pregame provider snapshot with same-contract pairs,192,182,97,85,98,11,171,3,4,0.532967032967033,"[0.46055236360839313, 0.6040188040747986]",31,0
