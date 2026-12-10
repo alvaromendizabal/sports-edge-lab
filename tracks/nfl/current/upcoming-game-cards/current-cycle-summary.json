@@ -1,20 +1,20 @@
 {
   "delivery_report_url": "https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-owner-20261209-qualified-owner-ce0eba3a2a7d/README.md",
   "latest_verified_return": {
-    "report_url": "https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-owner-20261209-return-closure/README.md",
-    "run_id": "20261209T205615Z-a27dbba309"
+    "report_url": "https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-owner-20261209-current-input-custody/README.md",
+    "run_id": "20261209T232042Z-72da06a173"
   },
   "previous_research": {
-    "report_url": "https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-owner-20261209-price-reliability/README.md",
-    "summary": "24 new fixed variants plus an earlier-week election were checked across all 42 populations. Five-day spreads improved from 100/181 to 101/181; one-day top five are 114, 113, 112, 112 and 111 out of 185. Exact T\u221215 leaders are unchanged. The one-game gain is observed; its week-bootstrap interval includes zero.",
-    "title": "New reliability comparison: one additional five-day spread"
-  },
-  "qualified_release_note": "The CE0 replacement passed exact native cold and warm qualification at 7/66 and final Space installation. The latest completed production remains 84c1 at 7/65.",
-  "report_url": "https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-owner-20261209-price-reliability/README.md",
-  "research": {
     "report_url": "https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-owner-20261209-covariance/README.md",
     "summary": "24 registered covariance-aware settings and one earlier-week election produced 1,050 matched scorecards across 42 populations. The best new exact results were 131/191 winners, 104/192 spreads and 109/192 totals. No leader or top-five slot improved; the reviewed policies remain in use.",
     "title": "New covariance comparison: existing leaders retained"
+  },
+  "qualified_release_note": "The CE0 executable passed exact cold/warm qualification and completed the owner-launched production at 7/66. Its installed delivery remains the qualified executable; a replacement must receive its own qualification receipt.",
+  "report_url": "https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-owner-20261209-price-reliability/README.md",
+  "research": {
+    "report_url": "https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-owner-20261209-local-reliability/README.md",
+    "summary": "24 registered local-reliability settings and one earlier-week election produced 1,050 scorecards across 42 populations, 546 weekly freezes and 1,008 ablations. Best new exact results were 131/191 winners,105/192 spreads and 109/192 totals. No leader or top-five slot improved. All 750 scaling fits used earlier settled training games.",
+    "title": "New local reliability study: existing leaders retained"
   },
   "research_id": "v15-owner-20261209-price-reliability",
   "schema": "NFL_V15_PUBLIC_CYCLE_SUMMARY_V1"

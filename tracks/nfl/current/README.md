@@ -1,5 +1,11 @@
 ## December 8 · full archive replay and weekly family ensembles
 
+## December 9, 4:05 p.m. Pacific · verified production and current recipes
+
+The [current NFL forecast desk](upcoming-game-cards/index.html) now shows **45 near-term picks plus 15 additional Week 15 winners**, all future fixture/market dispositions, separate input and quote clocks, and a readable **7/7-stage, 66/66-substage** completed production log. The current deployed-recipe validation is **132/183 observed two-team-YES winners**, **111/192 exact spreads** and **120/192 exact totals**, each with its matched shorter-payout control. Archived season leaders retain their separate populations. The installed CE0 executable remains qualified; the owner launches the next main.
+
+[Production and current-input evidence](research/v15-owner-20261209-current-input-custody/README.md) · [Local-reliability comparison, no leader gain](research/v15-owner-20261209-local-reliability/README.md) · [All weeks](upcoming-game-cards/weekly-matchups.html) · [Top five at every deadline](upcoming-game-cards/all-deadlines.html)
+
 The replay checked 36,228 historical settings on their archived native contracts. A weekly ensemble ranked fifth on strict five-day spreads at 99/181. The 42 season leaders remain in service. The report includes 15 separately issued challenger picks and 237 remaining fixture-market records. Local cold and warm runs of the repaired owner executable each completed 7/7 stages and 63/63 substages with zero execution failures. Native owner qualification for this digest is pending.
 
 [Research and source clocks](https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-owner-20261208-weekly-ensembles/README.md) · [All deadlines](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/all-deadlines.html) · [All weeks](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/weekly-matchups.html)
@@ -496,4 +502,3 @@ The snapshot validator checks unique game identities, finite nullable values, pr
 Browser checks on the live Site are separate from this structural/data validation. Source publication, deployment and research refresh are different events.
 
 </details>
-
