@@ -91,7 +91,7 @@
     const top = make("div", null, "game-top");
     top.append(make("span", shortTime(first.kickoff_utc), "game-time"));
     const older = group.some(retained);
-    top.append(make("span", older ? "Prior issue retained" : group.length ? "Issued pregame" : "No verified issue", "pill " + (older || !group.length ? "amber" : "green")));
+    top.append(make("span", older ? "Earlier quote used" : group.length ? "Issued pregame" : "No verified issue", "pill " + (older || !group.length ? "amber" : "green")));
     const title = make("h3");
     title.append(make("b",first.away),make("span","at"),make("b",first.home));
     card.append(top,title);
@@ -109,14 +109,19 @@
       const row = group.find(r=>r.market===market), line = make("div", null, "ticket-row");
       line.append(make("span",marketNames[market],"label"),make("strong",row?.pick||"No verified issue"),make("span",row?.gross ? row.gross+"×" : "—","price"));
       tickets.append(line);
-      if (!row) continue;
+      if (!row) {
+        const gap=make("div",null,"ticket-detail");
+        gap.append(make("b",marketNames[market]+" · no issued decision"),make("span",window.NFL_PROVENANCE?.missing(first.game_id,market)||"No source disposition was supplied for this market."));
+        details.append(gap);continue;
+      }
       const detail = make("div", null, "ticket-detail");
       detail.append(make("b",marketNames[market]+" · "+row.model_name));
       const probability = percentScore(row);
       if (probability) detail.append(make("span",(row.probability_basis || "Model decision estimate")+" · "+probability));
       detail.append(make("span","Shorter-payout control · "+row.fixed_control));
-      if (row.contract_design) detail.append(make("span",row.contract_design));
+      if (row.contract_design) detail.append(make("span",window.NFL_PROVENANCE?.contract(row.contract_design)||row.contract_design));
       detail.append(make("span","Quote · "+time(row.quote_utc)),make("span","Received · "+time(row.receipt_utc)),make("span","Issued · "+time(row.issue_utc)));
+      if (window.NFL_PROVENANCE) detail.append(window.NFL_PROVENANCE.details(row));
       if (retained(row)) detail.append(make("span","Source disposition · "+row.source_status));
       const cutoff = new Date(new Date(row.kickoff_utc).getTime()-900000).toISOString();
       detail.append(make("span","Historical T−15 reference · "+time(cutoff)),make("span","Reference UTC · "+cutoff));
@@ -124,8 +129,11 @@
     }
     const quotes = new Set(group.map(r=>r.quote_utc)), issues = new Set(group.map(r=>r.issue_utc));
     const clocks = make("p", null, "card-clock");
-    clocks.append(make("span",quotes.size===1 ? "Quote "+shortTime(first.quote_utc) : group.length ? "Separate quote clocks shown below" : "No authenticated market issue for this fixture"),make("br"),make("span",issues.size===1 ? "Issued "+shortTime(first.issue_utc) : group.length ? "Separate original issue clocks shown below" : "The official fixture remains in the board"));
-    card.append(tickets,clocks,details);
+    clocks.append(make("span",quotes.size===1 ? "Quote "+shortTime(first.quote_utc) : group.length ? "Separate quote clocks shown below" : "No issued model decision for this fixture"),make("br"),make("span",issues.size===1 ? "Issued "+shortTime(first.issue_utc) : group.length ? "Separate original issue clocks shown below" : "The official fixture and available market evidence remain visible"));
+    card.append(tickets,clocks);
+    const inputSummary=window.NFL_PROVENANCE?.summary(group);
+    if(inputSummary)card.append(inputSummary);
+    card.append(details);
     const preview=(data.previews||[]).find(r=>r.game_id===first.game_id);
     if(preview) card.append(previewTicket(preview));
     const fivePreview=(data.five_day_previews||[]).find(r=>r.game_id===first.game_id);
@@ -134,7 +142,7 @@
       const note = make("p","Point-model issue · "+time(score.forecast_issued_utc),"card-clock");
       details.append(note);
     }
-    if (older) card.append(make("p","Original quote and issue clocks retained. Latest capture checked "+shortTime(data.quote_refresh?.capture_checked_utc || data.snapshot.quote_capture_utc || data.snapshot.latest_issue)+". "+(data.quote_refresh?.retained_reason || "No replacement issue was admitted for these retained selections."),"retained-note"));
+    if (older) card.append(make("p",(data.quote_refresh?.retained_clock_note||"Original quote and issue clocks retained.")+" Latest capture checked "+shortTime(data.quote_refresh?.capture_checked_utc || data.snapshot.quote_capture_utc || data.snapshot.latest_issue)+". "+(data.quote_refresh?.retained_reason || "No replacement issue was admitted for these retained selections."),"retained-note"));
     return card;
   }
 
@@ -161,6 +169,7 @@
     by("desk-day").addEventListener("change",render);
     by("desk-search").addEventListener("input",render);
     render();
+    drawQuotedFuture();
     const runtime = data.runtime.filter(r=>r.season==="2026"&&r.population==="observed");
     by("runtime-policy").replaceChildren(...markets.map(m=>{
       const r=runtime.find(v=>v.market===m), tr=make("tr");
@@ -188,6 +197,19 @@
         track.append(fill);execution.append(track);
       }
       execution.append(make("p",p.summary||"Available scientific work completed. Outstanding source evidence is preserved for a later invocation."));
+      const science=data.progress?.science || p.scientific_counts;
+      if (science) execution.append(make("p",Number(science.new||0).toLocaleString("en-US")+" newly recorded scientific tasks · "+Number(science.reused||0).toLocaleString("en-US")+" reused · "+Number(p.new_estimator_fits||0).toLocaleString("en-US")+" new estimator fits.","small"));
+      const invocation=data.progress?.invocation || p.invocation_counts;
+      if (invocation) {
+        const account=make("div",null,"task-accounting"), totalTasks=Number(invocation.tasks||0);
+        const rows=[["Completed",Number(invocation.done||0),"complete"],["Source evidence unavailable",Number(invocation.blocked||0),"source"],["Deferred source tasks",Number(invocation.deferred||0),"deferred"],["Execution failures",Number(invocation.failed||0),"failure"]];
+        const accounted=rows.reduce((sum,row)=>sum+row[1],0);
+        account.append(make("h4","Invocation accounting · "+accounted.toLocaleString("en-US")+" / "+totalTasks.toLocaleString("en-US")));
+        const counts=make("div",null,"task-counts");
+        for(const [label,count,cls] of rows){const item=make("div",null,"task-count "+cls);item.append(make("strong",count.toLocaleString("en-US")),make("span",label));counts.append(item);}
+        account.append(counts,make("p","These are task dispositions. Every registered task is accounted for; source evidence gaps remain separate from completed science and execution failures.","small"));
+        execution.append(account);
+      }
       if (Array.isArray(p.stages)) {
         const stages=make("div",null,"deadline-counts");
         p.stages.forEach((stage,i)=>stages.append(make("span",(i+1)+". "+stage.stage+" · "+stage.done+"/"+stage.total_substages)));
@@ -211,7 +233,7 @@
         const link=make("a","Download completed stage and counter evidence","text-link");link.href="current-stage-progress.json";detail.append(link);
         execution.append(detail);
       }
-      if (p.source_evidence_gaps!==undefined) execution.append(make("p","Source recovery queue · "+p.source_evidence_gaps+" evidence gaps and "+p.source_deferred+" deferred jobs. These are archived source tasks, not a count of missing current-season fixtures.","small"));
+      if (p.source_evidence_gaps!==undefined) execution.append(make("p","Source recovery queue · "+p.source_evidence_gaps+" evidence gaps and "+p.source_deferred+" deferred jobs. These archived source tasks are counted separately from current-season fixture coverage; they do not indicate a failed invocation.","small"));
       if (Array.isArray(p.historical_coverage)) {
         const details=make("details");details.append(make("summary","Earlier-season target coverage and the proven-best limit"));
         details.append(make("p","2024 has no verified Kalshi targets in the recovered panel. 2025 remains partial. The independent two-season model ranking therefore remains provisional.","small"));
@@ -270,6 +292,26 @@
     else links.append(receiptLink("Installed file hashes","qualified-owner.json"));
     links.append(receiptLink("Latest completed run status","current-production-receipt.json"));
     release.append(links);
+  }
+
+  function drawQuotedFuture() {
+    const target=by("future-picks");
+    if(!target)return;
+    const groups=new Map((data.future_schedule||[]).map(f=>[f.game_id,{fixture:f,issues:[]}]));
+    for(const row of data.future_issues||[]) {
+      if(!groups.has(row.game_id))groups.set(row.game_id,{fixture:row,issues:[]});
+      groups.get(row.game_id).issues.push(row);
+    }
+    const values=[...groups.values()].sort((a,b)=>new Date(a.fixture.kickoff_utc)-new Date(b.fixture.kickoff_utc));
+    const filter=by("future-search");
+    const draw=()=>{
+      const q=(filter?.value||"").trim().toLowerCase();
+      const shown=values.filter(g=>!q||[g.fixture.away,g.fixture.home,g.fixture.game_id].join(" ").toLowerCase().includes(q));
+      target.replaceChildren(...shown.map(gameCard));
+      if(!shown.length)target.append(make("p",values.length?"No additional fixtures match this filter.":"This edition contains no additional quoted fixture outside the eight-date board. Every later scheduled fixture remains in the all-weeks view.","empty"));
+      by("future-count").textContent=shown.length+" additional fixtures · "+shown.reduce((sum,g)=>sum+g.issues.length,0)+" issued selections";
+    };
+    filter?.addEventListener("input",draw);draw();
   }
 
   function drawDeadlines() {

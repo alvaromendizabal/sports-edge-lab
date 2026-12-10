@@ -1,5 +1,17 @@
 # NFL owner master prompt · V15
 
+## December 9, 4:05 p.m. Pacific · completed CE0 production and current input custody
+
+Resume verified production **`20261209T232042Z-72da06a173`**, manifest **`1f32ec8edca0d81f7dae8dc642c52f5d3ed5522f88c08cf7cb512c369ab5f881`**. The owner-launched CE0 run completed at **3:42:16 p.m. Pacific**, with **110,012/110,012 members independently verified, 7/7 stages, 66/66 substages, 29,421/29,421 scientific tasks and zero execution failures**. All **30,697 invocation tasks** are accounted for: 30,022 completed, 44 source-evidence gaps and 631 deferred. Reprice the saved forecasts first when resuming. The already qualified CE0 executable and its original installation receipts remain current; this edition qualifies no replacement. **The owner launches the next main run.**
+
+The bounded current capture publishes **45 selections for 15 fixtures through December 16 Pacific**, plus **15 Week 15 winner selections**. Across both scopes, **57 selections use newly captured prices and three use earlier authenticated Chargers–Raiders prices**. All current issue clocks are **December 9, 4:05:36.264154 p.m. Pacific**; new quote clocks range **4:01:38–4:02:15 p.m.** Previous issue editions and the first five-day/one-day previews remain immutable. The capture used 80 wire requests, 32 authenticated HTTP 200 responses, 48 direct-event HTTP 404 responses and 85 reported credits, with zero historical calls, no estimator fitting, no owner main launch and no scheduled waiting. All 79 future fixtures have explicit market dispositions, including 24 kickoff-TBD fixtures.
+
+The exact recipes now making spread and total picks reproduce **111/192 spreads against 99/192** and **120/192 totals against 101/192** on restored original frozen forecasts. Their football feature cutoff is **2026-11-25T02:39:13Z**, distinct from decision-input availability **2026-11-26T01:03:17.620177Z** and the current quote/issue clocks. Original forecast issue/availability clocks are absent from the sealed source and remain unknown. The current two-team-YES winner recipe independently reconstructs **132/183 against 123/183** at or before T−15: 184 priced games, one tie and nine missing; **zero exact/certified two-YES grades**. A digest-bound current-state bridge verifies all 29 issued two-team-YES decisions. The archived native exact leaders **138/191, 115/192 and 122/192** retain their original contracts and forecast-availability masks. Current and archived lanes must remain distinct. Independent forward grades remain zero; spread and total 70% targets remain unmet.
+
+The new 24-setting local-reliability comparison produced 1,050 scorecards, 546 weekly freezes and 1,008 ablations, with no leader or top-five improvement. Preserve this negative result, the 42 populations and all 210 archived top-five rows. Stale current-facing entry pages now route to the current desk, while their original HTML bytes remain in publication history.
+
+[Current production and recipe evidence](../../../tracks/nfl/current/research/v15-owner-20261209-current-input-custody/README.md) · [New local-reliability study](../../../tracks/nfl/current/research/v15-owner-20261209-local-reliability/README.md) · [Current picks and clocks](../../../tracks/nfl/current/upcoming-game-cards/current-issued-picks.csv) · [Every future market disposition](../../../tracks/nfl/current/upcoming-game-cards/future-market-dispositions.csv) · [Forecast desk and guarded command](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/upcoming-game-cards/#execution)
+
 ## December 9 · current verified production and qualified replacement
 
 Resume verified production **`20261209T205615Z-a27dbba309`**, manifest **`bf0869dcce746ec7cbf934d0f5d9b48d46b97970abf242e3afa7beb9952c45b8`**. This completed owner run used `84c1feec77d5`; its **106,959 members**, **7/7 stages**, **65/65 substages**, and **29,420/29,420 scientific tasks** were independently authenticated, with zero execution failures and zero new estimator fits. Reprice the saved forecasts first when resuming. Older dated sections below preserve earlier evidence; this section identifies the current verified checkpoint and replacement package.
@@ -237,4 +249,3 @@ cd /home/sagemaker-user && printf '%s  %s\n' ef4acc6b1310ec2104a2541e0a1948fc58a
 ```
 
 [Package qualification, measured counters and progress output](../../../tracks/nfl/current/research/v15-release-ef4acc6b1310/README.md)
-

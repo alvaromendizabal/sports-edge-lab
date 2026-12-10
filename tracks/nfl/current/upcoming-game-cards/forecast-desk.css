@@ -73,3 +73,15 @@ input,select,.filterbar>span{font-size:.875rem}
 .copy-status{display:inline-block;min-height:1.6em;margin:10px 0 0 12px;font-size:.8125rem;color:var(--teal)}
 @media(max-width:720px){.owner-launch{padding:17px}.owner-launch pre{padding:14px}.delivery-file-heading{display:block}.delivery-file-heading>.small{display:block;margin-top:4px}.copy-status{display:block;margin-left:0}.delivery-links{gap:8px 18px}}
 
+.input-clock-summary{display:grid;gap:6px;padding:12px 14px;margin:12px 0;border-left:3px solid var(--teal);background:#f1f6f4;color:var(--ink);font-size:.875rem;line-height:1.55}
+.provenance-block{margin-top:14px;padding-top:14px;border-top:1px solid var(--line)}
+.provenance-branch{color:var(--teal);font-size:.875rem}.provenance-block>p{margin:7px 0}
+.provenance-grid{margin:13px 0 0;display:grid;gap:10px}.provenance-grid>div{display:grid;grid-template-columns:150px minmax(0,1fr);gap:8px}
+.provenance-grid dt{font-weight:600;color:var(--ink);font-size:.875rem}.provenance-grid dd{margin:0;overflow-wrap:anywhere;font-size:.875rem}
+.utc-clock{display:block;color:var(--muted);font-size:.75rem;margin-top:3px}.provenance-hash{display:block;overflow-wrap:anywhere;font-size:.75rem;line-height:1.65;margin-top:9px;color:var(--muted)}
+.recipe-table td{vertical-align:top}.recipe-table td small{display:block;margin-top:7px;max-width:360px;line-height:1.55}.recipe-table code{overflow-wrap:anywhere;font-size:.75rem}
+.recipe-note{margin-top:18px}.recipe-note strong{color:var(--ink)}.study-list{display:grid;gap:14px}.study-list article{padding:22px;border:1px solid var(--line);border-radius:10px;background:var(--paper)}
+.task-accounting{margin:22px 0;padding:18px;border:1px solid var(--line);border-radius:10px;background:#f8faf9}.task-accounting h4{margin:0 0 15px;font-size:.95rem}.task-counts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.task-count{display:flex;flex-direction:column;gap:4px}.task-count strong{font-size:1.45rem;font-variant-numeric:tabular-nums}.task-count span{font-size:.78rem;color:var(--muted)}.task-count.complete strong{color:var(--teal)}.task-count.source strong,.task-count.deferred strong{color:#74634b}.task-count.failure strong{color:var(--muted)}.task-accounting>p{margin:16px 0 0}
+.study-list h3{font-size:1.05rem}.study-list p{margin:9px 0}.entry-history{max-width:900px;margin:56px auto;padding:0 24px}.entry-history li{margin:18px 0}
+@media(max-width:720px){.provenance-grid>div{grid-template-columns:1fr;gap:2px}.input-clock-summary{padding:11px 12px}.recipe-table{min-width:780px}}
+

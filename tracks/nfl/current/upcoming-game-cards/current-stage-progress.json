@@ -1,7 +1,7 @@
 {
   "completed_stages": 7,
-  "completed_substages": 65,
-  "completed_utc": "2026-12-09T21:16:48+00:00",
+  "completed_substages": 66,
+  "completed_utc": "2026-12-09T23:42:16+00:00",
   "historical_sources": {
     "blocked": 10,
     "deferred": 631,
@@ -14,28 +14,28 @@
   "invocation": {
     "blocked": 44,
     "deferred": 631,
-    "done": 30021,
+    "done": 30022,
     "failed": 0,
     "new": 327,
-    "reused": 29694,
-    "tasks": 30696
+    "reused": 29695,
+    "tasks": 30697
   },
-  "manifest_sha256": "bf0869dcce746ec7cbf934d0f5d9b48d46b97970abf242e3afa7beb9952c45b8",
-  "package_sha256": "84c1feec77d5d4043789c0aa5ffdf70306ba8c758e09b90924c59a34aeb9cb25",
-  "run_id": "20261209T205615Z-a27dbba309",
+  "manifest_sha256": "1f32ec8edca0d81f7dae8dc642c52f5d3ed5522f88c08cf7cb512c369ab5f881",
+  "package_sha256": "ce0eba3a2a7d79fd55991f949116d0e8876711fda0cbaf9ed80e02ff460d3341",
+  "run_id": "20261209T232042Z-72da06a173",
   "schema": "NFL_V15_PUBLIC_COMPLETED_PROGRESS_V1",
   "science": {
     "blocked": 0,
     "deferred": 0,
-    "done": 29420,
+    "done": 29421,
     "failed": 0,
     "new": 324,
-    "reused": 29096,
-    "tasks": 29420
+    "reused": 29097,
+    "tasks": 29421
   },
   "source_sha256": {
-    "final_progress": "a9e58e47b9c5031c95cdb9bc3fe172b92796ac4385571ded22b6129c9fdcc763",
-    "progress_history": "cb4ec569570878e49664399bf3dd2c51ae63176f34124589ca3bf20c745e8946"
+    "final_progress": "a9776f70cc770f370a33e0d0da1146e315ba7112933fbb94029d647720da2a9d",
+    "progress_history": "9b0302f89f200859177c08a8a10418153be8087bcd53d377fe02baebe31828c2"
   },
   "stages": [
     {
@@ -69,15 +69,15 @@
       "total_substages": 8
     },
     {
-      "done": 36,
+      "done": 37,
       "stage": "Finish research and publish",
-      "total_substages": 36
+      "total_substages": 37
     }
   ],
   "state": "Completed production snapshot; no live run implied",
   "steps": [
     {
-      "completed_utc": "2026-12-09T20:56:16+00:00",
+      "completed_utc": "2026-12-09T23:20:44+00:00",
       "index": 1,
       "stage": "Recover",
       "stage_index": 1,
@@ -86,7 +86,7 @@
       "substage_index": 1
     },
     {
-      "completed_utc": "2026-12-09T20:56:33+00:00",
+      "completed_utc": "2026-12-09T23:21:39+00:00",
       "index": 2,
       "stage": "Recover",
       "stage_index": 1,
@@ -95,7 +95,7 @@
       "substage_index": 2
     },
     {
-      "completed_utc": "2026-12-09T20:56:34+00:00",
+      "completed_utc": "2026-12-09T23:21:39+00:00",
       "index": 3,
       "stage": "Recover",
       "stage_index": 1,
@@ -104,7 +104,7 @@
       "substage_index": 3
     },
     {
-      "completed_utc": "2026-12-09T20:56:34+00:00",
+      "completed_utc": "2026-12-09T23:21:39+00:00",
       "index": 4,
       "stage": "Establish targets",
       "stage_index": 2,
@@ -113,7 +113,7 @@
       "substage_index": 1
     },
     {
-      "completed_utc": "2026-12-09T20:56:37+00:00",
+      "completed_utc": "2026-12-09T23:21:44+00:00",
       "index": 5,
       "stage": "Establish targets",
       "stage_index": 2,
@@ -122,7 +122,7 @@
       "substage_index": 2
     },
     {
-      "completed_utc": "2026-12-09T20:56:38+00:00",
+      "completed_utc": "2026-12-09T23:21:44+00:00",
       "index": 6,
       "stage": "Establish targets",
       "stage_index": 2,
@@ -131,7 +131,7 @@
       "substage_index": 3
     },
     {
-      "completed_utc": "2026-12-09T20:56:38+00:00",
+      "completed_utc": "2026-12-09T23:21:45+00:00",
       "index": 7,
       "stage": "Issue previews",
       "stage_index": 3,
@@ -140,7 +140,7 @@
       "substage_index": 1
     },
     {
-      "completed_utc": "2026-12-09T20:56:49+00:00",
+      "completed_utc": "2026-12-09T23:21:56+00:00",
       "index": 8,
       "stage": "Issue previews",
       "stage_index": 3,
@@ -149,7 +149,7 @@
       "substage_index": 2
     },
     {
-      "completed_utc": "2026-12-09T20:56:49+00:00",
+      "completed_utc": "2026-12-09T23:21:56+00:00",
       "index": 9,
       "stage": "Issue previews",
       "stage_index": 3,
@@ -158,7 +158,7 @@
       "substage_index": 3
     },
     {
-      "completed_utc": "2026-12-09T20:58:56+00:00",
+      "completed_utc": "2026-12-09T23:24:08+00:00",
       "index": 10,
       "stage": "Recover evidence",
       "stage_index": 4,
@@ -167,7 +167,7 @@
       "substage_index": 1
     },
     {
-      "completed_utc": "2026-12-09T20:58:57+00:00",
+      "completed_utc": "2026-12-09T23:24:08+00:00",
       "index": 11,
       "stage": "Recover evidence",
       "stage_index": 4,
@@ -176,7 +176,7 @@
       "substage_index": 2
     },
     {
-      "completed_utc": "2026-12-09T21:13:36+00:00",
+      "completed_utc": "2026-12-09T23:39:04+00:00",
       "index": 12,
       "stage": "Recover evidence",
       "stage_index": 4,
@@ -185,7 +185,7 @@
       "substage_index": 3
     },
     {
-      "completed_utc": "2026-12-09T21:13:37+00:00",
+      "completed_utc": "2026-12-09T23:39:05+00:00",
       "index": 13,
       "stage": "Recover evidence",
       "stage_index": 4,
@@ -194,7 +194,7 @@
       "substage_index": 4
     },
     {
-      "completed_utc": "2026-12-09T21:13:37+00:00",
+      "completed_utc": "2026-12-09T23:39:05+00:00",
       "index": 14,
       "stage": "Grade",
       "stage_index": 5,
@@ -203,7 +203,7 @@
       "substage_index": 1
     },
     {
-      "completed_utc": "2026-12-09T21:13:37+00:00",
+      "completed_utc": "2026-12-09T23:39:05+00:00",
       "index": 15,
       "stage": "Grade",
       "stage_index": 5,
@@ -212,7 +212,7 @@
       "substage_index": 2
     },
     {
-      "completed_utc": "2026-12-09T21:13:38+00:00",
+      "completed_utc": "2026-12-09T23:39:06+00:00",
       "index": 16,
       "stage": "Grade",
       "stage_index": 5,
@@ -221,7 +221,7 @@
       "substage_index": 3
     },
     {
-      "completed_utc": "2026-12-09T21:13:39+00:00",
+      "completed_utc": "2026-12-09T23:39:07+00:00",
       "index": 17,
       "stage": "Grade",
       "stage_index": 5,
@@ -230,7 +230,7 @@
       "substage_index": 4
     },
     {
-      "completed_utc": "2026-12-09T21:13:42+00:00",
+      "completed_utc": "2026-12-09T23:39:09+00:00",
       "index": 18,
       "stage": "Grade",
       "stage_index": 5,
@@ -239,7 +239,7 @@
       "substage_index": 5
     },
     {
-      "completed_utc": "2026-12-09T21:13:42+00:00",
+      "completed_utc": "2026-12-09T23:39:10+00:00",
       "index": 19,
       "stage": "Grade",
       "stage_index": 5,
@@ -248,7 +248,7 @@
       "substage_index": 6
     },
     {
-      "completed_utc": "2026-12-09T21:13:42+00:00",
+      "completed_utc": "2026-12-09T23:39:10+00:00",
       "index": 20,
       "stage": "Grade",
       "stage_index": 5,
@@ -257,7 +257,7 @@
       "substage_index": 7
     },
     {
-      "completed_utc": "2026-12-09T21:13:43+00:00",
+      "completed_utc": "2026-12-09T23:39:11+00:00",
       "index": 21,
       "stage": "Grade",
       "stage_index": 5,
@@ -266,7 +266,7 @@
       "substage_index": 8
     },
     {
-      "completed_utc": "2026-12-09T21:13:43+00:00",
+      "completed_utc": "2026-12-09T23:39:11+00:00",
       "index": 22,
       "stage": "Check policies",
       "stage_index": 6,
@@ -275,7 +275,7 @@
       "substage_index": 1
     },
     {
-      "completed_utc": "2026-12-09T21:13:43+00:00",
+      "completed_utc": "2026-12-09T23:39:11+00:00",
       "index": 23,
       "stage": "Check policies",
       "stage_index": 6,
@@ -284,7 +284,7 @@
       "substage_index": 2
     },
     {
-      "completed_utc": "2026-12-09T21:13:43+00:00",
+      "completed_utc": "2026-12-09T23:39:11+00:00",
       "index": 24,
       "stage": "Check policies",
       "stage_index": 6,
@@ -293,7 +293,7 @@
       "substage_index": 3
     },
     {
-      "completed_utc": "2026-12-09T21:13:43+00:00",
+      "completed_utc": "2026-12-09T23:39:11+00:00",
       "index": 25,
       "stage": "Check policies",
       "stage_index": 6,
@@ -302,7 +302,7 @@
       "substage_index": 4
     },
     {
-      "completed_utc": "2026-12-09T21:13:43+00:00",
+      "completed_utc": "2026-12-09T23:39:11+00:00",
       "index": 26,
       "stage": "Check policies",
       "stage_index": 6,
@@ -311,7 +311,7 @@
       "substage_index": 5
     },
     {
-      "completed_utc": "2026-12-09T21:13:44+00:00",
+      "completed_utc": "2026-12-09T23:39:11+00:00",
       "index": 27,
       "stage": "Check policies",
       "stage_index": 6,
@@ -320,7 +320,7 @@
       "substage_index": 6
     },
     {
-      "completed_utc": "2026-12-09T21:13:44+00:00",
+      "completed_utc": "2026-12-09T23:39:11+00:00",
       "index": 28,
       "stage": "Check policies",
       "stage_index": 6,
@@ -329,7 +329,7 @@
       "substage_index": 7
     },
     {
-      "completed_utc": "2026-12-09T21:13:44+00:00",
+      "completed_utc": "2026-12-09T23:39:12+00:00",
       "index": 29,
       "stage": "Check policies",
       "stage_index": 6,
@@ -338,7 +338,7 @@
       "substage_index": 8
     },
     {
-      "completed_utc": "2026-12-09T21:13:45+00:00",
+      "completed_utc": "2026-12-09T23:39:13+00:00",
       "index": 30,
       "stage": "Finish research and publish",
       "stage_index": 7,
@@ -347,7 +347,7 @@
       "substage_index": 1
     },
     {
-      "completed_utc": "2026-12-09T21:13:46+00:00",
+      "completed_utc": "2026-12-09T23:39:14+00:00",
       "index": 31,
       "stage": "Finish research and publish",
       "stage_index": 7,
@@ -356,7 +356,7 @@
       "substage_index": 2
     },
     {
-      "completed_utc": "2026-12-09T21:13:46+00:00",
+      "completed_utc": "2026-12-09T23:39:14+00:00",
       "index": 32,
       "stage": "Finish research and publish",
       "stage_index": 7,
@@ -365,7 +365,7 @@
       "substage_index": 3
     },
     {
-      "completed_utc": "2026-12-09T21:13:46+00:00",
+      "completed_utc": "2026-12-09T23:39:14+00:00",
       "index": 33,
       "stage": "Finish research and publish",
       "stage_index": 7,
@@ -374,7 +374,7 @@
       "substage_index": 4
     },
     {
-      "completed_utc": "2026-12-09T21:13:47+00:00",
+      "completed_utc": "2026-12-09T23:39:14+00:00",
       "index": 34,
       "stage": "Finish research and publish",
       "stage_index": 7,
@@ -383,7 +383,7 @@
       "substage_index": 5
     },
     {
-      "completed_utc": "2026-12-09T21:13:47+00:00",
+      "completed_utc": "2026-12-09T23:39:14+00:00",
       "index": 35,
       "stage": "Finish research and publish",
       "stage_index": 7,
@@ -392,7 +392,7 @@
       "substage_index": 6
     },
     {
-      "completed_utc": "2026-12-09T21:13:47+00:00",
+      "completed_utc": "2026-12-09T23:39:15+00:00",
       "index": 36,
       "stage": "Finish research and publish",
       "stage_index": 7,
@@ -401,7 +401,7 @@
       "substage_index": 7
     },
     {
-      "completed_utc": "2026-12-09T21:13:47+00:00",
+      "completed_utc": "2026-12-09T23:39:15+00:00",
       "index": 37,
       "stage": "Finish research and publish",
       "stage_index": 7,
@@ -410,7 +410,7 @@
       "substage_index": 8
     },
     {
-      "completed_utc": "2026-12-09T21:13:47+00:00",
+      "completed_utc": "2026-12-09T23:39:15+00:00",
       "index": 38,
       "stage": "Finish research and publish",
       "stage_index": 7,
@@ -419,7 +419,7 @@
       "substage_index": 9
     },
     {
-      "completed_utc": "2026-12-09T21:13:49+00:00",
+      "completed_utc": "2026-12-09T23:39:16+00:00",
       "index": 39,
       "stage": "Finish research and publish",
       "stage_index": 7,
@@ -428,7 +428,7 @@
       "substage_index": 10
     },
     {
-      "completed_utc": "2026-12-09T21:13:49+00:00",
+      "completed_utc": "2026-12-09T23:39:16+00:00",
       "index": 40,
       "stage": "Finish research and publish",
       "stage_index": 7,
@@ -437,7 +437,7 @@
       "substage_index": 11
     },
     {
-      "completed_utc": "2026-12-09T21:13:49+00:00",
+      "completed_utc": "2026-12-09T23:39:16+00:00",
       "index": 41,
       "stage": "Finish research and publish",
       "stage_index": 7,
@@ -446,7 +446,7 @@
       "substage_index": 12
     },
     {
-      "completed_utc": "2026-12-09T21:13:49+00:00",
+      "completed_utc": "2026-12-09T23:39:16+00:00",
       "index": 42,
       "stage": "Finish research and publish",
       "stage_index": 7,
@@ -455,7 +455,7 @@
       "substage_index": 13
     },
     {
-      "completed_utc": "2026-12-09T21:13:50+00:00",
+      "completed_utc": "2026-12-09T23:39:17+00:00",
       "index": 43,
       "stage": "Finish research and publish",
       "stage_index": 7,
@@ -464,7 +464,7 @@
       "substage_index": 14
     },
     {
-      "completed_utc": "2026-12-09T21:13:50+00:00",
+      "completed_utc": "2026-12-09T23:39:18+00:00",
       "index": 44,
       "stage": "Finish research and publish",
       "stage_index": 7,
@@ -473,7 +473,7 @@
       "substage_index": 15
     },
     {
-      "completed_utc": "2026-12-09T21:13:54+00:00",
+      "completed_utc": "2026-12-09T23:39:21+00:00",
       "index": 45,
       "stage": "Finish research and publish",
       "stage_index": 7,
@@ -482,7 +482,7 @@
       "substage_index": 16
     },
     {
-      "completed_utc": "2026-12-09T21:13:56+00:00",
+      "completed_utc": "2026-12-09T23:39:24+00:00",
       "index": 46,
       "stage": "Finish research and publish",
       "stage_index": 7,
@@ -491,7 +491,7 @@
       "substage_index": 17
     },
     {
-      "completed_utc": "2026-12-09T21:14:01+00:00",
+      "completed_utc": "2026-12-09T23:39:29+00:00",
       "index": 47,
       "stage": "Finish research and publish",
       "stage_index": 7,
@@ -500,7 +500,7 @@
       "substage_index": 18
     },
     {
-      "completed_utc": "2026-12-09T21:14:02+00:00",
+      "completed_utc": "2026-12-09T23:39:29+00:00",
       "index": 48,
       "stage": "Finish research and publish",
       "stage_index": 7,
@@ -509,7 +509,7 @@
       "substage_index": 19
     },
     {
-      "completed_utc": "2026-12-09T21:14:12+00:00",
+      "completed_utc": "2026-12-09T23:39:40+00:00",
       "index": 49,
       "stage": "Finish research and publish",
       "stage_index": 7,
@@ -518,7 +518,7 @@
       "substage_index": 20
     },
     {
-      "completed_utc": "2026-12-09T21:14:33+00:00",
+      "completed_utc": "2026-12-09T23:40:01+00:00",
       "index": 50,
       "stage": "Finish research and publish",
       "stage_index": 7,
@@ -527,7 +527,7 @@
       "substage_index": 21
     },
     {
-      "completed_utc": "2026-12-09T21:14:57+00:00",
+      "completed_utc": "2026-12-09T23:40:25+00:00",
       "index": 51,
       "stage": "Finish research and publish",
       "stage_index": 7,
@@ -536,7 +536,7 @@
       "substage_index": 22
     },
     {
-      "completed_utc": "2026-12-09T21:15:21+00:00",
+      "completed_utc": "2026-12-09T23:40:49+00:00",
       "index": 52,
       "stage": "Finish research and publish",
       "stage_index": 7,
@@ -545,7 +545,7 @@
       "substage_index": 23
     },
     {
-      "completed_utc": "2026-12-09T21:15:30+00:00",
+      "completed_utc": "2026-12-09T23:40:58+00:00",
       "index": 53,
       "stage": "Finish research and publish",
       "stage_index": 7,
@@ -554,7 +554,7 @@
       "substage_index": 24
     },
     {
-      "completed_utc": "2026-12-09T21:15:44+00:00",
+      "completed_utc": "2026-12-09T23:41:12+00:00",
       "index": 54,
       "stage": "Finish research and publish",
       "stage_index": 7,
@@ -563,7 +563,7 @@
       "substage_index": 25
     },
     {
-      "completed_utc": "2026-12-09T21:15:58+00:00",
+      "completed_utc": "2026-12-09T23:41:26+00:00",
       "index": 55,
       "stage": "Finish research and publish",
       "stage_index": 7,
@@ -572,7 +572,7 @@
       "substage_index": 26
     },
     {
-      "completed_utc": "2026-12-09T21:15:59+00:00",
+      "completed_utc": "2026-12-09T23:41:27+00:00",
       "index": 56,
       "stage": "Finish research and publish",
       "stage_index": 7,
@@ -581,7 +581,7 @@
       "substage_index": 27
     },
     {
-      "completed_utc": "2026-12-09T21:16:03+00:00",
+      "completed_utc": "2026-12-09T23:41:31+00:00",
       "index": 57,
       "stage": "Finish research and publish",
       "stage_index": 7,
@@ -590,7 +590,7 @@
       "substage_index": 28
     },
     {
-      "completed_utc": "2026-12-09T21:16:03+00:00",
+      "completed_utc": "2026-12-09T23:41:31+00:00",
       "index": 58,
       "stage": "Finish research and publish",
       "stage_index": 7,
@@ -599,7 +599,7 @@
       "substage_index": 29
     },
     {
-      "completed_utc": "2026-12-09T21:16:03+00:00",
+      "completed_utc": "2026-12-09T23:41:31+00:00",
       "index": 59,
       "stage": "Finish research and publish",
       "stage_index": 7,
@@ -608,7 +608,7 @@
       "substage_index": 30
     },
     {
-      "completed_utc": "2026-12-09T21:16:04+00:00",
+      "completed_utc": "2026-12-09T23:41:32+00:00",
       "index": 60,
       "stage": "Finish research and publish",
       "stage_index": 7,
@@ -617,7 +617,7 @@
       "substage_index": 31
     },
     {
-      "completed_utc": "2026-12-09T21:16:08+00:00",
+      "completed_utc": "2026-12-09T23:41:36+00:00",
       "index": 61,
       "stage": "Finish research and publish",
       "stage_index": 7,
@@ -626,7 +626,7 @@
       "substage_index": 32
     },
     {
-      "completed_utc": "2026-12-09T21:16:13+00:00",
+      "completed_utc": "2026-12-09T23:41:37+00:00",
       "index": 62,
       "stage": "Finish research and publish",
       "stage_index": 7,
@@ -635,33 +635,42 @@
       "substage_index": 33
     },
     {
-      "completed_utc": "2026-12-09T21:16:13+00:00",
+      "completed_utc": "2026-12-09T23:41:42+00:00",
       "index": 63,
       "stage": "Finish research and publish",
       "stage_index": 7,
       "status": "Completed",
-      "substage": "Verify primary score-model identity and the independent reviewed picks",
+      "substage": "Validate covariance-aware Brier blends using earlier settled weeks",
       "substage_index": 34
     },
     {
-      "completed_utc": "2026-12-09T21:16:15+00:00",
+      "completed_utc": "2026-12-09T23:41:42+00:00",
       "index": 64,
       "stage": "Finish research and publish",
       "stage_index": 7,
       "status": "Completed",
-      "substage": "Verify strict validation, fixture census and weekly publication",
+      "substage": "Verify primary score-model identity and the independent reviewed picks",
       "substage_index": 35
     },
     {
-      "completed_utc": "2026-12-09T21:16:48+00:00",
+      "completed_utc": "2026-12-09T23:41:44+00:00",
       "index": 65,
       "stage": "Finish research and publish",
       "stage_index": 7,
       "status": "Completed",
-      "substage": "Write and verify return",
+      "substage": "Verify strict validation, fixture census and weekly publication",
       "substage_index": 36
+    },
+    {
+      "completed_utc": "2026-12-09T23:42:16+00:00",
+      "index": 66,
+      "stage": "Finish research and publish",
+      "stage_index": 7,
+      "status": "Completed",
+      "substage": "Write and verify return",
+      "substage_index": 37
     }
   ],
   "total_stages": 7,
-  "total_substages": 65
+  "total_substages": 66
 }

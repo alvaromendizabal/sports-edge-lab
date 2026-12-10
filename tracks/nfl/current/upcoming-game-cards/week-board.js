@@ -37,13 +37,13 @@
    if(done)card.append(make("div","Final score · "+f.away+" "+done[0]+" – "+f.home+" "+done[1]));
    const tt=make("div",undefined,"tickets"),det=make("details");det.append(make("summary","Models, contracts and clocks"));
    for(const m of !done&&["one-day-preview","five-day-preview"].includes(future)?[]:markets){const r=(done?lookup:futureMap).get(f.game+"|"+m),tr=make("div",undefined,"ticketrow");const grade=done&&r&&r.correct!==null;
-    let result=done?(grade?(r.correct?"Correct":"Miss"):"Ungraded"):(r?"Issued":"");const miss=done?r?.status:"No issued "+money[m].toLowerCase()+" for this view";
+    let result=done?(grade?(r.correct?"Correct":"Miss"):"Ungraded"):(r?"Issued":"");const miss=done?r?.status:(window.NFL_PROVENANCE?.missing(f.game,m,future)||"No issued decision supplied for this view");
     tr.append(make("span",money[m],"small"),make("b",r?.pick||miss||"No verified quote"),make("span",result,grade?(r.correct?"resultgood":"resultmiss"):"small"));tt.append(tr);
     if(r){const part=make("div",undefined,"sourceentry");part.append(make("b",money[m]+" · "+(r.model||db.ranks[[view,h,m].join("|")][0][1])));
     const lines=done?[["Control",r.control||r.status],["Payouts",[r.offer_a,r.offer_b].filter(Boolean).join(" / ")],["Decision target",time(r.target)],["Quote",time(r.quote)],["Original model issue",time(r.model_issue)],["Original side issue",time(r.side_issue)]]:[["Quote",time(r.quote)],["Issued",time(r.issue)],["Nominal deadline",r.target?time(r.target):"Latest-price board"]];
-    for(const [label,val] of lines)if(val)part.append(make("span",label+" · "+val));if(r.ticker)part.append(make("span",r.ticker));det.append(part);}
+    for(const [label,val] of lines)if(val)part.append(make("span",label+" · "+val));if(r.ticker)part.append(make("span",r.ticker));if(!done&&future==="latest"&&window.NFL_PROVENANCE)part.append(window.NFL_PROVENANCE.details(r));det.append(part);}
    }
-   if(tt.childElementCount)card.append(tt);if(det.childElementCount>1)card.append(det);
+   if(tt.childElementCount)card.append(tt);if(!done&&future==="latest"){const inputSummary=window.NFL_PROVENANCE?.summary(markets.map(m=>futureMap.get(f.game+"|"+m)).filter(Boolean));if(inputSummary)card.append(inputSummary);}if(det.childElementCount>1)card.append(det);
    if(!done&&["latest","one-day-preview"].includes(future)){const preview=previews.get(f.game);if(preview)card.append(previewPanel(preview));else if(future==="one-day-preview")card.append(make("p","No issued one-day preview for this fixture.","small"));}
    if(!done&&["latest","five-day-preview"].includes(future)){const preview=fivePreviews.get(f.game);if(preview)card.append(previewPanel(preview));else if(future==="five-day-preview")card.append(make("p","No issued five-day model preview for this fixture.","small"));}
    return card;
