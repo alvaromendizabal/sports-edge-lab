@@ -1,0 +1,18 @@
+{
+  "control_correct": 106,
+  "cutoff": "T1H",
+  "earlier_only_fitted_states": 111,
+  "gains_vs_incumbent": 12,
+  "graded": 185,
+  "incumbent_correct": 122,
+  "independent_forward_graded": 0,
+  "losses_vs_incumbent": 25,
+  "new_candidate_settings": 12,
+  "qualification_sha256": "b60ac2ca0ebbc7c23af47bd4e23de1d45289868722351f4f819d40b95c11f51a",
+  "receiving_market": "NFL totals",
+  "schema": "NFL_V16_R4_PUBLIC_FINDINGS",
+  "selection_exposed": true,
+  "source_production": "20261210T204228Z-9cb6a91cd0",
+  "study_scope": "One-hour native totals on the original 185 matched games in the 193-final snapshot, before subsequent source repairs.",
+  "top_new_correct": 109
+}
