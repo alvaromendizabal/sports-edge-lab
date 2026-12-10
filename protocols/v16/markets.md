@@ -10,19 +10,24 @@ Group requests by sport, source time and compatible market set. Cache responses 
 
 ## Which observation counts?
 
-Choose a coherent usable snapshot separately for each game and market. Resolve simultaneous evidence before comparing strikes. Every cutoff gets its own selected contract, target ID and coverage count. The three early views use the latest eligible observation at or before their deadline. These five rows are the standard dashboard tabs.
+Choose a coherent usable snapshot separately for each game, market and cutoff. Resolve simultaneous evidence before comparing strikes. For every inclusive deadline, use the book at the deadline if eligible, otherwise the **closest verified book on the earlier side**. Search backward until the latest usable book is identified or the archive is exhausted. A nearer post-deadline quote is ineligible even when the game has yet to start. These eight views are available for winners, spreads and totals.
 
 | Dashboard tab | Eligible evidence |
 | --- | --- |
 | T−5 days | Latest observation at or before T minus five elapsed days |
 | T−1 day | Latest observation at or before T minus one elapsed day |
 | At or before T−1 hour | Latest observation at or before T minus one hour. This is the one-hour tab replacing the former generic observed-T−15 tab. |
+| At or before T−45 minutes | Latest observation at or before T minus 45 minutes |
+| At or before T−30 minutes | Latest observation at or before T minus 30 minutes |
 | Just before T−15 | Latest observation **strictly earlier** than T minus fifteen minutes. Search this view even if an exact observation exists. |
 | Exact T−15 | Verified native state **at** T minus fifteen minutes, from a timestamped book or an authenticated reconstruction covering that instant. An API request time or rounded quote alone is insufficient. |
+| At or before T−5 minutes | Latest observation at or before T minus five minutes |
 
 **Default fifteen-minute season score.** Pick the exact observed contract if verified. Otherwise take the nearest usable observation strictly before the deadline. Select once per game and market and record `exact`, `earlier` or `missing`. Show the two component counts and the unique graded total. The strict and exact tabs can overlap, so adding their grade counts double-counts games. Keep elapsed quote age visible even when the only eligible earlier book is hours old. If both branches lack a usable pair, retain the game and its gap. A later pregame book can support its own live issue only. Keep older registered horizons available under their original definitions. [Executable clock reference](reference/README.md)
 
 For a 7:00 p.m. scheduled start, the fifteen-minute deadline is 6:45 p.m. With observations at 6:43 and 6:47, the fallback uses 6:43 and displays its two-minute distance. If a native 6:45 state is recovered, the default uses it and the strictly-earlier tab still uses 6:43. The one-hour tab requires evidence by 6:00.
+
+At **every** cutoff, start from the entire official fixture list. Publish completed, paired, graded and missing counts for each market. Each missing grade has a fixture ID and specific cause. Report the scheduled deadline, actual book time, distance from that deadline and lead to start. An older usable book keeps its actual time. Keep a market opening after the deadline, unverified pair, conflicting terms, missing forecast and unsettled contract distinguishable. Restore newly found observations to all eligible cutoffs and regrade every policy on the revised common contract manifest. A repeated book can support several cutoffs with different ages; each fixture contributes at most once per market within each view.
 
 ## Select a line before predicting its side
 

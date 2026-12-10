@@ -7,7 +7,7 @@ Copy the block for the project chat you already use. The linked guide carries th
 ```text
 Follow https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v16/nfl/owner.md
 
-Resume the verified NFL owner. Reprice every final at all five cutoffs, test archived and new challengers, and publish every week’s reviewed winner, spread and total picks. Preserve weekly locks and Circa. Show live multicore progress, qualify and upload the .pyz, and give me the guarded command. I launch the main.
+Resume NFL at every V16 cutoff. Reprice all finals, test challengers and publish each week’s switchable top-five winner, spread and total picks with matched Kalshi coverage. Preserve weekly locks and Circa. Protect private recipes, show live multicore progress, qualify and upload the .pyz, and return the guarded command. I launch the main.
 ```
 
 ## FBS
@@ -15,7 +15,7 @@ Resume the verified NFL owner. Reprice every final at all five cutoffs, test arc
 ```text
 Follow https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v16/fbs/owner.md
 
-Resume the verified FBS owner, including FBS–FCS, bowls and CFP. Reprice every final at all five cutoffs, test challengers, and publish every week’s reviewed winner, spread and total picks. Show live multicore progress, qualify and upload the .pyz, and give me the guarded command. I launch the main.
+Resume FBS including FBS–FCS, bowls and CFP. Cover every final and upcoming week at every V16 cutoff. Reprice, test challengers and publish switchable top-five picks for each market with matched Kalshi coverage. Protect private recipes, show live multicore progress, qualify and upload the .pyz, and return the guarded command. I launch the main.
 ```
 
 ## NBA
@@ -23,7 +23,7 @@ Resume the verified FBS owner, including FBS–FCS, bowls and CFP. Reprice every
 ```text
 Follow https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v16/nba/owner.md
 
-Resume the verified NBA owner. Reprice saved score laws at all five cutoffs, test archived and new challengers, and publish every game and all upcoming weeks in Game Center using the reviewed market leaders. Show live multicore progress, qualify and upload the .pyz, and give me the guarded command. I launch the main.
+Resume NBA. Reprice saved score laws, test challengers and cover every final and upcoming week at every V16 cutoff. Give Game Center switchable top-five winner, spread and total picks and matched Kalshi coverage. Protect private recipes, show live multicore progress, qualify and upload the .pyz, and return the guarded command. I launch the main.
 ```
 
 ## Shared NCAA Division I basketball
@@ -31,7 +31,7 @@ Resume the verified NBA owner. Reprice saved score laws at all five cutoffs, tes
 ```text
 Follow https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v16/ncaa/owner.md
 
-Resume the shared NCAA owner. Review every game at all five cutoffs, test challengers, and publish separate men’s and women’s top-five rankings, scorecards and weekly projections. Show both divisions’ live progress on the shared cores. Qualify and upload one .pyz and give me the guarded command. I launch the main.
+Resume the shared NCAA owner. Cover all games at every V16 cutoff. Test challengers and publish independent men’s and women’s scorecards, weekly projections and switchable top-five picks per market with matched Kalshi coverage. Protect private recipes and show both divisions’ live multicore progress. Qualify and upload one .pyz and return the guarded command. I launch the main.
 ```
 
 ## NCAA Division I men only
@@ -39,7 +39,7 @@ Resume the shared NCAA owner. Review every game at all five cutoffs, test challe
 ```text
 Follow https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v16/ncaam/owner.md
 
-Resume only the NCAA men’s owner. Reprice every final at all five cutoffs, test local and cross-sport challengers, and publish every men’s week with reviewed winner, spread and total picks. Show live multicore progress, qualify and upload the men-only release, and give me the guarded command. I launch the main.
+Resume only NCAA men. Reprice every final at every V16 cutoff, test local and cross-sport challengers, and publish every week’s switchable top-five winner, spread and total picks with matched Kalshi coverage. Protect private recipes, show live multicore progress, qualify and upload the men-only release, and return the guarded command. I launch the main.
 ```
 
 ## NCAA Division I women only
@@ -47,5 +47,5 @@ Resume only the NCAA men’s owner. Reprice every final at all five cutoffs, tes
 ```text
 Follow https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v16/ncaaw/owner.md
 
-Resume only the NCAA women’s owner. Reprice every final at all five cutoffs, test local and cross-sport challengers, and publish every women’s week with reviewed winner, spread and total picks. Show live multicore progress, qualify and upload the women-only release, and give me the guarded command. I launch the main.
+Resume only NCAA women. Reprice every final at every V16 cutoff, test local and cross-sport challengers, and publish every week’s switchable top-five winner, spread and total picks with matched Kalshi coverage. Protect private recipes, show live multicore progress, qualify and upload the women-only release, and return the guarded command. I launch the main.
 ```
