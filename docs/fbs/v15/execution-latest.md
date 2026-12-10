@@ -1,3 +1,20 @@
+<!-- FBS_V186_EXECUTION -->
+# Latest verified FBS production run
+
+V186 run 298bfd28458d4fd2a58dcc4181da0733 checked the subscribed Kalshi markets at 2026-12-10T00:10:25.883379+00:00. It evaluated 9 registered studies, including 8 restored from verified checkpoints.
+[Weekly projections and results](weekly/README.md) · [Weekly transfer comparison](owner-runs/v186/298bfd28458d4fd2a58dcc4181da0733/weekly-validation.json)
+
+
+[Current pregame board](forward/week.md) · [This run’s signed validation and source counts](owner-runs/v186/298bfd28458d4fd2a58dcc4181da0733/execution.json) · [Registered full-season bounds](research/2026-12-08-observed-before-cutoff/registered-bounds/)
+
+| Certified exact T−15 | Model correct / graded | Kalshi correct / graded | Missing finals |
+|---|---:|---:|---:|
+| Spread | 369/658 | 331/658 | 243 |
+| Total | 336/606 | 300/606 | 295 |
+| Winner | 623/816 | 620/816 | 85 |
+
+<!-- END_FBS_V186_EXECUTION -->
+
 <!-- FBS_V185_EXECUTION -->
 # Latest verified FBS production run
 
