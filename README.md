@@ -7,66 +7,21 @@ The full-season ledgers cover 6,087 men’s games and 5,786 women’s games. The
 <!-- /NCAA_V15_CURRENT -->
 
 <!-- FBS_V15_VALIDATION -->
-## FBS football · 2026 season validation
+## FBS · V16 Forecast Desk
 
-[Latest verified owner export](docs/fbs/v15/owner-runs/README.md) · [Rolling pregame board](docs/fbs/v15/forward/week.md)
+[Open the complete dashboard](https://sports-edge-lab-fbs.alv-mendizabal.chatgpt.site) · [Validation and coverage proof](docs/fbs/v16/research/2026-12-09-v188/README.md) · [Qualified release](docs/fbs/v16/research/2026-12-09-v188/qualified-release.json)
 
-As of December 08, 09:33 AM PST, the owner has 901 completed games, 41 scheduled games with named teams and 7 open postseason slots.
+**949 official fixtures: 901 completed, 41 named upcoming and 7 CFP slots.** Eight cutoff views retain the complete census. Preferred T−15 selects verified exact evidence first, otherwise the closest eligible earlier target.
 
-**Latest two-sided prices at or before T−15**
+| Same-contract preferred-T−15 validation | Reviewed model | Kalshi |
+|---|---:|---:|
+| Winner | 657/852 | 654/852 |
+| Spread | 498/901 | 460/901 |
+| Total | 487/901 | 447/901 |
 
-| Market | Fixed on matched | Highest observed on matched | Kalshi on matched | Missing finals | Extra correct for 70% (highest) |
-|---|---:|---:|---:|---:|---:|
-| Winner | 659/890 | 695/890 | 692/890 | 11 | 0 |
-| Spread | 448/901 | 488/901 | 460/901 | 0 | 143 |
-| Total | 427/901 | 480/901 | 447/901 | 0 | 151 |
+Each of 33 matched panels reviews 352 registered candidates. All results are selection-exposed validation; independent post-selection grades are zero and proven best remains unestablished. Missing prices and conditional CFP scenarios remain explicit.
 
-Twelve registered winner settings tied at 695/890. Seven archive-confirmation settings, four confidence settings and the forecast-only preseason stack produced five distinct sets of picks. The stack was calibrated on 2025 FBS outcomes. All 65 previously unresolved comparisons that could have tied or exceeded a leader have been graded.
-
-The highest observed policies were ranked on 2026 outcomes. Independent validation has yet to establish a best model.
-
-In a separate all-901 outright comparison, the two original model leaders each scored 704/901. Kalshi scored 703/901 when 11 positive-volume last trades supplemented the 890 two-sided controls.
-
-[Registered leaders and completed bounds](docs/fbs/v15/research/2026-12-08-observed-before-cutoff/registered-bounds/README.md) · [All signed leader picks and grades](docs/fbs/v15/research/2026-12-08-observed-before-cutoff/registered-bounds/all-leading-game-decisions.csv.gz) · [Every official fixture and active market status](docs/fbs/v15/current/season-active.csv) · [Validation and missing games](docs/fbs/v15/research/2026-12-08-observed-before-cutoff/README.md)
-
-**V173 locked decisions and exact-price proof**
-
-| Market | Price evidence | Fixed model on matched | Highest on matched | Kalshi on matched | Missing of all finals |
-|---|---|---:|---:|---:|---:|
-| Winner | Verified exact T−15 | 587/816 | 623/816 | 620/816 | 85 |
-| Spread | Market-wide best proven at exact T−15 | 330/658 | 359/658 | 331/658 | 243 |
-| Total | Market-wide best proven at exact T−15 | 284/606 | 336/606 | 300/606 | 295 |
-| Winner | Latest observed at or before T−15 | 644/874 | 680/874 | 677/874 | 27 |
-| Spread | Latest observed at or before T−15 | 447/899 | 488/899 | 460/899 | 2 |
-| Total | Latest observed at or before T−15 | 426/900 | 479/900 | 446/900 | 1 |
-
-Each comparison grades the same games and contracts. Highest scores use retrospective 2026 selection. Independent evidence has yet to establish a best model.
-
-Across all graded outright outcomes the highest record was 704/901.
-
-The preseason winner rule scored 616/816, the weekly rule scored 618/816, and Kalshi scored 620/816.
-
-**Picks · 2026-12-09 through 2026-12-16, Pacific**
-
-No FBS-involved game is scheduled for 2026-12-09.
-
-| Game | T−15 Pacific | Winner | Spread | Total | Issue |
-|---|---|---|---|---|---|
-| Navy vs Army | Dec 12, 11:45 AM PST | Navy 50.9% · quoted Dec 08 09:33:15 PST · issued Dec 08 09:33:51 PST | Army +1.5 51.2% · quoted Dec 08 09:33:15 PST · issued Dec 08 09:33:51 PST | Over 37.5 81.9% · quoted Dec 08 09:33:15 PST · issued Dec 08 09:33:51 PST | The Odds API / Kalshi |
-| Kennesaw State vs Tulsa | Dec 15, 02:15 PM PST | Kennesaw State 53.7% · quoted Dec 08 09:33:15 PST · issued Dec 08 09:33:51 PST | no reported live pair; no two-sided Kalshi price with a frozen issue is available | no reported live pair; no two-sided Kalshi price with a frozen issue is available | The Odds API / Kalshi |
-| Buffalo vs North Texas | Dec 15, 05:45 PM PST | Buffalo 53.7% · quoted Dec 08 09:33:15 PST · issued Dec 08 09:33:51 PST | no reported live pair; no two-sided Kalshi price with a frozen issue is available | no reported live pair; no two-sided Kalshi price with a frozen issue is available | The Odds API / Kalshi |
-| South Alabama vs Fresno State | Dec 16, 04:15 PM PST | South Alabama 58.5% · quoted Dec 08 09:33:15 PST · issued Dec 08 09:33:51 PST | no reported live pair; no two-sided Kalshi price with a frozen issue is available | no reported live pair; no two-sided Kalshi price with a frozen issue is available | The Odds API / Kalshi |
-
-**Six registered V160 challenger methods** · Best of six registered challengers on held-out games. The choice among the six uses 2026 validation outcomes.
-
-- Spread · 328/658 (49.8%). Matched model 328/658, Kalshi 331/658.
-- Total · 302/606 (49.8%). Matched model 302/606, Kalshi 300/606.
-
-[Production feature-removal comparisons](docs/fbs/v15/current/held-week-ablations.json) · 76 of 76 completed on held weeks. The last recorded comparison computed 0 and reused 76.
-
-[December 7 held-week classifier study](docs/fbs/v15/research/held-week-panel-20261207/README.md). On 2026 certified totals the score-distribution classifier got 294/558 right. The matched Kalshi control got 270/558 right. Independently issued grades for this classifier: 0.
-
-[Held-week tests, uncertainty and transfer results](docs/fbs/v15/research/v160/README.md) · [Live dashboard](https://sports-edge-lab-fbs.alv-mendizabal.chatgpt.site) · [Latest verified owner export](docs/fbs/v15/owner-runs/README.md) · [Season scorecards](docs/fbs/v15/current/README.md) · [Every fixture](docs/fbs/v15/current/season.csv) · [Forward issues](docs/fbs/v15/forward/week.csv) · [Proof and coverage gaps](docs/fbs/v15/current/coverage-gaps.csv.gz)
+Latest capture: **2026-12-10T05:01:06.926234+00:00**. Reviewed issue: **2026-12-10T05:02:33.804091+00:00**. V188 is qualified and uploaded for the owner to launch. Latest completed production remains V187.
 <!-- /FBS_V15_VALIDATION -->
 
 [FBS full-season fixture ledger](docs/fbs/v15/current/season.csv) · [FBS historical model and source audit](docs/fbs/v15/research/v167-validation/final-audit/README.md)

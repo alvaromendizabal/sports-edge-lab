@@ -1,0 +1,28 @@
+{
+  "compute_limit_usd": 200,
+  "dashboard_browser_validation": {
+    "desktop": "PASS",
+    "evidence_sha256": "3836a0cacacf525c4d184b53dba80cdda7687ce5f7cdca5613fdf9d54bdd9667",
+    "narrow_viewport": "UNVERIFIED_BROWSER_TAB_UNAVAILABLE"
+  },
+  "dashboard_url": "https://sports-edge-lab-fbs.alv-mendizabal.chatgpt.site",
+  "executable_bytes": 221018427,
+  "executable_sha256": "372918a29c5a419ed3ac3ea9eccd6f2876c5b311b5b6e2704eaa5014712df69c",
+  "last_completed_production_run": "056e21fec9934e1a9810996e2f8ebaf8",
+  "last_completed_production_utc": "2026-12-10T03:10:42.016856+00:00",
+  "last_completed_production_version": 187,
+  "last_completed_receipt_sha256": "7fbe7d1ac77c92b37f7a6eabe49e538bf451dc23cd0477f9457c84914d564a00",
+  "launcher_sha256": "12c7010544664c9b9e02a92edd7836b72c2a56b964c5170574aecd7fae4ef7c0",
+  "normal_guarded_entry_verified": true,
+  "normal_launcher_qualification_sha256": "3abd80f17cd00af404f4c8b8d9631a259a20abac043b23f5b5e63cd8453f1b6c",
+  "owner_started": false,
+  "protocol": "V16",
+  "qualification_certificate_sha256": "ecd0b9352b6dbf39c6c9be82219b728298a3386ffe005fcce132a3174a95b9f9",
+  "qualification_gates": 15,
+  "qualification_utc": "2026-12-10T04:58:38.140335+00:00",
+  "qualified": true,
+  "qualified_affinity_cpus": 16,
+  "release": "V188",
+  "wall_limit_minutes": 1440,
+  "worker_hard_ceiling": 42
+}
