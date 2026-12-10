@@ -1,6 +1,6 @@
 # FBS Forecast Desk · V16
 
-**949 official fixtures · 901 completed.** Source checked 2026-12-10T17:23:12.667955+00:00.
+**949 official fixtures · 901 completed.** Source checked 2026-12-10T17:48:38.222337+00:00.
 
 [Open the shareable dashboard](https://sports-edge-lab-fbs.alv-mendizabal.chatgpt.site/) · [Standalone HTML](weekly/dashboard.html) · [Current edition receipt](weekly/live.json)
 
@@ -12,4 +12,4 @@ Public selected outputs are rounded and policies use stable coarse aliases. Full
 
 On opening the online board, one bounded check loads a newer hash-verified immutable analytical edition when available. The self-contained saved edition also works offline. No watcher or scheduled waiting is installed.
 
-Public analytical payload SHA-256: `6ffb0f0fbba9f71ed30ea1cd958b600814664ee2c233b8e600f77528728b7052`.
+Public analytical payload SHA-256: `cf0448cc089190dc870f320fcf5179fd3e25b6a6291420ccd330db01fb1cbcde`.
