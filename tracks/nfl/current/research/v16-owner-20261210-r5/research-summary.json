@@ -1,0 +1,55 @@
+{
+  "as_of_utc": "2026-12-10T23:06:25.589899+00:00",
+  "earlier_only_new_fit_states": 2825,
+  "historical_and_pregame_panels": 72,
+  "independent_post_freeze_grades": 0,
+  "new_observed_leader_panels": 0,
+  "new_observed_top_five_panels": 0,
+  "official_finals": 193,
+  "populated_observed_panels": 35,
+  "project": "NFL",
+  "protocol": "V16",
+  "ranked_positions_by_broad_family_in_overlapping_panels": {
+    "spread": {
+      "Extra Trees": 7,
+      "Gradient boosting": 6,
+      "Linear model": 4,
+      "Market curve": 1,
+      "Robust linear model": 13,
+      "Score distribution": 14
+    },
+    "total": {
+      "Extra Trees": 30,
+      "Gradient boosting": 2,
+      "Linear model": 2,
+      "Robust linear model": 8,
+      "Score distribution": 3
+    },
+    "winner": {
+      "Extra Trees": 5,
+      "Gradient boosting": 15,
+      "Linear model": 1,
+      "Market control": 5,
+      "Score distribution": 19,
+      "Team residual": 40
+    }
+  },
+  "receiving_projects": [
+    "FBS",
+    "NBA",
+    "NCAA Basketball"
+  ],
+  "registered_input_groups_per_market": {
+    "football and market": 11,
+    "football only": 1,
+    "market only": 1
+  },
+  "registered_new_settings_per_market": 13,
+  "registered_single_family_ablations_per_market": 6,
+  "retained_local_calibrations_per_market": 12,
+  "saved_input_families_audited": 6,
+  "schema": "NFL_V16_R5_REVIEWED_AGGREGATES",
+  "season_selected_retrospective": true,
+  "validation_csv_sha256": "d1ace2b26f40ffa281e52a06d6a86f8c6a61bd4e3a9038fb62d81c87768a55d6",
+  "verified_ranked_positions": 175
+}
