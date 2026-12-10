@@ -1,0 +1,902 @@
+competition,game_id,week,away,home,kickoff_utc,matched_panels,complete_all_15,missing_panels
+FBS,401856766,1,North Carolina,TCU,2026-08-29T16:00:00Z,9,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total
+FBS,401864494,1,San José State,USC,2026-08-29T19:00:00Z,4,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | near15/winner | exact/winner
+FBS,401858202,1,NC State,Virginia,2026-08-29T19:30:00Z,5,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | exact/total
+FBS,401864577,1,Jacksonville State,North Dakota State,2026-08-29T21:30:00Z,5,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | exact/spread
+FBS,401866408,1,Sacramento State,Eastern Michigan,2026-08-29T22:30:00Z,5,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | exact/total
+FBS,401858201,1,Hawai'i,Stanford,2026-08-29T23:00:00Z,12,False,t5d/winner | t5d/spread | t5d/total
+FBS,401864570,1,New Mexico State,Florida State,2026-08-29T23:00:00Z,5,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | exact/total
+FBS,401862693,1,Memphis,UNLV,2026-08-30T02:00:00Z,12,False,t5d/winner | t5d/spread | t5d/total
+FBS,401858423,1,Massachusetts,Rutgers,2026-09-03T22:00:00Z,12,False,t5d/spread | t1d/spread | t1h/spread
+FBS,401856767,1,Bethune-Cookman,UCF,2026-09-03T23:00:00Z,11,False,t5d/spread | t1d/spread | t1h/spread | exact/winner
+FBS,401858204,1,Akron,Wake Forest,2026-09-03T23:00:00Z,12,False,t5d/spread | t1d/spread | t1h/spread
+FBS,401864424,1,Merrimack,Delaware,2026-09-03T23:00:00Z,12,False,t5d/spread | t1d/spread | t1h/spread
+FBS,401864425,1,West Georgia,Kennesaw State,2026-09-03T23:00:00Z,6,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total
+FBS,401866409,1,UAlbany,Buffalo,2026-09-03T23:00:00Z,6,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total
+FBS,401856663,1,Arkansas-Pine Bluff,Missouri,2026-09-04T00:00:00Z,11,False,t5d/spread | t1d/spread | t1h/spread | exact/winner
+FBS,401856776,1,Colorado,Georgia Tech,2026-09-04T00:00:00Z,15,True,
+FBS,401858422,1,Eastern Illinois,Minnesota,2026-09-04T00:00:00Z,11,False,t5d/spread | t1d/spread | t1h/spread | exact/winner
+FBS,401856768,1,Idaho,Utah,2026-09-04T01:00:00Z,12,False,t5d/spread | t1d/spread | t1h/spread
+FBS,401858424,1,UAB,Illinois,2026-09-04T01:00:00Z,12,False,t5d/spread | t1d/spread | t1h/spread
+FBS,401864495,1,San José State,Eastern Michigan,2026-09-04T22:30:00Z,5,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | exact/total
+FBS,401858435,1,Indiana State,Purdue,2026-09-04T23:00:00Z,6,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total
+FBS,401866623,1,North Carolina A&T,Georgia State,2026-09-04T23:00:00Z,5,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | exact/total
+FBS,401856664,1,UTEP,Oklahoma,2026-09-05T00:00:00Z,11,False,t5d/spread | t1d/spread | t1h/spread | exact/winner
+FBS,401856769,1,Long Island University,Kansas,2026-09-05T00:00:00Z,11,False,t5d/spread | t1d/spread | t1h/spread | exact/winner
+FBS,401858429,1,Toledo,Michigan State,2026-09-05T00:00:00Z,6,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total
+FBS,401858206,1,Miami,Stanford,2026-09-05T01:00:00Z,12,False,t5d/spread | t1d/spread | t1h/spread
+FBS,401858436,1,Fresno State,USC,2026-09-05T01:00:00Z,6,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total
+FBS,401856634,1,East Carolina,Alabama,2026-09-05T16:00:00Z,12,False,t5d/spread | t1d/spread | t1h/spread
+FBS,401856778,1,Oregon State,Houston,2026-09-05T16:00:00Z,6,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total
+FBS,401856780,1,Coastal Carolina,West Virginia,2026-09-05T16:00:00Z,12,False,t5d/spread | t1d/spread | t1h/spread
+FBS,401858208,1,New Hampshire,Syracuse,2026-09-05T16:00:00Z,11,False,t5d/spread | t1d/spread | t1h/spread | exact/winner
+FBS,401858425,1,North Texas,Indiana,2026-09-05T16:00:00Z,11,False,t5d/spread | t1d/spread | t1h/spread | exact/winner
+FBS,401858430,1,Ohio,Nebraska,2026-09-05T16:00:00Z,12,False,t5d/spread | t1d/spread | t1h/spread
+FBS,401861962,1,Lafayette,UConn,2026-09-05T16:00:00Z,15,True,
+FBS,401862701,1,Bryant,Army,2026-09-05T16:00:00Z,12,False,t5d/spread | t1d/spread | t1h/spread
+FBS,401866410,1,Tarleton State,Bowling Green,2026-09-05T16:00:00Z,6,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total
+FBS,401869960,1,Liberty,James Madison,2026-09-05T16:00:00Z,15,True,
+FBS,401858207,1,Miami (OH),Pittsburgh,2026-09-05T16:30:00Z,4,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | exact/spread | exact/total
+FBS,401858432,1,Ball State,Ohio State,2026-09-05T16:30:00Z,3,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | near15/winner | exact/winner | exact/spread
+FBS,401856665,1,Kent State,South Carolina,2026-09-05T16:45:00Z,5,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | exact/total
+FBS,401856659,1,Youngstown State,Kentucky,2026-09-05T17:00:00Z,5,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | exact/total
+FBS,401856779,1,Southeast Missouri State,Iowa State,2026-09-05T17:00:00Z,5,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | exact/total
+FBS,401864496,1,Duquesne,Air Force,2026-09-05T17:00:00Z,11,False,t5d/spread | t1d/spread | t1h/spread | exact/spread
+FBS,401862698,1,Rhode Island,Temple,2026-09-05T18:00:00Z,14,False,exact/total
+FBS,401856658,1,Tennessee State,Georgia,2026-09-05T19:00:00Z,4,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | near15/winner | exact/winner
+FBS,401856636,1,Baylor,Auburn,2026-09-05T19:30:00Z,13,False,exact/spread | exact/total
+FBS,401856666,1,Furman,Tennessee,2026-09-05T19:30:00Z,10,False,t5d/spread | t1d/spread | t1h/spread | exact/winner | exact/total
+FBS,401856667,1,Texas State,Texas,2026-09-05T19:30:00Z,4,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | exact/spread | exact/total
+FBS,401856777,1,Boston College,Cincinnati,2026-09-05T19:30:00Z,13,False,exact/spread | exact/total
+FBS,401858209,1,Tulane,Duke,2026-09-05T19:30:00Z,14,False,exact/total
+FBS,401858433,1,Boise State,Oregon,2026-09-05T19:30:00Z,5,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | exact/spread
+FBS,401858434,1,Marshall,Penn State,2026-09-05T19:30:00Z,5,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | exact/total
+FBS,401862694,1,The Citadel,Charlotte,2026-09-05T19:30:00Z,15,True,
+FBS,401862696,1,Towson,Navy,2026-09-05T19:30:00Z,10,False,t5d/spread | t1d/spread | t1h/spread | exact/spread | exact/total
+FBS,401862700,1,UT Rio Grande Valley,UTSA,2026-09-05T19:30:00Z,10,False,t5d/spread | t1d/spread | t1h/spread | exact/spread | exact/total
+FBS,401864499,1,Fordham,North Dakota State,2026-09-05T19:30:00Z,2,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | near15/winner | exact/winner | exact/spread | exact/total
+FBS,401866627,1,Maine,App State,2026-09-05T19:30:00Z,4,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | exact/spread | exact/total
+FBS,401856772,1,Oklahoma State,Tulsa,2026-09-05T19:45:00Z,6,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total
+FBS,401856635,1,North Alabama,Arkansas,2026-09-05T20:15:00Z,11,False,t5d/spread | t1d/spread | t1h/spread | exact/winner
+FBS,401858426,1,Northern Illinois,Iowa,2026-09-05T20:15:00Z,12,False,t5d/spread | t1d/spread | t1h/spread
+FBS,401868356,1,Alcorn State,Southern Miss,2026-09-05T21:00:00Z,5,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | exact/spread
+FBS,401860878,1,Wyoming,Colorado State,2026-09-05T22:00:00Z,6,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total
+FBS,401867973,1,Norfolk State,Old Dominion,2026-09-05T22:00:00Z,3,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | near15/winner | exact/winner | exact/spread
+FBS,401856668,1,Missouri State,Texas A&M,2026-09-05T23:00:00Z,4,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | near15/winner | exact/winner
+FBS,401856669,1,Austin Peay,Vanderbilt,2026-09-05T23:00:00Z,12,False,t5d/spread | t1d/spread | t1h/spread
+FBS,401856770,1,Abilene Christian,Texas Tech,2026-09-05T23:00:00Z,11,False,t5d/spread | t1d/spread | t1h/spread | exact/winner
+FBS,401856771,1,Nicholls,Kansas State,2026-09-05T23:00:00Z,4,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | near15/winner | exact/winner
+FBS,401860880,1,Idaho State,Utah State,2026-09-05T23:00:00Z,6,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total
+FBS,401862695,1,Arkansas State,Memphis,2026-09-05T23:00:00Z,6,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total
+FBS,401862697,1,Houston Christian,Rice,2026-09-05T23:00:00Z,12,False,t5d/spread | t1d/spread | t1h/spread
+FBS,401862699,1,Florida International,South Florida,2026-09-05T23:00:00Z,15,True,
+FBS,401867866,1,Murray State,Middle Tennessee,2026-09-05T23:00:00Z,6,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total
+FBS,401868140,1,Eastern Kentucky,Jacksonville State,2026-09-05T23:00:00Z,5,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | exact/spread
+FBS,401868170,1,Charleston Southern,Georgia Southern,2026-09-05T23:00:00Z,11,False,t5d/spread | t1d/spread | t1h/spread | exact/winner
+FBS,401868316,1,SE Louisiana,South Alabama,2026-09-05T23:00:00Z,15,True,
+FBS,401870763,1,Sam Houston,Troy,2026-09-05T23:00:00Z,15,True,
+FBS,401856660,1,Clemson,LSU,2026-09-05T23:30:00Z,13,False,t5d/spread | t5d/total
+FBS,401856662,1,UL Monroe,Mississippi State,2026-09-05T23:30:00Z,9,False,t5d/spread | t5d/total | t1d/spread | t1h/spread | exact/spread | exact/total
+FBS,401858211,1,VMI,Virginia Tech,2026-09-05T23:30:00Z,8,False,t5d/spread | t5d/total | t1d/spread | t1h/spread | exact/winner | exact/spread | exact/total
+FBS,401858428,1,Western Michigan,Michigan,2026-09-05T23:30:00Z,6,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total
+FBS,401869129,1,Northwestern State,Louisiana Tech,2026-09-05T23:30:00Z,2,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | near15/winner | exact/winner | exact/spread | exact/total
+FBS,401856637,1,Florida Atlantic,Florida,2026-09-05T23:45:00Z,10,False,t5d/spread | t5d/total | t1d/spread | t1h/spread | exact/spread
+FBS,401856775,1,Utah Tech,BYU,2026-09-06T00:00:00Z,9,False,t5d/spread | t5d/total | t1d/spread | t1h/spread | exact/winner | exact/total
+FBS,401858427,1,Hampton,Maryland,2026-09-06T00:00:00Z,9,False,t5d/winner | t5d/spread | t5d/total | t1d/spread | t1h/spread | exact/winner
+FBS,401858431,1,South Dakota State,Northwestern,2026-09-06T00:00:00Z,6,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total
+FBS,401869142,1,Lamar,Louisiana,2026-09-06T00:00:00Z,13,False,t5d/spread | t5d/total
+FBS,401870790,1,Mercyhurst,New Mexico State,2026-09-06T01:00:00Z,5,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | exact/spread
+FBS,401856773,1,Northern Arizona,Arizona,2026-09-06T01:30:00Z,10,False,t5d/spread | t5d/total | t1d/spread | t1h/spread | exact/total
+FBS,401860879,1,Portland State,San Diego State,2026-09-06T01:30:00Z,2,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | near15/winner | exact/winner | exact/spread | exact/total
+FBS,401856774,1,Morgan State,Arizona State,2026-09-06T02:00:00Z,4,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | near15/winner | exact/winner
+FBS,401864497,1,UNLV,Hawai'i,2026-09-06T02:00:00Z,13,False,t5d/spread | t5d/total
+FBS,401864498,1,Central Michigan,New Mexico,2026-09-06T02:00:00Z,11,False,t5d/spread | t5d/total | exact/winner | exact/spread
+FBS,401866411,1,Mississippi Valley State,Sacramento State,2026-09-06T02:00:00Z,4,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | near15/winner | exact/winner
+FBS,401858210,1,UCLA,California,2026-09-06T02:30:00Z,12,False,t5d/spread | t5d/total | exact/total
+FBS,401864432,1,Western Kentucky,Nevada,2026-09-06T02:30:00Z,11,False,t5d/spread | t5d/total | exact/spread | exact/total
+FBS,401858437,1,Washington State,Washington,2026-09-06T20:00:00Z,6,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total
+FBS,401856661,1,Louisville,Ole Miss,2026-09-06T23:30:00Z,14,False,exact/spread
+FBS,401858438,1,Wisconsin,Notre Dame,2026-09-06T23:30:00Z,15,True,
+FBS,401858212,1,SMU,Florida State,2026-09-07T23:30:00Z,6,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total
+FBS,401858213,2,Florida A&M,Miami,2026-09-11T00:00:00Z,11,False,t5d/spread | t1d/spread | t1h/spread | exact/winner
+FBS,401858215,2,Villanova,Louisville,2026-09-11T23:00:00Z,12,False,t5d/spread | t1d/spread | t1h/spread
+FBS,401858220,2,Norfolk State,Virginia,2026-09-11T23:00:00Z,4,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | near15/winner | exact/winner
+FBS,401858222,2,Richmond,NC State,2026-09-11T23:00:00Z,6,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total
+FBS,401858214,2,Rutgers,Boston College,2026-09-11T23:30:00Z,13,False,exact/spread | exact/total
+FBS,401856678,2,Missouri,Kansas,2026-09-12T00:00:00Z,15,True,
+FBS,401856679,2,Oklahoma,Michigan,2026-09-12T16:00:00Z,15,True,
+FBS,401856683,2,Arizona State,Texas A&M,2026-09-12T16:00:00Z,6,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total
+FBS,401856781,2,Washington State,Kansas State,2026-09-12T16:00:00Z,6,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total
+FBS,401856782,2,Oregon,Oklahoma State,2026-09-12T16:00:00Z,6,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total
+FBS,401858218,2,East Tennessee State,North Carolina,2026-09-12T16:00:00Z,6,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total
+FBS,401858221,2,Old Dominion,Virginia Tech,2026-09-12T16:00:00Z,14,False,exact/total
+FBS,401858224,2,Wake Forest,Purdue,2026-09-12T16:00:00Z,15,True,
+FBS,401858439,2,Howard,Indiana,2026-09-12T16:00:00Z,11,False,t5d/spread | t1d/spread | t1h/spread | exact/winner
+FBS,401858442,2,Penn State,Temple,2026-09-12T16:00:00Z,6,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total
+FBS,401862702,2,South Florida,Army,2026-09-12T16:00:00Z,15,True,
+FBS,401864571,2,App State,East Carolina,2026-09-12T16:00:00Z,6,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total
+FBS,401866416,2,Wofford,Kent State,2026-09-12T16:00:00Z,4,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | exact/spread | exact/total
+FBS,401867929,2,Wagner,James Madison,2026-09-12T16:00:00Z,6,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/spread | exact/winner | exact/total
+FBS,401868187,2,Gardner-Webb,Liberty,2026-09-12T16:00:00Z,8,False,t5d/winner | t5d/spread | t5d/total | t1d/spread | t1h/spread | exact/winner | exact/total
+FBS,401856673,2,Western Kentucky,Georgia,2026-09-12T16:45:00Z,9,False,t5d/spread | t1d/spread | t1h/spread | exact/winner | exact/spread | exact/total
+FBS,401856791,2,UT Martin,West Virginia,2026-09-12T17:00:00Z,2,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | near15/winner | exact/winner | exact/spread | exact/total
+FBS,401866415,2,Colgate,Central Michigan,2026-09-12T17:00:00Z,10,False,t5d/spread | t1d/spread | t1h/spread | exact/spread | exact/total
+FBS,401866417,2,Holy Cross,Miami (OH),2026-09-12T17:00:00Z,11,False,t5d/spread | t1d/spread | t1h/spread | exact/total
+FBS,401866413,2,Stony Brook,Ball State,2026-09-12T18:00:00Z,2,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | near15/winner | exact/winner | exact/spread | exact/total
+FBS,401856674,2,Alabama,Kentucky,2026-09-12T19:30:00Z,14,False,exact/total
+FBS,401856677,2,Mississippi State,Minnesota,2026-09-12T19:30:00Z,13,False,exact/spread | exact/total
+FBS,401856785,2,Weber State,Colorado,2026-09-12T19:30:00Z,5,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | exact/total
+FBS,401856790,2,UCF,Pittsburgh,2026-09-12T19:30:00Z,14,False,exact/spread
+FBS,401856810,2,Arizona,BYU,2026-09-12T19:30:00Z,14,False,exact/total
+FBS,401858216,2,California,Syracuse,2026-09-12T19:30:00Z,13,False,exact/spread | exact/total
+FBS,401858217,2,Duke,Illinois,2026-09-12T19:30:00Z,13,False,exact/spread | exact/total
+FBS,401858440,2,Eastern Michigan,Michigan State,2026-09-12T19:30:00Z,5,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | exact/total
+FBS,401858444,2,Maryland,UConn,2026-09-12T19:30:00Z,13,False,exact/spread | exact/total
+FBS,401858446,2,Utah State,Washington,2026-09-12T19:30:00Z,5,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | exact/winner
+FBS,401859184,2,Rice,Notre Dame,2026-09-12T19:30:00Z,9,False,t5d/spread | t1d/spread | t1h/spread | exact/winner | exact/spread | exact/total
+FBS,401860884,2,UTSA,Texas State,2026-09-12T19:30:00Z,5,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | exact/total
+FBS,401862708,2,UL Monroe,UAB,2026-09-12T19:30:00Z,14,False,exact/winner
+FBS,401866412,2,Robert Morris,Akron,2026-09-12T19:30:00Z,10,False,t5d/spread | t1d/spread | t1h/spread | exact/spread | exact/total
+FBS,401866419,2,Central Connecticut,Toledo,2026-09-12T19:30:00Z,5,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | exact/total
+FBS,401866420,2,Sacred Heart,Massachusetts,2026-09-12T19:30:00Z,11,False,t5d/spread | t1d/spread | t1h/spread | exact/total
+FBS,401862705,2,UNLV,North Texas,2026-09-12T19:45:00Z,14,False,exact/total
+FBS,401858223,2,UC Davis,SMU,2026-09-12T20:00:00Z,9,False,t5d/winner | t5d/spread | t5d/total | t1d/spread | t1h/spread | exact/total
+FBS,401864506,2,Northern Colorado,Wyoming,2026-09-12T20:00:00Z,12,False,t5d/spread | t1d/spread | t1h/spread
+FBS,401865252,2,Mercyhurst,New Mexico,2026-09-12T20:00:00Z,9,False,t5d/spread | t1d/spread | t1h/spread | exact/winner | exact/spread | exact/total
+FBS,401868326,2,Alabama State,Troy,2026-09-12T20:00:00Z,5,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | exact/total
+FBS,401856684,2,Delaware,Vanderbilt,2026-09-12T20:15:00Z,12,False,t5d/spread | t1d/spread | t1h/spread
+FBS,401856672,2,Campbell,Florida,2026-09-12T21:30:00Z,9,False,t5d/spread | t1d/spread | t1h/spread | exact/winner | exact/spread | exact/total
+FBS,401860881,2,Memphis,Boise State,2026-09-12T22:00:00Z,6,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total
+FBS,401866414,2,Buffalo,Florida International,2026-09-12T22:00:00Z,14,False,exact/spread
+FBS,401866418,2,Jacksonville State,Ohio,2026-09-12T22:00:00Z,6,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total
+FBS,401866421,2,Monmouth,Western Michigan,2026-09-12T22:30:00Z,11,False,t5d/spread | t1d/spread | t1h/spread | exact/total
+FBS,401856680,2,Towson,South Carolina,2026-09-12T23:00:00Z,11,False,t5d/spread | t1d/spread | t1h/spread | exact/winner
+FBS,401856681,2,Tennessee,Georgia Tech,2026-09-12T23:00:00Z,14,False,exact/total
+FBS,401856786,2,Western Carolina,Cincinnati,2026-09-12T23:00:00Z,12,False,t5d/spread | t1d/spread | t1h/spread
+FBS,401856787,2,Southern,Houston,2026-09-12T23:00:00Z,10,False,t5d/spread | t1d/spread | t1h/spread | exact/winner | exact/total
+FBS,401858441,2,Bowling Green,Nebraska,2026-09-12T23:00:00Z,12,False,t5d/spread | t1d/spread | t1h/spread
+FBS,401860882,2,Southern Utah,Colorado State,2026-09-12T23:00:00Z,5,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | exact/total
+FBS,401862707,2,Tulsa,Sam Houston,2026-09-12T23:00:00Z,15,True,
+FBS,401864503,2,Illinois State,Northern Illinois,2026-09-12T23:00:00Z,5,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | exact/total
+FBS,401864575,2,South Alabama,Tulane,2026-09-12T23:00:00Z,14,False,exact/total
+FBS,401868241,2,West Georgia,Arkansas State,2026-09-12T23:00:00Z,5,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | exact/spread
+FBS,401869955,2,Georgia State,Kennesaw State,2026-09-12T23:00:00Z,4,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | exact/winner | exact/total
+FBS,401871045,2,Middle Tennessee,Marshall,2026-09-12T23:00:00Z,15,True,
+FBS,401871046,2,Lindenwood,Missouri State,2026-09-12T23:00:00Z,4,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | exact/winner | exact/total
+FBS,401858443,2,San Diego State,UCLA,2026-09-12T23:15:00Z,6,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total
+FBS,401858447,2,Western Illinois,Wisconsin,2026-09-12T23:15:00Z,9,False,t5d/winner | t5d/spread | t5d/total | t1d/spread | t1h/spread | exact/winner
+FBS,401856682,2,Ohio State,Texas,2026-09-12T23:30:00Z,6,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total
+FBS,401856783,2,Texas Tech,Oregon State,2026-09-12T23:30:00Z,5,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | exact/total
+FBS,401858219,2,Georgia Southern,Clemson,2026-09-12T23:30:00Z,12,False,t5d/spread | t1d/spread | t1h/spread
+FBS,401862703,2,Navy,Florida Atlantic,2026-09-12T23:30:00Z,14,False,exact/spread
+FBS,401867796,2,Louisiana Tech,LSU,2026-09-12T23:30:00Z,12,False,t5d/spread | t1d/spread | t1h/spread
+FBS,401868008,2,Fordham,Coastal Carolina,2026-09-12T23:30:00Z,11,False,t5d/spread | t1d/spread | t1h/spread | exact/total
+FBS,401856788,2,Iowa State,Iowa,2026-09-12T23:36:00Z,6,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total
+FBS,401856671,2,Southern Miss,Auburn,2026-09-12T23:45:00Z,12,False,t5d/spread | t1d/spread | t1h/spread
+FBS,401856676,2,Charlotte,Ole Miss,2026-09-12T23:45:00Z,11,False,t5d/spread | t1d/spread | t1h/spread | exact/winner
+FBS,401856784,2,Prairie View A&M,Baylor,2026-09-13T00:00:00Z,11,False,t5d/spread | t1d/spread | t1h/spread | exact/winner
+FBS,401856789,2,Grambling,TCU,2026-09-13T00:00:00Z,3,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | near15/winner | exact/winner | exact/spread
+FBS,401864504,2,Cal Poly,San José State,2026-09-13T01:00:00Z,3,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | near15/winner | exact/winner | exact/spread
+FBS,401864505,2,Texas Southern,UTEP,2026-09-13T01:00:00Z,11,False,t5d/spread | t1d/spread | t1h/spread | exact/total
+FBS,401864502,2,North Dakota State,Air Force,2026-09-13T02:00:00Z,6,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total
+FBS,401856670,2,Arkansas,Utah,2026-09-13T02:15:00Z,15,True,
+FBS,401860883,2,Sacramento State,Fresno State,2026-09-13T02:30:00Z,5,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | exact/total
+FBS,401864500,2,Montana State,Nevada,2026-09-13T02:30:00Z,4,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | exact/spread | exact/total
+FBS,401858445,2,Louisiana,USC,2026-09-13T03:00:00Z,12,False,t5d/spread | t1d/spread | t1h/spread
+FBS,401864578,2,New Mexico State,Hawai'i,2026-09-13T04:00:00Z,6,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total
+FBS,401858225,3,Syracuse,Pittsburgh,2026-09-17T23:30:00Z,15,True,
+FBS,401858226,3,Miami,Wake Forest,2026-09-18T23:30:00Z,14,False,exact/total
+FBS,401856811,3,Houston,Texas Tech,2026-09-19T00:00:00Z,15,True,
+FBS,401858455,3,Portland State,Oregon,2026-09-19T02:30:00Z,2,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | near15/winner | exact/winner | exact/spread | exact/total
+FBS,401869940,3,Coastal Carolina,Delaware,2026-09-19T15:30:00Z,13,False,exact/spread | exact/total
+FBS,401856686,3,Georgia,Arkansas,2026-09-19T16:00:00Z,12,False,t5d/spread | t1d/spread | t1h/spread
+FBS,401856792,3,Tulane,Kansas State,2026-09-19T16:00:00Z,5,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | exact/total
+FBS,401856798,3,Bowling Green,Iowa State,2026-09-19T16:00:00Z,6,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total
+FBS,401856812,3,Arizona State,Kansas,2026-09-19T16:00:00Z,6,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total
+FBS,401858228,3,Mercer,Georgia Tech,2026-09-19T16:00:00Z,10,False,t5d/spread | t5d/total | t1d/spread | t1h/spread | exact/winner
+FBS,401858229,3,North Carolina,Clemson,2026-09-19T16:00:00Z,15,True,
+FBS,401858451,3,Akron,Minnesota,2026-09-19T16:00:00Z,12,False,t5d/spread | t1d/spread | t1h/spread
+FBS,401858454,3,Kent State,Ohio State,2026-09-19T16:00:00Z,4,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | near15/winner | exact/winner
+FBS,401858456,3,Buffalo,Penn State,2026-09-19T16:00:00Z,4,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | near15/winner | exact/winner
+FBS,401860889,3,North Texas,Texas State,2026-09-19T16:00:00Z,6,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total
+FBS,401858460,3,Eastern Michigan,Wisconsin,2026-09-19T16:30:00Z,10,False,t5d/spread | t1d/spread | t1h/spread | exact/spread | exact/total
+FBS,401856695,3,NC State,Vanderbilt,2026-09-19T16:45:00Z,5,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | exact/spread
+FBS,401864508,3,Wyoming,Central Michigan,2026-09-19T17:00:00Z,15,True,
+FBS,401858227,3,Maine,Boston College,2026-09-19T18:00:00Z,10,False,t5d/spread | t1d/spread | t1h/spread | exact/winner | exact/spread
+FBS,401858448,3,Southern Illinois,Illinois,2026-09-19T18:00:00Z,10,False,t5d/spread | t1d/spread | t1h/spread | exact/winner | exact/spread
+FBS,401862774,3,Temple,Toledo,2026-09-19T19:00:00Z,13,False,exact/spread | exact/total
+FBS,401856685,3,Florida State,Alabama,2026-09-19T19:30:00Z,6,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total
+FBS,401856694,3,Kentucky,Texas A&M,2026-09-19T19:30:00Z,14,False,exact/spread
+FBS,401856797,3,Miami (OH),Cincinnati,2026-09-19T19:30:00Z,13,False,exact/spread | exact/total
+FBS,401856801,3,Utah State,Utah,2026-09-19T19:30:00Z,5,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | exact/total
+FBS,401858230,3,SMU,Louisville,2026-09-19T19:30:00Z,13,False,exact/spread | exact/total
+FBS,401858233,3,Wagner,California,2026-09-19T19:30:00Z,7,False,t5d/winner | t5d/spread | t5d/total | t1d/spread | t1h/spread | exact/winner | exact/spread | exact/total
+FBS,401858450,3,UTEP,Michigan,2026-09-19T19:30:00Z,9,False,t5d/spread | t1d/spread | t1h/spread | exact/winner | exact/spread | exact/total
+FBS,401858457,3,USC,Rutgers,2026-09-19T19:30:00Z,12,False,t5d/spread | t1d/spread | t1h/spread
+FBS,401860890,3,Duquesne,Washington State,2026-09-19T19:30:00Z,3,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | exact/winner | exact/spread | exact/total
+FBS,401866424,3,Stonehill,Massachusetts,2026-09-19T19:30:00Z,9,False,t5d/spread | t1d/spread | t1h/spread | exact/winner | exact/spread | exact/total
+FBS,401858231,3,Stanford,Duke,2026-09-19T20:00:00Z,14,False,exact/total
+FBS,401858449,3,Western Kentucky,Indiana,2026-09-19T20:00:00Z,11,False,t5d/spread | t1d/spread | t1h/spread | exact/winner
+FBS,401858471,3,Northern Iowa,Iowa,2026-09-19T20:00:00Z,11,False,t5d/spread | t1d/spread | t1h/spread | exact/winner
+FBS,401866422,3,Ball State,Liberty,2026-09-19T20:00:00Z,4,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | exact/spread | exact/total
+FBS,401867804,3,Louisiana Tech,Baylor,2026-09-19T20:00:00Z,13,False,exact/spread | exact/total
+FBS,401856691,3,Mississippi State,South Carolina,2026-09-19T20:15:00Z,15,True,
+FBS,401868317,3,SE Louisiana,UL Monroe,2026-09-19T20:30:00Z,14,False,exact/total
+FBS,401862710,3,East Carolina,Old Dominion,2026-09-19T22:00:00Z,15,True,
+FBS,401862771,3,Florida International,Florida Atlantic,2026-09-19T22:00:00Z,15,True,
+FBS,401864574,3,Charlotte,App State,2026-09-19T22:00:00Z,6,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total
+FBS,401871047,3,Marshall,Missouri State,2026-09-19T22:30:00Z,4,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | exact/spread | exact/total
+FBS,401856687,3,Florida,Auburn,2026-09-19T23:00:00Z,15,True,
+FBS,401856689,3,Troy,Missouri,2026-09-19T23:00:00Z,11,False,t5d/spread | t1d/spread | t1h/spread | exact/total
+FBS,401856800,3,Georgia State,UCF,2026-09-19T23:00:00Z,5,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | exact/total
+FBS,401856803,3,Murray State,Oklahoma State,2026-09-19T23:00:00Z,4,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | near15/winner | exact/winner
+FBS,401861963,3,UConn,Southern Miss,2026-09-19T23:00:00Z,15,True,
+FBS,401862772,3,UT Martin,Memphis,2026-09-19T23:00:00Z,4,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | near15/winner | exact/winner
+FBS,401862773,3,Western Michigan,Rice,2026-09-19T23:00:00Z,14,False,exact/total
+FBS,401862777,3,Delaware State,South Florida,2026-09-19T23:00:00Z,4,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | near15/winner | exact/winner
+FBS,401864443,3,Nevada,Middle Tennessee,2026-09-19T23:00:00Z,14,False,exact/total
+FBS,401866423,3,Ohio,South Alabama,2026-09-19T23:00:00Z,14,False,exact/total
+FBS,401869948,3,Georgia Southern,Jacksonville State,2026-09-19T23:00:00Z,6,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total
+FBS,401870764,3,Nicholls,Sam Houston,2026-09-19T23:00:00Z,4,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | exact/spread | exact/total
+FBS,401858452,3,North Dakota,Nebraska,2026-09-19T23:15:00Z,12,False,t5d/spread | t1d/spread | t1h/spread
+FBS,401858459,3,Eastern Washington,Washington,2026-09-19T23:15:00Z,11,False,t5d/spread | t1d/spread | t1h/spread | exact/winner
+FBS,401856688,3,LSU,Ole Miss,2026-09-19T23:30:00Z,15,True,
+FBS,401856690,3,New Mexico,Oklahoma,2026-09-19T23:30:00Z,14,False,exact/spread
+FBS,401856795,3,BYU,Colorado State,2026-09-19T23:30:00Z,6,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total
+FBS,401856796,3,Colorado,Northwestern,2026-09-19T23:30:00Z,13,False,exact/spread | exact/total
+FBS,401856802,3,West Virginia,Virginia,2026-09-19T23:30:00Z,14,False,exact/total
+FBS,401858232,3,Virginia Tech,Maryland,2026-09-19T23:30:00Z,14,False,exact/total
+FBS,401858453,3,Michigan State,Notre Dame,2026-09-19T23:30:00Z,5,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | exact/total
+FBS,401856692,3,Kennesaw State,Tennessee,2026-09-19T23:45:00Z,6,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total
+FBS,401856693,3,UTSA,Texas,2026-09-20T00:00:00Z,12,False,t5d/spread | t1d/spread | t1h/spread
+FBS,401856799,3,Arkansas State,TCU,2026-09-20T00:00:00Z,5,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | exact/total
+FBS,401862775,3,East Texas A&M,Tulsa,2026-09-20T00:00:00Z,9,False,t5d/spread | t1d/spread | t1h/spread | exact/winner | exact/spread | exact/total
+FBS,401862776,3,UAB,Louisiana,2026-09-20T00:00:00Z,15,True,
+FBS,401860885,3,South Dakota,Boise State,2026-09-20T02:00:00Z,6,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total
+FBS,401860887,3,James Madison,San Diego State,2026-09-20T02:00:00Z,6,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total
+FBS,401856793,3,Northern Illinois,Arizona,2026-09-20T02:30:00Z,10,False,t5d/spread | t1d/spread | t1h/spread | exact/spread | exact/total
+FBS,401864507,3,North Dakota State,Sacramento State,2026-09-20T02:30:00Z,5,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | exact/total
+FBS,401858458,3,Purdue,UCLA,2026-09-20T03:00:00Z,15,True,
+FBS,401860886,3,Montana,Oregon State,2026-09-20T03:00:00Z,5,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | exact/total
+FBS,401860888,3,Fresno State,San José State,2026-09-20T03:00:00Z,6,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total
+FBS,401869941,4,Liberty,Coastal Carolina,2026-09-24T23:30:00Z,11,False,t5d/winner | t5d/spread | t5d/total | exact/total
+FBS,401862779,4,Army,Temple,2026-09-25T20:00:00Z,15,True,
+FBS,401858468,4,Howard,Rutgers,2026-09-25T23:00:00Z,10,False,t5d/winner | t5d/spread | t5d/total | t1d/spread | t1h/spread
+FBS,401862778,4,Navy,UAB,2026-09-25T23:00:00Z,15,True,
+FBS,401858461,4,Northwestern,Indiana,2026-09-26T00:00:00Z,12,False,t5d/spread | t1d/spread | t1h/spread
+FBS,401858234,4,Clemson,California,2026-09-26T02:30:00Z,14,False,exact/total
+FBS,401856704,4,Texas,Tennessee,2026-09-26T16:00:00Z,15,True,
+FBS,401856805,4,Sam Houston,Texas Tech,2026-09-26T16:00:00Z,12,False,t5d/spread | t1d/spread | t1h/spread
+FBS,401856813,4,Colorado,Baylor,2026-09-26T16:00:00Z,15,True,
+FBS,401858236,4,Bucknell,Pittsburgh,2026-09-26T16:00:00Z,9,False,t5d/winner | t5d/spread | t5d/total | t1d/spread | t1h/spread | exact/winner
+FBS,401858242,4,Virginia Tech,Boston College,2026-09-26T16:00:00Z,15,True,
+FBS,401858243,4,Wake Forest,Louisville,2026-09-26T16:00:00Z,15,True,
+FBS,401858465,4,Illinois,Ohio State,2026-09-26T16:00:00Z,6,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total
+FBS,401860893,4,San Diego State,Toledo,2026-09-26T16:00:00Z,5,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | exact/spread
+FBS,401860896,4,Colorado State,UTSA,2026-09-26T16:00:00Z,6,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total
+FBS,401864512,4,UNLV,Akron,2026-09-26T16:00:00Z,14,False,exact/total
+FBS,401866425,4,Ball State,Kent State,2026-09-26T16:00:00Z,6,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total
+FBS,401864576,4,South Alabama,Kentucky,2026-09-26T16:45:00Z,15,True,
+FBS,401866427,4,Lindenwood,Eastern Michigan,2026-09-26T17:00:00Z,9,False,t5d/winner | t5d/spread | t5d/total | t1d/spread | t1h/spread | exact/spread
+FBS,401858462,4,UCLA,Maryland,2026-09-26T17:30:00Z,14,False,exact/total
+FBS,401858467,4,Notre Dame,Purdue,2026-09-26T18:00:00Z,12,False,t5d/spread | t1d/spread | t1h/spread
+FBS,401864511,4,Northern Illinois,Georgia State,2026-09-26T18:00:00Z,6,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total
+FBS,401858237,4,Central Arkansas,Florida State,2026-09-26T19:00:00Z,4,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | near15/winner | exact/winner
+FBS,401864510,4,Hawai'i,Wyoming,2026-09-26T19:00:00Z,15,True,
+FBS,401856699,4,Ole Miss,Florida,2026-09-26T19:30:00Z,13,False,exact/spread | exact/total
+FBS,401856700,4,Oklahoma,Georgia,2026-09-26T19:30:00Z,15,True,
+FBS,401856815,4,TCU,UCF,2026-09-26T19:30:00Z,13,False,exact/spread | exact/total
+FBS,401856816,4,Utah,Iowa State,2026-09-26T19:30:00Z,4,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | exact/spread | exact/total
+FBS,401858244,4,William & Mary,Duke,2026-09-26T19:30:00Z,8,False,t5d/winner | t5d/spread | t5d/total | t1d/spread | t1h/spread | exact/winner | exact/total
+FBS,401858463,4,Iowa,Michigan,2026-09-26T19:30:00Z,15,True,
+FBS,401860897,4,Boise State,Western Michigan,2026-09-26T19:30:00Z,4,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | exact/spread | exact/total
+FBS,401861970,4,UConn,Miami (OH),2026-09-26T19:30:00Z,14,False,exact/spread
+FBS,401864579,4,New Mexico,New Mexico State,2026-09-26T19:30:00Z,5,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | exact/total
+FBS,401866426,4,Robert Morris,Buffalo,2026-09-26T19:30:00Z,9,False,t5d/winner | t5d/spread | t5d/total | t1d/spread | t1h/spread | exact/total
+FBS,401866428,4,Stonehill,Ohio,2026-09-26T19:30:00Z,8,False,t5d/winner | t5d/spread | t5d/total | t1d/spread | t1h/spread | exact/spread | exact/total
+FBS,401868188,4,Gardner-Webb,Marshall,2026-09-26T19:30:00Z,8,False,t5d/winner | t5d/spread | t5d/total | t1d/spread | t1h/spread | exact/spread | exact/total
+FBS,401856806,4,Houston,Georgia Southern,2026-09-26T20:00:00Z,14,False,exact/total
+FBS,401862781,4,North Carolina Central,East Carolina,2026-09-26T20:00:00Z,8,False,t5d/winner | t5d/spread | t5d/total | t1d/spread | t1h/spread | exact/spread | exact/total
+FBS,401856698,4,Vanderbilt,Auburn,2026-09-26T20:15:00Z,15,True,
+FBS,401858464,4,Nebraska,Michigan State,2026-09-26T21:00:00Z,6,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total
+FBS,401858466,4,Wisconsin,Penn State,2026-09-26T21:00:00Z,6,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total
+FBS,401862785,4,South Florida,Bowling Green,2026-09-26T21:00:00Z,15,True,
+FBS,401858239,4,Delaware,Virginia,2026-09-26T22:00:00Z,12,False,t5d/spread | t1d/spread | t1h/spread
+FBS,401860892,4,Incarnate Word,Texas State,2026-09-26T22:00:00Z,6,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total
+FBS,401867909,4,Long Island University,Florida International,2026-09-26T22:00:00Z,10,False,t5d/winner | t5d/spread | t5d/total | t1d/spread | t1h/spread
+FBS,401869961,4,James Madison,Old Dominion,2026-09-26T22:00:00Z,15,True,
+FBS,401858238,4,Central Michigan,Miami,2026-09-26T22:30:00Z,11,False,t5d/spread | t1d/spread | t1h/spread | exact/winner
+FBS,401862780,4,Louisiana,Charlotte,2026-09-26T22:30:00Z,14,False,exact/total
+FBS,401856696,4,South Carolina,Alabama,2026-09-26T23:00:00Z,15,True,
+FBS,401856814,4,Kansas State,Cincinnati,2026-09-26T23:00:00Z,6,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total
+FBS,401856881,4,Oklahoma State,West Virginia,2026-09-26T23:00:00Z,6,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total
+FBS,401862784,4,Southern Miss,Tulane,2026-09-26T23:00:00Z,15,True,
+FBS,401869931,4,Kennesaw State,Arkansas State,2026-09-26T23:00:00Z,6,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total
+FBS,401870745,4,Mercyhurst,Western Kentucky,2026-09-26T23:00:00Z,10,False,t5d/winner | t5d/spread | t5d/total | t1d/spread | t1h/spread
+FBS,401871048,4,Middle Tennessee,Jacksonville State,2026-09-26T23:00:00Z,6,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total
+FBS,401856702,4,Texas A&M,LSU,2026-09-26T23:30:00Z,15,True,
+FBS,401856804,4,Arizona,Washington State,2026-09-26T23:30:00Z,5,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | exact/spread
+FBS,401858469,4,Oregon,USC,2026-09-26T23:30:00Z,15,True,
+FBS,401860894,4,Troy,Utah State,2026-09-26T23:30:00Z,4,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | exact/spread | exact/total
+FBS,401862783,4,Houston Christian,North Texas,2026-09-26T23:30:00Z,8,False,t5d/winner | t5d/spread | t5d/total | t1d/spread | t1h/spread | exact/winner | exact/spread
+FBS,401864572,4,App State,NC State,2026-09-26T23:30:00Z,4,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | exact/spread | exact/total
+FBS,401856703,4,Missouri,Mississippi State,2026-09-26T23:45:00Z,15,True,
+FBS,401856697,4,Tulsa,Arkansas,2026-09-27T00:00:00Z,15,True,
+FBS,401862782,4,Florida Atlantic,UL Monroe,2026-09-27T00:00:00Z,13,False,exact/spread | exact/total
+FBS,401858241,4,Missouri State,SMU,2026-09-27T01:00:00Z,6,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total
+FBS,401860895,4,Oregon State,UTEP,2026-09-27T01:00:00Z,6,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total
+FBS,401866429,4,Massachusetts,Sacramento State,2026-09-27T01:00:00Z,6,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total
+FBS,401860891,4,Rice,Fresno State,2026-09-27T02:00:00Z,6,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total
+FBS,401858240,4,Georgia Tech,Stanford,2026-09-27T02:30:00Z,14,False,exact/spread
+FBS,401864509,4,Air Force,Nevada,2026-09-27T02:30:00Z,13,False,exact/spread | exact/total
+FBS,401858470,4,Minnesota,Washington,2026-09-27T03:00:00Z,15,True,
+FBS,401871049,5,Western Kentucky,New Mexico State,2026-10-02T00:00:00Z,6,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total
+FBS,401862786,5,North Texas,Tulsa,2026-10-02T01:00:00Z,12,False,t5d/winner | t5d/spread | t5d/total
+FBS,401858245,5,Pittsburgh,Virginia Tech,2026-10-02T23:00:00Z,15,True,
+FBS,401871050,5,Liberty,Delaware,2026-10-02T23:00:00Z,15,True,
+FBS,401858476,5,Penn State,Northwestern,2026-10-03T00:00:00Z,12,False,t5d/winner | t5d/spread | t5d/total
+FBS,401862787,5,Memphis,Charlotte,2026-10-03T15:00:00Z,12,False,t5d/winner | t5d/spread | t5d/total
+FBS,401856707,5,Alabama,Mississippi State,2026-10-03T16:00:00Z,15,True,
+FBS,401856807,5,Middle Tennessee,Kansas,2026-10-03T16:00:00Z,13,False,t5d/spread | t5d/total
+FBS,401856819,5,UCF,Houston,2026-10-03T16:00:00Z,15,True,
+FBS,401856822,5,West Virginia,Iowa State,2026-10-03T16:00:00Z,12,False,t5d/winner | t5d/spread | t5d/total
+FBS,401858246,5,Boston College,SMU,2026-10-03T16:00:00Z,15,True,
+FBS,401858250,5,Notre Dame,North Carolina,2026-10-03T16:00:00Z,12,False,t5d/spread | t1d/spread | t1h/spread
+FBS,401858251,5,Stanford,Wake Forest,2026-10-03T16:00:00Z,15,True,
+FBS,401858252,5,Syracuse,UConn,2026-10-03T16:00:00Z,15,True,
+FBS,401858474,5,Michigan,Minnesota,2026-10-03T16:00:00Z,15,True,
+FBS,401862791,5,Navy,Air Force,2026-10-03T16:00:00Z,15,True,
+FBS,401858479,5,Michigan State,Wisconsin,2026-10-03T16:30:00Z,11,False,t5d/winner | t5d/spread | t5d/total | exact/spread
+FBS,401856705,5,Vanderbilt,Georgia,2026-10-03T16:45:00Z,11,False,t5d/spread | t1d/spread | t1h/spread | exact/total
+FBS,401866432,5,Western Michigan,Buffalo,2026-10-03T17:00:00Z,13,False,t5d/spread | t5d/total
+FBS,401866431,5,Toledo,Ball State,2026-10-03T18:00:00Z,11,False,t5d/winner | t5d/spread | t5d/total | exact/total
+FBS,401856708,5,Florida,Missouri,2026-10-03T19:30:00Z,15,True,
+FBS,401856710,5,Auburn,Tennessee,2026-10-03T19:30:00Z,13,False,exact/spread | exact/total
+FBS,401858247,5,California,UNLV,2026-10-03T19:30:00Z,14,False,exact/spread
+FBS,401858248,5,Louisville,NC State,2026-10-03T19:30:00Z,11,False,t5d/winner | t5d/spread | t5d/total | exact/total
+FBS,401858253,5,Virginia,Florida State,2026-10-03T19:30:00Z,11,False,t5d/winner | t5d/spread | t5d/total | exact/spread
+FBS,401858473,5,Ohio State,Iowa,2026-10-03T19:30:00Z,12,False,t5d/winner | t5d/spread | t5d/total
+FBS,401862793,5,Samford,UAB,2026-10-03T19:30:00Z,8,False,t5d/winner | t5d/spread | t5d/total | t1d/spread | t1h/spread | exact/spread | exact/total
+FBS,401864515,5,Wyoming,North Dakota State,2026-10-03T19:30:00Z,10,False,t5d/winner | t5d/spread | t5d/total | exact/spread | exact/total
+FBS,401866430,5,Akron,Central Michigan,2026-10-03T19:30:00Z,13,False,exact/spread | exact/total
+FBS,401866433,5,Eastern Michigan,Massachusetts,2026-10-03T19:30:00Z,11,False,t5d/spread | t5d/total | exact/spread | exact/total
+FBS,401866434,5,Ohio,Kent State,2026-10-03T19:30:00Z,10,False,t5d/winner | t5d/spread | t5d/total | exact/spread | exact/total
+FBS,401866477,5,Bowling Green,Miami (OH),2026-10-03T19:30:00Z,11,False,t5d/spread | t5d/total | exact/spread | exact/total
+FBS,401869956,5,Old Dominion,Georgia State,2026-10-03T19:30:00Z,11,False,t5d/winner | t5d/spread | t5d/total | exact/total
+FBS,401869962,5,Marshall,James Madison,2026-10-03T19:45:00Z,14,False,exact/total
+FBS,401858475,5,Maryland,Nebraska,2026-10-03T20:00:00Z,15,True,
+FBS,401864514,5,UTEP,New Mexico,2026-10-03T20:00:00Z,11,False,t5d/spread | t5d/total | t1d/spread | t1h/spread
+FBS,401856709,5,Kentucky,South Carolina,2026-10-03T20:15:00Z,15,True,
+FBS,401858472,5,Purdue,Illinois,2026-10-03T20:15:00Z,15,True,
+FBS,401860899,5,Oregon State,Colorado State,2026-10-03T22:00:00Z,12,False,t5d/winner | t5d/spread | t5d/total
+FBS,401862790,5,Texas Southern,Florida Atlantic,2026-10-03T22:00:00Z,9,False,t5d/winner | t5d/spread | t5d/total | t1d/spread | t1h/spread | exact/winner
+FBS,401856711,5,Arkansas,Texas A&M,2026-10-03T23:00:00Z,15,True,
+FBS,401856818,5,BYU,TCU,2026-10-03T23:00:00Z,15,True,
+FBS,401862788,5,UTSA,Rice,2026-10-03T23:00:00Z,15,True,
+FBS,401869942,5,Georgia Southern,Coastal Carolina,2026-10-03T23:00:00Z,14,False,exact/spread
+FBS,401871089,5,UL Monroe,South Alabama,2026-10-03T23:00:00Z,14,False,exact/total
+FBS,401856821,5,Texas Tech,Colorado,2026-10-03T23:30:00Z,14,False,exact/spread
+FBS,401858249,5,Miami,Clemson,2026-10-03T23:30:00Z,14,False,exact/total
+FBS,401858478,5,Washington,USC,2026-10-03T23:30:00Z,14,False,exact/total
+FBS,401860898,5,Utah State,Boise State,2026-10-03T23:30:00Z,10,False,t5d/winner | t5d/spread | t5d/total | exact/spread | exact/total
+FBS,401862792,5,Temple,South Florida,2026-10-03T23:30:00Z,13,False,exact/spread | exact/total
+FBS,401869842,5,Army,Louisiana Tech,2026-10-03T23:30:00Z,13,False,exact/spread | exact/total
+FBS,401856706,5,McNeese,LSU,2026-10-03T23:45:00Z,9,False,t5d/winner | t5d/spread | t5d/total | t1d/spread | t1h/spread | exact/winner
+FBS,401858477,5,Indiana,Rutgers,2026-10-04T00:00:00Z,12,False,t5d/spread | t1d/spread | t1h/spread
+FBS,401869932,5,Arkansas State,Louisiana,2026-10-04T00:00:00Z,12,False,t5d/winner | t5d/spread | t5d/total
+FBS,401860921,5,Fresno State,Washington State,2026-10-04T01:30:00Z,11,False,t5d/winner | t5d/spread | t5d/total | exact/spread
+FBS,401856817,5,Baylor,Arizona State,2026-10-04T02:30:00Z,10,False,t5d/winner | t5d/spread | t5d/total | exact/spread | exact/total
+FBS,401860900,5,Texas State,San Diego State,2026-10-04T02:30:00Z,11,False,t5d/winner | t5d/spread | t5d/total | exact/total
+FBS,401856820,5,Cincinnati,Arizona,2026-10-04T03:00:00Z,15,True,
+FBS,401864513,5,San José State,Hawai'i,2026-10-04T04:00:00Z,6,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total
+FBS,401871090,6,Southern Miss,Troy,2026-10-07T00:00:00Z,15,True,
+FBS,401871051,6,Jacksonville State,Kennesaw State,2026-10-07T23:00:00Z,15,True,
+FBS,401871066,6,New Mexico State,Florida International,2026-10-07T23:30:00Z,6,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total
+FBS,401870766,6,Sam Houston,Liberty,2026-10-08T23:00:00Z,12,False,t5d/winner | t5d/spread | t5d/total
+FBS,401871052,6,Missouri State,Western Kentucky,2026-10-08T23:00:00Z,12,False,t5d/winner | t5d/spread | t5d/total
+FBS,401862794,6,South Florida,UTSA,2026-10-08T23:30:00Z,11,False,t5d/winner | t5d/spread | t5d/total | exact/spread
+FBS,401869933,6,South Alabama,Arkansas State,2026-10-08T23:30:00Z,11,False,t5d/winner | t5d/spread | t5d/total | exact/spread
+FBS,401858254,6,Florida State,Louisville,2026-10-09T23:00:00Z,15,True,
+FBS,401858487,6,Iowa,Washington,2026-10-10T01:00:00Z,15,True,
+FBS,401860922,6,Washington State,Utah State,2026-10-10T01:00:00Z,15,True,
+FBS,401864519,6,Wyoming,San José State,2026-10-10T01:00:00Z,15,True,
+FBS,401856826,6,Iowa State,BYU,2026-10-10T02:15:00Z,15,True,
+FBS,401856716,6,Texas A&M,Missouri,2026-10-10T16:00:00Z,15,True,
+FBS,401856823,6,Arizona,West Virginia,2026-10-10T16:00:00Z,15,True,
+FBS,401856824,6,UCF,Oklahoma State,2026-10-10T16:00:00Z,15,True,
+FBS,401858256,6,North Carolina,Pittsburgh,2026-10-10T16:00:00Z,15,True,
+FBS,401858260,6,Wake Forest,NC State,2026-10-10T16:00:00Z,15,True,
+FBS,401858481,6,Indiana,Nebraska,2026-10-10T16:00:00Z,15,True,
+FBS,401862795,6,Tulane,Army,2026-10-10T16:00:00Z,15,True,
+FBS,401866436,6,Sacramento State,Bowling Green,2026-10-10T16:00:00Z,15,True,
+FBS,401858482,6,Ball State,Northwestern,2026-10-10T16:30:00Z,11,False,t5d/spread | t1d/spread | t1h/spread | exact/spread
+FBS,401856714,6,South Carolina,Florida,2026-10-10T16:45:00Z,15,True,
+FBS,401862797,6,Rice,East Carolina,2026-10-10T17:00:00Z,11,False,t5d/winner | t5d/spread | t5d/total | exact/total
+FBS,401869843,6,Old Dominion,App State,2026-10-10T17:00:00Z,15,True,
+FBS,401866440,6,Miami (OH),Massachusetts,2026-10-10T18:00:00Z,14,False,exact/spread
+FBS,401856717,6,Texas,Oklahoma,2026-10-10T19:30:00Z,14,False,exact/total
+FBS,401856718,6,Ole Miss,Vanderbilt,2026-10-10T19:30:00Z,14,False,exact/total
+FBS,401856825,6,Houston,Kansas State,2026-10-10T19:30:00Z,14,False,exact/spread
+FBS,401858255,6,Duke,Georgia Tech,2026-10-10T19:30:00Z,14,False,exact/spread
+FBS,401858257,6,Stanford,Notre Dame,2026-10-10T19:30:00Z,10,False,t5d/spread | t1d/spread | t1h/spread | exact/winner | exact/total
+FBS,401858259,6,Virginia Tech,California,2026-10-10T19:30:00Z,13,False,exact/spread | exact/total
+FBS,401858480,6,Illinois,Michigan State,2026-10-10T19:30:00Z,13,False,exact/spread | exact/total
+FBS,401858484,6,UCLA,Oregon,2026-10-10T19:30:00Z,14,False,exact/total
+FBS,401862796,6,Charlotte,North Texas,2026-10-10T19:30:00Z,12,False,t5d/spread | t1d/spread | t1h/spread
+FBS,401862799,6,Tulsa,Navy,2026-10-10T19:30:00Z,13,False,exact/spread | exact/total
+FBS,401866435,6,Eastern Michigan,Akron,2026-10-10T19:30:00Z,13,False,exact/spread | exact/total
+FBS,401866437,6,Buffalo,Toledo,2026-10-10T19:30:00Z,13,False,exact/spread | exact/total
+FBS,401866438,6,Central Michigan,Ohio,2026-10-10T19:30:00Z,14,False,exact/total
+FBS,401866439,6,Kent State,Western Michigan,2026-10-10T19:30:00Z,13,False,exact/spread | exact/total
+FBS,401861964,6,UConn,Temple,2026-10-10T19:45:00Z,14,False,exact/spread
+FBS,401856713,6,Tennessee,Arkansas,2026-10-10T20:15:00Z,15,True,
+FBS,401858483,6,Maryland,Ohio State,2026-10-10T20:15:00Z,12,False,t5d/spread | t1d/spread | t1h/spread
+FBS,401860902,6,San Diego State,Oregon State,2026-10-10T22:00:00Z,15,True,
+FBS,401856715,6,LSU,Kentucky,2026-10-10T23:00:00Z,15,True,
+FBS,401862798,6,UAB,Memphis,2026-10-10T23:00:00Z,14,False,exact/total
+FBS,401864517,6,Nevada,UTEP,2026-10-10T23:00:00Z,15,True,
+FBS,401864518,6,North Dakota State,UNLV,2026-10-10T23:00:00Z,15,True,
+FBS,401869943,6,Coastal Carolina,Marshall,2026-10-10T23:00:00Z,15,True,
+FBS,401856712,6,Georgia,Alabama,2026-10-10T23:30:00Z,15,True,
+FBS,401858258,6,Syracuse,Virginia,2026-10-10T23:30:00Z,13,False,exact/spread | exact/total
+FBS,401858485,6,USC,Penn State,2026-10-10T23:30:00Z,15,True,
+FBS,401864516,6,Air Force,Northern Illinois,2026-10-10T23:30:00Z,13,False,exact/spread | exact/total
+FBS,401869949,6,James Madison,Georgia Southern,2026-10-10T23:30:00Z,14,False,exact/total
+FBS,401869965,6,Louisiana,Louisiana Tech,2026-10-10T23:30:00Z,13,False,exact/spread | exact/total
+FBS,401856827,6,Kansas,Utah,2026-10-11T00:00:00Z,9,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total
+FBS,401858486,6,Minnesota,Purdue,2026-10-11T00:00:00Z,15,True,
+FBS,401856808,6,Hawai'i,Arizona State,2026-10-11T02:30:00Z,15,True,
+FBS,401860901,6,Boise State,Fresno State,2026-10-11T02:30:00Z,13,False,exact/spread | exact/total
+FBS,401871067,7,Delaware,Middle Tennessee,2026-10-13T23:00:00Z,15,True,
+FBS,401871053,7,Florida International,Jacksonville State,2026-10-14T00:00:00Z,15,True,
+FBS,401871054,7,Kennesaw State,Missouri State,2026-10-14T23:30:00Z,11,False,t5d/winner | t5d/spread | t5d/total | exact/total
+FBS,401871068,7,Western Kentucky,Sam Houston,2026-10-15T00:00:00Z,12,False,t5d/winner | t5d/spread | t5d/total
+FBS,401862800,7,East Carolina,UAB,2026-10-15T23:30:00Z,10,False,t5d/winner | t5d/spread | t5d/total | exact/spread | exact/total
+FBS,401869950,7,Georgia Southern,Old Dominion,2026-10-15T23:30:00Z,11,False,t5d/winner | t5d/spread | t5d/total | exact/spread
+FBS,401860923,7,Colorado State,Texas State,2026-10-16T00:00:00Z,15,True,
+FBS,401862801,7,Memphis,Tulane,2026-10-16T23:30:00Z,14,False,exact/total
+FBS,401858493,7,Washington,Purdue,2026-10-17T00:00:00Z,15,True,
+FBS,401869844,7,App State,Coastal Carolina,2026-10-17T00:00:00Z,15,True,
+FBS,401856720,7,Mississippi State,LSU,2026-10-17T16:00:00Z,15,True,
+FBS,401856724,7,Florida,Texas,2026-10-17T16:00:00Z,15,True,
+FBS,401856829,7,Cincinnati,West Virginia,2026-10-17T16:00:00Z,15,True,
+FBS,401856830,7,Kansas,Kansas State,2026-10-17T16:00:00Z,15,True,
+FBS,401858261,7,Charleston Southern,Clemson,2026-10-17T16:00:00Z,10,False,t5d/winner | t5d/spread | t5d/total | t1d/spread | t1h/spread
+FBS,401858267,7,Pittsburgh,Boston College,2026-10-17T16:00:00Z,15,True,
+FBS,401858268,7,Virginia,SMU,2026-10-17T16:00:00Z,15,True,
+FBS,401858488,7,Ohio State,Indiana,2026-10-17T16:00:00Z,15,True,
+FBS,401858491,7,Northwestern,Michigan State,2026-10-17T16:00:00Z,13,False,t5d/spread | t5d/total
+FBS,401862802,7,Florida Atlantic,Army,2026-10-17T16:00:00Z,15,True,
+FBS,401866441,7,Ball State,Bowling Green,2026-10-17T16:00:00Z,13,False,exact/spread | exact/total
+FBS,401869957,7,Georgia State,James Madison,2026-10-17T16:00:00Z,15,True,
+FBS,401858489,7,Rutgers,Maryland,2026-10-17T16:30:00Z,14,False,exact/spread
+FBS,401856725,7,The Citadel,Texas A&M,2026-10-17T17:00:00Z,8,False,t5d/winner | t5d/spread | t5d/total | t1d/spread | t1h/spread | exact/winner | exact/total
+FBS,401862803,7,Charlotte,Temple,2026-10-17T17:00:00Z,12,False,t5d/spread | t1d/spread | t1h/spread
+FBS,401866442,7,Massachusetts,Buffalo,2026-10-17T17:00:00Z,15,True,
+FBS,401866443,7,Western Michigan,Central Michigan,2026-10-17T17:30:00Z,13,False,exact/spread | exact/total
+FBS,401856719,7,Auburn,Georgia,2026-10-17T19:30:00Z,13,False,exact/spread | exact/total
+FBS,401856721,7,Missouri,Ole Miss,2026-10-17T19:30:00Z,14,False,exact/spread
+FBS,401856723,7,Alabama,Tennessee,2026-10-17T19:30:00Z,13,False,exact/spread | exact/total
+FBS,401856828,7,Arizona State,Texas Tech,2026-10-17T19:30:00Z,11,False,t5d/spread | t5d/total | exact/spread | exact/total
+FBS,401858264,7,Georgia Tech,Virginia Tech,2026-10-17T19:30:00Z,14,False,exact/spread
+FBS,401858266,7,North Carolina,Duke,2026-10-17T19:30:00Z,14,False,exact/spread
+FBS,401858490,7,Penn State,Michigan,2026-10-17T19:30:00Z,13,False,exact/spread | exact/total
+FBS,401864522,7,Northern Illinois,Wyoming,2026-10-17T19:30:00Z,12,False,exact/winner | exact/spread | exact/total
+FBS,401864524,7,UNLV,Air Force,2026-10-17T19:30:00Z,15,True,
+FBS,401866444,7,Toledo,Eastern Michigan,2026-10-17T19:30:00Z,14,False,exact/spread
+FBS,401866478,7,Akron,Miami (OH),2026-10-17T19:30:00Z,13,False,exact/spread | exact/total
+FBS,401862805,7,Tulsa,Rice,2026-10-17T20:30:00Z,14,False,exact/spread
+FBS,401869966,7,Troy,Louisiana,2026-10-17T21:00:00Z,15,True,
+FBS,401860903,7,Washington State,Oregon State,2026-10-17T22:00:00Z,15,True,
+FBS,401856726,7,Arkansas,Vanderbilt,2026-10-17T23:00:00Z,14,False,exact/total
+FBS,401856832,7,TCU,Baylor,2026-10-17T23:00:00Z,13,False,t5d/spread | t5d/total
+FBS,401858263,7,Florida State,Miami,2026-10-17T23:00:00Z,12,False,t5d/spread | t1d/spread | t1h/spread
+FBS,401862806,7,Kent State,South Florida,2026-10-17T23:00:00Z,14,False,exact/total
+FBS,401864520,7,Nevada,North Dakota State,2026-10-17T23:00:00Z,15,True,
+FBS,401869934,7,Arkansas State,Southern Miss,2026-10-17T23:00:00Z,15,True,
+FBS,401856722,7,Kentucky,Oklahoma,2026-10-17T23:30:00Z,15,True,
+FBS,401856809,7,Notre Dame,BYU,2026-10-17T23:30:00Z,15,True,
+FBS,401856831,7,Oklahoma State,Houston,2026-10-17T23:30:00Z,12,False,t5d/spread | t5d/total | exact/spread
+FBS,401858262,7,Elon,Stanford,2026-10-17T23:30:00Z,8,False,t5d/winner | t5d/spread | t5d/total | t1d/spread | t1h/spread | exact/spread | exact/total
+FBS,401858265,7,Louisville,Syracuse,2026-10-17T23:30:00Z,13,False,exact/spread | exact/total
+FBS,401858494,7,Wisconsin,UCLA,2026-10-17T23:30:00Z,11,False,t5d/spread | t5d/total | exact/spread | exact/total
+FBS,401862804,7,Navy,UTSA,2026-10-18T00:00:00Z,15,True,
+FBS,401871091,7,Louisiana Tech,UL Monroe,2026-10-18T00:00:00Z,15,True,
+FBS,401864523,7,San José State,UTEP,2026-10-18T01:00:00Z,14,False,exact/spread
+FBS,401866445,7,Ohio,Sacramento State,2026-10-18T02:00:00Z,15,True,
+FBS,401856833,7,Utah,Colorado,2026-10-18T02:15:00Z,13,False,t5d/spread | t5d/total
+FBS,401858269,7,Wake Forest,California,2026-10-18T02:30:00Z,12,False,t5d/spread | t5d/total | exact/total
+FBS,401860904,7,Fresno State,San Diego State,2026-10-18T02:30:00Z,15,True,
+FBS,401864521,7,New Mexico,Hawai'i,2026-10-18T02:30:00Z,11,False,t5d/spread | t5d/total | exact/spread | exact/total
+FBS,401858492,7,Nebraska,Oregon,2026-10-18T03:00:00Z,15,True,
+FBS,401871055,8,Middle Tennessee,Florida International,2026-10-20T23:00:00Z,15,True,
+FBS,401871069,8,Missouri State,Delaware,2026-10-20T23:00:00Z,12,False,t5d/winner | t5d/spread | t5d/total
+FBS,401871092,8,South Alabama,Marshall,2026-10-20T23:30:00Z,14,False,exact/total
+FBS,401871070,8,New Mexico State,Sam Houston,2026-10-22T00:00:00Z,6,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total
+FBS,401869845,8,James Madison,App State,2026-10-22T23:00:00Z,12,False,t5d/winner | t5d/spread | t5d/total
+FBS,401871056,8,Liberty,Kennesaw State,2026-10-22T23:00:00Z,15,True,
+FBS,401862807,8,East Carolina,Memphis,2026-10-22T23:30:00Z,11,False,t5d/winner | t5d/spread | t5d/total | exact/total
+FBS,401858271,8,Duke,Virginia,2026-10-23T23:00:00Z,15,True,
+FBS,401861965,8,Massachusetts,UConn,2026-10-23T23:00:00Z,15,True,
+FBS,401862808,8,Army,Tulsa,2026-10-24T00:30:00Z,14,False,exact/total
+FBS,401864525,8,Air Force,Wyoming,2026-10-24T01:00:00Z,15,True,
+FBS,401858272,8,NC State,Stanford,2026-10-24T02:30:00Z,14,False,exact/spread
+FBS,401856728,8,LSU,Auburn,2026-10-24T16:00:00Z,15,True,
+FBS,401856840,8,Texas Tech,Cincinnati,2026-10-24T16:00:00Z,15,True,
+FBS,401856841,8,West Virginia,TCU,2026-10-24T16:00:00Z,15,True,
+FBS,401858270,8,California,SMU,2026-10-24T16:00:00Z,15,True,
+FBS,401858274,8,Pittsburgh,Miami,2026-10-24T16:00:00Z,12,False,t5d/spread | t1d/spread | t1h/spread
+FBS,401858496,8,Indiana,Michigan,2026-10-24T16:00:00Z,15,True,
+FBS,401858498,8,Rutgers,Northwestern,2026-10-24T16:00:00Z,15,True,
+FBS,401862809,8,Rice,Florida Atlantic,2026-10-24T16:00:00Z,15,True,
+FBS,401866450,8,Western Michigan,Toledo,2026-10-24T16:00:00Z,15,True,
+FBS,401856834,8,Baylor,Kansas,2026-10-24T17:00:00Z,15,True,
+FBS,401866446,8,Akron,Kent State,2026-10-24T17:00:00Z,14,False,exact/total
+FBS,401866476,8,Miami (OH),Central Michigan,2026-10-24T17:00:00Z,13,False,exact/winner | exact/total
+FBS,401858495,8,Oregon,Illinois,2026-10-24T19:00:00Z,15,True,
+FBS,401856727,8,Texas A&M,Alabama,2026-10-24T19:30:00Z,14,False,exact/spread
+FBS,401856730,8,Oklahoma,Mississippi State,2026-10-24T19:30:00Z,13,False,exact/spread | exact/total
+FBS,401856731,8,Tennessee,South Carolina,2026-10-24T19:30:00Z,14,False,exact/total
+FBS,401856835,8,BYU,UCF,2026-10-24T19:30:00Z,15,True,
+FBS,401858273,8,Boston College,Georgia Tech,2026-10-24T19:30:00Z,14,False,exact/spread
+FBS,401858497,8,Iowa,Minnesota,2026-10-24T19:30:00Z,14,False,exact/spread
+FBS,401858499,8,Michigan State,UCLA,2026-10-24T19:30:00Z,15,True,
+FBS,401862810,8,North Texas,Navy,2026-10-24T19:30:00Z,13,False,exact/spread | exact/total
+FBS,401864526,8,Hawai'i,Northern Illinois,2026-10-24T19:30:00Z,14,False,exact/spread
+FBS,401866447,8,Sacramento State,Ball State,2026-10-24T19:30:00Z,13,False,exact/spread | exact/total
+FBS,401866448,8,Bowling Green,Buffalo,2026-10-24T19:30:00Z,13,False,exact/spread | exact/total
+FBS,401856839,8,Kansas State,Arizona State,2026-10-24T19:45:00Z,15,True,
+FBS,401866449,8,Eastern Michigan,Ohio,2026-10-24T20:00:00Z,14,False,exact/total
+FBS,401871094,8,UL Monroe,Troy,2026-10-24T20:00:00Z,14,False,exact/total
+FBS,401864528,8,San José State,Nevada,2026-10-24T21:00:00Z,14,False,exact/total
+FBS,401869967,8,Louisiana,Southern Miss,2026-10-24T21:00:00Z,14,False,exact/spread
+FBS,401871093,8,Old Dominion,Louisiana Tech,2026-10-24T21:00:00Z,15,True,
+FBS,401860907,8,Boise State,Washington State,2026-10-24T22:00:00Z,15,True,
+FBS,401860905,8,San Diego State,Colorado State,2026-10-24T22:30:00Z,15,True,
+FBS,401856836,8,Colorado,Oklahoma State,2026-10-24T23:00:00Z,15,True,
+FBS,401858276,8,Virginia Tech,Clemson,2026-10-24T23:00:00Z,15,True,
+FBS,401869935,8,Georgia State,Arkansas State,2026-10-24T23:00:00Z,14,False,exact/total
+FBS,401856729,8,Vanderbilt,Kentucky,2026-10-24T23:30:00Z,15,True,
+FBS,401856732,8,Ole Miss,Texas,2026-10-24T23:30:00Z,15,True,
+FBS,401856838,8,Iowa State,Arizona,2026-10-24T23:30:00Z,13,False,exact/spread | exact/total
+FBS,401858275,8,Syracuse,North Carolina,2026-10-24T23:30:00Z,13,False,exact/spread | exact/total
+FBS,401858500,8,USC,Wisconsin,2026-10-24T23:30:00Z,14,False,exact/spread
+FBS,401860906,8,Utah State,Texas State,2026-10-24T23:30:00Z,14,False,exact/spread
+FBS,401862811,8,UTSA,Tulane,2026-10-25T00:00:00Z,14,False,exact/total
+FBS,401864527,8,North Dakota State,New Mexico,2026-10-25T02:00:00Z,15,True,
+FBS,401856837,8,Houston,Utah,2026-10-25T02:15:00Z,15,True,
+FBS,401871071,9,Delaware,Western Kentucky,2026-10-27T23:00:00Z,15,True,
+FBS,401871072,9,Sam Houston,Missouri State,2026-10-28T00:00:00Z,15,True,
+FBS,401871058,9,Kennesaw State,Middle Tennessee,2026-10-28T23:00:00Z,15,True,
+FBS,401871057,9,Jacksonville State,New Mexico State,2026-10-29T00:00:00Z,6,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total
+FBS,401862812,9,Florida Atlantic,North Texas,2026-10-29T23:30:00Z,12,False,t5d/winner | t5d/spread | t5d/total
+FBS,401869963,9,Troy,James Madison,2026-10-29T23:30:00Z,11,False,t5d/winner | t5d/spread | t5d/total | exact/total
+FBS,401862813,9,Tulane,Charlotte,2026-10-30T23:00:00Z,15,True,
+FBS,401856844,9,Baylor,UCF,2026-10-30T23:30:00Z,15,True,
+FBS,401866451,9,Kent State,Sacramento State,2026-10-31T02:30:00Z,14,False,exact/spread
+FBS,401856842,9,Arizona,Texas Tech,2026-10-31T16:00:00Z,15,True,
+FBS,401858277,9,California,NC State,2026-10-31T16:00:00Z,15,True,
+FBS,401858278,9,SMU,Syracuse,2026-10-31T16:00:00Z,15,True,
+FBS,401858279,9,Boston College,Duke,2026-10-31T16:00:00Z,15,True,
+FBS,401858503,9,Illinois,Maryland,2026-10-31T16:00:00Z,15,True,
+FBS,401859185,9,Notre Dame,Navy,2026-10-31T16:00:00Z,12,False,t5d/spread | t1d/spread | t1h/spread
+FBS,401862816,9,UAB,South Florida,2026-10-31T16:00:00Z,14,False,exact/total
+FBS,401866452,9,Bowling Green,Western Michigan,2026-10-31T16:00:00Z,15,True,
+FBS,401858502,9,Wisconsin,Iowa,2026-10-31T16:10:00Z,6,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total
+FBS,401858507,9,Michigan,Rutgers,2026-10-31T16:30:00Z,15,True,
+FBS,401856735,9,Auburn,Ole Miss,2026-10-31T16:45:00Z,14,False,exact/total
+FBS,401871096,9,Marshall,Old Dominion,2026-10-31T17:00:00Z,14,False,exact/total
+FBS,401856846,9,Kansas State,Colorado,2026-10-31T18:00:00Z,15,True,
+FBS,401869944,9,Coastal Carolina,Georgia State,2026-10-31T18:00:00Z,15,True,
+FBS,401861966,9,UConn,Air Force,2026-10-31T19:00:00Z,15,True,
+FBS,401862815,9,Temple,East Carolina,2026-10-31T19:00:00Z,13,False,exact/spread | exact/total
+FBS,401871097,9,Louisiana Tech,South Alabama,2026-10-31T19:00:00Z,15,True,
+FBS,401858283,9,Stanford,Louisville,2026-10-31T19:15:00Z,15,True,
+FBS,401856734,9,Florida,Georgia,2026-10-31T19:30:00Z,14,False,exact/total
+FBS,401856843,9,Arizona State,BYU,2026-10-31T19:30:00Z,15,True,
+FBS,401856845,9,Kansas,TCU,2026-10-31T19:30:00Z,13,False,exact/spread | exact/total
+FBS,401858501,9,Minnesota,Indiana,2026-10-31T19:30:00Z,14,False,exact/spread
+FBS,401858505,9,Northwestern,Oregon,2026-10-31T19:30:00Z,13,False,exact/spread | exact/total
+FBS,401860910,9,Colorado State,Utah State,2026-10-31T19:30:00Z,14,False,exact/total
+FBS,401864531,9,UTEP,North Dakota State,2026-10-31T19:30:00Z,12,False,t5d/spread | t1d/spread | t1h/spread
+FBS,401871059,9,Florida International,Liberty,2026-10-31T19:30:00Z,13,False,exact/spread | exact/total
+FBS,401871095,9,Southern Miss,UL Monroe,2026-10-31T19:30:00Z,13,False,exact/spread | exact/total
+FBS,401856848,9,Utah,Cincinnati,2026-10-31T19:45:00Z,14,False,exact/spread
+FBS,401858284,9,Virginia,Wake Forest,2026-10-31T19:45:00Z,13,False,exact/spread | exact/total
+FBS,401864529,9,New Mexico,San José State,2026-10-31T20:00:00Z,15,True,
+FBS,401856736,9,South Carolina,Oklahoma,2026-10-31T20:15:00Z,15,True,
+FBS,401858506,9,Purdue,Penn State,2026-10-31T20:15:00Z,15,True,
+FBS,401858508,9,Nevada,UCLA,2026-10-31T20:15:00Z,12,False,t5d/spread | t1d/spread | t1h/spread
+FBS,401869846,9,App State,Georgia Southern,2026-10-31T22:30:00Z,13,False,exact/spread | exact/total
+FBS,401856847,9,Oklahoma State,Iowa State,2026-10-31T23:00:00Z,15,True,
+FBS,401858280,9,Clemson,Florida State,2026-10-31T23:00:00Z,15,True,
+FBS,401860909,9,Washington State,San Diego State,2026-10-31T23:00:00Z,15,True,
+FBS,401856737,9,Mississippi State,Texas,2026-10-31T23:30:00Z,14,False,exact/total
+FBS,401858281,9,Georgia Tech,Pittsburgh,2026-10-31T23:30:00Z,14,False,exact/total
+FBS,401858282,9,Miami,North Carolina,2026-10-31T23:30:00Z,15,True,
+FBS,401858509,9,Ohio State,USC,2026-10-31T23:30:00Z,14,False,exact/total
+FBS,401856733,9,Missouri,Arkansas,2026-10-31T23:45:00Z,15,True,
+FBS,401858504,9,Washington,Nebraska,2026-11-01T00:00:00Z,15,True,
+FBS,401862814,9,Army,Memphis,2026-11-01T00:00:00Z,15,True,
+FBS,401860908,9,Texas State,Boise State,2026-11-01T02:00:00Z,15,True,
+FBS,401864530,9,Northern Illinois,UNLV,2026-11-01T02:30:00Z,11,False,t5d/spread | t1d/spread | t1h/spread | exact/spread
+FBS,401860924,9,Oregon State,Fresno State,2026-11-01T03:00:00Z,15,True,
+FBS,401866453,10,Ohio,Akron,2026-11-04T00:00:00Z,14,False,t5d/total
+FBS,401866454,10,Buffalo,Miami (OH),2026-11-04T01:00:00Z,15,True,
+FBS,401866455,10,Ball State,Massachusetts,2026-11-05T00:00:00Z,15,True,
+FBS,401866457,10,Toledo,Sacramento State,2026-11-05T00:00:00Z,10,False,t5d/winner | t5d/spread | t5d/total | t1d/spread | t1h/spread
+FBS,401866456,10,Central Michigan,Eastern Michigan,2026-11-05T00:30:00Z,14,False,exact/spread
+FBS,401862817,10,UTSA,Florida Atlantic,2026-11-06T00:30:00Z,10,False,t5d/winner | t5d/spread | t5d/total | exact/spread | exact/total
+FBS,401869964,10,James Madison,Southern Miss,2026-11-06T01:00:00Z,11,False,t5d/winner | t5d/spread | t5d/total | exact/total
+FBS,401858288,10,Virginia Tech,SMU,2026-11-07T00:00:00Z,15,True,
+FBS,401862818,10,South Florida,East Carolina,2026-11-07T00:30:00Z,15,True,
+FBS,401858510,10,Nebraska,Illinois,2026-11-07T01:00:00Z,15,True,
+FBS,401864533,10,New Mexico,Nevada,2026-11-07T02:00:00Z,15,True,
+FBS,401856855,10,TCU,Arizona,2026-11-07T03:15:00Z,15,True,
+FBS,401856743,10,Texas,Missouri,2026-11-07T17:00:00Z,15,True,
+FBS,401856849,10,BYU,Utah,2026-11-07T17:00:00Z,15,True,
+FBS,401856853,10,Iowa State,Baylor,2026-11-07T17:00:00Z,15,True,
+FBS,401858285,10,Clemson,Syracuse,2026-11-07T17:00:00Z,15,True,
+FBS,401858289,10,Florida State,Boston College,2026-11-07T17:00:00Z,15,True,
+FBS,401858292,10,North Carolina,UConn,2026-11-07T17:00:00Z,15,True,
+FBS,401858512,10,UCLA,Minnesota,2026-11-07T17:00:00Z,15,True,
+FBS,401862822,10,Tulsa,Tulane,2026-11-07T17:00:00Z,15,True,
+FBS,401858286,10,Duke,NC State,2026-11-07T17:30:00Z,14,False,exact/spread
+FBS,401858515,10,Maryland,Purdue,2026-11-07T17:30:00Z,15,True,
+FBS,401856738,10,Arkansas,Auburn,2026-11-07T17:45:00Z,14,False,exact/spread
+FBS,401856854,10,Oklahoma State,Kansas State,2026-11-07T18:00:00Z,13,False,exact/spread | exact/total
+FBS,401869945,10,Old Dominion,Coastal Carolina,2026-11-07T18:00:00Z,15,True,
+FBS,401869927,10,Georgia State,App State,2026-11-07T19:30:00Z,13,False,exact/spread | exact/total
+FBS,401856744,10,Texas A&M,South Carolina,2026-11-07T20:00:00Z,15,True,
+FBS,401869936,10,UL Monroe,Arkansas State,2026-11-07T20:00:00Z,15,True,
+FBS,401871073,10,Delaware,Kennesaw State,2026-11-07T20:00:00Z,15,True,
+FBS,401856740,10,Alabama,LSU,2026-11-07T20:30:00Z,15,True,
+FBS,401856851,10,Cincinnati,Houston,2026-11-07T20:30:00Z,14,False,exact/spread
+FBS,401858290,10,Merrimack,Wake Forest,2026-11-07T20:30:00Z,10,False,t5d/spread | t1d/spread | t1h/spread | exact/winner | exact/spread
+FBS,401858514,10,Oregon,Ohio State,2026-11-07T20:30:00Z,14,False,exact/spread
+FBS,401858516,10,Penn State,Washington,2026-11-07T20:30:00Z,13,False,exact/spread | exact/total
+FBS,401862819,10,Charlotte,UAB,2026-11-07T20:30:00Z,15,True,
+FBS,401862820,10,Temple,Navy,2026-11-07T20:30:00Z,15,True,
+FBS,401869951,10,Marshall,Georgia Southern,2026-11-07T20:30:00Z,13,False,exact/spread | exact/total
+FBS,401871076,10,Western Kentucky,Middle Tennessee,2026-11-07T20:30:00Z,12,False,exact/winner | exact/spread | exact/total
+FBS,401856850,10,UCF,Kansas,2026-11-07T20:45:00Z,14,False,exact/total
+FBS,401862821,10,Rice,North Texas,2026-11-07T21:00:00Z,15,True,
+FBS,401864534,10,Northern Illinois,San José State,2026-11-07T21:00:00Z,14,False,exact/spread
+FBS,401871074,10,Missouri State,Florida International,2026-11-07T21:00:00Z,12,False,exact/winner | exact/spread | exact/total
+FBS,401871098,10,Louisiana Tech,Troy,2026-11-07T21:00:00Z,15,True,
+FBS,401856742,10,Vanderbilt,Mississippi State,2026-11-07T21:15:00Z,15,True,
+FBS,401858517,10,Rutgers,Wisconsin,2026-11-07T21:15:00Z,15,True,
+FBS,401869968,10,South Alabama,Louisiana,2026-11-07T22:00:00Z,13,False,exact/spread | exact/total
+FBS,401860911,10,Boise State,Colorado State,2026-11-07T23:00:00Z,15,True,
+FBS,401856745,10,Kentucky,Tennessee,2026-11-07T23:15:00Z,15,True,
+FBS,401871075,10,Sam Houston,Jacksonville State,2026-11-08T00:00:00Z,12,False,exact/winner | exact/spread | exact/total
+FBS,401856741,10,Georgia,Ole Miss,2026-11-08T00:30:00Z,13,False,exact/spread | exact/total
+FBS,401856852,10,Colorado,Arizona State,2026-11-08T00:30:00Z,13,False,exact/spread | exact/total
+FBS,401858287,10,Louisville,Georgia Tech,2026-11-08T00:30:00Z,13,False,exact/spread | exact/total
+FBS,401858291,10,Miami,Notre Dame,2026-11-08T00:30:00Z,14,False,exact/total
+FBS,401858511,10,Michigan State,Michigan,2026-11-08T00:30:00Z,14,False,exact/spread
+FBS,401858513,10,Iowa,Northwestern,2026-11-08T00:30:00Z,14,False,exact/spread
+FBS,401862823,10,Air Force,Army,2026-11-08T00:30:00Z,15,True,
+FBS,401856739,10,Oklahoma,Florida,2026-11-08T00:45:00Z,15,True,
+FBS,401870795,10,Liberty,New Mexico State,2026-11-08T01:00:00Z,6,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total
+FBS,401856856,10,West Virginia,Texas Tech,2026-11-08T02:30:00Z,14,False,exact/total
+FBS,401860913,10,Fresno State,Utah State,2026-11-08T02:30:00Z,13,False,exact/spread | exact/total
+FBS,401864532,10,Hawai'i,UTEP,2026-11-08T02:30:00Z,13,False,exact/spread | exact/total
+FBS,401860912,10,Texas State,Oregon State,2026-11-08T03:30:00Z,13,False,exact/spread | exact/total
+FBS,401864535,10,Wyoming,UNLV,2026-11-08T03:30:00Z,13,False,exact/spread | exact/total
+FBS,401866458,11,Western Michigan,Akron,2026-11-11T00:00:00Z,15,True,
+FBS,401866459,11,Kent State,Bowling Green,2026-11-11T00:00:00Z,15,True,
+FBS,401866460,11,Ohio,Miami (OH),2026-11-11T01:00:00Z,14,False,t5d/winner
+FBS,401866461,11,Buffalo,Ball State,2026-11-12T00:30:00Z,14,False,exact/total
+FBS,401866462,11,Sacramento State,Central Michigan,2026-11-12T00:30:00Z,13,False,exact/spread | exact/total
+FBS,401866463,11,Massachusetts,Toledo,2026-11-12T00:30:00Z,12,False,t5d/spread | t5d/total | exact/total
+FBS,401862824,11,Memphis,South Florida,2026-11-13T01:00:00Z,12,False,t5d/winner | t5d/spread | t5d/total
+FBS,401869969,11,Louisiana,UL Monroe,2026-11-13T02:00:00Z,12,False,t5d/winner | t5d/spread | t5d/total
+FBS,401858293,11,Florida State,Pittsburgh,2026-11-14T00:00:00Z,14,False,t5d/winner
+FBS,401858526,11,Illinois,UCLA,2026-11-14T02:00:00Z,15,True,
+FBS,401856860,11,Houston,Colorado,2026-11-14T03:15:00Z,15,True,
+FBS,401856859,11,Cincinnati,Iowa State,2026-11-14T17:00:00Z,15,True,
+FBS,401858296,11,Duke,Miami,2026-11-14T17:00:00Z,15,True,
+FBS,401858300,11,Syracuse,NC State,2026-11-14T17:00:00Z,15,True,
+FBS,401858301,11,Wake Forest,SMU,2026-11-14T17:00:00Z,15,True,
+FBS,401858520,11,Wisconsin,Maryland,2026-11-14T17:00:00Z,15,True,
+FBS,401858522,11,Northwestern,Ohio State,2026-11-14T17:00:00Z,15,True,
+FBS,401861967,11,James Madison,UConn,2026-11-14T17:00:00Z,15,True,
+FBS,401858297,11,Georgia Tech,Clemson,2026-11-14T17:30:00Z,13,False,exact/spread | exact/total
+FBS,401858525,11,Nebraska,Rutgers,2026-11-14T17:30:00Z,13,False,exact/spread | exact/total
+FBS,401856889,11,Alabama,Vanderbilt,2026-11-14T17:45:00Z,15,True,
+FBS,401862825,11,East Carolina,Charlotte,2026-11-14T18:00:00Z,15,True,
+FBS,401862829,11,UAB,Temple,2026-11-14T18:00:00Z,13,False,exact/spread | exact/total
+FBS,401869937,11,Arkansas State,Coastal Carolina,2026-11-14T18:00:00Z,15,True,
+FBS,401856862,11,Kansas State,TCU,2026-11-14T19:00:00Z,15,True,
+FBS,401870769,11,Kennesaw State,Sam Houston,2026-11-14T19:00:00Z,14,False,exact/total
+FBS,401856888,11,Tennessee,Texas A&M,2026-11-14T20:00:00Z,15,True,
+FBS,401870796,11,New Mexico State,Missouri State,2026-11-14T20:00:00Z,6,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total
+FBS,401871060,11,Florida International,Delaware,2026-11-14T20:00:00Z,14,False,exact/spread
+FBS,401856861,11,Kansas,West Virginia,2026-11-14T20:30:00Z,14,False,exact/spread
+FBS,401856883,11,Missouri,Georgia,2026-11-14T20:30:00Z,14,False,exact/total
+FBS,401858294,11,Boston College,Notre Dame,2026-11-14T20:30:00Z,11,False,t5d/spread | t1d/spread | t1h/spread | exact/total
+FBS,401858295,11,California,Virginia,2026-11-14T20:30:00Z,14,False,exact/total
+FBS,401858518,11,USC,Indiana,2026-11-14T20:30:00Z,13,False,exact/spread | exact/total
+FBS,401858523,11,Michigan,Oregon,2026-11-14T20:30:00Z,14,False,exact/total
+FBS,401864536,11,Nevada,Northern Illinois,2026-11-14T20:30:00Z,13,False,exact/spread | exact/total
+FBS,401869952,11,Georgia Southern,Georgia State,2026-11-14T20:30:00Z,13,False,exact/spread | exact/total
+FBS,401870752,11,Jacksonville State,Western Kentucky,2026-11-14T20:30:00Z,14,False,exact/spread
+FBS,401871061,11,Middle Tennessee,Liberty,2026-11-14T20:30:00Z,14,False,exact/total
+FBS,401860916,11,Fresno State,Texas State,2026-11-14T21:00:00Z,15,True,
+FBS,401856886,11,Auburn,Mississippi State,2026-11-14T21:15:00Z,9,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total
+FBS,401862828,11,Tulane,Rice,2026-11-14T21:30:00Z,8,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | exact/total
+FBS,401871099,11,Southern Miss,Louisiana Tech,2026-11-14T22:00:00Z,14,False,exact/spread
+FBS,401856857,11,Arizona State,UCF,2026-11-14T22:30:00Z,8,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | exact/total
+FBS,401858521,11,Washington,Michigan State,2026-11-14T22:30:00Z,7,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | exact/spread | exact/total
+FBS,401860914,11,Oregon State,Boise State,2026-11-14T23:00:00Z,15,True,
+FBS,401869928,11,App State,Marshall,2026-11-14T23:00:00Z,15,True,
+FBS,401856884,11,Florida,Kentucky,2026-11-14T23:15:00Z,15,True,
+FBS,401856858,11,Baylor,BYU,2026-11-15T00:00:00Z,9,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total
+FBS,401858298,11,Louisville,North Carolina,2026-11-15T00:00:00Z,15,True,
+FBS,401858524,11,Minnesota,Penn State,2026-11-15T00:00:00Z,15,True,
+FBS,401864538,11,San José State,Air Force,2026-11-15T00:00:00Z,14,False,exact/spread
+FBS,401871100,11,Troy,South Alabama,2026-11-15T00:00:00Z,14,False,exact/winner
+FBS,401862826,11,Florida Atlantic,Tulsa,2026-11-15T00:15:00Z,9,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total
+FBS,401856885,11,Texas,LSU,2026-11-15T00:30:00Z,15,True,
+FBS,401858299,11,Stanford,Virginia Tech,2026-11-15T00:30:00Z,13,False,exact/spread | exact/total
+FBS,401858519,11,Purdue,Iowa,2026-11-15T00:30:00Z,13,False,exact/spread | exact/total
+FBS,401864539,11,UNLV,New Mexico,2026-11-15T00:30:00Z,15,True,
+FBS,401856882,11,South Carolina,Arkansas,2026-11-15T00:45:00Z,15,True,
+FBS,401862827,11,North Texas,UTSA,2026-11-15T02:00:00Z,15,True,
+FBS,401856863,11,Texas Tech,Oklahoma State,2026-11-15T02:30:00Z,15,True,
+FBS,401860915,11,Utah State,San Diego State,2026-11-15T02:30:00Z,13,False,exact/spread | exact/total
+FBS,401864540,11,Wyoming,UTEP,2026-11-15T03:00:00Z,15,True,
+FBS,401856864,11,Utah,Arizona,2026-11-15T03:30:00Z,7,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | exact/spread | exact/total
+FBS,401860917,11,Colorado State,Washington State,2026-11-15T03:30:00Z,13,False,exact/spread | exact/total
+FBS,401864537,11,North Dakota State,Hawai'i,2026-11-15T04:00:00Z,15,True,
+FBS,401856887,11,Ole Miss,Oklahoma,2026-11-15T18:00:00Z,12,False,t5d/winner | t5d/spread | t5d/total
+FBS,401866465,12,Eastern Michigan,Western Michigan,2026-11-17T23:00:00Z,12,False,t5d/winner | t5d/spread | t5d/total
+FBS,401866464,12,Ball State,Ohio,2026-11-18T00:00:00Z,15,True,
+FBS,401866466,12,Miami (OH),Kent State,2026-11-18T00:00:00Z,15,True,
+FBS,401866467,12,Akron,Massachusetts,2026-11-19T00:00:00Z,14,False,t5d/winner
+FBS,401866469,12,Central Michigan,Buffalo,2026-11-19T00:30:00Z,14,False,exact/spread
+FBS,401862830,12,Rice,Temple,2026-11-20T00:30:00Z,11,False,t5d/winner | t5d/spread | t5d/total | exact/spread
+FBS,401856869,12,Iowa State,UCF,2026-11-20T23:00:00Z,15,True,
+FBS,401858303,12,Clemson,Duke,2026-11-21T00:30:00Z,14,False,exact/total
+FBS,401866468,12,Bowling Green,Toledo,2026-11-21T00:30:00Z,15,True,
+FBS,401858529,12,Oregon,Michigan State,2026-11-21T01:00:00Z,15,True,
+FBS,401864545,12,UTEP,Air Force,2026-11-21T01:00:00Z,12,False,t5d/spread | t1d/spread | t1h/spread
+FBS,401864542,12,New Mexico,Wyoming,2026-11-21T02:00:00Z,15,True,
+FBS,401856748,12,Vanderbilt,Florida,2026-11-21T17:00:00Z,15,True,
+FBS,401856749,12,Wofford,Ole Miss,2026-11-21T17:00:00Z,9,False,t5d/winner | t5d/spread | t5d/total | t1d/spread | t1h/spread | exact/winner
+FBS,401856866,12,BYU,Kansas,2026-11-21T17:00:00Z,15,True,
+FBS,401856867,12,Colorado,Cincinnati,2026-11-21T17:00:00Z,15,True,
+FBS,401858309,12,Syracuse,Boston College,2026-11-21T17:00:00Z,15,True,
+FBS,401858310,12,Wake Forest,Georgia Tech,2026-11-21T17:00:00Z,12,False,t5d/spread | t1d/spread | t1h/spread
+FBS,401858530,12,Northwestern,Minnesota,2026-11-21T17:00:00Z,15,True,
+FBS,401858531,12,Ohio State,Nebraska,2026-11-21T17:00:00Z,15,True,
+FBS,401858533,12,Wisconsin,Purdue,2026-11-21T17:00:00Z,14,False,exact/total
+FBS,401862831,12,East Carolina,Army,2026-11-21T17:00:00Z,15,True,
+FBS,401862834,12,Memphis,Navy,2026-11-21T17:00:00Z,15,True,
+FBS,401862835,12,North Texas,Tulane,2026-11-21T17:00:00Z,14,False,exact/total
+FBS,401858305,12,North Carolina,Virginia,2026-11-21T17:30:00Z,14,False,exact/spread
+FBS,401856750,12,Tennessee Tech,Mississippi State,2026-11-21T18:00:00Z,10,False,t5d/winner | t5d/spread | t5d/total | t1d/spread | t1h/spread
+FBS,401856868,12,Houston,West Virginia,2026-11-21T18:00:00Z,15,True,
+FBS,401871080,12,Western Kentucky,Liberty,2026-11-21T18:00:00Z,15,True,
+FBS,401856746,12,Chattanooga,Alabama,2026-11-21T19:00:00Z,9,False,t5d/winner | t5d/spread | t5d/total | t1d/spread | t1h/spread | exact/winner
+FBS,401862832,12,Charlotte,Tulsa,2026-11-21T19:00:00Z,14,False,exact/total
+FBS,401871079,12,Missouri State,Jacksonville State,2026-11-21T19:00:00Z,15,True,
+FBS,401871081,12,Middle Tennessee,Sam Houston,2026-11-21T19:00:00Z,14,False,exact/total
+FBS,401858527,12,Iowa,Illinois,2026-11-21T19:30:00Z,13,False,exact/spread | exact/total
+FBS,401862833,12,South Florida,Florida Atlantic,2026-11-21T19:30:00Z,13,False,exact/spread | exact/total
+FBS,401869929,12,UL Monroe,App State,2026-11-21T19:30:00Z,13,False,exact/spread | exact/total
+FBS,401869946,12,Coastal Carolina,Louisiana,2026-11-21T20:00:00Z,13,False,exact/spread | exact/total
+FBS,401871077,12,Delaware,New Mexico State,2026-11-21T20:00:00Z,5,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | exact/total
+FBS,401871078,12,Florida International,Kennesaw State,2026-11-21T20:00:00Z,13,False,exact/spread | exact/total
+FBS,401856747,12,Samford,Auburn,2026-11-21T20:30:00Z,7,False,t5d/winner | t5d/spread | t5d/total | t1d/spread | t1h/spread | exact/winner | exact/spread | exact/total
+FBS,401856754,12,LSU,Tennessee,2026-11-21T20:30:00Z,15,True,
+FBS,401856755,12,Arkansas,Texas,2026-11-21T20:30:00Z,12,False,t5d/spread | t1d/spread | t1h/spread
+FBS,401856871,12,Texas Tech,Baylor,2026-11-21T20:30:00Z,14,False,exact/spread
+FBS,401858304,12,NC State,Florida State,2026-11-21T20:30:00Z,14,False,exact/spread
+FBS,401858528,12,UCLA,Michigan,2026-11-21T20:30:00Z,15,True,
+FBS,401858532,12,Rutgers,Penn State,2026-11-21T20:30:00Z,10,False,t5d/spread | t1d/spread | t1h/spread | exact/spread | exact/total
+FBS,401858535,12,Indiana,Washington,2026-11-21T20:30:00Z,14,False,exact/total
+FBS,401861968,12,Old Dominion,UConn,2026-11-21T20:30:00Z,12,False,t5d/winner | exact/spread | exact/total
+FBS,401856752,12,Texas A&M,Oklahoma,2026-11-21T20:45:00Z,15,True,
+FBS,401864543,12,Northern Illinois,North Dakota State,2026-11-21T21:00:00Z,12,False,t5d/spread | t1d/spread | t1h/spread
+FBS,401869953,12,Georgia Southern,Troy,2026-11-21T21:00:00Z,13,False,exact/winner | exact/total
+FBS,401869958,12,Georgia State,Marshall,2026-11-21T21:00:00Z,15,True,
+FBS,401871101,12,South Alabama,Southern Miss,2026-11-21T21:00:00Z,15,True,
+FBS,401860920,12,Washington State,Texas State,2026-11-21T23:00:00Z,15,True,
+FBS,401858534,12,Maryland,USC,2026-11-21T23:15:00Z,15,True,
+FBS,401856865,12,Arizona,Kansas State,2026-11-22T00:00:00Z,14,False,exact/total
+FBS,401858302,12,Virginia Tech,Miami,2026-11-22T00:00:00Z,15,True,
+FBS,401864544,12,UNLV,San José State,2026-11-22T00:00:00Z,14,False,exact/total
+FBS,401869938,12,Arkansas State,Louisiana Tech,2026-11-22T00:00:00Z,14,False,exact/total
+FBS,401856751,12,Kentucky,Missouri,2026-11-22T00:30:00Z,14,False,exact/total
+FBS,401856753,12,Georgia,South Carolina,2026-11-22T00:30:00Z,13,False,exact/spread | exact/total
+FBS,401858306,12,Pittsburgh,Louisville,2026-11-22T00:30:00Z,15,True,
+FBS,401858307,12,SMU,Notre Dame,2026-11-22T00:30:00Z,14,False,exact/spread
+FBS,401858308,12,Stanford,California,2026-11-22T00:30:00Z,13,False,exact/spread | exact/total
+FBS,401860918,12,Colorado State,Fresno State,2026-11-22T00:30:00Z,13,False,exact/spread | exact/total
+FBS,401862836,12,UTSA,UAB,2026-11-22T01:00:00Z,15,True,
+FBS,401856872,12,Utah,TCU,2026-11-22T02:00:00Z,15,True,
+FBS,401860925,12,San Diego State,Boise State,2026-11-22T02:30:00Z,14,False,exact/total
+FBS,401856870,12,Oklahoma State,Arizona State,2026-11-22T03:15:00Z,15,True,
+FBS,401860919,12,Utah State,Oregon State,2026-11-22T03:30:00Z,14,False,exact/spread
+FBS,401864541,12,Hawai'i,Nevada,2026-11-22T03:30:00Z,13,False,exact/spread | exact/total
+FBS,401866470,13,Kent State,Eastern Michigan,2026-11-25T00:00:00Z,15,True,
+FBS,401866471,13,Miami (OH),Western Michigan,2026-11-25T00:00:00Z,15,True,
+FBS,401856879,13,TCU,Texas Tech,2026-11-27T01:00:00Z,15,True,
+FBS,401856762,13,Mississippi State,Ole Miss,2026-11-27T17:00:00Z,15,True,
+FBS,401858536,13,Nebraska,Iowa,2026-11-27T17:00:00Z,15,True,
+FBS,401862840,13,Tulsa,UTSA,2026-11-27T17:00:00Z,12,False,t5d/winner | t5d/spread | t5d/total
+FBS,401866472,13,Buffalo,Akron,2026-11-27T17:00:00Z,15,True,
+FBS,401866473,13,Toledo,Ohio,2026-11-27T17:00:00Z,13,False,t5d/spread | t5d/total
+FBS,401869930,13,App State,South Alabama,2026-11-27T20:00:00Z,15,True,
+FBS,401856759,13,Florida,Florida State,2026-11-27T20:30:00Z,15,True,
+FBS,401862838,13,Temple,Memphis,2026-11-27T20:30:00Z,11,False,t5d/winner | t5d/spread | t5d/total | exact/total
+FBS,401864549,13,North Dakota State,San José State,2026-11-27T20:30:00Z,14,False,exact/total
+FBS,401864546,13,Air Force,New Mexico,2026-11-27T21:30:00Z,13,False,exact/spread | exact/total
+FBS,401856756,13,Texas,Texas A&M,2026-11-28T00:30:00Z,15,True,
+FBS,401858544,13,Minnesota,Wisconsin,2026-11-28T00:30:00Z,14,False,exact/total
+FBS,401856880,13,West Virginia,Utah,2026-11-28T02:00:00Z,15,True,
+FBS,401856761,13,Louisville,Kentucky,2026-11-28T17:00:00Z,15,True,
+FBS,401858311,13,Boston College,Miami,2026-11-28T17:00:00Z,12,False,t5d/spread | t1d/spread | t1h/spread
+FBS,401858313,13,NC State,North Carolina,2026-11-28T17:00:00Z,15,True,
+FBS,401858314,13,Notre Dame,Syracuse,2026-11-28T17:00:00Z,15,True,
+FBS,401858540,13,Michigan,Ohio State,2026-11-28T17:00:00Z,15,True,
+FBS,401861969,13,UConn,Wyoming,2026-11-28T17:00:00Z,15,True,
+FBS,401862842,13,Navy,Charlotte,2026-11-28T17:00:00Z,15,True,
+FBS,401866474,13,Central Michigan,Ball State,2026-11-28T17:00:00Z,14,False,exact/total
+FBS,401869954,13,Louisiana Tech,Georgia Southern,2026-11-28T17:00:00Z,15,True,
+FBS,401858537,13,Illinois,Northwestern,2026-11-28T17:30:00Z,10,False,t5d/winner | t5d/spread | t5d/total | exact/spread | exact/total
+FBS,401856758,13,LSU,Arkansas,2026-11-28T17:45:00Z,13,False,exact/spread | exact/total
+FBS,401862837,13,Florida Atlantic,East Carolina,2026-11-28T18:00:00Z,14,False,exact/total
+FBS,401870804,13,Kennesaw State,Western Kentucky,2026-11-28T18:00:00Z,14,False,exact/spread
+FBS,401871102,13,Marshall,UL Monroe,2026-11-28T18:00:00Z,15,True,
+FBS,401871103,13,Southern Miss,Old Dominion,2026-11-28T18:00:00Z,14,False,exact/spread
+FBS,401856875,13,UCF,Colorado,2026-11-28T19:00:00Z,15,True,
+FBS,401856878,13,Kansas State,Iowa State,2026-11-28T19:00:00Z,15,True,
+FBS,401862841,13,Army,Rice,2026-11-28T19:00:00Z,13,False,exact/spread | exact/total
+FBS,401869947,13,Coastal Carolina,James Madison,2026-11-28T19:00:00Z,15,True,
+FBS,401869959,13,Louisiana,Georgia State,2026-11-28T19:00:00Z,14,False,exact/total
+FBS,401871063,13,Liberty,Missouri State,2026-11-28T19:00:00Z,15,True,
+FBS,401871082,13,Sam Houston,Florida International,2026-11-28T19:00:00Z,14,False,exact/spread
+FBS,401871083,13,New Mexico State,Middle Tennessee,2026-11-28T19:00:00Z,5,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total | exact/spread
+FBS,401856764,13,South Carolina,Clemson,2026-11-28T20:00:00Z,14,False,exact/total
+FBS,401858317,13,Virginia,Virginia Tech,2026-11-28T20:00:00Z,15,True,
+FBS,401869939,13,Troy,Arkansas State,2026-11-28T20:00:00Z,15,True,
+FBS,401856760,13,Georgia Tech,Georgia,2026-11-28T20:30:00Z,11,False,t5d/spread | t1d/spread | t1h/spread | exact/total
+FBS,401856876,13,Cincinnati,BYU,2026-11-28T20:30:00Z,15,True,
+FBS,401858312,13,Duke,Wake Forest,2026-11-28T20:30:00Z,15,True,
+FBS,401858316,13,SMU,Stanford,2026-11-28T20:30:00Z,14,False,exact/spread
+FBS,401858539,13,Penn State,Maryland,2026-11-28T20:30:00Z,13,False,exact/spread | exact/total
+FBS,401858543,13,USC,UCLA,2026-11-28T20:30:00Z,15,True,
+FBS,401862839,13,Tulane,South Florida,2026-11-28T20:30:00Z,15,True,
+FBS,401864550,13,UTEP,Northern Illinois,2026-11-28T20:30:00Z,14,False,exact/spread
+FBS,401866475,13,Massachusetts,Bowling Green,2026-11-28T20:30:00Z,15,True,
+FBS,401871062,13,Jacksonville State,Delaware,2026-11-28T20:30:00Z,14,False,exact/spread
+FBS,401862843,13,UAB,North Texas,2026-11-28T21:00:00Z,15,True,
+FBS,401856763,13,Oklahoma,Missouri,2026-11-28T21:15:00Z,15,True,
+FBS,401858542,13,Michigan State,Rutgers,2026-11-28T21:15:00Z,15,True,
+FBS,401860926,13,Boise State,Colorado State,2026-11-28T23:00:00Z,12,False,t5d/spread | t1d/spread | t1h/spread
+FBS,401856877,13,Kansas,Oklahoma State,2026-11-28T23:15:00Z,15,True,
+FBS,401860929,13,San Diego State,Washington State,2026-11-28T23:30:00Z,14,False,exact/spread
+FBS,401856765,13,Tennessee,Vanderbilt,2026-11-29T00:00:00Z,15,True,
+FBS,401858538,13,Purdue,Indiana,2026-11-29T00:00:00Z,12,False,t5d/spread | t1d/spread | t1h/spread
+FBS,401856757,13,Auburn,Alabama,2026-11-29T00:30:00Z,14,False,exact/spread
+FBS,401858315,13,Pittsburgh,California,2026-11-29T00:30:00Z,13,False,exact/spread | exact/total
+FBS,401858541,13,Washington,Oregon,2026-11-29T00:30:00Z,15,True,
+FBS,401856873,13,Arizona State,Arizona,2026-11-29T02:00:00Z,15,True,
+FBS,401864548,13,Nevada,UNLV,2026-11-29T02:00:00Z,15,True,
+FBS,401856874,13,Baylor,Houston,2026-11-29T02:30:00Z,15,True,
+FBS,401860928,13,Texas State,Utah State,2026-11-29T02:30:00Z,13,False,exact/spread | exact/total
+FBS,401860927,13,Oregon State,Fresno State,2026-11-29T03:00:00Z,15,True,
+FBS,401864547,13,Sacramento State,Hawai'i,2026-11-29T04:00:00Z,15,True,
+FBS,401869535,14,Jacksonville State,Liberty,2026-12-04T23:00:00Z,12,False,t5d/winner | t5d/spread | t5d/total
+FBS,401869546,14,Louisiana Tech,Georgia Southern,2026-12-05T00:06:00Z,6,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total
+FBS,401869533,14,Texas Tech,Utah,2026-12-05T01:00:00Z,13,False,t5d/spread | t5d/total
+FBS,401869542,14,San Diego State,Boise State,2026-12-05T01:00:00Z,15,True,
+FBS,401874049,14,North Dakota State,New Mexico,2026-12-05T02:10:00Z,6,False,t5d/winner | t5d/spread | t5d/total | t1d/winner | t1d/spread | t1d/total | t1h/winner | t1h/spread | t1h/total
+FBS,401858318,14,Wake Forest,Miami,2026-12-05T17:00:00Z,15,True,
+FBS,401869536,14,Toledo,Buffalo,2026-12-05T17:00:00Z,15,True,
+FBS,401869545,14,Texas,Georgia,2026-12-05T21:00:00Z,15,True,
+FBS,401869532,14,North Texas,UTSA,2026-12-06T01:00:00Z,15,True,
+FBS,401869534,14,UCLA,Indiana,2026-12-06T01:00:00Z,15,True,

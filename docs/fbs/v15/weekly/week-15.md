@@ -44,11 +44,11 @@ No games in this schedule group have a graded contract yet. [Season rankings and
 | Game | Market | Policy / score source | Quote, PT | Issued, PT | Market evidence |
 |---|---|---|---|---|---|
 | Navy vs. Army | Score forecast | V148 football ridge, local score distribution | Input Dec 5, 16:56:20 PT | — | earlier frozen forecast · committed Dec 5, 16:56:20 PT |
-| Navy vs. Army | Winner | j148_886b71389d4e/blend25 | Dec 9, 16:10:19 PT | Dec 9, 16:10:47 PT | live pair |
-| Navy vs. Army | Spread | j148_99c2a395ee6c/gate515 | Dec 9, 16:10:19 PT | Dec 9, 16:10:47 PT | live pair |
-| Navy vs. Army | Total | j148_99c2a395ee6c/point | Dec 9, 16:10:19 PT | Dec 9, 16:10:47 PT | live pair |
+| Navy vs. Army | Winner | j148_886b71389d4e/blend25 | Dec 9, 16:34:20 PT | Dec 9, 16:34:45 PT | live pair |
+| Navy vs. Army | Spread | j148_99c2a395ee6c/gate515 | Dec 9, 16:34:20 PT | Dec 9, 16:34:45 PT | live pair |
+| Navy vs. Army | Total | j148_99c2a395ee6c/point | Dec 9, 16:34:20 PT | Dec 9, 16:34:45 PT | live pair |
 
-| Navy vs. Army | Reviewed spread component | Joint148 book_form ridge since 2020 | Dec 7, 12:00:00 PT | Dec 9, 16:10:47 PT | Score component of the t5d reviewed spread rule · source held by — |
+| Navy vs. Army | Reviewed spread component | Joint148 book_form ridge since 2020 | Dec 7, 12:00:00 PT | Dec 9, 16:34:45 PT | Score component of the t5d reviewed spread rule · source held by — |
 
 </details>
 
