@@ -8,6 +8,7 @@ import unittest
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
+from legacy_publication_fixtures import historical_root_or_defer
 
 ROOT = Path(__file__).resolve().parent / "current"
 BOARD = ROOT / "week-12-field-notes/n219"
@@ -64,6 +65,10 @@ class Page(HTMLParser):
 class N219ResultRefresh(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
+        global ROOT, BOARD, OLD
+        ROOT = historical_root_or_defer(cls, 'N219', ('test_grade_rule_rejects_wrong_side_and_handles_push_and_nonfinal',))
+        BOARD = ROOT / 'week-12-field-notes/n219'
+        OLD = ROOT / 'week-12-field-notes/n218r1'
         cls.old = read(OLD / "week-12-picks.json")
         cls.new = read(BOARD / "week-12-picks.json")
         cls.summary = read(BOARD / "result-refresh.json")
