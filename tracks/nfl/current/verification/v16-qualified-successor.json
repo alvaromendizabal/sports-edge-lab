@@ -1,0 +1,103 @@
+{
+  "schema": "NFL_V16_QUALIFIED_SUCCESSOR_PUBLIC_NOTICE_R1",
+  "status": "PASS",
+  "evidence_observed_utc": "2026-12-10T05:51:45.916083+00:00",
+  "package_sha256": "73bcc7c3d7ea61bd6dbe2e1e3f7760777f9d06c8e425232428e745f44495743c",
+  "launcher_sha256": "c2845bba7b8eacbf83485c065e3d5837708ae3f4d1e2484b2bf5298c337981b9",
+  "app_name": "NFL_V16_FULL_OWNER_73bcc7c3d7ea.pyz",
+  "app_bytes": 143830133,
+  "source_archive_sha256": "975bdeb109bd31eafac12519dd9a8df084e0aacde33a793d1ceafd3931b94cbb",
+  "native_receipt_sha256": "90ccbffbbaa03a100789e3e9629724e0fed1cdcac3933bc3a528f77c413bde9d",
+  "independent_receipt_sha256": "e47732ed8492bf885948f394b1301ed6524a801affa0da9fb8ff2e056be63bab",
+  "native_gates_passed": 12,
+  "native_gates_total": 12,
+  "durable_receipt_sha256": "75835c251281a2621c710b330507690986c0a346960d39b5ceb48343ab6fd422",
+  "durable_checks_passed": 2,
+  "durable_checks_total": 2,
+  "actual_missing_file_recovery_verified": true,
+  "qualification_cloud_return_readback_verified": true,
+  "installation_receipt_sha256": "6df938192ee06d2da939769d82ab6cb0124a86c31e41eb2c7ffb92b554b67af3",
+  "installation_status": "QUALIFIED_AND_INSTALLED",
+  "installation_completed_utc": "2026-12-10T05:47:43.726782+00:00",
+  "installed_members_readback_verified": 87,
+  "package_members_verified": 962,
+  "owner_wrapper_sha256": "1ce5924466f0a221d3244d0e7c82233b1135fd29bf784a6e42bd299683482320",
+  "native_cases": [
+    {
+      "name": "interrupted",
+      "status": "PASS",
+      "receipt_sha256": "3e3f235343d194b97bcbd240580d397d0386e63ce716be21daf020d70bed8f96"
+    },
+    {
+      "name": "cold",
+      "status": "PASS",
+      "receipt_sha256": "0d494e3d1db243787c1a7c05df2b3b8a394856dd6417d1036356cde4a62ef09f"
+    },
+    {
+      "name": "resumed",
+      "status": "PASS",
+      "receipt_sha256": "4d0b6ea7735ad0524a7b85b7e87244a8fb08cef885bbc7edd381323f6f05537d"
+    },
+    {
+      "name": "warm",
+      "status": "PASS",
+      "receipt_sha256": "0c03ed162aa5996da921c0c671201c9ce9b31fb233f4a050f442d5c439ef4d74"
+    },
+    {
+      "name": "missing explicit file",
+      "status": "PASS",
+      "receipt_sha256": "54d1bc071dd8319ee4b6fc549117a333967d16569414df906f1cb973e7896fda"
+    },
+    {
+      "name": "damaged explicit file",
+      "status": "PASS",
+      "receipt_sha256": "67de78496748c8e79e5fd98338bcd182badc48a02ae001dd9722bee69bced9fa"
+    },
+    {
+      "name": "worker ceiling",
+      "status": "PASS",
+      "receipt_sha256": "a738023d1fcea1e5deaf35df462ee86c69e2eaa062050b25fc4cc65b431b8801"
+    },
+    {
+      "name": "cost ceiling",
+      "status": "PASS",
+      "receipt_sha256": "092daf6735e6b739d7217db9a94cc6b2ae2dfc9a17add8b89343e3ef3ae401ab"
+    },
+    {
+      "name": "wall ceiling",
+      "status": "PASS",
+      "receipt_sha256": "1256bbfcd7937fe51df00821c74fcec019ae39343d8850128917e6ab19687dbb"
+    },
+    {
+      "name": "preinitialization failure",
+      "status": "PASS",
+      "receipt_sha256": "6390ec91e4a83bc4301bd4956965d5ca0d7bda5cf1956d688d6548229e46c932"
+    },
+    {
+      "name": "budget checkpoint",
+      "status": "PASS",
+      "receipt_sha256": "336bf36a705109f8b5cc04f8ac1df3014afe2f1eff6a8c4b7dd0a89f0efbcca3"
+    },
+    {
+      "name": "held owner lock",
+      "status": "PASS",
+      "receipt_sha256": "b50609f3580ea372e102cc328f9fe272c1f7054ad1567e496891ac03c10b3650"
+    }
+  ],
+  "qualification_elapsed_seconds": 672.7095517880007,
+  "warm_science_cache_reused": true,
+  "resumed_verified_historical_panels_reused": 1,
+  "production_pointers_unchanged": true,
+  "owner_main_launched": false,
+  "new_provider_requests": 0,
+  "new_issues": 0,
+  "future_waiting": false,
+  "actual_production": {
+    "display_name": "Latest verified owner production",
+    "status": "Authenticated",
+    "summary": "20261210T021121Z-58ead962a0"
+  },
+  "forecast_edition_as_of_utc": "2026-12-10T05:07:23.461679Z",
+  "earlier_issue_snapshot": "v16-final4-issue-phase-snapshot.json",
+  "scope": "Qualification of the exact successor executable. This does not represent a new production main run, a new forecast issue, or changed validation accuracy."
+}

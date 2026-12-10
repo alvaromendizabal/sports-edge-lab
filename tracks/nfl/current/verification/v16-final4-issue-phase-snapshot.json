@@ -1,0 +1,240 @@
+{
+  "schema": "NFL_V16_ARCHIVED_ISSUE_PHASE_SNAPSHOT_R1",
+  "status": "ARCHIVED",
+  "snapshot_as_of_utc": "2026-12-10T05:07:23.451189Z",
+  "operations": {
+    "summary": "Completed production and the qualified successor are separate. The owner launches the next main run.",
+    "counts": {
+      "new_success": 0,
+      "reused_success": 0,
+      "terminal_failure": 0,
+      "dependency_deferred": 0,
+      "queued": 0,
+      "running": 0,
+      "admitted_workers": 4,
+      "active_workers": 0
+    },
+    "stages": [
+      {
+        "name": "Recover",
+        "done": 0,
+        "total": 3,
+        "unit": "Steps with completed recorded work",
+        "steps": [
+          {
+            "name": "Authenticate executable and embedded inputs",
+            "done": 0,
+            "total": null,
+            "unit": "discovered inputs",
+            "status": "Incomplete recorded work",
+            "reason": "Counts describe this step’s latest recorded operation. Distinct operations are not added."
+          },
+          {
+            "name": "Verify environment and resource limits",
+            "done": null,
+            "total": null,
+            "unit": null,
+            "status": "Awaiting a phase receipt",
+            "reason": "Counts describe this step’s latest recorded operation. Distinct operations are not added."
+          },
+          {
+            "name": "Recover newest authenticated checkpoint",
+            "done": null,
+            "total": null,
+            "unit": null,
+            "status": "Awaiting a phase receipt",
+            "reason": "Counts describe this step’s latest recorded operation. Distinct operations are not added."
+          }
+        ]
+      },
+      {
+        "name": "Reconcile sources",
+        "done": 0,
+        "total": 3,
+        "unit": "Steps with completed recorded work",
+        "steps": [
+          {
+            "name": "Refresh fixtures and current offers",
+            "done": null,
+            "total": null,
+            "unit": null,
+            "status": "Awaiting a phase receipt",
+            "reason": "Counts describe this step’s latest recorded operation. Distinct operations are not added."
+          },
+          {
+            "name": "Recover and reconcile every elapsed cutoff",
+            "done": null,
+            "total": null,
+            "unit": null,
+            "status": "Awaiting a phase receipt",
+            "reason": "Counts describe this step’s latest recorded operation. Distinct operations are not added."
+          },
+          {
+            "name": "Seal one common contract manifest",
+            "done": null,
+            "total": null,
+            "unit": null,
+            "status": "Awaiting a phase receipt",
+            "reason": "Counts describe this step’s latest recorded operation. Distinct operations are not added."
+          }
+        ]
+      },
+      {
+        "name": "Validate",
+        "done": 1,
+        "total": 3,
+        "unit": "Steps with completed recorded work",
+        "steps": [
+          {
+            "name": "Reprice compatible retained forecasts",
+            "done": null,
+            "total": null,
+            "unit": null,
+            "status": "Awaiting a phase receipt",
+            "reason": "Counts describe this step’s latest recorded operation. Distinct operations are not added."
+          },
+          {
+            "name": "Evaluate challengers and lock weekly policies",
+            "done": null,
+            "total": null,
+            "unit": null,
+            "status": "Awaiting a phase receipt",
+            "reason": "Counts describe this step’s latest recorded operation. Distinct operations are not added."
+          },
+          {
+            "name": "Calculate each current model own ballot",
+            "done": 2,
+            "total": 2,
+            "unit": "Reprice unchanged T15-compatible winner policy",
+            "status": "Completed recorded work",
+            "reason": "Counts describe this step’s latest recorded operation. Distinct operations are not added."
+          }
+        ]
+      },
+      {
+        "name": "Issue",
+        "done": 1,
+        "total": 3,
+        "unit": "Steps with completed recorded work",
+        "steps": [
+          {
+            "name": "Bind immutable current pregame vectors",
+            "done": 2204,
+            "total": 2204,
+            "unit": "Grade original issued contracts",
+            "status": "Completed recorded work",
+            "reason": "Counts describe this step’s latest recorded operation. Distinct operations are not added."
+          },
+          {
+            "name": "Preserve original deadline and weekly issues",
+            "done": 0,
+            "total": null,
+            "unit": "current issue vectors",
+            "status": "Active recorded work",
+            "reason": "Counts describe this step’s latest recorded operation. Distinct operations are not added."
+          },
+          {
+            "name": "Reconcile Circa independently",
+            "done": null,
+            "total": null,
+            "unit": null,
+            "status": "Awaiting a phase receipt",
+            "reason": "Counts describe this step’s latest recorded operation. Distinct operations are not added."
+          }
+        ]
+      },
+      {
+        "name": "Build boards",
+        "done": 0,
+        "total": 2,
+        "unit": "Steps with completed recorded work",
+        "steps": [
+          {
+            "name": "Build complete private comparison views",
+            "done": null,
+            "total": null,
+            "unit": null,
+            "status": "Awaiting a phase receipt",
+            "reason": "Counts describe this step’s latest recorded operation. Distinct operations are not added."
+          },
+          {
+            "name": "Build allowlisted public views and scan delivered bytes",
+            "done": null,
+            "total": null,
+            "unit": null,
+            "status": "Awaiting a phase receipt",
+            "reason": "Counts describe this step’s latest recorded operation. Distinct operations are not added."
+          }
+        ]
+      },
+      {
+        "name": "Verify",
+        "done": 0,
+        "total": 2,
+        "unit": "Steps with completed recorded work",
+        "steps": [
+          {
+            "name": "Verify scientific output identities",
+            "done": null,
+            "total": null,
+            "unit": null,
+            "status": "Awaiting a phase receipt",
+            "reason": "Counts describe this step’s latest recorded operation. Distinct operations are not added."
+          },
+          {
+            "name": "Reconcile every task and missing fixture",
+            "done": null,
+            "total": null,
+            "unit": null,
+            "status": "Awaiting a phase receipt",
+            "reason": "Counts describe this step’s latest recorded operation. Distinct operations are not added."
+          }
+        ]
+      },
+      {
+        "name": "Save",
+        "done": 0,
+        "total": 2,
+        "unit": "Steps with completed recorded work",
+        "steps": [
+          {
+            "name": "Checkpoint immutable return parts",
+            "done": null,
+            "total": null,
+            "unit": null,
+            "status": "Awaiting a phase receipt",
+            "reason": "Counts describe this step’s latest recorded operation. Distinct operations are not added."
+          },
+          {
+            "name": "Read back and verify the correct publication pointer",
+            "done": null,
+            "total": null,
+            "unit": null,
+            "status": "Awaiting a phase receipt",
+            "reason": "Counts describe this step’s latest recorded operation. Distinct operations are not added."
+          }
+        ]
+      }
+    ],
+    "production": {
+      "display_name": "Latest verified owner production",
+      "status": "Authenticated",
+      "summary": "20261210T021121Z-58ead962a0"
+    },
+    "successor": {
+      "display_name": "V16 successor preparation",
+      "status": "Verified current inference; native release checks follow",
+      "summary": "Actual all-cutoff work and preserved T15 contender; no owner main launched."
+    },
+    "current_operation": {
+      "name": "current issue vectors",
+      "unit": "current issue vectors",
+      "status": "RUNNING",
+      "scope": "Latest observed operation only",
+      "done": 0,
+      "total": null,
+      "as_of_utc": "2026-12-10T05:07:23.451189Z"
+    }
+  },
+  "scope": "An immutable snapshot observed during final4 issue binding. It is not current execution progress. Final4 board preparation later completed and the successor qualification is reported separately."
+}
