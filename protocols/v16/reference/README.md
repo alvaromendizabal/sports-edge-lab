@@ -8,7 +8,24 @@ Run the clock tests from the repository root.
 python3 -m unittest discover -s protocols/v16/reference -p 'test_*.py' -v
 ```
 
-The standard-library function accepts one fixture, market and as-known schedule revision at a time. Supply the UTC instants of reconciled, eligible books, and identify which instants have verified native-state evidence. It returns the actual evidence time for each of the five tabs and the single preferred fifteen-minute result. Empty views return `None`. Join each returned time back to the authenticated book and its receipt. Preserve the age, competing-menu evidence and issue time in the owner ledger. The adapter must validate identity, lifecycle, source precision, both sides and the decision’s inputs. The helper operates on the accepted times after that work. [Market rules](../markets.md)
+The standard-library function accepts one fixture, market and as-known schedule revision at a time. Supply the UTC instants of reconciled, eligible books, and identify which instants have verified native-state evidence. It returns the evidence time for each of the eight dashboard views and the preferred fifteen-minute summary. `T5D` means five days and `T5M` means five minutes. Empty views return `None`. Join each returned time back to its authenticated book and receipt. Preserve the age, competing-menu evidence and issue time in the owner ledger. The adapter validates identity, lifecycle, source precision, both sides and the decision’s inputs. [Market rules](../markets.md)
+
+## Add the model comparison to a game page
+
+Use the [offline game panel](pick_panel.py) from the owner’s normal weekly dashboard publisher or implement the same controls in the existing frontend. Link the generated panel from the fixture card. The renderer takes one fixture display record and produces a self-contained HTML page. The initial view shows the top five at every cutoff. Choose a market, a cutoff, all reviewed models or a named model. Switching filters reuses the supplied ballots. The page sends no network requests.
+
+```sh
+python3 protocols/v16/reference/pick_panel.py private-game.json owner-game.html
+```
+
+| Display input | Fields |
+| --- | --- |
+| Fixture | `competition`, `edition`, `scheduled_start` with timezone, and `away` / `home` with name, abbreviation and optional six-digit hex color. Supply an approved, base64-encoded PNG as `logo_png` when available. |
+| Model directory | `models` with a unique display `id`, readable `name`, `family` and an array of approved `feature_groups`. |
+| Market and cutoff | `markets[winner/spread/total][cutoff]`. Each cell can contain `contract`, `quote_time`, `quote_age`, `coverage`, `missing` and `ballots`. Omitted cells are rendered with an explicit gap. Use the eight keys defined in the clock reference. |
+| Model ballot | `model` display ID, `rank`, `leader` when applicable, and the model’s own `pick`, `state` and `issue_time` (or `missing`). Optional `quote_time`, `price_label`, `probability_label` and matched `record` with integer `correct`, `graded`, `kalshi_correct`. Include time zones and preserve each model’s actual clocks. |
+
+The complete input belongs to the private owner dashboard. The output contains every supplied display ballot, including ones currently filtered out. Pass only independently cleared fields and ballots if generating a public edition. The [invented two-model example](test_pick_panel.py) exercises disagreement, a common control and missing cutoffs.
 
 ### Watch a heartbeat before a command finishes
 

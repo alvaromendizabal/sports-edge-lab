@@ -74,7 +74,7 @@ No FBS-involved game is scheduled for 2026-12-09.
 <!-- SHARED_V16_OWNER_PROTOCOL -->
 ## V16 · Sports Edge Lab owner guides
 
-Use the current season schedule to cover every completed and upcoming game. Compare winner, spread and total policies at five pregame cutoffs. Publish the reviewed leaders’ weekly picks and qualify each owner with progress visible in the terminal.
+Cover every completed and upcoming game. Compare winner, spread and total picks from each cutoff’s top five models, from five days to five minutes before the start. The V16 guides define the Kalshi coverage, switchable dashboard, public model summaries and live owner release.
 
 [V16 guide](protocols/v16/README.md) · [Copy a short project prompt](protocols/v16/short-prompts.md) · [Live execution and owner delivery](protocols/v16/execution.md)
 <!-- /SHARED_V16_OWNER_PROTOCOL -->

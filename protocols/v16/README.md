@@ -16,9 +16,9 @@ Use the shared NCAA route for a combined job or a single-division route for an i
 | What the owner should deliver | Where the decision is defined |
 | --- | --- |
 | Every completed game in evaluation and every announced game on the projection board, including postseason | [Owner workflow](master.md) |
-| Five days, one day, one hour, strictly before fifteen minutes and verified exact fifteen minutes. A coverage-first fifteen-minute score chooses exact when available, then the closest earlier observation | [Markets and clocks](markets.md) |
-| Five reviewed contenders per market and cutoff, the model issuing each pick, and an honest measure of progress toward 70% for each market | [Validation and model selection](models.md) |
-| Shareable HTML, every week and fixture, latest picks, original issue clocks, gaps and downloadable evidence | [Dashboard and publication](dashboard.md) |
+| At or before five days, one day, one hour, 45 minutes, 30 minutes and five minutes, plus strictly before and verified exact fifteen minutes. Every fixture is accounted for at every cutoff. The fifteen-minute summary prefers exact, then closest earlier | [Markets and clocks](markets.md) |
+| The top five reviewed models and their picks, matched validation accuracy and feature families at each cutoff, plus access to the other reviewed models | [Validation and model selection](models.md) |
+| An all-cutoffs game view with switchable models, team logos where available, original issue clocks and an export safe for public GitHub | [Dashboard and publication](dashboard.md) |
 | A readable terminal during execution, multicore work, resumable checkpoints and one guarded command for the uploaded owner package | [Execution and release](execution.md) |
 
 V16 governs new work. Use signed returns, issues, registrations and compatible algorithms from earlier versions with their original identities and dates. The V15 masters remain a source of project history. [V15 archive](../v15/README.md)

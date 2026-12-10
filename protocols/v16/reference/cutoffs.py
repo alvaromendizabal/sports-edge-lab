@@ -23,7 +23,7 @@ def select_cutoffs(
     *,
     verified_native_times: Iterable[datetime] = (),
 ) -> dict[str, datetime | None]:
-    """Return UTC evidence instants or None for the five tabs and default view.
+    """Return UTC evidence instants or None for eight views and the T15 summary.
 
     A verified native time attests the actual book state at that instant. Menu
     completeness is a separate property. T15_PREFERRED returns exactly one
@@ -49,7 +49,10 @@ def select_cutoffs(
         "T5D": latest(start - timedelta(days=5)),
         "T1D": latest(start - timedelta(days=1)),
         "T1H": latest(start - timedelta(hours=1)),
+        "T45M": latest(start - timedelta(minutes=45)),
+        "T30M": latest(start - timedelta(minutes=30)),
         "T15_BEFORE": before,
         "T15_EXACT": exact,
+        "T5M": latest(start - timedelta(minutes=5)),
         "T15_PREFERRED": exact if exact is not None else before,
     }
