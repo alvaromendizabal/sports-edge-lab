@@ -2,7 +2,7 @@
 
 Board issued 2026-12-07 10:23 PM PST. 41 fixtures · 6/123 current contract picks · 18 last known · 99 missing.
 
-[Every quote and issue time](upcoming-markets.csv) · [All fixture forecasts](upcoming.csv) · [Verified owner scorecard](../owner-runs/README.md)
+[Every quote and issue time](upcoming-markets.csv) · [All fixture forecasts](upcoming.csv) · Verified owner scorecard (unavailable public artifact; original target: `../owner-runs/README.md`)
 
 Current prices come from The Odds API’s Kalshi feed. The equivalent unit cost is the reciprocal of the provider’s decimal odds. Last-known rows retain their earlier price and original issue time. The provider coverage does not certify a venue-wide optimum.
 

@@ -21,4 +21,4 @@ The 2025 score prior used 2,725 earlier FBS games, and the 2026 prior used 3,659
 
 All 8,276 decisions across the two methods and overlapping target populations were sealed before the settlement join. In a separate test, reversing every eligible settlement left every decision's fingerprint unchanged. Changing the selected and equivalent-strike input prices on a real FBS fixture left the pure neighbor estimate unchanged. The opposing-team integer-margin transformation passed 116 checks.
 
-[All scorecards, matched controls, uncertainty and input fingerprints](results.json) · [Validation tests](validation.json) · [Latest FBS production board](../../current/) · [Original NFL comparison](../../../../../tracks/nfl/current/research/v15-validation-192-20261206/native-curve-study.md)
+[All scorecards, matched controls, uncertainty and input fingerprints](results.json) · [Validation tests](validation.json) · [Latest FBS production board](../../current/) · Original NFL comparison (unavailable public artifact; original target: `../../../../../tracks/nfl/current/research/v15-validation-192-20261206/native-curve-study.md`)

@@ -1,6 +1,6 @@
 # NFL current matchup readiness · November 20, 2026 Pacific
 
-[Current selected outlook](current/index.html) · [Selection and freshness evidence](current/evidence.json) · [Same-cohort newest-fit audit](current/newest_model_comparison.json) · [Exact official-line Circa calculations](current/circa_evidence.json)
+[Current selected outlook](current/index.html) · Selection and freshness evidence (unavailable public artifact; original target: `current/evidence.json`) · Same-cohort newest-fit audit (unavailable public artifact; original target: `current/newest_model_comparison.json`) · Exact official-line Circa calculations (unavailable public artifact; original target: `current/circa_evidence.json`)
 
 **R18 remains the verified selection; the newest R20 fits do not improve it.** All 216 existing new-fit candidates were checked on the exact same 2024/2025/2026 game cohorts, with zero new estimator calls. Their best 50/50 validation scores trail the retained nominees on all seven headline objectives at both T60 and T120. No 2026 label selects a replacement or breaks a validation tie.
 

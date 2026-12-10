@@ -86,7 +86,7 @@ Cover every completed and upcoming game. Compare winner, spread and total picks 
 
 Select the contract with the highest lower payout at T−15. Each competition tracks 70% spread accuracy and 70% total accuracy separately.
 
-**NFL verified repair return · December 6, 2026.** [Current validation scorecard](tracks/nfl/current/research/v15-validation/validation.md) · [Nested challenger validation](tracks/nfl/current/research/v15-validation/frontier-validation.md) · [6:31 p.m. Pacific priced board](tracks/nfl/current/research/v15-validation/basis-weekly-picks.md) · [7:02 p.m. fresh preview rows](tracks/nfl/current/research/v15-validation/fresh-future-previews.csv) · [Earlier December 6 validation edition](tracks/nfl/current/research/v15-validation-20261206/README.md)
+**NFL verified repair return · December 6, 2026.** Current validation scorecard (unavailable public artifact; original target: `tracks/nfl/current/research/v15-validation/validation.md`) · Nested challenger validation (unavailable public artifact; original target: `tracks/nfl/current/research/v15-validation/frontier-validation.md`) · 6:31 p.m. Pacific priced board (unavailable public artifact; original target: `tracks/nfl/current/research/v15-validation/basis-weekly-picks.md`) · 7:02 p.m. fresh preview rows (unavailable public artifact; original target: `tracks/nfl/current/research/v15-validation/fresh-future-previews.csv`) · [Earlier December 6 validation edition](tracks/nfl/current/research/v15-validation-20261206/README.md)
 
 The fixed 191-game validation remains explicitly retrospective and selection-exposed; it is not independent prospective accuracy. Current files preserve held-week controls, registered team-effects, nested challenger aggregates, missing markets, original issue clocks and separate observed-versus-certified populations.
 <!-- /SHARED_V15_OWNER_PROTOCOL -->
@@ -115,11 +115,11 @@ The V14 spread target was the full-game Kalshi line selected at T−15, with bot
 <!-- NFL_V14_CURRENT -->
 ## NFL · 2026 season and December 8–15 picks
 
-[Full-season dashboard](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/) · [This week’s cards and original issue times](tracks/nfl/current/upcoming-game-cards/README.md) · [SHA-256-guarded owner launcher](tracks/nfl/current/research/v15-full-season-20261208/README.md) · [All fixtures and exchange listings](tracks/nfl/current/season-2026/README.md)
+[Full-season dashboard](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/) · This week’s cards and original issue times (unavailable public artifact; original target: `tracks/nfl/current/upcoming-game-cards/README.md`) · SHA-256-guarded owner launcher (unavailable public artifact; original target: `tracks/nfl/current/research/v15-full-season-20261208/README.md`) · All fixtures and exchange listings (unavailable public artifact; original target: `tracks/nfl/current/season-2026/README.md`)
 
 The season view lists all 272 regular-season and 49 preseason games, 13 unassigned postseason slots, 273 exchange-listed games and 12,604 native winner, spread and total contracts. All 79 upcoming games have score projections. The weekly board has 45 paired issues with source and issue clocks. The latest paid sweep priced 28 spreads and totals. Seventeen picks retain their earlier two-sided quotes.
 
-On exact-T−15 contracts, the earlier-settled policies scored 137/191 winners, 103/192 spreads and 111/192 totals. The same-contract shorter-payout controls scored 129/191, 99/192 and 101/192. Both new registered cross-sport comparisons preserved the previous leaders. [Scorecards, missing games and 185 source-register dispositions](tracks/nfl/current/research/v15-full-season-20261208/validation/README.md) · [Production stages and subtotals](tracks/nfl/current/research/v15-full-season-20261208/production-progress/README.md)
+On exact-T−15 contracts, the earlier-settled policies scored 137/191 winners, 103/192 spreads and 111/192 totals. The same-contract shorter-payout controls scored 129/191, 99/192 and 101/192. Both new registered cross-sport comparisons preserved the previous leaders. Scorecards, missing games and 185 source-register dispositions (unavailable public artifact; original target: `tracks/nfl/current/research/v15-full-season-20261208/validation/README.md`) · Production stages and subtotals (unavailable public artifact; original target: `tracks/nfl/current/research/v15-full-season-20261208/production-progress/README.md`)
 <!-- END_NFL_V14_CURRENT -->
 
 <!-- FBS_V14_CURRENT -->
@@ -314,7 +314,7 @@ The [official Circa model cards](https://sports-edge-lab-nfl-current.alv-mendiza
 
 ## NFL Week 11 archive and model audit · November 20, 2026 Pacific
 
-[Previous Week 12 forecast · N188](tracks/nfl/current/archive/n188/index.html) · [Previous Week 12 forecast · N187](tracks/nfl/current/archive/n187/index.html) · [Previous Week 12 forecast — N186](tracks/nfl/current/archive/n186/index.html) · [Archived Week 11 dashboard](tracks/nfl/current/research-history.html) · [Selected evidence](tracks/nfl/current/evidence.json) · [Newest-fit comparison](tracks/nfl/current/newest_model_comparison.json) · [Every Circa side](tracks/nfl/current/circa_evidence.json)
+[Previous Week 12 forecast · N188](tracks/nfl/current/archive/n188/index.html) · [Previous Week 12 forecast · N187](tracks/nfl/current/archive/n187/index.html) · [Previous Week 12 forecast — N186](tracks/nfl/current/archive/n186/index.html) · [Archived Week 11 dashboard](tracks/nfl/current/research-history.html) · Selected evidence (unavailable public artifact; original target: `tracks/nfl/current/evidence.json`) · Newest-fit comparison (unavailable public artifact; original target: `tracks/nfl/current/newest_model_comparison.json`) · Every Circa side (unavailable public artifact; original target: `tracks/nfl/current/circa_evidence.json`)
 
 The responsive dashboard covers all **11 Sunday, November 22 games plus Monday**, with probability, margin and total, 24 official Circa sides, metric-specific model scorecards, four game phone cards and two Circa phone cards. The usable matchup snapshot retains **November 16 inputs** and the models selected in the **R18 return**. Current T60 matchup inputs are unqualified and remain blank.
 

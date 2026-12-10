@@ -18,7 +18,7 @@ The target is kickoff minus **900 seconds**. Winner has no payout filter. Spread
 
 **Full-season accuracy remains unavailable:** 272 known regular-season fixtures are visible, with 180 completed and 92 future or unfinished at the evidence time. Independent postseason census remains unresolved. The season label remains 2026 through the 2027 postseason. Earlier 179/180-game studies retain their original targets.
 
-[All 816 game–market rows](all-games.csv) · [Selected leader metrics and uncertainty](selected-leaders.csv) · [Full summary](summary.json) · [HTML dashboard source](index.html)
+All 816 game–market rows (unavailable public artifact; original target: `all-games.csv`) · Selected leader metrics and uncertainty (unavailable public artifact; original target: `selected-leaders.csv`) · Full summary (unavailable public artifact; original target: `summary.json`) · [HTML dashboard source](index.html)
 
 ## Today and next week: December 6–13
 
@@ -54,7 +54,7 @@ The target is kickoff minus **900 seconds**. Winner has no payout filter. Spread
 | New York Giants at Seattle Seahawks | 2026-12-13 01:10 PM PST | SCHEDULED | No authenticated picks |
 | Buffalo Bills at Green Bay Packers | 2026-12-13 05:05 PM PST | SCHEDULED | No authenticated picks |
 
-[Calendar board: 81 market rows](dec6-13-board.csv) · [Strict next-168-hour export: 16 future games](next-168-hours.csv)
+Calendar board: 81 market rows (unavailable public artifact; original target: `dec6-13-board.csv`) · Strict next-168-hour export: 16 future games (unavailable public artifact; original target: `next-168-hours.csv`)
 
 Current-target measured trials: winner 16, spread 20, total 8. Prior-program search exposure of 96 and 3,338 trials remains preserved. Frozen historical and sport-plus-market roles are unavailable. Descriptive 95% Wilson intervals are not adjusted for selection. Overfitting the completed season does not establish forward accuracy.
 

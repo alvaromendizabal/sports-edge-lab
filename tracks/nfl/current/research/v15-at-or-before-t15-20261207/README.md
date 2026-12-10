@@ -19,7 +19,7 @@ Within a snapshot, the spread and total selectors maximize the smaller gross pay
 
 The 2025 comparison replays a model trained on 2024 games. Its 217 native exact grades comprise 138 winners, 47 spreads and 32 totals. A further 48 spreads and 48 totals use subscription snapshots. The 2026 incumbent selected among 320 winner, 400 spread and 160 total policies. Its 39 weekly locks use earlier-week outcomes settled before the first eligible held decision. Changed or missing registered inputs use the fixed market fallback. The incumbent and challenger families had been reviewed during 2026, so this is retrospective chronological validation. The 70% column gives the additional correct decisions required at the observed denominator.
 
-[Registered scores and uncertainty](validation.csv) · [Weekly decision and settlement clocks](registered-weekly-freezes.csv)
+Registered scores and uncertainty (unavailable public artifact; original target: `validation.csv`) · Weekly decision and settlement clocks (unavailable public artifact; original target: `registered-weekly-freezes.csv`)
 
 ## Exact-T−15 verification
 
@@ -34,7 +34,7 @@ The 2025 comparison replays a model trained on 2024 games. Its 217 native exact 
 
 An exact observed grade has an authenticated native market state at the precise cutoff. Certified spread and total grades also establish that no competing eligible native line beat the selected pair. The 2026 observed contracts were all available at the precise reference. The 2025 combined rows include earlier observations. Exact counts are subsets of the registered population.
 
-[Exact verification, counts and matched controls](exact-native-verification.csv)
+Exact verification, counts and matched controls (unavailable public artifact; original target: `exact-native-verification.csv`)
 
 ## Subscription observations
 
@@ -42,14 +42,14 @@ The independent source calculation uses The Odds API with Kalshi as the sole boo
 
 All 483 signed subscription grades came from earlier snapshots; none was exactly at T−15. Median offsets before the cutoff were 263 seconds for 2025 and 264 seconds for 2026. The oldest qualifying 2026 frame was 259,464 seconds earlier. In the Arizona–Chargers fixture, the available older frame preceded its archived official schedule witness, so the provider comparison has no grade. These source-only counts overlap the combined study.
 
-[Subscription-only counts, controls and offsets](subscription-comparison.csv)
+Subscription-only counts, controls and offsets (unavailable public artifact; original target: `subscription-comparison.csv`)
 
 ## Every fixture and original clock
 
 The season ledgers cover all 2,286 game-market combinations once. They show the actual observation and market update when available, original forecast and weekly freeze clocks, exact and certified coverage, model and control decisions, and each missing-evidence reason. A retained native state can verify the precise cutoff even when the timestamp of the last exchange update is unavailable. A historical reprice has no original contract-pick issuance clock.
 
-[2024 fixtures and gaps](coverage-2024.csv) · [2025 fixtures and gaps](coverage-2025.csv) · [2026 fixtures and gaps](coverage-2026.csv)
+2024 fixtures and gaps (unavailable public artifact; original target: `coverage-2024.csv`) · 2025 fixtures and gaps (unavailable public artifact; original target: `coverage-2025.csv`) · 2026 fixtures and gaps (unavailable public artifact; original target: `coverage-2026.csv`)
 
 The original independent forward cohort has 45 commitments across 15 games, with zero settled binary grades in this verified return. A separate comparison for Dallas at Seattle reconciled previously issued picks to the strict pre-cutoff snapshot. The 00:55:36 UTC provider snapshot preceded the 01:00:00 UTC cutoff by 264 seconds. Both the saved-law and frozen-leader issues at 00:53:49.737988 UTC matched the selected spread and total tickers. These two pending targets add zero historical grades.
 
-[Original forward issue ledger](independent-forward.csv) · [Dallas–Seattle pending target and original issues](pending-dallas-seattle.csv) · [Archived nearest-snapshot result](../v15-odds-api-nearest-pregame-20261207/README.md) · [Current game cards](../../upcoming-game-cards/README.md)
+Original forward issue ledger (unavailable public artifact; original target: `independent-forward.csv`) · Dallas–Seattle pending target and original issues (unavailable public artifact; original target: `pending-dallas-seattle.csv`) · [Archived nearest-snapshot result](../v15-odds-api-nearest-pregame-20261207/README.md) · Current game cards (unavailable public artifact; original target: `../../upcoming-game-cards/README.md`)

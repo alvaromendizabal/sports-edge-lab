@@ -11,4 +11,4 @@ This result tests the added decision rule on later weeks. The source policies an
 
 Registration SHA-256 `5af45c5d53418f2219707141be64431883364f7dde7a87884dbb090608589fce`. Frozen source SHA-256 `43dc70145e511396c369cfe5d49d9ea151318e9fa2f337d94accf37264af46f2`.
 
-[Validation scorecard](../../../tracks/nfl/current/research/v15-validation-20261206/README.md) · [Fixture coverage](../../../tracks/nfl/current/research/v15-validation-20261206/all-fixtures.csv) · [Picks and T−15 deadlines](../../../tracks/nfl/current/research/v15-validation-20261206/upcoming.md).
+[Validation scorecard](../../../tracks/nfl/current/research/v15-validation-20261206/README.md) · Fixture coverage (unavailable public artifact; original target: `../../../tracks/nfl/current/research/v15-validation-20261206/all-fixtures.csv`) · Picks and T−15 deadlines (unavailable public artifact; original target: `../../../tracks/nfl/current/research/v15-validation-20261206/upcoming.md`).

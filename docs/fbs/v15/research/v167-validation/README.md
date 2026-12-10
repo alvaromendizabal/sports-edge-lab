@@ -35,6 +35,6 @@ Even without the identity of the best-priced strike, the result of a fixed forec
 
 ## Pregame publication
 
-All 41 named games have winner, signed spread and total forecasts using their saved football score distributions at the available DraftKings main lines. Each row includes both source and issue clocks, model identity, push probability and projected score. The same board shows the seven participant slots. [All 123 picks](/alvaromendizabal/sports-edge-lab/blob/main/docs/fbs/v15/forward/pregame-20261207T235439Z-draftkings/README.md) · [Native Kalshi week](../../forward/week.md)
+All 41 named games have winner, signed spread and total forecasts using their saved football score distributions at the available DraftKings main lines. Each row includes both source and issue clocks, model identity, push probability and projected score. The same board shows the seven participant slots. All 123 picks (unavailable public artifact; original target: `/alvaromendizabal/sports-edge-lab/blob/main/docs/fbs/v15/forward/pregame-20261207T235439Z-draftkings/README.md`) · [Native Kalshi week](../../forward/week.md)
 
 [Refreshed 41-game board with exact quote and issue clocks](../../forward/pregame-20261208T000239Z/README.md) · [79-entry transfer audit](final-audit/README.md) · [Native event and settlement reconciliation](final-audit/native-source-reconciliation.md) · [Source-level reproduction guide](book-conference/reproduce/README.md)

@@ -66,4 +66,4 @@ Next scheduled T−15 is Tue Dec 8, 3:45 PM Pacific for James Madison at Liberty
 
 [Eight-day board and original issue clocks](week.csv) · [Full fixture ledger](fixtures.csv.gz) · [Native contract examples](target_examples.json) · [Historical validation](https://github.com/alvaromendizabal/sports-edge-lab/tree/main/docs/ncaa/v15/research) · [Both competitions](https://github.com/alvaromendizabal/sports-edge-lab/tree/main/docs/ncaa/v15/current)
 
-[Five reviewed policies for each market](reviewed-top-five.csv) · [Issued selections, decision times and missing inputs](reviewed-board.csv) · [Every reviewed grade](reviewed-grades.csv.gz)
+[Five reviewed policies for each market](reviewed-top-five.csv) · [Issued selections, decision times and missing inputs](reviewed-board.csv) · Every reviewed grade (unavailable public artifact; original target: `reviewed-grades.csv.gz`)
