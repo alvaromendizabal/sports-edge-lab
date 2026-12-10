@@ -44,10 +44,10 @@ No FBS-involved game is scheduled for 2026-12-09.
 
 | Game | T−15 Pacific | Winner | Spread | Total | Issue |
 |---|---|---|---|---|---|
-| Navy vs Army | Dec 12, 11:45 AM PST | Navy Midshipmen — · quoted Dec 09 16:34:20 PST · issued Dec 09 16:34:45 PST | Army Black Knights +2.5 — · quoted Dec 09 16:34:20 PST · issued Dec 09 16:34:45 PST | Over 37.5 — · quoted Dec 09 16:34:20 PST · issued Dec 09 16:34:45 PST | Pending |
-| Kennesaw State vs Tulsa | Dec 15, 02:15 PM PST | Tulsa Golden Hurricane — · quoted Dec 09 16:34:20 PST · issued Dec 09 16:34:45 PST | Tulsa Golden Hurricane -6.5 — · quoted Dec 09 16:34:20 PST · issued Dec 09 16:34:45 PST | Over 53.5 — · quoted Dec 09 16:34:20 PST · issued Dec 09 16:34:45 PST | Pending |
-| Buffalo vs North Texas | Dec 15, 05:45 PM PST | North Texas Mean Green — · quoted Dec 09 16:34:20 PST · issued Dec 09 16:34:45 PST | North Texas Mean Green -11.5 — · quoted Dec 09 16:34:20 PST · issued Dec 09 16:34:45 PST | Under 58.5 — · quoted Dec 09 16:34:20 PST · issued Dec 09 16:34:45 PST | Pending |
-| South Alabama vs Fresno State | Dec 16, 04:15 PM PST | Fresno State Bulldogs — · quoted Dec 09 16:34:20 PST · issued Dec 09 16:34:45 PST | no reported live pair; no two-sided Kalshi price with a frozen issue is available | no reported live pair; no two-sided Kalshi price with a frozen issue is available | Pending |
+| Navy vs Army | Dec 12, 11:45 AM PST | Navy 50.9% · quoted Dec 08 09:33:15 PST · issued Dec 08 09:33:51 PST | Army +1.5 51.2% · quoted Dec 08 09:33:15 PST · issued Dec 08 09:33:51 PST | Over 37.5 81.9% · quoted Dec 08 09:33:15 PST · issued Dec 08 09:33:51 PST | The Odds API / Kalshi |
+| Kennesaw State vs Tulsa | Dec 15, 02:15 PM PST | Kennesaw State 53.7% · quoted Dec 08 09:33:15 PST · issued Dec 08 09:33:51 PST | no reported live pair; no two-sided Kalshi price with a frozen issue is available | no reported live pair; no two-sided Kalshi price with a frozen issue is available | The Odds API / Kalshi |
+| Buffalo vs North Texas | Dec 15, 05:45 PM PST | Buffalo 53.7% · quoted Dec 08 09:33:15 PST · issued Dec 08 09:33:51 PST | no reported live pair; no two-sided Kalshi price with a frozen issue is available | no reported live pair; no two-sided Kalshi price with a frozen issue is available | The Odds API / Kalshi |
+| South Alabama vs Fresno State | Dec 16, 04:15 PM PST | South Alabama 58.5% · quoted Dec 08 09:33:15 PST · issued Dec 08 09:33:51 PST | no reported live pair; no two-sided Kalshi price with a frozen issue is available | no reported live pair; no two-sided Kalshi price with a frozen issue is available | The Odds API / Kalshi |
 
 **Six registered V160 challenger methods** · Best of six registered challengers on held-out games. The choice among the six uses 2026 validation outcomes.
 
