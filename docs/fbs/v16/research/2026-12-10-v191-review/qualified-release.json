@@ -1,0 +1,281 @@
+{
+  "board_publication_recovery": {
+    "calculation_reused": true,
+    "committed_utc": "2026-12-10T22:01:00.594389+00:00",
+    "edition_timestamp_scope": "Original saved preparation/edition timestamp; actual successful recovery is recorded separately",
+    "fresh_market_acquisition": false,
+    "issue_clock_preserved": true,
+    "new_model_inference": false,
+    "original_preparation_executable_sha256": "a009fe1c4d0ff95d7b353a7bb426b0202221df32a96a2883eec04b7317ff794e",
+    "original_publication_attempt_utc": "2026-12-10T21:15:41.724528+00:00",
+    "readback_utc": "2026-12-10T22:01:08.167568+00:00",
+    "recovery_executable_sha256": "76b6581f6f1c3e5569ede0e2ad17f5fedfbffd2784c6ec497bd1e029847b5943",
+    "recovery_started_utc": "2026-12-10T22:00:04.663027+00:00",
+    "status": "PASS_VERIFIED_SAVED_BOARD_PUBLICATION_RECOVERY"
+  },
+  "cases": [
+    {
+      "case": "warm-integrity",
+      "elapsed_seconds": 7.801,
+      "exit": 0,
+      "expected_exit": [
+        0
+      ],
+      "first_output_seconds": 0.001,
+      "heartbeat_interval_gate": "PASS",
+      "heartbeat_samples": 3,
+      "observed_stream_growth_before_exit": false,
+      "post_exit_current_progress_verified": null,
+      "status": "PASS"
+    },
+    {
+      "case": "missing-local-s3",
+      "elapsed_seconds": 16.611,
+      "exit": 0,
+      "expected_exit": [
+        0
+      ],
+      "first_output_seconds": 0.001,
+      "heartbeat_interval_gate": "PASS",
+      "heartbeat_samples": 4,
+      "observed_stream_growth_before_exit": false,
+      "post_exit_current_progress_verified": null,
+      "status": "PASS"
+    },
+    {
+      "case": "damaged-local-s3",
+      "elapsed_seconds": 15.414,
+      "exit": 0,
+      "expected_exit": [
+        0
+      ],
+      "first_output_seconds": 0.002,
+      "heartbeat_interval_gate": "PASS",
+      "heartbeat_samples": 4,
+      "observed_stream_growth_before_exit": false,
+      "post_exit_current_progress_verified": null,
+      "status": "PASS"
+    },
+    {
+      "case": "preauth-quiet",
+      "elapsed_seconds": 24.376,
+      "exit": 0,
+      "expected_exit": [
+        0
+      ],
+      "first_output_seconds": 0.001,
+      "heartbeat_interval_gate": "PASS",
+      "heartbeat_samples": 5,
+      "observed_stream_growth_before_exit": true,
+      "post_exit_current_progress_verified": null,
+      "status": "PASS"
+    },
+    {
+      "case": "bad-digest",
+      "elapsed_seconds": 2.271,
+      "exit": 1,
+      "expected_exit": [
+        1
+      ],
+      "first_output_seconds": 0.002,
+      "heartbeat_interval_gate": "PASS",
+      "heartbeat_samples": 3,
+      "observed_stream_growth_before_exit": false,
+      "post_exit_current_progress_verified": null,
+      "status": "PASS"
+    },
+    {
+      "case": "before-initialization",
+      "elapsed_seconds": 2.173,
+      "exit": 1,
+      "expected_exit": [
+        1
+      ],
+      "first_output_seconds": 0.001,
+      "heartbeat_interval_gate": "PASS",
+      "heartbeat_samples": 3,
+      "observed_stream_growth_before_exit": false,
+      "post_exit_current_progress_verified": null,
+      "status": "PASS"
+    },
+    {
+      "case": "child-failure",
+      "elapsed_seconds": 2.315,
+      "exit": 7,
+      "expected_exit": [
+        7
+      ],
+      "first_output_seconds": 0.001,
+      "heartbeat_interval_gate": "PASS",
+      "heartbeat_samples": 3,
+      "observed_stream_growth_before_exit": false,
+      "post_exit_current_progress_verified": true,
+      "status": "PASS"
+    },
+    {
+      "case": "one-worker-quiet",
+      "elapsed_seconds": 26.518,
+      "exit": 0,
+      "expected_exit": [
+        0
+      ],
+      "first_output_seconds": 0.001,
+      "heartbeat_interval_gate": "PASS",
+      "heartbeat_samples": 5,
+      "observed_stream_growth_before_exit": true,
+      "post_exit_current_progress_verified": true,
+      "status": "PASS"
+    },
+    {
+      "case": "interrupted",
+      "elapsed_seconds": 2.315,
+      "exit": 75,
+      "expected_exit": [
+        75
+      ],
+      "first_output_seconds": 0.001,
+      "heartbeat_interval_gate": "PASS",
+      "heartbeat_samples": 3,
+      "observed_stream_growth_before_exit": false,
+      "post_exit_current_progress_verified": null,
+      "status": "PASS"
+    },
+    {
+      "case": "resumed",
+      "elapsed_seconds": 2.219,
+      "exit": 0,
+      "expected_exit": [
+        0
+      ],
+      "first_output_seconds": 0.001,
+      "heartbeat_interval_gate": "PASS",
+      "heartbeat_samples": 3,
+      "observed_stream_growth_before_exit": false,
+      "post_exit_current_progress_verified": null,
+      "status": "PASS"
+    },
+    {
+      "case": "warm-checkpoints",
+      "elapsed_seconds": 2.328,
+      "exit": 0,
+      "expected_exit": [
+        0
+      ],
+      "first_output_seconds": 0.001,
+      "heartbeat_interval_gate": "PASS",
+      "heartbeat_samples": 3,
+      "observed_stream_growth_before_exit": false,
+      "post_exit_current_progress_verified": null,
+      "status": "PASS"
+    },
+    {
+      "case": "held-existing-owner-lock",
+      "elapsed_seconds": 5.756,
+      "exit": 73,
+      "expected_exit": [
+        73
+      ],
+      "first_output_seconds": 0.001,
+      "heartbeat_interval_gate": "PASS",
+      "heartbeat_samples": 3,
+      "observed_stream_growth_before_exit": false,
+      "post_exit_current_progress_verified": null,
+      "status": "PASS"
+    },
+    {
+      "case": "actual-owner-budget",
+      "elapsed_seconds": 9.11,
+      "exit": 1,
+      "expected_exit": [
+        1
+      ],
+      "first_output_seconds": 0.001,
+      "heartbeat_interval_gate": "PASS",
+      "heartbeat_samples": 3,
+      "observed_stream_growth_before_exit": false,
+      "post_exit_current_progress_verified": null,
+      "status": "PASS"
+    },
+    {
+      "case": "terminated-child",
+      "elapsed_seconds": 7.064,
+      "exit": -15,
+      "expected_exit": [
+        -15
+      ],
+      "first_output_seconds": 0.001,
+      "heartbeat_interval_gate": "PASS",
+      "heartbeat_samples": 3,
+      "observed_stream_growth_before_exit": false,
+      "post_exit_current_progress_verified": null,
+      "status": "PASS"
+    },
+    {
+      "case": "full-cold-resume-warm",
+      "elapsed_seconds": 593.341,
+      "exit": 0,
+      "expected_exit": [
+        0
+      ],
+      "first_output_seconds": 0.001,
+      "heartbeat_interval_gate": "PASS",
+      "heartbeat_samples": 62,
+      "observed_stream_growth_before_exit": false,
+      "post_exit_current_progress_verified": true,
+      "status": "PASS"
+    }
+  ],
+  "current_issue_utc": "2026-12-10T21:13:05.742939+00:00",
+  "dashboard": "https://sports-edge-lab-fbs.alv-mendizabal.chatgpt.site/",
+  "executable_bytes": 785463618,
+  "executable_sha256": "76b6581f6f1c3e5569ede0e2ad17f5fedfbffd2784c6ec497bd1e029847b5943",
+  "git_publication_regression": {
+    "checks": 12,
+    "git_version": "git version 2.43.0",
+    "inherited_missing_blobs_after": 5,
+    "inherited_missing_blobs_before": 5,
+    "network_calls": 0,
+    "new_missing_or_corrupt_blobs_rejected": true,
+    "owner_main_started": false,
+    "parent_and_unapproved_paths_preserved": true,
+    "status": "PASS"
+  },
+  "independent_graded": 0,
+  "installation_receipt_sha256": "6e70633cec7a6e58d4227e739a45e59518ac94fd89b12da9cd232112825feb9f",
+  "launcher_bytes": 38871,
+  "launcher_sha256": "18a885c8281b9d5c5740e24c54cf66a1d08689e9bea8642e22923f780d45922c",
+  "main_max_compute_cost_usd": 200,
+  "main_max_wall_minutes": 1440,
+  "main_worker_ceiling": 42,
+  "normal_qualification_report_sha256": "477cb22b469193ec67a1542474d0bf6f4ee4300ba7bff064e91c70462df8ad4f",
+  "owner_launches_main": true,
+  "owner_started": false,
+  "post_exit_current_progress_gates": 3,
+  "prior_completed_owner": {
+    "completed_utc": "2026-12-10T19:44:57.285792+00:00",
+    "owner_return_digest": "7667e5ceeb48ef20062cb7060f29109d45d74affda084ab08187f76d1587cc37",
+    "run_id": "e93a8c26f0e94483884e662ff9979d5b",
+    "status": "VERIFIED_COMPLETED",
+    "version": 190
+  },
+  "production_markers_unchanged": true,
+  "public_data_sha256": "bf65692a28474f2d06077d7dff0686d5caf14365cf6aa23b08330a5cbc1e2983",
+  "public_edition": "docs/fbs/v16/editions/ed4aeb9badf79d640a60ae07d2b4a473e6569de5cd3c14b681e4a337150f7126/",
+  "qualification_certificate_sha256": "66dc82c0a2988f8bee2bf2e15ecc7ece7415d87268dde696d569d4bdfa7fdc99",
+  "qualification_exit": 0,
+  "qualification_gates": 15,
+  "qualified": true,
+  "qualified_utc": "2026-12-10T21:59:08.001856+00:00",
+  "registered_new": 184,
+  "registered_prior": 380,
+  "registered_total": 564,
+  "registration_sha256": "5bf6bf942b20229f14e55c0d28044f62362a4ec568d3bb6193f88366b99c0336",
+  "registry_sha256": "5f41966aee08347d2b258d009da8048b02fd73ca2fe908b86698af4f37522739",
+  "release": "V191",
+  "runtime_sha256": "cd43cdbc52d7b28d008c4a7c10a93116eee7be297315118ddaf243b97ce1949f",
+  "schema": "fbs.v191.public-qualified-release.v1",
+  "scientific_verification_sha256": "29bb98f78f257c83d362f4fe567f3fa1d0e4056ca4c1e1fa6547786e221f127c",
+  "selection_exposed": true,
+  "source_board_commit": "6d98f2828540f634d028e885bcca2160b00c8bbb",
+  "source_checked_utc": "2026-12-10T21:07:16.584422+00:00"
+}

@@ -1,0 +1,46 @@
+cutoff,rank,policy_ref,policy_name,correct,graded,matched_kalshi,selection_exposed,independent_graded
+t5d,1,policy-49dc5cc179a3,Tree-ensemble policy · 79A3,614,826,False,True,0
+t5d,2,policy-6f5efaf28ea9,Tree-ensemble policy · 8EA9,613,826,False,True,0
+t5d,3,policy-20f60f3432d9,Linear football policy · 32D9,612,826,False,True,0
+t5d,4,policy-71973102a9e2,Tree-ensemble policy · A9E2,612,826,False,True,0
+t5d,5,policy-ccda0c59735a,Linear football policy · 735A,611,826,False,True,0
+t1d,1,policy-6f5efaf28ea9,Tree-ensemble policy · 8EA9,670,892,False,True,0
+t1d,2,policy-49dc5cc179a3,Tree-ensemble policy · 79A3,667,892,False,True,0
+t1d,3,policy-71973102a9e2,Tree-ensemble policy · A9E2,664,892,False,True,0
+t1d,4,policy-e0fa2cc56562,Linear football policy · 6562,663,892,False,True,0
+t1d,5,policy-20f60f3432d9,Linear football policy · 32D9,662,892,False,True,0
+t1h,1,policy-140360e8b6b7,Tree-ensemble policy · B6B7,701,901,False,True,0
+t1h,2,policy-13b4a9163afe,Tree-ensemble policy · 3AFE,700,901,False,True,0
+t1h,3,policy-76ff1578c0e3,Tree-ensemble policy · C0E3,700,901,False,True,0
+t1h,4,policy-74cacf9d7203,Tree-ensemble policy · 7203,700,901,False,True,0
+t1h,5,policy-cbd39637cfec,Tree-ensemble policy · CFEC,699,901,False,True,0
+t45m,1,policy-13b4a9163afe,Tree-ensemble policy · 3AFE,701,901,False,True,0
+t45m,2,policy-140360e8b6b7,Tree-ensemble policy · B6B7,701,901,False,True,0
+t45m,3,policy-76ff1578c0e3,Tree-ensemble policy · C0E3,700,901,False,True,0
+t45m,4,policy-74cacf9d7203,Tree-ensemble policy · 7203,699,901,False,True,0
+t45m,5,policy-99c4f0a43bd5,Tree-ensemble policy · 3BD5,699,901,False,True,0
+t30m,1,policy-13b4a9163afe,Tree-ensemble policy · 3AFE,701,901,False,True,0
+t30m,2,policy-140360e8b6b7,Tree-ensemble policy · B6B7,701,901,False,True,0
+t30m,3,policy-76ff1578c0e3,Tree-ensemble policy · C0E3,700,901,False,True,0
+t30m,4,policy-74cacf9d7203,Tree-ensemble policy · 7203,699,901,False,True,0
+t30m,5,policy-99c4f0a43bd5,Tree-ensemble policy · 3BD5,699,901,False,True,0
+before15,1,policy-13b4a9163afe,Tree-ensemble policy · 3AFE,701,901,False,True,0
+before15,2,policy-140360e8b6b7,Tree-ensemble policy · B6B7,701,901,False,True,0
+before15,3,policy-76ff1578c0e3,Tree-ensemble policy · C0E3,700,901,False,True,0
+before15,4,policy-74cacf9d7203,Tree-ensemble policy · 7203,699,901,False,True,0
+before15,5,policy-99c4f0a43bd5,Tree-ensemble policy · 3BD5,699,901,False,True,0
+exact,1,policy-13b4a9163afe,Tree-ensemble policy · 3AFE,701,901,False,True,0
+exact,2,policy-140360e8b6b7,Tree-ensemble policy · B6B7,701,901,False,True,0
+exact,3,policy-76ff1578c0e3,Tree-ensemble policy · C0E3,700,901,False,True,0
+exact,4,policy-74cacf9d7203,Tree-ensemble policy · 7203,699,901,False,True,0
+exact,5,policy-99c4f0a43bd5,Tree-ensemble policy · 3BD5,699,901,False,True,0
+t5m,1,policy-13b4a9163afe,Tree-ensemble policy · 3AFE,701,901,False,True,0
+t5m,2,policy-140360e8b6b7,Tree-ensemble policy · B6B7,701,901,False,True,0
+t5m,3,policy-76ff1578c0e3,Tree-ensemble policy · C0E3,700,901,False,True,0
+t5m,4,policy-74cacf9d7203,Tree-ensemble policy · 7203,699,901,False,True,0
+t5m,5,policy-99c4f0a43bd5,Tree-ensemble policy · 3BD5,699,901,False,True,0
+preferred15,1,policy-13b4a9163afe,Tree-ensemble policy · 3AFE,701,901,False,True,0
+preferred15,2,policy-140360e8b6b7,Tree-ensemble policy · B6B7,701,901,False,True,0
+preferred15,3,policy-76ff1578c0e3,Tree-ensemble policy · C0E3,700,901,False,True,0
+preferred15,4,policy-74cacf9d7203,Tree-ensemble policy · 7203,699,901,False,True,0
+preferred15,5,policy-99c4f0a43bd5,Tree-ensemble policy · 3BD5,699,901,False,True,0

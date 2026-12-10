@@ -1,0 +1,9 @@
+cohort,cutoff,market,prior_graded,current_graded,prior_model_correct,current_model_correct,prior_kalshi_correct,current_kalshi_correct,prior_policy_ref,current_policy_ref,counts_scope
+primary,t1d,spread,890,890,499,501,481,481,policy-eca6f01950f9,policy-d94f1f43d238,"Identical sealed targets, native controls and full matched denominators"
+primary,t1h,spread,899,899,524,524,514,514,policy-9ff1fb85bfe1,policy-7a0d22e0b7a8,"Identical sealed targets, native controls and full matched denominators"
+primary,t1h,total,899,899,491,491,469,469,policy-7ccf404e79bd,policy-80008b593442,"Identical sealed targets, native controls and full matched denominators"
+primary,t1h,winner,841,841,649,650,644,644,policy-bc1159c01c22,policy-7c911ffa3681,"Identical sealed targets, native controls and full matched denominators"
+primary,t45m,winner,841,841,649,650,644,644,policy-bc1159c01c22,policy-7c911ffa3681,"Identical sealed targets, native controls and full matched denominators"
+primary,t5m,total,901,901,475,480,448,448,policy-ee4f2c40d34f,policy-8837cca5cf83,"Identical sealed targets, native controls and full matched denominators"
+primary,preferred15,total,901,901,486,489,447,447,policy-4610e2576413,policy-a080de72b52b,"Identical sealed targets, native controls and full matched denominators"
+opposing_yes,t5d,winner,675,675,511,511,509,509,policy-c97fe22f8415,policy-2bf8382fad06,"Identical sealed targets, native controls and full matched denominators"
