@@ -1,0 +1,10 @@
+cutoff,official_finals,winner_native_pairs,winner_missing_native_pair,winner_kalshi_correct,spread_native_pairs,spread_missing_native_pair,spread_kalshi_correct,total_native_pairs,total_missing_native_pair,total_kalshi_correct,winner_opposing_yes_only,winner_any_form_pairs,winner_no_either_pair,winner_opposing_yes_pairs,winner_secondary_coverage_view
+t5d,901,0,901,0,549,352,286,647,254,313,674,674,227,674,t5d
+t1d,901,830,71,631,890,11,481,890,11,462,47,877,24,749,t1d
+t1h,901,841,60,644,899,2,514,899,2,469,47,888,13,759,t1h
+t45m,901,841,60,644,899,2,498,899,2,458,47,888,13,759,t45m
+t30m,901,841,60,646,899,2,503,899,2,458,47,888,13,759,t30m
+before15,901,841,60,646,900,1,506,900,1,453,48,889,12,761,before15
+exact,901,816,85,620,897,4,458,892,9,444,0,816,85,0,exact
+t5m,901,852,49,654,901,0,461,901,0,448,38,890,11,761,t5m
+preferred15,901,852,49,654,901,0,460,901,0,447,38,890,11,761,before15
