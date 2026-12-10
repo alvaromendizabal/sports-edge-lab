@@ -1,19 +1,19 @@
 # FBS pregame picks
 
-December 9 through December 16, 2026 Pacific. The Odds API checked Kalshi markets at 2026-12-09 23:50:04 UTC.
+December 9 through December 16, 2026 Pacific. The Odds API checked Kalshi markets at 2026-12-10 00:10:25 UTC.
 
 | Fixture | Market | Pick | Probability | Gross payout | Quote (UTC) | Issue (UTC) | Status |
 |---|---|---|---:|---:|---|---|---|
-| Navy at Army | Winner | Navy Midshipmen | 55.37% | 1.75× | Dec 09 23:49:47 | Dec 09 23:50:27 | live pair |
-| Navy at Army | Spread | Army Black Knights +2.5 | 65.53% | 2.00× | Dec 09 23:49:47 | Dec 09 23:50:27 | live pair |
-| Navy at Army | Total | Over 37.5 | — | 2.04× | Dec 09 23:49:47 | Dec 09 23:50:27 | live pair |
-| Kennesaw State at Tulsa | Winner | Tulsa Golden Hurricane | 67.66% | 1.37× | Dec 09 23:49:47 | Dec 09 23:50:27 | live pair |
-| Kennesaw State at Tulsa | Spread | Tulsa Golden Hurricane -6.5 | 53.92% | 1.82× | Dec 09 23:49:47 | Dec 09 23:50:27 | live pair |
-| Kennesaw State at Tulsa | Total | Over 53.5 | — | 1.92× | Dec 09 23:49:47 | Dec 09 23:50:27 | live pair |
-| Buffalo at North Texas | Winner | North Texas Mean Green | 76.87% | 1.25× | Dec 09 23:49:47 | Dec 09 23:50:27 | live pair |
-| Buffalo at North Texas | Spread | North Texas Mean Green -11.5 | 51.91% | 1.89× | Dec 09 23:49:47 | Dec 09 23:50:27 | live pair |
-| Buffalo at North Texas | Total | Under 58.5 | — | 1.89× | Dec 09 23:49:47 | Dec 09 23:50:27 | live pair |
-| South Alabama at Fresno State | Winner | Fresno State Bulldogs | 61.19% | 1.54× | Dec 09 23:49:47 | Dec 09 23:50:27 | live pair |
+| Navy at Army | Winner | Navy Midshipmen | 55.37% | 1.75× | Dec 10 00:10:19 | Dec 10 00:10:47 | live pair |
+| Navy at Army | Spread | Army Black Knights +2.5 | 65.53% | 2.00× | Dec 10 00:10:19 | Dec 10 00:10:47 | live pair |
+| Navy at Army | Total | Over 37.5 | — | 2.04× | Dec 10 00:10:19 | Dec 10 00:10:47 | live pair |
+| Kennesaw State at Tulsa | Winner | Tulsa Golden Hurricane | 67.66% | 1.37× | Dec 10 00:10:19 | Dec 10 00:10:47 | live pair |
+| Kennesaw State at Tulsa | Spread | Tulsa Golden Hurricane -6.5 | 53.92% | 1.82× | Dec 10 00:10:19 | Dec 10 00:10:47 | live pair |
+| Kennesaw State at Tulsa | Total | Over 53.5 | — | 1.92× | Dec 10 00:10:19 | Dec 10 00:10:47 | live pair |
+| Buffalo at North Texas | Winner | North Texas Mean Green | 76.87% | 1.25× | Dec 10 00:10:19 | Dec 10 00:10:47 | live pair |
+| Buffalo at North Texas | Spread | North Texas Mean Green -11.5 | 51.91% | 1.89× | Dec 10 00:10:19 | Dec 10 00:10:47 | live pair |
+| Buffalo at North Texas | Total | Under 58.5 | — | 1.89× | Dec 10 00:10:19 | Dec 10 00:10:47 | live pair |
+| South Alabama at Fresno State | Winner | Fresno State Bulldogs | 61.70% | 1.54× | Dec 10 00:10:19 | Dec 10 00:10:47 | live pair |
 | South Alabama at Fresno State | Spread | Unavailable | — | — | — | — | no reported pair |
 | South Alabama at Fresno State | Total | Unavailable | — | — | — | — | no reported pair |
 

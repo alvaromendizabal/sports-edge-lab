@@ -27,7 +27,7 @@ Season-selected rules stay fixed across weeks. The top-five file also ranks the 
 
 <details><summary>Earlier T−15 release and fixture evidence</summary>
 
-**949 FBS-involved fixtures · 901 completed.** The Odds API’s latest Kalshi menu check was Dec 9, 15:50:04 PT. All dates and kickoffs in these pages are Pacific.
+**949 FBS-involved fixtures · 901 completed.** The Odds API’s latest Kalshi menu check was Dec 9, 16:10:25 PT. All dates and kickoffs in these pages are Pacific.
 
 | Market | Named model | Correct / graded | Accuracy | Fixed incumbent | Kalshi |
 |---|---|---:|---:|---:|---:|

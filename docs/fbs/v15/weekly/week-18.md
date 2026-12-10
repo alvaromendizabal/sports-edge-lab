@@ -60,42 +60,42 @@ No games in this schedule group have a graded contract yet. [Season rankings and
 | Game | Market | Policy / score source | Quote, PT | Issued, PT | Market evidence |
 |---|---|---|---|---|---|
 | East Carolina vs. South Carolina | Score forecast | V160 eight-game team-score distribution | Input Dec 7, 15:22:45 PT | Dec 7, 15:22:45 PT | team expectations derived from previously issued score distribution · committed Dec 7, 15:22:45 PT |
-| East Carolina vs. South Carolina | Winner | j148_886b71389d4e/blend25 | Dec 9, 15:49:47 PT | Dec 9, 15:50:27 PT | live pair |
+| East Carolina vs. South Carolina | Winner | j148_886b71389d4e/blend25 | Dec 9, 16:10:19 PT | Dec 9, 16:10:47 PT | live pair |
 | East Carolina vs. South Carolina | Spread | — | — | — | no reported pair |
 | East Carolina vs. South Carolina | Total | — | — | — | no reported pair |
 | Oklahoma State vs. Clemson | Score forecast | V160 eight-game team-score distribution | Input Dec 7, 15:22:45 PT | Dec 7, 15:22:45 PT | team expectations derived from previously issued score distribution · committed Dec 7, 15:22:45 PT |
-| Oklahoma State vs. Clemson | Winner | j148_886b71389d4e/blend25 | Dec 9, 15:49:47 PT | Dec 9, 15:50:27 PT | live pair |
+| Oklahoma State vs. Clemson | Winner | j148_886b71389d4e/blend25 | Dec 9, 16:10:19 PT | Dec 9, 16:10:47 PT | live pair |
 | Oklahoma State vs. Clemson | Spread | — | — | — | no reported pair |
 | Oklahoma State vs. Clemson | Total | — | — | — | no reported pair |
 | Houston vs. Oregon | Score forecast | V160 eight-game team-score distribution | Input Dec 7, 15:22:45 PT | Dec 7, 15:22:45 PT | team expectations derived from previously issued score distribution · committed Dec 7, 15:22:45 PT |
-| Houston vs. Oregon | Winner | j148_886b71389d4e/blend25 | Dec 9, 15:49:47 PT | Dec 9, 15:50:27 PT | live pair |
+| Houston vs. Oregon | Winner | j148_886b71389d4e/blend25 | Dec 9, 16:10:19 PT | Dec 9, 16:10:47 PT | live pair |
 | Houston vs. Oregon | Spread | — | — | — | no reported pair |
 | Houston vs. Oregon | Total | — | — | — | no reported pair |
 | Louisville vs. Auburn | Score forecast | V160 eight-game team-score distribution | Input Dec 7, 15:22:45 PT | Dec 7, 15:22:45 PT | team expectations derived from previously issued score distribution · committed Dec 7, 15:22:45 PT |
-| Louisville vs. Auburn | Winner | j148_886b71389d4e/blend25 | Dec 9, 15:49:47 PT | Dec 9, 15:50:27 PT | live pair |
+| Louisville vs. Auburn | Winner | j148_886b71389d4e/blend25 | Dec 9, 16:10:19 PT | Dec 9, 16:10:47 PT | live pair |
 | Louisville vs. Auburn | Spread | — | — | — | no reported pair |
 | Louisville vs. Auburn | Total | — | — | — | no reported pair |
 | Penn State vs. Kentucky | Score forecast | V160 eight-game team-score distribution | Input Dec 7, 15:22:45 PT | Dec 7, 15:22:45 PT | team expectations derived from previously issued score distribution · committed Dec 7, 15:22:45 PT |
-| Penn State vs. Kentucky | Winner | j148_886b71389d4e/blend25 | Dec 9, 15:49:47 PT | Dec 9, 15:50:27 PT | live pair |
+| Penn State vs. Kentucky | Winner | j148_886b71389d4e/blend25 | Dec 9, 16:10:19 PT | Dec 9, 16:10:47 PT | live pair |
 | Penn State vs. Kentucky | Spread | — | — | — | no reported pair |
 | Penn State vs. Kentucky | Total | — | — | — | no reported pair |
 | TBD vs. Utah | Winner | — | — | — | awaiting participants |
 | TBD vs. Utah | Spread | — | — | — | awaiting participants |
 | TBD vs. Utah | Total | — | — | — | awaiting participants |
 | Florida vs. Nebraska | Score forecast | V160 eight-game team-score distribution | Input Dec 7, 15:22:45 PT | Dec 7, 15:22:45 PT | team expectations derived from previously issued score distribution · committed Dec 7, 15:22:45 PT |
-| Florida vs. Nebraska | Winner | j148_886b71389d4e/blend25 | Dec 9, 15:49:47 PT | Dec 9, 15:50:27 PT | live pair |
+| Florida vs. Nebraska | Winner | j148_886b71389d4e/blend25 | Dec 9, 16:10:19 PT | Dec 9, 16:10:47 PT | live pair |
 | Florida vs. Nebraska | Spread | — | — | — | no reported pair |
 | Florida vs. Nebraska | Total | — | — | — | no reported pair |
 | SMU vs. UCLA | Score forecast | V160 eight-game team-score distribution | Input Dec 7, 15:22:45 PT | Dec 7, 15:22:45 PT | team expectations derived from previously issued score distribution · committed Dec 7, 15:22:45 PT |
-| SMU vs. UCLA | Winner | j148_886b71389d4e/blend25 | Dec 9, 15:49:47 PT | Dec 9, 15:50:27 PT | live pair |
+| SMU vs. UCLA | Winner | j148_886b71389d4e/blend25 | Dec 9, 16:10:19 PT | Dec 9, 16:10:47 PT | live pair |
 | SMU vs. UCLA | Spread | — | — | — | no reported pair |
 | SMU vs. UCLA | Total | — | — | — | no reported pair |
 | USC vs. Ole Miss | Score forecast | V160 eight-game team-score distribution | Input Dec 7, 15:22:45 PT | Dec 7, 15:22:45 PT | team expectations derived from previously issued score distribution · committed Dec 7, 15:22:45 PT |
-| USC vs. Ole Miss | Winner | j148_886b71389d4e/blend25 | Dec 9, 15:49:47 PT | Dec 9, 15:50:27 PT | live pair |
+| USC vs. Ole Miss | Winner | j148_886b71389d4e/blend25 | Dec 9, 16:10:19 PT | Dec 9, 16:10:47 PT | live pair |
 | USC vs. Ole Miss | Spread | — | — | — | no reported pair |
 | USC vs. Ole Miss | Total | — | — | — | no reported pair |
 | Baylor vs. Missouri | Score forecast | V160 eight-game team-score distribution | Input Dec 7, 15:22:45 PT | Dec 7, 15:22:45 PT | team expectations derived from previously issued score distribution · committed Dec 7, 15:22:45 PT |
-| Baylor vs. Missouri | Winner | j148_886b71389d4e/blend25 | Dec 8, 19:59:14 PT | Dec 9, 15:50:27 PT | last known pair |
+| Baylor vs. Missouri | Winner | j148_886b71389d4e/blend25 | Dec 8, 19:59:14 PT | Dec 9, 16:10:47 PT | last known pair |
 | Baylor vs. Missouri | Spread | — | — | — | no reported pair |
 | Baylor vs. Missouri | Total | — | — | — | no reported pair |
 | TBD vs. Notre Dame | Winner | — | — | — | awaiting participants |
@@ -108,19 +108,19 @@ No games in this schedule group have a graded contract yet. [Season rankings and
 | TBD vs. Wake Forest | Spread | — | — | — | awaiting participants |
 | TBD vs. Wake Forest | Total | — | — | — | awaiting participants |
 | Oklahoma vs. Wisconsin | Score forecast | V160 eight-game team-score distribution | Input Dec 7, 15:22:45 PT | Dec 7, 15:22:45 PT | team expectations derived from previously issued score distribution · committed Dec 7, 15:22:45 PT |
-| Oklahoma vs. Wisconsin | Winner | j148_886b71389d4e/blend25 | Dec 9, 15:49:47 PT | Dec 9, 15:50:27 PT | live pair |
+| Oklahoma vs. Wisconsin | Winner | j148_886b71389d4e/blend25 | Dec 9, 16:10:19 PT | Dec 9, 16:10:47 PT | live pair |
 | Oklahoma vs. Wisconsin | Spread | — | — | — | no reported pair |
 | Oklahoma vs. Wisconsin | Total | — | — | — | no reported pair |
 | Memphis vs. Louisiana Tech | Score forecast | V160 eight-game team-score distribution | Input Dec 7, 15:22:45 PT | Dec 7, 15:22:45 PT | team expectations derived from previously issued score distribution · committed Dec 7, 15:22:45 PT |
-| Memphis vs. Louisiana Tech | Winner | j148_886b71389d4e/blend25 | Dec 9, 15:49:47 PT | Dec 9, 15:50:27 PT | live pair |
+| Memphis vs. Louisiana Tech | Winner | j148_886b71389d4e/blend25 | Dec 9, 16:10:19 PT | Dec 9, 16:10:47 PT | live pair |
 | Memphis vs. Louisiana Tech | Spread | — | — | — | no reported pair |
 | Memphis vs. Louisiana Tech | Total | — | — | — | no reported pair |
 | Ohio vs. North Dakota State | Score forecast | V160 eight-game team-score distribution | Input Dec 7, 15:22:45 PT | Dec 7, 15:22:45 PT | team expectations derived from previously issued score distribution · committed Dec 7, 15:22:45 PT |
-| Ohio vs. North Dakota State | Winner | j148_886b71389d4e/blend25 | Dec 9, 15:49:47 PT | Dec 9, 15:50:27 PT | live pair |
+| Ohio vs. North Dakota State | Winner | j148_886b71389d4e/blend25 | Dec 9, 16:10:19 PT | Dec 9, 16:10:47 PT | live pair |
 | Ohio vs. North Dakota State | Spread | — | — | — | no reported pair |
 | Ohio vs. North Dakota State | Total | — | — | — | no reported pair |
 | Iowa State vs. LSU | Score forecast | V160 eight-game team-score distribution | Input Dec 7, 15:22:45 PT | Dec 7, 15:22:45 PT | team expectations derived from previously issued score distribution · committed Dec 7, 15:22:45 PT |
-| Iowa State vs. LSU | Winner | j148_886b71389d4e/blend25 | Dec 9, 15:49:47 PT | Dec 9, 15:50:27 PT | live pair |
+| Iowa State vs. LSU | Winner | j148_886b71389d4e/blend25 | Dec 9, 16:10:19 PT | Dec 9, 16:10:47 PT | live pair |
 | Iowa State vs. LSU | Spread | — | — | — | no reported pair |
 | Iowa State vs. LSU | Total | — | — | — | no reported pair |
 
