@@ -12,14 +12,18 @@ ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / 'docs/fbs/v078-20261115T194012Z'
 
 
-PACKED_JSON = re.compile(rb'"gzip_base64"\s*:\s*"([A-Za-z0-9+/]+=*)"')
+PACKED_REPORT = re.compile(
+    rb'(?:"gzip_base64"\s*:\s*"|'
+    rb'<script\s+type="application/octet-stream"\s+id="fbs-public-panel-[0-9a-f]{64}">)'
+    rb'([A-Za-z0-9+/]+=*)(?:"|</script>)'
+)
 
 
 def has_out_of_sport_reference(body, packed_results):
     """Inspect report text and the JSON actually presented by each packed panel."""
     term = b'circa'
     end = 0
-    for panel in PACKED_JSON.finditer(body):
+    for panel in PACKED_REPORT.finditer(body):
         if term in body[end:panel.start(1)].lower():
             return True
         compressed = base64.b64decode(panel[1], validate=True)
@@ -46,6 +50,9 @@ class PackedPresentationScopeTests(unittest.TestCase):
         self.assertTrue(has_out_of_sport_reference(package('Circa standings'), seen))
         self.assertFalse(has_out_of_sport_reference(package('FBS totals'), seen))
         self.assertTrue(has_out_of_sport_reference(package('FBS totals') + b' Circa', seen))
+        data = json.loads(package('Circa standings'))['gzip_base64']
+        script = '<script type="application/octet-stream" id="fbs-public-panel-{}">{}</script>'
+        self.assertTrue(has_out_of_sport_reference(script.format('0' * 64, data).encode(), seen))
 
 
 class PublicV078R4Archive(unittest.TestCase):
