@@ -1,0 +1,86 @@
+{
+  "amended_total_1h": {
+    "alias": "NFL-V16-T-0bfe7e1141",
+    "control_correct": 110,
+    "correct": 122,
+    "direct": 104,
+    "fallback": 87,
+    "family": "Extra Trees",
+    "fixtures": 193,
+    "graded": 191,
+    "groups": [
+      "market information",
+      "rest",
+      "team form"
+    ],
+    "name": "Extra Trees policy",
+    "probability_comparable": false,
+    "rank": 1,
+    "source": "retained",
+    "wilson_high": 0.7035129236798645,
+    "wilson_low": 0.5685031057667949
+  },
+  "corrected_panel_summary_sha256": "d1ace2b26f40ffa281e52a06d6a86f8c6a61bd4e3a9038fb62d81c87768a55d6",
+  "coverage_changes_separate": true,
+  "coverage_rows": 10260,
+  "dashboard_verification_sha256": "d053d0528fe38ab6134db160cab4d793d64e9a79038dc7948cdc847b55fa9302",
+  "finals": 193,
+  "fixture_count": 285,
+  "fixtures": 285,
+  "forecast_as_of_utc": "2026-12-10T20:58:48.494203Z",
+  "market_cutoff_cells": 6840,
+  "original_current_issues": 60,
+  "panels": 36,
+  "private_candidate_grids_published": false,
+  "private_tokens_checked": 13331,
+  "production_completed_utc": "2026-12-10T21:05:37.886893Z",
+  "public_files": [
+    {
+      "bytes": 2113,
+      "path": "README.md",
+      "sha256": "e96d87e862d985821ca39964d37f1727096f883aca4f7d2bd30a17ef0b418113"
+    },
+    {
+      "bytes": 1563901,
+      "path": "coverage.csv",
+      "sha256": "0dcb653415b64da03a03810765ba3ff110aba02357e4494b4c7baf156be581ea"
+    },
+    {
+      "bytes": 11642317,
+      "path": "data.json",
+      "sha256": "2d353aa2948f6fa93895ce6c9f6712de687918a86ae0105203fc8f6fe15de991"
+    },
+    {
+      "bytes": 12094224,
+      "path": "index.html",
+      "sha256": "4730978e92a9db1de23df5e60da826bb1f9dcd3241176c9a82e03ba02bf37b1c"
+    },
+    {
+      "bytes": 11663,
+      "path": "selected-issues.csv",
+      "sha256": "07b0c552a57376b66b4bbcdea4c847e10010405ada5015a89a8ef7cb3ffba594"
+    }
+  ],
+  "publication_reissues_forecasts": false,
+  "publication_utc": "2026-12-10T23:19:01.721966+00:00",
+  "repricing_calculated_utc": "2026-12-10T23:06:03.693602+00:00",
+  "return_manifest_sha256": "9d2a01ba3c4f531852cad2eebef3397474c5e438e839b03ab22998df6494491f",
+  "revision": "Full-season cutoff repricing, conditional timing, ranked model ballots and earlier-only challenger validation",
+  "schema": "NFL_V16_R5_PUBLICATION_RECEIPT",
+  "selected_public_issues": 110,
+  "source_commit": "fc7ce76c1337f5134642fae07dc613fb46087952",
+  "source_production": "20261210T204228Z-9cb6a91cd0",
+  "source_receiving_test_sha256": "b03a444f5a6cd6ff7aaef07a5d98bac50c65993608e5da24756d0ca76fab2253",
+  "status": "PASS",
+  "team_logos_bundled": 32,
+  "weekly_selected_issues": 50,
+  "market_refresh_utc": "2026-12-10T23:03:53.223756+00:00",
+  "circa_reference_verified_utc": "2026-12-10T23:07:04.089597+00:00",
+  "top_five_sha256": "b8cb8c932b1263d49d4228d1c24ede6e6a5e47f156dd4c6bff695e9c6def5cfe",
+  "cutoff_timing_sha256": "08b39aed179dc8cdd432f282bc52cb20f4d15ed590f833ba53c8bb8a655d108c",
+  "graded_strict_one_hour_total": 191,
+  "graded_first_later_one_hour_total": 193,
+  "positive_public_model_issues": 110,
+  "distinct_weeks": 22,
+  "mobile_weekly_width": 390
+}

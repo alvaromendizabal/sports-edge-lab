@@ -1,5 +1,6 @@
 """Cohort, timing, accounting and public-scope gates for the V078 review."""
 from datetime import datetime, timedelta
+import base64
 import gzip
 import hashlib
 import json
@@ -9,6 +10,49 @@ import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / 'docs/fbs/v078-20261115T194012Z'
+
+
+PACKED_REPORT = re.compile(
+    rb'(?:"gzip_base64"\s*:\s*"|'
+    rb'<script\s+type="application/octet-stream"\s+id="fbs-public-panel-[0-9a-f]{64}">)'
+    rb'([A-Za-z0-9+/]+=*)(?:"|</script>)'
+)
+
+
+def has_out_of_sport_reference(body, packed_results):
+    """Inspect report text and the JSON actually presented by each packed panel."""
+    term = b'circa'
+    end = 0
+    for panel in PACKED_REPORT.finditer(body):
+        if term in body[end:panel.start(1)].lower():
+            return True
+        compressed = base64.b64decode(panel[1], validate=True)
+        digest = hashlib.sha256(compressed).digest()
+        if digest not in packed_results:
+            report = gzip.decompress(compressed)
+            json.loads(report)
+            packed_results[digest] = term in report.lower()
+        if packed_results[digest]:
+            return True
+        end = panel.end(1)
+    return term in body[end:].lower()
+
+
+class PackedPresentationScopeTests(unittest.TestCase):
+    def test_text_and_packed_content_are_both_reviewed(self):
+        def package(label):
+            content = json.dumps({'label': label}).encode()
+            encoded = base64.b64encode(gzip.compress(content, mtime=0)).decode()
+            return json.dumps({'gzip_base64': encoded}).encode()
+
+        seen = {}
+        self.assertTrue(has_out_of_sport_reference(b'{"title":"Circa standings"}', seen))
+        self.assertTrue(has_out_of_sport_reference(package('Circa standings'), seen))
+        self.assertFalse(has_out_of_sport_reference(package('FBS totals'), seen))
+        self.assertTrue(has_out_of_sport_reference(package('FBS totals') + b' Circa', seen))
+        data = json.loads(package('Circa standings'))['gzip_base64']
+        script = '<script type="application/octet-stream" id="fbs-public-panel-{}">{}</script>'
+        self.assertTrue(has_out_of_sport_reference(script.format('0' * 64, data).encode(), seen))
 
 
 class PublicV078R4Archive(unittest.TestCase):
@@ -344,10 +388,11 @@ class PublicV078R4Archive(unittest.TestCase):
             if not p.is_file(): continue
             self.assertNotIn(p.suffix, {'.pyz','.zip','.parquet','.pickle','.pkl','.pt','.onnx'})
             self.assertIsNone(forbidden.search((gzip.decompress(p.read_bytes()) if p.suffix=='.gz' else p.read_bytes()).decode()), p.name)
+        packed_results = {}
         for p in (ROOT/'docs/fbs').rglob('*'):
             if not p.is_file(): continue
             body = gzip.decompress(p.read_bytes()) if p.suffix == '.gz' else p.read_bytes()
-            self.assertNotIn(b'circa', body.lower(), str(p.relative_to(ROOT)))
+            self.assertFalse(has_out_of_sport_reference(body, packed_results), str(p.relative_to(ROOT)))
 
 
 class PublicV078R5Current(unittest.TestCase):
