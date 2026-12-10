@@ -59,6 +59,8 @@ The final bounded refresh checked The Odds API with `bookmakers=kalshi` at **202
 
 Model-only outlooks remain visible where a tradeable quote is absent. Known withdrawn offers are not reissued; a failed refresh may retain an authenticated applicable prior issue with its original clocks. Future deadlines and unsettled games do not keep this preparation or the owner run waiting.
 
+The final display check found and repaired an adapter mismatch between the legacy issue_target_id field and the canonical target_id field. The corrected executable accepts either authenticated identity while preserving every other admission guard. All 99 original early issues now rank using unrounded confidence: the one-day panel has 41 opposing-team-YES winner picks, seven native spreads and three native totals; the five-day panel has 40 opposing-team-YES winner picks, six native spreads and two native totals. The separate winner population remains explicit, and a market with fewer than five available picks shows its actual shortfall. No price, forecast, issue timestamp or validation score was changed. The corrected executable was qualified again before handoff.
+
 ## Qualified release
 
-The V187 executable passed 15 native release gates and was uploaded privately to the owner Space. Its SHA-256 is `588a7156744d4fb65d0cd5e399fa25c7568fff9ed5fba5260c8bcc8d706b524c`. The owner alone launches the main. Production remains the separately verified V186 return until a new owner run completes.
+The V187 executable passed 15 native release gates and was uploaded privately to the owner Space. Its SHA-256 is `375f0b43b71ef14141ead4a583245bd6f36dcac45a19e03219635ed1fb680711`. The owner alone launches the main. Production remains the separately verified V186 return until a new owner run completes.
