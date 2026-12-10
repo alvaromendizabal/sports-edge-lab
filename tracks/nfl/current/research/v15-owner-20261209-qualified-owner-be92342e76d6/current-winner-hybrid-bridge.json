@@ -1,0 +1,153 @@
+{
+  "all_future_fixtures": 55,
+  "all_future_rows": 165,
+  "app_sha256": "be92342e76d6c1686af3df946d0a2fe0ea6e90e6d2615dc11ece2459ee522093",
+  "as_of_utc": "2026-12-10T01:33:07.251300+00:00",
+  "capture_completed_utc": "2026-12-10T01:33:07.090492+00:00",
+  "capture_run_id": "20261210T013255Z-active-be92342e76d6",
+  "clocks": {
+    "input_and_selection_at_or_before_issue": true,
+    "invented_original_issue_clocks": 0,
+    "quote_at_or_before_receipt_at_or_before_issue_before_kickoff": true,
+    "recorded_first_issue_clocks_preserved": true,
+    "verified_displayed_rows": 60,
+    "verified_source_rows": 74,
+    "weekly_training_strictly_before_lock": true
+  },
+  "current_capture_manifest_sha256": "489ddf520976a628ca26155e831be3134f2da80e67b46be679fbd2c5cedce45f",
+  "current_issuance_receipt_sha256": "261178e8a7fe98ff7bc152490fb8a8e92dd1f6ba3635a443d36e51dd66efa5ec",
+  "current_issue_source_files": {
+    "public/reviewed-primary/all-upcoming/champion-picks.csv": "f9aad186f14fff0acecc5e70818766b957bd688c753ba9d94af03ca18c0b5086",
+    "public/reviewed-primary/all-upcoming/champion-receipt.json": "d8e046c33b930f0dd906e72682771c8064af7854092f186df7c66452b59893b0",
+    "public/reviewed-primary/all-upcoming/current-team-winner-picks.csv": "235d9650efa83de2e52b8eac21ddc94cce7660160b0faa252d02042db53e701d",
+    "public/reviewed-primary/all-upcoming/current-team-winner-receipt.json": "b34a7d6c028280372982a156c93b387841e5ff0928dc8f03c0a8087b7a6e9c22",
+    "public/reviewed-primary/champion-picks.csv": "9407836851c302a59fb600b9caabc0b2902080c3a852217e5692475f6d58f04f",
+    "public/reviewed-primary/champion-receipt.json": "bbbb1a62ed02185c7db0eb5f1d69ec3851aa7927b84fef6d0fafed636e402afe",
+    "public/reviewed-primary/current-team-winner-picks.csv": "3a003352577a2ee9c967ce17f9b443409a15a81e6a7ff3d905ab3c5942e08fe7",
+    "public/reviewed-primary/current-team-winner-receipt.json": "9ec1cfd2df006dd411f2d3d9626d0374c131a7352f58ec163d20eb8f4f70a751"
+  },
+  "evidence_files": {
+    "current-all-fixtures.csv": "acfdece7e53b1b083ad75926852032c05a1d86e18811602ed037f25bfa242741",
+    "current-selected-rows.csv": "35fea293304ffa03d7313383cf39a6dee1fff872fb278768efd387e88b470434",
+    "current-source-rows.csv": "85c2b4f6842243f308850196c5a774d867e6831a0427c35f4f290230de4ae829",
+    "current-weekly-history.csv": "00cdbe9d2e1eca7e66e44b07f5497b727d83f6753fd0bef472b1609d2f45f69c",
+    "renderer-source-snapshot.py": "6e76988c5d90fe26b5e8e536627bf7956eb3c888725be17b2a62b821f973cd23",
+    "source-function-binding.json": "7bc0c8dba9617f691a0e871227f8d638e0d32d85500690fee233c7f2e8756754"
+  },
+  "exact_saved_runtime_replay": true,
+  "feature_freshness": "Authentic original November25 feature snapshots; no approximate refresh or new feature-generation claim.",
+  "fixtures_sha256": "caab3179d4ca0f58e290004e5074fbd84ac911122a5d45bcff54d5ae6945c3e9",
+  "hybrid_historical_binding": {
+    "control_correct": 130,
+    "correct": 139,
+    "current_training_state_is_not_identical_to_every_historical_fold": true,
+    "fixtures": 193,
+    "graded": 192,
+    "historical_source_counts": {
+      "native": 192,
+      "two_team_yes": 1
+    },
+    "independent_forward_graded": 0,
+    "interpretation": "Same unchanged learning/source-selection recipe; historical 192 native plus 1 two-YES mixture differs from current source composition. Validation is retrospective and not an accuracy guarantee.",
+    "mixed_population_certified": false,
+    "mixed_population_exact": false,
+    "population_sha256": "525223ff6a6924b7bdcb3fd02bd33f3c748eb0d72a4ccbfe3cb02f92d9dc8d05",
+    "receipt_sha256": "dfdbab41b9ffa737386f7462f9c7cece0661ca02cd82ebecdd9ae59b2d9dfa3e",
+    "verification_sha256": "2d7cbb0dd3a5ba7daec4bd7d9234b1b15960d030d96053bda462106633f31553"
+  },
+  "native_issued_rows": 45,
+  "native_qualification_sha256": "6fb6f3920027a1df575467124083c054ed7afc0882084f16590f26427c8fde4d",
+  "near_term_fixtures": 15,
+  "near_term_rows": 45,
+  "near_view_exact_subset": true,
+  "no_model_fits": true,
+  "no_new_live_issues": true,
+  "no_new_provider_requests": true,
+  "no_owner_main": true,
+  "observations_sha256": "c6176f5d5b424775f810ae7f16a7e3d70f633de0f350998cf2c4093aa93d0679",
+  "owner_issues_function": {
+    "exact_source_predicate": "newer = team and team.get(\"pick\") and (not r.get(\"quote_utc\") or instant(team[\"quote_utc\"]) >= instant(r[\"quote_utc\"]))",
+    "function": "owner_issues",
+    "function_ast_sha256": "d98e92c56f6a8925f0b2fa771f27af829d8a50881678adae7cdf9e780f39bb6f",
+    "function_text_sha256": "2a21af498fe059f0465b8fcb9181f10845d3c0fa6094b7e03eb46b46c668a88c",
+    "renderer_sha256": "6e76988c5d90fe26b5e8e536627bf7956eb3c888725be17b2a62b821f973cd23"
+  },
+  "package_input_files": {
+    "data/cross-terms.csv.gz": "9386cae7c6600ab74cedd6935a2d7ed54b820b4220efc07c0958caede8015dd0",
+    "data/historical-native-recovered.json.gz": "7234d8c372b237bf3ac2432569074194b5e05550af43bb08eec25741ad93c47b",
+    "data/reviewed-primary/active-head-admission.json": "323e9abfb84e02833be45cd13707e496c8b9cfad204904ee5b3ca2ceb12232fb",
+    "data/reviewed-primary/active-heads.json.gz": "33eb24d08a4fafc7806281a6a82f543157dfae2a2255b3ce34ba7479e5abcd33",
+    "data/reviewed-primary/active-selection.json": "4ca1c57e904a04f16a340d6072271dbc3c1d80732167f69d0b34236d48dc9787",
+    "data/reviewed-primary/champion-picks.csv": "92c22ef15c857710144cc96be3c235576f74b8f5b9c5da06a1328a4e203b5d8d",
+    "data/reviewed-primary/current-team-winner-picks.csv": "5e3ee45a7fc8b5f4b8886a139fcf11f05fb7c99b260d196dfe5dc5dc4d36b514",
+    "data/reviewed-primary/earlier-pairs.json": "e0395f961544ac24401e06e1df46e563fd953c780272103aa856046f4277da1d",
+    "data/reviewed-primary/extended/current-team-winner-picks.csv": "33a9a2234c66926e277dd02cdac2e068f436c56b6b6053361de936fe6476946c",
+    "data/reviewed-primary/winner-history.json.gz": "069625b0efa17f3c9749d5043a25d9d7b5ad317e5d91cd47605f203ff1ffb604"
+  },
+  "policy_identities": {
+    "spread": "79bd43d46aadacf206a591be53155088281ca6f1b52df7ab40100ac036873fe2",
+    "total": "63691183795c1cf6883a6fcf9b7629788db700171f4253640d3b9bbb6fda5058"
+  },
+  "prior_input_files": {
+    "public/asof-t15-ledger.csv": "f8824aeaea66c457ae9c637606f1c3c92e8320d80b1d53077fb7b3148918737e",
+    "public/reviewed-primary/champion-picks.csv": "b50fa9abd60c31f17d8163fde6c8bfba21c130208a59639e4428d41a90b27b54",
+    "public/reviewed-primary/current-team-winner-picks.csv": "6b307eb262e580fee0c0333da536e2d2cbc20127fbb320d2a6163e0e85f8be5f",
+    "public/season-targets.csv": "df28ffa724373a037d5f811439352b2b54b20af4183f55eabbfc21c13a6d7b4a",
+    "schedule-refresh.json": "cec928c7aa04210a27b9b27dc1a60be5d5911552d6b7c4bff968412fe44fa06b"
+  },
+  "provider_body_and_observation_matches": 31,
+  "provider_body_hashes_verified": 32,
+  "published_current_csv_sha256": "1b2b78b65da82cb6c38249d1a0b916c1b3afc31f9ba5628d4a359fc9197e43a9",
+  "published_current_rows_verified": 60,
+  "schema": "NFL_FRESH_CURRENT_POLICY_BRIDGE_V1",
+  "selected_counts": {
+    "spread": 15,
+    "total": 15,
+    "winner": 30
+  },
+  "selected_winner_source_counts": {
+    "native": 1,
+    "two_team_yes": 29
+  },
+  "source_decision_counts": {
+    "native_spread": 15,
+    "native_total": 15,
+    "native_winner": 15,
+    "spread_direct": 6,
+    "spread_fallback": 9,
+    "spread_head_admitted": 15,
+    "total_direct": 1,
+    "total_fallback": 14,
+    "total_head_admitted": 15,
+    "two_team_yes_winner": 29
+  },
+  "source_manifest_sha256": "1f32ec8edca0d81f7dae8dc642c52f5d3ed5522f88c08cf7cb512c369ab5f881",
+  "source_production": "20261209T232042Z-72da06a173",
+  "source_programs": {
+    "champion_picks.py": "d980647329cf160cda559477ee6b759b951819652d695832b11bac24522465f5",
+    "champion_rules.py": "5ac40e8c8af9a217dc11125bd2fa3129a8be6d52ac3c94bea89135827af2f765",
+    "current_team_winners.py": "4680664dd586cc7f276877de61ae1be4074983d10cea8dee4ed207b0c0c1b49a",
+    "head_admission.py": "74c1513bf7bfb6aeb296e9a4f8bc5a4af4d249125ca837aa490bbe4149ef27f3",
+    "model_provenance.py": "3a26ba58bbe4254423441e93364f02724993d5c806f4eb7b67c095c65f3dfb3d",
+    "promoted_forward.py": "e9954f7927b8206840c73e7ff8e7bb13136d9da5a25f923384107108be83f178",
+    "reviewed_projections.py": "bf63e237787256245290f465f81b50310c602454ff65535266b2102c97af6930"
+  },
+  "status": "PASS",
+  "two_yes_issued_rows": 29,
+  "verified_utc": "2026-12-10T01:36:47.702070+00:00",
+  "verifier_sha256": "8c84e2e9d1e658c8938020ec33a5ab36998c190628cd7f14c878609eda9a8ebf",
+  "winner_component_validation_identities": [
+    "05b9013470d8ae53444850b621ed2aa4529036888f11025e3948462610956ee8",
+    "1c44042d50190943e5ecea46eb673d754863c9074591e76ad1bf945826a05cbb"
+  ],
+  "winner_composite_validation_identity": "8d4ddd4878f7bf3c5f113caba927c7448bea5970515da1e4876ebf58b8a12e50",
+  "winner_history": {
+    "eligible_history_sha256": [
+      "04b754ffd26ed9cb58f0553ffe0e629695fdd6edcb3042b7fd038f3148540094"
+    ],
+    "rows": 330,
+    "scientific_sha256": "1be83bd71aee5c16003f7f4872560132c404dfc29a79f0d7ccc6fb4fa04a264c",
+    "seed_and_merged_scientific_identity_equal": true,
+    "weekly_states_verified": 4
+  }
+}

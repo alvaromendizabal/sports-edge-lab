@@ -96,18 +96,13 @@
     title.append(make("b",first.away),make("span","at"),make("b",first.home));
     card.append(top,title);
     const score = data.projections[first.game_id];
-    let archivedPoint = null;
-    if (score) {
-      const point = make("p", null, "point-score");
-      point.append(make("span","Archived score reference · "),make("b",first.away+" "+Number(score.projected_away_points).toFixed(1)+" / "+first.home+" "+Number(score.projected_home_points).toFixed(1)));
-      archivedPoint = point;
-    }
     const tickets = make("div", null, "ticket-list"), details = make("details");
     details.append(make("summary","Models, estimates and original clocks"));
-    if (archivedPoint) details.append(archivedPoint);
     for (const market of markets) {
       const row = group.find(r=>r.market===market), line = make("div", null, "ticket-row");
-      line.append(make("span",marketNames[market],"label"),make("strong",row?.pick||"No verified issue"),make("span",row?.gross ? row.gross+"×" : "—","price"));
+      const choice=make("div",null,"ticket-pick");choice.append(make("strong",row?.pick||"No verified issue"));
+      if(row&&percentScore(row))choice.append(make("small",(row.probability_basis||"Model decision estimate")+" · "+percentScore(row)));
+      line.append(make("span",marketNames[market],"label"),choice,make("span",row?.gross ? row.gross+"×" : "—","price"));
       tickets.append(line);
       if (!row) {
         const gap=make("div",null,"ticket-detail");
@@ -138,9 +133,14 @@
     if(preview) card.append(previewTicket(preview));
     const fivePreview=(data.five_day_previews||[]).find(r=>r.game_id===first.game_id);
     if(fivePreview) card.append(previewTicket(fivePreview));
-    if (score) {
-      const note = make("p","Point-model issue · "+time(score.forecast_issued_utc),"card-clock");
-      details.append(note);
+    if (score?.archived_reference_provenance) {
+      const source=score.archived_reference_provenance,reference=make("details",null,"archived-score-reference");
+      reference.append(make("summary","Archived N231 point-score reference"));
+      reference.append(make("p",first.away+" "+Number(score.projected_away_points).toFixed(1)+" / "+first.home+" "+Number(score.projected_home_points).toFixed(1)+" · margin "+Number(score.away_minus_home).toFixed(1)+" · total "+Number(score.projected_total).toFixed(1),"point-score"));
+      reference.append(make("p","These dated distribution means belong to the archived score model. The current winner, spread and total selections above use their own reviewed policy estimates, blends, gates and fallbacks.","small"));
+      reference.append(make("p","Original score forecast issued · "+time(source.original_forecast_issue_utc)+" · "+source.original_forecast_issue_utc,"small"));
+      for(const [label,value]of [["Margin model",source.margin_model_id],["Total model",source.total_model_id],["Source document SHA-256",source.source_document_sha256]])reference.append(make("code",label+" · "+value,"provenance-hash"));
+      card.append(reference);
     }
     if (older) card.append(make("p",(data.quote_refresh?.retained_clock_note||"Original quote and issue clocks retained.")+" Latest capture checked "+shortTime(data.quote_refresh?.capture_checked_utc || data.snapshot.quote_capture_utc || data.snapshot.latest_issue)+". "+(data.quote_refresh?.retained_reason || "No replacement issue was admitted for these retained selections."),"retained-note"));
     return card;

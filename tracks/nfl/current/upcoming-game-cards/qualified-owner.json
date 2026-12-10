@@ -1,68 +1,116 @@
 {
-  "baseline_manifest_sha256": "bf0869dcce746ec7cbf934d0f5d9b48d46b97970abf242e3afa7beb9952c45b8",
-  "baseline_run_id": "20261209T205615Z-a27dbba309",
+  "authenticated_payload_count": 458,
+  "baseline_manifest_sha256": "1f32ec8edca0d81f7dae8dc642c52f5d3ed5522f88c08cf7cb512c369ab5f881",
+  "baseline_run_id": "20261209T232042Z-72da06a173",
+  "cold_warm_compared_fields": [
+    "consistent_model_outputs",
+    "consistent_model_settings",
+    "consistent_model_registration_sha256",
+    "local_reliability_outputs",
+    "local_reliability_settings",
+    "local_reliability_original_registration_sha256",
+    "all_future_primary_issues_sha256",
+    "all_future_winner_issues_sha256",
+    "covariance_outputs",
+    "covariance_settings",
+    "covariance_original_registration_sha256",
+    "study_outputs",
+    "archive_settings",
+    "disagreement_outputs",
+    "disagreement_settings",
+    "hierarchy_outputs",
+    "hierarchy_settings",
+    "hierarchy_original_registration_sha256",
+    "original_one_day_issues_sha256",
+    "original_five_day_issues_sha256",
+    "primary_issues_sha256",
+    "winner_issues_sha256"
+  ],
   "cold_warm_study_and_issue_bytes_identical": true,
-  "delivery_manifest_sha256": "928cafba7c1f9d1622f7b60c15aaaefdea9f11ba758e7bb614b923fc149d4c9f",
-  "executable_bytes": 98296541,
+  "delivery_report_url": "https://github.com/alvaromendizabal/sports-edge-lab/blob/main/tracks/nfl/current/research/v15-owner-20261209-qualified-owner-be92342e76d6/README.md",
+  "executable_bytes": 104588574,
+  "execution_installation_receipt_sha256": "761fa304c1d1eb3f5269ea2abe41921d6626be9d711643821ad995323ea1e03e",
+  "guarded_command": "(\n  set -e\n  cd \"$HOME/NFL_V15_DELIVERY_20261209_be92342e76d6\"\n  printf '%s\\n' \\\n    'be92342e76d6c1686af3df946d0a2fe0ea6e90e6d2615dc11ece2459ee522093  NFL_V15_FULL_OWNER_be92342e76d6.pyz' \\\n    'c45b979bdf8e265e59aa1782115c83fd4e580b973d4f8e41658c9f3caa3ebf8d  RUN_NFL_OWNER.sh' \\\n    | sha256sum -c -\n  bash ./RUN_NFL_OWNER.sh\n)",
   "heartbeat_seconds": 12,
-  "independent_readback_receipt_sha256": "ae6812575187abd507035cbd6dcf2ff638ee4495d35f1d935100d99e65707799",
-  "installed_delivery_file_count": 64,
+  "independent_readback_receipt_sha256": "f6507db13342ab538e315781347dea1eec03242eb3dba1bab47fab6df162969c",
   "installed_execution_files": [
     {
-      "bytes": 734248,
-      "name": "NFL_V15_ce0eba3a2a7d_Source.zip",
-      "sha256": "6f3697aeffc43f4fbd2b4f1af983ed91076546c05b445caae928a7181115b9a6"
+      "bytes": 104588574,
+      "name": "NFL_V15_FULL_OWNER_be92342e76d6.pyz",
+      "role": "Qualified owner executable",
+      "sha256": "be92342e76d6c1686af3df946d0a2fe0ea6e90e6d2615dc11ece2459ee522093"
+    },
+    {
+      "bytes": 756144,
+      "name": "NFL_V15_be92342e76d6_Source.zip",
+      "role": "Complete runtime Python source and delivery tools",
+      "sha256": "914fd9fedc2bc37f21211848be98a7b3969013895488ee67f2c6266bd06b822d"
     },
     {
       "bytes": 6000,
       "name": "RUN_NFL_OWNER.sh",
-      "sha256": "5f07d08d6d4e25746a8d086f9569461c5be815e56f682c18f46acfbd4b69e7f6"
+      "role": "Native owner launcher",
+      "sha256": "c45b979bdf8e265e59aa1782115c83fd4e580b973d4f8e41658c9f3caa3ebf8d"
     },
     {
       "bytes": 2627,
       "name": "prepare_runnable_source.py",
-      "sha256": "20c95a8f0b22abc221154a70056437ff64b05835c2a9c14c43d3a21ee1332e13"
+      "role": "SHA-256 guarded execution helper",
+      "sha256": "fdcc255e3046cc3175228787e02db581e8ee8ab25004fdf952c8dfb917fa29f5"
     },
     {
-      "bytes": 12668,
-      "name": "qualify_nfl_ce0eba3a2a7d.py",
-      "sha256": "65b93a8bdd3a99c8b383e9408b73bde474f29a473b0a93cc745bf2c46ba8e522"
+      "bytes": 12957,
+      "name": "qualify_nfl_be92342e76d6.py",
+      "role": "SHA-256 guarded execution helper",
+      "sha256": "07f0048fdc10c3324c08a73dbdbc73116aa71bae4bd8b3c24b35da42828de6c6"
     },
     {
-      "bytes": 2239,
+      "bytes": 2347,
       "name": "run_from_source.py",
-      "sha256": "c99d958a194f31807687ff9a16873c93c812416d14b689e66f60622150f8b9c7"
+      "role": "SHA-256 guarded execution helper",
+      "sha256": "a52e9123a6cb68cea358c65901d53fea46793d72f6483b88c10802929c8bfe0d"
     },
     {
-      "bytes": 24996,
-      "name": "run_nfl_ce0eba3a2a7d.py",
-      "sha256": "80219e57b2fcc35629ede2b7474e4894d744e28eda883aa9b11415bd44a58b4c"
+      "bytes": 25871,
+      "name": "run_nfl_be92342e76d6.py",
+      "role": "SHA-256 guarded execution helper",
+      "sha256": "d45508ab1a0626b9afe26cf70e4715aef46e0a73f95588d434619a6cbeb60ed1"
     }
   ],
   "native_fault_gates": {
-    "exact_package_sha256": "ce0eba3a2a7d79fd55991f949116d0e8876711fda0cbaf9ed80e02ff460d3341",
+    "exact_package_sha256": "be92342e76d6c1686af3df946d0a2fe0ea6e90e6d2615dc11ece2459ee522093",
     "passed": 14,
-    "receipt_sha256": "86d6de7eb59f001f1851ec16550b61df37f3eb05793e25ac7fc8707e7ec02925",
-    "scope": "Exact package runtime fault checks complement the full native cold and warm owner qualification.",
+    "receipt_sha256": "7d82069030a1341dbea5a338773d5d57dfc38557f1ddb514738f976b74fa166e",
     "total": 14
   },
-  "native_receipt_sha256": "36a40263f13e0283e80aaeb7c99dd576077faca2d072b96a91e492a10468d95c",
+  "native_receipt_sha256": "6fb6f3920027a1df575467124083c054ed7afc0882084f16590f26427c8fde4d",
   "owner_main_launched": false,
-  "package_member_count": 439,
+  "package_member_count": 459,
   "production_pointer_unchanged": true,
+  "python_module_count": 189,
   "qualification_guards": {
     "driver_requested_wall_minutes": 30,
-    "driver_sha256": "65b93a8bdd3a99c8b383e9408b73bde474f29a473b0a93cc745bf2c46ba8e522",
+    "driver_sha256": "07f0048fdc10c3324c08a73dbdbc73116aa71bae4bd8b3c24b35da42828de6c6",
     "executable_effective_wall_minutes": 30,
     "max_compute_usd_per_phase": 2
   },
-  "qualification_series": "4c67e5f7b228462481094cdc989e80d5",
+  "qualification_series": "ce3a61e935e441fb893faa39d4623161",
+  "qualification_verified_utc": "2026-12-10T01:34:49.389609+00:00",
   "runs": [
     {
+      "all_future_primary_issues_sha256": "c896dc0369b74ef83cd6964aeab2b3ef729343a66a97d98f9a449860c02dcd19",
+      "all_future_winner_issues_sha256": "67bb5d0c5937185c90f8f3253202f5b1fadd961fb6fe8a839300bcdf406916dd",
       "archive_settings": 36228,
-      "cold_or_warm_cache_phase_verified": true,
-      "covariance_cache_reused": false,
-      "covariance_matches_independent_study_exactly": true,
+      "consistent_model_outputs": {
+        "consistent-input-head-admissibility.csv": "4a5f1248f55d32f458be93115f6686c408362c09be6bfd985240ca641094f592",
+        "consistent-input-ranking.csv": "76d55f1aac14ac3a03d0af74b925cf5bb79d9405623104541ceaa27f192ae35f",
+        "consistent-input-specifications.json": "0574a439d7b76fabc775434cb75a0aeee8e7196f8305dd2e84dfc6b37debe69d",
+        "consistent-input-top-five-decisions.csv.gz": "2aaf5f78bec9f76f8f68345d05636a4a666fd647a02ab5a94921f48ad0e9903d",
+        "consistent-input-top-five.csv": "0061c4181681944bb0446dca3f5bc1f379ec33f8ce5158ef942925e7fed1e6a7",
+        "consistent-input-weekly-decisions.csv": "a1ee33d0c2901dd18143996f1b4d3c8222e02b32fa6ff68360413cac3e95a1fe"
+      },
+      "consistent_model_registration_sha256": "da6af439f36cab0b60a16dbb40cf07eb26685744afddd499f6c47241a49a11b5",
+      "consistent_model_settings": 19537,
       "covariance_original_registration_sha256": "f219713e410b128ee4d79277b4f92b00f24c3c41e07cebe27b06b83fe8aa6336",
       "covariance_outputs": {
         "ablations.csv": "ff3c59a69430268f16ba69938800aa754a64051e82e9f05fedb5e42737d45bc4",
@@ -103,17 +151,28 @@
         "weekly-freezes.csv": "64f37760e4effd703ee1f00a8830ad59a1335fe157485b5c729cddef2e5e29c5"
       },
       "hierarchy_settings": 24,
-      "independent_proof_sha256": "832abd0307819bc8674b55889b447acbd3fdbe420d50d439a72798819505e80d",
-      "independently_verified_member_hashes": 69790,
-      "manifest_sha256": "60fc0f776d1bde997a378b3db4323aa79866c72f9fed01b549580991eba0b02c",
+      "independently_verified_member_hashes": 72848,
+      "local_reliability_original_registration_sha256": "d22940ddd616789c5f3bada1b31aca571dc20af03559b43919f61545296477f0",
+      "local_reliability_outputs": {
+        "ablations.csv": "519ec4887e8575d8c9b8ed3aaec9c62b07060de5b34e8c214c12310da7950e58",
+        "candidate-fixture-votes.csv.gz": "53f9d84c7e30e30024324abffb39c0fd25a9aa3c4745b7700c5b22f52887a567",
+        "market-leaders.csv": "b7d4e004c28867b216ba54b1b56dd1564f89c55ba1c412945a4cfa1f1d847699",
+        "scorecards.csv": "a507e520e36dc07d76d2dc1e7c5c8d6bd6095feaa10f7356de3446e842bd9fc8",
+        "top-five-game-ballots.csv.gz": "213f15969dc9d37e45e2c9ec3180c7f4eaef0cd63240a79cdc4fb41018c74cf3",
+        "top-five-public.csv": "98bf8cc1a5f818e97156d620f9fb651b1d2a29597020305d9a3194c3ab359938",
+        "top-five.csv": "4d1aa2844160bd825c574ccadbebfe7e25714a9582b388fcccd96b36eb8f3380",
+        "weekly-freezes.csv": "6bdf84412f7aacdac508d90dec9b9d45be4e06732f76ad53fbe7bc14ae55c94e"
+      },
+      "local_reliability_settings": 24,
+      "manifest_sha256": "607cc599b21cb098f10402e814a234973b7415191a70ac1368905d79b09b388d",
       "native_return_all_member_sizes_verified": true,
       "original_five_day_issues_sha256": "466f21573d63d3734f2177dafd0cd0bc4ff795ba96ea61ea970ddf7165f7ce49",
       "original_one_day_issues_sha256": "de779caed8467e831938602ec905a76e85d4b419f7f82eb324929da2451ee2a0",
       "phase": "cold",
-      "primary_issues_sha256": "012c468858a1ddfc8ca07e3e98dfb6c1146d29a5529764523cd79aeb2e6c29ca",
+      "primary_issues_sha256": "51eae4421e573f3ce451280936c79f96c08dda91e8aca0b4221b82cc68571b35",
       "qualification_only": true,
       "repriced": 579,
-      "run_id": "20261209T222910Z-85548844a6",
+      "run_id": "20261210T010426Z-cbc10f53f4",
       "stages": 7,
       "study_outputs": {
         "candidate-fixture-votes.csv.gz": "2c92ace56bad239952c3acd4761420167e4652d6c25c84265a38667f3db08745",
@@ -125,15 +184,24 @@
         "top-five.csv": "ec4c9833e0ca1d4c65ee9cdca97fc248bcd4f5b6f3a303cc4f30f38c08ae7545",
         "weekly-freezes.csv": "4ca57ddcd080b909f19884da1764dd7fa316de928fcf09214944a8e175e3ce60"
       },
-      "substages": 66,
-      "verified_members": 69790,
-      "winner_issues_sha256": "5e3ee45a7fc8b5f4b8886a139fcf11f05fb7c99b260d196dfe5dc5dc4d36b514"
+      "substages": 68,
+      "verified_members": 72848,
+      "winner_issues_sha256": "862eac3b60f847a1b34166efe3c03b67ce2ce111f888035d3bec3a46a5a5a908"
     },
     {
+      "all_future_primary_issues_sha256": "c896dc0369b74ef83cd6964aeab2b3ef729343a66a97d98f9a449860c02dcd19",
+      "all_future_winner_issues_sha256": "67bb5d0c5937185c90f8f3253202f5b1fadd961fb6fe8a839300bcdf406916dd",
       "archive_settings": 36228,
-      "cold_or_warm_cache_phase_verified": true,
-      "covariance_cache_reused": true,
-      "covariance_matches_independent_study_exactly": true,
+      "consistent_model_outputs": {
+        "consistent-input-head-admissibility.csv": "4a5f1248f55d32f458be93115f6686c408362c09be6bfd985240ca641094f592",
+        "consistent-input-ranking.csv": "76d55f1aac14ac3a03d0af74b925cf5bb79d9405623104541ceaa27f192ae35f",
+        "consistent-input-specifications.json": "0574a439d7b76fabc775434cb75a0aeee8e7196f8305dd2e84dfc6b37debe69d",
+        "consistent-input-top-five-decisions.csv.gz": "2aaf5f78bec9f76f8f68345d05636a4a666fd647a02ab5a94921f48ad0e9903d",
+        "consistent-input-top-five.csv": "0061c4181681944bb0446dca3f5bc1f379ec33f8ce5158ef942925e7fed1e6a7",
+        "consistent-input-weekly-decisions.csv": "a1ee33d0c2901dd18143996f1b4d3c8222e02b32fa6ff68360413cac3e95a1fe"
+      },
+      "consistent_model_registration_sha256": "da6af439f36cab0b60a16dbb40cf07eb26685744afddd499f6c47241a49a11b5",
+      "consistent_model_settings": 19537,
       "covariance_original_registration_sha256": "f219713e410b128ee4d79277b4f92b00f24c3c41e07cebe27b06b83fe8aa6336",
       "covariance_outputs": {
         "ablations.csv": "ff3c59a69430268f16ba69938800aa754a64051e82e9f05fedb5e42737d45bc4",
@@ -174,17 +242,28 @@
         "weekly-freezes.csv": "64f37760e4effd703ee1f00a8830ad59a1335fe157485b5c729cddef2e5e29c5"
       },
       "hierarchy_settings": 24,
-      "independent_proof_sha256": "f3637aa76bfe9e0ae086056953806331f68c31f5676ed457f6ce4b3898bce17d",
-      "independently_verified_member_hashes": 69790,
-      "manifest_sha256": "b37041bc8e48217d9d7a6a44c9c8184c92de6852cab5c4a22d13785f4ad424c1",
+      "independently_verified_member_hashes": 72848,
+      "local_reliability_original_registration_sha256": "d22940ddd616789c5f3bada1b31aca571dc20af03559b43919f61545296477f0",
+      "local_reliability_outputs": {
+        "ablations.csv": "519ec4887e8575d8c9b8ed3aaec9c62b07060de5b34e8c214c12310da7950e58",
+        "candidate-fixture-votes.csv.gz": "53f9d84c7e30e30024324abffb39c0fd25a9aa3c4745b7700c5b22f52887a567",
+        "market-leaders.csv": "b7d4e004c28867b216ba54b1b56dd1564f89c55ba1c412945a4cfa1f1d847699",
+        "scorecards.csv": "a507e520e36dc07d76d2dc1e7c5c8d6bd6095feaa10f7356de3446e842bd9fc8",
+        "top-five-game-ballots.csv.gz": "213f15969dc9d37e45e2c9ec3180c7f4eaef0cd63240a79cdc4fb41018c74cf3",
+        "top-five-public.csv": "98bf8cc1a5f818e97156d620f9fb651b1d2a29597020305d9a3194c3ab359938",
+        "top-five.csv": "4d1aa2844160bd825c574ccadbebfe7e25714a9582b388fcccd96b36eb8f3380",
+        "weekly-freezes.csv": "6bdf84412f7aacdac508d90dec9b9d45be4e06732f76ad53fbe7bc14ae55c94e"
+      },
+      "local_reliability_settings": 24,
+      "manifest_sha256": "9aa18986abf8c811bd21694b0f4fed61ee53f4f582ed32c657713fb8bcf73ee1",
       "native_return_all_member_sizes_verified": true,
       "original_five_day_issues_sha256": "466f21573d63d3734f2177dafd0cd0bc4ff795ba96ea61ea970ddf7165f7ce49",
       "original_one_day_issues_sha256": "de779caed8467e831938602ec905a76e85d4b419f7f82eb324929da2451ee2a0",
       "phase": "warm",
-      "primary_issues_sha256": "012c468858a1ddfc8ca07e3e98dfb6c1146d29a5529764523cd79aeb2e6c29ca",
+      "primary_issues_sha256": "51eae4421e573f3ce451280936c79f96c08dda91e8aca0b4221b82cc68571b35",
       "qualification_only": true,
       "repriced": 579,
-      "run_id": "20261209T224533Z-c00b0c039c",
+      "run_id": "20261210T012154Z-3dfcd3607c",
       "stages": 7,
       "study_outputs": {
         "candidate-fixture-votes.csv.gz": "2c92ace56bad239952c3acd4761420167e4652d6c25c84265a38667f3db08745",
@@ -196,21 +275,16 @@
         "top-five.csv": "ec4c9833e0ca1d4c65ee9cdca97fc248bcd4f5b6f3a303cc4f30f38c08ae7545",
         "weekly-freezes.csv": "4ca57ddcd080b909f19884da1764dd7fa316de928fcf09214944a8e175e3ce60"
       },
-      "substages": 66,
-      "verified_members": 69790,
-      "winner_issues_sha256": "5e3ee45a7fc8b5f4b8886a139fcf11f05fb7c99b260d196dfe5dc5dc4d36b514"
+      "substages": 68,
+      "verified_members": 72848,
+      "winner_issues_sha256": "862eac3b60f847a1b34166efe3c03b67ce2ce111f888035d3bec3a46a5a5a908"
     }
   ],
-  "runtime_python_modules": 184,
-  "s3_executable_download_sha256_verified": true,
-  "schema": "NFL_V15_NATIVE_QUALIFICATION_PUBLIC_V3",
-  "sha256": "ce0eba3a2a7d79fd55991f949116d0e8876711fda0cbaf9ed80e02ff460d3341",
-  "space_installation_evidence": "All 64 delivery files plus the delivery manifest were independently read back in the owner Space. The full owner bundle was also byte-verified.",
-  "space_installation_utc": "2026-12-09T23:05:11.266447+00:00",
-  "space_installed_sha256_verified": true,
-  "space_readback_receipt_sha256": "788d5b4a090daa5026613bac1fba7fd6b29d498ccc29c13310962990c851a199",
-  "startup_checks": 8,
-  "status": "VERIFIED_COLD_AND_WARM_NATIVE_QUALIFICATION",
-  "summary": "Cold and warm owner-Space qualification each passed 7/7 stages and 66/66 substages with zero execution failures. Each full 69,790-member return was independently authenticated. The 13 new study outputs and original issue bytes match; 14 native fault checks passed. The replacement adds eight startup checks and a 12-second heartbeat. Completed production remains the separate 65-substage run.",
-  "verified_utc": "2026-12-09T22:57:52.999162+00:00"
+  "schema": "NFL_V15_NATIVE_OWNER_QUALIFICATION_PUBLIC_V3",
+  "scope_note": "This authenticates the installed executable, readable source and exact native qualification. The immutable outer owner bundle and final bundle installation use separate later receipts, after publication evidence is available.",
+  "sha256": "be92342e76d6c1686af3df946d0a2fe0ea6e90e6d2615dc11ece2459ee522093",
+  "space_installation_utc": "2026-12-10T01:04:24.256382+00:00",
+  "startup_phases": 8,
+  "status": "QUALIFIED",
+  "summary": "Cold and warm owner-Space qualification each passed 7/7 stages and 68/68 substages with zero execution failures. Both 72,848-member returns were independently authenticated; 22 scientific and issue comparison fields matched, including all four active issue CSVs. All 14 native fault gates passed. Production remains the separately completed CE0 run; the owner launches the next main."
 }

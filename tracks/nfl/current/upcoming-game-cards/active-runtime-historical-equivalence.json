@@ -1,0 +1,68 @@
+{
+  "actual_function": "champion_rules.decide",
+  "decisions_sha256": "a06f649cbcb7dad2d247a2dfb182b3f3689619a6a337cb029992bafa1cb46794",
+  "early_input_witness_rows": 22,
+  "historical_contracts": 386,
+  "markets": {
+    "spread": {
+      "certified": {
+        "control_correct": 91,
+        "correct": 105,
+        "direct": 108,
+        "fallback_count": 70,
+        "graded": 178
+      },
+      "exact": {
+        "control_correct": 99,
+        "correct": 112,
+        "direct": 116,
+        "fallback_count": 76,
+        "graded": 192
+      },
+      "observed": {
+        "control_correct": 100,
+        "correct": 113,
+        "direct": 116,
+        "fallback_count": 77,
+        "graded": 193
+      }
+    },
+    "total": {
+      "certified": {
+        "control_correct": 89,
+        "correct": 109,
+        "direct": 87,
+        "fallback_count": 88,
+        "graded": 175
+      },
+      "exact": {
+        "control_correct": 101,
+        "correct": 121,
+        "direct": 90,
+        "fallback_count": 102,
+        "graded": 192
+      },
+      "observed": {
+        "control_correct": 101,
+        "correct": 121,
+        "direct": 90,
+        "fallback_count": 103,
+        "graded": 193
+      }
+    }
+  },
+  "max_fallback_probability_error": 4.96826357831992e-10,
+  "model_fits": 0,
+  "original_issue_clocks_invented": 0,
+  "paid_requests": 0,
+  "passed": true,
+  "schema": "NFL_ACTIVE_PUBLICATION_RECIPE_HISTORICAL_EQUIVALENCE_V1",
+  "source_sha256": {
+    "champion_picks.py": "d980647329cf160cda559477ee6b759b951819652d695832b11bac24522465f5",
+    "champion_rules.py": "5ac40e8c8af9a217dc11125bd2fa3129a8be6d52ac3c94bea89135827af2f765",
+    "head_admission.py": "74c1513bf7bfb6aeb296e9a4f8bc5a4af4d249125ca837aa490bbe4149ef27f3",
+    "menu_consensus.py": "9bd24c0c83ed096674ed008ed7323050d623a5232905741b9744c02a7d500602"
+  },
+  "total_fallback_probability_checks": 193,
+  "witness_negative_checks": 3
+}

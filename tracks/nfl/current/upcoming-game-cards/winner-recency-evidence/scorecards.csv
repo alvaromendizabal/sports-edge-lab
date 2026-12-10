@@ -1,0 +1,6 @@
+population,fixtures,priced,graded,correct,control_correct,accuracy,control_accuracy,model_only,control_only,ties,missing,selected_two_team_yes,selected_native,exact_quote_graded,certified_native_component_graded,independent_forward_graded,full_mixed_population_certified,scope
+actual_current_hybrid,193,193,192,139,130,0.7239583333333334,0.6770833333333334,11,2,1,0,1,192,191,191,0,False,Differentcontractdesignsareseparate; exact/certifiedcomponentcountsnevercertifywholehybrid
+pure_native_shared_issuer_freeze,193,193,192,139,130,0.7239583333333334,0.6770833333333334,11,2,1,0,0,193,191,191,0,,Differentcontractdesignsareseparate; exact/certifiedcomponentcountsnevercertifywholehybrid
+pure_two_yes_shared_issuer_freeze,193,184,183,132,123,0.7213114754098361,0.6721311475409836,11,2,1,9,184,0,0,0,0,,Differentcontractdesignsareseparate; exact/certifiedcomponentcountsnevercertifywholehybrid
+pure_native_exact_shared_issuer_freeze,192,192,191,138,129,0.7225130890052356,0.675392670157068,11,2,1,0,0,192,191,191,0,,Exactnativecomponentreference; notwholehybrid
+preserved_pure_two_yes_conservative_freeze,193,184,183,132,123,,,,,,,,,,,0,,"Originalclosest-team/ontime-firstaudit; conservativeMonday/earliestquote locks, nottheinheritednativeissuerlock"

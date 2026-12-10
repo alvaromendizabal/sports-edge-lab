@@ -1,0 +1,7 @@
+{
+  "exact_source_predicate": "newer = team and team.get(\"pick\") and (not r.get(\"quote_utc\") or instant(team[\"quote_utc\"]) >= instant(r[\"quote_utc\"]))",
+  "function": "owner_issues",
+  "function_ast_sha256": "d98e92c56f6a8925f0b2fa771f27af829d8a50881678adae7cdf9e780f39bb6f",
+  "function_text_sha256": "2a21af498fe059f0465b8fcb9181f10845d3c0fa6094b7e03eb46b46c668a88c",
+  "renderer_sha256": "6e76988c5d90fe26b5e8e536627bf7956eb3c888725be17b2a62b821f973cd23"
+}

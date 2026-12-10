@@ -1,0 +1,15 @@
+{
+  "board_source_sha256": "02a0b5b5c64721b1d19a80d8915e5b6eb7bd09e04484d6efe7872b4910dae7b1",
+  "checks": {
+    "actual_board_predicate_matches_independent": 193,
+    "probabilities_equal_actual_runtime": 377
+  },
+  "current_team_source_sha256": "4680664dd586cc7f276877de61ae1be4074983d10cea8dee4ed207b0c0c1b49a",
+  "exact_source_predicate": "newer = team and team.get(\"pick\") and (not r.get(\"quote_utc\") or instant(team[\"quote_utc\"]) >= instant(r[\"quote_utc\"]))",
+  "inherited_freeze_source": "freeze=ref['week_lock_utc']",
+  "owner_catalog_note": "owner_catalog.py season-picks itself usesnativechampionapply_to_board. Dashboardowner_issues usesquote-recencymix. Theseareseparatedsurfaces.",
+  "pure_lane_freezes_not_silently_mixed": true,
+  "schema": "NFL_ACTUAL_WINNER_HYBRID_SOURCE_BINDING_V1",
+  "verified_historical_training_rows": 330,
+  "verified_weekly_states": 13
+}

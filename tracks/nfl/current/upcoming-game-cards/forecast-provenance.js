@@ -34,6 +34,7 @@
       ["Feature policy",row.feature_policy_id||"Not supplied in this issued record",false],
       ["Contract design",contract(row.contract_design),false],
       ["Football feature cutoff",row.feature_cutoff_utc,true],
+      ["Input admission clock",row.feature_admission_utc,true],
       ["Decision inputs available",row.feature_available_utc,true],
       ["Latest feature dependency available",row.feature_max_dependency_available_utc,true],
       ["Original forecast issued",row.original_forecast_issue_utc,true],
@@ -43,12 +44,23 @@
       ["Weekly policy freeze",row.week_lock_utc,true],
       ["Current policy selected",row.selection_utc,true]
     ];
+    let recipe=row.model_validation_recipe||{};
+    if(typeof recipe==="string"){try{recipe=JSON.parse(recipe);}catch{recipe={};}}
+    const percentage=value=>{const parts=String(value).split("/").map(Number);const number=parts.length===2?parts[0]/parts[1]:parts[0];return Number.isFinite(number)?(100*number).toFixed(1)+"%":String(value);};
+    if(recipe.weight!==undefined)items.push(["Model weight",percentage(recipe.weight),false]);
+    if(recipe.threshold!==undefined)items.push(["Decision threshold",percentage(recipe.threshold),false]);
+    if(recipe.confidence!==undefined)items.push(["Maximum stronger market probability for direct model",percentage(recipe.confidence),false]);
+    if(recipe.direction)items.push(["Model direction",recipe.direction,false]);
+    if(recipe.fallback_recipe_id)items.push(["Registered fallback",recipe.fallback_recipe_id,false]);
+    if(truth(row.early_input_proof_used)||row.feature_clock_proof_generated_utc)items.push(["Input equality proof generated",row.feature_clock_proof_generated_utc,true]);
     for(const [label,value,isClock] of items) {
       const item=make("div"),term=make("dt",label),definition=make("dd",isClock?clock(value):value);
       if(isClock&&value)definition.append(make("small",value,"utc-clock"));
       item.append(term,definition);list.append(item);
     }
     box.append(list);
+    if(truth(row.early_input_proof_used))box.append(make("p","This historical input was admitted by a model-specific equality witness. The original source cutoff remains unchanged. The later proof-generation time does not establish an original forecast issue.","small"));
+    if(row.feature_clock_proof_sha256)box.append(make("code","Input-clock witness SHA-256 · "+row.feature_clock_proof_sha256,"provenance-hash"));
     for(const [label,value] of [["Validation recipe identity",row.model_validation_identity],["Model artifact SHA-256",row.model_artifact_sha256],["Fitted state SHA-256",row.fitted_state_sha256],["Feature entry SHA-256",row.feature_entry_sha256],["Projection provenance SHA-256",row.projection_input_provenance_sha256],["Issued input identity",row.input_identity]])if(value)box.append(make("code",label+" · "+value,"provenance-hash"));
     if(row.provenance_note)box.append(make("p",row.provenance_note,"small"));
     return box;

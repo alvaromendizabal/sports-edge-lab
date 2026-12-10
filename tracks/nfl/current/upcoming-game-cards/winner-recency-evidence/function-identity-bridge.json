@@ -1,0 +1,13 @@
+{
+  "checked_utc": "2026-12-10T01:19:03.875807+00:00",
+  "current_renderer_sha256": "b56419af984821ccfd587999c7b0db597cb77236c9da64753f0f8aa6d4a86f52",
+  "function": "owner_issues",
+  "function_ast_identical": true,
+  "function_ast_sha256": "d98e92c56f6a8925f0b2fa771f27af829d8a50881678adae7cdf9e780f39bb6f",
+  "function_text_identical": true,
+  "function_text_sha256": "2a21af498fe059f0465b8fcb9181f10845d3c0fa6094b7e03eb46b46c668a88c",
+  "hybrid_receipt_sha256": "dfdbab41b9ffa737386f7462f9c7cece0661ca02cd82ebecdd9ae59b2d9dfa3e",
+  "note": "Complete captured source remains insideinputs.zip; unrelatedrendererfunctions canchange withoutchangingthissource-selectionpolicy.",
+  "registered_source_snapshot_sha256": "02a0b5b5c64721b1d19a80d8915e5b6eb7bd09e04484d6efe7872b4910dae7b1",
+  "status": "PASS"
+}
