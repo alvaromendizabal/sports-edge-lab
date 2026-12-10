@@ -23,7 +23,7 @@
   "corrected_panel_summary_sha256": "d1ace2b26f40ffa281e52a06d6a86f8c6a61bd4e3a9038fb62d81c87768a55d6",
   "coverage_changes_separate": true,
   "coverage_rows": 10260,
-  "dashboard_verification_sha256": "feec8f2e8979fed7c3432f74ecb00e7c23b603189cd7bbd1967bce27b5141a01",
+  "dashboard_verification_sha256": "d053d0528fe38ab6134db160cab4d793d64e9a79038dc7948cdc847b55fa9302",
   "finals": 193,
   "fixture_count": 285,
   "fixtures": 285,
@@ -51,9 +51,9 @@
       "sha256": "2d353aa2948f6fa93895ce6c9f6712de687918a86ae0105203fc8f6fe15de991"
     },
     {
-      "bytes": 12094212,
+      "bytes": 12094224,
       "path": "index.html",
-      "sha256": "ee77f8889e62d4e14f6bc7f091237b2d8441cc00212a9baecf195d3d66bd4261"
+      "sha256": "4730978e92a9db1de23df5e60da826bb1f9dcd3241176c9a82e03ba02bf37b1c"
     },
     {
       "bytes": 11663,
@@ -81,5 +81,6 @@
   "graded_strict_one_hour_total": 191,
   "graded_first_later_one_hour_total": 193,
   "positive_public_model_issues": 110,
-  "distinct_weeks": 22
+  "distinct_weeks": 22,
+  "mobile_weekly_width": 390
 }

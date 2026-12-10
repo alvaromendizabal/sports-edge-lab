@@ -127,6 +127,33 @@ async function checkGame(page){
   }
   await noOverflow(page,'game controls');return {comparisons,modelSwitches};
 }
+async function checkWeeklyModelSwitch(page){
+  if(!D.time_window_replay)return;
+  await page.getByRole('button',{name:'Weekly model picks',exact:true}).click();
+  const select=name=>page.getByRole('combobox',{name,exact:true});
+  const week=D.weeks.find(w=>w.key==='REG-14')||D.weeks[0];
+  await select('Week').selectOption({label:week.label});
+  const expectedGames=D.fixtures.filter(f=>f.week_key===week.key).length;
+  for(const market of Object.keys(labels)){
+    await select('Market').selectOption({label:labels[market]});
+    for(const cutoff of ['T1H','T5M']){
+      await select('Cutoff').selectOption(cutoff);
+      await select('Models').selectOption({label:'Compare top five'});
+      const records=D.repricing.panels[publicKey(market,cutoff)].records.observed;
+      const table=page.locator('#view table');
+      assert.equal(await table.locator('tbody tr').count(),expectedGames);
+      const aliases=await table.locator('thead th small').allTextContents();
+      for(const r of records)assert.ok(aliases.includes(r.alias),'Missing ranked alias in weekly comparison');
+      await select('Models').selectOption({label:'Rank #3'});
+      assert.equal(await table.locator('thead th').count(),2);
+      const isolated=await table.locator('tbody td a[data-alias]').evaluateAll(nodes=>nodes.map(n=>n.dataset.alias));
+      assert.equal(isolated.length,expectedGames);
+      assert.ok(isolated.every(alias=>alias===records[2].alias),'A weekly model selector mixed different ballots');
+    }
+  }
+  await select('Models').selectOption({label:'Compare top five'});
+  await noOverflow(page,'weekly model comparison');
+}
 async function checkPerformance(page){
   await nav(page,'performance');let populations=0;
   for(const market of Object.keys(labels)){
@@ -138,12 +165,37 @@ async function checkPerformance(page){
         for(const population of ['observed','exact','certified','all_three']){
           await page.locator('#performance-population').selectOption(population);
           const panel=D.panels[publicKey(market,cutoff,design)],view=panel.populations[population],first=view.records[0]?.record;
-          const stats=page.locator('#view .stats .stat strong');
-          assert.equal(await stats.nth(0).innerText(),first?first.correct+'/'+first.graded:'Not graded');
-          assert.equal(await stats.nth(1).innerText(),first?first.control_correct+'/'+first.graded:'Not graded');
-          const table=page.locator('#view table').filter({has:page.locator('th', {hasText:'Season rank'})});
-          assert.equal(await table.locator('tbody tr').count(),view.records.length);
-          if(first){const row=await table.locator('tbody tr').first().innerText();assert.ok(row.includes(first.correct+'/'+first.graded));assert.ok(row.includes(first.control_correct+'/'+first.graded));}
+          const archiveSummary='Original publication, weekly locks and forward issues';
+          const evidence=await page.locator('#view').evaluate((root,summary)=>{
+            const archives=[...root.querySelectorAll('details')];
+            const archive=archives.find(d=>d.querySelector(':scope > summary')?.textContent===summary);
+            const resolved=archive||root;
+            const findTable=(scope,name)=>[...scope.querySelectorAll('table')].find(t=>[...t.querySelectorAll('thead th')].some(h=>h.textContent===name));
+            const read=t=>t?[...t.tBodies[0].rows].map(row=>[...row.cells].map(cell=>cell.textContent)):[];
+            return {archived:!!archive,stats:[...resolved.querySelectorAll('.stats .stat strong')].map(n=>n.textContent),
+              original:read(findTable(resolved,'Season rank')),current:read(findTable(root,'Correct / graded'))};
+          },archiveSummary);
+          if(evidence.archived){
+            const current=D.repricing.panels[publicKey(market,cutoff,design)].records[population];
+            assert.equal(evidence.current.length,current.length);
+            for(let i=0;i<current.length;i++){
+              const cells=evidence.current[i];
+              assert.equal(cells[2],current[i].alias);
+              assert.equal(cells[3],current[i].correct+'/'+current[i].graded);
+              assert.equal(cells[5],current[i].control_correct+'/'+current[i].graded);
+            }
+            if(cutoff==='T1H' && population==='observed'){
+              await page.getByText(archiveSummary,{exact:true}).click();
+              assert.equal(await page.locator('#view .stats .stat strong').first().innerText(),evidence.stats[0]);
+            }
+          }
+          assert.equal(evidence.stats[0],first?first.correct+'/'+first.graded:'Not graded');
+          assert.equal(evidence.stats[1],first?first.control_correct+'/'+first.graded:'Not graded');
+          assert.equal(evidence.original.length,view.records.length);
+          if(first){
+            assert.ok(evidence.original[0].includes(first.correct+'/'+first.graded));
+            assert.ok(evidence.original[0].includes(first.control_correct+'/'+first.graded));
+          }
           populations++;
         }
       }
@@ -166,9 +218,16 @@ async function checkPerformance(page){
       const weeklyPicks=await checkWeekly(page);await noOverflow(page,'weekly ranking controls');
       await page.screenshot({path:path.join(evidence,viewport.name+'-weekly.png'),fullPage:false});
       const game=await checkGame(page),matchedPopulations=await checkPerformance(page);
-      await nav(page,'coverage');const tables=page.locator('#view table');const offset=D.repricing?1:0;
-      if(D.repricing)assert.equal(await tables.nth(0).locator('tbody tr').count(),32);
-      assert.equal(await tables.nth(offset).locator('tbody tr').count(),24);assert.equal(await tables.nth(offset+1).locator('tbody tr').count(),8);
+      await checkWeeklyModelSwitch(page);
+      await nav(page,'coverage');
+      const tableWith=header=>page.locator('#view table').filter({has:page.getByRole('columnheader',{name:header,exact:true})});
+      if(D.repricing)assert.equal(await tableWith('Matched finals').locator('tbody tr').count(),32);
+      assert.equal(await tableWith('Certified').locator('tbody tr').count(),24);
+      assert.equal(await tableWith('Design').locator('tbody tr').count(),8);
+      if(D.time_window_replay){
+        const delayed=tableWith('Combined');
+        assert.equal(await delayed.locator('tbody tr').count(),Object.keys(D.time_window_replay.views).length);
+      }
       assert.ok((await page.locator('#view').innerText()).includes('Separate two-team-YES winner population'));
       await noOverflow(page,'coverage');
       await nav(page,'circa');assert.ok((await page.locator('#view').innerText()).includes(D.circa.summary));assert.ok((await page.locator('#view').innerText()).includes('cover-plus-half-push'));
