@@ -78,6 +78,73 @@ def select_public_names(entries, excluded):
     return sorted(names - unreviewed)
 
 
+def load_navigation():
+    # The exact helper pin already covers this manifest. Invented trees may
+    # declare no dispositions; their unknown outside links still fail closed.
+    rules = json.loads(EXCLUSIONS.read_bytes()).get("navigation_dispositions", [])
+    require(type(rules) is list, "navigation dispositions must be a finite list")
+    return rules
+
+
+def git_blob_entries(commit, paths):
+    if not paths:
+        return {}
+    lines = subprocess.check_output(["git", "ls-tree", "-r", "-l", commit, "--", *paths],
+                                    cwd=ROOT, text=True).splitlines()
+    entries = {}
+    for line in lines:
+        fields, name = line.split("\t", 1)
+        mode, kind, blob, size = fields.split()
+        require(kind == "blob" and mode in {"100644", "100755"}, "nonregular navigation member")
+        entries[name] = {"git_blob_sha1": blob, "bytes": int(size)}
+    return entries
+
+
+def prepare_navigation(rules, entries, outside):
+    """Bind only the reviewed source/target pairs; never open outside bodies."""
+    result = {}
+    for rule in rules:
+        expected = {"source", "source_identity", "target", "resolved", "action", "occurrences", "target_identity"}
+        if rule.get("action") == "LOCAL_INDEX":
+            expected |= {"destination", "replacement"}
+        require(set(rule) == expected and rule.get("action") in {"INERT", "LOCAL_INDEX"},
+                "unknown navigation disposition")
+        source, target = rule["source"], rule["target"]
+        parsed = urlsplit(target)
+        require(source.startswith("docs/fbs/") and source.endswith(".html") and
+                not (parsed.scheme or parsed.netloc or parsed.query or parsed.fragment),
+                "navigation disposition escaped its reviewed relative scope")
+        require(type(rule["occurrences"]) is int and rule["occurrences"] > 0,
+                "navigation occurrence count is not exact")
+        require(entries.get(source) == rule["source_identity"], "navigation source identity changed: " + source)
+        resolved = target_source(target, source)
+        require(resolved == rule["resolved"] and not resolved.startswith(("../", "/")),
+                "navigation target resolution changed")
+        if rule["action"] == "INERT":
+            require(not resolved.startswith("docs/fbs/") and not public_kind(resolved),
+                    "inert disposition is not a reviewed outside payload")
+            require(outside.get(resolved) == rule["target_identity"],
+                    "inert target identity changed: " + resolved)
+        else:
+            destination = rule["destination"]
+            require(destination == resolved + "/index.html" and destination.startswith("docs/fbs/") and
+                    public_kind(destination) and entries.get(destination) == rule["target_identity"],
+                    "local index identity changed: " + destination)
+            require(rule["replacement"] == posixpath.relpath(destination, posixpath.dirname(source)),
+                    "local index replacement changed")
+        require((source, target) not in result, "duplicate navigation disposition")
+        result[source, target] = rule
+    return result
+
+
+def navigation_for_commit(commit, entries=None):
+    rules = load_navigation()
+    if entries is None:
+        entries = git_blob_entries(commit, ["docs/fbs"])
+    outside_names = sorted({r["resolved"] for r in rules if r.get("action") == "INERT"})
+    return prepare_navigation(rules, entries, git_blob_entries(commit, outside_names))
+
+
 def target_source(target, source):
     parsed = urlsplit(html.unescape(target))
     path = unquote(parsed.path).replace("\\", "/")
@@ -97,8 +164,16 @@ def target_source(target, source):
     return posixpath.normpath(posixpath.join(posixpath.dirname(source), path))
 
 
-def public_html(raw, source, excluded, link=None):
+def public_html(raw, source, excluded, link=None, navigation=None):
     """Keep labels and historical paths as text, never as new archive/code links."""
+    navigation = navigation or {}
+    applicable = {target: rule for (name, target), rule in navigation.items() if name == source}
+    if applicable:
+        identity = {"git_blob_sha1": hashlib.sha1(b"blob " + str(len(raw)).encode() + b"\0" + raw).hexdigest(),
+                    "bytes": len(raw)}
+        require(all(rule["source_identity"] == identity for rule in applicable.values()),
+                "navigation source body changed: " + source)
+    seen = {target: 0 for target in applicable}
     def check_resources(attrs):
         for key, value in attrs:
             if value and key in {"href", "src", "poster", "data", "action", "srcset"}:
@@ -112,7 +187,12 @@ def public_html(raw, source, excluded, link=None):
         def handle_starttag(self, tag, attrs):
             attrs_dict = dict(attrs)
             target = attrs_dict.get("href")
-            blocked = target is not None and target_source(target, source) in excluded
+            rule = applicable.get(target)
+            if rule:
+                require(tag == "a", "reviewed navigation became an active resource")
+                seen[target] += 1
+            blocked = target is not None and (target_source(target, source) in excluded or
+                                              rule and rule["action"] == "INERT")
             if tag == "a":
                 self.anchors.append(target if blocked else None)
                 if blocked:
@@ -121,8 +201,8 @@ def public_html(raw, source, excluded, link=None):
                     return
             check_resources(attrs)
             original = self.get_starttag_text()
-            if target is not None and link is not None:
-                rewritten = link(target, source)
+            if target is not None and (link is not None or rule):
+                rewritten = rule["replacement"] if rule and rule["action"] == "LOCAL_INDEX" else link(target, source)
                 if rewritten != target:
                     original = re.sub(r'''\bhref\s*=\s*(?:"[^"]*"|'[^']*'|[^\s>]+)''',
                         lambda match: 'href="' + html.escape(rewritten, quote=True) + '"', original, count=1, flags=re.I)
@@ -149,6 +229,8 @@ def public_html(raw, source, excluded, link=None):
         def handle_pi(self, data):self.parts.append('<?' + data + '>')
     projection = Projection()
     projection.feed(raw.decode());projection.close()
+    require(all(seen[target] == rule["occurrences"] for target, rule in applicable.items()),
+            "reviewed navigation occurrence count changed: " + source)
     require(not projection.anchors, "unclosed anchor in static projection: " + source)
     return (''.join(projection.parts).encode() if projection.changed else raw), projection.changed
 
@@ -241,6 +323,22 @@ def committed(commit, path):
     return subprocess.check_output(["git", "show", f"{commit}:{path}"], cwd=ROOT)
 
 
+def public_link(target, source, commit, sources, excluded):
+    parsed = urlsplit(html.unescape(target))
+    if parsed.scheme or parsed.netloc:
+        return target.replace(REPO + "/tree/main/", REPO + "/tree/" + commit + "/")
+    if not parsed.path:
+        return target
+    resolved = posixpath.normpath(posixpath.join(posixpath.dirname(source), parsed.path))
+    if resolved in sources:
+        return target
+    require(not resolved.startswith(("../", "/")), "navigation escaped repository")
+    require(public_kind(resolved) and resolved not in excluded,
+            "outside target is not a reviewed public type: " + source + " -> " + target)
+    subprocess.run(["git", "cat-file", "-e", f"{commit}:{resolved}"], cwd=ROOT, check=True, stdout=subprocess.DEVNULL)
+    return REPO + "/blob/" + commit + "/" + resolved + ("#" + parsed.fragment if parsed.fragment else "")
+
+
 def export(commit, output):
     require(re.fullmatch(r"[0-9a-f]{40}", commit), "full exact source commit required")
     subprocess.run(["git", "cat-file", "-e", commit + "^{commit}"], cwd=ROOT, check=True)
@@ -275,24 +373,14 @@ def export(commit, output):
         entries[name] = {"git_blob_sha1": blob, "bytes": int(size)}
     excluded = load_exclusions()
     names = select_public_names(entries, excluded)
+    navigation = navigation_for_commit(commit, entries)
     for name in set(names).intersection(REVIEWED_TEXT_ASSETS):
         require(hashlib.sha256(committed(commit, name)).hexdigest() == REVIEWED_TEXT_ASSETS[name],
                 "reviewed public text bytes changed: " + name)
     sources = set(names)
 
     def link(target, source):
-        parsed = urlsplit(html.unescape(target))
-        if parsed.scheme or parsed.netloc:
-            return target.replace(REPO + "/tree/main/", REPO + "/tree/" + commit + "/")
-        if not parsed.path:
-            return target
-        resolved = posixpath.normpath(posixpath.join(posixpath.dirname(source), parsed.path))
-        if resolved in sources:
-            return target
-        require(not resolved.startswith(("../", "/")), "navigation escaped repository")
-        require(public_kind(resolved) and resolved not in excluded, "outside target is not a reviewed public type")
-        subprocess.run(["git", "cat-file", "-e", f"{commit}:{resolved}"], cwd=ROOT, check=True, stdout=subprocess.DEVNULL)
-        return REPO + "/blob/" + commit + "/" + resolved + ("#" + parsed.fragment if parsed.fragment else "")
+        return public_link(target, source, commit, sources, excluded)
 
     output.mkdir(parents=True, exist_ok=True)
     records = {}
@@ -308,7 +396,7 @@ def export(commit, output):
         name = source.removeprefix("docs/fbs/")
         raw = committed(commit, source)
         if name.endswith(".html"):
-            raw, changed = public_html(raw, source, excluded, None if source.startswith(BOARD) else link)
+            raw, changed = public_html(raw, source, excluded, None if source.startswith(BOARD) else link, navigation)
             projection_changes += changed
         elif name.endswith(".md"):
             raw, changed = public_markdown(raw, source, excluded)
@@ -332,6 +420,10 @@ def export(commit, output):
                "excluded_public_assets": {"count": len(excluded), "manifest_sha256": hashlib.sha256(EXCLUSIONS.read_bytes()).hexdigest(),
                    "source_blob_metadata_verified": True, "excluded_bodies_read_or_copied": 0,
                    "new_links_to_excluded_sources": 0, "derived_navigation_transformations": projection_changes},
+               "reviewed_navigation": {"pairs": len(navigation),
+                   "inert_pairs": sum(r["action"] == "INERT" for r in navigation.values()),
+                   "local_index_pairs": sum(r["action"] == "LOCAL_INDEX" for r in navigation.values()),
+                   "source_and_target_identities_verified": True, "outside_payload_bodies_read": 0},
                "new_model_fits": 0, "new_provider_calls": 0, "production_model_promoted": False}
     (output / "published-snapshot.json").write_text(json.dumps(receipt, indent=2, sort_keys=True) + "\n")
     for item in records.values():

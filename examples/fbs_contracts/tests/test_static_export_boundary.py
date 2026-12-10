@@ -1,4 +1,6 @@
 """Invented static-export fixtures: exclusion custody and no active private links."""
+from copy import deepcopy
+import hashlib
 from html.parser import HTMLParser
 import unittest
 
@@ -86,6 +88,79 @@ class StaticExportBoundary(unittest.TestCase):
         self.assertEqual(export.public_html(raw, 'docs/fbs/spread-totals/index.html', self.excluded), (raw, 0))
         markdown = b'# Results\n\n[Reviewed](data.json)\n\n17 / 29\n'
         self.assertEqual(export.public_markdown(markdown, 'docs/fbs/index.md', self.excluded), (markdown, 0))
+
+
+class ReviewedOutsideNavigation(unittest.TestCase):
+    @staticmethod
+    def identity(raw):
+        return {'git_blob_sha1': hashlib.sha1(b'blob ' + str(len(raw)).encode() + b'\0' + raw).hexdigest(),
+                'bytes': len(raw)}
+
+    def setUp(self):
+        self.source = 'docs/fbs/index.html'
+        self.raw = b'<p>17 / 29 unchanged.</p><a href="../../examples/invented.py">Old code</a><a href="v123/">Earlier review</a>'
+        self.entries = {self.source: self.identity(self.raw),
+                        'docs/fbs/v123/index.html': self.identity(b'<p>Invented review</p>')}
+        self.outside = {'examples/invented.py': self.identity(b'# invented withheld body\n')}
+        self.rules = [
+            {'source': self.source, 'source_identity': self.entries[self.source],
+             'target': '../../examples/invented.py', 'resolved': 'examples/invented.py',
+             'action': 'INERT', 'occurrences': 1, 'target_identity': self.outside['examples/invented.py']},
+            {'source': self.source, 'source_identity': self.entries[self.source],
+             'target': 'v123/', 'resolved': 'docs/fbs/v123', 'action': 'LOCAL_INDEX', 'occurrences': 1,
+             'target_identity': self.entries['docs/fbs/v123/index.html'],
+             'destination': 'docs/fbs/v123/index.html', 'replacement': 'v123/index.html'},
+        ]
+
+    def test_exact_payload_is_inert_and_known_exported_index_stays_local(self):
+        navigation = export.prepare_navigation(self.rules, self.entries, self.outside)
+        result, count = export.public_html(self.raw, self.source, {}, navigation=navigation)
+        self.assertEqual(count, 2)
+        self.assertIn(b'17 / 29 unchanged.', result)
+        self.assertIn(b'Old code', result)
+        self.assertIn(b'<code>../../examples/invented.py</code>', result)
+        self.assertIn(export.UNAVAILABLE.encode(), result)
+        self.assertIn(b'href="v123/index.html"', result)
+        self.assertNotIn(b'href="../../examples/invented.py"', result)
+        self.assertNotIn(b'github.com', result)
+
+    def test_changed_source_metadata_or_bytes_reject_before_projection(self):
+        changed = deepcopy(self.entries)
+        changed[self.source]['bytes'] += 1
+        with self.assertRaisesRegex(ValueError, 'source identity changed'):
+            export.prepare_navigation(self.rules, changed, self.outside)
+        navigation = export.prepare_navigation(self.rules, self.entries, self.outside)
+        with self.assertRaisesRegex(ValueError, 'source body changed'):
+            export.public_html(self.raw + b'!', self.source, {}, navigation=navigation)
+
+    def test_changed_inert_target_or_local_destination_rejects(self):
+        outside = deepcopy(self.outside)
+        outside['examples/invented.py']['git_blob_sha1'] = 'f' * 40
+        with self.assertRaisesRegex(ValueError, 'inert target identity changed'):
+            export.prepare_navigation(self.rules, self.entries, outside)
+        entries = deepcopy(self.entries)
+        entries['docs/fbs/v123/index.html']['bytes'] += 1
+        with self.assertRaisesRegex(ValueError, 'local index identity changed'):
+            export.prepare_navigation(self.rules, entries, self.outside)
+
+    def test_unknown_payload_and_directory_still_fail_actual_link_resolver(self):
+        for target in ('../../examples/unknown.py', '../../notebooks/unknown.ipynb', 'unknown/', 'v123/'):
+            with self.subTest(target=target), self.assertRaisesRegex(ValueError, 'outside target is not a reviewed public type'):
+                export.public_link(target, self.source, 'a' * 40, set(self.entries), {})
+
+    def test_changed_resolution_action_or_occurrence_count_rejects(self):
+        for mutate in (
+            lambda rows: rows[0].update(resolved='examples/other.py'),
+            lambda rows: rows[1].update(replacement='https://unreviewed.example.invalid/'),
+            lambda rows: rows[0].update(action='NEW_EXTERNAL_LINK'),
+        ):
+            changed = deepcopy(self.rules); mutate(changed)
+            with self.assertRaises(ValueError):
+                export.prepare_navigation(changed, self.entries, self.outside)
+        changed = deepcopy(self.rules); changed[0]['occurrences'] = 2
+        navigation = export.prepare_navigation(changed, self.entries, self.outside)
+        with self.assertRaisesRegex(ValueError, 'occurrence count changed'):
+            export.public_html(self.raw, self.source, {}, navigation=navigation)
 
 
 if __name__ == '__main__':

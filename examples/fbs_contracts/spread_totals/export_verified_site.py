@@ -160,7 +160,9 @@ def export(commit, output):
     receipt["individual_phone_cards"] = {"index_path": "phone-cards-v133/index.html",
         "manifest_path": "phone-cards-v133/manifest.json", "games": 11,
         "new_forecasts": 0, "new_model_fits": 0, "source_cutoff_unchanged": True}
-    historic_page, historic_link_changes = legacy.public_html(verified["page"], verified["source_page"], legacy.load_exclusions())
+    historic_page, historic_link_changes = legacy.public_html(
+        verified["page"], verified["source_page"], legacy.load_exclusions(),
+        navigation=legacy.navigation_for_commit(commit))
     receipt["excluded_public_assets"]["verified_page_navigation_transformations"] = historic_link_changes
     (output / "spread-totals/latest.html").write_bytes(historic_page)
     historic_record = next(r for r in receipt["public_files"] if r["name"] == "spread-totals/latest.html")

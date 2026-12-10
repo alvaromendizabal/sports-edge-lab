@@ -343,5 +343,312 @@
   },
   "schema": "FBS_STATIC_EXPORT_EXCLUDED_BLOBS_V1",
   "scope": "Existing repository assets not approved for static-site copying or new active links; original source objects retained unchanged",
-  "source_tree": "5e5028546a0069ce6d9d518af1471e92a17b00f5"
+  "source_tree": "5e5028546a0069ce6d9d518af1471e92a17b00f5",
+  "navigation_dispositions": [
+    {
+      "source": "docs/fbs/engineering-v055.html",
+      "source_identity": {
+        "git_blob_sha1": "567c0ef5d024cec4255e8ac1b9cc0c21163f85ef",
+        "bytes": 6863
+      },
+      "target": "../../examples/fbs_contracts/paged_comparison.py",
+      "resolved": "examples/fbs_contracts/paged_comparison.py",
+      "occurrences": 1,
+      "action": "INERT",
+      "target_identity": {
+        "git_blob_sha1": "ca6d02e3e4abcece4a12e052f6d26b9ac322d564",
+        "bytes": 7621
+      }
+    },
+    {
+      "source": "docs/fbs/engineering-v055.html",
+      "source_identity": {
+        "git_blob_sha1": "567c0ef5d024cec4255e8ac1b9cc0c21163f85ef",
+        "bytes": 6863
+      },
+      "target": "../../examples/fbs_contracts/tests/test_paged_comparison.py",
+      "resolved": "examples/fbs_contracts/tests/test_paged_comparison.py",
+      "occurrences": 1,
+      "action": "INERT",
+      "target_identity": {
+        "git_blob_sha1": "fa40086911b956525d5b5b7d34c4b982de8a8ec4",
+        "bytes": 4680
+      }
+    },
+    {
+      "source": "docs/fbs/recovery.html",
+      "source_identity": {
+        "git_blob_sha1": "c4d24e526be9d1c1a01ee639fd8c7cf17378ab6a",
+        "bytes": 30054
+      },
+      "target": "../../examples/fbs_contracts/certified_resume.py",
+      "resolved": "examples/fbs_contracts/certified_resume.py",
+      "occurrences": 1,
+      "action": "INERT",
+      "target_identity": {
+        "git_blob_sha1": "c203a32dbc0d2882772a54467e5ff9633c553bfb",
+        "bytes": 6762
+      }
+    },
+    {
+      "source": "docs/fbs/recovery.html",
+      "source_identity": {
+        "git_blob_sha1": "c4d24e526be9d1c1a01ee639fd8c7cf17378ab6a",
+        "bytes": 30054
+      },
+      "target": "../../examples/fbs_contracts/tests/test_certified_resume.py",
+      "resolved": "examples/fbs_contracts/tests/test_certified_resume.py",
+      "occurrences": 1,
+      "action": "INERT",
+      "target_identity": {
+        "git_blob_sha1": "e2df0245d4d336e997a9b17b08c4deabcf24a2bd",
+        "bytes": 4899
+      }
+    },
+    {
+      "source": "docs/fbs/recovery.html",
+      "source_identity": {
+        "git_blob_sha1": "c4d24e526be9d1c1a01ee639fd8c7cf17378ab6a",
+        "bytes": 30054
+      },
+      "target": "../../examples/review_lab/numerical_recovery.py",
+      "resolved": "examples/review_lab/numerical_recovery.py",
+      "occurrences": 1,
+      "action": "INERT",
+      "target_identity": {
+        "git_blob_sha1": "46ac1b9b790a4a3a4dbb36b2b7b5fabdf7a2eef7",
+        "bytes": 10989
+      }
+    },
+    {
+      "source": "docs/fbs/recovery.html",
+      "source_identity": {
+        "git_blob_sha1": "c4d24e526be9d1c1a01ee639fd8c7cf17378ab6a",
+        "bytes": 30054
+      },
+      "target": "../../notebooks/fbs_branch_review.ipynb",
+      "resolved": "notebooks/fbs_branch_review.ipynb",
+      "occurrences": 1,
+      "action": "INERT",
+      "target_identity": {
+        "git_blob_sha1": "6718ee6459d2cd5dfa52ce0869d22fb5b3aa4f84",
+        "bytes": 16799
+      }
+    },
+    {
+      "source": "docs/fbs/research.html",
+      "source_identity": {
+        "git_blob_sha1": "480ab28271c2f7fcf21fdbd137f8f46c60419353",
+        "bytes": 43546
+      },
+      "target": "../../examples/fbs_contracts/matched_cohort.py",
+      "resolved": "examples/fbs_contracts/matched_cohort.py",
+      "occurrences": 1,
+      "action": "INERT",
+      "target_identity": {
+        "git_blob_sha1": "85d3b527210353c4c2bb65437394ebfb7d205085",
+        "bytes": 6585
+      }
+    },
+    {
+      "source": "docs/fbs/research.html",
+      "source_identity": {
+        "git_blob_sha1": "480ab28271c2f7fcf21fdbd137f8f46c60419353",
+        "bytes": 43546
+      },
+      "target": "../../examples/fbs_contracts/tests/test_matched_cohort.py",
+      "resolved": "examples/fbs_contracts/tests/test_matched_cohort.py",
+      "occurrences": 1,
+      "action": "INERT",
+      "target_identity": {
+        "git_blob_sha1": "8a00a5ad0b4ef1c5a8f3ca896a3aca5a74ba12af",
+        "bytes": 4268
+      }
+    },
+    {
+      "source": "docs/fbs/research.html",
+      "source_identity": {
+        "git_blob_sha1": "480ab28271c2f7fcf21fdbd137f8f46c60419353",
+        "bytes": 43546
+      },
+      "target": "../../notebooks/fbs_branch_review.ipynb",
+      "resolved": "notebooks/fbs_branch_review.ipynb",
+      "occurrences": 2,
+      "action": "INERT",
+      "target_identity": {
+        "git_blob_sha1": "6718ee6459d2cd5dfa52ce0869d22fb5b3aa4f84",
+        "bytes": 16799
+      }
+    },
+    {
+      "source": "docs/fbs/v073/index.html",
+      "source_identity": {
+        "git_blob_sha1": "2d2a6fb8beca01b99b2a80768785854b6c942a3a",
+        "bytes": 14836
+      },
+      "target": "./",
+      "resolved": "docs/fbs/v073",
+      "occurrences": 1,
+      "action": "LOCAL_INDEX",
+      "target_identity": {
+        "git_blob_sha1": "2d2a6fb8beca01b99b2a80768785854b6c942a3a",
+        "bytes": 14836
+      },
+      "destination": "docs/fbs/v073/index.html",
+      "replacement": "index.html"
+    },
+    {
+      "source": "docs/fbs/v074/index.html",
+      "source_identity": {
+        "git_blob_sha1": "9ded4a0e26608a35aa62af2b7a8f47e55266b172",
+        "bytes": 18753
+      },
+      "target": "./",
+      "resolved": "docs/fbs/v074",
+      "occurrences": 1,
+      "action": "LOCAL_INDEX",
+      "target_identity": {
+        "git_blob_sha1": "9ded4a0e26608a35aa62af2b7a8f47e55266b172",
+        "bytes": 18753
+      },
+      "destination": "docs/fbs/v074/index.html",
+      "replacement": "index.html"
+    },
+    {
+      "source": "docs/fbs/v075/index.html",
+      "source_identity": {
+        "git_blob_sha1": "8c85fe001c2c6ab163ec155e1576cdb0eb8f60bd",
+        "bytes": 22501
+      },
+      "target": "./",
+      "resolved": "docs/fbs/v075",
+      "occurrences": 1,
+      "action": "LOCAL_INDEX",
+      "target_identity": {
+        "git_blob_sha1": "8c85fe001c2c6ab163ec155e1576cdb0eb8f60bd",
+        "bytes": 22501
+      },
+      "destination": "docs/fbs/v075/index.html",
+      "replacement": "index.html"
+    },
+    {
+      "source": "docs/fbs/v076/index.html",
+      "source_identity": {
+        "git_blob_sha1": "e54120d06ee01a2ad38417e4ed61036c92febff6",
+        "bytes": 22732
+      },
+      "target": "./",
+      "resolved": "docs/fbs/v076",
+      "occurrences": 1,
+      "action": "LOCAL_INDEX",
+      "target_identity": {
+        "git_blob_sha1": "e54120d06ee01a2ad38417e4ed61036c92febff6",
+        "bytes": 22732
+      },
+      "destination": "docs/fbs/v076/index.html",
+      "replacement": "index.html"
+    },
+    {
+      "source": "docs/fbs/v078-20261115T051030Z/index.html",
+      "source_identity": {
+        "git_blob_sha1": "b66962748e93ab5d5c3421b2947eeefc82bd12dc",
+        "bytes": 20561
+      },
+      "target": "../v078-20261115T033519Z/",
+      "resolved": "docs/fbs/v078-20261115T033519Z",
+      "occurrences": 1,
+      "action": "LOCAL_INDEX",
+      "target_identity": {
+        "git_blob_sha1": "2e1e0344f1d9b354ea059efa186754de1696865e",
+        "bytes": 17886
+      },
+      "destination": "docs/fbs/v078-20261115T033519Z/index.html",
+      "replacement": "../v078-20261115T033519Z/index.html"
+    },
+    {
+      "source": "docs/fbs/v078-20261115T194012Z/index.html",
+      "source_identity": {
+        "git_blob_sha1": "30aae39725084ff29922a2800a23869be9e2ae1e",
+        "bytes": 21156
+      },
+      "target": "../v078-20261115T051030Z/",
+      "resolved": "docs/fbs/v078-20261115T051030Z",
+      "occurrences": 1,
+      "action": "LOCAL_INDEX",
+      "target_identity": {
+        "git_blob_sha1": "b66962748e93ab5d5c3421b2947eeefc82bd12dc",
+        "bytes": 20561
+      },
+      "destination": "docs/fbs/v078-20261115T051030Z/index.html",
+      "replacement": "../v078-20261115T051030Z/index.html"
+    },
+    {
+      "source": "docs/fbs/v078/index.html",
+      "source_identity": {
+        "git_blob_sha1": "f6b67b7156bc8ed7cb38285d32e995206430bc8a",
+        "bytes": 21251
+      },
+      "target": "../v078-20261115T051030Z/",
+      "resolved": "docs/fbs/v078-20261115T051030Z",
+      "occurrences": 1,
+      "action": "LOCAL_INDEX",
+      "target_identity": {
+        "git_blob_sha1": "b66962748e93ab5d5c3421b2947eeefc82bd12dc",
+        "bytes": 20561
+      },
+      "destination": "docs/fbs/v078-20261115T051030Z/index.html",
+      "replacement": "../v078-20261115T051030Z/index.html"
+    },
+    {
+      "source": "docs/fbs/v078/index.html",
+      "source_identity": {
+        "git_blob_sha1": "f6b67b7156bc8ed7cb38285d32e995206430bc8a",
+        "bytes": 21251
+      },
+      "target": "../v078-20261115T194012Z/",
+      "resolved": "docs/fbs/v078-20261115T194012Z",
+      "occurrences": 1,
+      "action": "LOCAL_INDEX",
+      "target_identity": {
+        "git_blob_sha1": "30aae39725084ff29922a2800a23869be9e2ae1e",
+        "bytes": 21156
+      },
+      "destination": "docs/fbs/v078-20261115T194012Z/index.html",
+      "replacement": "../v078-20261115T194012Z/index.html"
+    },
+    {
+      "source": "docs/fbs/v090/index.html",
+      "source_identity": {
+        "git_blob_sha1": "6fbdebe2d256b8208b48e8ab11e3f2c905cdb928",
+        "bytes": 13325
+      },
+      "target": "../v079/",
+      "resolved": "docs/fbs/v079",
+      "occurrences": 1,
+      "action": "LOCAL_INDEX",
+      "target_identity": {
+        "git_blob_sha1": "94e7163b8d9c663047a01b255c81e1f48b8127d3",
+        "bytes": 26973
+      },
+      "destination": "docs/fbs/v079/index.html",
+      "replacement": "../v079/index.html"
+    },
+    {
+      "source": "docs/fbs/v090/index.html",
+      "source_identity": {
+        "git_blob_sha1": "6fbdebe2d256b8208b48e8ab11e3f2c905cdb928",
+        "bytes": 13325
+      },
+      "target": "./",
+      "resolved": "docs/fbs/v090",
+      "occurrences": 1,
+      "action": "LOCAL_INDEX",
+      "target_identity": {
+        "git_blob_sha1": "6fbdebe2d256b8208b48e8ab11e3f2c905cdb928",
+        "bytes": 13325
+      },
+      "destination": "docs/fbs/v090/index.html",
+      "replacement": "index.html"
+    }
+  ]
 }
