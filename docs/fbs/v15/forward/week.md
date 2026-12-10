@@ -1,35 +1,22 @@
-# FBS pregame picks
+# FBS current analytical picks
 
-December 9 through December 16, 2026 Pacific. The Odds API checked Kalshi markets at 2026-12-10 00:34:24 UTC.
+Source checked 2026-12-10T02:05:11.399500+00:00. Selected values are rounded for analytical display.
 
-| Fixture | Market | Pick | Probability | Gross payout | Quote (UTC) | Issue (UTC) | Status |
-|---|---|---|---:|---:|---|---|---|
-| Navy at Army | Winner | Navy Midshipmen | 55.37% | 1.75× | Dec 10 00:34:20 | Dec 10 00:34:45 | live pair |
-| Navy at Army | Spread | Army Black Knights +2.5 | 65.53% | 2.00× | Dec 10 00:34:20 | Dec 10 00:34:45 | live pair |
-| Navy at Army | Total | Over 37.5 | — | 2.04× | Dec 10 00:34:20 | Dec 10 00:34:45 | live pair |
-| Kennesaw State at Tulsa | Winner | Tulsa Golden Hurricane | 67.66% | 1.37× | Dec 10 00:34:20 | Dec 10 00:34:45 | live pair |
-| Kennesaw State at Tulsa | Spread | Tulsa Golden Hurricane -6.5 | 54.34% | 1.79× | Dec 10 00:34:20 | Dec 10 00:34:45 | live pair |
-| Kennesaw State at Tulsa | Total | Over 53.5 | — | 1.92× | Dec 10 00:34:20 | Dec 10 00:34:45 | live pair |
-| Buffalo at North Texas | Winner | North Texas Mean Green | 76.87% | 1.25× | Dec 10 00:34:20 | Dec 10 00:34:45 | live pair |
-| Buffalo at North Texas | Spread | North Texas Mean Green -11.5 | 51.91% | 1.89× | Dec 10 00:34:20 | Dec 10 00:34:45 | live pair |
-| Buffalo at North Texas | Total | Under 58.5 | — | 1.89× | Dec 10 00:34:20 | Dec 10 00:34:45 | live pair |
-| South Alabama at Fresno State | Winner | Fresno State Bulldogs | 61.19% | 1.54× | Dec 10 00:34:20 | Dec 10 00:34:45 | live pair |
-| South Alabama at Fresno State | Spread | Unavailable | — | — | — | — | no reported pair |
-| South Alabama at Fresno State | Total | Unavailable | — | — | — | — | no reported pair |
+[Open the complete season dashboard](https://sports-edge-lab-fbs.alv-mendizabal.chatgpt.site/) · [V16 definitions and coverage](../../v16/README.md)
 
-[Compare the reviewed models and see all games](https://sports-edge-lab-fbs.alv-mendizabal.chatgpt.site)
+| Fixture | Market | Pick | Confidence | Gross | Quote UTC | Issued UTC |
+|---|---|---|---:|---:|---|---|
+| Navy at Army | winner | Navy Midshipmen | 55.9% | 1.75× | 2026-12-10T02:04:59Z | 2026-12-10T02:05:33.889796+00:00 |
+| Navy at Army | spread | Army Black Knights +2.5 | 58.5% | 2.00× | 2026-12-10T02:04:59Z | 2026-12-10T02:05:33.889796+00:00 |
+| Navy at Army | total | Under 36.5 | 52.1% | 2.13× | 2026-12-10T02:04:59Z | 2026-12-10T02:05:33.889796+00:00 |
+| Kennesaw State at Tulsa | winner | Tulsa Golden Hurricane | 67.7% | 1.37× | 2026-12-10T02:04:59Z | 2026-12-10T02:05:33.889796+00:00 |
+| Kennesaw State at Tulsa | spread | Tulsa Golden Hurricane -6.5 | 54.5% | 1.75× | 2026-12-10T02:04:59Z | 2026-12-10T02:05:33.889796+00:00 |
+| Kennesaw State at Tulsa | total | Over 53.5 | 52.8% | 1.96× | 2026-12-10T02:04:59Z | 2026-12-10T02:05:33.889796+00:00 |
+| Buffalo at North Texas | winner | North Texas Mean Green | 76.9% | 1.25× | 2026-12-10T02:04:59Z | 2026-12-10T02:05:33.889796+00:00 |
+| Buffalo at North Texas | spread | North Texas Mean Green -11.5 | 51.9% | 1.89× | 2026-12-10T02:04:59Z | 2026-12-10T02:05:33.889796+00:00 |
+| Buffalo at North Texas | total | Under 59.5 | 54.2% | 1.85× | 2026-12-10T02:04:59Z | 2026-12-10T02:05:33.889796+00:00 |
+| South Alabama at Fresno State | winner | Fresno State Bulldogs | 61.2% | 1.54× | 2026-12-10T02:04:59Z | 2026-12-10T02:05:33.889796+00:00 |
+| South Alabama at Fresno State | spread | No supported opposing price pair | — | — | — | — |
+| South Alabama at Fresno State | total | No supported opposing price pair | — | — | — | — |
 
-| Fixture | Market | Reviewed rule used | Model cutoff | Decision inputs |
-|---|---|---|---|---|
-| Navy at Army | Winner | interactions ExtraTrees from 2020 · 25% football blend | Latest passed scheduled horizon t5d | Dated fitted football score and native contract |
-| Navy at Army | Spread | book and form ridge from 2020 · 51.5% confidence gate | Latest passed scheduled horizon t5d | Inside confidence band |
-| Navy at Army | Total | book and form ridge from 2020 · score means | Latest passed scheduled horizon t5d | Dated fitted football score and native contract |
-| Kennesaw State at Tulsa | Winner | interactions ExtraTrees from 2020 · 25% football blend | Early five-day preview t5d | Dated fitted football score and native contract |
-| Kennesaw State at Tulsa | Spread | book and form ridge from 2020 · 51.5% confidence gate | Early five-day preview t5d | Shorter payout outside confidence band |
-| Kennesaw State at Tulsa | Total | book and form ridge from 2020 · score means | Early five-day preview t5d | Dated fitted football score and native contract |
-| Buffalo at North Texas | Winner | interactions ExtraTrees from 2020 · 25% football blend | Early five-day preview t5d | Dated fitted football score and native contract |
-| Buffalo at North Texas | Spread | book and form ridge from 2020 · 51.5% confidence gate | Early five-day preview t5d | Shorter payout outside confidence band |
-| Buffalo at North Texas | Total | book and form ridge from 2020 · score means | Early five-day preview t5d | Dated fitted football score and native contract |
-| South Alabama at Fresno State | Winner | interactions ExtraTrees from 2020 · 25% football blend | Early five-day preview t5d | Dated fitted football score and native contract |
-| South Alabama at Fresno State | Spread | book and form ridge from 2020 · 51.5% confidence gate |  t5d | No authenticated eligible pregame contract |
-| South Alabama at Fresno State | Total | book and form ridge from 2020 · score means |  t5d | No authenticated eligible pregame contract |
+Original issues retain their actual model role and source clocks. Historical replay and original cutoff issues have separate panels. Latest quotes do not acquire early-issue eligibility.
