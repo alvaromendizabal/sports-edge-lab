@@ -4,8 +4,8 @@
   "public_files": [
     {
       "path": "README.md",
-      "bytes": 1251,
-      "sha256": "bfda7edf9a957704cafc44110953d2484042a0324c2eb321eaa7e02d6f6557d5"
+      "bytes": 1348,
+      "sha256": "e110fec9106cc4d02977e1eedef59637d0db56fdcaf6cfd2050daea02165421e"
     },
     {
       "path": "coverage.csv",
@@ -14,13 +14,13 @@
     },
     {
       "path": "data.json",
-      "bytes": 13530643,
-      "sha256": "20fd98b3a58d750cddc1697810b43569d43e3d35e8a3da2fb7e9023a1c3e48ae"
+      "bytes": 14429352,
+      "sha256": "63cae191e58f488f9a34a350fdb70c2becde9fe577206392de0ab379dc68bf39"
     },
     {
       "path": "index.html",
-      "bytes": 14006489,
-      "sha256": "8952d42ccd013a28efb45feb9a8fed6b22c5f990c765154986fe2cc7cef4189f"
+      "bytes": 14906031,
+      "sha256": "86a45fd7bb03064cc349b009c950dca89489bd53c9d7ef54682f6e31638fabd3"
     },
     {
       "path": "selected-issues.csv",
@@ -31,10 +31,10 @@
   "source_production": "20261211T001402Z-e99e01bd01",
   "forecast_as_of_utc": "2026-12-11T00:35:38.037919Z",
   "selection_scope": "Five selected reviewed roles per game, market, cutoff and contract design",
-  "selected_role_payload_sha256": "5dd1913c94cff35e90eca1ff2097c4dd2a647afdcc5ad79ba765f08f0c71f8b2",
+  "selected_role_payload_sha256": "e8d350f15e1525a1a84d5eecbadba5f4d44b636b29a4420467ef355c47785baf",
   "selected_role_panels": 36,
   "scope": "final",
-  "prepared_at_utc": "2026-12-11T01:20:48.434884Z",
+  "prepared_at_utc": "2026-12-11T01:28:33.581832Z",
   "amended_total_1h": {
     "alias": "NFL-V16-T-0bfe7e1141",
     "family": "Extra Trees",
@@ -62,10 +62,10 @@
   "publication_reissues_forecasts": false,
   "canonical_public_archive": {
     "path": "research/v16-owner-20261210-r6/verified-public-snapshot.zip",
-    "sha256": "dc11d3e2101661b6f67d1c1294f8eb8c6f7efe8bae8af7faba570e5b6a117bad",
-    "public_data_sha256": "214794771b4a3e30cedd9aa6cb1614c807f80cefba632a69249906a3e6b33a8c"
+    "sha256": "d13a9632456220d62d775871a059d03d29a4d916c6487ccfd066bf54af354b31",
+    "public_data_sha256": "7b1d77b3b8c7e82a9f77a21361e1b06c42c34f4100426205d8503febb4a38c10"
   },
-  "role_projection_verification_sha256": "45718402efe47b91331a6a3e5945166e47065ab36ca36102be806d90db40ac71",
+  "role_projection_verification_sha256": "8c0ff2214db0841bcb71741b0fb711b97696bccd6b52efbf207c5ff232083a12",
   "selected_public_sides": 32140,
   "matchup_cutoffs_with_disagreement": 1997
 }

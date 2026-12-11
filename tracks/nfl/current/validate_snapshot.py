@@ -173,7 +173,7 @@ def validate_public_archive(root, data, proof):
     require(hashlib.sha256(original).hexdigest()==archive_spec['public_data_sha256'],'Qualified public JSON differs')
     document=dict(data)
     additions=json.loads(gzip.decompress(base64.b64decode(document.pop('public_supplements_gzip'),validate=True)))
-    require(set(additions)<={'repricing','selected_waited','time_window_replay'} and not (set(additions)&document.keys()),'Invalid packed public supplement')
+    require(set(additions)<={'repricing','selected_waited','time_window_replay','selected_later_records','current_dispositions','cleared_issue_index'} and not (set(additions)&document.keys()),'Invalid packed public supplement')
     public_values(additions)
     document.update(additions)
     catalog=document.pop('public_model_catalog')
