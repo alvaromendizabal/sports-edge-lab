@@ -1,0 +1,98 @@
+{
+  "scope": "NFL V16 public branch tip and downloadable dated public derivatives",
+  "basis": "Five selected roles per market, cutoff and matchup. The historical derivatives retain observed sides and clocks.",
+  "dated_files_reprojected": 22,
+  "original_source_files_verified_before_projection": 53,
+  "complete_selected_side_time_status_entries_verified": 242902,
+  "positive_dated_files": [
+    {
+      "path": "research/v16-owner-20261210-r6/verified-public-snapshot.zip",
+      "sha256": "98f458b528a21dc44bbb25ea7bc87f8750b925457e8cb6d7574aadaec04897a9"
+    },
+    {
+      "path": "research/v16-owner-20261210-r7/verified-public-snapshot.zip",
+      "sha256": "8ec1b8724ff56df9547f7c436f7b64aba000ea9a8db3eeffd2616e62a63f2d52"
+    },
+    {
+      "path": "research/v16-owner-20261210-r7b/verified-public-snapshot.zip",
+      "sha256": "2a0497720d1a56ee07b0d4495ad94b099d3908cb6bf674eee959cc62d9de979d"
+    },
+    {
+      "path": "research/v16-owner-20261210-r7c/verified-public-snapshot.zip",
+      "sha256": "6ec58c2fd442061f68b3f2c2e695fc846fcd6d4bc7cd0ab2cfef449e21d8a96d"
+    },
+    {
+      "path": "research/v16-owner-20261211/verified-public-snapshot.zip",
+      "sha256": "510c99373659f14c98b4afc97226a21932d47aaab6b081b4b49f42cb608e313b"
+    },
+    {
+      "path": "research/v16-owner-20261211-dal-sea/verified-public-snapshot.zip",
+      "sha256": "842fed14259d8a843246700e90c5a92139316f7bedfa451f565632745582a53a"
+    },
+    {
+      "path": "research/v16-owner-20261210-r2/data.json",
+      "sha256": "785f2a50af135925cd8a33a8ba00f70a6387f807dd9eed3ee337662dc42c292d"
+    },
+    {
+      "path": "research/v16-owner-20261210-r2/index.html",
+      "sha256": "ebaf059d37d41697b5e17226366b24775d0169404a60990f8049c039745f77fd"
+    },
+    {
+      "path": "research/v16-owner-20261210-r2/selected-issues.csv",
+      "sha256": "e4f90e29b37e4dd4080b8b4ddf119e3af392aac47fe85df65d48cae9f414bd56"
+    },
+    {
+      "path": "research/v16-owner-20261210-r2/top-five-picks.csv",
+      "sha256": "7e73c5f0c18e82ae5d320eea517ca3b304a0f82aa62ce3d18e65542794c3df36"
+    },
+    {
+      "path": "research/v16-owner-20261210-r2/publication.json",
+      "sha256": "ea0955ef1ea3a7b45648b7e18e248cba789b501eb1610c60b99b9293df215f34"
+    },
+    {
+      "path": "research/v16-owner-20261210-r3/data.json",
+      "sha256": "ed7759ecc573ca265f47ebf290c089644fd21264bdd436745b2946071a34c152"
+    },
+    {
+      "path": "research/v16-owner-20261210-r3/index.html",
+      "sha256": "3839fbb7764b007301ab39be721183a0d335aa71e876125e4eb99b431c06f3ef"
+    },
+    {
+      "path": "research/v16-owner-20261210-r3/selected-issues.csv",
+      "sha256": "ef301e1be0115f5772f89d69bddbd0c27725e3672ef8b1393f6fcb863f993c08"
+    },
+    {
+      "path": "research/v16-owner-20261210-r3/publication.json",
+      "sha256": "a8271627dd6edad453204b2f139168c27e722620dd7e790f0c40bb3808b7d672"
+    },
+    {
+      "path": "research/v16-owner-20261210-r4/data.json",
+      "sha256": "edd59cc871f8ec49d2813721a6352c79ba9d15812bd61ebd82b59f37f6f8d19a"
+    },
+    {
+      "path": "research/v16-owner-20261210-r4/index.html",
+      "sha256": "8d01a0b942fc756f36973a41c854fbd34d6dbd73ad818bc46e5b16a87fd9c8ef"
+    },
+    {
+      "path": "research/v16-owner-20261210-r4/selected-issues.csv",
+      "sha256": "e6be8fe19fbfc18bad3954afe79b7cbf1309938c96fd7f53315546e7a7989d64"
+    },
+    {
+      "path": "research/v16-owner-20261210-r4/publication.json",
+      "sha256": "eaa5b8efb4d927dc4df373e5de16b7346ce6ef3665c8401d7328b1e2593bf015"
+    },
+    {
+      "path": "research/v16-owner-20261210-r7c/data.json",
+      "sha256": "da5a283a65a258d7edf37f2fe9bb84c3f60914c0d9617e5647f9a1563c19fe05"
+    },
+    {
+      "path": "research/v16-owner-20261210-r7c/index.html",
+      "sha256": "4a62eba3a003526e91a5749feac6b6bc4115ce8983e07eac400745fa2ef3caa5"
+    },
+    {
+      "path": "research/v16-owner-20261210-r7c/selected-issues.csv",
+      "sha256": "0afd2590cc67dde9fb123b555312d5dc120e9a9efb847980de1911889faa6448"
+    }
+  ],
+  "archive_control": "Original source retained in private owner custody. Each archived public derivative has its own digest."
+}

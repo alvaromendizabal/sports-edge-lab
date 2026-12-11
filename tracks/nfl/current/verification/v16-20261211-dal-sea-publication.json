@@ -1,0 +1,49 @@
+{
+  "schema": "NFL_V16_PUBLIC_SNAPSHOT_PUBLICATION_R7",
+  "status": "PASS",
+  "public_files": [
+    {
+      "path": "README.md",
+      "bytes": 2466,
+      "sha256": "1af9059d05d220b2bcc3780dae12e02578e1de065ecf5d21295b39b32b5e17ed"
+    },
+    {
+      "path": "coverage.csv",
+      "bytes": 1556491,
+      "sha256": "caaf52548abd4e3ee23b9bbfd9aad8c6e490677e96006b3b637d21660d844268"
+    },
+    {
+      "path": "data.json",
+      "bytes": 15034120,
+      "sha256": "9e531c0a95ece5c0346231fe43718aee23801a2d3300fe48c611c7e4a2f74b44"
+    },
+    {
+      "path": "index.html",
+      "bytes": 2136101,
+      "sha256": "a52333064b2b6c876ffd1c4590d50accbe24a3349e208812dbfdc2e91b96e709"
+    },
+    {
+      "path": "selected-issues.csv",
+      "bytes": 11663,
+      "sha256": "8f327dd0d46d71e4eb62bf70faa32de934c0848209735e2dc0f0b6cc79afa1d4"
+    }
+  ],
+  "source_production": "20261211T171306Z-b39dce5765",
+  "forecast_as_of_utc": "2026-12-11T17:36:55.084029Z",
+  "selection_scope": "Five selected reviewed roles per game, market, cutoff and contract design",
+  "selected_role_payload_sha256": "92eb27c45679033015259032205025c3174b1cad9f294989ef7f621cae7ff0ca",
+  "selected_role_panels": 36,
+  "scope": "final",
+  "prepared_at_utc": "2026-12-11T18:18:32.203461+00:00",
+  "private_candidate_grids_published": false,
+  "publication_reissues_forecasts": false,
+  "historical_replay_checked_utc": "2026-12-11T18:15:31.979017+00:00",
+  "canonical_public_archive": {
+    "path": "research/v16-owner-20261211-dal-sea/verified-public-snapshot.zip",
+    "sha256": "4a1d8b83274ff7c176cafc63666cf6c1ce514e51f8113ce058474562ae784daf",
+    "public_data_sha256": "deebb4e09399341f7297f4bc9158cc877aeb9263ab05ac987e38e40d44dcbf65"
+  },
+  "role_projection_verification_sha256": "b516305e6cdaaec91b01cbf571ff548cbe4ea5ed275644c10cef23b228b7d02d",
+  "selected_public_sides": 35960,
+  "matchup_cutoffs_with_disagreement": 1944
+}

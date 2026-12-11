@@ -1,0 +1,301 @@
+{
+  "source_identity_verified": true,
+  "same_contract_and_both_prices_verified": true,
+  "basis": "The original HTTP response time and the original collector receipt time differ. The contract, terms and observation clock agree. Each published ledger retains its verified time basis.",
+  "cases": [
+    {
+      "panel": "winner|T15_BEFORE",
+      "game": "2026_13_CAR_MIN",
+      "canonical_quote_utc": "2026-11-25T00:26:48+00:00",
+      "historical_quote_utc": "2026-11-25T00:26:58.370140+00:00",
+      "observed_utc": "2026-11-25T00:26:58.370140+00:00"
+    },
+    {
+      "panel": "winner|T1D",
+      "game": "2026_12_BAL_HOU",
+      "canonical_quote_utc": "2026-11-25T00:26:58.370140+00:00",
+      "historical_quote_utc": "2026-11-25T00:26:48+00:00",
+      "observed_utc": "2026-11-25T00:26:58.370140+00:00"
+    },
+    {
+      "panel": "winner|T1D",
+      "game": "2026_12_NYG_IND",
+      "canonical_quote_utc": "2026-11-25T00:26:58.370140+00:00",
+      "historical_quote_utc": "2026-11-25T00:26:48+00:00",
+      "observed_utc": "2026-11-25T00:26:58.370140+00:00"
+    },
+    {
+      "panel": "winner|T1D",
+      "game": "2026_12_NYJ_MIA",
+      "canonical_quote_utc": "2026-11-25T00:26:58.370140+00:00",
+      "historical_quote_utc": "2026-11-25T00:26:48+00:00",
+      "observed_utc": "2026-11-25T00:26:58.370140+00:00"
+    },
+    {
+      "panel": "winner|T1D",
+      "game": "2026_12_WAS_ARI",
+      "canonical_quote_utc": "2026-11-25T00:26:58.370140+00:00",
+      "historical_quote_utc": "2026-11-25T00:26:48+00:00",
+      "observed_utc": "2026-11-25T00:26:58.370140+00:00"
+    },
+    {
+      "panel": "winner|T1D",
+      "game": "2026_13_CAR_MIN",
+      "canonical_quote_utc": "2026-11-25T00:26:48+00:00",
+      "historical_quote_utc": "2026-11-25T00:26:58.370140+00:00",
+      "observed_utc": "2026-11-25T00:26:58.370140+00:00"
+    },
+    {
+      "panel": "winner|T1D",
+      "game": "2026_13_GB_NO",
+      "canonical_quote_utc": "2026-11-25T00:26:58.370140+00:00",
+      "historical_quote_utc": "2026-11-25T00:26:48+00:00",
+      "observed_utc": "2026-11-25T00:26:58.370140+00:00"
+    },
+    {
+      "panel": "winner|T1D",
+      "game": "2026_13_JAX_CHI",
+      "canonical_quote_utc": "2026-11-25T00:26:48+00:00",
+      "historical_quote_utc": "2026-11-25T00:26:58.370140+00:00",
+      "observed_utc": "2026-11-25T00:26:58.370140+00:00"
+    },
+    {
+      "panel": "winner|T1D",
+      "game": "2026_13_KC_LA",
+      "canonical_quote_utc": "2026-11-25T00:26:48+00:00",
+      "historical_quote_utc": "2026-11-25T00:26:58.370140+00:00",
+      "observed_utc": "2026-11-25T00:26:58.370140+00:00"
+    },
+    {
+      "panel": "winner|T1D",
+      "game": "2026_13_PHI_ARI",
+      "canonical_quote_utc": "2026-11-25T00:26:58.370140+00:00",
+      "historical_quote_utc": "2026-11-25T00:26:48+00:00",
+      "observed_utc": "2026-11-25T00:26:58.370140+00:00"
+    },
+    {
+      "panel": "winner|T1H",
+      "game": "2026_12_BAL_HOU",
+      "canonical_quote_utc": "2026-11-25T00:26:58.370140+00:00",
+      "historical_quote_utc": "2026-11-25T00:26:48+00:00",
+      "observed_utc": "2026-11-25T00:26:58.370140+00:00"
+    },
+    {
+      "panel": "winner|T1H",
+      "game": "2026_12_NYG_IND",
+      "canonical_quote_utc": "2026-11-25T00:26:58.370140+00:00",
+      "historical_quote_utc": "2026-11-25T00:26:48+00:00",
+      "observed_utc": "2026-11-25T00:26:58.370140+00:00"
+    },
+    {
+      "panel": "winner|T1H",
+      "game": "2026_12_NYJ_MIA",
+      "canonical_quote_utc": "2026-11-25T00:26:58.370140+00:00",
+      "historical_quote_utc": "2026-11-25T00:26:48+00:00",
+      "observed_utc": "2026-11-25T00:26:58.370140+00:00"
+    },
+    {
+      "panel": "winner|T1H",
+      "game": "2026_12_WAS_ARI",
+      "canonical_quote_utc": "2026-11-25T00:26:58.370140+00:00",
+      "historical_quote_utc": "2026-11-25T00:26:48+00:00",
+      "observed_utc": "2026-11-25T00:26:58.370140+00:00"
+    },
+    {
+      "panel": "winner|T1H",
+      "game": "2026_13_CAR_MIN",
+      "canonical_quote_utc": "2026-11-25T00:26:48+00:00",
+      "historical_quote_utc": "2026-11-25T00:26:58.370140+00:00",
+      "observed_utc": "2026-11-25T00:26:58.370140+00:00"
+    },
+    {
+      "panel": "winner|T1H",
+      "game": "2026_13_GB_NO",
+      "canonical_quote_utc": "2026-11-25T00:26:58.370140+00:00",
+      "historical_quote_utc": "2026-11-25T00:26:48+00:00",
+      "observed_utc": "2026-11-25T00:26:58.370140+00:00"
+    },
+    {
+      "panel": "winner|T1H",
+      "game": "2026_13_JAX_CHI",
+      "canonical_quote_utc": "2026-11-25T00:26:48+00:00",
+      "historical_quote_utc": "2026-11-25T00:26:58.370140+00:00",
+      "observed_utc": "2026-11-25T00:26:58.370140+00:00"
+    },
+    {
+      "panel": "winner|T1H",
+      "game": "2026_13_KC_LA",
+      "canonical_quote_utc": "2026-11-25T00:26:48+00:00",
+      "historical_quote_utc": "2026-11-25T00:26:58.370140+00:00",
+      "observed_utc": "2026-11-25T00:26:58.370140+00:00"
+    },
+    {
+      "panel": "winner|T1H",
+      "game": "2026_13_PHI_ARI",
+      "canonical_quote_utc": "2026-11-25T00:26:58.370140+00:00",
+      "historical_quote_utc": "2026-11-25T00:26:48+00:00",
+      "observed_utc": "2026-11-25T00:26:58.370140+00:00"
+    },
+    {
+      "panel": "winner|T30M",
+      "game": "2026_12_BAL_HOU",
+      "canonical_quote_utc": "2026-11-25T00:26:58.370140+00:00",
+      "historical_quote_utc": "2026-11-25T00:26:48+00:00",
+      "observed_utc": "2026-11-25T00:26:58.370140+00:00"
+    },
+    {
+      "panel": "winner|T30M",
+      "game": "2026_12_NYG_IND",
+      "canonical_quote_utc": "2026-11-25T00:26:58.370140+00:00",
+      "historical_quote_utc": "2026-11-25T00:26:48+00:00",
+      "observed_utc": "2026-11-25T00:26:58.370140+00:00"
+    },
+    {
+      "panel": "winner|T30M",
+      "game": "2026_12_NYJ_MIA",
+      "canonical_quote_utc": "2026-11-25T00:26:58.370140+00:00",
+      "historical_quote_utc": "2026-11-25T00:26:48+00:00",
+      "observed_utc": "2026-11-25T00:26:58.370140+00:00"
+    },
+    {
+      "panel": "winner|T30M",
+      "game": "2026_12_WAS_ARI",
+      "canonical_quote_utc": "2026-11-25T00:26:58.370140+00:00",
+      "historical_quote_utc": "2026-11-25T00:26:48+00:00",
+      "observed_utc": "2026-11-25T00:26:58.370140+00:00"
+    },
+    {
+      "panel": "winner|T30M",
+      "game": "2026_13_CAR_MIN",
+      "canonical_quote_utc": "2026-11-25T00:26:48+00:00",
+      "historical_quote_utc": "2026-11-25T00:26:58.370140+00:00",
+      "observed_utc": "2026-11-25T00:26:58.370140+00:00"
+    },
+    {
+      "panel": "winner|T30M",
+      "game": "2026_13_GB_NO",
+      "canonical_quote_utc": "2026-11-25T00:26:58.370140+00:00",
+      "historical_quote_utc": "2026-11-25T00:26:48+00:00",
+      "observed_utc": "2026-11-25T00:26:58.370140+00:00"
+    },
+    {
+      "panel": "winner|T30M",
+      "game": "2026_13_JAX_CHI",
+      "canonical_quote_utc": "2026-11-25T00:26:48+00:00",
+      "historical_quote_utc": "2026-11-25T00:26:58.370140+00:00",
+      "observed_utc": "2026-11-25T00:26:58.370140+00:00"
+    },
+    {
+      "panel": "winner|T30M",
+      "game": "2026_13_KC_LA",
+      "canonical_quote_utc": "2026-11-25T00:26:48+00:00",
+      "historical_quote_utc": "2026-11-25T00:26:58.370140+00:00",
+      "observed_utc": "2026-11-25T00:26:58.370140+00:00"
+    },
+    {
+      "panel": "winner|T30M",
+      "game": "2026_13_PHI_ARI",
+      "canonical_quote_utc": "2026-11-25T00:26:58.370140+00:00",
+      "historical_quote_utc": "2026-11-25T00:26:48+00:00",
+      "observed_utc": "2026-11-25T00:26:58.370140+00:00"
+    },
+    {
+      "panel": "winner|T45M",
+      "game": "2026_12_BAL_HOU",
+      "canonical_quote_utc": "2026-11-25T00:26:58.370140+00:00",
+      "historical_quote_utc": "2026-11-25T00:26:48+00:00",
+      "observed_utc": "2026-11-25T00:26:58.370140+00:00"
+    },
+    {
+      "panel": "winner|T45M",
+      "game": "2026_12_NYG_IND",
+      "canonical_quote_utc": "2026-11-25T00:26:58.370140+00:00",
+      "historical_quote_utc": "2026-11-25T00:26:48+00:00",
+      "observed_utc": "2026-11-25T00:26:58.370140+00:00"
+    },
+    {
+      "panel": "winner|T45M",
+      "game": "2026_12_NYJ_MIA",
+      "canonical_quote_utc": "2026-11-25T00:26:58.370140+00:00",
+      "historical_quote_utc": "2026-11-25T00:26:48+00:00",
+      "observed_utc": "2026-11-25T00:26:58.370140+00:00"
+    },
+    {
+      "panel": "winner|T45M",
+      "game": "2026_12_WAS_ARI",
+      "canonical_quote_utc": "2026-11-25T00:26:58.370140+00:00",
+      "historical_quote_utc": "2026-11-25T00:26:48+00:00",
+      "observed_utc": "2026-11-25T00:26:58.370140+00:00"
+    },
+    {
+      "panel": "winner|T45M",
+      "game": "2026_13_CAR_MIN",
+      "canonical_quote_utc": "2026-11-25T00:26:48+00:00",
+      "historical_quote_utc": "2026-11-25T00:26:58.370140+00:00",
+      "observed_utc": "2026-11-25T00:26:58.370140+00:00"
+    },
+    {
+      "panel": "winner|T45M",
+      "game": "2026_13_GB_NO",
+      "canonical_quote_utc": "2026-11-25T00:26:58.370140+00:00",
+      "historical_quote_utc": "2026-11-25T00:26:48+00:00",
+      "observed_utc": "2026-11-25T00:26:58.370140+00:00"
+    },
+    {
+      "panel": "winner|T45M",
+      "game": "2026_13_JAX_CHI",
+      "canonical_quote_utc": "2026-11-25T00:26:48+00:00",
+      "historical_quote_utc": "2026-11-25T00:26:58.370140+00:00",
+      "observed_utc": "2026-11-25T00:26:58.370140+00:00"
+    },
+    {
+      "panel": "winner|T45M",
+      "game": "2026_13_KC_LA",
+      "canonical_quote_utc": "2026-11-25T00:26:48+00:00",
+      "historical_quote_utc": "2026-11-25T00:26:58.370140+00:00",
+      "observed_utc": "2026-11-25T00:26:58.370140+00:00"
+    },
+    {
+      "panel": "winner|T45M",
+      "game": "2026_13_PHI_ARI",
+      "canonical_quote_utc": "2026-11-25T00:26:58.370140+00:00",
+      "historical_quote_utc": "2026-11-25T00:26:48+00:00",
+      "observed_utc": "2026-11-25T00:26:58.370140+00:00"
+    },
+    {
+      "panel": "winner|T5D",
+      "game": "2026_13_CAR_MIN",
+      "canonical_quote_utc": "2026-11-25T00:26:48+00:00",
+      "historical_quote_utc": "2026-11-25T00:26:58.370140+00:00",
+      "observed_utc": "2026-11-25T00:26:58.370140+00:00"
+    },
+    {
+      "panel": "winner|T5D",
+      "game": "2026_13_GB_NO",
+      "canonical_quote_utc": "2026-11-25T00:26:58.370140+00:00",
+      "historical_quote_utc": "2026-11-25T00:26:48+00:00",
+      "observed_utc": "2026-11-25T00:26:58.370140+00:00"
+    },
+    {
+      "panel": "winner|T5D",
+      "game": "2026_13_JAX_CHI",
+      "canonical_quote_utc": "2026-11-25T00:26:48+00:00",
+      "historical_quote_utc": "2026-11-25T00:26:58.370140+00:00",
+      "observed_utc": "2026-11-25T00:26:58.370140+00:00"
+    },
+    {
+      "panel": "winner|T5D",
+      "game": "2026_13_KC_LA",
+      "canonical_quote_utc": "2026-11-25T00:26:48+00:00",
+      "historical_quote_utc": "2026-11-25T00:26:58.370140+00:00",
+      "observed_utc": "2026-11-25T00:26:58.370140+00:00"
+    },
+    {
+      "panel": "winner|T5D",
+      "game": "2026_13_PHI_ARI",
+      "canonical_quote_utc": "2026-11-25T00:26:58.370140+00:00",
+      "historical_quote_utc": "2026-11-25T00:26:48+00:00",
+      "observed_utc": "2026-11-25T00:26:58.370140+00:00"
+    }
+  ]
+}

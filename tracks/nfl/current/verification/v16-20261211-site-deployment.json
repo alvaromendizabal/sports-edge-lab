@@ -1,0 +1,31 @@
+{
+  "public_site": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/",
+  "version": 198,
+  "status": "confirmed published",
+  "site_commit": "e303a5d1c94fd8eacdd6972e8df5f0f873d2828a",
+  "forecast_edition_utc": "2026-12-11T17:36:55.084029Z",
+  "owner_production_completed_utc": "2026-12-11T17:44:48.184430Z",
+  "public_site_published_utc": "2026-12-11T18:01:55.323613Z",
+  "site_tar_sha256": "d9c80d4ebb9825bed09016e46483f77bffc4dc57151b0c83a6c869c4929494bb",
+  "http_status": 200,
+  "requested_paths": [
+    "index.html",
+    "data.json",
+    "input-clocks.html",
+    "selected-issues.csv"
+  ],
+  "served_sha256": {
+    "data.json": "ede5cc368a12fb885c5a0d8b6c162dabb10f42ca8746f3e1552a9dc04ac8585a",
+    "selected-issues.csv": "8f327dd0d46d71e4eb62bf70faa32de934c0848209735e2dc0f0b6cc79afa1d4",
+    "index.html": "e4f3584af8df03e463e4082f8679eeae95989aec665e2b5c77e5a9d222d9d7bb",
+    "input-clocks.html": "4a697db62fcd64d5c8fb852ac55cf09acb2ce0fe9e8f48394318f56b1001ca33"
+  },
+  "host_added_html_bytes": 1114,
+  "browser_checks": {
+    "selected_rank": 5,
+    "cutoff_rows": 9,
+    "fixture": "2026_14_ATL_CLE",
+    "one_hour_total_pick": "Over 35.5",
+    "team_logos_decoded": true
+  }
+}

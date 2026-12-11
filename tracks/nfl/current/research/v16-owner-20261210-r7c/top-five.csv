@@ -1,0 +1,181 @@
+contract_design,market,cutoff,rank,model,broad_family,correct,graded,official_finals,matched_kalshi_correct,direct,fallback,independent_forward_graded,direct_correct,fallback_correct
+native,spread,T15_BEFORE,1,NFL-V16-S-123ba97683,Score distribution,115,194,194,100,194,0,0,115,0
+native,spread,T15_BEFORE,2,NFL-V16-S-4a3eef7fc2,Robust linear model,113,194,194,100,118,76,0,70,43
+native,spread,T15_BEFORE,3,NFL-V16-S-cb9a21a7f8,Robust linear model,113,194,194,100,118,76,0,70,43
+native,spread,T15_BEFORE,4,NFL-V16-S-26f246ad9c,Linear model,113,194,194,100,118,76,0,70,43
+native,spread,T15_BEFORE,5,NFL-V16-S-0892f804e8,Score distribution,113,194,194,100,194,0,0,113,0
+native,spread,T15_EXACT,1,NFL-V16-S-123ba97683,Score distribution,113,192,194,99,192,0,0,113,0
+native,spread,T15_EXACT,2,NFL-V16-S-4ef0561ab0,Robust linear model,112,192,194,99,116,76,0,69,43
+native,spread,T15_EXACT,3,NFL-V16-S-0892f804e8,Score distribution,112,192,194,99,192,0,0,112,0
+native,spread,T15_EXACT,4,NFL-V16-S-1c294a3430,Extra Trees,111,192,194,99,155,37,0,86,25
+native,spread,T15_EXACT,5,NFL-V16-S-1c54de26d3,Gradient boosting,111,192,194,99,155,37,0,86,25
+native,spread,T15_PREFERRED,1,NFL-V16-S-123ba97683,Score distribution,114,194,194,100,194,0,0,114,0
+native,spread,T15_PREFERRED,2,NFL-V16-S-4ef0561ab0,Robust linear model,113,194,194,100,116,78,0,69,44
+native,spread,T15_PREFERRED,3,NFL-V16-S-0892f804e8,Score distribution,113,194,194,100,194,0,0,113,0
+native,spread,T15_PREFERRED,4,NFL-V16-S-1c294a3430,Extra Trees,112,194,194,100,157,37,0,87,25
+native,spread,T15_PREFERRED,5,NFL-V16-S-1c54de26d3,Gradient boosting,112,194,194,100,157,37,0,87,25
+native,spread,T1D,1,NFL-V16-S-89aeb6564a,Extra Trees,118,193,194,112,11,182,0,10,108
+native,spread,T1D,2,NFL-V16-S-b77543fe95,Extra Trees,118,193,194,112,44,149,0,28,90
+native,spread,T1D,3,NFL-V16-S-6cf2282efe,Extra Trees,117,193,194,112,11,182,0,9,108
+native,spread,T1D,4,NFL-V16-S-4bdf70ea43,Robust linear model,117,193,194,112,44,149,0,27,90
+native,spread,T1D,5,NFL-V16-S-f2d0a94352,Extra Trees,117,193,194,112,11,182,0,9,108
+native,spread,T1H,1,NFL-V16-S-0bbcf2a77a,Gradient boosting,121,194,194,106,18,176,0,14,107
+native,spread,T1H,2,NFL-V16-S-11a74a0c65,Gradient boosting,120,194,194,106,18,176,0,13,107
+native,spread,T1H,3,NFL-V16-S-a5bcd2b2d1,Gradient boosting,120,194,194,106,18,176,0,13,107
+native,spread,T1H,4,NFL-V16-S-d48f3f88d2,Extra Trees,120,194,194,106,18,176,0,13,107
+native,spread,T1H,5,NFL-V16-S-b5a1e3d9f2,Robust linear model,120,194,194,106,18,176,0,13,107
+native,spread,T30M,1,NFL-V16-S-ee33802a7c,Robust linear model,114,194,194,106,65,129,0,41,73
+native,spread,T30M,2,NFL-V16-S-0bfecbf9be,Score distribution,114,194,194,106,194,0,0,114,0
+native,spread,T30M,3,NFL-V16-S-bdfc43d3b1,Extra Trees,113,194,194,106,65,129,0,40,73
+native,spread,T30M,4,NFL-V16-S-7932289743,Robust linear model,112,194,194,106,144,50,0,79,33
+native,spread,T30M,5,NFL-V16-S-e5655d9287,Linear model,112,194,194,106,6,188,0,4,108
+native,spread,T45M,1,NFL-V16-S-0bfecbf9be,Score distribution,114,194,194,108,194,0,0,114,0
+native,spread,T45M,2,NFL-V16-S-0892f804e8,Score distribution,114,194,194,108,194,0,0,114,0
+native,spread,T45M,3,NFL-V16-S-123ba97683,Score distribution,113,194,194,108,194,0,0,113,0
+native,spread,T45M,4,NFL-V16-S-c466e38609,Gradient boosting,112,194,194,108,65,129,0,39,73
+native,spread,T45M,5,NFL-V16-S-4741febf1f,Linear model,111,194,194,108,149,45,0,83,28
+native,spread,T5D,1,NFL-V16-S-c0bbabfd07,Score distribution,99,182,194,83,182,0,0,99,0
+native,spread,T5D,2,NFL-V16-S-4b012e0b5d,Score distribution,99,182,194,83,182,0,0,99,0
+native,spread,T5D,3,NFL-V16-S-83c6a229d7,Score distribution,97,182,194,83,182,0,0,97,0
+native,spread,T5D,4,NFL-V16-S-dd8b756cbf,Score distribution,96,182,194,83,182,0,0,96,0
+native,spread,T5D,5,NFL-V16-S-67e681ebd9,Score distribution,96,182,194,83,182,0,0,96,0
+native,spread,T5M,1,NFL-V16-S-5bc24f42eb,Robust linear model,114,194,194,109,144,50,0,81,33
+native,spread,T5M,2,NFL-V16-S-bbef804963,Gradient boosting,114,194,194,109,62,132,0,36,78
+native,spread,T5M,3,NFL-V16-S-1c54de26d3,Gradient boosting,113,194,194,109,144,50,0,80,33
+native,spread,T5M,4,NFL-V16-S-8fac8cbddf,Robust linear model,113,194,194,109,62,132,0,35,78
+native,spread,T5M,5,NFL-V16-S-7374a94a4b,Robust linear model,113,194,194,109,62,132,0,35,78
+native,total,T15_BEFORE,1,NFL-V16-T-9249cc9035,Robust linear model,122,194,194,101,194,0,0,122,0
+native,total,T15_BEFORE,2,NFL-V16-T-aa8d0f9187,Extra Trees,121,194,194,101,184,10,0,116,5
+native,total,T15_BEFORE,3,NFL-V16-T-b3af04b952,Extra Trees,121,194,194,101,194,0,0,121,0
+native,total,T15_BEFORE,4,NFL-V16-T-57dd0c14bd,Extra Trees,121,194,194,101,184,10,0,116,5
+native,total,T15_BEFORE,5,NFL-V16-T-0bfe7e1141,Extra Trees,121,194,194,101,194,0,0,121,0
+native,total,T15_EXACT,1,NFL-V16-T-de9df322aa,Robust linear model,121,192,194,101,90,102,0,63,58
+native,total,T15_EXACT,2,NFL-V16-T-9249cc9035,Robust linear model,121,192,194,101,192,0,0,121,0
+native,total,T15_EXACT,3,NFL-V16-T-64f5243a44,Extra Trees,120,192,194,101,170,22,0,108,12
+native,total,T15_EXACT,4,NFL-V16-T-aa8d0f9187,Extra Trees,120,192,194,101,182,10,0,115,5
+native,total,T15_EXACT,5,NFL-V16-T-b3af04b952,Extra Trees,120,192,194,101,192,0,0,120,0
+native,total,T15_PREFERRED,1,NFL-V16-T-9249cc9035,Robust linear model,122,194,194,101,194,0,0,122,0
+native,total,T15_PREFERRED,2,NFL-V16-T-64f5243a44,Extra Trees,121,194,194,101,171,23,0,109,12
+native,total,T15_PREFERRED,3,NFL-V16-T-aa8d0f9187,Extra Trees,121,194,194,101,184,10,0,116,5
+native,total,T15_PREFERRED,4,NFL-V16-T-b3af04b952,Extra Trees,121,194,194,101,194,0,0,121,0
+native,total,T15_PREFERRED,5,NFL-V16-T-d0558414e7,Extra Trees,121,194,194,101,171,23,0,109,12
+native,total,T1D,1,NFL-V16-T-4f6b3321eb,Extra Trees,120,192,194,98,177,15,0,111,9
+native,total,T1D,2,NFL-V16-T-d824bd896d,Extra Trees,119,192,194,98,177,15,0,111,8
+native,total,T1D,3,NFL-V16-T-75d37265dc,Extra Trees,119,192,194,98,167,25,0,104,15
+native,total,T1D,4,NFL-V16-T-a8ff379a84,Extra Trees,119,192,194,98,175,17,0,109,10
+native,total,T1D,5,NFL-V16-T-bab30618d5,Extra Trees,119,192,194,98,129,63,0,85,34
+native,total,T1H,1,NFL-V16-T-b22a4481cf,Extra Trees,122,194,194,106,179,15,0,112,10
+native,total,T1H,2,NFL-V16-T-0bfe7e1141,Extra Trees,120,194,194,106,137,57,0,87,33
+native,total,T1H,3,NFL-V16-T-feea2e915c,Extra Trees,120,194,194,106,162,32,0,102,18
+native,total,T1H,4,NFL-V16-T-b5050041e0,Extra Trees,120,194,194,106,173,21,0,107,13
+native,total,T1H,5,NFL-V16-T-5feea0be34,Gradient boosting,119,194,194,106,79,115,0,52,67
+native,total,T30M,1,NFL-V16-T-747986a6c0,Extra Trees,125,194,194,96,187,7,0,121,4
+native,total,T30M,2,NFL-V16-T-b5050041e0,Extra Trees,124,194,194,96,177,17,0,115,9
+native,total,T30M,3,NFL-V16-T-b22a4481cf,Extra Trees,124,194,194,96,182,12,0,118,6
+native,total,T30M,4,NFL-V16-T-ff1bb7ba4c,Extra Trees,123,194,194,96,185,9,0,119,4
+native,total,T30M,5,NFL-V16-T-6dce486231,Extra Trees,122,194,194,96,187,7,0,118,4
+native,total,T45M,1,NFL-V16-T-d12aca3ba6,Extra Trees,124,194,194,106,93,101,0,62,62
+native,total,T45M,2,NFL-V16-T-da3949637b,Robust linear model,124,194,194,106,93,101,0,62,62
+native,total,T45M,3,NFL-V16-T-64f5243a44,Extra Trees,123,194,194,106,93,101,0,62,61
+native,total,T45M,4,NFL-V16-T-43df27cf70,Robust linear model,123,194,194,106,93,101,0,62,61
+native,total,T45M,5,NFL-V16-T-c60bc34b8a,Robust linear model,123,194,194,106,93,101,0,61,62
+native,total,T5D,1,NFL-V16-T-ba76c443a7,Score distribution,103,182,194,96,182,0,0,103,0
+native,total,T5D,2,NFL-V16-T-9fbe54d18b,Score distribution,102,182,194,96,182,0,0,102,0
+native,total,T5D,3,NFL-V16-T-640fbd6ee1,Score distribution,102,182,194,96,182,0,0,102,0
+native,total,T5D,4,NFL-V16-T-0fb7183390,Extra Trees,100,182,194,96,15,167,0,10,90
+native,total,T5D,5,NFL-V16-T-a403e37a64,Extra Trees,100,182,194,96,15,167,0,10,90
+native,total,T5M,1,NFL-V16-T-95bafe7a92,Extra Trees,126,194,194,96,192,2,0,125,1
+native,total,T5M,2,NFL-V16-T-9527b7c1f4,Extra Trees,126,194,194,96,194,0,0,126,0
+native,total,T5M,3,NFL-V16-T-fabe28b6d9,Extra Trees,125,194,194,96,189,5,0,123,2
+native,total,T5M,4,NFL-V16-T-b3af04b952,Extra Trees,124,194,194,96,181,13,0,119,5
+native,total,T5M,5,NFL-V16-T-feea2e915c,Extra Trees,124,194,194,96,189,5,0,122,2
+native,winner,T15_BEFORE,1,NFL-V16-W-4eff4b7270,Team residual,136,193,194,131,193,0,0,136,0
+native,winner,T15_BEFORE,2,NFL-V16-W-a362ac690a,Team residual,136,193,194,131,193,0,0,136,0
+native,winner,T15_BEFORE,3,NFL-V16-W-be0dbdfc6f,Extra Trees,135,193,194,131,13,180,0,11,124
+native,winner,T15_BEFORE,4,NFL-V16-W-ad3fbe8b54,Gradient boosting,135,193,194,131,13,180,0,11,124
+native,winner,T15_BEFORE,5,NFL-V16-W-295eeae802,Score distribution,135,193,194,131,193,0,0,135,0
+native,winner,T15_EXACT,1,NFL-V16-W-LEGACY-T15,Team residual,138,191,194,129,191,0,0,138,0
+native,winner,T15_EXACT,2,NFL-V16-W-4eff4b7270,Team residual,134,191,194,129,191,0,0,134,0
+native,winner,T15_EXACT,3,NFL-V16-W-a362ac690a,Team residual,134,191,194,129,191,0,0,134,0
+native,winner,T15_EXACT,4,NFL-V16-W-be0dbdfc6f,Extra Trees,133,191,194,129,13,178,0,11,122
+native,winner,T15_EXACT,5,NFL-V16-W-ad3fbe8b54,Gradient boosting,133,191,194,129,13,178,0,11,122
+native,winner,T15_PREFERRED,1,NFL-V16-W-LEGACY-T15,Team residual,140,193,194,131,192,1,0,139,1
+native,winner,T15_PREFERRED,2,NFL-V16-W-4eff4b7270,Team residual,136,193,194,131,193,0,0,136,0
+native,winner,T15_PREFERRED,3,NFL-V16-W-a362ac690a,Team residual,136,193,194,131,193,0,0,136,0
+native,winner,T15_PREFERRED,4,NFL-V16-W-be0dbdfc6f,Extra Trees,135,193,194,131,13,180,0,11,124
+native,winner,T15_PREFERRED,5,NFL-V16-W-ad3fbe8b54,Gradient boosting,135,193,194,131,13,180,0,11,124
+native,winner,T1D,1,NFL-V16-W-2060cf00bc,Team residual,37,46,194,35,46,0,0,37,0
+native,winner,T1D,2,NFL-V16-W-4eff4b7270,Team residual,36,46,194,35,46,0,0,36,0
+native,winner,T1D,3,NFL-V16-W-51481ebeab,Team residual,36,46,194,35,46,0,0,36,0
+native,winner,T1D,4,NFL-V16-W-b0b11f9470,Market control,35,46,194,35,46,0,0,35,0
+native,winner,T1D,5,NFL-V16-W-7ab603832b,Extra Trees,35,46,194,35,2,44,0,1,34
+native,winner,T1H,1,NFL-V16-W-033bcf300b,Score distribution,126,179,194,120,179,0,0,126,0
+native,winner,T1H,2,NFL-V16-W-4eff4b7270,Team residual,125,179,194,120,179,0,0,125,0
+native,winner,T1H,3,NFL-V16-W-fc741e70d6,Gradient boosting,125,179,194,120,11,168,0,8,117
+native,winner,T1H,4,NFL-V16-W-091e519b0f,Linear model,125,179,194,120,11,168,0,8,117
+native,winner,T1H,5,NFL-V16-W-a362ac690a,Team residual,125,179,194,120,179,0,0,125,0
+native,winner,T30M,1,NFL-V16-W-033bcf300b,Score distribution,127,179,194,121,179,0,0,127,0
+native,winner,T30M,2,NFL-V16-W-204d7dbc9d,Extra Trees,125,179,194,121,10,169,0,7,118
+native,winner,T30M,3,NFL-V16-W-1979c91ae1,Gradient boosting,125,179,194,121,10,169,0,7,118
+native,winner,T30M,4,NFL-V16-W-635f1545f6,Linear model,125,179,194,121,127,52,0,87,38
+native,winner,T30M,5,NFL-V16-W-295eeae802,Score distribution,125,179,194,121,179,0,0,125,0
+native,winner,T45M,1,NFL-V16-W-033bcf300b,Score distribution,126,179,194,120,179,0,0,126,0
+native,winner,T45M,2,NFL-V16-W-4eff4b7270,Team residual,125,179,194,120,179,0,0,125,0
+native,winner,T45M,3,NFL-V16-W-fc741e70d6,Gradient boosting,125,179,194,120,11,168,0,8,117
+native,winner,T45M,4,NFL-V16-W-091e519b0f,Linear model,125,179,194,120,11,168,0,8,117
+native,winner,T45M,5,NFL-V16-W-a362ac690a,Team residual,125,179,194,120,179,0,0,125,0
+native,winner,T5D,1,NFL-V16-W-2060cf00bc,Team residual,11,17,194,10,17,0,0,11,0
+native,winner,T5D,2,NFL-V16-W-ad908afe43,Team residual,11,17,194,10,17,0,0,11,0
+native,winner,T5D,3,NFL-V16-W-b0b11f9470,Market control,10,17,194,10,17,0,0,10,0
+native,winner,T5D,4,NFL-V16-W-4299bc72c1,Score distribution,10,17,194,10,17,0,0,10,0
+native,winner,T5D,5,NFL-V16-W-bc55c7d06e,Score distribution,10,17,194,10,17,0,0,10,0
+native,winner,T5M,1,NFL-V16-W-4eff4b7270,Team residual,136,193,194,131,193,0,0,136,0
+native,winner,T5M,2,NFL-V16-W-a362ac690a,Team residual,136,193,194,131,193,0,0,136,0
+native,winner,T5M,3,NFL-V16-W-be0dbdfc6f,Extra Trees,135,193,194,131,13,180,0,11,124
+native,winner,T5M,4,NFL-V16-W-ad3fbe8b54,Gradient boosting,135,193,194,131,13,180,0,11,124
+native,winner,T5M,5,NFL-V16-W-295eeae802,Score distribution,135,193,194,131,193,0,0,135,0
+two_yes,winner,T15_BEFORE,1,NFL-V16-W-LEGACY-TWO-YES-T15,Team residual,140,193,194,131,193,0,0,140,0
+two_yes,winner,T15_BEFORE,2,NFL-V16-W-4eff4b7270,Team residual,136,193,194,131,193,0,0,136,0
+two_yes,winner,T15_BEFORE,3,NFL-V16-W-ad3fbe8b54,Gradient boosting,135,193,194,131,13,180,0,11,124
+two_yes,winner,T15_BEFORE,4,NFL-V16-W-295eeae802,Score distribution,135,193,194,131,193,0,0,135,0
+two_yes,winner,T15_BEFORE,5,NFL-V16-W-a362ac690a,Team residual,135,193,194,131,193,0,0,135,0
+two_yes,winner,T15_EXACT,1,NFL-V16-W-ad3fbe8b54,Gradient boosting,131,187,194,127,13,174,0,11,120
+two_yes,winner,T15_EXACT,2,NFL-V16-W-295eeae802,Score distribution,131,187,194,127,187,0,0,131,0
+two_yes,winner,T15_EXACT,3,NFL-V16-W-4eff4b7270,Team residual,131,187,194,127,187,0,0,131,0
+two_yes,winner,T15_EXACT,4,NFL-V16-W-329016a1ee,Team residual,131,187,194,127,187,0,0,131,0
+two_yes,winner,T15_EXACT,5,NFL-V16-W-379852b7e1,Robust linear model,130,187,194,127,21,166,0,13,117
+two_yes,winner,T15_PREFERRED,1,NFL-V16-W-LEGACY-TWO-YES-T15,Team residual,140,193,194,131,193,0,0,140,0
+two_yes,winner,T15_PREFERRED,2,NFL-V16-W-4eff4b7270,Team residual,136,193,194,131,193,0,0,136,0
+two_yes,winner,T15_PREFERRED,3,NFL-V16-W-ad3fbe8b54,Gradient boosting,135,193,194,131,13,180,0,11,124
+two_yes,winner,T15_PREFERRED,4,NFL-V16-W-295eeae802,Score distribution,135,193,194,131,193,0,0,135,0
+two_yes,winner,T15_PREFERRED,5,NFL-V16-W-a362ac690a,Team residual,135,193,194,131,193,0,0,135,0
+two_yes,winner,T1D,1,NFL-V16-W-70bd91f19c,Gradient boosting,132,187,194,125,21,166,0,16,116
+two_yes,winner,T1D,2,NFL-V16-W-eb7971ea62,Extra Trees,131,187,194,125,21,166,0,15,116
+two_yes,winner,T1D,3,NFL-V16-W-5c39cf78ff,Team residual,131,187,194,125,187,0,0,131,0
+two_yes,winner,T1D,4,NFL-V16-W-27e3e9d422,Gradient boosting,130,187,194,125,21,166,0,14,116
+two_yes,winner,T1D,5,NFL-V16-W-617e1b1ce4,Extra Trees,130,187,194,125,21,166,0,14,116
+two_yes,winner,T1H,1,NFL-V16-W-1979c91ae1,Gradient boosting,135,193,194,128,15,178,0,12,123
+two_yes,winner,T1H,2,NFL-V16-W-295eeae802,Score distribution,135,193,194,128,193,0,0,135,0
+two_yes,winner,T1H,3,NFL-V16-W-a362ac690a,Team residual,135,193,194,128,193,0,0,135,0
+two_yes,winner,T1H,4,NFL-V16-W-4eff4b7270,Team residual,134,193,194,128,193,0,0,134,0
+two_yes,winner,T1H,5,NFL-V16-W-37a413dc2f,Extra Trees,134,193,194,128,15,178,0,11,123
+two_yes,winner,T30M,1,NFL-V16-W-4eff4b7270,Team residual,137,193,194,130,193,0,0,137,0
+two_yes,winner,T30M,2,NFL-V16-W-295eeae802,Score distribution,136,193,194,130,193,0,0,136,0
+two_yes,winner,T30M,3,NFL-V16-W-a362ac690a,Team residual,136,193,194,130,193,0,0,136,0
+two_yes,winner,T30M,4,NFL-V16-W-1979c91ae1,Gradient boosting,135,193,194,130,14,179,0,11,124
+two_yes,winner,T30M,5,NFL-V16-W-033bcf300b,Score distribution,135,193,194,130,193,0,0,135,0
+two_yes,winner,T45M,1,NFL-V16-W-1979c91ae1,Gradient boosting,135,193,194,128,15,178,0,12,123
+two_yes,winner,T45M,2,NFL-V16-W-295eeae802,Score distribution,135,193,194,128,193,0,0,135,0
+two_yes,winner,T45M,3,NFL-V16-W-a362ac690a,Team residual,135,193,194,128,193,0,0,135,0
+two_yes,winner,T45M,4,NFL-V16-W-a8c0eff06a,Linear model,134,193,194,128,24,169,0,15,119
+two_yes,winner,T45M,5,NFL-V16-W-37a413dc2f,Extra Trees,134,193,194,128,15,178,0,11,123
+two_yes,winner,T5D,1,NFL-V16-W-295eeae802,Score distribution,127,185,194,123,185,0,0,127,0
+two_yes,winner,T5D,2,NFL-V16-W-5c39cf78ff,Team residual,127,185,194,123,185,0,0,127,0
+two_yes,winner,T5D,3,NFL-V16-W-033bcf300b,Score distribution,126,185,194,123,185,0,0,126,0
+two_yes,winner,T5D,4,NFL-V16-W-7bd8935907,Score distribution,126,185,194,123,185,0,0,126,0
+two_yes,winner,T5D,5,NFL-V16-W-51481ebeab,Team residual,126,185,194,123,185,0,0,126,0
+two_yes,winner,T5M,1,NFL-V16-W-4eff4b7270,Team residual,137,193,194,131,193,0,0,137,0
+two_yes,winner,T5M,2,NFL-V16-W-97b3746801,Team residual,136,193,194,131,193,0,0,136,0
+two_yes,winner,T5M,3,NFL-V16-W-1979c91ae1,Gradient boosting,135,193,194,131,15,178,0,11,124
+two_yes,winner,T5M,4,NFL-V16-W-295eeae802,Score distribution,135,193,194,131,193,0,0,135,0
+two_yes,winner,T5M,5,NFL-V16-W-033bcf300b,Score distribution,135,193,194,131,193,0,0,135,0

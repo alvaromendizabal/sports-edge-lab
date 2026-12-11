@@ -1,0 +1,28 @@
+cutoff,market,official,matched,leader,leader_input_type,latest_leader_nonquote_before_kickoff,latest_among_five_nonquote_before_kickoff,median_market_observation_before_kickoff,observed_exactly_at_cutoff,strictly_earlier_observation,leader_direct,leader_fallback
+T5D,winner,194,17,NFL-V16-W-2060cf00bc,prior weekly settlement in team residual fit,9d 20h 49m 40s,9d 20h 49m 40s,11d 17h 33m 2s,0,17,17,0
+T5D,spread,194,182,NFL-V16-S-c0bbabfd07,admitted score-law inputs,5d 15m,5d 15m,5d 4m 24s,0,182,182,0
+T5D,total,194,182,NFL-V16-T-ba76c443a7,admitted score-law inputs,5d 15m,5d 15m,5d 4m 24s,0,182,182,0
+T1D,winner,194,46,NFL-V16-W-2060cf00bc,prior weekly settlement in team residual fit,5d 20h 46m 35s,4d 18h 25m 47s,4d 17h 33m 2s,0,46,46,0
+T1D,spread,194,193,NFL-V16-S-89aeb6564a,admitted complete football feature snapshot,2d 16h 45m,1d 18h 50m 47s,1d 4m 24s,84,109,11,182
+T1D,total,194,192,NFL-V16-T-4f6b3321eb,admitted complete football feature snapshot,1d 15m,1d 15m,1d 4m 24s,82,110,177,15
+T1H,winner,194,179,NFL-V16-W-033bcf300b,admitted score-law inputs,1d 3h 50m,1d 3h 50m,1h,133,46,179,0
+T1H,spread,194,194,NFL-V16-S-0bbcf2a77a,admitted complete football feature snapshot,2d 16h 45m,2d 16h 45m,1h,108,86,18,176
+T1H,total,194,194,NFL-V16-T-b22a4481cf,admitted complete football feature snapshot,1h 29m 42s,1h 29m 42s,1h,115,79,179,15
+T45M,winner,194,179,NFL-V16-W-033bcf300b,admitted score-law inputs,1d 3h 50m,1d 3h 50m,1h,13,166,179,0
+T45M,spread,194,194,NFL-V16-S-0bfecbf9be,admitted score-law inputs,1d,1h 39m 42s,49m 24s,13,181,194,0
+T45M,total,194,194,NFL-V16-T-d12aca3ba6,admitted complete football feature snapshot,1h 29m 42s,1h 29m 42s,49m 24s,13,181,93,101
+T30M,winner,194,179,NFL-V16-W-033bcf300b,admitted score-law inputs,1d 3h 50m,1d 15m,1h,13,166,179,0
+T30M,spread,194,194,NFL-V16-S-ee33802a7c,admitted complete football feature snapshot,2d 13h 15m,1h 39m 42s,34m 24s,21,173,65,129
+T30M,total,194,194,NFL-V16-T-747986a6c0,admitted complete football feature snapshot,34m 48s,34m 48s,34m 24s,34,160,187,7
+T15_BEFORE,winner,194,193,NFL-V16-W-4eff4b7270,prior weekly settlement in team residual fit,5d 20h 46m 35s,1d,16m,0,193,193,0
+T15_BEFORE,spread,194,194,NFL-V16-S-123ba97683,admitted score-law inputs,1d,19m 46s,16m,0,194,194,0
+T15_BEFORE,total,194,194,NFL-V16-T-9249cc9035,admitted complete football feature snapshot,19m 46s,19m 46s,16m,0,194,194,0
+T15_EXACT,winner,194,191,NFL-V16-W-LEGACY-T15,prior weekly settlement in team residual fit,1d 20h 34m 40s,1d 15h 20m 47s,15m,191,0,191,0
+T15_EXACT,spread,194,192,NFL-V16-S-123ba97683,admitted score-law inputs,1d,19m 46s,15m,192,0,192,0
+T15_EXACT,total,194,192,NFL-V16-T-de9df322aa,admitted complete football feature snapshot,19m 48s,19m 46s,15m,192,0,90,102
+T15_PREFERRED,winner,194,193,NFL-V16-W-LEGACY-T15,prior weekly settlement in team residual fit,1d 20h 34m 40s,1d 15h 20m 47s,15m,191,2,192,1
+T15_PREFERRED,spread,194,194,NFL-V16-S-123ba97683,admitted score-law inputs,1d,19m 46s,15m,192,2,194,0
+T15_PREFERRED,total,194,194,NFL-V16-T-9249cc9035,admitted complete football feature snapshot,19m 46s,19m 46s,15m,192,2,194,0
+T5M,winner,194,193,NFL-V16-W-4eff4b7270,prior weekly settlement in team residual fit,5d 20h 46m 35s,1d,15m,13,180,193,0
+T5M,spread,194,194,NFL-V16-S-5bc24f42eb,admitted complete football feature snapshot,19m 46s,19m 46s,9m 24s,19,175,144,50
+T5M,total,194,194,NFL-V16-T-95bafe7a92,admitted complete football feature snapshot,19m 46s,19m 46s,9m 24s,27,167,192,2

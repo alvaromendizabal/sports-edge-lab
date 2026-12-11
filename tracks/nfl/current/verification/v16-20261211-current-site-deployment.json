@@ -1,0 +1,21 @@
+{
+  "public_site": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/",
+  "version": 201,
+  "status": "confirmed published",
+  "site_commit": "eb14c5ea0513b1ac695351c8d66de991c1fa04fc",
+  "forecast_edition_utc": "2026-12-11T17:36:55.084029Z",
+  "owner_production_completed_utc": "2026-12-11T17:44:48.184430Z",
+  "historical_replay_checked_utc": "2026-12-11T18:15:31.979017Z",
+  "public_site_published_utc": "2026-12-11T18:52:49.039155Z",
+  "site_tar_sha256": "521d25ccf52c8f58d7b4d4747f34ee8c4378aca4a656a32fc3c90b69d13726e7",
+  "source_sha256": {
+    "README.md": "e55051d25f30f944573de23b0876e55182c1d1e91f5ff3a31044e021b186abac",
+    "coverage.csv": "22d4585d0dc3cc94daabd1a7973694ae2afa9b3c21072b1f643ce64bae77abb5",
+    "data.json": "7c6ec60df15b81321ec52d00663a8f8563609d532dbe29ba0a69dc31cb20c195",
+    "index.html": "742a4e85d0c366d889b42eaa160d7478182705f2493c894db243ab9d7629572b",
+    "input-clocks.html": "a0d174208f12ea29ca9fb51a1f699ff3561da8b364ffdeb62f61a211afe6ef31",
+    "outright-winners.html": "877c576c79212ba285a0f3de82aafa9e97d94621f8e7a8090993359747bb15cd",
+    "selected-issues.csv": "90fd3d7cd4250444e9da472940c98d06cf5bc5ef5b18c786c628e75a06ac4d07",
+    "archive/2026-12-11-v199/coverage.csv": "caaf52548abd4e3ee23b9bbfd9aad8c6e490677e96006b3b637d21660d844268"
+  }
+}

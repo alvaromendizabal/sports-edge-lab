@@ -1,0 +1,83 @@
+{
+  "admitted_decisions_in_outcome_masking_stress_test": 104055,
+  "cell_clocks_verified": 29085,
+  "deep_feature_family_count": 8,
+  "fixture_count": 285,
+  "independent_forward_graded": 0,
+  "independently_reproduced_fits": true,
+  "matched_candidate_decisions_in_overlapping_panels": 122157,
+  "measured_candidate_panel_records": 756,
+  "new_observed_leader_panels": 0,
+  "new_observed_top_five_panels": 0,
+  "new_top_five_roles_all_declared_populations": [
+    {
+      "alias": "NFL-V16-S-89bd1f613b",
+      "control_correct": 11,
+      "correct": 16,
+      "graded": 21,
+      "panel": "native|spread|T1D",
+      "population": "exact",
+      "rank": 1
+    },
+    {
+      "alias": "NFL-V16-S-7f1d41579c",
+      "control_correct": 11,
+      "correct": 16,
+      "graded": 21,
+      "panel": "native|spread|T1D",
+      "population": "exact",
+      "rank": 2
+    },
+    {
+      "alias": "NFL-V16-S-d3a1a94cbc",
+      "control_correct": 11,
+      "correct": 16,
+      "graded": 21,
+      "panel": "native|spread|T1D",
+      "population": "exact",
+      "rank": 3
+    },
+    {
+      "alias": "NFL-V16-S-0510c5566e",
+      "control_correct": 11,
+      "correct": 15,
+      "graded": 21,
+      "panel": "native|spread|T1D",
+      "population": "exact",
+      "rank": 5
+    },
+    {
+      "alias": "NFL-V16-S-d4cbee23f8",
+      "control_correct": 6,
+      "correct": 7,
+      "graded": 8,
+      "panel": "native|spread|T30M",
+      "population": "exact",
+      "rank": 2
+    }
+  ],
+  "observed_below_matched_control": 1,
+  "observed_equal_vs_matched_control": 3,
+  "observed_wins_vs_matched_control": 31,
+  "official_finals": 193,
+  "official_future_cells_per_panel": 91,
+  "panel_count": 36,
+  "post_deadline_feature_clocks": 0,
+  "preseason_model_heads": 13,
+  "prior_season_fitted_states": 65,
+  "registered_holdout_best_by_outright": {
+    "margin_mae": 9.863368610452271,
+    "total_mae": 10.113156949979194,
+    "winner": {
+      "brier": 0.2119388758199081,
+      "calibrated_brier": 0.21406046608617305,
+      "calibrated_correct": 351,
+      "correct": 349,
+      "events": 507
+    }
+  },
+  "scoring_policies_per_market": 21,
+  "selected_roles": 175,
+  "selection_completed_utc": "2026-12-11T03:52:54.277624+00:00",
+  "selection_exposed": true
+}
