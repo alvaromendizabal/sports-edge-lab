@@ -204,6 +204,7 @@ async function checkPublicPickDesk(page){
   const comparison = page.locator('details.ds-cross');
   await comparison.locator('summary').click();
   const crossRows = comparison.locator('tbody tr');
+  await crossRows.first().waitFor({state: 'visible'});
   assert.equal(await crossRows.count(), H.length);
   for (const rank of [1, 5]) {
     await comparison.locator('#cross-cutoff-rank').selectOption(String(rank));
