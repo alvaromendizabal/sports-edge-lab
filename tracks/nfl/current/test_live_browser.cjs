@@ -140,6 +140,23 @@ async function checkGame(page){
 async function checkPublicPickDesk(page){
   await page.locator('#desk-week').waitFor();
   assert.equal(await page.locator('#desk-week option').count(),D.weeks.length);
+  if (D.meta.model_input_lookup) {
+    const href=await page.locator('a[href="input-clocks.html"]').first().getAttribute('href');
+    const companion=await page.context().newPage();
+    try {
+      await companion.goto(new URL(href,page.url()).href);
+      await companion.locator('#market').selectOption('total');
+      await companion.locator('#cut').selectOption('T1H');
+      const ranks=D.selected_roles.panels['total|T1H'].roles;
+      const values=await companion.locator('#model option').evaluateAll(options=>options.map(o=>o.value));
+      assert.deepEqual(values,ranks,'Clock report must follow the same five-model roster');
+      await companion.locator('#model').selectOption(ranks[4]);
+      await companion.locator('#game').fill('2026_14_MIN_NE');
+      await companion.waitForFunction(()=>document.querySelectorAll('#body tr').length===1);
+      assert.match(await companion.locator('#body tr').innerText(),/MIN at NE/);
+      assert.ok((await companion.locator('#heading').innerText()).includes(ranks[4]));
+    } finally { await companion.close(); }
+  }
   const panel=D.selected_roles.panels['total|T1H'];
   const possible=D.fixtures.filter(g=>{
     const picks=panel.roles.map(alias=>panel.games[g.game_id]?.picks?.[alias]?.pick);
@@ -302,9 +319,10 @@ async function checkPerformance(page){
       await checkWeeklyModelSwitch(page);
       await nav(page,'coverage');
       const tableWith=header=>page.locator('#view table').filter({has:page.getByRole('columnheader',{name:header,exact:true})});
-      if(D.repricing)assert.equal(await tableWith('Matched finals').locator('tbody tr').count(),32);
-      assert.equal(await tableWith('Certified').locator('tbody tr').count(),24);
-      assert.equal(await tableWith('Design').locator('tbody tr').count(),8);
+      if(D.repricing)assert.equal(await tableWith('Matched finals').locator('tbody tr').count(),Object.keys(D.repricing.panels).length);
+      const coveragePanels=Object.values(D.panels);
+      assert.equal(await tableWith('Certified').locator('tbody tr').count(),coveragePanels.filter(panel=>panel.design==='native').length);
+      assert.equal(await tableWith('Design').locator('tbody tr').count(),coveragePanels.filter(panel=>panel.design==='two_yes').length);
       if(D.time_window_replay){
         const delayed=tableWith('Combined');
         assert.equal(await delayed.locator('tbody tr').count(),Object.keys(D.time_window_replay.views).length);

@@ -242,7 +242,15 @@ def main():
         import gzip
         packed=inline.pop('public_data_gzip')
         extra=json.loads(gzip.decompress(base64.b64decode(packed,validate=True)))
-        require(isinstance(extra,dict) and inline.keys().isdisjoint(extra),'Embedded fields overlap or are invalid')
+        require(isinstance(extra,dict),'Embedded supplement is invalid')
+        if 'public_panel_details' in extra:
+            details=extra.pop('public_panel_details')
+            require(isinstance(details,dict) and set(details)==set(inline['panels']),'Embedded panel roster differs')
+            for key,fields in details.items():
+                base=inline['panels'][key]
+                require(set(fields)=={'targets','weekly','populations'} and base.keys().isdisjoint(fields),'Embedded panel fields overlap or are invalid')
+                base.update(fields)
+        require(inline.keys().isdisjoint(extra),'Embedded fields overlap')
         inline.update(extra)
     require(inline==data,'Delivered HTML data differs from the canonical JSON')
     validate_navigation(html)

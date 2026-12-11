@@ -1,0 +1,12 @@
+{
+  "schema": "NFL_V16_PUBLIC_MODEL_INPUT_TIMES",
+  "status": "PASS",
+  "source_public_data_sha256": "d912f165d40fb526fbeccb586d907f5a27c577c4da187cb5084e9c4723c6d711",
+  "public_report_sha256": "a22cc524333452cf73e026e2cb3056d3ff8313fb1dec351e622dfbc76a33cfbd",
+  "public_report_bytes": 1695534,
+  "public_report": "input-clocks.html",
+  "dated_report": "research/v16-owner-20261210-r7c/input-clocks.html",
+  "fixtures": 285,
+  "panels": 36,
+  "selected_rank_game_rows": 51300
+}
