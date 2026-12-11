@@ -46,9 +46,9 @@ Across all graded outright outcomes the highest record was 704/901.
 
 The preseason winner rule scored 616/816, the weekly rule scored 618/816, and Kalshi scored 620/816.
 
-**Picks · 2026-12-10 through 2026-12-17, Pacific**
+**Picks · 2026-12-11 through 2026-12-18, Pacific**
 
-No FBS-involved game is scheduled for 2026-12-10.
+No FBS-involved game is scheduled for 2026-12-11.
 
 | Game | T−15 Pacific | Winner | Spread | Total | Issue |
 |---|---|---|---|---|---|
@@ -56,6 +56,9 @@ No FBS-involved game is scheduled for 2026-12-10.
 | Kennesaw State vs Tulsa | Dec 15, 02:15 PM PST | Kennesaw State 53.7% · quoted Dec 08 09:33:15 PST · issued Dec 08 09:33:51 PST | no reported live pair; no two-sided Kalshi price with a frozen issue is available | no reported live pair; no two-sided Kalshi price with a frozen issue is available | The Odds API / Kalshi |
 | Buffalo vs North Texas | Dec 15, 05:45 PM PST | Buffalo 53.7% · quoted Dec 08 09:33:15 PST · issued Dec 08 09:33:51 PST | no reported live pair; no two-sided Kalshi price with a frozen issue is available | no reported live pair; no two-sided Kalshi price with a frozen issue is available | The Odds API / Kalshi |
 | South Alabama vs Fresno State | Dec 16, 04:15 PM PST | South Alabama 58.5% · quoted Dec 08 09:33:15 PST · issued Dec 08 09:33:51 PST | no reported live pair; no two-sided Kalshi price with a frozen issue is available | no reported live pair; no two-sided Kalshi price with a frozen issue is available | The Odds API / Kalshi |
+| UConn vs Florida Atlantic | Dec 18, 07:45 AM PST | Florida Atlantic 51.1% · quoted Dec 08 09:33:15 PST · issued Dec 08 09:33:51 PST | no reported live pair; no two-sided Kalshi price with a frozen issue is available | no reported live pair; no two-sided Kalshi price with a frozen issue is available | The Odds API / Kalshi |
+| Cincinnati vs Alabama | Dec 18, 11:15 AM PST | Alabama 65.3% · quoted Dec 08 09:33:15 PST · issued Dec 08 09:33:51 PST | no reported live pair; no two-sided Kalshi price with a frozen issue is available | no reported live pair; no two-sided Kalshi price with a frozen issue is available | The Odds API / Kalshi |
+| Indiana vs BYU | Dec 18, 04:45 PM PST | BYU 51.1% · quoted Dec 08 09:33:15 PST · issued Dec 08 09:33:51 PST | BYU -1.5 50.5% · quoted Dec 08 09:33:15 PST · issued Dec 08 09:33:51 PST | no reported live pair; no two-sided Kalshi price with a frozen issue is available | The Odds API / Kalshi |
 
 **Six registered V160 challenger methods** · Best of six registered challengers on held-out games. The choice among the six uses 2026 validation outcomes.
 
