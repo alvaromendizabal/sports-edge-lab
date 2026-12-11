@@ -2,7 +2,7 @@
   "schema": "ncaa-v16-desk-v1",
   "audience": "public",
   "edition": "V16 shared NCAA",
-  "as_of": "2026-12-11T23:13:42.122933+00:00",
+  "as_of": "2026-12-11T23:17:37.034081+00:00",
   "source_commit": "",
   "fixtures": {
     "ncaam": 6091,
@@ -17,10 +17,10 @@
   "logo_teams": 716,
   "teams": 1432,
   "public_projection": true,
-  "uncompressed_json_bytes": 132086761,
-  "html_bytes": 9459714,
-  "sha256": "e2911e06f2f3776d41859518f9dcb746386d091d74f6582c89ef877671b12430",
-  "features_sha256": "af0a36b1d1d4009fb2301f8d3d321cae6dfbc3608cbd277028140393c860b521",
+  "uncompressed_json_bytes": 132086757,
+  "html_bytes": 9459658,
+  "sha256": "6975e880809be86b83820951513203f1b2757bbfec7ff0844fe33e8072999200",
+  "features_sha256": "40a153876531b8e72b528a8a7c623b1958590144131e1f5ba8874822a9198092",
   "original_issue_ballots": 0,
   "score_projection_ballots": 103551
 }
