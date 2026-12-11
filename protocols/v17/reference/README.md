@@ -1,0 +1,37 @@
+# V17 offline checks
+
+These examples are pure Python 3.11+ except for the optional JavaScript host test. They use invented fixtures and no subscription, production credentials or owner state. Run from the repository root.
+
+```sh
+python3 -B -m unittest discover -s protocols/v17/reference -p 'test_*.py' -v
+python3 -B protocols/v17/reference/progress.py --cores 4
+node protocols/v17/reference/test_host.cjs
+```
+
+The [policy](../contracts/policy.json) drives all ten horizons. The [V16 inventory](../contracts/v16-sources.json) pins the original source at a specific Git revision. If later archival files move, compare the pinned revision before altering any manifest.
+
+## Integrate these components
+
+- [janus.py](janus.py) expands the source-specific fixture grid, selects nearest and deadline observations, selects two-sided prices, checks issue timing, scores matched binary questions and returns up to five distinct side vectors. Input observations must be reconciled to one source, full-game question, revision and design. The adapter verifies side identity, lifecycle, settlement, publication time, authorized source, schedule and feature evidence. A prediction’s state is computed from independently verified receipts. The functions cannot authenticate raw vendor data by themselves.
+- [progress.py](progress.py) checks worker limits and reconciles counters. The demonstration hashes twelve invented inputs on at most four processes. Combine the display with the [existing parent supervisor](../../../runtime/execution/README.md) for startup, child streaming, pressure and 10–15 second heartbeats. The demo never starts a model or connects to a feed.
+- [pick_panel.py](pick_panel.py) renders an offline game comparison from a **pre-approved display export**. [The test fixture](test_janus.py) exercises all 120 venue and question cells with five different display roles. It is a component for an individual matchup. Follow the [dashboard specification](../dashboard.md) for season navigation, live boards, coverage and release.
+- [college-host.js](college-host.js) selects the correct initial division on the two college addresses and respects a deliberate valid division deep link. It mirrors the published routing logic. [Host regression](test_host.cjs)
+
+### Render a demonstration
+
+```sh
+cd protocols/v17/reference
+python3 -B -c 'from test_janus import example, render; print(render(example()))' > /tmp/janus-example.html
+```
+
+For an approved fixture, run `python3 -B pick_panel.py game.json game.html`. The input has `competition`, `edition`, timezone-aware `scheduled_start`, `home` and `away` objects with name, abbreviation, official hex color and optional approved PNG base64. Supply a display-only `models` directory with unique ID, alias, family and allowed feature groups.
+
+Address a cell as `venues[venue][market][cutoff]`. Include the display contract, actual quote time, age, coverage and model ballots. Each ballot has its own model ID, positive unique rank, pick or explicit missing reason, actual issue/replay time, display state and optional probability, price and validation record. A record binds correct, graded, control_correct and cohort. Validate the full row hash upstream. A missing venue or time keeps a visible gap.
+
+The renderer includes every **supplied** ballot. Create public exports with the independent field and role allowlist first. Never pass a private ballot directory into a public build. The [release checklist](../acceptance.md) also requires independent verification on the actual sport package, desktop, phone and published site.
+
+## Independent forward reconciliation
+
+Run `python3 -B verify_forward.py originals.json settlements.json` against separately authenticated private exports. Each file is a mapping keyed by the same unambiguous row ID, including the policy. See [the invented receipt example](test_forward.py) and [read-only verifier](verify_forward.py). Use one active schedule revision per question and send separate original versions through separate audits.
+
+The verifier checks issue hashes, an independently supplied target and policy, schedule and input clocks, actual delivery, duplicate rows, settlement identity and role separation. It recomputes binary comparisons per panel and tracks pending and excluded rows. It cannot authenticate a signature by trusting a JSON flag. Before use, validate signatures and custody against independent immutable stores, reconstruct the native control and settlement, and reconcile expected fixture coverage separately. Compare the resulting digest and counts with the producer's export. Any discrepancy requires investigation.

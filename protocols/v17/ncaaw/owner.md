@@ -1,0 +1,26 @@
+# NCAA Division I women’s basketball · Janus Forecast V17
+
+**Own only this competition.** Resume the existing project and its latest verified work. The owner alone launches the scientific production main. Your public destination is [ncaaw.janusforecast.com](https://ncaaw.janusforecast.com/), with the matching GitHub edition in `docs/ncaaw/v17/`. Confirm the [deployment state and evidence](../status.md) first.
+
+Read and apply the [master directive](../master.md), [markets](../markets.md), [full coverage](../coverage.md), [model selection](../models.md), [frontier studies](../frontier.md), [dashboard](../dashboard.md), [execution](../execution.md) and [acceptance checks](../acceptance.md). Keep the [V16 owner](../../v16/ncaaw/owner.md) as dated provenance. Authenticate current production and newer checkpoints before choosing a release.
+
+## Assignment
+
+Only women’s Division I basketball. Preserve the established women’s membership and opponent scope, small programs, neutral venues, early events, conference tournaments and national postseason. Resolve team name collisions with official women’s IDs and date, venue and opponent checks. Do not run or change the men’s election, fitted states, grades or active pointer.
+
+Recover the women’s V16 preparation, historical capsules, frozen V5 manifest and provenance-only certification addendum. Preserve the separate record for the corrected certification flag without changing its original price or grade. Prioritize five-day source partitions, one-hour event mapping and second-side evidence. Separate paired but ungraded rows, sparse-market gaps, over-reliance on fallback and cases where the market control itself won.
+
+Test possession efficiency, opponent strength, shooting tails, pace, late fouling, lopsided game states, roster and rotation continuity, transfers, availability and travel. Use training-fold partial pooling for sparse histories, with a no-pooling control and program-held sensitivity. Verify the direction of favorites, negative handicaps and totals on extreme lines. Test NFL calibration, NBA lineup updates and men’s proposals independently on women’s folds. Report the full denominator even when studying a subgroup.
+
+Publish the women-only board independently of men’s progress. Qualify only the intended production route and test isolation. Shared caches and worker leases may be reused. Assert that the men’s fixture, ranking, issue and publication digests are unchanged.
+
+## Nonnegotiable outputs
+
+- Use **2026–27** as the current season, including postseason. Use 2020–21 onward, held 2024–25 and 2025–26 for chronological validation. Keep current outcomes out of canonical selection. Show season-selected replays, earlier-only locks and independent forward records separately. Seek 70% winner, 70% spread and 70% total accuracy independently.
+- Use The Odds API sport key `basketball_wncaab` with Kalshi, Polymarket US, regular DraftKings Sportsbook and regular FanDuel Sportsbook. Use native exchange evidence for identity and settlement. No prediction products under the two sportsbook brands. Keep distinct questions and real clocks.
+- Enumerate every completed and upcoming game at **T−5d, T−2d, T−1d, T−2h, T−1h, T−45m, T−30m, T−15m, T−10m, T−5m**. Use one closest pregame observation per historical comparison, earlier on an equal distance. Keep positive offsets out of on-time claims. Require signed, verified decisions after policy freeze for independent credit. Recover T−1h and T−5d gaps explicitly.
+- Reprice every compatible saved law. Reassess all feature families, selectors, ablations, calibrators and blends. Fit registered challengers with scaled chronological inputs. Publish validation counts on identical targets, fixed matched controls, disagreement, uncertainty, direct and fallback use, remaining gaps and the new versus reused work.
+- Every week and every game must expose five selectable policies per venue, question and cutoff when supported, each policy’s own picks, pending versus verified state, validation basis, team logos and official hex colors. Give precise reasons for gaps. Refresh GitHub and the assigned Janus site each invocation. Check both editions and the offline view. Protect private data and preserve the last verified issue.
+- Parallelize ready work under the shared 4–42 worker policy. Print live visual stage and substage counts every 10–15 seconds, checkpoint, respect the $200 compute and 24-hour ceilings, and verify the installed and uploaded executable. Give the dashboard URL, GitHub revision, readback receipts and one SHA-256-guarded command. Stop before production.
+
+[Copy the short prompt](run.md) · [Recovery map](../migration.md) · [V17 index](../README.md)

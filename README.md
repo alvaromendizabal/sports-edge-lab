@@ -1,3 +1,13 @@
+<!-- JANUS_FORECAST_V17 -->
+# Janus Forecast · V17
+
+[Five owner guides](protocols/v17/README.md) · [Copy an execution prompt](protocols/v17/short-prompts.md) · [Current evidence](protocols/v17/status.md) · [Check the implementation](protocols/v17/reference/README.md)
+
+[**NFL**](https://nfl.janusforecast.com/) · [**College football**](https://cfb.janusforecast.com/) · [**NBA**](https://nba.janusforecast.com/) · [**College men**](https://ncaam.janusforecast.com/) · [**College women**](https://ncaaw.janusforecast.com/)
+
+V17 governs new work across five independent competitions. Compare winner, spread and total accuracy at ten decision times on matched games. The existing dashboards retain their actual edition labels until each project publishes new verified results. Earlier reports below preserve their original definitions.
+<!-- /JANUS_FORECAST_V17 -->
+
 <!-- NCAA_V15_CURRENT -->
 ## NCAA Division I basketball · December 7 validation and picks
 
