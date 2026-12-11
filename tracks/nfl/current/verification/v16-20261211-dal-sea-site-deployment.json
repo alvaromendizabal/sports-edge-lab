@@ -1,0 +1,19 @@
+{
+  "public_site": "https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/",
+  "version": 199,
+  "status": "confirmed published",
+  "site_commit": "86b27c18e74f6d5712e085496235b9ab7b8590dd",
+  "forecast_edition_utc": "2026-12-11T17:36:55.084029Z",
+  "owner_production_completed_utc": "2026-12-11T17:44:48.184430Z",
+  "historical_replay_checked_utc": "2026-12-11T18:15:31.979017Z",
+  "public_site_published_utc": "2026-12-11T18:19:04.233226Z",
+  "site_tar_sha256": "6e2be115c3c937b5f850f37cfbed5509b551dcba07fc31eeece6ed98250d6162",
+  "files_in_hosted_release": 312,
+  "source_sha256": {
+    "index.html": "c3d783e37b46a4cf6c8520a31f574635e85b75a93663826b8f30617291e19108",
+    "data.json": "deebb4e09399341f7297f4bc9158cc877aeb9263ab05ac987e38e40d44dcbf65",
+    "input-clocks.html": "43a15c87eeb42537f2c144dc99b185ee9ffc0c764a6334174544813bd7e255ab",
+    "selected-issues.csv": "8f327dd0d46d71e4eb62bf70faa32de934c0848209735e2dc0f0b6cc79afa1d4",
+    "coverage.csv": "caaf52548abd4e3ee23b9bbfd9aad8c6e490677e96006b3b637d21660d844268"
+  }
+}

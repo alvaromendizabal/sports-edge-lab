@@ -4,23 +4,23 @@
   "public_files": [
     {
       "path": "README.md",
-      "bytes": 2270,
-      "sha256": "b253d35f5d5c8775ad0dad5beff93af002a8af23604849f8c29acbd48a76b4c6"
+      "bytes": 2466,
+      "sha256": "1af9059d05d220b2bcc3780dae12e02578e1de065ecf5d21295b39b32b5e17ed"
     },
     {
       "path": "coverage.csv",
-      "bytes": 1556519,
-      "sha256": "979e56cb5769bd0dea9aaa0c572413597cb9ab35b922e19936e8eac7aefdb046"
+      "bytes": 1556491,
+      "sha256": "caaf52548abd4e3ee23b9bbfd9aad8c6e490677e96006b3b637d21660d844268"
     },
     {
       "path": "data.json",
-      "bytes": 15034108,
-      "sha256": "76167f0a9dceb52695929b87045c963824c0a16c764410f4dac683d01e27d4c9"
+      "bytes": 15034120,
+      "sha256": "9e531c0a95ece5c0346231fe43718aee23801a2d3300fe48c611c7e4a2f74b44"
     },
     {
       "path": "index.html",
-      "bytes": 2134815,
-      "sha256": "8e745da13108868c5b9f80cde2de958087dca6f443866966ecb561fa37bc7693"
+      "bytes": 2136101,
+      "sha256": "a52333064b2b6c876ffd1c4590d50accbe24a3349e208812dbfdc2e91b96e709"
     },
     {
       "path": "selected-issues.csv",
@@ -31,18 +31,19 @@
   "source_production": "20261211T171306Z-b39dce5765",
   "forecast_as_of_utc": "2026-12-11T17:36:55.084029Z",
   "selection_scope": "Five selected reviewed roles per game, market, cutoff and contract design",
-  "selected_role_payload_sha256": "6ffd6011fcb4f8d3d83a2076455e3dcd6dfb3d9ad54e2442d8126ade76b54bfe",
+  "selected_role_payload_sha256": "92eb27c45679033015259032205025c3174b1cad9f294989ef7f621cae7ff0ca",
   "selected_role_panels": 36,
   "scope": "final",
-  "prepared_at_utc": "2026-12-11T17:44:48.184430+00:00",
+  "prepared_at_utc": "2026-12-11T18:18:32.203461+00:00",
   "private_candidate_grids_published": false,
   "publication_reissues_forecasts": false,
+  "historical_replay_checked_utc": "2026-12-11T18:15:31.979017+00:00",
   "canonical_public_archive": {
-    "path": "research/v16-owner-20261211/verified-public-snapshot.zip",
-    "sha256": "de7448189d46e2922b0148cdad247a9d0abefc9403cfd4b423b87ca07d5e16f4",
-    "public_data_sha256": "ede5cc368a12fb885c5a0d8b6c162dabb10f42ca8746f3e1552a9dc04ac8585a"
+    "path": "research/v16-owner-20261211-dal-sea/verified-public-snapshot.zip",
+    "sha256": "4a1d8b83274ff7c176cafc63666cf6c1ce514e51f8113ce058474562ae784daf",
+    "public_data_sha256": "deebb4e09399341f7297f4bc9158cc877aeb9263ab05ac987e38e40d44dcbf65"
   },
-  "role_projection_verification_sha256": "4e44c7875e35d1ec69c9b232666735cf23739a68c4fd8f7ba118c4aad9cd866c",
+  "role_projection_verification_sha256": "b516305e6cdaaec91b01cbf571ff548cbe4ea5ed275644c10cef23b228b7d02d",
   "selected_public_sides": 35960,
   "matchup_cutoffs_with_disagreement": 1944
 }

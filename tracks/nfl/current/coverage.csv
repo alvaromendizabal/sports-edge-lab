@@ -191,7 +191,7 @@ game_id,market,contract_design,cutoff,status,deadline_utc,quote_utc,source_obser
 2026_13_BUF_NE,spread,native,T15_BEFORE,HISTORICAL,2026-12-06T21:10:00Z,2026-12-06T21:05:21Z,2026-12-06T21:05:36Z,True,False,False,False,True,,
 2026_13_CAR_MIN,spread,native,T15_BEFORE,HISTORICAL,2026-12-06T21:10:00Z,2026-12-06T21:09:00Z,2026-12-06T21:09:00Z,True,True,False,False,True,,
 2026_13_HOU_PIT,spread,native,T15_BEFORE,HISTORICAL,2026-12-07T01:05:00Z,2026-12-07T01:00:26Z,2026-12-07T01:00:36Z,True,False,False,False,True,,
-2026_13_DAL_SEA,spread,native,T15_BEFORE,HISTORICAL,2026-12-08T01:00:00Z,2026-12-08T00:53:33Z,2026-12-08T00:53:49.085634Z,True,False,False,False,True,,
+2026_13_DAL_SEA,spread,native,T15_BEFORE,HISTORICAL,2026-12-08T01:00:00Z,2026-12-08T00:55:34Z,2026-12-08T00:55:36Z,True,False,False,False,True,,
 2026_14_MIN_NE,spread,native,T15_BEFORE,HISTORICAL,2026-12-11T01:00:00Z,2026-12-11T00:15:10Z,2026-12-11T00:15:10.991384Z,False,False,False,False,False,,Fixture is not final
 2026_14_ATL_CLE,spread,native,T15_BEFORE,DEADLINE_PENDING,2026-12-13T17:45:00Z,,,False,False,False,False,False,Cutoff deadline has not occurred,Cutoff deadline has not occurred
 2026_14_CHI_MIA,spread,native,T15_BEFORE,DEADLINE_PENDING,2026-12-13T17:45:00Z,,,False,False,False,False,False,Cutoff deadline has not occurred,Cutoff deadline has not occurred
@@ -761,7 +761,7 @@ game_id,market,contract_design,cutoff,status,deadline_utc,quote_utc,source_obser
 2026_13_BUF_NE,spread,native,T15_PREFERRED,HISTORICAL,2026-12-06T21:10:00Z,2026-12-06T21:10:00Z,2026-12-06T21:10:00Z,True,True,True,True,True,,
 2026_13_CAR_MIN,spread,native,T15_PREFERRED,HISTORICAL,2026-12-06T21:10:00Z,2026-12-06T21:10:00Z,2026-12-06T21:10:00Z,True,True,True,False,True,,
 2026_13_HOU_PIT,spread,native,T15_PREFERRED,HISTORICAL,2026-12-07T01:05:00Z,2026-12-07T01:05:00Z,2026-12-07T01:05:00Z,True,True,True,True,True,,
-2026_13_DAL_SEA,spread,native,T15_PREFERRED,HISTORICAL,2026-12-08T01:00:00Z,2026-12-08T00:53:33Z,2026-12-08T00:53:49.085634Z,True,False,False,False,True,,
+2026_13_DAL_SEA,spread,native,T15_PREFERRED,HISTORICAL,2026-12-08T01:00:00Z,2026-12-08T00:55:34Z,2026-12-08T00:55:36Z,True,False,False,False,True,,
 2026_14_MIN_NE,spread,native,T15_PREFERRED,HISTORICAL,2026-12-11T01:00:00Z,2026-12-11T00:15:10Z,2026-12-11T00:15:10.991384Z,False,False,False,False,False,,Fixture is not final
 2026_14_ATL_CLE,spread,native,T15_PREFERRED,DEADLINE_PENDING,2026-12-13T17:45:00Z,,,False,False,False,False,False,Cutoff deadline has not occurred,Cutoff deadline has not occurred
 2026_14_CHI_MIA,spread,native,T15_PREFERRED,DEADLINE_PENDING,2026-12-13T17:45:00Z,,,False,False,False,False,False,Cutoff deadline has not occurred,Cutoff deadline has not occurred
@@ -2756,7 +2756,7 @@ game_id,market,contract_design,cutoff,status,deadline_utc,quote_utc,source_obser
 2026_13_BUF_NE,total,native,T15_BEFORE,HISTORICAL,2026-12-06T21:10:00Z,2026-12-06T21:09:00Z,2026-12-06T21:09:00Z,True,True,False,False,True,,
 2026_13_CAR_MIN,total,native,T15_BEFORE,HISTORICAL,2026-12-06T21:10:00Z,2026-12-06T21:05:21Z,2026-12-06T21:05:36Z,True,False,False,False,True,,
 2026_13_HOU_PIT,total,native,T15_BEFORE,HISTORICAL,2026-12-07T01:05:00Z,2026-12-07T01:00:26Z,2026-12-07T01:00:36Z,True,False,False,False,True,,
-2026_13_DAL_SEA,total,native,T15_BEFORE,HISTORICAL,2026-12-08T01:00:00Z,2026-12-08T00:53:33Z,2026-12-08T00:53:49.085634Z,True,False,False,False,True,,
+2026_13_DAL_SEA,total,native,T15_BEFORE,HISTORICAL,2026-12-08T01:00:00Z,2026-12-08T00:55:34Z,2026-12-08T00:55:36Z,True,False,False,False,True,,
 2026_14_MIN_NE,total,native,T15_BEFORE,HISTORICAL,2026-12-11T01:00:00Z,2026-12-11T00:15:10Z,2026-12-11T00:15:10.991384Z,False,False,False,False,False,,Fixture is not final
 2026_14_ATL_CLE,total,native,T15_BEFORE,DEADLINE_PENDING,2026-12-13T17:45:00Z,,,False,False,False,False,False,Cutoff deadline has not occurred,Cutoff deadline has not occurred
 2026_14_CHI_MIA,total,native,T15_BEFORE,DEADLINE_PENDING,2026-12-13T17:45:00Z,,,False,False,False,False,False,Cutoff deadline has not occurred,Cutoff deadline has not occurred
@@ -3326,7 +3326,7 @@ game_id,market,contract_design,cutoff,status,deadline_utc,quote_utc,source_obser
 2026_13_BUF_NE,total,native,T15_PREFERRED,HISTORICAL,2026-12-06T21:10:00Z,2026-12-06T21:10:00Z,2026-12-06T21:10:00Z,True,True,True,False,True,,
 2026_13_CAR_MIN,total,native,T15_PREFERRED,HISTORICAL,2026-12-06T21:10:00Z,2026-12-06T21:10:00Z,2026-12-06T21:10:00Z,True,True,True,True,True,,
 2026_13_HOU_PIT,total,native,T15_PREFERRED,HISTORICAL,2026-12-07T01:05:00Z,2026-12-07T01:05:00Z,2026-12-07T01:05:00Z,True,True,True,True,True,,
-2026_13_DAL_SEA,total,native,T15_PREFERRED,HISTORICAL,2026-12-08T01:00:00Z,2026-12-08T00:53:33Z,2026-12-08T00:53:49.085634Z,True,False,False,False,True,,
+2026_13_DAL_SEA,total,native,T15_PREFERRED,HISTORICAL,2026-12-08T01:00:00Z,2026-12-08T00:55:34Z,2026-12-08T00:55:36Z,True,False,False,False,True,,
 2026_14_MIN_NE,total,native,T15_PREFERRED,HISTORICAL,2026-12-11T01:00:00Z,2026-12-11T00:15:10Z,2026-12-11T00:15:10.991384Z,False,False,False,False,False,,Fixture is not final
 2026_14_ATL_CLE,total,native,T15_PREFERRED,DEADLINE_PENDING,2026-12-13T17:45:00Z,,,False,False,False,False,False,Cutoff deadline has not occurred,Cutoff deadline has not occurred
 2026_14_CHI_MIA,total,native,T15_PREFERRED,DEADLINE_PENDING,2026-12-13T17:45:00Z,,,False,False,False,False,False,Cutoff deadline has not occurred,Cutoff deadline has not occurred

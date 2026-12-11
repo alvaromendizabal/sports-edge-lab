@@ -9,3 +9,5 @@ Open index.html to compare the five selected model picks for each week, fixture,
 [Per-game model input clocks](input-clocks.html) · [Dated standalone input report](research/v16-owner-20261210-r7c/input-clocks.html)
 
 [December 11 matched challenger results](research/v16-owner-20261211/frontier.md) · [December 11 verified public dashboard download](research/v16-owner-20261211/verified-public-snapshot.zip)
+
+[Dallas–Seattle paired quote review](research/v16-owner-20261211-dal-sea/replay-note.md) · [Updated self-contained dashboard](research/v16-owner-20261211-dal-sea/verified-public-snapshot.zip)
