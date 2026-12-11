@@ -1,0 +1,26 @@
+{
+  "all_current_finals_repriced": true,
+  "archive_exhaustion_claimed": false,
+  "exported_fixture_cutoff_rows": 33359,
+  "exported_gap_rows": 5212,
+  "final_view_cells": 31535,
+  "fixture_status_counts": {
+    "completed": 901,
+    "pending_participants": 7,
+    "upcoming": 41
+  },
+  "matched_view_cells": 27609,
+  "missing_final_view_cells": 3926,
+  "new_historical_source_acquisition": true,
+  "official_finals": 901,
+  "official_fixtures": 949,
+  "official_weeks": 20,
+  "overlapping_views_are_not_pooled": true,
+  "panel_count": 35,
+  "schema": "fbs.v193.public-coverage.v1",
+  "source_checked_utc": "2026-12-11T20:17:34.472790+00:00",
+  "source_selection_used_outcomes": false,
+  "source_selection_used_predictions": false,
+  "target_manifest_sha256": "9f06b641c15afd5c3f97391527f3034c8891ecd4d507ef502e0669d6acaca2fb",
+  "winner_opposing_yes_population_is_separate": true
+}

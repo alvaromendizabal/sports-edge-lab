@@ -1,0 +1,201 @@
+{
+  "base_independent_receipts": [
+    {
+      "member": "study193/independent-verification.json",
+      "sha256": "ef04771e6a42270271608d0d9054d0e3d1a4cdb6fd277f0cd0f539d2b7c46005",
+      "status": "PASS_V193_FULL_TARGET_RETAINED_AND_JOINT_POLICY_VERIFICATION"
+    },
+    {
+      "member": "evidence/science193/independent-validation.json",
+      "sha256": "8e7dd6d6ac787173822f9044ee7b61d203497280f9f1eb6b30078af805d44eab",
+      "status": "PASS_V193_FULL_TARGET_RETAINED_AND_JOINT_POLICY_VERIFICATION"
+    }
+  ],
+  "base_registry_sha256": "373f5823057352bf14d088eb4e234faefb5dc9a7b7eb613b9c1d9a96f890a35f",
+  "cases": [
+    {
+      "case": "warm-integrity",
+      "exit": 0,
+      "expected_exit": [
+        0
+      ],
+      "first_output_seconds": 0.008167845999196288,
+      "observed_stream_growth_before_exit": false
+    },
+    {
+      "case": "missing-local-s3",
+      "exit": 0,
+      "expected_exit": [
+        0
+      ],
+      "first_output_seconds": 0.011537379999936093,
+      "observed_stream_growth_before_exit": false
+    },
+    {
+      "case": "damaged-local-s3",
+      "exit": 0,
+      "expected_exit": [
+        0
+      ],
+      "first_output_seconds": 0.0058259920006094035,
+      "observed_stream_growth_before_exit": false
+    },
+    {
+      "case": "preauth-quiet",
+      "exit": 0,
+      "expected_exit": [
+        0
+      ],
+      "first_output_seconds": 0.001392860000123619,
+      "observed_stream_growth_before_exit": true
+    },
+    {
+      "case": "bad-digest",
+      "exit": 1,
+      "expected_exit": [
+        1
+      ],
+      "first_output_seconds": 0.0013823589997628005,
+      "observed_stream_growth_before_exit": false
+    },
+    {
+      "case": "before-initialization",
+      "exit": 1,
+      "expected_exit": [
+        1
+      ],
+      "first_output_seconds": 0.002431799999612849,
+      "observed_stream_growth_before_exit": false
+    },
+    {
+      "case": "child-failure",
+      "exit": 7,
+      "expected_exit": [
+        7
+      ],
+      "first_output_seconds": 0.001338396999926772,
+      "observed_stream_growth_before_exit": false
+    },
+    {
+      "case": "disk-full-diagnostics",
+      "exit": 7,
+      "expected_exit": [
+        7
+      ],
+      "first_output_seconds": 0.0026314080005249707,
+      "observed_stream_growth_before_exit": false
+    },
+    {
+      "case": "one-worker-quiet",
+      "exit": 0,
+      "expected_exit": [
+        0
+      ],
+      "first_output_seconds": 0.002658933999555302,
+      "observed_stream_growth_before_exit": true
+    },
+    {
+      "case": "interrupted",
+      "exit": 75,
+      "expected_exit": [
+        75
+      ],
+      "first_output_seconds": 0.0012857649999205023,
+      "observed_stream_growth_before_exit": false
+    },
+    {
+      "case": "resumed",
+      "exit": 0,
+      "expected_exit": [
+        0
+      ],
+      "first_output_seconds": 0.0012746100001095328,
+      "observed_stream_growth_before_exit": false
+    },
+    {
+      "case": "warm-checkpoints",
+      "exit": 0,
+      "expected_exit": [
+        0
+      ],
+      "first_output_seconds": 0.001299023000683519,
+      "observed_stream_growth_before_exit": false
+    },
+    {
+      "case": "held-existing-owner-lock",
+      "exit": 73,
+      "expected_exit": [
+        73
+      ],
+      "first_output_seconds": 0.0012810349999199389,
+      "observed_stream_growth_before_exit": false
+    },
+    {
+      "case": "actual-owner-budget",
+      "exit": 1,
+      "expected_exit": [
+        1
+      ],
+      "first_output_seconds": 0.0013883320007153088,
+      "observed_stream_growth_before_exit": false
+    },
+    {
+      "case": "terminated-child",
+      "exit": -15,
+      "expected_exit": [
+        -15
+      ],
+      "first_output_seconds": 0.003943849000279442,
+      "observed_stream_growth_before_exit": false
+    },
+    {
+      "case": "full-cold-resume-warm",
+      "exit": 0,
+      "expected_exit": [
+        0
+      ],
+      "first_output_seconds": 0.0013292849998833844,
+      "observed_stream_growth_before_exit": false
+    }
+  ],
+  "coverage_extension": {
+    "added_primary_cells": 2,
+    "delta_sha256": "49991bf41523e306099ffa40eeaa0fd6024ac95aaaf498ff3e040f77eafbe0a7",
+    "independent_verification_sha256": "238c0f64f1ff176cfdd2632a6ce50cd80490df8a965aeccc277090c2cf3bfd47"
+  },
+  "current_issue_utc": "2026-12-11T20:30:14.947927+00:00",
+  "dashboard": "https://sports-edge-lab-fbs.alv-mendizabal.chatgpt.site/",
+  "executable_bytes": 2083611965,
+  "executable_sha256": "3798a92322f657520cdfa4464157b0875acf1ecdc5fdec86a6e5755b1ea46743",
+  "independent_graded": 0,
+  "installation_receipt_sha256": "65c3082ca9e34157c63ad63d7d1df2303edc1d09462f36a6bb56796f121aa725",
+  "launcher_bytes": 44421,
+  "launcher_sha256": "64aa56465b52a8e1152fa66b0a30d426d1311d3c2d6cb30be9fef2c7e269a6b8",
+  "main_max_compute_cost_usd": 200,
+  "main_max_wall_minutes": 1440,
+  "main_worker_ceiling": 42,
+  "new_policy_primary_head_improvements": 0,
+  "normal_qualification_report_sha256": "8516afc12233801cab099ff04541c13572e48abd29532a3fbc97a6caff414ba6",
+  "owner_launches_main": true,
+  "owner_started": false,
+  "production_markers_unchanged": true,
+  "public_data_sha256": "c7e4eca1f1df1cb9973278aa3436efe65a1b3ab8a21a3bbcf2bcfb1937bf9446",
+  "public_edition": "docs/fbs/v16/editions/08edaafe35b795473446818c29ccc9b49d889c48a07290100dda31dc67d6d38c/",
+  "qualification_certificate_sha256": "8f317acda44a606ab64be631177417c554a6be0261d788b5e56b51a20ec52526",
+  "qualification_exit": 0,
+  "qualification_gates": 16,
+  "qualified": true,
+  "qualified_utc": "2026-12-11T20:16:41.237675+00:00",
+  "registered_new": 48,
+  "registered_prior": 976,
+  "registered_total": 1024,
+  "registration_sha256": "b416fe0bc47abc4e5ea3ba847b660d321aba68763f25918c0b6f17dcee108b96",
+  "registry_sha256": "cc14ebc8f7ff3b9a53c4a85ef87e835122c9ab38156ab834deeaaad5f6e89637",
+  "release": "V193",
+  "runtime_sha256": "cd43cdbc52d7b28d008c4a7c10a93116eee7be297315118ddaf243b97ce1949f",
+  "schema": "fbs.v193.public-qualified-release.v1",
+  "scientific_manifest_sha256": "27619b6408dbddf5a62d83a39583faba52c0e8c5d7e62237328eb2b1cf1cd3cb",
+  "selection_exposed": true,
+  "source_board_commit": "9c26f4353e6ca944b38efce70660bc740950b381",
+  "source_checked_utc": "2026-12-11T20:17:34.472790+00:00"
+}

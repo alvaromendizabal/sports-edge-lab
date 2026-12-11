@@ -1,0 +1,1327 @@
+{
+  "archive_exhaustion_claimed": false,
+  "cached_odds_sources": 47,
+  "catalog_authentication_sha256": "4b62ac317ee35d2e4bf098031017bfbfabc83d0b6024f3d600605f8d25d60e01",
+  "catalog_sources_authenticated": 164,
+  "completed_utc": "2026-12-11T19:04:13.128022+00:00",
+  "eligible_schedule_candidates": 0,
+  "fixtures": 53,
+  "historical_catalog_matches": 232,
+  "last_observed_remaining_credits": 3662874,
+  "minimum_reserved_credits": 1000000,
+  "new_odds_sources": 47,
+  "new_pass_cumulative_requests": 167,
+  "new_pass_reported_credits": 118,
+  "new_selected_targets": 0,
+  "odds_sources_authenticated": 94,
+  "odds_status_counts": {
+    "404:EVENT_NOT_FOUND": 94
+  },
+  "outcomes_accessed": false,
+  "owner_main_started": false,
+  "predictions_accessed": false,
+  "quote_registration_sha256": "9d286af1c1845b4652329b2591ea0a960f9e534f595c5493ffcf60eb8bb50a86",
+  "rows": [
+    {
+      "archive_exhaustion_claimed": false,
+      "authenticated_odds_responses": 2,
+      "away": "McNeese",
+      "cached_requests": 1,
+      "earliest_catalog_match_utc": "2026-10-02T22:55:36Z",
+      "game_id": "401856706",
+      "historical_schedule_candidates": 8,
+      "home": "LSU",
+      "new_requests": 1,
+      "new_selected_targets": 0,
+      "next_cursor": "Alternative authenticated historical event identity or independent historical schedule/contract archive; these provider queries are cached and must not be repeated unchanged.",
+      "reason": "Provider returned authenticated EVENT_NOT_FOUND at the retained five-day cutoff and five minutes earlier; no eligible schedule or native Kalshi pair in the bounded source search.",
+      "response_statuses": {
+        "404:EVENT_NOT_FOUND": 2
+      },
+      "retained_kickoff_utc": "2026-10-03T23:45:00Z",
+      "retained_t5d_utc": "2026-09-28T23:45:00Z",
+      "schedule_candidates_known_by_own_t5d": 0,
+      "searched_query_utc": [
+        "2026-09-28T23:40:00Z",
+        "2026-09-28T23:45:00Z"
+      ],
+      "verified_provider_event_id_count": 1
+    },
+    {
+      "archive_exhaustion_claimed": false,
+      "authenticated_odds_responses": 2,
+      "away": "The Citadel",
+      "cached_requests": 1,
+      "earliest_catalog_match_utc": "2026-10-14T22:55:36Z",
+      "game_id": "401856725",
+      "historical_schedule_candidates": 6,
+      "home": "Texas A&M",
+      "new_requests": 1,
+      "new_selected_targets": 0,
+      "next_cursor": "Alternative authenticated historical event identity or independent historical schedule/contract archive; these provider queries are cached and must not be repeated unchanged.",
+      "reason": "Provider returned authenticated EVENT_NOT_FOUND at the retained five-day cutoff and five minutes earlier; no eligible schedule or native Kalshi pair in the bounded source search.",
+      "response_statuses": {
+        "404:EVENT_NOT_FOUND": 2
+      },
+      "retained_kickoff_utc": "2026-10-17T17:00:00Z",
+      "retained_t5d_utc": "2026-10-12T17:00:00Z",
+      "schedule_candidates_known_by_own_t5d": 0,
+      "searched_query_utc": [
+        "2026-10-12T16:55:00Z",
+        "2026-10-12T17:00:00Z"
+      ],
+      "verified_provider_event_id_count": 1
+    },
+    {
+      "archive_exhaustion_claimed": false,
+      "authenticated_odds_responses": 2,
+      "away": "Chattanooga",
+      "cached_requests": 1,
+      "earliest_catalog_match_utc": null,
+      "game_id": "401856746",
+      "historical_schedule_candidates": 0,
+      "home": "Alabama",
+      "new_requests": 1,
+      "new_selected_targets": 0,
+      "next_cursor": "Alternative authenticated historical event identity or independent historical schedule/contract archive; these provider queries are cached and must not be repeated unchanged.",
+      "reason": "Provider returned authenticated EVENT_NOT_FOUND at the retained five-day cutoff and five minutes earlier; no eligible schedule or native Kalshi pair in the bounded source search.",
+      "response_statuses": {
+        "404:EVENT_NOT_FOUND": 2
+      },
+      "retained_kickoff_utc": "2026-11-21T19:00:00Z",
+      "retained_t5d_utc": "2026-11-16T19:00:00Z",
+      "schedule_candidates_known_by_own_t5d": 0,
+      "searched_query_utc": [
+        "2026-11-16T18:55:00Z",
+        "2026-11-16T19:00:00Z"
+      ],
+      "verified_provider_event_id_count": 1
+    },
+    {
+      "archive_exhaustion_claimed": false,
+      "authenticated_odds_responses": 2,
+      "away": "Samford",
+      "cached_requests": 1,
+      "earliest_catalog_match_utc": null,
+      "game_id": "401856747",
+      "historical_schedule_candidates": 0,
+      "home": "Auburn",
+      "new_requests": 1,
+      "new_selected_targets": 0,
+      "next_cursor": "Alternative authenticated historical event identity or independent historical schedule/contract archive; these provider queries are cached and must not be repeated unchanged.",
+      "reason": "Provider returned authenticated EVENT_NOT_FOUND at the retained five-day cutoff and five minutes earlier; no eligible schedule or native Kalshi pair in the bounded source search.",
+      "response_statuses": {
+        "404:EVENT_NOT_FOUND": 2
+      },
+      "retained_kickoff_utc": "2026-11-21T20:30:00Z",
+      "retained_t5d_utc": "2026-11-16T20:30:00Z",
+      "schedule_candidates_known_by_own_t5d": 0,
+      "searched_query_utc": [
+        "2026-11-16T20:25:00Z",
+        "2026-11-16T20:30:00Z"
+      ],
+      "verified_provider_event_id_count": 1
+    },
+    {
+      "archive_exhaustion_claimed": false,
+      "authenticated_odds_responses": 0,
+      "away": "Wofford",
+      "cached_requests": 0,
+      "earliest_catalog_match_utc": null,
+      "game_id": "401856749",
+      "historical_schedule_candidates": 0,
+      "home": "Ole Miss",
+      "new_requests": 0,
+      "new_selected_targets": 0,
+      "next_cursor": "Alternative authenticated historical event identity or independent historical schedule/contract archive; these provider queries are cached and must not be repeated unchanged.",
+      "reason": "No verified provider event identity in the retained witness map or the registered historical catalog queries; no historical event request was fabricated.",
+      "response_statuses": {},
+      "retained_kickoff_utc": "2026-11-21T17:00:00Z",
+      "retained_t5d_utc": "2026-11-16T17:00:00Z",
+      "schedule_candidates_known_by_own_t5d": 0,
+      "searched_query_utc": [],
+      "verified_provider_event_id_count": 0
+    },
+    {
+      "archive_exhaustion_claimed": false,
+      "authenticated_odds_responses": 2,
+      "away": "Tennessee Tech",
+      "cached_requests": 1,
+      "earliest_catalog_match_utc": null,
+      "game_id": "401856750",
+      "historical_schedule_candidates": 0,
+      "home": "Mississippi State",
+      "new_requests": 1,
+      "new_selected_targets": 0,
+      "next_cursor": "Alternative authenticated historical event identity or independent historical schedule/contract archive; these provider queries are cached and must not be repeated unchanged.",
+      "reason": "Provider returned authenticated EVENT_NOT_FOUND at the retained five-day cutoff and five minutes earlier; no eligible schedule or native Kalshi pair in the bounded source search.",
+      "response_statuses": {
+        "404:EVENT_NOT_FOUND": 2
+      },
+      "retained_kickoff_utc": "2026-11-21T18:00:00Z",
+      "retained_t5d_utc": "2026-11-16T18:00:00Z",
+      "schedule_candidates_known_by_own_t5d": 0,
+      "searched_query_utc": [
+        "2026-11-16T17:55:00Z",
+        "2026-11-16T18:00:00Z"
+      ],
+      "verified_provider_event_id_count": 1
+    },
+    {
+      "archive_exhaustion_claimed": false,
+      "authenticated_odds_responses": 0,
+      "away": "UT Martin",
+      "cached_requests": 0,
+      "earliest_catalog_match_utc": null,
+      "game_id": "401856791",
+      "historical_schedule_candidates": 0,
+      "home": "West Virginia",
+      "new_requests": 0,
+      "new_selected_targets": 0,
+      "next_cursor": "Alternative authenticated historical event identity or independent historical schedule/contract archive; these provider queries are cached and must not be repeated unchanged.",
+      "reason": "No verified provider event identity in the retained witness map or the registered historical catalog queries; no historical event request was fabricated.",
+      "response_statuses": {},
+      "retained_kickoff_utc": "2026-09-12T17:00:00Z",
+      "retained_t5d_utc": "2026-09-07T17:00:00Z",
+      "schedule_candidates_known_by_own_t5d": 0,
+      "searched_query_utc": [],
+      "verified_provider_event_id_count": 0
+    },
+    {
+      "archive_exhaustion_claimed": false,
+      "authenticated_odds_responses": 2,
+      "away": "UC Davis",
+      "cached_requests": 1,
+      "earliest_catalog_match_utc": null,
+      "game_id": "401858223",
+      "historical_schedule_candidates": 0,
+      "home": "SMU",
+      "new_requests": 1,
+      "new_selected_targets": 0,
+      "next_cursor": "Alternative authenticated historical event identity or independent historical schedule/contract archive; these provider queries are cached and must not be repeated unchanged.",
+      "reason": "Provider returned authenticated EVENT_NOT_FOUND at the retained five-day cutoff and five minutes earlier; no eligible schedule or native Kalshi pair in the bounded source search.",
+      "response_statuses": {
+        "404:EVENT_NOT_FOUND": 2
+      },
+      "retained_kickoff_utc": "2026-09-12T20:00:00Z",
+      "retained_t5d_utc": "2026-09-07T20:00:00Z",
+      "schedule_candidates_known_by_own_t5d": 0,
+      "searched_query_utc": [
+        "2026-09-07T19:55:00Z",
+        "2026-09-07T20:00:00Z"
+      ],
+      "verified_provider_event_id_count": 1
+    },
+    {
+      "archive_exhaustion_claimed": false,
+      "authenticated_odds_responses": 2,
+      "away": "Wagner",
+      "cached_requests": 1,
+      "earliest_catalog_match_utc": "2026-09-18T23:25:36Z",
+      "game_id": "401858233",
+      "historical_schedule_candidates": 3,
+      "home": "California",
+      "new_requests": 1,
+      "new_selected_targets": 0,
+      "next_cursor": "Alternative authenticated historical event identity or independent historical schedule/contract archive; these provider queries are cached and must not be repeated unchanged.",
+      "reason": "Provider returned authenticated EVENT_NOT_FOUND at the retained five-day cutoff and five minutes earlier; no eligible schedule or native Kalshi pair in the bounded source search.",
+      "response_statuses": {
+        "404:EVENT_NOT_FOUND": 2
+      },
+      "retained_kickoff_utc": "2026-09-19T19:30:00Z",
+      "retained_t5d_utc": "2026-09-14T19:30:00Z",
+      "schedule_candidates_known_by_own_t5d": 0,
+      "searched_query_utc": [
+        "2026-09-14T19:25:00Z",
+        "2026-09-14T19:30:00Z"
+      ],
+      "verified_provider_event_id_count": 1
+    },
+    {
+      "archive_exhaustion_claimed": false,
+      "authenticated_odds_responses": 2,
+      "away": "Bucknell",
+      "cached_requests": 1,
+      "earliest_catalog_match_utc": "2026-09-25T23:55:36Z",
+      "game_id": "401858236",
+      "historical_schedule_candidates": 2,
+      "home": "Pittsburgh",
+      "new_requests": 1,
+      "new_selected_targets": 0,
+      "next_cursor": "Alternative authenticated historical event identity or independent historical schedule/contract archive; these provider queries are cached and must not be repeated unchanged.",
+      "reason": "Provider returned authenticated EVENT_NOT_FOUND at the retained five-day cutoff and five minutes earlier; no eligible schedule or native Kalshi pair in the bounded source search.",
+      "response_statuses": {
+        "404:EVENT_NOT_FOUND": 2
+      },
+      "retained_kickoff_utc": "2026-09-26T16:00:00Z",
+      "retained_t5d_utc": "2026-09-21T16:00:00Z",
+      "schedule_candidates_known_by_own_t5d": 0,
+      "searched_query_utc": [
+        "2026-09-21T15:55:00Z",
+        "2026-09-21T16:00:00Z"
+      ],
+      "verified_provider_event_id_count": 1
+    },
+    {
+      "archive_exhaustion_claimed": false,
+      "authenticated_odds_responses": 2,
+      "away": "Central Arkansas",
+      "cached_requests": 1,
+      "earliest_catalog_match_utc": "2026-09-25T23:55:36Z",
+      "game_id": "401858237",
+      "historical_schedule_candidates": 2,
+      "home": "Florida State",
+      "new_requests": 1,
+      "new_selected_targets": 0,
+      "next_cursor": "Alternative authenticated historical event identity or independent historical schedule/contract archive; these provider queries are cached and must not be repeated unchanged.",
+      "reason": "Provider returned authenticated EVENT_NOT_FOUND at the retained five-day cutoff and five minutes earlier; no eligible schedule or native Kalshi pair in the bounded source search.",
+      "response_statuses": {
+        "404:EVENT_NOT_FOUND": 2
+      },
+      "retained_kickoff_utc": "2026-09-26T19:00:00Z",
+      "retained_t5d_utc": "2026-09-21T19:00:00Z",
+      "schedule_candidates_known_by_own_t5d": 0,
+      "searched_query_utc": [
+        "2026-09-21T18:55:00Z",
+        "2026-09-21T19:00:00Z"
+      ],
+      "verified_provider_event_id_count": 1
+    },
+    {
+      "archive_exhaustion_claimed": false,
+      "authenticated_odds_responses": 2,
+      "away": "William & Mary",
+      "cached_requests": 1,
+      "earliest_catalog_match_utc": "2026-09-25T23:55:36Z",
+      "game_id": "401858244",
+      "historical_schedule_candidates": 3,
+      "home": "Duke",
+      "new_requests": 1,
+      "new_selected_targets": 0,
+      "next_cursor": "Alternative authenticated historical event identity or independent historical schedule/contract archive; these provider queries are cached and must not be repeated unchanged.",
+      "reason": "Provider returned authenticated EVENT_NOT_FOUND at the retained five-day cutoff and five minutes earlier; no eligible schedule or native Kalshi pair in the bounded source search.",
+      "response_statuses": {
+        "404:EVENT_NOT_FOUND": 2
+      },
+      "retained_kickoff_utc": "2026-09-26T19:30:00Z",
+      "retained_t5d_utc": "2026-09-21T19:30:00Z",
+      "schedule_candidates_known_by_own_t5d": 0,
+      "searched_query_utc": [
+        "2026-09-21T19:25:00Z",
+        "2026-09-21T19:30:00Z"
+      ],
+      "verified_provider_event_id_count": 1
+    },
+    {
+      "archive_exhaustion_claimed": false,
+      "authenticated_odds_responses": 2,
+      "away": "Charleston Southern",
+      "cached_requests": 1,
+      "earliest_catalog_match_utc": "2026-10-14T22:55:36Z",
+      "game_id": "401858261",
+      "historical_schedule_candidates": 6,
+      "home": "Clemson",
+      "new_requests": 1,
+      "new_selected_targets": 0,
+      "next_cursor": "Alternative authenticated historical event identity or independent historical schedule/contract archive; these provider queries are cached and must not be repeated unchanged.",
+      "reason": "Provider returned authenticated EVENT_NOT_FOUND at the retained five-day cutoff and five minutes earlier; no eligible schedule or native Kalshi pair in the bounded source search.",
+      "response_statuses": {
+        "404:EVENT_NOT_FOUND": 2
+      },
+      "retained_kickoff_utc": "2026-10-17T16:00:00Z",
+      "retained_t5d_utc": "2026-10-12T16:00:00Z",
+      "schedule_candidates_known_by_own_t5d": 0,
+      "searched_query_utc": [
+        "2026-10-12T15:55:00Z",
+        "2026-10-12T16:00:00Z"
+      ],
+      "verified_provider_event_id_count": 1
+    },
+    {
+      "archive_exhaustion_claimed": false,
+      "authenticated_odds_responses": 2,
+      "away": "Elon",
+      "cached_requests": 1,
+      "earliest_catalog_match_utc": "2026-10-14T22:55:36Z",
+      "game_id": "401858262",
+      "historical_schedule_candidates": 12,
+      "home": "Stanford",
+      "new_requests": 1,
+      "new_selected_targets": 0,
+      "next_cursor": "Alternative authenticated historical event identity or independent historical schedule/contract archive; these provider queries are cached and must not be repeated unchanged.",
+      "reason": "Provider returned authenticated EVENT_NOT_FOUND at the retained five-day cutoff and five minutes earlier; no eligible schedule or native Kalshi pair in the bounded source search.",
+      "response_statuses": {
+        "404:EVENT_NOT_FOUND": 2
+      },
+      "retained_kickoff_utc": "2026-10-17T23:30:00Z",
+      "retained_t5d_utc": "2026-10-12T23:30:00Z",
+      "schedule_candidates_known_by_own_t5d": 0,
+      "searched_query_utc": [
+        "2026-10-12T23:25:00Z",
+        "2026-10-12T23:30:00Z"
+      ],
+      "verified_provider_event_id_count": 1
+    },
+    {
+      "archive_exhaustion_claimed": false,
+      "authenticated_odds_responses": 2,
+      "away": "Hampton",
+      "cached_requests": 1,
+      "earliest_catalog_match_utc": "2026-09-01T19:55:38Z",
+      "game_id": "401858427",
+      "historical_schedule_candidates": 1,
+      "home": "Maryland",
+      "new_requests": 1,
+      "new_selected_targets": 0,
+      "next_cursor": "Alternative authenticated historical event identity or independent historical schedule/contract archive; these provider queries are cached and must not be repeated unchanged.",
+      "reason": "Provider returned authenticated EVENT_NOT_FOUND at the retained five-day cutoff and five minutes earlier; no eligible schedule or native Kalshi pair in the bounded source search.",
+      "response_statuses": {
+        "404:EVENT_NOT_FOUND": 2
+      },
+      "retained_kickoff_utc": "2026-09-06T00:00:00Z",
+      "retained_t5d_utc": "2026-09-01T00:00:00Z",
+      "schedule_candidates_known_by_own_t5d": 0,
+      "searched_query_utc": [
+        "2026-08-31T23:55:00Z",
+        "2026-09-01T00:00:00Z"
+      ],
+      "verified_provider_event_id_count": 1
+    },
+    {
+      "archive_exhaustion_claimed": false,
+      "authenticated_odds_responses": 2,
+      "away": "Western Illinois",
+      "cached_requests": 1,
+      "earliest_catalog_match_utc": "2026-09-13T02:25:36Z",
+      "game_id": "401858447",
+      "historical_schedule_candidates": 1,
+      "home": "Wisconsin",
+      "new_requests": 1,
+      "new_selected_targets": 0,
+      "next_cursor": "Alternative authenticated historical event identity or independent historical schedule/contract archive; these provider queries are cached and must not be repeated unchanged.",
+      "reason": "Provider returned authenticated EVENT_NOT_FOUND at the retained five-day cutoff and five minutes earlier; no eligible schedule or native Kalshi pair in the bounded source search.",
+      "response_statuses": {
+        "404:EVENT_NOT_FOUND": 2
+      },
+      "retained_kickoff_utc": "2026-09-12T23:15:00Z",
+      "retained_t5d_utc": "2026-09-07T23:15:00Z",
+      "schedule_candidates_known_by_own_t5d": 0,
+      "searched_query_utc": [
+        "2026-09-07T23:10:00Z",
+        "2026-09-07T23:15:00Z"
+      ],
+      "verified_provider_event_id_count": 1
+    },
+    {
+      "archive_exhaustion_claimed": false,
+      "authenticated_odds_responses": 2,
+      "away": "Portland State",
+      "cached_requests": 1,
+      "earliest_catalog_match_utc": "2026-09-14T18:25:36Z",
+      "game_id": "401858455",
+      "historical_schedule_candidates": 4,
+      "home": "Oregon",
+      "new_requests": 1,
+      "new_selected_targets": 0,
+      "next_cursor": "Alternative authenticated historical event identity or independent historical schedule/contract archive; these provider queries are cached and must not be repeated unchanged.",
+      "reason": "Provider returned authenticated EVENT_NOT_FOUND at the retained five-day cutoff and five minutes earlier; no eligible schedule or native Kalshi pair in the bounded source search.",
+      "response_statuses": {
+        "404:EVENT_NOT_FOUND": 2
+      },
+      "retained_kickoff_utc": "2026-09-19T02:30:00Z",
+      "retained_t5d_utc": "2026-09-14T02:30:00Z",
+      "schedule_candidates_known_by_own_t5d": 0,
+      "searched_query_utc": [
+        "2026-09-14T02:25:00Z",
+        "2026-09-14T02:30:00Z"
+      ],
+      "verified_provider_event_id_count": 1
+    },
+    {
+      "archive_exhaustion_claimed": false,
+      "authenticated_odds_responses": 2,
+      "away": "Howard",
+      "cached_requests": 1,
+      "earliest_catalog_match_utc": "2026-09-25T23:55:36Z",
+      "game_id": "401858468",
+      "historical_schedule_candidates": 2,
+      "home": "Rutgers",
+      "new_requests": 1,
+      "new_selected_targets": 0,
+      "next_cursor": "Alternative authenticated historical event identity or independent historical schedule/contract archive; these provider queries are cached and must not be repeated unchanged.",
+      "reason": "Provider returned authenticated EVENT_NOT_FOUND at the retained five-day cutoff and five minutes earlier; no eligible schedule or native Kalshi pair in the bounded source search.",
+      "response_statuses": {
+        "404:EVENT_NOT_FOUND": 2
+      },
+      "retained_kickoff_utc": "2026-09-25T23:00:00Z",
+      "retained_t5d_utc": "2026-09-20T23:00:00Z",
+      "schedule_candidates_known_by_own_t5d": 0,
+      "searched_query_utc": [
+        "2026-09-20T22:55:00Z",
+        "2026-09-20T23:00:00Z"
+      ],
+      "verified_provider_event_id_count": 1
+    },
+    {
+      "archive_exhaustion_claimed": false,
+      "authenticated_odds_responses": 2,
+      "away": "Incarnate Word",
+      "cached_requests": 1,
+      "earliest_catalog_match_utc": "2026-09-25T23:55:36Z",
+      "game_id": "401860892",
+      "historical_schedule_candidates": 8,
+      "home": "Texas State",
+      "new_requests": 1,
+      "new_selected_targets": 0,
+      "next_cursor": "Alternative authenticated historical event identity or independent historical schedule/contract archive; these provider queries are cached and must not be repeated unchanged.",
+      "reason": "Provider returned authenticated EVENT_NOT_FOUND at the retained five-day cutoff and five minutes earlier; no eligible schedule or native Kalshi pair in the bounded source search.",
+      "response_statuses": {
+        "404:EVENT_NOT_FOUND": 2
+      },
+      "retained_kickoff_utc": "2026-09-26T22:00:00Z",
+      "retained_t5d_utc": "2026-09-21T22:00:00Z",
+      "schedule_candidates_known_by_own_t5d": 0,
+      "searched_query_utc": [
+        "2026-09-21T21:55:00Z",
+        "2026-09-21T22:00:00Z"
+      ],
+      "verified_provider_event_id_count": 1
+    },
+    {
+      "archive_exhaustion_claimed": false,
+      "authenticated_odds_responses": 2,
+      "away": "Houston Christian",
+      "cached_requests": 1,
+      "earliest_catalog_match_utc": "2026-09-25T23:55:36Z",
+      "game_id": "401862783",
+      "historical_schedule_candidates": 8,
+      "home": "North Texas",
+      "new_requests": 1,
+      "new_selected_targets": 0,
+      "next_cursor": "Alternative authenticated historical event identity or independent historical schedule/contract archive; these provider queries are cached and must not be repeated unchanged.",
+      "reason": "Provider returned authenticated EVENT_NOT_FOUND at the retained five-day cutoff and five minutes earlier; no eligible schedule or native Kalshi pair in the bounded source search.",
+      "response_statuses": {
+        "404:EVENT_NOT_FOUND": 2
+      },
+      "retained_kickoff_utc": "2026-09-26T23:30:00Z",
+      "retained_t5d_utc": "2026-09-21T23:30:00Z",
+      "schedule_candidates_known_by_own_t5d": 0,
+      "searched_query_utc": [
+        "2026-09-21T23:25:00Z",
+        "2026-09-21T23:30:00Z"
+      ],
+      "verified_provider_event_id_count": 1
+    },
+    {
+      "archive_exhaustion_claimed": false,
+      "authenticated_odds_responses": 2,
+      "away": "North Texas",
+      "cached_requests": 1,
+      "earliest_catalog_match_utc": "2026-09-27T19:25:36Z",
+      "game_id": "401862786",
+      "historical_schedule_candidates": 12,
+      "home": "Tulsa",
+      "new_requests": 1,
+      "new_selected_targets": 0,
+      "next_cursor": "Alternative authenticated historical event identity or independent historical schedule/contract archive; these provider queries are cached and must not be repeated unchanged.",
+      "reason": "Provider returned authenticated EVENT_NOT_FOUND at the retained five-day cutoff and five minutes earlier; no eligible schedule or native Kalshi pair in the bounded source search.",
+      "response_statuses": {
+        "404:EVENT_NOT_FOUND": 2
+      },
+      "retained_kickoff_utc": "2026-10-02T01:00:00Z",
+      "retained_t5d_utc": "2026-09-27T01:00:00Z",
+      "schedule_candidates_known_by_own_t5d": 0,
+      "searched_query_utc": [
+        "2026-09-27T00:55:00Z",
+        "2026-09-27T01:00:00Z"
+      ],
+      "verified_provider_event_id_count": 1
+    },
+    {
+      "archive_exhaustion_claimed": false,
+      "authenticated_odds_responses": 2,
+      "away": "Texas Southern",
+      "cached_requests": 1,
+      "earliest_catalog_match_utc": "2026-10-02T22:55:36Z",
+      "game_id": "401862790",
+      "historical_schedule_candidates": 8,
+      "home": "Florida Atlantic",
+      "new_requests": 1,
+      "new_selected_targets": 0,
+      "next_cursor": "Alternative authenticated historical event identity or independent historical schedule/contract archive; these provider queries are cached and must not be repeated unchanged.",
+      "reason": "Provider returned authenticated EVENT_NOT_FOUND at the retained five-day cutoff and five minutes earlier; no eligible schedule or native Kalshi pair in the bounded source search.",
+      "response_statuses": {
+        "404:EVENT_NOT_FOUND": 2
+      },
+      "retained_kickoff_utc": "2026-10-03T22:00:00Z",
+      "retained_t5d_utc": "2026-09-28T22:00:00Z",
+      "schedule_candidates_known_by_own_t5d": 0,
+      "searched_query_utc": [
+        "2026-09-28T21:55:00Z",
+        "2026-09-28T22:00:00Z"
+      ],
+      "verified_provider_event_id_count": 1
+    },
+    {
+      "archive_exhaustion_claimed": false,
+      "authenticated_odds_responses": 2,
+      "away": "Samford",
+      "cached_requests": 1,
+      "earliest_catalog_match_utc": "2026-10-02T22:55:36Z",
+      "game_id": "401862793",
+      "historical_schedule_candidates": 4,
+      "home": "UAB",
+      "new_requests": 1,
+      "new_selected_targets": 0,
+      "next_cursor": "Alternative authenticated historical event identity or independent historical schedule/contract archive; these provider queries are cached and must not be repeated unchanged.",
+      "reason": "Provider returned authenticated EVENT_NOT_FOUND at the retained five-day cutoff and five minutes earlier; no eligible schedule or native Kalshi pair in the bounded source search.",
+      "response_statuses": {
+        "404:EVENT_NOT_FOUND": 2
+      },
+      "retained_kickoff_utc": "2026-10-03T19:30:00Z",
+      "retained_t5d_utc": "2026-09-28T19:30:00Z",
+      "schedule_candidates_known_by_own_t5d": 0,
+      "searched_query_utc": [
+        "2026-09-28T19:25:00Z",
+        "2026-09-28T19:30:00Z"
+      ],
+      "verified_provider_event_id_count": 1
+    },
+    {
+      "archive_exhaustion_claimed": false,
+      "authenticated_odds_responses": 2,
+      "away": "South Florida",
+      "cached_requests": 1,
+      "earliest_catalog_match_utc": "2026-10-08T23:25:36Z",
+      "game_id": "401862794",
+      "historical_schedule_candidates": 2,
+      "home": "UTSA",
+      "new_requests": 1,
+      "new_selected_targets": 0,
+      "next_cursor": "Alternative authenticated historical event identity or independent historical schedule/contract archive; these provider queries are cached and must not be repeated unchanged.",
+      "reason": "Provider returned authenticated EVENT_NOT_FOUND at the retained five-day cutoff and five minutes earlier; no eligible schedule or native Kalshi pair in the bounded source search.",
+      "response_statuses": {
+        "404:EVENT_NOT_FOUND": 2
+      },
+      "retained_kickoff_utc": "2026-10-08T23:30:00Z",
+      "retained_t5d_utc": "2026-10-03T23:30:00Z",
+      "schedule_candidates_known_by_own_t5d": 0,
+      "searched_query_utc": [
+        "2026-10-03T23:25:00Z",
+        "2026-10-03T23:30:00Z"
+      ],
+      "verified_provider_event_id_count": 1
+    },
+    {
+      "archive_exhaustion_claimed": false,
+      "authenticated_odds_responses": 2,
+      "away": "East Carolina",
+      "cached_requests": 1,
+      "earliest_catalog_match_utc": "2026-10-11T15:55:36Z",
+      "game_id": "401862800",
+      "historical_schedule_candidates": 15,
+      "home": "UAB",
+      "new_requests": 1,
+      "new_selected_targets": 0,
+      "next_cursor": "Alternative authenticated historical event identity or independent historical schedule/contract archive; these provider queries are cached and must not be repeated unchanged.",
+      "reason": "Provider returned authenticated EVENT_NOT_FOUND at the retained five-day cutoff and five minutes earlier; no eligible schedule or native Kalshi pair in the bounded source search.",
+      "response_statuses": {
+        "404:EVENT_NOT_FOUND": 2
+      },
+      "retained_kickoff_utc": "2026-10-15T23:30:00Z",
+      "retained_t5d_utc": "2026-10-10T23:30:00Z",
+      "schedule_candidates_known_by_own_t5d": 0,
+      "searched_query_utc": [
+        "2026-10-10T23:25:00Z",
+        "2026-10-10T23:30:00Z"
+      ],
+      "verified_provider_event_id_count": 1
+    },
+    {
+      "archive_exhaustion_claimed": false,
+      "authenticated_odds_responses": 2,
+      "away": "East Carolina",
+      "cached_requests": 1,
+      "earliest_catalog_match_utc": null,
+      "game_id": "401862807",
+      "historical_schedule_candidates": 0,
+      "home": "Memphis",
+      "new_requests": 1,
+      "new_selected_targets": 0,
+      "next_cursor": "Alternative authenticated historical event identity or independent historical schedule/contract archive; these provider queries are cached and must not be repeated unchanged.",
+      "reason": "Provider returned authenticated EVENT_NOT_FOUND at the retained five-day cutoff and five minutes earlier; no eligible schedule or native Kalshi pair in the bounded source search.",
+      "response_statuses": {
+        "404:EVENT_NOT_FOUND": 2
+      },
+      "retained_kickoff_utc": "2026-10-22T23:30:00Z",
+      "retained_t5d_utc": "2026-10-17T23:30:00Z",
+      "schedule_candidates_known_by_own_t5d": 0,
+      "searched_query_utc": [
+        "2026-10-17T23:25:00Z",
+        "2026-10-17T23:30:00Z"
+      ],
+      "verified_provider_event_id_count": 1
+    },
+    {
+      "archive_exhaustion_claimed": false,
+      "authenticated_odds_responses": 2,
+      "away": "Florida Atlantic",
+      "cached_requests": 1,
+      "earliest_catalog_match_utc": "2026-10-29T23:55:36Z",
+      "game_id": "401862812",
+      "historical_schedule_candidates": 1,
+      "home": "North Texas",
+      "new_requests": 1,
+      "new_selected_targets": 0,
+      "next_cursor": "Alternative authenticated historical event identity or independent historical schedule/contract archive; these provider queries are cached and must not be repeated unchanged.",
+      "reason": "Provider returned authenticated EVENT_NOT_FOUND at the retained five-day cutoff and five minutes earlier; no eligible schedule or native Kalshi pair in the bounded source search.",
+      "response_statuses": {
+        "404:EVENT_NOT_FOUND": 2
+      },
+      "retained_kickoff_utc": "2026-10-29T23:30:00Z",
+      "retained_t5d_utc": "2026-10-24T23:30:00Z",
+      "schedule_candidates_known_by_own_t5d": 0,
+      "searched_query_utc": [
+        "2026-10-24T23:25:00Z",
+        "2026-10-24T23:30:00Z"
+      ],
+      "verified_provider_event_id_count": 1
+    },
+    {
+      "archive_exhaustion_claimed": false,
+      "authenticated_odds_responses": 2,
+      "away": "UTSA",
+      "cached_requests": 1,
+      "earliest_catalog_match_utc": null,
+      "game_id": "401862817",
+      "historical_schedule_candidates": 0,
+      "home": "Florida Atlantic",
+      "new_requests": 1,
+      "new_selected_targets": 0,
+      "next_cursor": "Alternative authenticated historical event identity or independent historical schedule/contract archive; these provider queries are cached and must not be repeated unchanged.",
+      "reason": "Provider returned authenticated EVENT_NOT_FOUND at the retained five-day cutoff and five minutes earlier; no eligible schedule or native Kalshi pair in the bounded source search.",
+      "response_statuses": {
+        "404:EVENT_NOT_FOUND": 2
+      },
+      "retained_kickoff_utc": "2026-11-06T00:30:00Z",
+      "retained_t5d_utc": "2026-11-01T00:30:00Z",
+      "schedule_candidates_known_by_own_t5d": 0,
+      "searched_query_utc": [
+        "2026-11-01T00:25:00Z",
+        "2026-11-01T00:30:00Z"
+      ],
+      "verified_provider_event_id_count": 1
+    },
+    {
+      "archive_exhaustion_claimed": false,
+      "authenticated_odds_responses": 0,
+      "away": "Memphis",
+      "cached_requests": 0,
+      "earliest_catalog_match_utc": null,
+      "game_id": "401862824",
+      "historical_schedule_candidates": 0,
+      "home": "South Florida",
+      "new_requests": 0,
+      "new_selected_targets": 0,
+      "next_cursor": "Alternative authenticated historical event identity or independent historical schedule/contract archive; these provider queries are cached and must not be repeated unchanged.",
+      "reason": "No verified provider event identity in the retained witness map or the registered historical catalog queries; no historical event request was fabricated.",
+      "response_statuses": {},
+      "retained_kickoff_utc": "2026-11-13T01:00:00Z",
+      "retained_t5d_utc": "2026-11-08T01:00:00Z",
+      "schedule_candidates_known_by_own_t5d": 0,
+      "searched_query_utc": [],
+      "verified_provider_event_id_count": 0
+    },
+    {
+      "archive_exhaustion_claimed": false,
+      "authenticated_odds_responses": 2,
+      "away": "Rice",
+      "cached_requests": 1,
+      "earliest_catalog_match_utc": "2026-11-15T16:55:36Z",
+      "game_id": "401862830",
+      "historical_schedule_candidates": 14,
+      "home": "Temple",
+      "new_requests": 1,
+      "new_selected_targets": 0,
+      "next_cursor": "Alternative authenticated historical event identity or independent historical schedule/contract archive; these provider queries are cached and must not be repeated unchanged.",
+      "reason": "Provider returned authenticated EVENT_NOT_FOUND at the retained five-day cutoff and five minutes earlier; no eligible schedule or native Kalshi pair in the bounded source search.",
+      "response_statuses": {
+        "404:EVENT_NOT_FOUND": 2
+      },
+      "retained_kickoff_utc": "2026-11-20T00:30:00Z",
+      "retained_t5d_utc": "2026-11-15T00:30:00Z",
+      "schedule_candidates_known_by_own_t5d": 0,
+      "searched_query_utc": [
+        "2026-11-15T00:25:00Z",
+        "2026-11-15T00:30:00Z"
+      ],
+      "verified_provider_event_id_count": 1
+    },
+    {
+      "archive_exhaustion_claimed": false,
+      "authenticated_odds_responses": 0,
+      "away": "Illinois State",
+      "cached_requests": 0,
+      "earliest_catalog_match_utc": null,
+      "game_id": "401864503",
+      "historical_schedule_candidates": 0,
+      "home": "Northern Illinois",
+      "new_requests": 0,
+      "new_selected_targets": 0,
+      "next_cursor": "Alternative authenticated historical event identity or independent historical schedule/contract archive; these provider queries are cached and must not be repeated unchanged.",
+      "reason": "No verified provider event identity in the retained witness map or the registered historical catalog queries; no historical event request was fabricated.",
+      "response_statuses": {},
+      "retained_kickoff_utc": "2026-09-12T23:00:00Z",
+      "retained_t5d_utc": "2026-09-07T23:00:00Z",
+      "schedule_candidates_known_by_own_t5d": 0,
+      "searched_query_utc": [],
+      "verified_provider_event_id_count": 0
+    },
+    {
+      "archive_exhaustion_claimed": false,
+      "authenticated_odds_responses": 2,
+      "away": "Robert Morris",
+      "cached_requests": 1,
+      "earliest_catalog_match_utc": "2026-09-25T23:55:36Z",
+      "game_id": "401866426",
+      "historical_schedule_candidates": 3,
+      "home": "Buffalo",
+      "new_requests": 1,
+      "new_selected_targets": 0,
+      "next_cursor": "Alternative authenticated historical event identity or independent historical schedule/contract archive; these provider queries are cached and must not be repeated unchanged.",
+      "reason": "Provider returned authenticated EVENT_NOT_FOUND at the retained five-day cutoff and five minutes earlier; no eligible schedule or native Kalshi pair in the bounded source search.",
+      "response_statuses": {
+        "404:EVENT_NOT_FOUND": 2
+      },
+      "retained_kickoff_utc": "2026-09-26T19:30:00Z",
+      "retained_t5d_utc": "2026-09-21T19:30:00Z",
+      "schedule_candidates_known_by_own_t5d": 0,
+      "searched_query_utc": [
+        "2026-09-21T19:25:00Z",
+        "2026-09-21T19:30:00Z"
+      ],
+      "verified_provider_event_id_count": 1
+    },
+    {
+      "archive_exhaustion_claimed": false,
+      "authenticated_odds_responses": 2,
+      "away": "Lindenwood",
+      "cached_requests": 1,
+      "earliest_catalog_match_utc": "2026-09-25T23:55:36Z",
+      "game_id": "401866427",
+      "historical_schedule_candidates": 2,
+      "home": "Eastern Michigan",
+      "new_requests": 1,
+      "new_selected_targets": 0,
+      "next_cursor": "Alternative authenticated historical event identity or independent historical schedule/contract archive; these provider queries are cached and must not be repeated unchanged.",
+      "reason": "Provider returned authenticated EVENT_NOT_FOUND at the retained five-day cutoff and five minutes earlier; no eligible schedule or native Kalshi pair in the bounded source search.",
+      "response_statuses": {
+        "404:EVENT_NOT_FOUND": 2
+      },
+      "retained_kickoff_utc": "2026-09-26T17:00:00Z",
+      "retained_t5d_utc": "2026-09-21T17:00:00Z",
+      "schedule_candidates_known_by_own_t5d": 0,
+      "searched_query_utc": [
+        "2026-09-21T16:55:00Z",
+        "2026-09-21T17:00:00Z"
+      ],
+      "verified_provider_event_id_count": 1
+    },
+    {
+      "archive_exhaustion_claimed": false,
+      "authenticated_odds_responses": 2,
+      "away": "Stonehill",
+      "cached_requests": 1,
+      "earliest_catalog_match_utc": "2026-09-25T23:55:36Z",
+      "game_id": "401866428",
+      "historical_schedule_candidates": 2,
+      "home": "Ohio",
+      "new_requests": 1,
+      "new_selected_targets": 0,
+      "next_cursor": "Alternative authenticated historical event identity or independent historical schedule/contract archive; these provider queries are cached and must not be repeated unchanged.",
+      "reason": "Provider returned authenticated EVENT_NOT_FOUND at the retained five-day cutoff and five minutes earlier; no eligible schedule or native Kalshi pair in the bounded source search.",
+      "response_statuses": {
+        "404:EVENT_NOT_FOUND": 2
+      },
+      "retained_kickoff_utc": "2026-09-26T19:30:00Z",
+      "retained_t5d_utc": "2026-09-21T19:30:00Z",
+      "schedule_candidates_known_by_own_t5d": 0,
+      "searched_query_utc": [
+        "2026-09-21T19:25:00Z",
+        "2026-09-21T19:30:00Z"
+      ],
+      "verified_provider_event_id_count": 1
+    },
+    {
+      "archive_exhaustion_claimed": false,
+      "authenticated_odds_responses": 2,
+      "away": "Toledo",
+      "cached_requests": 1,
+      "earliest_catalog_match_utc": "2026-11-01T00:20:36Z",
+      "game_id": "401866457",
+      "historical_schedule_candidates": 4,
+      "home": "Sacramento State",
+      "new_requests": 1,
+      "new_selected_targets": 0,
+      "next_cursor": "Alternative authenticated historical event identity or independent historical schedule/contract archive; these provider queries are cached and must not be repeated unchanged.",
+      "reason": "Provider returned authenticated EVENT_NOT_FOUND at the retained five-day cutoff and five minutes earlier; no eligible schedule or native Kalshi pair in the bounded source search.",
+      "response_statuses": {
+        "404:EVENT_NOT_FOUND": 2
+      },
+      "retained_kickoff_utc": "2026-11-05T00:00:00Z",
+      "retained_t5d_utc": "2026-10-31T00:00:00Z",
+      "schedule_candidates_known_by_own_t5d": 0,
+      "searched_query_utc": [
+        "2026-10-30T23:55:00Z",
+        "2026-10-31T00:00:00Z"
+      ],
+      "verified_provider_event_id_count": 1
+    },
+    {
+      "archive_exhaustion_claimed": false,
+      "authenticated_odds_responses": 0,
+      "away": "Long Island University",
+      "cached_requests": 0,
+      "earliest_catalog_match_utc": null,
+      "game_id": "401867909",
+      "historical_schedule_candidates": 0,
+      "home": "Florida International",
+      "new_requests": 0,
+      "new_selected_targets": 0,
+      "next_cursor": "Alternative authenticated historical event identity or independent historical schedule/contract archive; these provider queries are cached and must not be repeated unchanged.",
+      "reason": "No verified provider event identity in the retained witness map or the registered historical catalog queries; no historical event request was fabricated.",
+      "response_statuses": {},
+      "retained_kickoff_utc": "2026-09-26T22:00:00Z",
+      "retained_t5d_utc": "2026-09-21T22:00:00Z",
+      "schedule_candidates_known_by_own_t5d": 0,
+      "searched_query_utc": [],
+      "verified_provider_event_id_count": 0
+    },
+    {
+      "archive_exhaustion_claimed": false,
+      "authenticated_odds_responses": 2,
+      "away": "Gardner-Webb",
+      "cached_requests": 1,
+      "earliest_catalog_match_utc": "2026-09-25T23:55:36Z",
+      "game_id": "401868188",
+      "historical_schedule_candidates": 3,
+      "home": "Marshall",
+      "new_requests": 1,
+      "new_selected_targets": 0,
+      "next_cursor": "Alternative authenticated historical event identity or independent historical schedule/contract archive; these provider queries are cached and must not be repeated unchanged.",
+      "reason": "Provider returned authenticated EVENT_NOT_FOUND at the retained five-day cutoff and five minutes earlier; no eligible schedule or native Kalshi pair in the bounded source search.",
+      "response_statuses": {
+        "404:EVENT_NOT_FOUND": 2
+      },
+      "retained_kickoff_utc": "2026-09-26T19:30:00Z",
+      "retained_t5d_utc": "2026-09-21T19:30:00Z",
+      "schedule_candidates_known_by_own_t5d": 0,
+      "searched_query_utc": [
+        "2026-09-21T19:25:00Z",
+        "2026-09-21T19:30:00Z"
+      ],
+      "verified_provider_event_id_count": 1
+    },
+    {
+      "archive_exhaustion_claimed": false,
+      "authenticated_odds_responses": 0,
+      "away": "West Georgia",
+      "cached_requests": 0,
+      "earliest_catalog_match_utc": null,
+      "game_id": "401868241",
+      "historical_schedule_candidates": 0,
+      "home": "Arkansas State",
+      "new_requests": 0,
+      "new_selected_targets": 0,
+      "next_cursor": "Alternative authenticated historical event identity or independent historical schedule/contract archive; these provider queries are cached and must not be repeated unchanged.",
+      "reason": "No verified provider event identity in the retained witness map or the registered historical catalog queries; no historical event request was fabricated.",
+      "response_statuses": {},
+      "retained_kickoff_utc": "2026-09-12T23:00:00Z",
+      "retained_t5d_utc": "2026-09-07T23:00:00Z",
+      "schedule_candidates_known_by_own_t5d": 0,
+      "searched_query_utc": [],
+      "verified_provider_event_id_count": 0
+    },
+    {
+      "archive_exhaustion_claimed": false,
+      "authenticated_odds_responses": 2,
+      "away": "James Madison",
+      "cached_requests": 1,
+      "earliest_catalog_match_utc": null,
+      "game_id": "401869845",
+      "historical_schedule_candidates": 0,
+      "home": "App State",
+      "new_requests": 1,
+      "new_selected_targets": 0,
+      "next_cursor": "Alternative authenticated historical event identity or independent historical schedule/contract archive; these provider queries are cached and must not be repeated unchanged.",
+      "reason": "Provider returned authenticated EVENT_NOT_FOUND at the retained five-day cutoff and five minutes earlier; no eligible schedule or native Kalshi pair in the bounded source search.",
+      "response_statuses": {
+        "404:EVENT_NOT_FOUND": 2
+      },
+      "retained_kickoff_utc": "2026-10-22T23:00:00Z",
+      "retained_t5d_utc": "2026-10-17T23:00:00Z",
+      "schedule_candidates_known_by_own_t5d": 0,
+      "searched_query_utc": [
+        "2026-10-17T22:55:00Z",
+        "2026-10-17T23:00:00Z"
+      ],
+      "verified_provider_event_id_count": 1
+    },
+    {
+      "archive_exhaustion_claimed": false,
+      "authenticated_odds_responses": 2,
+      "away": "South Alabama",
+      "cached_requests": 1,
+      "earliest_catalog_match_utc": "2026-10-08T23:25:36Z",
+      "game_id": "401869933",
+      "historical_schedule_candidates": 2,
+      "home": "Arkansas State",
+      "new_requests": 1,
+      "new_selected_targets": 0,
+      "next_cursor": "Alternative authenticated historical event identity or independent historical schedule/contract archive; these provider queries are cached and must not be repeated unchanged.",
+      "reason": "Provider returned authenticated EVENT_NOT_FOUND at the retained five-day cutoff and five minutes earlier; no eligible schedule or native Kalshi pair in the bounded source search.",
+      "response_statuses": {
+        "404:EVENT_NOT_FOUND": 2
+      },
+      "retained_kickoff_utc": "2026-10-08T23:30:00Z",
+      "retained_t5d_utc": "2026-10-03T23:30:00Z",
+      "schedule_candidates_known_by_own_t5d": 0,
+      "searched_query_utc": [
+        "2026-10-03T23:25:00Z",
+        "2026-10-03T23:30:00Z"
+      ],
+      "verified_provider_event_id_count": 1
+    },
+    {
+      "archive_exhaustion_claimed": false,
+      "authenticated_odds_responses": 2,
+      "away": "Liberty",
+      "cached_requests": 1,
+      "earliest_catalog_match_utc": "2026-09-20T15:55:36Z",
+      "game_id": "401869941",
+      "historical_schedule_candidates": 28,
+      "home": "Coastal Carolina",
+      "new_requests": 1,
+      "new_selected_targets": 0,
+      "next_cursor": "Alternative authenticated historical event identity or independent historical schedule/contract archive; these provider queries are cached and must not be repeated unchanged.",
+      "reason": "Provider returned authenticated EVENT_NOT_FOUND at the retained five-day cutoff and five minutes earlier; no eligible schedule or native Kalshi pair in the bounded source search.",
+      "response_statuses": {
+        "404:EVENT_NOT_FOUND": 2
+      },
+      "retained_kickoff_utc": "2026-09-24T23:30:00Z",
+      "retained_t5d_utc": "2026-09-19T23:30:00Z",
+      "schedule_candidates_known_by_own_t5d": 0,
+      "searched_query_utc": [
+        "2026-09-19T23:25:00Z",
+        "2026-09-19T23:30:00Z"
+      ],
+      "verified_provider_event_id_count": 1
+    },
+    {
+      "archive_exhaustion_claimed": false,
+      "authenticated_odds_responses": 2,
+      "away": "Georgia Southern",
+      "cached_requests": 1,
+      "earliest_catalog_match_utc": "2026-10-11T15:55:36Z",
+      "game_id": "401869950",
+      "historical_schedule_candidates": 15,
+      "home": "Old Dominion",
+      "new_requests": 1,
+      "new_selected_targets": 0,
+      "next_cursor": "Alternative authenticated historical event identity or independent historical schedule/contract archive; these provider queries are cached and must not be repeated unchanged.",
+      "reason": "Provider returned authenticated EVENT_NOT_FOUND at the retained five-day cutoff and five minutes earlier; no eligible schedule or native Kalshi pair in the bounded source search.",
+      "response_statuses": {
+        "404:EVENT_NOT_FOUND": 2
+      },
+      "retained_kickoff_utc": "2026-10-15T23:30:00Z",
+      "retained_t5d_utc": "2026-10-10T23:30:00Z",
+      "schedule_candidates_known_by_own_t5d": 0,
+      "searched_query_utc": [
+        "2026-10-10T23:25:00Z",
+        "2026-10-10T23:30:00Z"
+      ],
+      "verified_provider_event_id_count": 1
+    },
+    {
+      "archive_exhaustion_claimed": false,
+      "authenticated_odds_responses": 2,
+      "away": "Troy",
+      "cached_requests": 1,
+      "earliest_catalog_match_utc": "2026-10-29T23:55:36Z",
+      "game_id": "401869963",
+      "historical_schedule_candidates": 1,
+      "home": "James Madison",
+      "new_requests": 1,
+      "new_selected_targets": 0,
+      "next_cursor": "Alternative authenticated historical event identity or independent historical schedule/contract archive; these provider queries are cached and must not be repeated unchanged.",
+      "reason": "Provider returned authenticated EVENT_NOT_FOUND at the retained five-day cutoff and five minutes earlier; no eligible schedule or native Kalshi pair in the bounded source search.",
+      "response_statuses": {
+        "404:EVENT_NOT_FOUND": 2
+      },
+      "retained_kickoff_utc": "2026-10-29T23:30:00Z",
+      "retained_t5d_utc": "2026-10-24T23:30:00Z",
+      "schedule_candidates_known_by_own_t5d": 0,
+      "searched_query_utc": [
+        "2026-10-24T23:25:00Z",
+        "2026-10-24T23:30:00Z"
+      ],
+      "verified_provider_event_id_count": 1
+    },
+    {
+      "archive_exhaustion_claimed": false,
+      "authenticated_odds_responses": 2,
+      "away": "James Madison",
+      "cached_requests": 1,
+      "earliest_catalog_match_utc": null,
+      "game_id": "401869964",
+      "historical_schedule_candidates": 0,
+      "home": "Southern Miss",
+      "new_requests": 1,
+      "new_selected_targets": 0,
+      "next_cursor": "Alternative authenticated historical event identity or independent historical schedule/contract archive; these provider queries are cached and must not be repeated unchanged.",
+      "reason": "Provider returned authenticated EVENT_NOT_FOUND at the retained five-day cutoff and five minutes earlier; no eligible schedule or native Kalshi pair in the bounded source search.",
+      "response_statuses": {
+        "404:EVENT_NOT_FOUND": 2
+      },
+      "retained_kickoff_utc": "2026-11-06T01:00:00Z",
+      "retained_t5d_utc": "2026-11-01T01:00:00Z",
+      "schedule_candidates_known_by_own_t5d": 0,
+      "searched_query_utc": [
+        "2026-11-01T00:55:00Z",
+        "2026-11-01T01:00:00Z"
+      ],
+      "verified_provider_event_id_count": 1
+    },
+    {
+      "archive_exhaustion_claimed": false,
+      "authenticated_odds_responses": 2,
+      "away": "Louisiana",
+      "cached_requests": 1,
+      "earliest_catalog_match_utc": null,
+      "game_id": "401869969",
+      "historical_schedule_candidates": 0,
+      "home": "UL Monroe",
+      "new_requests": 1,
+      "new_selected_targets": 0,
+      "next_cursor": "Alternative authenticated historical event identity or independent historical schedule/contract archive; these provider queries are cached and must not be repeated unchanged.",
+      "reason": "Provider returned authenticated EVENT_NOT_FOUND at the retained five-day cutoff and five minutes earlier; no eligible schedule or native Kalshi pair in the bounded source search.",
+      "response_statuses": {
+        "404:EVENT_NOT_FOUND": 2
+      },
+      "retained_kickoff_utc": "2026-11-13T02:00:00Z",
+      "retained_t5d_utc": "2026-11-08T02:00:00Z",
+      "schedule_candidates_known_by_own_t5d": 0,
+      "searched_query_utc": [
+        "2026-11-08T01:55:00Z",
+        "2026-11-08T02:00:00Z"
+      ],
+      "verified_provider_event_id_count": 1
+    },
+    {
+      "archive_exhaustion_claimed": false,
+      "authenticated_odds_responses": 2,
+      "away": "Mercyhurst",
+      "cached_requests": 1,
+      "earliest_catalog_match_utc": "2026-09-25T23:55:36Z",
+      "game_id": "401870745",
+      "historical_schedule_candidates": 7,
+      "home": "Western Kentucky",
+      "new_requests": 1,
+      "new_selected_targets": 0,
+      "next_cursor": "Alternative authenticated historical event identity or independent historical schedule/contract archive; these provider queries are cached and must not be repeated unchanged.",
+      "reason": "Provider returned authenticated EVENT_NOT_FOUND at the retained five-day cutoff and five minutes earlier; no eligible schedule or native Kalshi pair in the bounded source search.",
+      "response_statuses": {
+        "404:EVENT_NOT_FOUND": 2
+      },
+      "retained_kickoff_utc": "2026-09-26T23:00:00Z",
+      "retained_t5d_utc": "2026-09-21T23:00:00Z",
+      "schedule_candidates_known_by_own_t5d": 0,
+      "searched_query_utc": [
+        "2026-09-21T22:55:00Z",
+        "2026-09-21T23:00:00Z"
+      ],
+      "verified_provider_event_id_count": 1
+    },
+    {
+      "archive_exhaustion_claimed": false,
+      "authenticated_odds_responses": 2,
+      "away": "Sam Houston",
+      "cached_requests": 1,
+      "earliest_catalog_match_utc": "2026-10-08T23:25:36Z",
+      "game_id": "401870766",
+      "historical_schedule_candidates": 2,
+      "home": "Liberty",
+      "new_requests": 1,
+      "new_selected_targets": 0,
+      "next_cursor": "Alternative authenticated historical event identity or independent historical schedule/contract archive; these provider queries are cached and must not be repeated unchanged.",
+      "reason": "Provider returned authenticated EVENT_NOT_FOUND at the retained five-day cutoff and five minutes earlier; no eligible schedule or native Kalshi pair in the bounded source search.",
+      "response_statuses": {
+        "404:EVENT_NOT_FOUND": 2
+      },
+      "retained_kickoff_utc": "2026-10-08T23:00:00Z",
+      "retained_t5d_utc": "2026-10-03T23:00:00Z",
+      "schedule_candidates_known_by_own_t5d": 0,
+      "searched_query_utc": [
+        "2026-10-03T22:55:00Z",
+        "2026-10-03T23:00:00Z"
+      ],
+      "verified_provider_event_id_count": 1
+    },
+    {
+      "archive_exhaustion_claimed": false,
+      "authenticated_odds_responses": 2,
+      "away": "Lindenwood",
+      "cached_requests": 1,
+      "earliest_catalog_match_utc": "2026-09-13T02:25:36Z",
+      "game_id": "401871046",
+      "historical_schedule_candidates": 1,
+      "home": "Missouri State",
+      "new_requests": 1,
+      "new_selected_targets": 0,
+      "next_cursor": "Alternative authenticated historical event identity or independent historical schedule/contract archive; these provider queries are cached and must not be repeated unchanged.",
+      "reason": "Provider returned authenticated EVENT_NOT_FOUND at the retained five-day cutoff and five minutes earlier; no eligible schedule or native Kalshi pair in the bounded source search.",
+      "response_statuses": {
+        "404:EVENT_NOT_FOUND": 2
+      },
+      "retained_kickoff_utc": "2026-09-12T23:00:00Z",
+      "retained_t5d_utc": "2026-09-07T23:00:00Z",
+      "schedule_candidates_known_by_own_t5d": 0,
+      "searched_query_utc": [
+        "2026-09-07T22:55:00Z",
+        "2026-09-07T23:00:00Z"
+      ],
+      "verified_provider_event_id_count": 1
+    },
+    {
+      "archive_exhaustion_claimed": false,
+      "authenticated_odds_responses": 2,
+      "away": "Western Kentucky",
+      "cached_requests": 1,
+      "earliest_catalog_match_utc": "2026-09-27T19:25:36Z",
+      "game_id": "401871049",
+      "historical_schedule_candidates": 12,
+      "home": "New Mexico State",
+      "new_requests": 1,
+      "new_selected_targets": 0,
+      "next_cursor": "Alternative authenticated historical event identity or independent historical schedule/contract archive; these provider queries are cached and must not be repeated unchanged.",
+      "reason": "Provider returned authenticated EVENT_NOT_FOUND at the retained five-day cutoff and five minutes earlier; no eligible schedule or native Kalshi pair in the bounded source search.",
+      "response_statuses": {
+        "404:EVENT_NOT_FOUND": 2
+      },
+      "retained_kickoff_utc": "2026-10-02T00:00:00Z",
+      "retained_t5d_utc": "2026-09-27T00:00:00Z",
+      "schedule_candidates_known_by_own_t5d": 0,
+      "searched_query_utc": [
+        "2026-09-26T23:55:00Z",
+        "2026-09-27T00:00:00Z"
+      ],
+      "verified_provider_event_id_count": 1
+    },
+    {
+      "archive_exhaustion_claimed": false,
+      "authenticated_odds_responses": 2,
+      "away": "Missouri State",
+      "cached_requests": 1,
+      "earliest_catalog_match_utc": "2026-10-08T23:25:36Z",
+      "game_id": "401871052",
+      "historical_schedule_candidates": 2,
+      "home": "Western Kentucky",
+      "new_requests": 1,
+      "new_selected_targets": 0,
+      "next_cursor": "Alternative authenticated historical event identity or independent historical schedule/contract archive; these provider queries are cached and must not be repeated unchanged.",
+      "reason": "Provider returned authenticated EVENT_NOT_FOUND at the retained five-day cutoff and five minutes earlier; no eligible schedule or native Kalshi pair in the bounded source search.",
+      "response_statuses": {
+        "404:EVENT_NOT_FOUND": 2
+      },
+      "retained_kickoff_utc": "2026-10-08T23:00:00Z",
+      "retained_t5d_utc": "2026-10-03T23:00:00Z",
+      "schedule_candidates_known_by_own_t5d": 0,
+      "searched_query_utc": [
+        "2026-10-03T22:55:00Z",
+        "2026-10-03T23:00:00Z"
+      ],
+      "verified_provider_event_id_count": 1
+    },
+    {
+      "archive_exhaustion_claimed": false,
+      "authenticated_odds_responses": 2,
+      "away": "Kennesaw State",
+      "cached_requests": 1,
+      "earliest_catalog_match_utc": "2026-10-11T15:55:36Z",
+      "game_id": "401871054",
+      "historical_schedule_candidates": 12,
+      "home": "Missouri State",
+      "new_requests": 1,
+      "new_selected_targets": 0,
+      "next_cursor": "Alternative authenticated historical event identity or independent historical schedule/contract archive; these provider queries are cached and must not be repeated unchanged.",
+      "reason": "Provider returned authenticated EVENT_NOT_FOUND at the retained five-day cutoff and five minutes earlier; no eligible schedule or native Kalshi pair in the bounded source search.",
+      "response_statuses": {
+        "404:EVENT_NOT_FOUND": 2
+      },
+      "retained_kickoff_utc": "2026-10-14T23:30:00Z",
+      "retained_t5d_utc": "2026-10-09T23:30:00Z",
+      "schedule_candidates_known_by_own_t5d": 0,
+      "searched_query_utc": [
+        "2026-10-09T23:25:00Z",
+        "2026-10-09T23:30:00Z"
+      ],
+      "verified_provider_event_id_count": 1
+    },
+    {
+      "archive_exhaustion_claimed": false,
+      "authenticated_odds_responses": 2,
+      "away": "Western Kentucky",
+      "cached_requests": 1,
+      "earliest_catalog_match_utc": "2026-10-11T15:55:36Z",
+      "game_id": "401871068",
+      "historical_schedule_candidates": 12,
+      "home": "Sam Houston",
+      "new_requests": 1,
+      "new_selected_targets": 0,
+      "next_cursor": "Alternative authenticated historical event identity or independent historical schedule/contract archive; these provider queries are cached and must not be repeated unchanged.",
+      "reason": "Provider returned authenticated EVENT_NOT_FOUND at the retained five-day cutoff and five minutes earlier; no eligible schedule or native Kalshi pair in the bounded source search.",
+      "response_statuses": {
+        "404:EVENT_NOT_FOUND": 2
+      },
+      "retained_kickoff_utc": "2026-10-15T00:00:00Z",
+      "retained_t5d_utc": "2026-10-10T00:00:00Z",
+      "schedule_candidates_known_by_own_t5d": 0,
+      "searched_query_utc": [
+        "2026-10-09T23:55:00Z",
+        "2026-10-10T00:00:00Z"
+      ],
+      "verified_provider_event_id_count": 1
+    },
+    {
+      "archive_exhaustion_claimed": false,
+      "authenticated_odds_responses": 2,
+      "away": "Missouri State",
+      "cached_requests": 1,
+      "earliest_catalog_match_utc": "2026-10-16T22:55:36Z",
+      "game_id": "401871069",
+      "historical_schedule_candidates": 2,
+      "home": "Delaware",
+      "new_requests": 1,
+      "new_selected_targets": 0,
+      "next_cursor": "Alternative authenticated historical event identity or independent historical schedule/contract archive; these provider queries are cached and must not be repeated unchanged.",
+      "reason": "Provider returned authenticated EVENT_NOT_FOUND at the retained five-day cutoff and five minutes earlier; no eligible schedule or native Kalshi pair in the bounded source search.",
+      "response_statuses": {
+        "404:EVENT_NOT_FOUND": 2
+      },
+      "retained_kickoff_utc": "2026-10-20T23:00:00Z",
+      "retained_t5d_utc": "2026-10-15T23:00:00Z",
+      "schedule_candidates_known_by_own_t5d": 0,
+      "searched_query_utc": [
+        "2026-10-15T22:55:00Z",
+        "2026-10-15T23:00:00Z"
+      ],
+      "verified_provider_event_id_count": 1
+    }
+  ],
+  "schema": "fbs.v193.remaining-53-coverage-audit.v1",
+  "source_proof_sha256": "ae815cd8e240e2ab4a6c4033da56fabcde8305a3576676f61047a28243ad7620",
+  "status": "PASS_AUTHENTICATED_FINITE_SEARCH",
+  "targets_changed": false,
+  "unmapped_provider_events": 6,
+  "workers": 4
+}

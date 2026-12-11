@@ -1,0 +1,2143 @@
+{
+  "base_study_panels_with_new_top_five": 4,
+  "base_study_primary_head_improvements": 0,
+  "comparison_changes_ranking": false,
+  "executable_sha256": "3798a92322f657520cdfa4464157b0875acf1ecdc5fdec86a6e5755b1ea46743",
+  "fit_accounting": {
+    "blocked_earlier_history": 916,
+    "failed_new_fits": 0,
+    "fit_attempts_including_numerical_repair": 5387,
+    "initial_failed_fit_attempts": 3,
+    "numerical_repair_fit_attempts": 3,
+    "successful_new_fits": 5384
+  },
+  "independent_forward_graded": 0,
+  "new_fit_configurations": 12,
+  "owner_main_started": false,
+  "panel_count": 35,
+  "panels": [
+    {
+      "best_new_correct": 580,
+      "best_retained_correct": 581,
+      "complete_new_policies": 48,
+      "complete_retained_policies": 963,
+      "cutoff": "before15",
+      "graded": 762,
+      "kalshi_correct": 578,
+      "market": "winner",
+      "missing": 139,
+      "new_minus_retained_correct": -1,
+      "new_policies_in_selected_five": 0,
+      "new_policy_above_retained_leader": false,
+      "official_finals": 901,
+      "population": "opposing_yes",
+      "top_five": [
+        {
+          "correct": 581,
+          "direct": 65,
+          "fallback": 697,
+          "graded": 762,
+          "new_policy": false,
+          "policy_name": "ExtraTrees · 3F5B",
+          "policy_ref": "policy-b094e2793f5b"
+        },
+        {
+          "correct": 580,
+          "direct": 762,
+          "fallback": 0,
+          "graded": 762,
+          "new_policy": false,
+          "policy_name": "ExtraTrees · D0CE",
+          "policy_ref": "policy-0ca13b4dd0ce"
+        },
+        {
+          "correct": 580,
+          "direct": 762,
+          "fallback": 0,
+          "graded": 762,
+          "new_policy": false,
+          "policy_name": "Forecast ensemble · 7096",
+          "policy_ref": "policy-af65e0cd7096"
+        },
+        {
+          "correct": 580,
+          "direct": 706,
+          "fallback": 56,
+          "graded": 762,
+          "new_policy": false,
+          "policy_name": "Source-freshness ensemble · 5FE5",
+          "policy_ref": "policy-aaf5dea85fe5"
+        },
+        {
+          "correct": 580,
+          "direct": 762,
+          "fallback": 0,
+          "graded": 762,
+          "new_policy": false,
+          "policy_name": "Gradient boosting · D666",
+          "policy_ref": "policy-d2728b71d666"
+        }
+      ]
+    },
+    {
+      "best_new_correct": null,
+      "best_retained_correct": null,
+      "complete_new_policies": 48,
+      "complete_retained_policies": 976,
+      "cutoff": "exact",
+      "graded": 0,
+      "kalshi_correct": 0,
+      "market": "winner",
+      "missing": 901,
+      "new_minus_retained_correct": null,
+      "new_policies_in_selected_five": 0,
+      "new_policy_above_retained_leader": false,
+      "official_finals": 901,
+      "population": "opposing_yes",
+      "top_five": []
+    },
+    {
+      "best_new_correct": 581,
+      "best_retained_correct": 582,
+      "complete_new_policies": 48,
+      "complete_retained_policies": 963,
+      "cutoff": "t1d",
+      "graded": 760,
+      "kalshi_correct": 570,
+      "market": "winner",
+      "missing": 141,
+      "new_minus_retained_correct": -1,
+      "new_policies_in_selected_five": 1,
+      "new_policy_above_retained_leader": false,
+      "official_finals": 901,
+      "population": "opposing_yes",
+      "top_five": [
+        {
+          "correct": 582,
+          "direct": 706,
+          "fallback": 54,
+          "graded": 760,
+          "new_policy": false,
+          "policy_name": "Residual calibration · BA22",
+          "policy_ref": "policy-b5333897ba22"
+        },
+        {
+          "correct": 581,
+          "direct": 706,
+          "fallback": 54,
+          "graded": 760,
+          "new_policy": false,
+          "policy_name": "Residual calibration · 1C2F",
+          "policy_ref": "policy-95846d9b1c2f"
+        },
+        {
+          "correct": 581,
+          "direct": 654,
+          "fallback": 106,
+          "graded": 760,
+          "new_policy": true,
+          "policy_name": "Gradient boosting · BF94",
+          "policy_ref": "policy-e69481d9bf94"
+        },
+        {
+          "correct": 580,
+          "direct": 57,
+          "fallback": 703,
+          "graded": 760,
+          "new_policy": false,
+          "policy_name": "Ridge regression · 21AF",
+          "policy_ref": "policy-596a03b621af"
+        },
+        {
+          "correct": 580,
+          "direct": 57,
+          "fallback": 703,
+          "graded": 760,
+          "new_policy": false,
+          "policy_name": "ExtraTrees · 3F5B",
+          "policy_ref": "policy-b094e2793f5b"
+        }
+      ]
+    },
+    {
+      "best_new_correct": 575,
+      "best_retained_correct": 581,
+      "complete_new_policies": 48,
+      "complete_retained_policies": 963,
+      "cutoff": "t1h",
+      "graded": 761,
+      "kalshi_correct": 576,
+      "market": "winner",
+      "missing": 140,
+      "new_minus_retained_correct": -6,
+      "new_policies_in_selected_five": 0,
+      "new_policy_above_retained_leader": false,
+      "official_finals": 901,
+      "population": "opposing_yes",
+      "top_five": [
+        {
+          "correct": 581,
+          "direct": 66,
+          "fallback": 695,
+          "graded": 761,
+          "new_policy": false,
+          "policy_name": "ExtraTrees · 3F5B",
+          "policy_ref": "policy-b094e2793f5b"
+        },
+        {
+          "correct": 580,
+          "direct": 759,
+          "fallback": 2,
+          "graded": 761,
+          "new_policy": false,
+          "policy_name": "Forecast ensemble · 7096",
+          "policy_ref": "policy-af65e0cd7096"
+        },
+        {
+          "correct": 580,
+          "direct": 686,
+          "fallback": 75,
+          "graded": 761,
+          "new_policy": false,
+          "policy_name": "Residual calibration · 1E9D",
+          "policy_ref": "policy-fc63a1e61e9d"
+        },
+        {
+          "correct": 580,
+          "direct": 704,
+          "fallback": 57,
+          "graded": 761,
+          "new_policy": false,
+          "policy_name": "Source-freshness ensemble · 5FE5",
+          "policy_ref": "policy-aaf5dea85fe5"
+        },
+        {
+          "correct": 579,
+          "direct": 37,
+          "fallback": 724,
+          "graded": 761,
+          "new_policy": false,
+          "policy_name": "ExtraTrees · 79EF",
+          "policy_ref": "policy-806c803379ef"
+        }
+      ]
+    },
+    {
+      "best_new_correct": 576,
+      "best_retained_correct": 580,
+      "complete_new_policies": 48,
+      "complete_retained_policies": 963,
+      "cutoff": "t30m",
+      "graded": 761,
+      "kalshi_correct": 577,
+      "market": "winner",
+      "missing": 140,
+      "new_minus_retained_correct": -4,
+      "new_policies_in_selected_five": 0,
+      "new_policy_above_retained_leader": false,
+      "official_finals": 901,
+      "population": "opposing_yes",
+      "top_five": [
+        {
+          "correct": 580,
+          "direct": 761,
+          "fallback": 0,
+          "graded": 761,
+          "new_policy": false,
+          "policy_name": "ExtraTrees · D0CE",
+          "policy_ref": "policy-0ca13b4dd0ce"
+        },
+        {
+          "correct": 580,
+          "direct": 65,
+          "fallback": 696,
+          "graded": 761,
+          "new_policy": false,
+          "policy_name": "ExtraTrees · 3F5B",
+          "policy_ref": "policy-b094e2793f5b"
+        },
+        {
+          "correct": 580,
+          "direct": 761,
+          "fallback": 0,
+          "graded": 761,
+          "new_policy": false,
+          "policy_name": "Forecast ensemble · 7096",
+          "policy_ref": "policy-af65e0cd7096"
+        },
+        {
+          "correct": 580,
+          "direct": 706,
+          "fallback": 55,
+          "graded": 761,
+          "new_policy": false,
+          "policy_name": "Source-freshness ensemble · 5FE5",
+          "policy_ref": "policy-aaf5dea85fe5"
+        },
+        {
+          "correct": 579,
+          "direct": 761,
+          "fallback": 0,
+          "graded": 761,
+          "new_policy": false,
+          "policy_name": "Gradient boosting · D666",
+          "policy_ref": "policy-d2728b71d666"
+        }
+      ]
+    },
+    {
+      "best_new_correct": 573,
+      "best_retained_correct": 581,
+      "complete_new_policies": 48,
+      "complete_retained_policies": 963,
+      "cutoff": "t45m",
+      "graded": 761,
+      "kalshi_correct": 576,
+      "market": "winner",
+      "missing": 140,
+      "new_minus_retained_correct": -8,
+      "new_policies_in_selected_five": 0,
+      "new_policy_above_retained_leader": false,
+      "official_finals": 901,
+      "population": "opposing_yes",
+      "top_five": [
+        {
+          "correct": 581,
+          "direct": 66,
+          "fallback": 695,
+          "graded": 761,
+          "new_policy": false,
+          "policy_name": "ExtraTrees · 3F5B",
+          "policy_ref": "policy-b094e2793f5b"
+        },
+        {
+          "correct": 580,
+          "direct": 761,
+          "fallback": 0,
+          "graded": 761,
+          "new_policy": false,
+          "policy_name": "ExtraTrees · D0CE",
+          "policy_ref": "policy-0ca13b4dd0ce"
+        },
+        {
+          "correct": 580,
+          "direct": 761,
+          "fallback": 0,
+          "graded": 761,
+          "new_policy": false,
+          "policy_name": "Forecast ensemble · 7096",
+          "policy_ref": "policy-af65e0cd7096"
+        },
+        {
+          "correct": 580,
+          "direct": 706,
+          "fallback": 55,
+          "graded": 761,
+          "new_policy": false,
+          "policy_name": "Source-freshness ensemble · 5FE5",
+          "policy_ref": "policy-aaf5dea85fe5"
+        },
+        {
+          "correct": 579,
+          "direct": 36,
+          "fallback": 725,
+          "graded": 761,
+          "new_policy": false,
+          "policy_name": "ExtraTrees · 79EF",
+          "policy_ref": "policy-806c803379ef"
+        }
+      ]
+    },
+    {
+      "best_new_correct": 529,
+      "best_retained_correct": 528,
+      "complete_new_policies": 48,
+      "complete_retained_policies": 963,
+      "cutoff": "t5d",
+      "graded": 695,
+      "kalshi_correct": 524,
+      "market": "winner",
+      "missing": 206,
+      "new_minus_retained_correct": 1,
+      "new_policies_in_selected_five": 1,
+      "new_policy_above_retained_leader": true,
+      "official_finals": 901,
+      "population": "opposing_yes",
+      "top_five": [
+        {
+          "correct": 529,
+          "direct": 547,
+          "fallback": 148,
+          "graded": 695,
+          "new_policy": true,
+          "policy_name": "Ridge regression · B42E",
+          "policy_ref": "policy-f9c28844b42e"
+        },
+        {
+          "correct": 528,
+          "direct": 547,
+          "fallback": 148,
+          "graded": 695,
+          "new_policy": false,
+          "policy_name": "ExtraTrees · BEFB",
+          "policy_ref": "policy-f8460f8bbefb"
+        },
+        {
+          "correct": 526,
+          "direct": 3,
+          "fallback": 692,
+          "graded": 695,
+          "new_policy": false,
+          "policy_name": "Score-distribution blend · AD06",
+          "policy_ref": "policy-2bf8382fad06"
+        },
+        {
+          "correct": 526,
+          "direct": 592,
+          "fallback": 103,
+          "graded": 695,
+          "new_policy": false,
+          "policy_name": "Local residual calibration · C2FD",
+          "policy_ref": "policy-62c87afbc2fd"
+        },
+        {
+          "correct": 526,
+          "direct": 681,
+          "fallback": 14,
+          "graded": 695,
+          "new_policy": false,
+          "policy_name": "ExtraTrees · 8415",
+          "policy_ref": "policy-c97fe22f8415"
+        }
+      ]
+    },
+    {
+      "best_new_correct": 578,
+      "best_retained_correct": 581,
+      "complete_new_policies": 48,
+      "complete_retained_policies": 963,
+      "cutoff": "t5m",
+      "graded": 762,
+      "kalshi_correct": 577,
+      "market": "winner",
+      "missing": 139,
+      "new_minus_retained_correct": -3,
+      "new_policies_in_selected_five": 0,
+      "new_policy_above_retained_leader": false,
+      "official_finals": 901,
+      "population": "opposing_yes",
+      "top_five": [
+        {
+          "correct": 581,
+          "direct": 67,
+          "fallback": 695,
+          "graded": 762,
+          "new_policy": false,
+          "policy_name": "ExtraTrees · 3F5B",
+          "policy_ref": "policy-b094e2793f5b"
+        },
+        {
+          "correct": 580,
+          "direct": 36,
+          "fallback": 726,
+          "graded": 762,
+          "new_policy": false,
+          "policy_name": "ExtraTrees · 79EF",
+          "policy_ref": "policy-806c803379ef"
+        },
+        {
+          "correct": 580,
+          "direct": 762,
+          "fallback": 0,
+          "graded": 762,
+          "new_policy": false,
+          "policy_name": "Forecast ensemble · 7096",
+          "policy_ref": "policy-af65e0cd7096"
+        },
+        {
+          "correct": 580,
+          "direct": 706,
+          "fallback": 56,
+          "graded": 762,
+          "new_policy": false,
+          "policy_name": "Source-freshness ensemble · 5FE5",
+          "policy_ref": "policy-aaf5dea85fe5"
+        },
+        {
+          "correct": 580,
+          "direct": 762,
+          "fallback": 0,
+          "graded": 762,
+          "new_policy": false,
+          "policy_name": "Gradient boosting · D666",
+          "policy_ref": "policy-d2728b71d666"
+        }
+      ]
+    },
+    {
+      "best_new_correct": 500,
+      "best_retained_correct": 524,
+      "complete_new_policies": 48,
+      "complete_retained_policies": 963,
+      "cutoff": "before15",
+      "graded": 901,
+      "kalshi_correct": 507,
+      "market": "spread",
+      "missing": 0,
+      "new_minus_retained_correct": -24,
+      "new_policies_in_selected_five": 0,
+      "new_policy_above_retained_leader": false,
+      "official_finals": 901,
+      "population": "primary",
+      "top_five": [
+        {
+          "correct": 524,
+          "direct": 901,
+          "fallback": 0,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "ExtraTrees · EA84",
+          "policy_ref": "policy-1be1e12aea84"
+        },
+        {
+          "correct": 517,
+          "direct": 901,
+          "fallback": 0,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "ExtraTrees · 7203",
+          "policy_ref": "policy-74cacf9d7203"
+        },
+        {
+          "correct": 514,
+          "direct": 901,
+          "fallback": 0,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "ExtraTrees · 924C",
+          "policy_ref": "policy-c422eca0924c"
+        },
+        {
+          "correct": 513,
+          "direct": 802,
+          "fallback": 99,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "Local residual calibration · 5534",
+          "policy_ref": "policy-c2476bf85534"
+        },
+        {
+          "correct": 513,
+          "direct": 802,
+          "fallback": 99,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "Local residual calibration · F196",
+          "policy_ref": "policy-7f096716f196"
+        }
+      ]
+    },
+    {
+      "best_new_correct": 480,
+      "best_retained_correct": 485,
+      "complete_new_policies": 48,
+      "complete_retained_policies": 964,
+      "cutoff": "before15",
+      "graded": 901,
+      "kalshi_correct": 454,
+      "market": "total",
+      "missing": 0,
+      "new_minus_retained_correct": -5,
+      "new_policies_in_selected_five": 0,
+      "new_policy_above_retained_leader": false,
+      "official_finals": 901,
+      "population": "primary",
+      "top_five": [
+        {
+          "correct": 485,
+          "direct": 802,
+          "fallback": 99,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "Earlier-settlement calibration · 2B6D",
+          "policy_ref": "policy-9c40591a2b6d"
+        },
+        {
+          "correct": 484,
+          "direct": 802,
+          "fallback": 99,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "Earlier-settlement calibration · 30E6",
+          "policy_ref": "policy-0d52435030e6"
+        },
+        {
+          "correct": 483,
+          "direct": 901,
+          "fallback": 0,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "Forecast ensemble · 7D6C",
+          "policy_ref": "policy-a6ea0abd7d6c"
+        },
+        {
+          "correct": 483,
+          "direct": 901,
+          "fallback": 0,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "Huber regression · E02F",
+          "policy_ref": "policy-f12151ede02f"
+        },
+        {
+          "correct": 483,
+          "direct": 802,
+          "fallback": 99,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "Earlier-settlement calibration · A1EC",
+          "policy_ref": "policy-48b213dda1ec"
+        }
+      ]
+    },
+    {
+      "best_new_correct": 645,
+      "best_retained_correct": 649,
+      "complete_new_policies": 48,
+      "complete_retained_policies": 963,
+      "cutoff": "before15",
+      "graded": 841,
+      "kalshi_correct": 646,
+      "market": "winner",
+      "missing": 60,
+      "new_minus_retained_correct": -4,
+      "new_policies_in_selected_five": 0,
+      "new_policy_above_retained_leader": false,
+      "official_finals": 901,
+      "population": "primary",
+      "top_five": [
+        {
+          "correct": 649,
+          "direct": 835,
+          "fallback": 6,
+          "graded": 841,
+          "new_policy": false,
+          "policy_name": "Pregame probability calibration · 1C22",
+          "policy_ref": "policy-bc1159c01c22"
+        },
+        {
+          "correct": 649,
+          "direct": 69,
+          "fallback": 772,
+          "graded": 841,
+          "new_policy": false,
+          "policy_name": "ExtraTrees · 3F5B",
+          "policy_ref": "policy-b094e2793f5b"
+        },
+        {
+          "correct": 648,
+          "direct": 723,
+          "fallback": 118,
+          "graded": 841,
+          "new_policy": false,
+          "policy_name": "Earlier-settlement calibration · A630",
+          "policy_ref": "policy-b35ca578a630"
+        },
+        {
+          "correct": 648,
+          "direct": 25,
+          "fallback": 816,
+          "graded": 841,
+          "new_policy": false,
+          "policy_name": "Score-distribution blend · 3681",
+          "policy_ref": "policy-7c911ffa3681"
+        },
+        {
+          "correct": 647,
+          "direct": 841,
+          "fallback": 0,
+          "graded": 841,
+          "new_policy": false,
+          "policy_name": "ExtraTrees · D0CE",
+          "policy_ref": "policy-0ca13b4dd0ce"
+        }
+      ]
+    },
+    {
+      "best_new_correct": 480,
+      "best_retained_correct": 497,
+      "complete_new_policies": 48,
+      "complete_retained_policies": 963,
+      "cutoff": "exact",
+      "graded": 895,
+      "kalshi_correct": 458,
+      "market": "spread",
+      "missing": 6,
+      "new_minus_retained_correct": -17,
+      "new_policies_in_selected_five": 0,
+      "new_policy_above_retained_leader": false,
+      "official_finals": 901,
+      "population": "primary",
+      "top_five": [
+        {
+          "correct": 497,
+          "direct": 895,
+          "fallback": 0,
+          "graded": 895,
+          "new_policy": false,
+          "policy_name": "ExtraTrees · 924C",
+          "policy_ref": "policy-c422eca0924c"
+        },
+        {
+          "correct": 493,
+          "direct": 895,
+          "fallback": 0,
+          "graded": 895,
+          "new_policy": false,
+          "policy_name": "ExtraTrees · 3CB3",
+          "policy_ref": "policy-3b5cb95e3cb3"
+        },
+        {
+          "correct": 493,
+          "direct": 895,
+          "fallback": 0,
+          "graded": 895,
+          "new_policy": false,
+          "policy_name": "ExtraTrees · 7203",
+          "policy_ref": "policy-74cacf9d7203"
+        },
+        {
+          "correct": 491,
+          "direct": 895,
+          "fallback": 0,
+          "graded": 895,
+          "new_policy": false,
+          "policy_name": "ExtraTrees · A98E",
+          "policy_ref": "policy-331327d4a98e"
+        },
+        {
+          "correct": 491,
+          "direct": 872,
+          "fallback": 23,
+          "graded": 895,
+          "new_policy": false,
+          "policy_name": "ExtraTrees · 26CA",
+          "policy_ref": "policy-b2ed1d1326ca"
+        }
+      ]
+    },
+    {
+      "best_new_correct": 471,
+      "best_retained_correct": 484,
+      "complete_new_policies": 48,
+      "complete_retained_policies": 964,
+      "cutoff": "exact",
+      "graded": 890,
+      "kalshi_correct": 443,
+      "market": "total",
+      "missing": 11,
+      "new_minus_retained_correct": -13,
+      "new_policies_in_selected_five": 0,
+      "new_policy_above_retained_leader": false,
+      "official_finals": 901,
+      "population": "primary",
+      "top_five": [
+        {
+          "correct": 484,
+          "direct": 791,
+          "fallback": 99,
+          "graded": 890,
+          "new_policy": false,
+          "policy_name": "ExtraTrees · 6413",
+          "policy_ref": "policy-4610e2576413"
+        },
+        {
+          "correct": 483,
+          "direct": 670,
+          "fallback": 220,
+          "graded": 890,
+          "new_policy": false,
+          "policy_name": "Score-distribution blend · B52B",
+          "policy_ref": "policy-a080de72b52b"
+        },
+        {
+          "correct": 481,
+          "direct": 791,
+          "fallback": 99,
+          "graded": 890,
+          "new_policy": false,
+          "policy_name": "ExtraTrees · 3F9B",
+          "policy_ref": "policy-5c1f2e093f9b"
+        },
+        {
+          "correct": 481,
+          "direct": 791,
+          "fallback": 99,
+          "graded": 890,
+          "new_policy": false,
+          "policy_name": "ExtraTrees · CE22",
+          "policy_ref": "policy-d1132252ce22"
+        },
+        {
+          "correct": 479,
+          "direct": 670,
+          "fallback": 220,
+          "graded": 890,
+          "new_policy": false,
+          "policy_name": "Score-distribution blend · F4CA",
+          "policy_ref": "policy-ddbe5ec2f4ca"
+        }
+      ]
+    },
+    {
+      "best_new_correct": 617,
+      "best_retained_correct": 621,
+      "complete_new_policies": 48,
+      "complete_retained_policies": 963,
+      "cutoff": "exact",
+      "graded": 814,
+      "kalshi_correct": 618,
+      "market": "winner",
+      "missing": 87,
+      "new_minus_retained_correct": -4,
+      "new_policies_in_selected_five": 0,
+      "new_policy_above_retained_leader": false,
+      "official_finals": 901,
+      "population": "primary",
+      "top_five": [
+        {
+          "correct": 621,
+          "direct": 41,
+          "fallback": 773,
+          "graded": 814,
+          "new_policy": false,
+          "policy_name": "ExtraTrees · 79EF",
+          "policy_ref": "policy-806c803379ef"
+        },
+        {
+          "correct": 621,
+          "direct": 809,
+          "fallback": 5,
+          "graded": 814,
+          "new_policy": false,
+          "policy_name": "Pregame probability calibration · 1C22",
+          "policy_ref": "policy-bc1159c01c22"
+        },
+        {
+          "correct": 621,
+          "direct": 735,
+          "fallback": 79,
+          "graded": 814,
+          "new_policy": false,
+          "policy_name": "Residual calibration · D3B1",
+          "policy_ref": "policy-153a7c32d3b1"
+        },
+        {
+          "correct": 620,
+          "direct": 75,
+          "fallback": 739,
+          "graded": 814,
+          "new_policy": false,
+          "policy_name": "ExtraTrees · 3F5B",
+          "policy_ref": "policy-b094e2793f5b"
+        },
+        {
+          "correct": 620,
+          "direct": 814,
+          "fallback": 0,
+          "graded": 814,
+          "new_policy": false,
+          "policy_name": "ExtraTrees · 24A3",
+          "policy_ref": "policy-47b8e29d24a3"
+        }
+      ]
+    },
+    {
+      "best_new_correct": 473,
+      "best_retained_correct": 498,
+      "complete_new_policies": 48,
+      "complete_retained_policies": 963,
+      "cutoff": "preferred15",
+      "graded": 901,
+      "kalshi_correct": 461,
+      "market": "spread",
+      "missing": 0,
+      "new_minus_retained_correct": -25,
+      "new_policies_in_selected_five": 0,
+      "new_policy_above_retained_leader": false,
+      "official_finals": 901,
+      "population": "primary",
+      "top_five": [
+        {
+          "correct": 498,
+          "direct": 901,
+          "fallback": 0,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "ExtraTrees · 924C",
+          "policy_ref": "policy-c422eca0924c"
+        },
+        {
+          "correct": 494,
+          "direct": 901,
+          "fallback": 0,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "ExtraTrees · 3CB3",
+          "policy_ref": "policy-3b5cb95e3cb3"
+        },
+        {
+          "correct": 494,
+          "direct": 901,
+          "fallback": 0,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "ExtraTrees · 7203",
+          "policy_ref": "policy-74cacf9d7203"
+        },
+        {
+          "correct": 492,
+          "direct": 901,
+          "fallback": 0,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "ExtraTrees · A98E",
+          "policy_ref": "policy-331327d4a98e"
+        },
+        {
+          "correct": 492,
+          "direct": 878,
+          "fallback": 23,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "ExtraTrees · 26CA",
+          "policy_ref": "policy-b2ed1d1326ca"
+        }
+      ]
+    },
+    {
+      "best_new_correct": 476,
+      "best_retained_correct": 489,
+      "complete_new_policies": 48,
+      "complete_retained_policies": 964,
+      "cutoff": "preferred15",
+      "graded": 901,
+      "kalshi_correct": 447,
+      "market": "total",
+      "missing": 0,
+      "new_minus_retained_correct": -13,
+      "new_policies_in_selected_five": 0,
+      "new_policy_above_retained_leader": false,
+      "official_finals": 901,
+      "population": "primary",
+      "top_five": [
+        {
+          "correct": 489,
+          "direct": 675,
+          "fallback": 226,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "Score-distribution blend · B52B",
+          "policy_ref": "policy-a080de72b52b"
+        },
+        {
+          "correct": 486,
+          "direct": 802,
+          "fallback": 99,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "ExtraTrees · 6413",
+          "policy_ref": "policy-4610e2576413"
+        },
+        {
+          "correct": 483,
+          "direct": 901,
+          "fallback": 0,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "Neural network · 304A",
+          "policy_ref": "policy-9d655666304a"
+        },
+        {
+          "correct": 482,
+          "direct": 675,
+          "fallback": 226,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "Score-distribution blend · F4CA",
+          "policy_ref": "policy-ddbe5ec2f4ca"
+        },
+        {
+          "correct": 482,
+          "direct": 901,
+          "fallback": 0,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "Score-distribution blend · CF83",
+          "policy_ref": "policy-8837cca5cf83"
+        }
+      ]
+    },
+    {
+      "best_new_correct": 651,
+      "best_retained_correct": 655,
+      "complete_new_policies": 48,
+      "complete_retained_policies": 963,
+      "cutoff": "preferred15",
+      "graded": 850,
+      "kalshi_correct": 652,
+      "market": "winner",
+      "missing": 51,
+      "new_minus_retained_correct": -4,
+      "new_policies_in_selected_five": 0,
+      "new_policy_above_retained_leader": false,
+      "official_finals": 901,
+      "population": "primary",
+      "top_five": [
+        {
+          "correct": 655,
+          "direct": 41,
+          "fallback": 809,
+          "graded": 850,
+          "new_policy": false,
+          "policy_name": "ExtraTrees · 79EF",
+          "policy_ref": "policy-806c803379ef"
+        },
+        {
+          "correct": 655,
+          "direct": 844,
+          "fallback": 6,
+          "graded": 850,
+          "new_policy": false,
+          "policy_name": "Pregame probability calibration · 1C22",
+          "policy_ref": "policy-bc1159c01c22"
+        },
+        {
+          "correct": 654,
+          "direct": 75,
+          "fallback": 775,
+          "graded": 850,
+          "new_policy": false,
+          "policy_name": "ExtraTrees · 3F5B",
+          "policy_ref": "policy-b094e2793f5b"
+        },
+        {
+          "correct": 654,
+          "direct": 850,
+          "fallback": 0,
+          "graded": 850,
+          "new_policy": false,
+          "policy_name": "ExtraTrees · 24A3",
+          "policy_ref": "policy-47b8e29d24a3"
+        },
+        {
+          "correct": 654,
+          "direct": 758,
+          "fallback": 92,
+          "graded": 850,
+          "new_policy": false,
+          "policy_name": "Residual calibration · D3B1",
+          "policy_ref": "policy-153a7c32d3b1"
+        }
+      ]
+    },
+    {
+      "best_new_correct": 502,
+      "best_retained_correct": 507,
+      "complete_new_policies": 48,
+      "complete_retained_policies": 963,
+      "cutoff": "t1d",
+      "graded": 901,
+      "kalshi_correct": 483,
+      "market": "spread",
+      "missing": 0,
+      "new_minus_retained_correct": -5,
+      "new_policies_in_selected_five": 0,
+      "new_policy_above_retained_leader": false,
+      "official_finals": 901,
+      "population": "primary",
+      "top_five": [
+        {
+          "correct": 507,
+          "direct": 802,
+          "fallback": 99,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "Residual calibration · 6F3A",
+          "policy_ref": "policy-926ec8d96f3a"
+        },
+        {
+          "correct": 506,
+          "direct": 802,
+          "fallback": 99,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "Residual calibration · 1C2F",
+          "policy_ref": "policy-95846d9b1c2f"
+        },
+        {
+          "correct": 503,
+          "direct": 388,
+          "fallback": 513,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "Score-distribution blend · D238",
+          "policy_ref": "policy-d94f1f43d238"
+        },
+        {
+          "correct": 503,
+          "direct": 388,
+          "fallback": 513,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "Score-distribution blend · BD0E",
+          "policy_ref": "policy-c8241224bd0e"
+        },
+        {
+          "correct": 502,
+          "direct": 582,
+          "fallback": 319,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "Forecast ensemble · 50F9",
+          "policy_ref": "policy-eca6f01950f9"
+        }
+      ]
+    },
+    {
+      "best_new_correct": 480,
+      "best_retained_correct": 494,
+      "complete_new_policies": 48,
+      "complete_retained_policies": 964,
+      "cutoff": "t1d",
+      "graded": 901,
+      "kalshi_correct": 467,
+      "market": "total",
+      "missing": 0,
+      "new_minus_retained_correct": -14,
+      "new_policies_in_selected_five": 0,
+      "new_policy_above_retained_leader": false,
+      "official_finals": 901,
+      "population": "primary",
+      "top_five": [
+        {
+          "correct": 494,
+          "direct": 802,
+          "fallback": 99,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "Local residual calibration · 7878",
+          "policy_ref": "policy-414772487878"
+        },
+        {
+          "correct": 492,
+          "direct": 802,
+          "fallback": 99,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "Local residual calibration · 3B03",
+          "policy_ref": "policy-5b5cabca3b03"
+        },
+        {
+          "correct": 490,
+          "direct": 892,
+          "fallback": 9,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "Score-distribution blend · 417B",
+          "policy_ref": "policy-c317d933417b"
+        },
+        {
+          "correct": 489,
+          "direct": 802,
+          "fallback": 99,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "Local residual calibration · 90FC",
+          "policy_ref": "policy-0a4badee90fc"
+        },
+        {
+          "correct": 487,
+          "direct": 793,
+          "fallback": 108,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "Earlier-settlement calibration · C150",
+          "policy_ref": "policy-96955271c150"
+        }
+      ]
+    },
+    {
+      "best_new_correct": 637,
+      "best_retained_correct": 645,
+      "complete_new_policies": 48,
+      "complete_retained_policies": 963,
+      "cutoff": "t1d",
+      "graded": 838,
+      "kalshi_correct": 637,
+      "market": "winner",
+      "missing": 63,
+      "new_minus_retained_correct": -8,
+      "new_policies_in_selected_five": 0,
+      "new_policy_above_retained_leader": false,
+      "official_finals": 901,
+      "population": "primary",
+      "top_five": [
+        {
+          "correct": 645,
+          "direct": 66,
+          "fallback": 772,
+          "graded": 838,
+          "new_policy": false,
+          "policy_name": "Ridge regression · 21AF",
+          "policy_ref": "policy-596a03b621af"
+        },
+        {
+          "correct": 645,
+          "direct": 66,
+          "fallback": 772,
+          "graded": 838,
+          "new_policy": false,
+          "policy_name": "ExtraTrees · 3F5B",
+          "policy_ref": "policy-b094e2793f5b"
+        },
+        {
+          "correct": 645,
+          "direct": 66,
+          "fallback": 772,
+          "graded": 838,
+          "new_policy": false,
+          "policy_name": "Ridge regression · C158",
+          "policy_ref": "policy-3f106457c158"
+        },
+        {
+          "correct": 644,
+          "direct": 66,
+          "fallback": 772,
+          "graded": 838,
+          "new_policy": false,
+          "policy_name": "Ridge regression · FB3F",
+          "policy_ref": "policy-299b856ffb3f"
+        },
+        {
+          "correct": 644,
+          "direct": 831,
+          "fallback": 7,
+          "graded": 838,
+          "new_policy": false,
+          "policy_name": "Ridge regression · 5719",
+          "policy_ref": "policy-511f325f5719"
+        }
+      ]
+    },
+    {
+      "best_new_correct": 522,
+      "best_retained_correct": 525,
+      "complete_new_policies": 48,
+      "complete_retained_policies": 963,
+      "cutoff": "t1h",
+      "graded": 901,
+      "kalshi_correct": 515,
+      "market": "spread",
+      "missing": 0,
+      "new_minus_retained_correct": -3,
+      "new_policies_in_selected_five": 1,
+      "new_policy_above_retained_leader": false,
+      "official_finals": 901,
+      "population": "primary",
+      "top_five": [
+        {
+          "correct": 525,
+          "direct": 387,
+          "fallback": 514,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "Score-distribution blend · B7A8",
+          "policy_ref": "policy-7a0d22e0b7a8"
+        },
+        {
+          "correct": 523,
+          "direct": 899,
+          "fallback": 2,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "ExtraTrees · 7203",
+          "policy_ref": "policy-74cacf9d7203"
+        },
+        {
+          "correct": 522,
+          "direct": 387,
+          "fallback": 514,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "Score-distribution blend · 2753",
+          "policy_ref": "policy-195d09fa2753"
+        },
+        {
+          "correct": 522,
+          "direct": 156,
+          "fallback": 745,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "Score-distribution blend · 7402",
+          "policy_ref": "policy-061568d27402"
+        },
+        {
+          "correct": 522,
+          "direct": 802,
+          "fallback": 99,
+          "graded": 901,
+          "new_policy": true,
+          "policy_name": "ExtraTrees · 36D4",
+          "policy_ref": "policy-f52a550636d4"
+        }
+      ]
+    },
+    {
+      "best_new_correct": 472,
+      "best_retained_correct": 499,
+      "complete_new_policies": 48,
+      "complete_retained_policies": 964,
+      "cutoff": "t1h",
+      "graded": 901,
+      "kalshi_correct": 470,
+      "market": "total",
+      "missing": 0,
+      "new_minus_retained_correct": -27,
+      "new_policies_in_selected_five": 0,
+      "new_policy_above_retained_leader": false,
+      "official_finals": 901,
+      "population": "primary",
+      "top_five": [
+        {
+          "correct": 499,
+          "direct": 900,
+          "fallback": 1,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "Ridge regression · B7C8",
+          "policy_ref": "policy-2eedc4cab7c8"
+        },
+        {
+          "correct": 496,
+          "direct": 900,
+          "fallback": 1,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "Ridge regression · 471D",
+          "policy_ref": "policy-1ca02c70471d"
+        },
+        {
+          "correct": 494,
+          "direct": 900,
+          "fallback": 1,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "Ridge regression · 2679",
+          "policy_ref": "policy-9f4ae84d2679"
+        },
+        {
+          "correct": 492,
+          "direct": 538,
+          "fallback": 363,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "Score-distribution blend · 3442",
+          "policy_ref": "policy-80008b593442"
+        },
+        {
+          "correct": 491,
+          "direct": 899,
+          "fallback": 2,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "Score-distribution blend · CF83",
+          "policy_ref": "policy-8837cca5cf83"
+        }
+      ]
+    },
+    {
+      "best_new_correct": 646,
+      "best_retained_correct": 650,
+      "complete_new_policies": 48,
+      "complete_retained_policies": 963,
+      "cutoff": "t1h",
+      "graded": 841,
+      "kalshi_correct": 644,
+      "market": "winner",
+      "missing": 60,
+      "new_minus_retained_correct": -4,
+      "new_policies_in_selected_five": 0,
+      "new_policy_above_retained_leader": false,
+      "official_finals": 901,
+      "population": "primary",
+      "top_five": [
+        {
+          "correct": 650,
+          "direct": 27,
+          "fallback": 814,
+          "graded": 841,
+          "new_policy": false,
+          "policy_name": "Score-distribution blend · 3681",
+          "policy_ref": "policy-7c911ffa3681"
+        },
+        {
+          "correct": 649,
+          "direct": 835,
+          "fallback": 6,
+          "graded": 841,
+          "new_policy": false,
+          "policy_name": "Pregame probability calibration · 1C22",
+          "policy_ref": "policy-bc1159c01c22"
+        },
+        {
+          "correct": 649,
+          "direct": 27,
+          "fallback": 814,
+          "graded": 841,
+          "new_policy": false,
+          "policy_name": "Score-distribution blend · 703C",
+          "policy_ref": "policy-6c5ac145703c"
+        },
+        {
+          "correct": 649,
+          "direct": 27,
+          "fallback": 814,
+          "graded": 841,
+          "new_policy": false,
+          "policy_name": "Score-distribution blend · 5FFC",
+          "policy_ref": "policy-c5ecbdb45ffc"
+        },
+        {
+          "correct": 649,
+          "direct": 27,
+          "fallback": 814,
+          "graded": 841,
+          "new_policy": false,
+          "policy_name": "Score-distribution blend · 63C8",
+          "policy_ref": "policy-4d157c5863c8"
+        }
+      ]
+    },
+    {
+      "best_new_correct": 502,
+      "best_retained_correct": 516,
+      "complete_new_policies": 48,
+      "complete_retained_policies": 963,
+      "cutoff": "t30m",
+      "graded": 901,
+      "kalshi_correct": 504,
+      "market": "spread",
+      "missing": 0,
+      "new_minus_retained_correct": -14,
+      "new_policies_in_selected_five": 0,
+      "new_policy_above_retained_leader": false,
+      "official_finals": 901,
+      "population": "primary",
+      "top_five": [
+        {
+          "correct": 516,
+          "direct": 901,
+          "fallback": 0,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "ExtraTrees · EA84",
+          "policy_ref": "policy-1be1e12aea84"
+        },
+        {
+          "correct": 515,
+          "direct": 901,
+          "fallback": 0,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "ExtraTrees · 7203",
+          "policy_ref": "policy-74cacf9d7203"
+        },
+        {
+          "correct": 514,
+          "direct": 393,
+          "fallback": 508,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "Score-distribution blend · 2753",
+          "policy_ref": "policy-195d09fa2753"
+        },
+        {
+          "correct": 513,
+          "direct": 393,
+          "fallback": 508,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "ExtraTrees · BFE1",
+          "policy_ref": "policy-9ff1fb85bfe1"
+        },
+        {
+          "correct": 512,
+          "direct": 901,
+          "fallback": 0,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "ExtraTrees · 924C",
+          "policy_ref": "policy-c422eca0924c"
+        }
+      ]
+    },
+    {
+      "best_new_correct": 468,
+      "best_retained_correct": 487,
+      "complete_new_policies": 48,
+      "complete_retained_policies": 964,
+      "cutoff": "t30m",
+      "graded": 901,
+      "kalshi_correct": 459,
+      "market": "total",
+      "missing": 0,
+      "new_minus_retained_correct": -19,
+      "new_policies_in_selected_five": 0,
+      "new_policy_above_retained_leader": false,
+      "official_finals": 901,
+      "population": "primary",
+      "top_five": [
+        {
+          "correct": 487,
+          "direct": 802,
+          "fallback": 99,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "Earlier-settlement calibration · 30E6",
+          "policy_ref": "policy-0d52435030e6"
+        },
+        {
+          "correct": 486,
+          "direct": 802,
+          "fallback": 99,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "Earlier-settlement calibration · 2B6D",
+          "policy_ref": "policy-9c40591a2b6d"
+        },
+        {
+          "correct": 485,
+          "direct": 901,
+          "fallback": 0,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "Forecast ensemble · C222",
+          "policy_ref": "policy-426dd25fc222"
+        },
+        {
+          "correct": 485,
+          "direct": 901,
+          "fallback": 0,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "Ridge regression · 9DE6",
+          "policy_ref": "policy-4075d1649de6"
+        },
+        {
+          "correct": 485,
+          "direct": 901,
+          "fallback": 0,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "Neural network · 304A",
+          "policy_ref": "policy-9d655666304a"
+        }
+      ]
+    },
+    {
+      "best_new_correct": 645,
+      "best_retained_correct": 649,
+      "complete_new_policies": 48,
+      "complete_retained_policies": 963,
+      "cutoff": "t30m",
+      "graded": 841,
+      "kalshi_correct": 646,
+      "market": "winner",
+      "missing": 60,
+      "new_minus_retained_correct": -4,
+      "new_policies_in_selected_five": 0,
+      "new_policy_above_retained_leader": false,
+      "official_finals": 901,
+      "population": "primary",
+      "top_five": [
+        {
+          "correct": 649,
+          "direct": 835,
+          "fallback": 6,
+          "graded": 841,
+          "new_policy": false,
+          "policy_name": "Pregame probability calibration · 1C22",
+          "policy_ref": "policy-bc1159c01c22"
+        },
+        {
+          "correct": 649,
+          "direct": 69,
+          "fallback": 772,
+          "graded": 841,
+          "new_policy": false,
+          "policy_name": "ExtraTrees · 3F5B",
+          "policy_ref": "policy-b094e2793f5b"
+        },
+        {
+          "correct": 648,
+          "direct": 724,
+          "fallback": 117,
+          "graded": 841,
+          "new_policy": false,
+          "policy_name": "Earlier-settlement calibration · A630",
+          "policy_ref": "policy-b35ca578a630"
+        },
+        {
+          "correct": 648,
+          "direct": 25,
+          "fallback": 816,
+          "graded": 841,
+          "new_policy": false,
+          "policy_name": "Score-distribution blend · 3681",
+          "policy_ref": "policy-7c911ffa3681"
+        },
+        {
+          "correct": 647,
+          "direct": 841,
+          "fallback": 0,
+          "graded": 841,
+          "new_policy": false,
+          "policy_name": "ExtraTrees · D0CE",
+          "policy_ref": "policy-0ca13b4dd0ce"
+        }
+      ]
+    },
+    {
+      "best_new_correct": 504,
+      "best_retained_correct": 517,
+      "complete_new_policies": 48,
+      "complete_retained_policies": 963,
+      "cutoff": "t45m",
+      "graded": 901,
+      "kalshi_correct": 499,
+      "market": "spread",
+      "missing": 0,
+      "new_minus_retained_correct": -13,
+      "new_policies_in_selected_five": 0,
+      "new_policy_above_retained_leader": false,
+      "official_finals": 901,
+      "population": "primary",
+      "top_five": [
+        {
+          "correct": 517,
+          "direct": 901,
+          "fallback": 0,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "ExtraTrees · 7203",
+          "policy_ref": "policy-74cacf9d7203"
+        },
+        {
+          "correct": 515,
+          "direct": 901,
+          "fallback": 0,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "ExtraTrees · 924C",
+          "policy_ref": "policy-c422eca0924c"
+        },
+        {
+          "correct": 514,
+          "direct": 901,
+          "fallback": 0,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "ExtraTrees · EA84",
+          "policy_ref": "policy-1be1e12aea84"
+        },
+        {
+          "correct": 512,
+          "direct": 802,
+          "fallback": 99,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "Local residual calibration · 3B03",
+          "policy_ref": "policy-5b5cabca3b03"
+        },
+        {
+          "correct": 512,
+          "direct": 802,
+          "fallback": 99,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "Local residual calibration · 7878",
+          "policy_ref": "policy-414772487878"
+        }
+      ]
+    },
+    {
+      "best_new_correct": 466,
+      "best_retained_correct": 485,
+      "complete_new_policies": 48,
+      "complete_retained_policies": 964,
+      "cutoff": "t45m",
+      "graded": 901,
+      "kalshi_correct": 459,
+      "market": "total",
+      "missing": 0,
+      "new_minus_retained_correct": -19,
+      "new_policies_in_selected_five": 0,
+      "new_policy_above_retained_leader": false,
+      "official_finals": 901,
+      "population": "primary",
+      "top_five": [
+        {
+          "correct": 485,
+          "direct": 802,
+          "fallback": 99,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "Earlier-settlement calibration · 2B6D",
+          "policy_ref": "policy-9c40591a2b6d"
+        },
+        {
+          "correct": 484,
+          "direct": 802,
+          "fallback": 99,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "Earlier-settlement calibration · 30E6",
+          "policy_ref": "policy-0d52435030e6"
+        },
+        {
+          "correct": 483,
+          "direct": 802,
+          "fallback": 99,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "Earlier-settlement calibration · A1EC",
+          "policy_ref": "policy-48b213dda1ec"
+        },
+        {
+          "correct": 483,
+          "direct": 901,
+          "fallback": 0,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "Quote-age blend · E692",
+          "policy_ref": "policy-ffdc591fe692"
+        },
+        {
+          "correct": 483,
+          "direct": 901,
+          "fallback": 0,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "Neural network · 304A",
+          "policy_ref": "policy-9d655666304a"
+        }
+      ]
+    },
+    {
+      "best_new_correct": 646,
+      "best_retained_correct": 650,
+      "complete_new_policies": 48,
+      "complete_retained_policies": 963,
+      "cutoff": "t45m",
+      "graded": 841,
+      "kalshi_correct": 644,
+      "market": "winner",
+      "missing": 60,
+      "new_minus_retained_correct": -4,
+      "new_policies_in_selected_five": 0,
+      "new_policy_above_retained_leader": false,
+      "official_finals": 901,
+      "population": "primary",
+      "top_five": [
+        {
+          "correct": 650,
+          "direct": 27,
+          "fallback": 814,
+          "graded": 841,
+          "new_policy": false,
+          "policy_name": "Score-distribution blend · 3681",
+          "policy_ref": "policy-7c911ffa3681"
+        },
+        {
+          "correct": 649,
+          "direct": 835,
+          "fallback": 6,
+          "graded": 841,
+          "new_policy": false,
+          "policy_name": "Pregame probability calibration · 1C22",
+          "policy_ref": "policy-bc1159c01c22"
+        },
+        {
+          "correct": 649,
+          "direct": 27,
+          "fallback": 814,
+          "graded": 841,
+          "new_policy": false,
+          "policy_name": "Score-distribution blend · 703C",
+          "policy_ref": "policy-6c5ac145703c"
+        },
+        {
+          "correct": 649,
+          "direct": 27,
+          "fallback": 814,
+          "graded": 841,
+          "new_policy": false,
+          "policy_name": "Score-distribution blend · 5FFC",
+          "policy_ref": "policy-c5ecbdb45ffc"
+        },
+        {
+          "correct": 649,
+          "direct": 27,
+          "fallback": 814,
+          "graded": 841,
+          "new_policy": false,
+          "policy_name": "Score-distribution blend · 63C8",
+          "policy_ref": "policy-4d157c5863c8"
+        }
+      ]
+    },
+    {
+      "best_new_correct": 312,
+      "best_retained_correct": 322,
+      "complete_new_policies": 48,
+      "complete_retained_policies": 963,
+      "cutoff": "t5d",
+      "graded": 565,
+      "kalshi_correct": 295,
+      "market": "spread",
+      "missing": 336,
+      "new_minus_retained_correct": -10,
+      "new_policies_in_selected_five": 0,
+      "new_policy_above_retained_leader": false,
+      "official_finals": 901,
+      "population": "primary",
+      "top_five": [
+        {
+          "correct": 322,
+          "direct": 565,
+          "fallback": 0,
+          "graded": 565,
+          "new_policy": false,
+          "policy_name": "Forecast ensemble · 54BE",
+          "policy_ref": "policy-023d4a1254be"
+        },
+        {
+          "correct": 320,
+          "direct": 565,
+          "fallback": 0,
+          "graded": 565,
+          "new_policy": false,
+          "policy_name": "Ridge regression · 2929",
+          "policy_ref": "policy-30b545452929"
+        },
+        {
+          "correct": 320,
+          "direct": 565,
+          "fallback": 0,
+          "graded": 565,
+          "new_policy": false,
+          "policy_name": "Forecast ensemble · A2DE",
+          "policy_ref": "policy-d6b10a4aa2de"
+        },
+        {
+          "correct": 318,
+          "direct": 565,
+          "fallback": 0,
+          "graded": 565,
+          "new_policy": false,
+          "policy_name": "Forecast ensemble · 01ED",
+          "policy_ref": "policy-bd0508b801ed"
+        },
+        {
+          "correct": 317,
+          "direct": 565,
+          "fallback": 0,
+          "graded": 565,
+          "new_policy": false,
+          "policy_name": "Forecast ensemble · A0EA",
+          "policy_ref": "policy-8f696c2ca0ea"
+        }
+      ]
+    },
+    {
+      "best_new_correct": 363,
+      "best_retained_correct": 363,
+      "complete_new_policies": 48,
+      "complete_retained_policies": 964,
+      "cutoff": "t5d",
+      "graded": 665,
+      "kalshi_correct": 320,
+      "market": "total",
+      "missing": 236,
+      "new_minus_retained_correct": 0,
+      "new_policies_in_selected_five": 2,
+      "new_policy_above_retained_leader": false,
+      "official_finals": 901,
+      "population": "primary",
+      "top_five": [
+        {
+          "correct": 363,
+          "direct": 530,
+          "fallback": 135,
+          "graded": 665,
+          "new_policy": false,
+          "policy_name": "Gradient boosting · 6FCE",
+          "policy_ref": "policy-081a099d6fce"
+        },
+        {
+          "correct": 363,
+          "direct": 530,
+          "fallback": 135,
+          "graded": 665,
+          "new_policy": false,
+          "policy_name": "ExtraTrees · C4E1",
+          "policy_ref": "policy-3bf17217c4e1"
+        },
+        {
+          "correct": 363,
+          "direct": 530,
+          "fallback": 135,
+          "graded": 665,
+          "new_policy": true,
+          "policy_name": "ExtraTrees · 9116",
+          "policy_ref": "policy-4c47cfa89116"
+        },
+        {
+          "correct": 361,
+          "direct": 530,
+          "fallback": 135,
+          "graded": 665,
+          "new_policy": true,
+          "policy_name": "Gradient boosting · FB3E",
+          "policy_ref": "policy-3062b513fb3e"
+        },
+        {
+          "correct": 360,
+          "direct": 530,
+          "fallback": 135,
+          "graded": 665,
+          "new_policy": false,
+          "policy_name": "Gradient boosting · 1876",
+          "policy_ref": "policy-467a5e271876"
+        }
+      ]
+    },
+    {
+      "best_new_correct": null,
+      "best_retained_correct": null,
+      "complete_new_policies": 48,
+      "complete_retained_policies": 976,
+      "cutoff": "t5d",
+      "graded": 0,
+      "kalshi_correct": 0,
+      "market": "winner",
+      "missing": 901,
+      "new_minus_retained_correct": null,
+      "new_policies_in_selected_five": 0,
+      "new_policy_above_retained_leader": false,
+      "official_finals": 901,
+      "population": "primary",
+      "top_five": []
+    },
+    {
+      "best_new_correct": 469,
+      "best_retained_correct": 497,
+      "complete_new_policies": 48,
+      "complete_retained_policies": 963,
+      "cutoff": "t5m",
+      "graded": 901,
+      "kalshi_correct": 461,
+      "market": "spread",
+      "missing": 0,
+      "new_minus_retained_correct": -28,
+      "new_policies_in_selected_five": 0,
+      "new_policy_above_retained_leader": false,
+      "official_finals": 901,
+      "population": "primary",
+      "top_five": [
+        {
+          "correct": 497,
+          "direct": 901,
+          "fallback": 0,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "ExtraTrees · 7203",
+          "policy_ref": "policy-74cacf9d7203"
+        },
+        {
+          "correct": 496,
+          "direct": 901,
+          "fallback": 0,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "ExtraTrees · 924C",
+          "policy_ref": "policy-c422eca0924c"
+        },
+        {
+          "correct": 492,
+          "direct": 901,
+          "fallback": 0,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "ExtraTrees · 3CB3",
+          "policy_ref": "policy-3b5cb95e3cb3"
+        },
+        {
+          "correct": 491,
+          "direct": 883,
+          "fallback": 18,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "ExtraTrees · 26CA",
+          "policy_ref": "policy-b2ed1d1326ca"
+        },
+        {
+          "correct": 490,
+          "direct": 901,
+          "fallback": 0,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "ExtraTrees · A98E",
+          "policy_ref": "policy-331327d4a98e"
+        }
+      ]
+    },
+    {
+      "best_new_correct": 474,
+      "best_retained_correct": 480,
+      "complete_new_policies": 48,
+      "complete_retained_policies": 964,
+      "cutoff": "t5m",
+      "graded": 901,
+      "kalshi_correct": 448,
+      "market": "total",
+      "missing": 0,
+      "new_minus_retained_correct": -6,
+      "new_policies_in_selected_five": 0,
+      "new_policy_above_retained_leader": false,
+      "official_finals": 901,
+      "population": "primary",
+      "top_five": [
+        {
+          "correct": 480,
+          "direct": 901,
+          "fallback": 0,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "Score-distribution blend · CF83",
+          "policy_ref": "policy-8837cca5cf83"
+        },
+        {
+          "correct": 479,
+          "direct": 901,
+          "fallback": 0,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "Neural network · CC9F",
+          "policy_ref": "policy-42588d5bcc9f"
+        },
+        {
+          "correct": 478,
+          "direct": 901,
+          "fallback": 0,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "Neural network · CD01",
+          "policy_ref": "policy-a84b59f7cd01"
+        },
+        {
+          "correct": 478,
+          "direct": 901,
+          "fallback": 0,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "Neural network · 304A",
+          "policy_ref": "policy-9d655666304a"
+        },
+        {
+          "correct": 477,
+          "direct": 901,
+          "fallback": 0,
+          "graded": 901,
+          "new_policy": false,
+          "policy_name": "Neural network · 14B9",
+          "policy_ref": "policy-0d52828c14b9"
+        }
+      ]
+    },
+    {
+      "best_new_correct": 653,
+      "best_retained_correct": 657,
+      "complete_new_policies": 48,
+      "complete_retained_policies": 963,
+      "cutoff": "t5m",
+      "graded": 852,
+      "kalshi_correct": 654,
+      "market": "winner",
+      "missing": 49,
+      "new_minus_retained_correct": -4,
+      "new_policies_in_selected_five": 0,
+      "new_policy_above_retained_leader": false,
+      "official_finals": 901,
+      "population": "primary",
+      "top_five": [
+        {
+          "correct": 657,
+          "direct": 41,
+          "fallback": 811,
+          "graded": 852,
+          "new_policy": false,
+          "policy_name": "ExtraTrees · 79EF",
+          "policy_ref": "policy-806c803379ef"
+        },
+        {
+          "correct": 657,
+          "direct": 844,
+          "fallback": 8,
+          "graded": 852,
+          "new_policy": false,
+          "policy_name": "Pregame probability calibration · 1C22",
+          "policy_ref": "policy-bc1159c01c22"
+        },
+        {
+          "correct": 656,
+          "direct": 75,
+          "fallback": 777,
+          "graded": 852,
+          "new_policy": false,
+          "policy_name": "ExtraTrees · 3F5B",
+          "policy_ref": "policy-b094e2793f5b"
+        },
+        {
+          "correct": 656,
+          "direct": 852,
+          "fallback": 0,
+          "graded": 852,
+          "new_policy": false,
+          "policy_name": "ExtraTrees · 24A3",
+          "policy_ref": "policy-47b8e29d24a3"
+        },
+        {
+          "correct": 656,
+          "direct": 760,
+          "fallback": 92,
+          "graded": 852,
+          "new_policy": false,
+          "policy_name": "Residual calibration · D3B1",
+          "policy_ref": "policy-153a7c32d3b1"
+        }
+      ]
+    }
+  ],
+  "panels_with_new_top_five": 4,
+  "primary_head_improvements": 0,
+  "registered_new": 48,
+  "registered_prior": 976,
+  "registered_total": 1024,
+  "registry_sha256": "cc14ebc8f7ff3b9a53c4a85ef87e835122c9ab38156ab834deeaaad5f6e89637",
+  "same_targets_for_all_policies": true,
+  "schema": "fbs.v193.public-current-fixed-study-comparison.v1",
+  "selection_exposed": true,
+  "target_manifest_sha256": "9f06b641c15afd5c3f97391527f3034c8891ecd4d507ef502e0669d6acaca2fb"
+}
