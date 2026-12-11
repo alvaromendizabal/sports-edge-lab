@@ -1,0 +1,26 @@
+# NFL · Janus Forecast V17
+
+**Own only this competition.** Resume the existing project and its latest verified work. The owner alone launches the scientific production main. Your public destination is [nfl.janusforecast.com](https://nfl.janusforecast.com/), with the matching GitHub edition in `docs/nfl/v17/`. Confirm the [deployment state and evidence](../status.md) first.
+
+Read and apply the [master directive](../master.md), [markets](../markets.md), [full coverage](../coverage.md), [model selection](../models.md), [frontier studies](../frontier.md), [dashboard](../dashboard.md), [execution](../execution.md) and [acceptance checks](../acceptance.md). Keep the [V16 owner](../../v16/nfl/owner.md) as dated provenance. Authenticate current production and newer checkpoints before choosing a release.
+
+## Assignment
+
+Include every regular-season and playoff game, even in the next calendar year. Keep ties, flex schedules, international and neutral-site games, postseason slots and genuine issue receipts. Separate the native same-ticker winner, opposing-team YES, score-only winner and official tie. Maintain the original weekly election, locked before the first deadline, even if a later re-election would improve the score.
+
+Recover the most recent authenticated V16 production supplement ahead of any older dashboard. Preserve the 194-final pricing review, source-clock audit, 648 earlier-only election rows and storage guard. Reprice original and reversed totals on each common target. Explain changes in direct versus fallback use. Prioritize five-day native winner and earlier lines for the remaining five-day spread/total holes. Audit the schedule and precise strike before assigning improvement to a model.
+
+Test quarterback and offensive line continuity, snap-weighted availability, pressure, coverage, opponent strength, drive efficiency, explosive plays, situation-adjusted pace, wind and travel under publication clocks. Falsify late injury and weather signals with delayed releases and test team reversal. Compare saved score laws with a possession model and a market-residual model. Verify that any uplift survives market removal and the same-game weekly lock.
+
+**Circa stays independent.** Use actual contest lines, published contest cutoff and grading rules. Rank eligible distinct games by P(cover) + 0.5 × P(push), break ties by stable fixture ID, select five where possible and report shortages. Preserve its own receipt, push half-credit, denominator and pending grades. Keep the T−5d and T−1d ranked forecast lists separate from Circa and from the five model roles.
+
+## Nonnegotiable outputs
+
+- Use **2026** as the current season, including postseason. Use 2020 onward, held 2024 and 2025 for chronological validation. Keep current outcomes out of canonical selection. Show season-selected replays, earlier-only locks and independent forward records separately. Seek 70% winner, 70% spread and 70% total accuracy independently.
+- Use The Odds API sport key `americanfootball_nfl` with Kalshi, Polymarket US, regular DraftKings Sportsbook and regular FanDuel Sportsbook. Use native exchange evidence for identity and settlement. No prediction products under the two sportsbook brands. Keep distinct questions and real clocks.
+- Enumerate every completed and upcoming game at **T−5d, T−2d, T−1d, T−2h, T−1h, T−45m, T−30m, T−15m, T−10m, T−5m**. Use one closest pregame observation per historical comparison, earlier on an equal distance. Keep positive offsets out of on-time claims. Require signed, verified decisions after policy freeze for independent credit. Recover T−1h and T−5d gaps explicitly.
+- Reprice every compatible saved law. Reassess all feature families, selectors, ablations, calibrators and blends. Fit registered challengers with scaled chronological inputs. Publish validation counts on identical targets, fixed matched controls, disagreement, uncertainty, direct and fallback use, remaining gaps and the new versus reused work.
+- Every week and every game must expose five selectable policies per venue, question and cutoff when supported, each policy’s own picks, pending versus verified state, validation basis, team logos and official hex colors. Give precise reasons for gaps. Refresh GitHub and the assigned Janus site each invocation. Check both editions and the offline view. Protect private data and preserve the last verified issue.
+- Parallelize ready work under the shared 4–42 worker policy. Print live visual stage and substage counts every 10–15 seconds, checkpoint, respect the $200 compute and 24-hour ceilings, and verify the installed and uploaded executable. Give the dashboard URL, GitHub revision, readback receipts and one SHA-256-guarded command. Stop before production.
+
+[Copy the short prompt](run.md) · [Recovery map](../migration.md) · [V17 index](../README.md)

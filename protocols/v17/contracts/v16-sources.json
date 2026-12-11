@@ -1,0 +1,152 @@
+{
+  "repository": "alvaromendizabal/sports-edge-lab",
+  "commit": "1fc95f6aebe738b8c58f7a83211f928a84bdc337",
+  "directory": "protocols/v16",
+  "tree": "4c5403c672c1a58d7502e4fcf0e3f6c25d134dfb",
+  "files": [
+    {
+      "path": "README.md",
+      "git_blob": "740b979a4f977d5900b8d0db4a8ef1e307d5a0ea",
+      "bytes": 2361,
+      "sha256": "9aab99f9943946cf78f7f2909ccbcfa8a71e5ad4d532d65d6090ff7041c6dd10"
+    },
+    {
+      "path": "dashboard.md",
+      "git_blob": "4d4f325c4501813512d180fdac5b32eb4f9c57e4",
+      "bytes": 7558,
+      "sha256": "c93333d5fbbacf4acdf3ac771c16c24ca1e0ba4ae8448b244b135cf26097146a"
+    },
+    {
+      "path": "execution.md",
+      "git_blob": "5924438bfcac974357ea72eafc053f0d39c74706",
+      "bytes": 7770,
+      "sha256": "d42fdf6ed711a7b8e06a93f252ded58ca6d9fcd04b55dbfed58b94bf8d0c740c"
+    },
+    {
+      "path": "fbs/owner.md",
+      "git_blob": "58a843aadd3c63a308d191895d85e4c8403fe412",
+      "bytes": 2004,
+      "sha256": "5bd93364e597584d64c6043dbab80618ee37dc1b3d328797f06e991a37e57019"
+    },
+    {
+      "path": "fbs/run.md",
+      "git_blob": "236aa640340e3c4c3db084890bb6de97aa498e17",
+      "bytes": 491,
+      "sha256": "b9bfa1b65f54821e8bd5e7ae7d2fd5eee07bd43d97d232e6c8ee243e4b42d489"
+    },
+    {
+      "path": "markets.md",
+      "git_blob": "4fece35558c1ad1ea292857e17cf2ea8a3189775",
+      "bytes": 8111,
+      "sha256": "ddf67c049e9a2536c3b94d4d30b18e69d5dd9bfd2d41e6fce09b7294043b9c4b"
+    },
+    {
+      "path": "master.md",
+      "git_blob": "bfcaa08d1ecdd286f14acf1857f6df556fe8ec78",
+      "bytes": 4255,
+      "sha256": "7834d959ef39b06a5ce12f83d231264883f2c1112b8bd60f1ecd7da9d796cdc4"
+    },
+    {
+      "path": "models.md",
+      "git_blob": "49d8d37eeb7bca5231a03981e3e1dc610c482708",
+      "bytes": 8200,
+      "sha256": "760046ee107f1d98c7dbe984962efa436b5bb9061b838796fb91ff52e4773343"
+    },
+    {
+      "path": "nba/owner.md",
+      "git_blob": "adc77bfe7aa4433d1c91aae65662b38e00c0cbe2",
+      "bytes": 1869,
+      "sha256": "d699e18ed419c1f1f4705ef1928ee1a3f7f38ec409b1fe82e8716d438f5e89ff"
+    },
+    {
+      "path": "nba/run.md",
+      "git_blob": "2af940bbb47edb243093c0c41483dca8f713ad09",
+      "bytes": 490,
+      "sha256": "94c99b65e8f023aaaf757a7c71df2d2a2a37cd93ddb14f360fd3dbbd4bd65df1"
+    },
+    {
+      "path": "ncaa/owner.md",
+      "git_blob": "1b7bfe4b8a92ea3a19e26683b2b60d576351a6d5",
+      "bytes": 1977,
+      "sha256": "91e0ab12b448f73c1d892003c13f25de4935735c61860f179e622f1e94c522e9"
+    },
+    {
+      "path": "ncaa/run.md",
+      "git_blob": "aa6dba49f5b848fd19d12b7e991ba1e70d070e91",
+      "bytes": 560,
+      "sha256": "0eed503af4d0a92ee165b79a6e59d870e048ac311bea7e822da0d058e66c63f9"
+    },
+    {
+      "path": "ncaam/owner.md",
+      "git_blob": "b3725e10f6b2ef164ae1cac489e36d262be430a2",
+      "bytes": 1878,
+      "sha256": "530cc605759ed24b5b298f157575fcd32b2bedb344dcb5620342b4137cabf4c8"
+    },
+    {
+      "path": "ncaam/run.md",
+      "git_blob": "e351774ed968be2a15f7648a57b446cb63383e3f",
+      "bytes": 523,
+      "sha256": "9c2e431c19055fac4daf34ff32288bd95aa614bcb806b8a5251d6ab370c5c1f3"
+    },
+    {
+      "path": "ncaaw/owner.md",
+      "git_blob": "b8091d6cf3f8879c6fb5da21d40a2295780be249",
+      "bytes": 1849,
+      "sha256": "cfc4014fb0834b688d8e7766229170a2a9d79a9d7171ba660d309adfb887836b"
+    },
+    {
+      "path": "ncaaw/run.md",
+      "git_blob": "0083bb3c9ca7af9ac5bf464e01e73dee77f4f04e",
+      "bytes": 529,
+      "sha256": "c1cb84d71487c25558ac71d062fb21941c41da1cccb87f13b560fb8e3fefdc6d"
+    },
+    {
+      "path": "nfl/owner.md",
+      "git_blob": "fe027f0155424a23a01fd28a0e3457b8ae8a1d1b",
+      "bytes": 2740,
+      "sha256": "b9a41fcbebf728d314a002d00224672dd8c59e5380f7c8ab7ed8e7b4f5a4f1b5"
+    },
+    {
+      "path": "nfl/run.md",
+      "git_blob": "79618ae565b8008554100d7f2ca36dde379bb05a",
+      "bytes": 486,
+      "sha256": "8ac042f7f618b42e21f719540df455996e4715eb558bed10d4d37b183d7504a1"
+    },
+    {
+      "path": "reference/README.md",
+      "git_blob": "1062ba0196a813e688487c94cadec9ff11059c0d",
+      "bytes": 4018,
+      "sha256": "19714c20f1daff7a3f84fa607c2168ca64ee19ed4ead6128d91e97cb797dad71"
+    },
+    {
+      "path": "reference/cutoffs.py",
+      "git_blob": "b14936cd5da9b14abe81da79e7a77a163355f15c",
+      "bytes": 2404,
+      "sha256": "5df717208a52891ed5831b0a8c349f59ee35504f2d73cc41ead8eae321071748"
+    },
+    {
+      "path": "reference/pick_panel.py",
+      "git_blob": "feff0354502bdf5cb50f26a7f036d43ab9f9e8cd",
+      "bytes": 10432,
+      "sha256": "e3f8a2f6692204c925f4bb513cad8b2c1f910c788ebeac44daf51e97aadb351a"
+    },
+    {
+      "path": "reference/test_cutoffs.py",
+      "git_blob": "f0095dcc94464cf16df63ced599c27e17f279765",
+      "bytes": 5130,
+      "sha256": "61435db709f5aae0afd4324c772504b4a8b0d67dfa2824e7ee3436ce5530569b"
+    },
+    {
+      "path": "reference/test_pick_panel.py",
+      "git_blob": "7a9080f2092691c50f604e9760798184d2d84200",
+      "bytes": 3483,
+      "sha256": "1da460136db744a70096f2a7125ef045e67a21e0f92ae1bf0fda0f958b1bc111"
+    },
+    {
+      "path": "short-prompts.md",
+      "git_blob": "fb755e9d897c82ccf95c1dc7c65470b12a34a93f",
+      "bytes": 3207,
+      "sha256": "74e204b3a646328c38a6c8a3819e144c9ee797cbcabc31ca85a2ecd826364416"
+    }
+  ]
+}

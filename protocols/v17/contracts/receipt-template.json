@@ -1,0 +1,23 @@
+{
+  "template_only": true,
+  "project": null,
+  "edition": null,
+  "predecessor": null,
+  "production_id": null,
+  "qualification_id": null,
+  "data_as_of_utc": null,
+  "schedule_sha256": null,
+  "target_sha256": null,
+  "cohort_sha256": null,
+  "trials_sha256": null,
+  "issue_ledger_sha256": null,
+  "forward_verifier_sha256": null,
+  "activity": {"new": null, "reused": null, "failed": null, "deferred": null, "remaining": null},
+  "counts": {"official_finals": null, "upcoming": null, "coverage_ledger_sha256": null, "scorecards_sha256": null},
+  "github": {"commit": null, "url": null, "data_sha256": null, "readback_utc": null},
+  "site": {"url": null, "deployment": null, "data_sha256": null, "https_checked_utc": null, "division_checked": false},
+  "offline": {"sha256": null, "checked": false},
+  "release": {"installed_sha256": null, "uploaded_sha256": null, "launcher_sha256": null, "verified": false},
+  "blocked": [],
+  "production_launched_by_assistant": false
+}

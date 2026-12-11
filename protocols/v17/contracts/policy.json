@@ -1,0 +1,169 @@
+{
+  "edition": "Janus Forecast V17",
+  "cutoffs": [
+    {
+      "key": "T5D",
+      "label": "T−5d",
+      "minutes": 7200
+    },
+    {
+      "key": "T2D",
+      "label": "T−2d",
+      "minutes": 2880
+    },
+    {
+      "key": "T1D",
+      "label": "T−1d",
+      "minutes": 1440
+    },
+    {
+      "key": "T2H",
+      "label": "T−2h",
+      "minutes": 120
+    },
+    {
+      "key": "T1H",
+      "label": "T−1h",
+      "minutes": 60
+    },
+    {
+      "key": "T45M",
+      "label": "T−45m",
+      "minutes": 45
+    },
+    {
+      "key": "T30M",
+      "label": "T−30m",
+      "minutes": 30
+    },
+    {
+      "key": "T15M",
+      "label": "T−15m",
+      "minutes": 15
+    },
+    {
+      "key": "T10M",
+      "label": "T−10m",
+      "minutes": 10
+    },
+    {
+      "key": "T5M",
+      "label": "T−5m",
+      "minutes": 5
+    }
+  ],
+  "markets": [
+    "winner",
+    "spread",
+    "total"
+  ],
+  "venues": [
+    "kalshi",
+    "polymarket_us",
+    "draftkings",
+    "fanduel"
+  ],
+  "books": [
+    "draftkings",
+    "fanduel"
+  ],
+  "exchanges": [
+    "kalshi",
+    "polymarket_us"
+  ],
+  "feed": "The Odds API",
+  "snapshots": {
+    "historical": "minimum absolute pregame distance, earlier on ties",
+    "decision": "latest eligible by deadline",
+    "forward": "original verified issue only"
+  },
+  "selection": {
+    "objective": "accuracy",
+    "ambition": 0.7,
+    "roles": 5,
+    "annual_weights": [
+      [
+        50,
+        50
+      ],
+      [
+        40,
+        60
+      ],
+      [
+        30,
+        70
+      ],
+      [
+        20,
+        80
+      ],
+      [
+        10,
+        90
+      ]
+    ],
+    "fallback": "registered_before_outcomes",
+    "ties": [
+      "comparable_brier",
+      "stable_id"
+    ]
+  },
+  "execution": {
+    "worker_target": [
+      4,
+      42
+    ],
+    "absolute_shared_max": 42,
+    "heartbeat_seconds": [
+      10,
+      15
+    ],
+    "max_compute_cost_usd": 200,
+    "max_hours": 24,
+    "max_part_mib": 512,
+    "owner_launch_only": true
+  },
+  "projects": {
+    "nfl": {
+      "sport_key": "americanfootball_nfl",
+      "season": "2026",
+      "host": "https://nfl.janusforecast.com/",
+      "owner": "https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v17/nfl/owner.md",
+      "github_edition": "docs/nfl/v17/",
+      "history": "2020 onward, held 2024 and 2025"
+    },
+    "fbs": {
+      "sport_key": "americanfootball_ncaaf",
+      "season": "2026",
+      "host": "https://cfb.janusforecast.com/",
+      "owner": "https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v17/fbs/owner.md",
+      "github_edition": "docs/fbs/v17/",
+      "history": "2020 onward, held 2024 and 2025"
+    },
+    "nba": {
+      "sport_key": "basketball_nba",
+      "season": "2026–27",
+      "host": "https://nba.janusforecast.com/",
+      "owner": "https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v17/nba/owner.md",
+      "github_edition": "docs/nba/v17/",
+      "history": "2020–21 onward, held 2024–25 and 2025–26"
+    },
+    "ncaam": {
+      "sport_key": "basketball_ncaab",
+      "season": "2026–27",
+      "host": "https://ncaam.janusforecast.com/",
+      "owner": "https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v17/ncaam/owner.md",
+      "github_edition": "docs/ncaam/v17/",
+      "history": "2020–21 onward, held 2024–25 and 2025–26"
+    },
+    "ncaaw": {
+      "sport_key": "basketball_wncaab",
+      "season": "2026–27",
+      "host": "https://ncaaw.janusforecast.com/",
+      "owner": "https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v17/ncaaw/owner.md",
+      "github_edition": "docs/ncaaw/v17/",
+      "history": "2020–21 onward, held 2024–25 and 2025–26"
+    }
+  }
+}
