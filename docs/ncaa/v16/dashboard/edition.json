@@ -1,0 +1,42 @@
+{
+  "schema": "ncaa-v16-desk-v1",
+  "audience": "public",
+  "edition": "NCAA V16 \u00b7 verified preparation + certification addendum",
+  "as_of": "2026-12-11T20:36:26.692423+00:00",
+  "source_commit": "",
+  "fixtures": {
+    "ncaam": 6090,
+    "ncaaw": 5792
+  },
+  "cell_count": 356460,
+  "expected_cells": 356460,
+  "required_cutoff_cells": 285168,
+  "secondary_cells": 118820,
+  "ballots": 322776,
+  "panels": 80,
+  "logo_teams": 716,
+  "teams": 1431,
+  "public_projection": true,
+  "uncompressed_json_bytes": 131232866,
+  "html_bytes": 9379565,
+  "sha256": "9146ba9f5fd2f4a8012e6b01696c293de1b24de68c86a6130a96b59a1eaa7284",
+  "features_sha256": "8a3df0a023ea49315fb5b8d7675b561f07ccff32f8ecfd85ad2f5db619f62660",
+  "original_issue_ballots": 0,
+  "score_projection_ballots": 103864,
+  "source_data_as_of_utc": {
+    "ncaam": "2026-12-11T20:36:26.692423+00:00",
+    "ncaaw": "2026-12-11T20:36:26.688827+00:00"
+  },
+  "certification_addendum": {
+    "kind": "Certification flags only",
+    "sha256": "20efb9bb14813d245131b29c9ae256f57a6d0309056d962c73529b4180ba75e8",
+    "fixture": "ncaaw:ncaa:contest:6645985",
+    "market": "spread",
+    "cutoffs": [
+      "EXACT15",
+      "T5",
+      "T15_PREFERRED"
+    ],
+    "prices_clocks_sides_grades_changed": false
+  }
+}
