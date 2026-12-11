@@ -12,4 +12,4 @@ Public selected outputs are rounded and policies use stable coarse aliases. Full
 
 The Check latest publication button performs one bounded check and loads a newer hash-verified immutable analytical edition when available. The self-contained saved edition also works offline. No watcher or scheduled waiting is installed.
 
-Public analytical payload SHA-256: `96f0e5e71fb8f2d85120b1960379afade85538fdbdc59d75b1509cb1da20031a`.
+Public analytical payload SHA-256: `667f658f71f1a11dd23fc09a7b129e58476a77543abb49f0b5ec5073f63d60fb`.
