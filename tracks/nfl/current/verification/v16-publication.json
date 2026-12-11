@@ -19,8 +19,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 1640885,
-      "sha256": "0c57b0dd4dfc2be6fa3c0e13c47ce87a312e4e5cce292191cd160669efe47d82"
+      "bytes": 8943944,
+      "sha256": "f2fba442f4caf8feea0d769790ef6aaa1415e0dea8fda739e391086d89079974"
     },
     {
       "path": "selected-issues.csv",
@@ -68,7 +68,7 @@
     "sha256": "b76b7646b72932accd44db75d1afa71abb2b515626f8b49ebe050e80808f7b6f",
     "public_data_sha256": "96cd5d10af89b316e05692ca1ffcc5fd60eb2a4fcac3df7e3ea427be5e314066"
   },
-  "role_projection_verification_sha256": "05f15790be205b03144b410e83eb2c0ec39dffbe5361a5064828f7f7284b845b",
+  "role_projection_verification_sha256": "83724c0d5d5ab1dafdae8460f4048f3e077f0a3714cdeac2df6572a73f8286aa",
   "selected_public_sides": 35345,
   "matchup_cutoffs_with_disagreement": 2009
 }

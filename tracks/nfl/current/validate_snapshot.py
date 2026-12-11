@@ -237,10 +237,13 @@ def main():
     embedded=re.search(r'<script\s+id="nfl-data"\s+type="application/json">(.*?)</script>',html,re.S)
     require(embedded is not None,'Delivered HTML lacks its self-contained public data')
     inline=json.loads(embedded.group(1))
-    if set(inline)=={'public_data_gzip'}:
+    if 'public_data_gzip' in inline:
         import base64
         import gzip
-        inline=json.loads(gzip.decompress(base64.b64decode(inline['public_data_gzip'],validate=True)))
+        packed=inline.pop('public_data_gzip')
+        extra=json.loads(gzip.decompress(base64.b64decode(packed,validate=True)))
+        require(isinstance(extra,dict) and inline.keys().isdisjoint(extra),'Embedded fields overlap or are invalid')
+        inline.update(extra)
     require(inline==data,'Delivered HTML data differs from the canonical JSON')
     validate_navigation(html)
     for name in FILES:
