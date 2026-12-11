@@ -1,0 +1,27 @@
+{
+  "id": "NFL_V16_R6_PRESEASON_SCORE_DISTRIBUTIONS_R1",
+  "protocol": "V16",
+  "receiver": "NFL",
+  "origin": [
+    "NBA",
+    "FBS",
+    "NCAA",
+    "NFL"
+  ],
+  "registered_utc": "2026-12-11T00:48:30.558014+00:00",
+  "calculated_utc": "2026-12-11T01:14:02.858760+00:00",
+  "selection_utc": "2026-12-11T01:14:23.653365+00:00",
+  "receiving_settings_per_market": 20,
+  "earlier_only_fits": 75,
+  "historical_and_current_panels_per_view": 36,
+  "official_finals": 193,
+  "observed_panels": 35,
+  "positive_vs_retained": 0,
+  "tied_vs_retained": 0,
+  "negative_vs_retained": 35,
+  "new_top_five_panels": 0,
+  "newly_selected_leader_panels": 0,
+  "selection_exposed": true,
+  "independent_graded": 0,
+  "public_summary_sha256": "58ed405d638a55bbca64865e9d9c13379f1dea9877511f9461fdb1d3e24a4db7"
+}
