@@ -19,7 +19,7 @@ The strict ledger includes Chargers at Chiefs in Week 6. Its paired market state
 | Spread | NFL-V16-S-0bbcf2a77a | 121/194 | 106/194 |
 | Total | NFL-V16-T-b22a4481cf | 122/194 | 106/194 |
 
-The native and two-team winner rows use separate market designs. The outright team-winner audit issued 193 predictions, including 1 official tie. Its decisive-game result is 123/192.
+On the original 193-game cohort, the separate score-only winner audit had one tie and 123/192 correct at one hour. Adding Minnesota–New England gave the leading score-only policy 124/193 on decisive games at one hour and 126/193 at five days. The three policies’ 27 Thursday cutoff decisions were calculated after kickoff and before the official final. They are recorded as retrospective predictions. [Score-only records for every cutoff](score-only-winner.csv) · [Interactive score-only models](outright-winners.html) · [Dated weekly pick desk](index.html)
 
 The registered cross-sport challengers entered the top five in 0 of 36 supported season-selected panels. Independent post-selection grades are zero. Original weekly selections keep their own lock and issue times.
 

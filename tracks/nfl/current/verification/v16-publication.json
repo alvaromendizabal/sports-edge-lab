@@ -19,8 +19,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 2132314,
-      "sha256": "39ae2a0068d8aeaa56364fb164f90a7923cc9e63885afc886f4631d22983a0e4"
+      "bytes": 2132672,
+      "sha256": "3cf6f68a4ae555b924c81d868c1de362525f0c250642e81bff400016fcd716c1"
     },
     {
       "path": "selected-issues.csv",
@@ -61,14 +61,22 @@
   "source_manifest_sha256": "446d9fd4ad9bc216ba019bde91333d093d54faf16b22cf61958fcf15ee1ec74e",
   "source_dashboard_sha256": "ab90a7b6b9f405e37d2c913d81358de0a80742dd77b7d8e164b503b0648ba220",
   "score_as_of_utc": "2026-12-11T04:27:41.532594+00:00",
+  "score_only_winner_receipt": {
+    "current_finals": 194,
+    "prior_finals": 193,
+    "calculated_utc": "2026-12-11T04:23:37.959546+00:00",
+    "official_final_utc": "2026-12-11T04:25:58.483866+00:00",
+    "companion": "outright-winners.html",
+    "companion_sha256": "988d48f7f88ac022044dea8371426516488e80b5506ec3a214d6640c9f00c5d8"
+  },
   "private_candidate_grids_published": false,
   "publication_reissues_forecasts": false,
   "canonical_public_archive": {
     "path": "research/v16-owner-20261210-r7c/verified-public-snapshot.zip",
-    "sha256": "4af810e342544764274958d6417c4f8d45728da281064d301761481d1f8f725e",
+    "sha256": "3ea5a72515eb24af6b882696e963af0ab1d73b955331fb3a95d5a3ceb07f1752",
     "public_data_sha256": "d912f165d40fb526fbeccb586d907f5a27c577c4da187cb5084e9c4723c6d711"
   },
-  "role_projection_verification_sha256": "023fd9343ad5d08e305dc5bbc844173ef7bdf788fd299a1f3accdde21f32fffb",
+  "role_projection_verification_sha256": "a27735e88564ffe1498314563cdf95807c9f97a192adb9e13931b3b609f1fbac",
   "selected_public_sides": 35960,
   "matchup_cutoffs_with_disagreement": 1942
 }

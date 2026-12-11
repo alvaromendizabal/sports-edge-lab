@@ -137,14 +137,10 @@ async function checkGame(page){
   }
   await noOverflow(page,'game controls');return {comparisons,modelSwitches};
 }
-async function checkPublicPickDesk(page){
-  await page.locator('#desk-week').waitFor();
-  assert.equal(await page.locator('#desk-week option').count(),D.weeks.length);
-  if (D.meta.model_input_lookup) {
-    const href=await page.locator('a[href="input-clocks.html"]').first().getAttribute('href');
-    const companion=await page.context().newPage();
+async function checkInputCompanions(browser,viewport,reportURL){
+  const companion=await browser.newPage({viewport:{width:viewport.width,height:viewport.height}});
     try {
-      await companion.goto(new URL(href,page.url()).href);
+      await companion.goto(reportURL);
       await companion.locator('#market').selectOption('total');
       await companion.locator('#cut').selectOption('T1H');
       const ranks=D.selected_roles.panels['total|T1H'].roles;
@@ -155,8 +151,26 @@ async function checkPublicPickDesk(page){
       await companion.waitForFunction(()=>document.querySelectorAll('#body tr').length===1);
       assert.match(await companion.locator('#body tr').innerText(),/MIN at NE/);
       assert.ok((await companion.locator('#heading').innerText()).includes(ranks[4]));
+      const scoreReport=path.join(root,'outright-winners.html');
+      if(fs.existsSync(scoreReport)){
+        await companion.goto(pathToFileURL(scoreReport).href+'#T1H');
+        assert.equal(await companion.locator('#cut').inputValue(),'T1H');
+        assert.equal(await companion.locator('article[data-cut]:visible').count(),1);
+        await companion.locator('#cut').selectOption('T5D');
+        const card=companion.locator('article[data-cut="T5D"]:visible');
+        await card.waitFor({state:'visible'});
+        await card.scrollIntoViewIfNeeded();
+        assert.match(await card.textContent(),/Current 194 finals/);
+        const link=new URL(await card.locator('a').getAttribute('href'),companion.url());
+        assert.equal(link.pathname,new URL(pathToFileURL(path.join(root,'index.html')).href).pathname);
+        assert.equal(new URLSearchParams(link.hash.slice(1)).get('evidence'),'original');
+        assert.equal(new URLSearchParams(link.hash.slice(1)).get('game'),'2026_14_MIN_NE');
+      }
     } finally { await companion.close(); }
-  }
+}
+async function checkPublicPickDesk(page){
+  await page.locator('#desk-week').waitFor();
+  assert.equal(await page.locator('#desk-week option').count(),D.weeks.length);
   const panel=D.selected_roles.panels['total|T1H'];
   const possible=D.fixtures.filter(g=>{
     const picks=panel.roles.map(alias=>panel.games[g.game_id]?.picks?.[alias]?.pick);
@@ -308,7 +322,16 @@ async function checkPerformance(page){
     for(const viewport of [{name:'desktop',width:1440,height:1000},{name:'phone',width:390,height:844}]){
       const context=await browser.newContext({viewport:{width:viewport.width,height:viewport.height}}),page=await context.newPage(),errors=[],external=[];
       page.on('pageerror',e=>errors.push(e.message));page.on('request',r=>{if(/^https?:/.test(r.url()))external.push(r.url());});
-      await page.goto(pathToFileURL(path.join(root,'index.html')).href,{waitUntil:'load'});if(D.selected_roles){await checkPublicPickDesk(page);await nav(page,'board');}await page.locator('#rank-week').waitFor();
+      await page.goto(pathToFileURL(path.join(root,'index.html')).href,{waitUntil:'load'});
+      let reportURL;
+      if(D.selected_roles){
+        if(D.meta.model_input_lookup){
+          const href=await page.locator('a[href="input-clocks.html"]').first().getAttribute('href');
+          reportURL=new URL(href,page.url()).href;
+        }
+        await checkPublicPickDesk(page);await nav(page,'board');
+      }
+      await page.locator('#rank-week').waitFor();
       assert.equal(await page.locator('#audience').innerText(),'PUBLIC RESEARCH EDITION');
       await page.getByRole('button',{name:'All weeks + postseason',exact:true}).click();
       assert.equal(await page.locator('#fixture-cards > article.card').count(),D.fixtures.length);
@@ -337,7 +360,9 @@ async function checkPerformance(page){
       const downloads=await page.locator('a[download]').evaluateAll(nodes=>nodes.map(x=>x.getAttribute('href')).sort());assert.deepEqual(downloads,['coverage.csv','selected-issues.csv']);
       assert.deepEqual(errors,[],'Uncaught public browser errors');assert.deepEqual(external,[],'Offline public snapshot requested an external feed or private asset');
       proof.viewports.push({name:viewport.name,width:viewport.width,fixture_cards:D.fixtures.length,weekly_picks_checked:weeklyPicks,game_cutoff_switches:game.comparisons,model_filter_checks:game.modelSwitches,matched_population_views:matchedPopulations,private_downloads:0,external_requests:0,uncaught_errors:0});
-      await context.close();console.log(JSON.stringify(proof.viewports.at(-1)));
+      await context.close();
+      if(reportURL)await checkInputCompanions(browser,viewport,reportURL);
+      console.log(JSON.stringify(proof.viewports.at(-1)));
     }
     proof.status='PASS';report('v16-public-browser.json',proof);console.log(JSON.stringify({status:'PASS',viewports:proof.viewports.length,scope:proof.scope}));
   }catch(error){proof.status='FAIL';proof.error=String(error);report('v16-public-browser.json',proof);throw error;}finally{await browser.close();}
