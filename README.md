@@ -11,6 +11,9 @@ The full-season ledgers cover 6,087 men’s games and 5,786 women’s games. The
 [Interactive weekly model comparison](https://sports-edge-lab-fbs.alv-mendizabal.chatgpt.site/) · [V193 reviewed results](docs/fbs/v16/research/2026-12-11-v193-review-3798a92322f6/README.md)
 
 All 901 current-season finals are enumerated across every cutoff and market; paired coverage is shown separately. 1024 registered contenders, with private recipes protected. Native normal-launcher qualification: 16/16. The owner launches the main.
+
+[Latest dated coverage follow-up: three provider identities remain unmapped](docs/fbs/v16/research/2026-12-11-v193-review-3798a92322f6/coverage-followup.md)
+
 <!-- /FBS_V15_VALIDATION -->
 
 [FBS full-season fixture ledger](docs/fbs/v15/current/season.csv) · [FBS historical model and source audit](docs/fbs/v15/research/v167-validation/final-audit/README.md)

@@ -1,0 +1,102 @@
+{
+  "archive_exhaustion_claimed": false,
+  "cached_responses": 3,
+  "completed_utc": "2026-12-11T19:31:01.257491+00:00",
+  "current_extension_manifest_sha256": "d8d21235b8ea0edd2e3539fbca50f0799d819418b37d5a612d14fec532f0badf",
+  "current_registry_sha256": "cc14ebc8f7ff3b9a53c4a85ef87e835122c9ab38156ab834deeaaad5f6e89637",
+  "current_t5d_primary_selected": {
+    "spread": 565,
+    "total": 665,
+    "winner": 0
+  },
+  "expanded_schedule_recovery_cumulative_requests": 171,
+  "expanded_schedule_recovery_reported_credits": 118,
+  "followup_source_audit_sha256": "47e27e056b726cb9766dd8e7c507352058d1b3562b7abc32235585b4a6569fc0",
+  "fresh_quota_probes": 1,
+  "historical_responses_authenticated": 6,
+  "initial_53_pass_completed_utc": "2026-12-11T19:04:13.128022+00:00",
+  "initial_53_pass_unmapped_provider_ids": 6,
+  "initial_source_audit_sha256": "502207187fd380dbf916dc4883d158019f1d7af4681d39ee455b940e966a841b",
+  "new_admitted_targets": 0,
+  "new_historical_requests": 3,
+  "new_requests_including_quota_probe": 4,
+  "official_finals": 901,
+  "owner_main_started": false,
+  "recovered_provider_identities": 3,
+  "remaining_unmapped_games": [
+    {
+      "away": "UT Martin",
+      "game_id": "401856791",
+      "home": "West Virginia"
+    },
+    {
+      "away": "Illinois State",
+      "game_id": "401864503",
+      "home": "Northern Illinois"
+    },
+    {
+      "away": "West Georgia",
+      "game_id": "401868241",
+      "home": "Arkansas State"
+    }
+  ],
+  "remaining_unmapped_provider_ids": 3,
+  "response_status_counts": {
+    "404:EVENT_NOT_FOUND": 6
+  },
+  "rows": [
+    {
+      "away": "Wofford",
+      "game_id": "401856749",
+      "home": "Ole Miss",
+      "new_admitted_targets": 0,
+      "next_cursor": "Do not repeat these same cached OddsAPI requests. Seek an independently authenticated alternate historical event identity or a distinct native contract/schedule archive. Later identity evidence cannot establish earlier schedule availability.",
+      "retained_kickoff_utc": "2026-11-21T17:00:00Z",
+      "retained_t5d_utc": "2026-11-16T17:00:00Z",
+      "searched_query_utc": [
+        "2026-11-16T16:55:00Z",
+        "2026-11-16T17:00:00Z"
+      ],
+      "status_counts": {
+        "404:EVENT_NOT_FOUND": 2
+      }
+    },
+    {
+      "away": "Memphis",
+      "game_id": "401862824",
+      "home": "South Florida",
+      "new_admitted_targets": 0,
+      "next_cursor": "Do not repeat these same cached OddsAPI requests. Seek an independently authenticated alternate historical event identity or a distinct native contract/schedule archive. Later identity evidence cannot establish earlier schedule availability.",
+      "retained_kickoff_utc": "2026-11-13T01:00:00Z",
+      "retained_t5d_utc": "2026-11-08T01:00:00Z",
+      "searched_query_utc": [
+        "2026-11-08T00:55:00Z",
+        "2026-11-08T01:00:00Z"
+      ],
+      "status_counts": {
+        "404:EVENT_NOT_FOUND": 2
+      }
+    },
+    {
+      "away": "Long Island University",
+      "game_id": "401867909",
+      "home": "Florida International",
+      "new_admitted_targets": 0,
+      "next_cursor": "Do not repeat these same cached OddsAPI requests. Seek an independently authenticated alternate historical event identity or a distinct native contract/schedule archive. Later identity evidence cannot establish earlier schedule availability.",
+      "retained_kickoff_utc": "2026-09-26T22:00:00Z",
+      "retained_t5d_utc": "2026-09-21T22:00:00Z",
+      "searched_query_utc": [
+        "2026-09-21T21:55:00Z",
+        "2026-09-21T22:00:00Z"
+      ],
+      "status_counts": {
+        "404:EVENT_NOT_FOUND": 2
+      }
+    }
+  ],
+  "schema": "fbs.v193.public-dated-coverage-followup.v1",
+  "source_proof_sha256": "1021144e69db71d8b3fcb80ab76cd76d82aa728e8dc484c33dcfcdda354b48ce",
+  "source_selection_used_outcomes": false,
+  "source_selection_used_predictions": false,
+  "workers": 4
+}
