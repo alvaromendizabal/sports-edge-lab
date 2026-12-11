@@ -1,6 +1,6 @@
 # NFL validation design
 
-[Review the expanded comparison](held-comparison.md) · [All 60 policies](held-comparison.csv) · [2026 replay by estimator](sklearn-models.csv)
+[Review the expanded comparison](held-comparison.md) · [All 65 policies](held-comparison.csv) · [2026 replay by estimator](sklearn-models.csv)
 
 The two earlier seasons determine the historical comparison. The current-season leaderboard ranks a separate, retrospective search. The fixed control in the earlier study uses prior-season scoring. The current-season control uses the shorter payout on the identical market.
 
@@ -12,7 +12,7 @@ The study used 2020 scores to establish team history. Missing 2020 input timesta
 
 ## What expanded
 
-Four workers completed 156 score-model fits, including delayed-input checks, and 144 side-classifier fits. The restart reused all 300. The added estimators cover single trees, random forests, extremely randomized trees, boosting, bagging, voting, stacking, regularized models, naive Bayes and neighbors. The meta-models use earlier predictions for fitting. The additions also include two blends. The published results use the qualified runtime throughout. Prototype and qualified runtimes differed on 38 of 360 annual correct counts, with the same aggregate leaders.
+Four workers completed 156 score-model fits, including delayed-input checks, and 189 side-classifier fits. The restart reused all 345. The added estimators cover single trees, random forests, extremely randomized trees, boosting, bagging, voting, stacking, regularized models, naive Bayes and neighbors. The meta-models use earlier predictions for fitting. The additions also include two blends. The published results use the qualified runtime throughout. The earlier 60-policy prototype differed from its qualified counterpart on 38 of 360 annual correct counts, with the same aggregate leaders. The five additional classifiers ran only in the qualified environment. All 144 earlier classifier prediction files and all earlier matched votes remained unchanged when adding the 45 new fits.
 
 The review also covered scoring form, opponent strength, market effects, feature removal, calibration and blends. Delaying weekly inputs by a day dropped 18 eligible winners in 2024 and 19 in 2025. On games still available, the delay cost four correct calls in 2024 and gained eight in 2025. Current-season work recovered gamebook pace and efficiency forecasts, projected-quarterback and team comparisons, and prior score distributions.
 

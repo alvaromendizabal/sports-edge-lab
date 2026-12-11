@@ -2,7 +2,7 @@
 
 [Weekly picks](https://nfl.janusforecast.com/) · [Download the offline board](https://github.com/alvaromendizabal/sports-edge-lab/raw/refs/heads/main/docs/nfl/v17/Janus-NFL-V17.html) · [Previous edition](https://nfl.janusforecast.com/v16.html)
 
-**V17 R1** covers all 285 schedule slots. The 194 finals include one tie. The other 91 slots include 13 postseason games. The latest source collection ended on December 11, 2026 at 2:21:42 pm Pacific (22:21:42 UTC). The board was generated at 2:53:55 pm Pacific (22:53:55 UTC). Individual quotes, calculations, calls and source revisions keep their own times.
+**V17 R1** covers all 285 schedule slots. The 194 finals include one tie. The other 91 slots include 13 postseason games. The latest source collection ended on December 11, 2026 at 2:21:42 pm Pacific (22:21:42 UTC). The board was generated at 3:08:36 pm Pacific (23:08:36 UTC). Individual quotes, calculations, calls and source revisions keep their own times.
 
 Choose the week, game, source, market and cutoff. Select a model to isolate its vote, compare two or restore all five. A model keeps its own identity across questions. A missing companion call stays blank. The two confidence lists rank games, while the model controls compare five different policies on one game. An upcoming call is a preview until an original issue can be verified.
 
@@ -29,9 +29,13 @@ The strongest spread on all 194 finals was **121/194 at one hour**. Only 18 pick
 
 ### New comparisons
 
-The [60-policy validation](held-comparison.md) uses equal weights for 2024 and 2025. Gaussian naive Bayes led the new direct classifiers on totals at 53.98%. Bayesian ridge reached 55.55% as a score regressor. Neither displaced the 56.17% lagged count model. The historical weekly lines have no verified venue attribution.
+The [65-policy validation](held-comparison.md) uses equal weights for 2024 and 2025. Gaussian naive Bayes led the new direct classifiers on totals at 53.98%. Bayesian ridge reached 55.55% as a score regressor. Neither displaced the 56.17% lagged count model. The historical weekly lines have no verified venue attribution.
 
-[All 260 comparisons](matched.csv) · [Five distinct roles per supported panel](top-five.csv) · [28 scikit-learn estimators](sklearn-models.csv) · [Validation design](validation.md) · [Coverage exceptions](exceptions.csv.gz) · [Study results](study-register.jsonl) · [File hashes](manifest.json)
+The current run trained XGBoost, LightGBM, CatBoost, PyTorch and TensorFlow classifiers alongside 16 scikit-learn classifiers and 12 scikit-learn regressors. Both types of Histogram Gradient Boosting and Random Forest are included. Among the 21 direct classifiers, CatBoost led winner picks at 64.49% and XGBoost led spread picks at 52.29%. The two neural frameworks used the same architecture and starting weights. They returned identical sides and count as a single ballot wherever they agree on every eligible game.
+
+The two five-minute Extra Trees leaders disagreed only twice. In Week 10, the first ballot used a fallback over 32.5 for the Rams at Arizona. The second took the under. The over was correct. In Week 12, the first used a fallback under 41.5 for New England at the Chargers. The second took the over and was correct. Both leaders therefore finished with the same record. At one hour, the spread leader was right on 14 of 18 direct calls and 107 of 176 fallback calls.
+
+[All 260 comparisons](matched.csv) · [Five distinct roles per supported panel](top-five.csv) · [33 estimators across six modeling libraries](sklearn-models.csv) · [Validation design](validation.md) · [Coverage exceptions](exceptions.csv.gz) · [Study results](study-register.jsonl) · [File hashes](manifest.json)
 
 ## Coverage and issue history
 
@@ -41,6 +45,6 @@ The [60-policy validation](held-comparison.md) uses equal weights for 2024 and 2
 
 ## How to read the files
 
-The two evidence bases share the 34,200 primary source cells. Opposing-team YES supplies one extra winner design. The 260 panels span both bases and all ten cutoffs. In the downloads, causal means available by the cutoff and closest means nearest pregame. Each unavailable row in the exception file retains its reason and any known neighboring clocks. Blank values mean unavailable. The graded cohort hash binds the selected question, observation and rules. The 368,040 evaluations count policies across panels, including repeated policies and equivalent ballots. The first five distinct side vectors on each supported panel appear in rank order. Accuracy breaks first, then Brier when comparable across the whole tie group, then stable order.
+The two evidence bases share the 34,200 primary source cells. Opposing-team YES supplies one extra winner design. The 260 panels span both bases and all ten cutoffs. In the downloads, causal means available by the cutoff and closest means nearest pregame. Each unavailable row in the exception file retains its reason and any known neighboring clocks. Blank values mean unavailable. The graded cohort hash binds the selected question, observation and rules. The 369,340 evaluations count policies across panels, including repeated policies and equivalent ballots. The first five distinct side vectors on each supported panel appear in rank order. Accuracy breaks first, then Brier when comparable across the whole tie group, then stable order.
 
 The matched file reports the unrestricted leader, strongest ordinary policy and strongest new or restored challenger. The Wilson and paired week-block intervals are descriptive after selection. No current-season contrast cleared the conservative full-search correction. The public version omits raw quotes, private model probabilities and recipes. This is a partial evidence release. The original issue history, selection-exposed replays and historical validation answer separate questions.

@@ -2,9 +2,9 @@
   "sport": "NFL",
   "season": 2026,
   "edition": "NFL-V17-R1",
-  "data_sha256": "db1388e6d9e2c569488d034ca89227de574964396aaa7936ef3fcd8bd1cc3f0f",
-  "generated_utc": "2026-12-11T22:53:55.417556+00:00",
-  "generated_pacific": "2026-12-11T14:53:55-08:00",
+  "data_sha256": "6423bb8174c584a02c7b1112c71f9fd8eb2b283599483d1286d1de2444308f27",
+  "generated_utc": "2026-12-11T23:08:36.304146+00:00",
+  "generated_pacific": "2026-12-11T15:08:36-08:00",
   "data_as_of_utc": "2026-12-11T22:21:42.097504Z",
   "data_as_of_pacific": "2026-12-11T14:21:42-08:00",
   "v16_as_of_utc": "2026-12-11T17:36:55.084029Z",
@@ -20,13 +20,13 @@
   "v17_graded_panels": 200,
   "v17_roles": 1000,
   "v17_full_top_five": 200,
-  "offline_sha256": "94cb39d88fb03bf8d68539c8a87fd98aa94251ccf3b1a4fbd911a27bc758662d",
+  "offline_sha256": "59060f758f6692cc7fa9c28c4063d1b5f4e781ea9cf20c4e7d4eb5398d572780",
   "files": {
-    "nfl17-0.js": "2f7194d403d7bcaa3e665ab365d0e18eb20c2cf7828710171413e95b2ce0d865",
-    "nfl17-1.js": "13d340b2b26233910aee63d8531da266861d1e42593576a55e0b90094ca069f6",
+    "nfl17-0.js": "dedef817d7d72abc3fa511a08f2b27cf104cb34af29d93ccf91c5bb1908597bd",
+    "nfl17-1.js": "a0424b370cf6088bacbca4955d70f11088b9c37a2a84c8ce925edd9532cfa492",
     "nfl17-marks.js": "12ae015cab3035384bff942c2f603b1a2ffc95d63c843ceb275def56c06f6bfc",
-    "nfl17-offline.js": "bde9ac7185c7d126599676c6d18c79c8b34c7751d22d09f248ac5cd6fcc0f7ed",
-    "index.html": "56eba8333a1cd676bff99af14b3d0fd660dc5df3bcec99f206bdeb0b88388443"
+    "nfl17-offline.js": "a432397d608751821294976f17bc474e7540987433d72fbc1227f683637ec01c",
+    "index.html": "e10c26e7c29347b394af01a0cb18fc66e0fbc8a2f5a036ad194f2c753f1882ba"
   },
   "protocol_revision": "1bd49bdf6fe328c93bda5e6df5c85d31bd963dcf",
   "destination": "https://nfl.janusforecast.com/",
@@ -34,7 +34,7 @@
   "status": "Partial evidence · 0 independent V17 grades",
   "checks": {
     "held_qualification": "pass",
-    "policy_evaluations": 368040,
+    "policy_evaluations": 369340,
     "independent_targets": 74100,
     "verified_top_five_calls": 224175,
     "source_boundaries": 19,
@@ -44,21 +44,31 @@
     "repaired": 1,
     "unverified_us_panels": 60,
     "official_brand_certification": "pending",
-    "fit_count": 300,
-    "reused_fits": 300,
-    "qualified_runtime": "Python 3.13, scikit-learn 1.9.1"
+    "fit_count": 345,
+    "reused_fits": 345,
+    "qualified_runtime": "Python 3.13, scikit-learn 1.9.1",
+    "matched_validation_policies": 65,
+    "boundary_clock_checks": 140,
+    "frameworks": {
+      "catboost": "1.2.10",
+      "keras": "3.15.1",
+      "lightgbm": "4.7.0",
+      "tensorflow": "2.21.0",
+      "torch": "2.12.0",
+      "xgboost": "3.3.1"
+    }
   },
   "supplements": {
-    "Janus-NFL-V17.html": "94cb39d88fb03bf8d68539c8a87fd98aa94251ccf3b1a4fbd911a27bc758662d",
-    "README.md": "12cde84d863462089b01252f26d58941062a87d3d956776c5c2ebd174a376f2b",
+    "Janus-NFL-V17.html": "59060f758f6692cc7fa9c28c4063d1b5f4e781ea9cf20c4e7d4eb5398d572780",
+    "README.md": "7dcbc81b1cc893d52246cb6c8900c1b7897dd09339349e3a83fec9d874806d38",
     "exceptions.csv.gz": "2dac1e184cd1534a5df2fc55629252a4d1629b02ec79eecbdf3142d50266e4ce",
-    "held-comparison.csv": "c529296fc0de634cb244190dd337ce2e934ddcc0f78a14aefdc3fcd8faf9445b",
-    "held-comparison.md": "169011267214420104c72595deb7eb4453a3f3fcadb6e420032ecd267ddfef33",
-    "matched.csv": "73a1363d35e956d4130b6b3a32e4df5ed3b8cc88f43d231e21642f810a641014",
-    "sklearn-models.csv": "e62bed1d2fd8c3f83a80874efa27eb6af7bedd0c319960184fc2e7137b9d8adf",
-    "study-register.jsonl": "30c20cf57d3ce5f9053f14b86a5025b3c6a00d6e05fc31dafe8f3335646814d4",
-    "top-five.csv": "8d12462eb22311f13a920dcdc229fe3d7e527362fb42161ab4a355b5a3a82d1a",
-    "validation.md": "98ecd381e716f5423fb04046073bf4317f2bd542efc56b16a28cd2ad1160660f"
+    "held-comparison.csv": "56b94fd66748a9df62b8a33bdfaf24ee4fa8a99aa18f26452bc5d658f1a60835",
+    "held-comparison.md": "e8648a39bcfd7e67d6dcc6a3aae5e51e36a4026f04e9abe2d0a2517f2c1aee01",
+    "matched.csv": "0634db4f462469f30fdb6a7b9101fb5ae99b294b7420ada83c99157d5f973e40",
+    "sklearn-models.csv": "6d5dd8653555366c1caa336c8ebb6be28a87998cad4bfec233d68436c033780d",
+    "study-register.jsonl": "0120032ae2565dcc0223518f32db295e33b930d8b00e7cc23ad553f5ecd5f654",
+    "top-five.csv": "99305c08cde3e56ee92eb02a3fe3110dc2150d12ab3ba7006f50f89b231c8747",
+    "validation.md": "b6744af272d999ac21f24e28c20cf8b20308bc48df66384a82ca7b889e19b4a7"
   },
   "suite_panels": 200,
   "suite_estimators": [
@@ -69,6 +79,7 @@
     "BayesianRidge",
     "BernoulliNB",
     "CalibratedClassifierCV",
+    "CatBoost",
     "DecisionTreeClassifier",
     "DecisionTreeRegressor",
     "ExtraTreeClassifier",
@@ -82,22 +93,26 @@
     "HistGradientBoostingRegressor",
     "KNeighborsClassifier",
     "KNeighborsRegressor",
+    "LightGBM",
     "LinearDiscriminantAnalysis",
     "LogisticRegression",
+    "PyTorch",
     "RandomForestClassifier",
     "RandomForestRegressor",
     "StackingClassifier",
     "StackingRegressor",
+    "TensorFlow",
     "VotingClassifier",
-    "VotingRegressor"
+    "VotingRegressor",
+    "XGBoost"
   ],
-  "suite_rows": 5600,
+  "suite_rows": 6600,
   "source_revision": "1bd49bdf6fe328c93bda5e6df5c85d31bd963dcf",
   "bytes": {
     "nfl17-0.js": 495023,
-    "nfl17-1.js": 376679,
+    "nfl17-1.js": 382835,
     "nfl17-marks.js": 327332,
-    "nfl17-offline.js": 39435,
-    "index.html": 91573
+    "nfl17-offline.js": 39695,
+    "index.html": 92097
   }
 }
