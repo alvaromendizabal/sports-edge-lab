@@ -14,6 +14,7 @@ SITE = ROOT / 'docs/fbs/v078-20261115T194012Z'
 
 PACKED_REPORT = re.compile(
     rb'(?:"gzip_base64"\s*:\s*"|'
+    rb'<script\s+id="fbs-v16-data"\s+type="application/octet-stream">|'
     rb'<script\s+type="application/octet-stream"\s+id="fbs-public-panel-[0-9a-f]{64}">)'
     rb'([A-Za-z0-9+/]+=*)(?:"|</script>)'
 )
@@ -31,7 +32,7 @@ def has_out_of_sport_reference(body, packed_results):
         if digest not in packed_results:
             report = gzip.decompress(compressed)
             json.loads(report)
-            packed_results[digest] = term in report.lower()
+            packed_results[digest] = has_out_of_sport_reference(report, packed_results)
         if packed_results[digest]:
             return True
         end = panel.end(1)
@@ -53,6 +54,27 @@ class PackedPresentationScopeTests(unittest.TestCase):
         data = json.loads(package('Circa standings'))['gzip_base64']
         script = '<script type="application/octet-stream" id="fbs-public-panel-{}">{}</script>'
         self.assertTrue(has_out_of_sport_reference(script.format('0' * 64, data).encode(), seen))
+
+    def test_full_dashboard_decodes_the_report_and_checks_its_surroundings(self):
+        # A valid gzip stream with a harmless extra field. The base64 text
+        # includes "circa" but the rendered report is {"name":"FBS"}.
+        packet = b'H4sIBAAAAAACAwwASlMIAHh4circaaaaq1bKS8xNVbJScnMKVqoFAAlvbDkOAAAA'
+        self.assertEqual(json.loads(gzip.decompress(base64.b64decode(packet))), {'name': 'FBS'})
+        tag = b'<script id="fbs-v16-data" type="application/octet-stream">%s</script>'
+        seen = {}
+        self.assertFalse(has_out_of_sport_reference(tag % packet, seen))
+        self.assertTrue(has_out_of_sport_reference(b'Circa ' + tag % packet, seen))
+        self.assertTrue(has_out_of_sport_reference(tag % packet + b' Circa', seen))
+
+        def encode(value):
+            return base64.b64encode(gzip.compress(json.dumps(value).encode(), mtime=0))
+
+        forbidden = encode({'label': 'Circa standings'})
+        self.assertTrue(has_out_of_sport_reference(tag % forbidden, seen))
+        nested = encode({'gzip_base64': forbidden.decode()})
+        self.assertTrue(has_out_of_sport_reference(tag % nested, seen))
+        with self.assertRaises(gzip.BadGzipFile):
+            has_out_of_sport_reference(tag % base64.b64encode(b'bad stream'), seen)
 
 
 class PublicV078R4Archive(unittest.TestCase):
