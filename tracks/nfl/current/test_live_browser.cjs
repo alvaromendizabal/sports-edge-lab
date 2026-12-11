@@ -19,7 +19,7 @@ if (D.public_supplements_gzip) {
 }
 assert.equal(D.meta.audience,'public');
 assert.equal(D.schema,'NFL_V16_PUBLIC_DASHBOARD_R1');
-const H=['T5D','T1D','T1H','T45M','T30M','T15_BEFORE','T15_EXACT','T5M'];
+const H=['T5D','T1D','T1H','T45M','T30M','T15_BEFORE','T15_EXACT','T15_PREFERRED','T5M'];
 const labels={winner:'Winner',spread:'Spread',total:'Total'};
 const publicKey=(market,cutoff,design='native')=>(market==='winner'&&design==='two_yes'?'two_yes|':'')+market+'|'+cutoff;
 const proof={schema:'NFL_V16_PUBLIC_BROWSER_CHECK_V1',scope:'Exact local public candidate; hosted deployment validation remains separate',status:'RUNNING',source_production:D.meta.source_production,forecast_as_of_utc:D.meta.as_of_utc,viewports:[]};
@@ -76,9 +76,9 @@ async function checkGame(page){
   for(const market of Object.keys(labels)){
     await page.locator('.market-tabs button').filter({hasText:new RegExp('^'+labels[market]+'$')}).click();
     await page.locator('#game-cutoff').selectOption('all');
-    await page.waitForFunction(m=>document.querySelectorAll('#game-panels .comparison[data-market="'+m+'"]').length===8,market);
+    await page.waitForFunction(([m,n])=>document.querySelectorAll('#game-panels .comparison[data-market="'+m+'"]').length===n,[market,H.length]);
     assert.deepEqual(await page.locator('#game-panels .comparison').evaluateAll(nodes=>nodes.map(x=>x.dataset.cutoff)),H);
-    for(const cutoff of [...H,'T15_PREFERRED']){
+    for(const cutoff of H){
       await page.locator('#game-cutoff').selectOption(cutoff);
       await page.waitForFunction(([m,h])=>{const a=document.querySelectorAll('#game-panels .comparison');return a.length===1&&a[0].dataset.market===m&&a[0].dataset.cutoff===h;},[market,cutoff]);
       assert.ok((await page.locator('#game-panels').innerText()).includes('Native same-ticker YES / NO pair'));comparisons++;
@@ -90,6 +90,7 @@ async function checkGame(page){
       await page.locator('#game-design').selectOption('native');
       await page.waitForFunction(()=>document.querySelector('#game-panels .comparison')?.dataset.design==='native');
     }
+    await page.locator('#game-cutoff').selectOption('T15_PREFERRED');
     const ranked=D.panels[publicKey(market,'T15_PREFERRED')].populations.observed.records;
     await page.locator('#game-model').selectOption('top');
     await page.waitForFunction(n=>document.querySelectorAll('#game-panels .ballot').length===n,ranked.length);
@@ -200,6 +201,22 @@ async function checkPublicPickDesk(page){
     assert.ok(labels[i+1].includes(r.correct+'/'+r.graded),'Rank selector shows its matched record');
   }
   assert.equal(await rows.locator('.r7-evidence').count(),expected.length);
+  const comparison = page.locator('details.ds-cross');
+  await comparison.locator('summary').click();
+  const crossRows = comparison.locator('tbody tr');
+  assert.equal(await crossRows.count(), H.length);
+  for (const rank of [1, 5]) {
+    await comparison.locator('#cross-cutoff-rank').selectOption(String(rank));
+    const rowLinks = crossRows.locator('th a');
+    for (const [i, cutoff] of H.entries()) {
+      const row = crossRows.nth(i);
+      const link = new URLSearchParams((await rowLinks.nth(i).getAttribute('href')).slice(1));
+      assert.equal(link.get('cutoff'), cutoff);
+      assert.equal(link.get('model'), 'rank-' + rank);
+      const alias = D.selected_roles.panels['total|' + cutoff].roles[rank - 1];
+      assert.ok((await row.innerText()).includes(alias));
+    }
+  }
   await checkLaterComparison(page);
 }
 async function checkLaterComparison(page){
@@ -272,7 +289,7 @@ async function checkPerformance(page){
     await page.locator('#performance-market').selectOption(market);
     for(const design of market==='winner'?['native','two_yes']:['native']){
       if(market==='winner')await page.locator('#performance-design').selectOption(design);
-      for(const cutoff of [...H,'T15_PREFERRED']){
+      for(const cutoff of H){
         await page.locator('#performance-cutoff').selectOption(cutoff);
         for(const population of ['observed','exact','certified','all_three']){
           await page.locator('#performance-population').selectOption(population);

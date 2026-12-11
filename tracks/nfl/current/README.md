@@ -7,3 +7,5 @@ Open index.html to compare the five selected model picks for each week, fixture,
 [Preceding 193-game snapshot](research/v16-owner-20261210-r7b/verified-public-snapshot.zip) · [Preceding hosted 193-game board](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/archive/2026-12-10-v192/) · [Earlier qualified edition and five original files](research/v16-owner-20261210-r7/verified-public-snapshot.zip) · [Previous hosted board](https://sports-edge-lab-nfl-current.alv-mendizabal.chatgpt.site/archive/2026-12-10-v191/)
 
 [Per-game model input clocks](input-clocks.html) · [Dated standalone input report](research/v16-owner-20261210-r7c/input-clocks.html)
+
+[December 11 matched challenger results](research/v16-owner-20261211/frontier.md) · [December 11 verified public dashboard download](research/v16-owner-20261211/verified-public-snapshot.zip)
