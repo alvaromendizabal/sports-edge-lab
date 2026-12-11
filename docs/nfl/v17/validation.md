@@ -1,14 +1,8 @@
-# NFL · Prior-season validation
+# NFL validation design
 
-December 11, 2026 · [Janus Forecast](https://nfl.janusforecast.com/)
+[Review the expanded comparison](held-comparison.md) · [All 60 policies](held-comparison.csv) · [2026 replay by estimator](sklearn-models.csv)
 
-**None of the three leaders reached 70% across the two seasons.** This study compares 30 forecasting policies on the same games within each question. The winner test uses final scores. The spread and total tests use archived weekly lines with no verified venue assignment. These results cannot establish an advantage over any exchange or sportsbook at a V17 cutoff.
-
-| Question | Best observed family | 2024 correct | 2025 correct | Equal-weight accuracy | Prior-season scoring baseline, 2024 and 2025 |
-| --- | --- | ---: | ---: | ---: | --- |
-| Winner | Market information | 184/254 | 165/253 | 68.83% | 146/254 and 152/253 |
-| Spread | Lagged scoring, count model | 133/250 | 136/251 | 53.69% | 123/250 and 122/251 |
-| Total | Lagged scoring, count model | 138/248 | 144/254 | 56.17% | 117/248 and 126/254 |
+The two earlier seasons determine the historical comparison. The current-season leaderboard ranks a separate, retrospective search. The fixed control in the earlier study uses prior-season scoring. The current-season control uses the shorter payout on the identical market.
 
 ## Which games counted
 
@@ -16,14 +10,12 @@ Each season had 285 games, including the playoffs. The common comparison require
 
 The study used 2020 scores to establish team history. Missing 2020 input timestamps prevented direct use of those games as weekly training examples. Training began in 2021 and ended before each forecast season. Calibration used earlier held-out forecasts. The fits excluded 2026 outcomes. Earlier published aggregate results were already known, so this is retrospective research.
 
-## What held up
+## What expanded
 
-The two point-market leaders stayed first as the weight on 2025 increased from 50% to 90%. The winner leader changed to a market-residual tree model at 70% weight on 2025. Delaying weekly inputs by a day dropped 18 eligible winners in 2024 and 19 in 2025. On games still available, the delay cost four correct calls in 2024 and gained eight in 2025.
+Four workers completed 156 score-model fits, including delayed-input checks, and 144 side-classifier fits. The restart reused all 300. The added estimators cover single trees, random forests, extremely randomized trees, boosting, bagging, voting, stacking, regularized models, naive Bayes and neighbors. The meta-models use earlier predictions for fitting. The additions also include two blends. The published results use the qualified runtime throughout. Prototype and qualified runtimes differed on 38 of 360 annual correct counts, with the same aggregate leaders.
 
-Across 87 comparisons to prior-season scoring, one additional lagged scoring model cleared the exploratory Holm correction. On totals, it scored 137/248 and 143/254. Its equal-weight gain was 7.38 percentage points, with a paired 95% week-block interval of 4.12 to 10.61 points and adjusted p = 0.016. The highest-accuracy totals model had a larger but less consistent gain and did not clear the correction. The baseline here is a football scoring model.
+The review also covered scoring form, opponent strength, market effects, feature removal, calibration and blends. Delaying weekly inputs by a day dropped 18 eligible winners in 2024 and 19 in 2025. On games still available, the delay cost four correct calls in 2024 and gained eight in 2025. Current-season work recovered gamebook pace and efficiency forecasts, projected-quarterback and team comparisons, and prior score distributions.
 
-## Study status
-
-Four workers completed 108 fits across four forecast seasons. The repeat run reused all 108. The review covered scoring form, opponent strength, market effects, feature removal, calibration and blends. The current-season study also recovered gamebook pace and efficiency forecasts, projected-quarterback and team comparisons, and prior score distributions. A separate calculation reproduced all 42,032 directly supported archived model probabilities checked at one hour.
+## Remaining evidence
 
 A new possession model still needs timestamped drive observations. Offensive-line continuity, snap-weighted availability, pressure, coverage, explosive plays, game situation, travel, injury updates and wind still need verified publication histories. The next checks should compare those inputs with delayed releases on identical games. The original weekly elections and Circa remain separate. No replay in this study earns independent forward credit.
