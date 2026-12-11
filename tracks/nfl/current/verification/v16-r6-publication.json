@@ -1,0 +1,71 @@
+{
+  "schema": "NFL_V16_PUBLIC_SNAPSHOT_PUBLICATION_R6",
+  "status": "PASS",
+  "public_files": [
+    {
+      "path": "README.md",
+      "bytes": 1348,
+      "sha256": "e110fec9106cc4d02977e1eedef59637d0db56fdcaf6cfd2050daea02165421e"
+    },
+    {
+      "path": "coverage.csv",
+      "bytes": 1563901,
+      "sha256": "0dcb653415b64da03a03810765ba3ff110aba02357e4494b4c7baf156be581ea"
+    },
+    {
+      "path": "data.json",
+      "bytes": 14429352,
+      "sha256": "63cae191e58f488f9a34a350fdb70c2becde9fe577206392de0ab379dc68bf39"
+    },
+    {
+      "path": "index.html",
+      "bytes": 14906031,
+      "sha256": "86a45fd7bb03064cc349b009c950dca89489bd53c9d7ef54682f6e31638fabd3"
+    },
+    {
+      "path": "selected-issues.csv",
+      "bytes": 11666,
+      "sha256": "0069fb74f31bedffacc7dd84fcc32cd858c20ed37bc00d529606a010762fa5f1"
+    }
+  ],
+  "source_production": "20261211T001402Z-e99e01bd01",
+  "forecast_as_of_utc": "2026-12-11T00:35:38.037919Z",
+  "selection_scope": "Five selected reviewed roles per game, market, cutoff and contract design",
+  "selected_role_payload_sha256": "e8d350f15e1525a1a84d5eecbadba5f4d44b636b29a4420467ef355c47785baf",
+  "selected_role_panels": 36,
+  "scope": "final",
+  "prepared_at_utc": "2026-12-11T01:28:33.581832Z",
+  "amended_total_1h": {
+    "alias": "NFL-V16-T-0bfe7e1141",
+    "family": "Extra Trees",
+    "name": "Extra Trees policy",
+    "groups": [
+      "market information",
+      "rest",
+      "team form"
+    ],
+    "rank": 1,
+    "correct": 122,
+    "graded": 192,
+    "fixtures": 193,
+    "control_correct": 111,
+    "direct": 105,
+    "fallback": 87,
+    "wilson_low": 0.5652982679889764,
+    "wilson_high": 0.7002226299512777,
+    "probability_comparable": false,
+    "source": "retained"
+  },
+  "corrected_panel_summary_sha256": "38c318cc53c146d64c702494beec29713d195758ca0e9af1de4cc9d01ab96a4a",
+  "original_current_issues": 60,
+  "private_candidate_grids_published": false,
+  "publication_reissues_forecasts": false,
+  "canonical_public_archive": {
+    "path": "research/v16-owner-20261210-r6/verified-public-snapshot.zip",
+    "sha256": "d13a9632456220d62d775871a059d03d29a4d916c6487ccfd066bf54af354b31",
+    "public_data_sha256": "7b1d77b3b8c7e82a9f77a21361e1b06c42c34f4100426205d8503febb4a38c10"
+  },
+  "role_projection_verification_sha256": "8c0ff2214db0841bcb71741b0fb711b97696bccd6b52efbf207c5ff232083a12",
+  "selected_public_sides": 32140,
+  "matchup_cutoffs_with_disagreement": 1997
+}
