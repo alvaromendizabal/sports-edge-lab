@@ -13,6 +13,10 @@ const root=path.resolve(process.env.NFL_V16_PUBLIC_ROOT||__dirname);
 const evidence=path.resolve(process.env.NFL_CURRENT_EVIDENCE||path.join(os.tmpdir(),'nfl-v16-public-browser-evidence'));
 fs.mkdirSync(evidence,{recursive:true});
 const D=JSON.parse(fs.readFileSync(path.join(root,'data.json'),'utf8'));
+if (D.public_supplements_gzip) {
+  const packed = Buffer.from(D.public_supplements_gzip, 'base64');
+  Object.assign(D, JSON.parse(require('node:zlib').gunzipSync(packed).toString('utf8')));
+}
 assert.equal(D.meta.audience,'public');
 assert.equal(D.schema,'NFL_V16_PUBLIC_DASHBOARD_R1');
 const H=['T5D','T1D','T1H','T45M','T30M','T15_BEFORE','T15_EXACT','T5M'];
@@ -127,6 +131,25 @@ async function checkGame(page){
   }
   await noOverflow(page,'game controls');return {comparisons,modelSwitches};
 }
+async function checkPublicPickDesk(page){
+  await page.locator('#desk-week').waitFor();
+  assert.equal(await page.locator('#desk-week option').count(),D.weeks.length);
+  const fixture='2026_14_ATL_CLE', panel=D.selected_roles.panels['total|T1H'];
+  const intent='#picks=REG-14&market=total&cutoff=T1H&design=native&model=top&game='+fixture;
+  await page.evaluate(hash=>{location.hash=hash;},intent);
+  const expected=panel.roles.map(alias=>[alias,panel.games[fixture].picks[alias]?.pick]);
+  const rows=page.locator('.ds-model-row');
+  await page.waitForFunction(values=>JSON.stringify([...document.querySelectorAll('.ds-model-row')].map(n=>[n.dataset.alias,n.querySelector('.ds-decision strong').textContent]))===JSON.stringify(values),expected);
+  assert.equal(await page.locator('.ds-feature img').count(),2);
+  await noOverflow(page,'public five model comparison');
+  for(const [i,[alias,pick]] of expected.entries()){
+    await page.locator('#desk-rank').selectOption('rank-'+(i+1));
+    assert.equal(await rows.count(),1);
+    assert.equal(await rows.getAttribute('data-alias'),alias);
+    assert.equal(await rows.locator('.ds-decision strong').innerText(),pick);
+  }
+  await page.locator('#desk-rank').selectOption('top');
+}
 async function checkWeeklyModelSwitch(page){
   if(!D.time_window_replay)return;
   await page.getByRole('button',{name:'Weekly model picks',exact:true}).click();
@@ -210,7 +233,7 @@ async function checkPerformance(page){
     for(const viewport of [{name:'desktop',width:1440,height:1000},{name:'phone',width:390,height:844}]){
       const context=await browser.newContext({viewport:{width:viewport.width,height:viewport.height}}),page=await context.newPage(),errors=[],external=[];
       page.on('pageerror',e=>errors.push(e.message));page.on('request',r=>{if(/^https?:/.test(r.url()))external.push(r.url());});
-      await page.goto(pathToFileURL(path.join(root,'index.html')).href,{waitUntil:'load'});await page.locator('#rank-week').waitFor();
+      await page.goto(pathToFileURL(path.join(root,'index.html')).href,{waitUntil:'load'});if(D.selected_roles){await checkPublicPickDesk(page);await nav(page,'board');}await page.locator('#rank-week').waitFor();
       assert.equal(await page.locator('#audience').innerText(),'PUBLIC RESEARCH EDITION');
       await page.getByRole('button',{name:'All weeks + postseason',exact:true}).click();
       assert.equal(await page.locator('#fixture-cards > article.card').count(),D.fixtures.length);

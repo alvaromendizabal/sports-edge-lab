@@ -151,6 +151,41 @@ def validate_csvs(root,data):
             expected.append({k:csv_value(v) for k,v in value.items()})
     require(actual==expected,'Coverage CSV omits or changes a fixture-market-cutoff disposition')
 
+def validate_public_archive(root, data, proof):
+    """Reconstruct the compact public registry and compare it to the qualified release."""
+    if 'public_supplements_gzip' not in data:
+        return
+    import base64
+    import gzip
+    from zipfile import ZipFile
+    archive_spec=proof['canonical_public_archive']
+    relative=Path(archive_spec['path'])
+    require(not relative.is_absolute() and '..' not in relative.parts,'Public archive path must stay within the release')
+    archive=root/relative
+    require(hashlib.sha256(archive.read_bytes()).hexdigest()==archive_spec['sha256'],'Qualified public archive identity differs')
+    with ZipFile(archive) as members:
+        require(len(members.namelist())==7 and set(members.namelist())==set(FILES)|{'PUBLICATION.json','ROLE_VERIFICATION.json'},'Unexpected public archive member')
+        original_receipt=json.loads(members.read('PUBLICATION.json'))
+        for item in original_receipt['public_files']:
+            content=members.read(item['path'])
+            require(hashlib.sha256(content).hexdigest()==item['sha256'] and len(content)==item['bytes'],'Archived public file differs from original receipt')
+        original=members.read('data.json')
+    require(hashlib.sha256(original).hexdigest()==archive_spec['public_data_sha256'],'Qualified public JSON differs')
+    document=dict(data)
+    additions=json.loads(gzip.decompress(base64.b64decode(document.pop('public_supplements_gzip'),validate=True)))
+    require(set(additions)<={'repricing','selected_waited','time_window_replay'} and not (set(additions)&document.keys()),'Invalid packed public supplement')
+    public_values(additions)
+    document.update(additions)
+    catalog=document.pop('public_model_catalog')
+    restored=[]
+    for entry in catalog['aliases']:
+        alias,style_index=entry.split('|')
+        style=catalog['styles'][int(style_index)]
+        restored.append({'id':alias,**style,'name':style['name'].replace('{alias}',alias)})
+    document['models']=restored
+    require(document==json.loads(original),'Compact public edition differs from qualified values')
+
+
 def validate_completed_operations(data):
     operations=data.get('operations',{});production=operations.get('production',{});current=operations.get('current_operation',{});counts=operations.get('counts',{})
     # The positive public schema omits the private completion boolean. Bind
@@ -208,6 +243,7 @@ def main():
     proof=json.loads((args.publication_receipt or root/'verification/v16-publication.json').read_bytes());public_values(proof)
     require(proof.get('status')=='PASS' and proof.get('source_production')==data['meta'].get('source_production'),'Completed publication provenance differs')
     require(proof.get('forecast_as_of_utc')==data['meta']['as_of_utc'],'Publication changed the forecast edition clock')
+    validate_public_archive(root,data,proof)
     validate_completed_operations(data)
     files=proof.get('public_files',[])
     require(len(files)==len(FILES) and {item.get('path') for item in files}==set(FILES),'Boundary receipt does not cover exactly the five delivered public files')
