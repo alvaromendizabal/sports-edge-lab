@@ -1,7 +1,7 @@
-<!-- FBS_V192_EXECUTION -->
+<!-- FBS_V193_EXECUTION -->
 # Latest verified FBS production run
 
-Run e1b67d68a44b4b698ba7959e0bf1be33 · source checked 2026-12-11T17:18:31.811708+00:00. This is the verified owner-run record, separate from dashboard deployment or qualification.
+Run 5d8b3c45402c4401a0d2d6f0bb3de491 · source checked 2026-12-11T22:12:01.605267+00:00. This is the verified owner-run record, separate from dashboard deployment or qualification.
 
 [Complete season dashboard](https://sports-edge-lab-fbs.alv-mendizabal.chatgpt.site/) · [V16 definitions and coverage](../v16/README.md)
 
@@ -12,4 +12,4 @@ Run e1b67d68a44b4b698ba7959e0bf1be33 · source checked 2026-12-11T17:18:31.81170
 | Winner | 655/850 | 652/850 | 51 |
 
 Validation-only, season-selected results. Opposing-team comparisons, incomplete observations and independent forward issues remain separate.
-<!-- END_FBS_V192_EXECUTION -->
+<!-- END_FBS_V193_EXECUTION -->
