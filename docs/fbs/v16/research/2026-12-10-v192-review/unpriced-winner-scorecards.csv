@@ -1,0 +1,46 @@
+cutoff,rank,policy_ref,policy_name,family,method,correct,graded,official_finals,missing,matched_kalshi,selection_exposed,independent_graded
+t5d,1,policy-49dc5cc179a3,ExtraTrees · 79A3,ExtraTrees,Point score forecast,619,831,901,70,False,True,0
+t5d,2,policy-6f5efaf28ea9,ExtraTrees · 8EA9,ExtraTrees,Score distribution,618,831,901,70,False,True,0
+t5d,3,policy-20f60f3432d9,Ridge regression · 32D9,Ridge regression,Score distribution,617,831,901,70,False,True,0
+t5d,4,policy-71973102a9e2,ExtraTrees · A9E2,ExtraTrees,Score distribution,617,831,901,70,False,True,0
+t5d,5,policy-ccda0c59735a,Ridge regression · 735A,Ridge regression,Score distribution,616,831,901,70,False,True,0
+t1d,1,policy-6f5efaf28ea9,ExtraTrees · 8EA9,ExtraTrees,Score distribution,670,892,901,9,False,True,0
+t1d,2,policy-49dc5cc179a3,ExtraTrees · 79A3,ExtraTrees,Point score forecast,667,892,901,9,False,True,0
+t1d,3,policy-71973102a9e2,ExtraTrees · A9E2,ExtraTrees,Score distribution,664,892,901,9,False,True,0
+t1d,4,policy-e0fa2cc56562,Ridge regression · 6562,Ridge regression,Score distribution,664,892,901,9,False,True,0
+t1d,5,policy-ccda0c59735a,Ridge regression · 735A,Ridge regression,Score distribution,663,892,901,9,False,True,0
+t1h,1,policy-140360e8b6b7,ExtraTrees · B6B7,ExtraTrees,Score distribution,700,899,901,2,False,True,0
+t1h,2,policy-13b4a9163afe,ExtraTrees · 3AFE,ExtraTrees,Score distribution,699,899,901,2,False,True,0
+t1h,3,policy-76ff1578c0e3,ExtraTrees · C0E3,ExtraTrees,Point score forecast,699,899,901,2,False,True,0
+t1h,4,policy-74cacf9d7203,ExtraTrees · 7203,ExtraTrees,Score distribution,699,899,901,2,False,True,0
+t1h,5,policy-99c4f0a43bd5,ExtraTrees · 3BD5,ExtraTrees,Score distribution,698,899,901,2,False,True,0
+t45m,1,policy-13b4a9163afe,ExtraTrees · 3AFE,ExtraTrees,Score distribution,701,901,901,0,False,True,0
+t45m,2,policy-140360e8b6b7,ExtraTrees · B6B7,ExtraTrees,Score distribution,701,901,901,0,False,True,0
+t45m,3,policy-76ff1578c0e3,ExtraTrees · C0E3,ExtraTrees,Point score forecast,700,901,901,0,False,True,0
+t45m,4,policy-74cacf9d7203,ExtraTrees · 7203,ExtraTrees,Score distribution,699,901,901,0,False,True,0
+t45m,5,policy-99c4f0a43bd5,ExtraTrees · 3BD5,ExtraTrees,Score distribution,699,901,901,0,False,True,0
+t30m,1,policy-13b4a9163afe,ExtraTrees · 3AFE,ExtraTrees,Score distribution,701,901,901,0,False,True,0
+t30m,2,policy-140360e8b6b7,ExtraTrees · B6B7,ExtraTrees,Score distribution,701,901,901,0,False,True,0
+t30m,3,policy-76ff1578c0e3,ExtraTrees · C0E3,ExtraTrees,Point score forecast,700,901,901,0,False,True,0
+t30m,4,policy-74cacf9d7203,ExtraTrees · 7203,ExtraTrees,Score distribution,699,901,901,0,False,True,0
+t30m,5,policy-99c4f0a43bd5,ExtraTrees · 3BD5,ExtraTrees,Score distribution,699,901,901,0,False,True,0
+before15,1,policy-13b4a9163afe,ExtraTrees · 3AFE,ExtraTrees,Score distribution,701,901,901,0,False,True,0
+before15,2,policy-140360e8b6b7,ExtraTrees · B6B7,ExtraTrees,Score distribution,701,901,901,0,False,True,0
+before15,3,policy-76ff1578c0e3,ExtraTrees · C0E3,ExtraTrees,Point score forecast,700,901,901,0,False,True,0
+before15,4,policy-74cacf9d7203,ExtraTrees · 7203,ExtraTrees,Score distribution,699,901,901,0,False,True,0
+before15,5,policy-99c4f0a43bd5,ExtraTrees · 3BD5,ExtraTrees,Score distribution,699,901,901,0,False,True,0
+exact,1,policy-13b4a9163afe,ExtraTrees · 3AFE,ExtraTrees,Score distribution,701,901,901,0,False,True,0
+exact,2,policy-140360e8b6b7,ExtraTrees · B6B7,ExtraTrees,Score distribution,701,901,901,0,False,True,0
+exact,3,policy-76ff1578c0e3,ExtraTrees · C0E3,ExtraTrees,Point score forecast,700,901,901,0,False,True,0
+exact,4,policy-74cacf9d7203,ExtraTrees · 7203,ExtraTrees,Score distribution,699,901,901,0,False,True,0
+exact,5,policy-99c4f0a43bd5,ExtraTrees · 3BD5,ExtraTrees,Score distribution,699,901,901,0,False,True,0
+t5m,1,policy-13b4a9163afe,ExtraTrees · 3AFE,ExtraTrees,Score distribution,701,901,901,0,False,True,0
+t5m,2,policy-140360e8b6b7,ExtraTrees · B6B7,ExtraTrees,Score distribution,701,901,901,0,False,True,0
+t5m,3,policy-76ff1578c0e3,ExtraTrees · C0E3,ExtraTrees,Point score forecast,700,901,901,0,False,True,0
+t5m,4,policy-74cacf9d7203,ExtraTrees · 7203,ExtraTrees,Score distribution,699,901,901,0,False,True,0
+t5m,5,policy-99c4f0a43bd5,ExtraTrees · 3BD5,ExtraTrees,Score distribution,699,901,901,0,False,True,0
+preferred15,1,policy-13b4a9163afe,ExtraTrees · 3AFE,ExtraTrees,Score distribution,701,901,901,0,False,True,0
+preferred15,2,policy-140360e8b6b7,ExtraTrees · B6B7,ExtraTrees,Score distribution,701,901,901,0,False,True,0
+preferred15,3,policy-76ff1578c0e3,ExtraTrees · C0E3,ExtraTrees,Point score forecast,700,901,901,0,False,True,0
+preferred15,4,policy-74cacf9d7203,ExtraTrees · 7203,ExtraTrees,Score distribution,699,901,901,0,False,True,0
+preferred15,5,policy-99c4f0a43bd5,ExtraTrees · 3BD5,ExtraTrees,Score distribution,699,901,901,0,False,True,0

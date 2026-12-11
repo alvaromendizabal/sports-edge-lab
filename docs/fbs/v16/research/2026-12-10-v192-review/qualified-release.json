@@ -1,0 +1,173 @@
+{
+  "cases": [
+    {
+      "case": "warm-integrity",
+      "exit": 0,
+      "expected_exit": [
+        0
+      ],
+      "first_output_seconds": 0.0010557369969319552,
+      "observed_stream_growth_before_exit": false
+    },
+    {
+      "case": "missing-local-s3",
+      "exit": 0,
+      "expected_exit": [
+        0
+      ],
+      "first_output_seconds": 0.0013600980018964037,
+      "observed_stream_growth_before_exit": false
+    },
+    {
+      "case": "damaged-local-s3",
+      "exit": 0,
+      "expected_exit": [
+        0
+      ],
+      "first_output_seconds": 0.0014463189945672639,
+      "observed_stream_growth_before_exit": false
+    },
+    {
+      "case": "preauth-quiet",
+      "exit": 0,
+      "expected_exit": [
+        0
+      ],
+      "first_output_seconds": 0.0022361480005201884,
+      "observed_stream_growth_before_exit": true
+    },
+    {
+      "case": "bad-digest",
+      "exit": 1,
+      "expected_exit": [
+        1
+      ],
+      "first_output_seconds": 0.0013068780026515014,
+      "observed_stream_growth_before_exit": false
+    },
+    {
+      "case": "before-initialization",
+      "exit": 1,
+      "expected_exit": [
+        1
+      ],
+      "first_output_seconds": 0.0013143650066922419,
+      "observed_stream_growth_before_exit": false
+    },
+    {
+      "case": "child-failure",
+      "exit": 7,
+      "expected_exit": [
+        7
+      ],
+      "first_output_seconds": 0.0013058760014246218,
+      "observed_stream_growth_before_exit": false
+    },
+    {
+      "case": "one-worker-quiet",
+      "exit": 0,
+      "expected_exit": [
+        0
+      ],
+      "first_output_seconds": 0.0013367780047701672,
+      "observed_stream_growth_before_exit": true
+    },
+    {
+      "case": "interrupted",
+      "exit": 75,
+      "expected_exit": [
+        75
+      ],
+      "first_output_seconds": 0.00133992699556984,
+      "observed_stream_growth_before_exit": false
+    },
+    {
+      "case": "resumed",
+      "exit": 0,
+      "expected_exit": [
+        0
+      ],
+      "first_output_seconds": 0.0013219589964137413,
+      "observed_stream_growth_before_exit": false
+    },
+    {
+      "case": "warm-checkpoints",
+      "exit": 0,
+      "expected_exit": [
+        0
+      ],
+      "first_output_seconds": 0.0012851450010202825,
+      "observed_stream_growth_before_exit": false
+    },
+    {
+      "case": "held-existing-owner-lock",
+      "exit": 73,
+      "expected_exit": [
+        73
+      ],
+      "first_output_seconds": 0.0012969309973414056,
+      "observed_stream_growth_before_exit": false
+    },
+    {
+      "case": "actual-owner-budget",
+      "exit": 1,
+      "expected_exit": [
+        1
+      ],
+      "first_output_seconds": 0.0013518299965653569,
+      "observed_stream_growth_before_exit": false
+    },
+    {
+      "case": "terminated-child",
+      "exit": -15,
+      "expected_exit": [
+        -15
+      ],
+      "first_output_seconds": 0.0013540169966290705,
+      "observed_stream_growth_before_exit": false
+    },
+    {
+      "case": "full-cold-resume-warm",
+      "exit": 0,
+      "expected_exit": [
+        0
+      ],
+      "first_output_seconds": 0.0013126179983373731,
+      "observed_stream_growth_before_exit": false
+    }
+  ],
+  "current_issue_utc": "2026-12-11T03:13:52.530264+00:00",
+  "dashboard": "https://sports-edge-lab-fbs.alv-mendizabal.chatgpt.site/",
+  "executable_bytes": 1405559384,
+  "executable_sha256": "ee6e7a79d9ddea9978a631d1fa8c6dda62aef12a7921c58f88daeb4ca85abc12",
+  "independent_graded": 0,
+  "installation_receipt_sha256": "29b3a7f490ba7c008d50b384811cf8b7e141fc48f5e4c027d3399766556d5a30",
+  "launcher_bytes": 41419,
+  "launcher_sha256": "a8defb6f18bd511f0787fb4283ff71d6a2445431e3e1177ce2c299b561939628",
+  "main_max_compute_cost_usd": 200,
+  "main_max_wall_minutes": 1440,
+  "main_worker_ceiling": 42,
+  "normal_qualification_report_sha256": "cea00e47a6dd0a26442acf0cbe0d2e6e0e4309dbf39e0b4e949348a387c67c9d",
+  "owner_launches_main": true,
+  "owner_started": false,
+  "production_markers_unchanged": true,
+  "public_data_sha256": "9369a548fd728ad10050f362c3c2a6d150d5abcafe9190fb8f007f31bf828c0d",
+  "public_edition": "docs/fbs/v16/editions/0600a1d5a464f64b1279f39be2eaa683f3f0db9adc80ecc85747e797443d12d1/",
+  "qualification_certificate_sha256": "8b5f50e915a8b9ade97f8db48b5ada94ddae40117f95db921cb0908890dbed5e",
+  "qualification_exit": 0,
+  "qualification_gates": 15,
+  "qualified": true,
+  "qualified_utc": "2026-12-11T03:05:02.999851+00:00",
+  "registered_new": 412,
+  "registered_prior": 564,
+  "registered_total": 976,
+  "registration_sha256": "cd1fce4e0436e9d64aba84d4abcf3fb74c1054d5eba9ad4b58e8a4d3647ca8ff",
+  "registry_sha256": "fa0b8ff0a8db462fc2e5eb31f974811a700831dd5151373017da2da31890d7ec",
+  "release": "V192",
+  "runtime_sha256": "cd43cdbc52d7b28d008c4a7c10a93116eee7be297315118ddaf243b97ce1949f",
+  "schema": "fbs.v192.public-qualified-release.v1",
+  "scientific_verification_sha256": "e20cc1f8f230d1d865b69fae59b209a80ff7853104993c09367ebccb40ec3732",
+  "selection_exposed": true,
+  "source_board_commit": "b610591416e8254260d38feabae3cc5441fd7bf8",
+  "source_checked_utc": "2026-12-11T03:06:38.566878+00:00"
+}
