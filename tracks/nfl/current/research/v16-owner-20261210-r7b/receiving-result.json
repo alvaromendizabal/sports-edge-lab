@@ -1,0 +1,65 @@
+{
+  "earlier_only_fits": 65,
+  "id": "NFL_V16_R7_CONDITIONAL_SCORE_REPRICE_0558C45038FD_FD56AD4B",
+  "independent_graded": 0,
+  "kind": "receiving validation re-evaluation on newly authenticated native offers",
+  "native_target_sha256": "0558c45038fd860f049e0042d0262e2003049e972f973248a260c82993f0f19c",
+  "negative_vs_retained": 36,
+  "new_fits_for_changed_prices": 0,
+  "new_preseason_model_heads": 13,
+  "nonempty_observed_panels": 36,
+  "null_vs_retained": 0,
+  "observed_leader_panels": 0,
+  "observed_top_five_panels": 0,
+  "official_finals": 193,
+  "one_hour_totals": {
+    "alias": "NFL-V16-T-b22a4481cf",
+    "control_correct": 105,
+    "correct": 118,
+    "graded": 193
+  },
+  "origin": [
+    "FBS",
+    "NBA",
+    "NFL"
+  ],
+  "positive_vs_retained": 0,
+  "prior_published_edition": {
+    "five_minute_totals": {
+      "alias": "NFL-V16-T-fabe28b6d9",
+      "correct": 124,
+      "graded": 193,
+      "kalshi_correct": 98
+    },
+    "native_target_sha256": "d9cdd2d452420c7f5a99abaae489fdf4d674238a70fd41d14136cc720d100093",
+    "official_finals": 193,
+    "one_hour_totals": {
+      "alias": "NFL-V16-T-0bfe7e1141",
+      "correct": 119,
+      "graded": 193,
+      "kalshi_correct": 109
+    },
+    "public_scoreboard_sha256": "aafa7ef326a84ddd390b706e7899ef0405e047ed9b1f5f79ed3f34b7885c34e4",
+    "receiving_id": "NFL_V16_R7_CONDITIONAL_SCORE_RECEPTION_R1",
+    "screenshot_policy": {
+      "alias": "NFL-V16-T-d12aca3ba6",
+      "correct": 115,
+      "graded": 193
+    },
+    "selection_utc": "2026-12-11T03:52:54.277624+00:00",
+    "two_team_target_sha256": "bfcf1b350fc0fd41175e5d5f275e83bcfe707e755eb827088d482378dd0cc2e1"
+  },
+  "protocol": "V16",
+  "public_summary_sha256": "fcbec3a0bb5599af59ffd430b405153ccf54f0a917e670867812c70f46331971",
+  "receiver": "NFL",
+  "registered_before_new_receiving_predictions": true,
+  "registered_earlier_fits_reused": 65,
+  "registered_utc": "2026-12-11T03:32:54.088022+00:00",
+  "registration_sha256": "da272738436d83cd2130488899d83bce5e75b1bc0f0095780276724027878769",
+  "reported_utc": "2026-12-11T04:10:08.380862+00:00",
+  "selection_exposed": true,
+  "settings_per_market": 21,
+  "source_checkpoint": "20261211T022540Z-c70efaa202",
+  "source_ledger_blob": "ca5835affb3cb9f3fa7a7e20ef9cae563d42b2be",
+  "two_team_target_sha256": "fd56ad4bb3cfd540621ab6322cfa599e4c735058bd5f038222343075d35c9402"
+}

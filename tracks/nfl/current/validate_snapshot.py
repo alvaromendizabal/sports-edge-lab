@@ -235,7 +235,13 @@ def main():
     p=argparse.ArgumentParser();p.add_argument('--root',type=Path,default=Path(__file__).resolve().parent);p.add_argument('--publication-receipt',type=Path);p.add_argument('--javascript-out',type=Path);p.add_argument('--self-test',action='store_true');args=p.parse_args();root=args.root
     data=json.loads((root/'data.json').read_bytes());counts=validate_data(data);html=(root/'index.html').read_text()
     embedded=re.search(r'<script\s+id="nfl-data"\s+type="application/json">(.*?)</script>',html,re.S)
-    require(embedded is not None and json.loads(embedded.group(1))==data,'Delivered HTML data differs from the canonical JSON')
+    require(embedded is not None,'Delivered HTML lacks its self-contained public data')
+    inline=json.loads(embedded.group(1))
+    if set(inline)=={'public_data_gzip'}:
+        import base64
+        import gzip
+        inline=json.loads(gzip.decompress(base64.b64decode(inline['public_data_gzip'],validate=True)))
+    require(inline==data,'Delivered HTML data differs from the canonical JSON')
     validate_navigation(html)
     for name in FILES:
         value=(root/name).read_text();require(not PRIVATE.search(value) and not MODEL.search(value),'Restricted delivered bytes in '+name)

@@ -1,0 +1,181 @@
+design,market,cutoff,rank,model,basis,matched,direct,fallback,direct_with_feature_clocks,closest_direct_input_seconds_before_kickoff,closest_market_observation_seconds_before_kickoff,median_market_observation_seconds_before_kickoff
+native,spread,T15_BEFORE,1,NFL-V16-S-123ba97683,admitted score-law inputs,193,193,0,193,86400.0,960.0,960.0
+native,spread,T15_BEFORE,2,NFL-V16-S-4a3eef7fc2,admitted complete football feature snapshot,193,118,75,118,1186.0,960.0,960.0
+native,spread,T15_BEFORE,3,NFL-V16-S-cb9a21a7f8,admitted complete football feature snapshot,193,118,75,118,1186.0,960.0,960.0
+native,spread,T15_BEFORE,4,NFL-V16-S-26f246ad9c,admitted complete football feature snapshot,193,118,75,118,1186.0,960.0,960.0
+native,spread,T15_BEFORE,5,NFL-V16-S-0892f804e8,admitted score-law inputs,193,193,0,193,86400.0,960.0,960.0
+native,spread,T15_EXACT,1,NFL-V16-S-123ba97683,admitted score-law inputs,192,192,0,192,86400.0,900.0,900.0
+native,spread,T15_EXACT,2,NFL-V16-S-4ef0561ab0,admitted complete football feature snapshot,192,116,76,116,1186.0,900.0,900.0
+native,spread,T15_EXACT,3,NFL-V16-S-0892f804e8,admitted score-law inputs,192,192,0,192,86400.0,900.0,900.0
+native,spread,T15_EXACT,4,NFL-V16-S-1c294a3430,admitted complete football feature snapshot,192,155,37,155,1186.0,900.0,900.0
+native,spread,T15_EXACT,5,NFL-V16-S-1c54de26d3,admitted complete football feature snapshot,192,155,37,155,1186.0,900.0,900.0
+native,spread,T15_PREFERRED,1,NFL-V16-S-123ba97683,admitted score-law inputs,193,193,0,193,86400.0,900.0,900.0
+native,spread,T15_PREFERRED,2,NFL-V16-S-4ef0561ab0,admitted complete football feature snapshot,193,116,77,116,1186.0,900.0,900.0
+native,spread,T15_PREFERRED,3,NFL-V16-S-0892f804e8,admitted score-law inputs,193,193,0,193,86400.0,900.0,900.0
+native,spread,T15_PREFERRED,4,NFL-V16-S-1c294a3430,admitted complete football feature snapshot,193,156,37,156,1186.0,900.0,900.0
+native,spread,T15_PREFERRED,5,NFL-V16-S-1c54de26d3,admitted complete football feature snapshot,193,156,37,156,1186.0,900.0,900.0
+native,spread,T1D,1,NFL-V16-S-3f3111ac9a,admitted complete football feature snapshot,187,175,12,175,87300.0,86400.0,86664.0
+native,spread,T1D,2,NFL-V16-S-7a9e21c9bf,admitted complete football feature snapshot,187,175,12,175,87300.0,86400.0,86664.0
+native,spread,T1D,3,NFL-V16-S-744b3b0d94,admitted complete football feature snapshot,187,175,12,175,87300.0,86400.0,86664.0
+native,spread,T1D,4,NFL-V16-S-e52b8b21d8,admitted complete football feature snapshot,187,50,137,50,154247.0,86400.0,86664.0
+native,spread,T1D,5,NFL-V16-S-92eb713288,admitted complete football feature snapshot,187,50,137,50,154247.0,86400.0,86664.0
+native,spread,T1H,1,NFL-V16-S-11a74a0c65,admitted complete football feature snapshot,193,6,187,6,233100.0,3600.0,3600.0
+native,spread,T1H,2,NFL-V16-S-3493530f87,admitted complete football feature snapshot,193,6,187,6,233100.0,3600.0,3600.0
+native,spread,T1H,3,NFL-V16-S-b5a1e3d9f2,admitted complete football feature snapshot,193,6,187,6,233100.0,3600.0,3600.0
+native,spread,T1H,4,NFL-V16-S-d48f3f88d2,admitted complete football feature snapshot,193,6,187,6,233100.0,3600.0,3600.0
+native,spread,T1H,5,NFL-V16-S-65608a5f55,admitted complete football feature snapshot,193,6,187,6,233100.0,3600.0,3600.0
+native,spread,T30M,1,NFL-V16-S-ee33802a7c,admitted complete football feature snapshot,193,58,135,58,220500.0,1800.0,2064.0
+native,spread,T30M,2,NFL-V16-S-4a3eef7fc2,admitted complete football feature snapshot,193,59,134,59,9581.0,1800.0,2064.0
+native,spread,T30M,3,NFL-V16-S-15eaeb675b,admitted complete football feature snapshot,193,59,134,59,9581.0,1800.0,2064.0
+native,spread,T30M,4,NFL-V16-S-26f246ad9c,admitted complete football feature snapshot,193,59,134,59,9581.0,1800.0,2064.0
+native,spread,T30M,5,NFL-V16-S-bdfc43d3b1,admitted complete football feature snapshot,193,58,135,58,220500.0,1800.0,2064.0
+native,spread,T45M,1,NFL-V16-S-0bfecbf9be,admitted score-law inputs,193,193,0,193,86400.0,2963.0,2964.0
+native,spread,T45M,2,NFL-V16-S-4ef0561ab0,admitted complete football feature snapshot,193,58,135,58,9581.0,2963.0,2964.0
+native,spread,T45M,3,NFL-V16-S-8b92fbb8b0,admitted complete football feature snapshot,193,58,135,58,9581.0,2963.0,2964.0
+native,spread,T45M,4,NFL-V16-S-cb9a21a7f8,admitted complete football feature snapshot,193,58,135,58,9581.0,2963.0,2964.0
+native,spread,T45M,5,NFL-V16-S-3746db2de4,admitted complete football feature snapshot,193,58,135,58,9581.0,2963.0,2964.0
+native,spread,T5D,1,NFL-V16-S-c0bbabfd07,admitted score-law inputs,181,181,0,181,432900.0,432262.0,432264.0
+native,spread,T5D,2,NFL-V16-S-4b012e0b5d,admitted score-law inputs,181,181,0,181,432900.0,432262.0,432264.0
+native,spread,T5D,3,NFL-V16-S-83c6a229d7,admitted score-law inputs,181,181,0,181,432900.0,432262.0,432264.0
+native,spread,T5D,4,NFL-V16-S-0892f804e8,admitted score-law inputs,181,181,0,181,432900.0,432262.0,432264.0
+native,spread,T5D,5,NFL-V16-S-dd8b756cbf,admitted score-law inputs,181,181,0,181,432900.0,432262.0,432264.0
+native,spread,T5M,1,NFL-V16-S-5bc24f42eb,admitted complete football feature snapshot,193,143,50,143,1186.0,300.0,564.0
+native,spread,T5M,2,NFL-V16-S-15eaeb675b,admitted complete football feature snapshot,193,65,128,65,1186.0,300.0,564.0
+native,spread,T5M,3,NFL-V16-S-1c54de26d3,admitted complete football feature snapshot,193,143,50,143,1186.0,300.0,564.0
+native,spread,T5M,4,NFL-V16-S-bbef804963,admitted complete football feature snapshot,193,60,133,60,80447.0,300.0,564.0
+native,spread,T5M,5,NFL-V16-S-cf121e88f4,admitted complete football feature snapshot,193,60,133,60,80447.0,300.0,564.0
+native,total,T15_BEFORE,1,NFL-V16-T-9249cc9035,admitted complete football feature snapshot,193,193,0,193,1186.0,960.0,960.0
+native,total,T15_BEFORE,2,NFL-V16-T-aa8d0f9187,admitted complete football feature snapshot,193,183,10,183,1186.0,960.0,960.0
+native,total,T15_BEFORE,3,NFL-V16-T-b3af04b952,admitted complete football feature snapshot,193,193,0,193,1186.0,960.0,960.0
+native,total,T15_BEFORE,4,NFL-V16-T-57dd0c14bd,admitted complete football feature snapshot,193,183,10,183,1186.0,960.0,960.0
+native,total,T15_BEFORE,5,NFL-V16-T-0bfe7e1141,admitted complete football feature snapshot,193,193,0,193,1186.0,960.0,960.0
+native,total,T15_EXACT,1,NFL-V16-T-de9df322aa,admitted complete football feature snapshot,192,90,102,90,1188.0,900.0,900.0
+native,total,T15_EXACT,2,NFL-V16-T-9249cc9035,admitted complete football feature snapshot,192,192,0,192,1186.0,900.0,900.0
+native,total,T15_EXACT,3,NFL-V16-T-64f5243a44,admitted complete football feature snapshot,192,170,22,170,1186.0,900.0,900.0
+native,total,T15_EXACT,4,NFL-V16-T-aa8d0f9187,admitted complete football feature snapshot,192,182,10,182,1186.0,900.0,900.0
+native,total,T15_EXACT,5,NFL-V16-T-b3af04b952,admitted complete football feature snapshot,192,192,0,192,1186.0,900.0,900.0
+native,total,T15_PREFERRED,1,NFL-V16-T-de9df322aa,admitted complete football feature snapshot,193,90,103,90,1188.0,900.0,900.0
+native,total,T15_PREFERRED,2,NFL-V16-T-9249cc9035,admitted complete football feature snapshot,193,193,0,193,1186.0,900.0,900.0
+native,total,T15_PREFERRED,3,NFL-V16-T-64f5243a44,admitted complete football feature snapshot,193,170,23,170,1186.0,900.0,900.0
+native,total,T15_PREFERRED,4,NFL-V16-T-aa8d0f9187,admitted complete football feature snapshot,193,183,10,183,1186.0,900.0,900.0
+native,total,T15_PREFERRED,5,NFL-V16-T-b3af04b952,admitted complete football feature snapshot,193,193,0,193,1186.0,900.0,900.0
+native,total,T1D,1,NFL-V16-T-bab30618d5,admitted complete football feature snapshot,186,157,29,157,87300.0,86400.0,86664.0
+native,total,T1D,2,NFL-V16-T-0bfe7e1141,admitted complete football feature snapshot,186,157,29,157,87300.0,86400.0,86664.0
+native,total,T1D,3,NFL-V16-T-3bbd0dedf1,admitted complete football feature snapshot,186,148,38,148,87300.0,86400.0,86664.0
+native,total,T1D,4,NFL-V16-T-5fcc90e39f,admitted complete football feature snapshot,186,171,15,171,87300.0,86400.0,86664.0
+native,total,T1D,5,NFL-V16-T-93d546ffaf,admitted complete football feature snapshot,186,157,29,157,87300.0,86400.0,86664.0
+native,total,T1H,1,NFL-V16-T-b22a4481cf,admitted complete football feature snapshot,193,171,22,171,5382.0,3600.0,3600.0
+native,total,T1H,2,NFL-V16-T-b5050041e0,admitted complete football feature snapshot,193,162,31,162,5382.0,3600.0,3600.0
+native,total,T1H,3,NFL-V16-T-8ad81eb350,admitted complete football feature snapshot,193,61,132,61,87300.0,3600.0,3600.0
+native,total,T1H,4,NFL-V16-T-b36799d848,admitted complete football feature snapshot,193,171,22,171,5382.0,3600.0,3600.0
+native,total,T1H,5,NFL-V16-T-d17f6d275a,admitted complete football feature snapshot,193,162,31,162,5382.0,3600.0,3600.0
+native,total,T30M,1,NFL-V16-T-747986a6c0,admitted complete football feature snapshot,193,186,7,186,2088.0,1800.0,2064.0
+native,total,T30M,2,NFL-V16-T-b5050041e0,admitted complete football feature snapshot,193,176,17,176,5382.0,1800.0,2064.0
+native,total,T30M,3,NFL-V16-T-b22a4481cf,admitted complete football feature snapshot,193,181,12,181,5382.0,1800.0,2064.0
+native,total,T30M,4,NFL-V16-T-ff1bb7ba4c,admitted complete football feature snapshot,193,184,9,184,5382.0,1800.0,2064.0
+native,total,T30M,5,NFL-V16-T-4309863de9,admitted complete football feature snapshot,193,186,7,186,2088.0,1800.0,2064.0
+native,total,T45M,1,NFL-V16-T-b22a4481cf,admitted complete football feature snapshot,193,185,8,185,5382.0,2963.0,2964.0
+native,total,T45M,2,NFL-V16-T-b5050041e0,admitted complete football feature snapshot,193,184,9,184,5382.0,2963.0,2964.0
+native,total,T45M,3,NFL-V16-T-e1142fb91b,admitted complete football feature snapshot,193,185,8,185,5382.0,2963.0,2964.0
+native,total,T45M,4,NFL-V16-T-9527b7c1f4,admitted complete football feature snapshot,193,185,8,185,5382.0,2963.0,2964.0
+native,total,T45M,5,NFL-V16-T-d12aca3ba6,admitted complete football feature snapshot,193,85,108,85,87300.0,2963.0,2964.0
+native,total,T5D,1,NFL-V16-T-ba76c443a7,admitted score-law inputs,181,181,0,181,432900.0,432262.0,432264.0
+native,total,T5D,2,NFL-V16-T-9fbe54d18b,admitted score-law inputs,181,181,0,181,432900.0,432262.0,432264.0
+native,total,T5D,3,NFL-V16-T-640fbd6ee1,admitted score-law inputs,181,181,0,181,432900.0,432262.0,432264.0
+native,total,T5D,4,NFL-V16-T-0a19f2d94f,admitted complete football feature snapshot,181,14,167,14,513347.0,432262.0,432264.0
+native,total,T5D,5,NFL-V16-T-b19c2d537b,admitted complete football feature snapshot,181,14,167,14,513347.0,432262.0,432264.0
+native,total,T5M,1,NFL-V16-T-fabe28b6d9,admitted complete football feature snapshot,193,187,6,187,1186.0,300.0,564.0
+native,total,T5M,2,NFL-V16-T-95bafe7a92,admitted complete football feature snapshot,193,191,2,191,1186.0,300.0,564.0
+native,total,T5M,3,NFL-V16-T-9527b7c1f4,admitted complete football feature snapshot,193,193,0,193,1186.0,300.0,564.0
+native,total,T5M,4,NFL-V16-T-b3af04b952,admitted complete football feature snapshot,193,179,14,179,1186.0,300.0,564.0
+native,total,T5M,5,NFL-V16-T-feea2e915c,admitted complete football feature snapshot,193,187,6,187,1186.0,300.0,564.0
+native,winner,T15_BEFORE,1,NFL-V16-W-4eff4b7270,prior weekly settlement in team residual fit,192,192,0,192,506795.268398,960.0,960.0
+native,winner,T15_BEFORE,2,NFL-V16-W-a362ac690a,prior weekly settlement in team residual fit,192,192,0,192,506795.268398,960.0,960.0
+native,winner,T15_BEFORE,3,NFL-V16-W-be0dbdfc6f,admitted complete football feature snapshot,192,13,179,13,141647.0,960.0,960.0
+native,winner,T15_BEFORE,4,NFL-V16-W-ad3fbe8b54,admitted complete football feature snapshot,192,13,179,13,141647.0,960.0,960.0
+native,winner,T15_BEFORE,5,NFL-V16-W-295eeae802,admitted score-law inputs,192,192,0,192,86400.0,960.0,960.0
+native,winner,T15_EXACT,1,NFL-V16-W-LEGACY-T15,prior weekly settlement in team residual fit,191,191,0,191,160480.061762,900.0,900.0
+native,winner,T15_EXACT,2,NFL-V16-W-4eff4b7270,prior weekly settlement in team residual fit,191,191,0,191,506795.268398,900.0,900.0
+native,winner,T15_EXACT,3,NFL-V16-W-a362ac690a,prior weekly settlement in team residual fit,191,191,0,191,506795.268398,900.0,900.0
+native,winner,T15_EXACT,4,NFL-V16-W-be0dbdfc6f,admitted complete football feature snapshot,191,13,178,13,141647.0,900.0,900.0
+native,winner,T15_EXACT,5,NFL-V16-W-ad3fbe8b54,admitted complete football feature snapshot,191,13,178,13,141647.0,900.0,900.0
+native,winner,T15_PREFERRED,1,NFL-V16-W-LEGACY-T15,prior weekly settlement in team residual fit,192,192,0,192,160480.061762,900.0,900.0
+native,winner,T15_PREFERRED,2,NFL-V16-W-4eff4b7270,prior weekly settlement in team residual fit,192,192,0,192,506795.268398,900.0,900.0
+native,winner,T15_PREFERRED,3,NFL-V16-W-a362ac690a,prior weekly settlement in team residual fit,192,192,0,192,506795.268398,900.0,900.0
+native,winner,T15_PREFERRED,4,NFL-V16-W-be0dbdfc6f,admitted complete football feature snapshot,192,13,179,13,141647.0,900.0,900.0
+native,winner,T15_PREFERRED,5,NFL-V16-W-ad3fbe8b54,admitted complete football feature snapshot,192,13,179,13,141647.0,900.0,900.0
+native,winner,T1D,1,NFL-V16-W-ad908afe43,prior weekly settlement in team residual fit,30,30,0,30,506795.268398,88381.62986,428131.62986
+native,winner,T1D,2,NFL-V16-W-9fe8da5b25,prior weekly settlement in team residual fit,30,30,0,30,506795.268398,88381.62986,428131.62986
+native,winner,T1D,3,NFL-V16-W-a362ac690a,prior weekly settlement in team residual fit,30,30,0,30,506795.268398,88381.62986,428131.62986
+native,winner,T1D,4,NFL-V16-W-51481ebeab,prior weekly settlement in team residual fit,30,30,0,30,506795.268398,88381.62986,428131.62986
+native,winner,T1D,5,NFL-V16-W-b0b11f9470,market observation,30,30,0,0,,88381.62986,428131.62986
+native,winner,T1H,1,NFL-V16-W-033bcf300b,admitted score-law inputs,149,149,0,149,100200.0,3600.0,3600.0
+native,winner,T1H,2,NFL-V16-W-4eff4b7270,prior weekly settlement in team residual fit,149,149,0,149,506795.268398,3600.0,3600.0
+native,winner,T1H,3,NFL-V16-W-a362ac690a,prior weekly settlement in team residual fit,149,149,0,149,506795.268398,3600.0,3600.0
+native,winner,T1H,4,NFL-V16-W-fc741e70d6,admitted complete football feature snapshot,149,11,138,11,233100.0,3600.0,3600.0
+native,winner,T1H,5,NFL-V16-W-091e519b0f,admitted complete football feature snapshot,149,11,138,11,233100.0,3600.0,3600.0
+native,winner,T30M,1,NFL-V16-W-033bcf300b,admitted score-law inputs,149,149,0,149,100200.0,2186.54965,3600.0
+native,winner,T30M,2,NFL-V16-W-4eff4b7270,prior weekly settlement in team residual fit,149,149,0,149,506795.268398,2186.54965,3600.0
+native,winner,T30M,3,NFL-V16-W-a362ac690a,prior weekly settlement in team residual fit,149,149,0,149,506795.268398,2186.54965,3600.0
+native,winner,T30M,4,NFL-V16-W-204d7dbc9d,admitted complete football feature snapshot,149,10,139,10,233100.0,2186.54965,3600.0
+native,winner,T30M,5,NFL-V16-W-1979c91ae1,admitted complete football feature snapshot,149,10,139,10,233100.0,2186.54965,3600.0
+native,winner,T45M,1,NFL-V16-W-033bcf300b,admitted score-law inputs,149,149,0,149,100200.0,3600.0,3600.0
+native,winner,T45M,2,NFL-V16-W-4eff4b7270,prior weekly settlement in team residual fit,149,149,0,149,506795.268398,3600.0,3600.0
+native,winner,T45M,3,NFL-V16-W-a362ac690a,prior weekly settlement in team residual fit,149,149,0,149,506795.268398,3600.0,3600.0
+native,winner,T45M,4,NFL-V16-W-fc741e70d6,admitted complete football feature snapshot,149,11,138,11,233100.0,3600.0,3600.0
+native,winner,T45M,5,NFL-V16-W-091e519b0f,admitted complete football feature snapshot,149,11,138,11,233100.0,3600.0,3600.0
+native,winner,T5D,1,NFL-V16-W-ad908afe43,prior weekly settlement in team residual fit,16,16,0,16,852580.061762,435181.62986,1013581.62986
+native,winner,T5D,2,NFL-V16-W-a362ac690a,prior weekly settlement in team residual fit,16,16,0,16,852580.061762,435181.62986,1013581.62986
+native,winner,T5D,3,NFL-V16-W-b0b11f9470,market observation,16,16,0,0,,435181.62986,1013581.62986
+native,winner,T5D,4,NFL-V16-W-4299bc72c1,admitted score-law inputs,16,16,0,16,965700.0,435181.62986,1013581.62986
+native,winner,T5D,5,NFL-V16-W-bc55c7d06e,admitted score-law inputs,16,16,0,16,965700.0,435181.62986,1013581.62986
+native,winner,T5M,1,NFL-V16-W-4eff4b7270,prior weekly settlement in team residual fit,192,192,0,192,506795.268398,900.0,900.0
+native,winner,T5M,2,NFL-V16-W-a362ac690a,prior weekly settlement in team residual fit,192,192,0,192,506795.268398,900.0,900.0
+native,winner,T5M,3,NFL-V16-W-be0dbdfc6f,admitted complete football feature snapshot,192,13,179,13,141647.0,900.0,900.0
+native,winner,T5M,4,NFL-V16-W-ad3fbe8b54,admitted complete football feature snapshot,192,13,179,13,141647.0,900.0,900.0
+native,winner,T5M,5,NFL-V16-W-295eeae802,admitted score-law inputs,192,192,0,192,86400.0,900.0,900.0
+two_yes,winner,T15_BEFORE,1,NFL-V16-W-LEGACY-TWO-YES-T15,prior weekly settlement in team residual fit,192,192,0,192,246514.856107,960.0,960.0
+two_yes,winner,T15_BEFORE,2,NFL-V16-W-4eff4b7270,prior weekly settlement in team residual fit,192,192,0,192,506795.268398,960.0,960.0
+two_yes,winner,T15_BEFORE,3,NFL-V16-W-ad3fbe8b54,admitted complete football feature snapshot,192,13,179,13,141647.0,960.0,960.0
+two_yes,winner,T15_BEFORE,4,NFL-V16-W-295eeae802,admitted score-law inputs,192,192,0,192,86400.0,960.0,960.0
+two_yes,winner,T15_BEFORE,5,NFL-V16-W-a362ac690a,prior weekly settlement in team residual fit,192,192,0,192,506795.268398,960.0,960.0
+two_yes,winner,T15_EXACT,1,NFL-V16-W-ad3fbe8b54,admitted complete football feature snapshot,187,13,174,13,141647.0,900.0,900.0
+two_yes,winner,T15_EXACT,2,NFL-V16-W-295eeae802,admitted score-law inputs,187,187,0,187,86400.0,900.0,900.0
+two_yes,winner,T15_EXACT,3,NFL-V16-W-4eff4b7270,prior weekly settlement in team residual fit,187,187,0,187,506795.268398,900.0,900.0
+two_yes,winner,T15_EXACT,4,NFL-V16-W-329016a1ee,prior weekly settlement in team residual fit,187,187,0,187,506795.268398,900.0,900.0
+two_yes,winner,T15_EXACT,5,NFL-V16-W-379852b7e1,admitted complete football feature snapshot,187,21,166,21,9581.0,900.0,900.0
+two_yes,winner,T15_PREFERRED,1,NFL-V16-W-LEGACY-TWO-YES-T15,prior weekly settlement in team residual fit,192,192,0,192,246514.856107,900.0,900.0
+two_yes,winner,T15_PREFERRED,2,NFL-V16-W-4eff4b7270,prior weekly settlement in team residual fit,192,192,0,192,506795.268398,900.0,900.0
+two_yes,winner,T15_PREFERRED,3,NFL-V16-W-ad3fbe8b54,admitted complete football feature snapshot,192,13,179,13,141647.0,900.0,900.0
+two_yes,winner,T15_PREFERRED,4,NFL-V16-W-295eeae802,admitted score-law inputs,192,192,0,192,86400.0,900.0,900.0
+two_yes,winner,T15_PREFERRED,5,NFL-V16-W-a362ac690a,prior weekly settlement in team residual fit,192,192,0,192,506795.268398,900.0,900.0
+two_yes,winner,T1D,1,NFL-V16-W-70bd91f19c,admitted complete football feature snapshot,185,21,164,21,141647.0,86664.0,86664.0
+two_yes,winner,T1D,2,NFL-V16-W-eb7971ea62,admitted complete football feature snapshot,185,21,164,21,141647.0,86664.0,86664.0
+two_yes,winner,T1D,3,NFL-V16-W-5c39cf78ff,prior weekly settlement in team residual fit,185,185,0,185,506795.268398,86664.0,86664.0
+two_yes,winner,T1D,4,NFL-V16-W-27e3e9d422,admitted complete football feature snapshot,185,21,164,21,141647.0,86664.0,86664.0
+two_yes,winner,T1D,5,NFL-V16-W-617e1b1ce4,admitted complete football feature snapshot,185,21,164,21,141647.0,86664.0,86664.0
+two_yes,winner,T1H,1,NFL-V16-W-1979c91ae1,admitted complete football feature snapshot,189,15,174,15,141647.0,3600.0,3600.0
+two_yes,winner,T1H,2,NFL-V16-W-295eeae802,admitted score-law inputs,189,189,0,189,86400.0,3600.0,3600.0
+two_yes,winner,T1H,3,NFL-V16-W-a362ac690a,prior weekly settlement in team residual fit,189,189,0,189,506795.268398,3600.0,3600.0
+two_yes,winner,T1H,4,NFL-V16-W-4eff4b7270,prior weekly settlement in team residual fit,189,189,0,189,506795.268398,3600.0,3600.0
+two_yes,winner,T1H,5,NFL-V16-W-37a413dc2f,admitted complete football feature snapshot,189,15,174,15,141647.0,3600.0,3600.0
+two_yes,winner,T30M,1,NFL-V16-W-4eff4b7270,prior weekly settlement in team residual fit,189,189,0,189,506795.268398,2063.0,2064.0
+two_yes,winner,T30M,2,NFL-V16-W-295eeae802,admitted score-law inputs,189,189,0,189,86400.0,2063.0,2064.0
+two_yes,winner,T30M,3,NFL-V16-W-a362ac690a,prior weekly settlement in team residual fit,189,189,0,189,506795.268398,2063.0,2064.0
+two_yes,winner,T30M,4,NFL-V16-W-1979c91ae1,admitted complete football feature snapshot,189,14,175,14,141647.0,2063.0,2064.0
+two_yes,winner,T30M,5,NFL-V16-W-033bcf300b,admitted score-law inputs,189,189,0,189,86400.0,2063.0,2064.0
+two_yes,winner,T45M,1,NFL-V16-W-1979c91ae1,admitted complete football feature snapshot,189,15,174,15,141647.0,2963.0,2964.0
+two_yes,winner,T45M,2,NFL-V16-W-295eeae802,admitted score-law inputs,189,189,0,189,86400.0,2963.0,2964.0
+two_yes,winner,T45M,3,NFL-V16-W-a362ac690a,prior weekly settlement in team residual fit,189,189,0,189,506795.268398,2963.0,2964.0
+two_yes,winner,T45M,4,NFL-V16-W-a8c0eff06a,admitted complete football feature snapshot,189,24,165,24,9581.0,2963.0,2964.0
+two_yes,winner,T45M,5,NFL-V16-W-37a413dc2f,admitted complete football feature snapshot,189,15,174,15,141647.0,2963.0,2964.0
+two_yes,winner,T5D,1,NFL-V16-W-295eeae802,admitted score-law inputs,184,184,0,184,432900.0,432262.0,432264.0
+two_yes,winner,T5D,2,NFL-V16-W-5c39cf78ff,prior weekly settlement in team residual fit,184,184,0,184,506795.268398,432262.0,432264.0
+two_yes,winner,T5D,3,NFL-V16-W-033bcf300b,admitted score-law inputs,184,184,0,184,432900.0,432262.0,432264.0
+two_yes,winner,T5D,4,NFL-V16-W-7bd8935907,admitted score-law inputs,184,184,0,184,432900.0,432262.0,432264.0
+two_yes,winner,T5D,5,NFL-V16-W-51481ebeab,prior weekly settlement in team residual fit,184,184,0,184,506795.268398,432262.0,432264.0
+two_yes,winner,T5M,1,NFL-V16-W-4eff4b7270,prior weekly settlement in team residual fit,192,192,0,192,506795.268398,563.0,564.0
+two_yes,winner,T5M,2,NFL-V16-W-97b3746801,prior weekly settlement in team residual fit,192,192,0,192,506795.268398,563.0,564.0
+two_yes,winner,T5M,3,NFL-V16-W-1979c91ae1,admitted complete football feature snapshot,192,15,177,15,141647.0,563.0,564.0
+two_yes,winner,T5M,4,NFL-V16-W-295eeae802,admitted score-law inputs,192,192,0,192,86400.0,563.0,564.0
+two_yes,winner,T5M,5,NFL-V16-W-033bcf300b,admitted score-law inputs,192,192,0,192,86400.0,563.0,564.0
