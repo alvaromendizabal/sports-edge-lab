@@ -1,0 +1,32 @@
+{
+  "earlier_only_fits": 65,
+  "id": "NFL_V16_R7_CONDITIONAL_SCORE_RECEPTION_R1",
+  "independent_graded": 0,
+  "kind": "receiving validation result",
+  "native_target_sha256": "d9cdd2d452420c7f5a99abaae489fdf4d674238a70fd41d14136cc720d100093",
+  "negative_vs_retained": 35,
+  "new_preseason_model_heads": 13,
+  "nonempty_observed_panels": 35,
+  "null_vs_retained": 0,
+  "observed_leader_panels": 0,
+  "observed_top_five_panels": 0,
+  "official_finals": 193,
+  "origin": [
+    "FBS",
+    "NBA",
+    "NFL"
+  ],
+  "positive_vs_retained": 0,
+  "protocol": "V16",
+  "public_summary_sha256": "aafa7ef326a84ddd390b706e7899ef0405e047ed9b1f5f79ed3f34b7885c34e4",
+  "receiver": "NFL",
+  "registered_before_new_receiving_predictions": true,
+  "registered_utc": "2026-12-11T03:32:54.088022+00:00",
+  "registration_sha256": "da272738436d83cd2130488899d83bce5e75b1bc0f0095780276724027878769",
+  "reported_utc": "2026-12-11T03:52:54.277624+00:00",
+  "selection_exposed": true,
+  "settings_per_market": 21,
+  "source_checkpoint": "20261211T022540Z-c70efaa202",
+  "source_ledger_blob": "ca5835affb3cb9f3fa7a7e20ef9cae563d42b2be",
+  "two_team_target_sha256": "bfcf1b350fc0fd41175e5d5f275e83bcfe707e755eb827088d482378dd0cc2e1"
+}
