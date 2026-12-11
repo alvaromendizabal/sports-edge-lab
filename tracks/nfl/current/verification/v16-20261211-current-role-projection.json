@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "season_fixtures": 285,
+  "weeks": 22,
+  "selected_role_views": 36,
+  "fixture_views": 10260,
+  "individual_picks": 35960,
+  "disagreement_views": 1944,
+  "views_without_sides": 3068,
+  "public_files": [
+    {
+      "path": "README.md",
+      "sha256": "e55051d25f30f944573de23b0876e55182c1d1e91f5ff3a31044e021b186abac"
+    },
+    {
+      "path": "coverage.csv",
+      "sha256": "22d4585d0dc3cc94daabd1a7973694ae2afa9b3c21072b1f643ce64bae77abb5"
+    },
+    {
+      "path": "data.json",
+      "sha256": "7c6ec60df15b81321ec52d00663a8f8563609d532dbe29ba0a69dc31cb20c195"
+    },
+    {
+      "path": "index.html",
+      "sha256": "742a4e85d0c366d889b42eaa160d7478182705f2493c894db243ab9d7629572b"
+    },
+    {
+      "path": "selected-issues.csv",
+      "sha256": "90fd3d7cd4250444e9da472940c98d06cf5bc5ef5b18c786c628e75a06ac4d07"
+    }
+  ],
+  "application_data_sha256": "7c6ec60df15b81321ec52d00663a8f8563609d532dbe29ba0a69dc31cb20c195"
+}

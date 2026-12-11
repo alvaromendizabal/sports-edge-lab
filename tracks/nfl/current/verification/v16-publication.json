@@ -4,28 +4,28 @@
   "public_files": [
     {
       "path": "README.md",
-      "bytes": 2466,
-      "sha256": "1af9059d05d220b2bcc3780dae12e02578e1de065ecf5d21295b39b32b5e17ed"
+      "bytes": 1527,
+      "sha256": "8d9fa8c8e0a38b72b6228ae658a5ce7ebd9d111353fa56edba94ebe1ec48f45f"
     },
     {
       "path": "coverage.csv",
-      "bytes": 1556491,
-      "sha256": "caaf52548abd4e3ee23b9bbfd9aad8c6e490677e96006b3b637d21660d844268"
+      "bytes": 1525877,
+      "sha256": "22d4585d0dc3cc94daabd1a7973694ae2afa9b3c21072b1f643ce64bae77abb5"
     },
     {
       "path": "data.json",
-      "bytes": 15034120,
-      "sha256": "9e531c0a95ece5c0346231fe43718aee23801a2d3300fe48c611c7e4a2f74b44"
+      "bytes": 14568688,
+      "sha256": "5f1165d0b5cd9338b54e04cfb91e3ce58d2951a8d672adb2e02d556d2f7bb8f0"
     },
     {
       "path": "index.html",
-      "bytes": 2136101,
-      "sha256": "a52333064b2b6c876ffd1c4590d50accbe24a3349e208812dbfdc2e91b96e709"
+      "bytes": 2176449,
+      "sha256": "ed5d3c8d3f4a7c90b350ea518670fb7ac89bf24771d37dd354f307844d8d24e9"
     },
     {
       "path": "selected-issues.csv",
-      "bytes": 11663,
-      "sha256": "8f327dd0d46d71e4eb62bf70faa32de934c0848209735e2dc0f0b6cc79afa1d4"
+      "bytes": 10932,
+      "sha256": "90fd3d7cd4250444e9da472940c98d06cf5bc5ef5b18c786c628e75a06ac4d07"
     }
   ],
   "source_production": "20261211T171306Z-b39dce5765",
@@ -34,16 +34,36 @@
   "selected_role_payload_sha256": "92eb27c45679033015259032205025c3174b1cad9f294989ef7f621cae7ff0ca",
   "selected_role_panels": 36,
   "scope": "final",
-  "prepared_at_utc": "2026-12-11T18:18:32.203461+00:00",
+  "prepared_at_utc": "2026-12-11T18:53:30.096827+00:00",
   "private_candidate_grids_published": false,
   "publication_reissues_forecasts": false,
+  "public_companions": [
+    {
+      "path": "input-clocks.html",
+      "bytes": 1692586,
+      "sha256": "a0d174208f12ea29ca9fb51a1f699ff3561da8b364ffdeb62f61a211afe6ef31"
+    },
+    {
+      "path": "outright-winners.html",
+      "bytes": 9112,
+      "sha256": "877c576c79212ba285a0f3de82aafa9e97d94621f8e7a8090993359747bb15cd"
+    },
+    {
+      "path": "archive/2026-12-11-v199/coverage.csv",
+      "bytes": 1556491,
+      "sha256": "caaf52548abd4e3ee23b9bbfd9aad8c6e490677e96006b3b637d21660d844268"
+    }
+  ],
   "historical_replay_checked_utc": "2026-12-11T18:15:31.979017+00:00",
+  "quote_clock_basis_sha256": "b4735b5f5f5e73e87f8e7fd87d05982fcf1447451caf037c6f4b0a8e75026383",
+  "verified_cutoff_totals_sha256": "c3785ea890df6337053ae6961005663c04b14816757014e378fd59de55a06c1b",
+  "weekly_issue_order_sha256": "f5a5a64b1f98917ebc2b0b35a07a7764c200a0e971bc8bb3971ab5ec4f44804c",
   "canonical_public_archive": {
-    "path": "research/v16-owner-20261211-dal-sea/verified-public-snapshot.zip",
-    "sha256": "4a1d8b83274ff7c176cafc63666cf6c1ce514e51f8113ce058474562ae784daf",
-    "public_data_sha256": "deebb4e09399341f7297f4bc9158cc877aeb9263ab05ac987e38e40d44dcbf65"
+    "path": "research/v16-owner-20261211-current/verified-public-snapshot.zip",
+    "sha256": "303ad6878f895c0c828cf8ac632babe4e620010721dae10897d22e3297138551",
+    "public_data_sha256": "7c6ec60df15b81321ec52d00663a8f8563609d532dbe29ba0a69dc31cb20c195"
   },
-  "role_projection_verification_sha256": "b516305e6cdaaec91b01cbf571ff548cbe4ea5ed275644c10cef23b228b7d02d",
+  "role_projection_verification_sha256": "81d59dbf6fe2ab2367dbaa643f312c6032c977b98b916f7bc5e7e3b508523b1a",
   "selected_public_sides": 35960,
   "matchup_cutoffs_with_disagreement": 1944
 }

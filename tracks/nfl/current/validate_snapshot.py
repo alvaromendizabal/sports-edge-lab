@@ -9,11 +9,14 @@ from datetime import datetime
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote,urlsplit
+from v16_archive_privacy import check_dated_archives
+from v16_public_contract import order_digest, regression_checks, validate_coverage, validate_selected_fields, verify_oracle
 
 CUTOFFS=('T5D','T1D','T1H','T45M','T30M','T15_BEFORE','T15_EXACT','T5M')
 MARKETS=('winner','spread','total')
 FILES=('index.html','data.json','coverage.csv','selected-issues.csv','README.md')
 FORBIDDEN={'private_id','private_card','feature_columns','selected_features','exact_features','weights','coefficients','scaler','imputer','calibration_parameters','blend_weight','threshold','confidence_gate','recipe','model_validation_recipe','model_validation_identity','fitted_state','private_path','provider_response','raw_quotes','source_body','launch_command','access_token','yes_ask_usd','no_ask_usd','raw_provider','ballot_grid','detail_file','ballots','ballots_gzip_base64','population_all_records_gzip_base64'}
+FORBIDDEN.update({'probability','probability_label','gross_payout','yes_ask','no_ask','buy_price','sell_price','executable_price','ticker','market_ticker'})
 PRIVATE=re.compile(r's3:'+r'//|/'+r'home/sagemaker-user/|/'+r'workspace/scratch/|lib'+r'file_|oai-library:'+r'//|AKIA[A-Z0-9]{16}|Bearer\s+[a-zA-Z0-9_-]{16}')
 MODEL=re.compile(r'\b(?:winner|spread|total)/(?:team-residual|confidence-|football_|market|.*?/(?:ridge|extra_trees|huber_ridge))[^\s\"<>]*',re.I)
 
@@ -69,7 +72,6 @@ def check_issue(row,asof):
     for key in ('policy_selection_utc','feature_cutoff_utc','feature_available_utc','training_settlement_utc','weekly_freeze_utc'):
         if key in row and row[key] is not None:require(clock(row[key])<=issue,'Original '+key+' follows its issue')
     require(isinstance(row.get('state'),str) and row['state'],'Original issue state is missing')
-    if row.get('probability') is not None:require(0<=row['probability']<=1,'Selected-side estimate is outside zero to one')
 
 def validate_data(data):
     require(data.get('schema')=='NFL_V16_PUBLIC_DASHBOARD_R1' and data.get('meta',{}).get('audience')=='public','Not a V16 public snapshot')
@@ -121,7 +123,6 @@ def validate_data(data):
         require(group['model'] in models and models[group['model']]['market']==group['market'],'Weekly selected leader belongs to another market')
         picks=group['picks'];require(0<len(picks)<=5 and len({p['game_id'] for p in picks})==len(picks),'Weekly picks repeat a game or exceed five')
         require(group['shortfall']==5-len(picks) and group['eligible_slate']>=len(picks),'Weekly shortfall or slate denominator is hidden')
-        require(all(picks[i]['probability']>=picks[i+1]['probability'] for i in range(len(picks)-1)),'Weekly chosen-side ranking is out of order')
         for row in picks:
             require(row['game_id'] in bygame and bygame[row['game_id']]['week_key']==group['week_key'],'Weekly game belongs to another week')
             check_issue(row,asof);weekly+=1
@@ -139,7 +140,7 @@ def validate_csvs(root,data):
     for gid,markets in data['current_issues'].items():
         for market,row in markets.items():
             value={'game_id':gid,'market':market,'model_alias':row.get('model')}
-            value.update({k:row.get(k) for k in ('contract_design','pick','purchased_side','control_pick','probability','gross_payout','state','quote_utc','source_observation_utc','issue_utc','missing_reason')})
+            value.update({k:row.get(k) for k in ('contract_design','pick','purchased_side','control_pick','state','quote_utc','source_observation_utc','issue_utc','missing_reason')})
             expected.append({k:csv_value(v) for k,v in value.items()})
     require(actual==expected,'Selected issue CSV differs from its own public issue values or original clocks')
     with (root/'coverage.csv').open(newline='') as f:actual=list(csv.DictReader(f))
@@ -154,7 +155,7 @@ def validate_csvs(root,data):
 def validate_public_archive(root, data, proof):
     """Reconstruct the compact public registry and compare it to the qualified release."""
     if 'public_supplements_gzip' not in data:
-        return
+        return data
     import base64
     import gzip
     from zipfile import ZipFile
@@ -164,7 +165,14 @@ def validate_public_archive(root, data, proof):
     archive=root/relative
     require(hashlib.sha256(archive.read_bytes()).hexdigest()==archive_spec['sha256'],'Qualified public archive identity differs')
     with ZipFile(archive) as members:
-        require(len(members.namelist())==7 and set(members.namelist())==set(FILES)|{'PUBLICATION.json','ROLE_VERIFICATION.json'},'Unexpected public archive member')
+        allowed={'input-clocks.html','outright-winners.html','archive/2026-12-11-v199/coverage.csv'}
+        extra=proof.get('public_companions',[])
+        require({item['path'] for item in extra}==allowed,'Unexpected companion selection')
+        expected=set(FILES)|allowed|{'PUBLICATION.json','ROLE_VERIFICATION.json'}
+        require(len(members.namelist())==len(expected) and set(members.namelist())==expected,'Unexpected public archive member')
+        for item in extra:
+            name=item['path'];content=members.read(name)
+            require(content==(root/name).read_bytes() and hashlib.sha256(content).hexdigest()==item['sha256'],'Archived companion differs from delivery')
         original_receipt=json.loads(members.read('PUBLICATION.json'))
         for item in original_receipt['public_files']:
             content=members.read(item['path'])
@@ -184,6 +192,7 @@ def validate_public_archive(root, data, proof):
         restored.append({'id':alias,**style,'name':style['name'].replace('{alias}',alias)})
     document['models']=restored
     require(document==json.loads(original),'Compact public edition differs from qualified values')
+    return document
 
 
 def validate_completed_operations(data):
@@ -233,7 +242,13 @@ def self_tests(data):
 
 def main():
     p=argparse.ArgumentParser();p.add_argument('--root',type=Path,default=Path(__file__).resolve().parent);p.add_argument('--publication-receipt',type=Path);p.add_argument('--javascript-out',type=Path);p.add_argument('--self-test',action='store_true');args=p.parse_args();root=args.root
-    data=json.loads((root/'data.json').read_bytes());counts=validate_data(data);html=(root/'index.html').read_text()
+    data=json.loads((root/'data.json').read_bytes())
+    if 'observed_weekly_source' in data:
+        require(data.pop('observed_weekly_source')=='panel.weekly','Unknown weekly reference')
+        for panel in data['panels'].values():
+            observed=panel['populations']['observed'];require('weekly' not in observed,'Weekly references overlap')
+            observed['weekly']=panel['weekly']
+    counts=validate_data(data);html=(root/'index.html').read_text()
     embedded=re.search(r'<script\s+id="nfl-data"\s+type="application/json">(.*?)</script>',html,re.S)
     require(embedded is not None,'Delivered HTML lacks its self-contained public data')
     inline=json.loads(embedded.group(1))
@@ -260,7 +275,11 @@ def main():
     proof=json.loads((args.publication_receipt or root/'verification/v16-publication.json').read_bytes());public_values(proof)
     require(proof.get('status')=='PASS' and proof.get('source_production')==data['meta'].get('source_production'),'Completed publication provenance differs')
     require(proof.get('forecast_as_of_utc')==data['meta']['as_of_utc'],'Publication changed the forecast edition clock')
-    validate_public_archive(root,data,proof)
+    full=validate_public_archive(root,data,proof)
+    validate_selected_fields(full)
+    oracle,clock_bases=verify_oracle(root,proof)
+    counts['matched_grades_across_panels']=validate_coverage(full,oracle,clock_bases)
+    require(order_digest(full)==proof['weekly_issue_order_sha256'],'Weekly issue ordering differs from its authenticated source')
     validate_completed_operations(data)
     files=proof.get('public_files',[])
     require(len(files)==len(FILES) and {item.get('path') for item in files}==set(FILES),'Boundary receipt does not cover exactly the five delivered public files')
@@ -270,7 +289,8 @@ def main():
     if args.javascript_out:
         scripts=[body for attrs,body in re.findall(r'<script([^>]*)>(.*?)</script>',html,re.S) if 'nfl-data' not in attrs and 'application/json' not in attrs]
         require(scripts,'No executable public UI script found');args.javascript_out.write_text('\n'.join(scripts))
-    negative=self_tests(data) if args.self_test else []
+    if args.self_test: counts['dated_public_assets_audited']=check_dated_archives(root)
+    negative=(self_tests(data)+regression_checks(full,oracle,clock_bases)) if args.self_test else []
     print(json.dumps({'schema':'NFL_V16_PUBLIC_SNAPSHOT_CHECK_V1','status':'PASS',**counts,'negative_cases':negative,'provider_requests':0,'model_fits':0},indent=2))
 
 if __name__=='__main__':main()

@@ -13,6 +13,11 @@ const root=path.resolve(process.env.NFL_V16_PUBLIC_ROOT||__dirname);
 const evidence=path.resolve(process.env.NFL_CURRENT_EVIDENCE||path.join(os.tmpdir(),'nfl-v16-public-browser-evidence'));
 fs.mkdirSync(evidence,{recursive:true});
 const D=JSON.parse(fs.readFileSync(path.join(root,'data.json'),'utf8'));
+if (D.observed_weekly_source) {
+  assert.equal(D.observed_weekly_source, 'panel.weekly');
+  for (const panel of Object.values(D.panels)) panel.populations.observed.weekly = panel.weekly;
+  delete D.observed_weekly_source;
+}
 if (D.public_supplements_gzip) {
   const packed = Buffer.from(D.public_supplements_gzip, 'base64');
   Object.assign(D, JSON.parse(require('node:zlib').gunzipSync(packed).toString('utf8')));
@@ -41,7 +46,8 @@ async function checkWeekly(page){
     for(let i=0;i<group.picks.length;i++){
       const pick=group.picks[i],item=items.nth(i);
       assert.equal(await item.locator('button.link').innerText(),pick.pick);
-      assert.equal(await item.locator('strong').innerText(),(100*pick.probability).toFixed(1)+'%');
+      assert.equal(await item.locator('.rank-number').innerText(),String(i+1));
+      assert.ok(!Object.hasOwn(pick,'probability') && !Object.hasOwn(pick,'gross_payout'));
       assert.ok((await item.innerText()).includes(pick.state),'Weekly preview/deadline state disappeared');
       const utc=new Date(pick.issue_utc).toISOString().replace('T',' ').replace('.000Z',' UTC').replace('Z',' UTC');
       assert.ok((await item.innerText()).includes(utc),'Original issue clock disappeared from its weekly pick');
