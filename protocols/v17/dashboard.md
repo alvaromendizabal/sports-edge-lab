@@ -49,6 +49,10 @@ Open **Team history** on every supported model card for either team. Filter by s
 
 Check 320, 390, 768 and 1440 pixel widths, keyboard and touch. Inspect actual rendered foreground and background colors on a first visit, during every switch, after reload and after reset. Verify the default has no green tile, the Japanese group has 12 choices and no team mark changes. Confirm both marks on boards, histories, ledgers and exports. Check a genuine loss, a rank change, both teams, side splits, ten cutoffs and five choices where supported on the public site, GitHub edition and offline export. Keep private reference links and sample data outside the release.
 
+## Research coverage
+
+Include [search coverage](frontier.md#feature-search-coverage) in the private owner view. Show distinct attempted versus possible combinations for the declared scope, completed results, new fits, reuse, deferrals and unresolved gaps. Distinguish this search from game coverage and prospective grades. Keep version-specific history and original denominators intact when storage moves. Verify identical model choices, calls and history across editions. Publish only authorized aggregates and limitations. Keep feature values, combinations, paths, provenance and recovery receipts private.
+
 ## Release both surfaces
 
 1. Build one private immutable ledger. Derive a separate positive allowlist projection under the [publication boundary](../../docs/PUBLICATION_BOUNDARY.md). Include selected role aliases, approved derived calls, public schedule facts and aggregate validation within each sport’s authorization. Keep unsupported fields private and show their status. Never ship private transforms, active weights, source payloads, issue archives, identifiers or credentials in HTML, JSON, source maps, CSS, downloads, Git history or browser caches.

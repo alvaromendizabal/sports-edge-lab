@@ -8,6 +8,14 @@ Import the [transfer procedure](../v15/transfer.md) and read all new [ledger ent
 
 Before inspecting a new batch’s outcomes, freeze a finite private registry using the [trial fields](contracts/trial-template.csv). Specify an error mechanism, falsifier, seeds, exact candidate list, grid, feature vintages, transforms, fold boundaries, training budgets, fallback, decisions, comparators and stopping rule. Include the original direction next to every reversal. An unchanged fingerprint reuses its result. A changed definition gets a new identity with a parent. Do not stop when a desired percentage first appears.
 
+## Feature search coverage
+
+Keep every feature generation available through a [verified local reader](storage.md#local-feature-access). Index compatible definitions by origin, release time, sport, market, horizon and version. Preserve earlier and revised values separately. At each fold use only the versions available by the original decision clock. Keep rows, labels and matched controls sealed across storage changes.
+
+For each family register standalone tests, combinations across compatible families, recombinations with prior strong and weak alternatives, and leave-one-group-out ablations. Use matched budgets and identical folds. Freeze compatible pairs, higher-order subsets, negative controls, ordering, deduplication, limits and stopping rules before inspecting outcomes. Rotate uncovered families into later registrations. Fit all selection and transformations inside training folds. Check delayed releases and outcome masking. Preserve separate independent forward evidence.
+
+Report the defined finite search space and constraints. Count distinct possible compatible combinations, registered, attempted, completed, reused, failed and deferred, with overlaps explained. Report attempted divided by possible for the same scope, by family and overall. Count retries once and proactive cache reuse separately from new work. Identify untouched combinations, incompatible pairs and other gaps with their reasons. Mark an unbounded or unknown denominator explicitly. Do not extrapolate a sampled search to all combinations. Archive location cannot remove an eligible trial from the denominator. Report search breadth and uncertainty with the selected result.
+
 ## Required comparisons
 
 | Study | Test | Required adversarial check |

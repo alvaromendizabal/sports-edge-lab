@@ -4,7 +4,9 @@ Use the [shared live supervisor](../../runtime/execution/README.md) or a proven 
 
 ## Shared storage on every invocation
 
-Follow [V57 storage and recovery](storage.md). Review the latest whole-home inventory and current filesystem measurements. Declare the active dependencies and peak staging budget before work begins. Use authenticated recall before treating a file as missing. Prove the reader supports restoration before releasing an eligible local replica. Keep unresolved, unprotected and active dependencies in place. On closure supply a manifest of eligible outputs and a separate list of protected paths to the shared coordinator. Keep the 1 TB free-space goal and all existing storage and launch guards.
+Follow [V57 storage and recovery](storage.md). Review the latest whole-home inventory and current filesystem measurements. Declare the active dependencies and peak staging budget before work begins. Use authenticated recall for eligible archived dependencies before treating a file as missing. Prove the reader supports restoration before releasing an eligible local replica. Keep unresolved, protected and active dependencies in place. On closure supply a manifest of eligible outputs and a separate list of protected paths to the shared coordinator. Keep the 1 TB free-space goal and all existing storage and launch guards.
+
+Queue fully closed eligible generations by verified closure time, oldest first, then by greater recoverable physical space. Preserve an authenticated, equally fast local path for every feature generation and every reader. Follow the [local feature checks](storage.md#local-feature-access) for compressed partitioned Parquet, exact fidelity, reader and fit parity, cold and warm throughput and any needed memory-mapped arrays. Reconcile [trial coverage](frontier.md#feature-search-coverage) before and after storage changes. If a local dependency fails, retain the candidate, flag the blockage and repair it before claiming complete evaluation.
 
 ## Plan and admit work
 

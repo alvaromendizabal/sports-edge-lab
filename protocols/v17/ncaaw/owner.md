@@ -16,7 +16,11 @@ Publish the women-only board independently of men’s progress. Qualify only the
 
 ## Storage and Game Center additions
 
-Apply the [full supplement](supplement.md), [V57 storage rules](../storage.md) and [palette correction](../dashboard.md#game-center-identity-and-team-history) on each invocation. Keep this competition on V17. Target 1 TB free on the shared volume. Use verified private S3 archive and on-demand recall for eligible closed work. Keep active, uncertain and protected dependencies local. Report actual free bytes, holds and the remaining gap.
+Apply the [full supplement](supplement.md), [V57 storage rules](../storage.md) and [palette correction](../dashboard.md#game-center-identity-and-team-history) on each invocation. Keep this competition on V17. Target 1 TB free on the shared volume. Archive eligible work to verified private S3 in order of the oldest authenticated closure first, breaking ties by greater recoverable physical bytes. Use verified recall for eligible archived dependencies. Keep active, uncertain and protected dependencies local. Report actual free bytes, holds and the remaining gap.
+
+Keep every feature generation immediately usable locally for every reader. Release only proven redundant feature copies with matching content, semantics, provenance, version and availability clock, and a tested equally fast local path. Adopt compressed partitioned Parquet for reusable tables only after [fidelity, reader, fit and cold/warm throughput checks](../storage.md#local-feature-access). Retain required memory-mapped arrays and fast materializations.
+
+Never exclude a candidate because of storage. Register systematic feature combinations, recombinations and ablations across compatible generations. Validate chronologically with leakage controls and report [attempted versus possible coverage and gaps](../frontier.md#feature-search-coverage).
 
 Default to gold koi on black, without a green tile. Theme the Janus mark across all 50 palettes. Preserve both official team marks and provide each selectable model’s version-specific Team history on the live site, GitHub and offline edition.
 

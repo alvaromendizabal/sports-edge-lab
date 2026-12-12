@@ -12,6 +12,8 @@ Use the selected [project directive](README.md) with this file and the linked ru
 
 Apply the [V57 storage rules](storage.md) before recovery, during execution and at handoff. Use a private S3 archive with verified recall and aim for **1 TB free** across the shared home volume. Record actual space and any shortfall. The five scientific owners stay on V17 with their original clocks, costs, scope and launch controls.
 
+Keep all feature generations fast and local. Apply the [feature access checks](storage.md#local-feature-access) before adopting compressed partitioned Parquet or releasing a redundant copy. Start with the oldest fully closed eligible generation, then break ties by recoverable physical space. Storage decisions must preserve every eligible candidate. Register [feature combinations, recombinations and ablations](frontier.md#feature-search-coverage) and report attempted versus possible coverage, gaps and limits.
+
 Use the [Game Center rules](dashboard.md#game-center-identity-and-team-history) in each release. The owner's palette correction takes precedence over older artwork instructions. Preserve the original koi geometry and recolor the displayed mark for every theme. Black Gold defaults to **gold koi on black**. Never tint either team mark.
 
 ## Order of work on every invocation
