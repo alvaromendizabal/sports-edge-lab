@@ -217,6 +217,33 @@ class ReviewedOutsideNavigation(unittest.TestCase):
             with self.subTest(target=target), self.assertRaisesRegex(ValueError, 'outside target is not a reviewed public type'):
                 export.public_link(target, self.source, 'a' * 40, set(self.entries), {})
 
+    def test_v17_selected_index_home_links_stay_relative(self):
+        for source in ('docs/fbs/v17/index.html',
+                       'docs/fbs/v17/weekly/' + '1' * 64 + '/index.html'):
+            for target in ('./', './#game-center', './?view=all'):
+                with self.subTest(source=source, target=target):
+                    self.assertEqual(export.public_link(target, source, 'a' * 40, {source}, {}), target)
+
+    def test_v17_home_link_requires_its_exact_selected_index(self):
+        for source, target, selected in (
+            ('docs/fbs/v17/index.html', './', set()),
+            ('docs/fbs/v17/other.html', './', {'docs/fbs/v17/index.html'}),
+            ('docs/fbs/v17/index.html', '../', {'docs/fbs/v17/index.html'}),
+            ('docs/fbs/v17/index.html', 'unknown/', {'docs/fbs/v17/index.html'}),
+            ('docs/nba/v17/index.html', './', {'docs/nba/v17/index.html'}),
+        ):
+            with self.subTest(source=source, target=target), self.assertRaisesRegex(
+                    ValueError, 'outside target is not a reviewed public type'):
+                export.public_link(target, source, 'a' * 40, selected, {})
+
+    def test_v17_header_home_link_passes_actual_html_callback_unchanged(self):
+        source = 'docs/fbs/v17/index.html'
+        raw = b'<!doctype html><a class="brand" href="./">Janus</a><script>{"correct":17,"graded":29}</script>'
+        link = lambda target, name: export.public_link(target, name, 'a' * 40, {source}, {})
+        actual, changes = export.public_html(raw, source, {}, link)
+        self.assertEqual(actual, raw)
+        self.assertEqual(changes, 0)
+
     def test_changed_resolution_action_or_occurrence_count_rejects(self):
         for mutate in (
             lambda rows: rows[0].update(resolved='examples/other.py'),

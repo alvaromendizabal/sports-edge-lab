@@ -373,6 +373,11 @@ def public_link(target, source, commit, sources, excluded):
     resolved = posixpath.normpath(posixpath.join(posixpath.dirname(source), parsed.path))
     if resolved in sources:
         return target
+    # A V17 index may link to its own already-selected directory index. Keep
+    # the original relative URL; no outside directory or new file is admitted.
+    if (source.startswith("docs/fbs/v17/") and source.endswith("/index.html") and
+            parsed.path == "./" and resolved + "/index.html" == source and source in sources):
+        return target
     require(not resolved.startswith(("../", "/")), "navigation escaped repository")
     require(public_kind(resolved) and resolved not in excluded,
             "outside target is not a reviewed public type: " + source + " -> " + target)
