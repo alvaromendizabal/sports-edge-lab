@@ -24,7 +24,7 @@ Use **available-at-decision** validation for the forward lineup. Report the clos
 
 ## Selection across feature versions
 
-Apply the [feature search checks](frontier.md#feature-search-coverage) before election. Compare the trial registry, versioned feature IDs, as-known rows and matched controls across storage migrations. Require the same eligible population and common-row hashes. Preserve unavailable trials as unresolved and repair access. A partial search must show its attempted and possible scope, gaps and selection exposure. Never promote an unevaluated contender or convert reuse, an in-sample search or a retrospective replay into prospective evidence.
+Apply the [feature search checks](frontier.md#feature-search-coverage) before election. Pin the exact feature generation used for each prediction. Resolve historical folds using the evidence clock, independent of the current catalog pointer. When an [incremental refresh](storage.md#incremental-feature-refresh) adds rows, separate coverage changes from decision changes on identical rows. Multiple encodings of the same observations earn no extra votes or trials. Compare the trial registry, versioned feature IDs, as-known rows and matched controls across storage migrations. Require the same eligible population and common-row hashes. Preserve unavailable trials as unresolved and repair access. A partial search must show its attempted and possible scope, gaps and selection exposure. Never promote an unevaluated contender or convert reuse, an in-sample search or a retrospective replay into prospective evidence.
 
 ## Scoring and claims
 

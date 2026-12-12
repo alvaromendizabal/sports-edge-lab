@@ -51,7 +51,7 @@ Check 320, 390, 768 and 1440 pixel widths, keyboard and touch. Inspect actual re
 
 ## Research coverage
 
-Include [search coverage](frontier.md#feature-search-coverage) in the private owner view. Show distinct attempted versus possible combinations for the declared scope, completed results, new fits, reuse, deferrals and unresolved gaps. Distinguish this search from game coverage and prospective grades. Keep version-specific history and original denominators intact when storage moves. Verify identical model choices, calls and history across editions. Publish only authorized aggregates and limitations. Keep feature values, combinations, paths, provenance and recovery receipts private.
+Include [search coverage](frontier.md#feature-search-coverage) in the private owner view. Show distinct attempted versus possible combinations for the declared scope, completed results, new fits, reuse, deferrals and unresolved gaps. Distinguish this search from game coverage and prospective grades. Keep version-specific history and original denominators intact when storage moves. Verify identical model choices, calls and history across editions. Publish only authorized aggregates and limitations. In the private view also show the current catalog’s refresh time, coverage, added rows, unresolved revisions and stale features. Resolve the model's original feature clock for past picks. A catalog refresh cannot rewrite a prior call or issue. Keep feature values, combinations, paths, provenance and recovery receipts private.
 
 ## Release both surfaces
 
