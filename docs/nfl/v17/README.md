@@ -4,7 +4,15 @@
 
 Open the [V16 winner replay](https://nfl.janusforecast.com/#tab=desk&week=REG-10&game=2026_10_LA_ARI&source=kalshi&market=winner&cutoff=T15M&basis=legacy&design=native&review=NFL-V16-W-LEGACY-T15) or use **V16 winner** on any matchup. The switch selects only **NFL-V16-W-LEGACY-T15** with the original Kalshi native market, 15 minutes before kickoff. Its season-selected replay scored **140/193** against **131/193** for the matched control, with 192 direct calls and one fallback. This full-period record includes model selection. It is separate from each team's earlier games, weekly locks and verified forward issues.
 
-[Compare 79 methods](https://nfl.janusforecast.com/#tab=records&track=historic&market=winner) in each market or [download the full table](held-79.csv). Six new methods add 36 fits across three markets and two historical test seasons. Five weighting choices reorder the 2024 and 2025 results on matched games. The weekly spread and total lines lack verified venue and cutoff stamps. This historical comparison uses separate test seasons. The 2026 season-selected replay evaluates the six weekly methods independently of the original locks and Circa.
+[Compare 127 methods](https://nfl.janusforecast.com/#tab=records&track=historic&market=winner) in each market or [download all five weighting choices](held-127.csv). The 48 new configurations test recent form over four, eight and sixteen games, prior-season results, opponent strength, variability, calibration and combinations of models. The 288 historical fits use the installed SageMaker release. Local histogram boosting scores differed, so this table uses the verified SageMaker results for all 48 new configurations. The strongest new spread model, a 16-game Random Forest, tied the previous correct count. The previous leader remains slightly ahead when each year gets equal weight. The table counts correct calls across both seasons and gives each season half the weight when computing accuracy.
+
+| Market | Best of the previous 79 | Best new configuration |
+|---|---|---|
+| Winner | Market information (349/507, 68.829%) | Trend / Residual CDF (329/507, 64.894%) |
+| Spread | Nonlinear form logistic (269/501, 53.696%) | 16 games / Random Forest (269/501, 53.690%) |
+| Total | Lagged count model (282/502, 56.169%) | Trend / Random Forest (272/502, 54.181%) |
+
+The comparison uses the same 507 winners, 501 spreads and 502 totals for each method. Weekly lines lack verified venue and cutoff stamps. The 72,480 additional historical calls count one call per method per eligible game and market. The rankings include model selection. The 2026 replay, 648 weekly locks, Circa selections and independent record retain their prior evidence. Where an earlier-only weekly comparison lacks its matched control, the board identifies the gap.
 
 [Weekly picks](https://nfl.janusforecast.com/) · [Download the offline board](https://github.com/alvaromendizabal/sports-edge-lab/raw/refs/heads/main/docs/nfl/v17/Janus-NFL-V17.html) · [Previous edition](https://nfl.janusforecast.com/v16.html)
 
@@ -22,7 +30,7 @@ The 9:30 pm replay covered 74,100 targets. We used 2 new responses and 185 saved
 
 [Team marks and colors](team-assets.json) cover 544 named team slots. All 32 identities matched the NFL directory. The two ESPN colors per team match the retained registry. Philadelphia’s first-party guide overrides its digital green with #004851. Thirty teams still lack full first-party hexadecimal confirmation. Twenty-six playoff team slots await opponents.
 
-[Eight additional forest variants](forest-study.md) expanded the [previous comparison](held-73.csv) to 73 per market. All 12,080 forest predictions reproduced. The [79-method study](held-79.csv) adds six more methods. At equal yearly weights, nonlinear form logistic and the lagged count model both got 269/501 spreads right. Nonlinear form gained six in 2024 and lost six in 2025. The years have 250 and 251 graded spreads, so the yearly average narrowly favors nonlinear form. Tests cover the served and offline programs in a JavaScript harness, including storage denial, all ten cutoffs and all 1,000 supported model switches. Physical phone and browser appearance remain unconfirmed.
+[Eight additional forest variants](forest-study.md) expanded the [previous comparison](held-73.csv) to 73 per market. All 12,080 forest predictions reproduced. The [79-method study](held-79.csv) added six more methods. At equal yearly weights, nonlinear form logistic and the lagged count model both got 269/501 spreads right. Nonlinear form gained six in 2024 and lost six in 2025. The years have 250 and 251 graded spreads, so the yearly average narrowly favors nonlinear form. Tests cover the served and offline programs in a JavaScript harness, including storage denial, all ten cutoffs and all 1,000 supported model switches. The JavaScript tests cover the software. Visual checks on the live site are separate.
 
 ## V17 season replay by cutoff
 
@@ -45,11 +53,11 @@ The five-minute winner reached 70.5% of binary finals. Its 95% Wilson interval s
 
 The strongest spread on all 194 finals was **121/194 at one hour**. Only 18 picks came directly from the model. The other 176 used its fallback rule. The earlier-only weekly spread ballot scored 100/194 against 106/194 for the fixed control. A season-selected record cannot establish an advantage on future games.
 
-### New comparisons
+### Verified 2026 comparisons at 9:30 pm Pacific
 
 The [65-policy validation](held-comparison.md) uses equal weights for 2024 and 2025. Gaussian naive Bayes led the original 21 direct classifiers on totals at 53.98%. Bayesian ridge reached 55.55% as a score regressor. Neither displaced the 56.17% lagged count model. The historical weekly lines have no verified venue attribution.
 
-This production run made 243 classifier fits and reused 156 regression fits. Six weekly models accounted for 54 of the fits across three markets and three annual training windows. The other 189 fits retrained 21 existing classifier families. XGBoost, LightGBM, CatBoost, PyTorch, TensorFlow, Histogram Gradient Boosting, Random Forest and Extra Trees remain in the suite.
+The last verified production run made 243 classifier fits and reused 156 regression fits. Six weekly models accounted for 54 of the fits across three markets and three annual training windows. The other 189 fits retrained 21 existing classifier families. XGBoost, LightGBM, CatBoost, PyTorch, TensorFlow, Histogram Gradient Boosting, Random Forest and Extra Trees remain in the suite.
 
 The new weekly models changed 177 of the 1,000 top-five slots across 36 Winner comparisons on DraftKings or FanDuel. The leader changed in 33 of these comparisons. In 27 the score tied the previous leader. In the other six, nonlinear weekly logistic regression went one better, scoring 133 of 193. All six improvements came from the same ballot on the same games. They represent one result repeated under multiple definitions. No Spread or Total leader improved. The Kalshi top five, original weekly elections and Circa selections stayed intact. The new weekly models use the matched control on previews where the required weekly inputs are missing.
 
@@ -65,7 +73,7 @@ The two five-minute Extra Trees leaders disagreed only twice. In Week 10, the fi
 
 ## How to read the files
 
-The two evidence bases share the 34,200 primary source cells. Opposing-team YES supplies one extra winner design. The 260 panels span both bases and all ten cutoffs. In the downloads, causal means available by the cutoff and closest means nearest pregame. Each unavailable row in the exception file retains its reason and any known neighboring clocks. Blank values mean unavailable. The graded cohort hash binds the selected question, observation and rules. The 369,340 evaluations count policies across panels, including repeated policies and equivalent ballots. The first five distinct side vectors on each supported panel appear in rank order. Accuracy breaks first, then Brier when comparable across the whole tie group, then stable order.
+The two evidence bases share the 34,200 primary source cells. Opposing-team YES supplies one extra winner design. The 260 panels span both bases and all ten cutoffs. In the downloads, causal means available by the cutoff and closest means nearest pregame. Each unavailable row in the exception file retains its reason and any known neighboring clocks. Blank values mean unavailable. The graded cohort hash binds the selected question, observation and rules. The 370,900 evaluations count policies across panels, including repeated policies and equivalent ballots. The first five distinct side vectors on each supported panel appear in rank order. Accuracy breaks first, then Brier when comparable across the whole tie group, then stable order.
 
 The matched file reports the unrestricted leader, strongest ordinary policy and strongest new or restored challenger. The Wilson and paired week-block intervals are descriptive after selection. No current-season contrast cleared the conservative full-search correction. The public version omits raw quotes, private model probabilities and recipes. This is a partial evidence release. The original issue history, selection-exposed replays and historical validation answer separate questions.
 
