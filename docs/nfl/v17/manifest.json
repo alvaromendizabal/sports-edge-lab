@@ -2,7 +2,7 @@
   "sport": "NFL",
   "season": 2026,
   "edition": "NFL-V17-R1",
-  "data_sha256": "c21dbcbda28c1899aed908679fcbf4c2e2cf12e9c07170620e7a70d758f07178",
+  "data_sha256": "496857df98a9c0dc7fd1f2f229e4caa8ebfa3b61fac1991257150fce2d18b5df",
   "generated_utc": "2026-12-12T06:23:24.168985+00:00",
   "generated_pacific": "2026-12-11T22:23:24-08:00",
   "data_as_of_utc": "2026-12-12T06:22:50.781356Z",
@@ -20,13 +20,13 @@
   "v17_graded_panels": 200,
   "v17_roles": 1000,
   "v17_full_top_five": 200,
-  "offline_sha256": "15e42d982d5bc96c490403ecb35bd42e70c72250753a4382bdcc10cdb644fd7d",
+  "offline_sha256": "00eb1a9d2fa3cbe1b222afd8588262331a9c258aefbfce9e185ee0c9813e4222",
   "files": {
-    "nfl17-0.js": "dd1dcef47ec1c4927a832c211b6b4175477109ffc50b47342002bf3f4a6daf96",
-    "nfl17-1.js": "203a1d2d8ff78a006d048abe3ad5f81fcf90410e99d714dcd9dd19d2216f98d4",
+    "nfl17-0.js": "df5c6424e3ea57e683fddf2cae5f22489767a805a8ffc41cc3df7b772c1fd36a",
+    "nfl17-1.js": "429e23c767f12067dece9643d445cda284993d0ecea38a9125a82cbcfb3e50e7",
     "nfl17-marks.js": "12ae015cab3035384bff942c2f603b1a2ffc95d63c843ceb275def56c06f6bfc",
-    "nfl17-offline.js": "4925dc043eb1769d2b9da953c2376f53748d6efb51b4c2e82149f6b046010487",
-    "index.html": "76c4dbcd8d76ff4e2f07a9fc4139de2eafbcc49f46c8714166c33d3b231f596b"
+    "nfl17-offline.js": "05f5e20c261bfb0005cd2bae944393f034892bc01a3422c20e0d40bd931b8c76",
+    "index.html": "38543017f3a379b4a636ff9bc262653c8b70539d94cbda6d2aaec2bac7eae50a"
   },
   "protocol_revision": "1bd49bdf6fe328c93bda5e6df5c85d31bd963dcf",
   "destination": "https://nfl.janusforecast.com/",
@@ -70,7 +70,7 @@
     "theme_choices": 50,
     "japanese_inspired": 12,
     "koi_sha256": "486dbe2013296dd5a7b543064569437c4d2d0d4a8115bcc9f85a70dfbe8f60d6",
-    "interface_checks": "JavaScript VM against both deliverables. Device rendering unconfirmed.",
+    "interface_checks": "Both editions checked in a JavaScript VM. Native canvas pixel checks cover the header and icon in 50 themes. Separate browser and device checks required.",
     "new_fits": 675,
     "matched_replay_cpu_seconds": 139.602,
     "matched_replay_seconds": 9.766,
@@ -86,7 +86,8 @@
       "touch_icon": "#janusTouchIcon",
       "foreground": "vars.focus",
       "background": "vars.bg",
-      "scope": "#janusKoi"
+      "scope": "#janusMark, #janusKoi",
+      "render": "Native 267 × 259 two-color canvas with inline SVG filter fallback"
     },
     "v16_control_recovery": {
       "calls": 25060,
@@ -126,11 +127,59 @@
       "changed_locks": 0,
       "evidence": "Installed SageMaker qualification on held 2024 and 2025 rows. All 48 new methods use native results. Local histogram boosting differed across environments."
     },
-    "weekly_control_status": "All 52 published weekly summaries have controls on the original matched games. No original election changed."
+    "weekly_control_status": "All 52 published weekly summaries have controls on the original matched games. No original election changed.",
+    "bounded_historical_qualification": {
+      "seasons": [
+        2024,
+        2025
+      ],
+      "equal_year_weights": {
+        "winner": {
+          "graded": 507,
+          "previous_leader": 349,
+          "fixed_control": 348,
+          "leader": 350,
+          "evaluations": 18
+        },
+        "spread": {
+          "graded": 501,
+          "previous_leader": 269,
+          "fixed_control": 260,
+          "leader": 263,
+          "evaluations": 18
+        },
+        "total": {
+          "graded": 502,
+          "previous_leader": 282,
+          "fixed_control": 234,
+          "leader": 280,
+          "evaluations": 36
+        }
+      },
+      "in_scope": 72,
+      "weighted_ranks_checked": 360,
+      "spread_negative_control": 266,
+      "review_open": true,
+      "forward_grades": 0,
+      "changed_selections": 0
+    },
+    "clock_review": {
+      "latest_linked_settlement_proxy": 194,
+      "excluded_pre_final_team_history_combinations": 1,
+      "changed_original_kickoffs": 8,
+      "weekly_series": 36,
+      "additional_archived_elections": 144,
+      "existing_elections": 504,
+      "weekly_grades_checked": 6548,
+      "new_selections": 0,
+      "changed_scores": 0,
+      "changed_issues": 0,
+      "refreshed_preview_rows": 3126
+    }
   },
   "supplements": {
-    "Janus-NFL-V17.html": "15e42d982d5bc96c490403ecb35bd42e70c72250753a4382bdcc10cdb644fd7d",
-    "README.md": "0b876db6e63833f0d083e771c8fa5a387b06252d50214a2e3ea9962cddb1cfae",
+    "Janus-NFL-V17.html": "00eb1a9d2fa3cbe1b222afd8588262331a9c258aefbfce9e185ee0c9813e4222",
+    "README.md": "23c44896fec130c2271eea3151a9f76f195446ee65b6258349a45a8c42e15b98",
     "exceptions.csv.gz": "2dac1e184cd1534a5df2fc55629252a4d1629b02ec79eecbdf3142d50266e4ce",
     "forest-pairs.csv": "438a0c2d7a86fd174c25f4b4f962740c49d34159974b6d9fe42730ec9b39f0bb",
     "forest-study.md": "595e6ea29c77e028cef5cb757044c4c1a7ce5049ceb3e92642743c261ddf3418",
@@ -144,7 +193,9 @@
     "top-five.csv": "0ad2660bb773bce1efa6ca6dba4bf6e97d68c2cf99f407a2645c82ac88014af3",
     "validation.md": "d16944aa3061e58557eba374a1c811dc9896edbd55aea3735ffa7bb8cc7022d7",
     "held-79.csv": "4c31ba1b503db6ffb0917c900de1f91da712b1278d746e38cb1d24ebd86cf321",
-    "held-127.csv": "50ed00f75f1a12103234e4c9a0e8fd14f7a6e898d4c431e457ce39679f4d6213"
+    "held-127.csv": "50ed00f75f1a12103234e4c9a0e8fd14f7a6e898d4c431e457ce39679f4d6213",
+    "held-qualification.csv": "f72b2c583170541fa7b26d4dab1663f04a2b72d604c592d9857dba3158d9c95b",
+    "held-qualification.jsonl": "b804f51b3267de5af35c9d679e51b40bd8c25573925d67d12e184810835f5635"
   },
   "suite_panels": 200,
   "suite_estimators": [
@@ -240,10 +291,10 @@
   "source_revision": "1bd49bdf6fe328c93bda5e6df5c85d31bd963dcf",
   "bytes": {
     "nfl17-0.js": 495023,
-    "nfl17-1.js": 404899,
+    "nfl17-1.js": 411839,
     "nfl17-marks.js": 327332,
-    "nfl17-offline.js": 115515,
-    "index.html": 269146
+    "nfl17-offline.js": 135471,
+    "index.html": 316852
   },
   "change_from": {
     "github_commit": "bffcde1fb1eed6ef0f7ebd7714bb4c7f0d3aa75f",
@@ -255,6 +306,32 @@
     "changed_completed_ranks": 449,
     "improved_leader_panels": 75
   },
-  "interface": "Janus Game Center R1",
-  "ui_prepared_utc": "2026-12-12T07:29:05.727186+00:00"
+  "interface": "Janus Game Center R1 · weekly and clock review",
+  "ui_prepared_utc": "2026-12-12T23:54:22+00:00",
+  "preview_update": {
+    "previewAsOf": "2026-12-12T07:39:00.024963Z",
+    "previewBuild": "2026-12-12T21:41:47.492632+00:00",
+    "delta_sha256": "583fb2db582c572e22446bfe3fd86c9fc2bf3c112e83f83af363121fc6b96b71",
+    "by_source": {
+      "draftkings": 1563,
+      "fanduel": 1563
+    },
+    "counts": {
+      "updated_rows": 3126,
+      "fixtures_updated": 30,
+      "pick_changes": 0,
+      "line_changes": 0,
+      "control_changes": 0,
+      "direct_changes": 0,
+      "side_changes": 0
+    }
+  },
+  "ui_prepared_pacific": "2026-12-12T15:54:22-08:00",
+  "display_revision": "20261212-lock-review",
+  "previous_display": {
+    "site_version": 212,
+    "index_sha256": "76c4dbcd8d76ff4e2f07a9fc4139de2eafbcc49f46c8714166c33d3b231f596b",
+    "data_sha256": "c21dbcbda28c1899aed908679fcbf4c2e2cf12e9c07170620e7a70d758f07178",
+    "source_commit": "9259750eb34e8dd89df39b24621c4829e3caff20"
+  }
 }

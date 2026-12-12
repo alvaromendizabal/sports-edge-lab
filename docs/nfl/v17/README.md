@@ -1,5 +1,35 @@
 # Janus Forecast · NFL 2026
 
+## December 12 preview and weekly review
+
+The interface was updated 2026-12-12T15:54:22-08:00 Pacific (2026-12-12T23:54:22+00:00). The original forecast snapshot ends at 06:22:50 UTC on December 12. All historical calls, ranks, weekly freezes, Circa records, issued picks and confidence lists remain tied to their original evidence. No grade changed.
+
+The [updated sportsbook previews](https://nfl.janusforecast.com/#tab=desk&week=REG-15&game=2026_15_SF_LAC&source=draftkings&market=winner&cutoff=T5D&basis=causal) use observations between 07:31:36 and 07:31:59 UTC on December 12. We verified the feed through 11:39 pm Pacific on December 11 (2026-12-12T07:39:00.024963Z). The calculation completed at 1:41 pm Pacific on December 12 (2026-12-12T21:41:47.492632+00:00). Across 30 scheduled games, DraftKings and FanDuel each supplied 1,563 refreshed rows. All 15,630 model picks, lines, controls and direct or fallback designations remained the same. We kept 144 earlier rows where the new calculation missed the cutoff. Another six lacked an exact match to the original fitted model or forecast. No preview earned forward credit.
+
+Of 23,034 historical sportsbook rows graded in both snapshots, 2,939 had identical targets. Other rows changed timing, prices, lines or source evidence. Eight rows gained grades and 37 lost them. Those revisions remain under review. These counts repeat games across markets, cutoffs and timing rules.
+
+[Compare all five](https://nfl.janusforecast.com/#tab=desk&week=REG-10&game=2026_10_LA_ARI&source=kalshi&market=total&cutoff=T5M&basis=causal) under **All ten cutoffs**. Choose any call to open its own policy and cutoff. [Weekly locks](https://nfl.janusforecast.com/#tab=records&track=weekly&market=spread&source=kalshi&basis=legacy&cutoff=T15M) now show all 648 elections across 36 series, including 144 archived rows at the earlier and exact 15-minute observations. The 6,548 graded decisions reconcile to their matched controls, with 5,817 direct calls and 731 fallbacks. These are retrospective comparisons. None earned independent issue credit.
+
+[Team history](https://nfl.janusforecast.com/#tab=desk&week=REG-12&game=2026_12_DEN_PIT&source=kalshi&market=spread&cutoff=T5D&basis=causal) now withholds scores until after the latest linked exchange settlement for each of 194 finals, rounded up to the minute. Pittsburgh at Philadelphia had already started when Denver at Pittsburgh reached five days before kickoff. Its final was still unavailable and is excluded. This conservative proxy does not establish the official publication time of a score. Eight kickoffs differ from the saved original schedule. Both dates are visible in Coverage.
+
+The forecast comparison still covers 200 of 260 panels. No new coverage is claimed for the 60 unresolved Polymarket US panels. All preview lists retain their actual calculation or issue times. The native team marks and 50 palette definitions are unchanged.
+
+## Bounded historical qualification
+
+[Review the rankings](https://nfl.janusforecast.com/#tab=records&track=historic&market=winner) · [All 72 comparisons and five year weights](held-qualification.csv) · [Study summaries](held-qualification.jsonl)
+
+In 2024 and 2025, the leading winner challenger got one more game right than the leader of the earlier 127-method study. Spread and total challengers finished behind their earlier leaders. The fixed comparison uses market logistic regression. Counts pool the games in both seasons. The ranking gives each season equal weight by default.
+
+| Market | Evaluations | Prior leader | Fixed control | Challenger leader | 2024 | 2025 | Weighted accuracy |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Winner | 18 | 349/507 | 348/507 | 350/507 | 185/254 | 165/253 | 69.026% |
+| Spread | 18 | 269/501 | 260/501 | 263/501 | 136/250 | 127/251 | 52.499% |
+| Total | 36 | 282/502 | 234/502 | 280/502 | 144/248 | 136/254 | 55.804% |
+
+The totals comparison includes both directions. Those rows share the same games. Earlier results were known before testing. No gain over the fixed control passed the Holm adjustment at 5%. These diagnostics use historical scores and weekly thresholds without verified venue or cutoff timestamps. They have no effect on the 2026 picks, weekly locks, Circa or forward record.
+
+**Spread remains under review.** A shuffled control scored 266/501 against 263/501 for the leading challenger. Across 36 weeks the control led in 17, trailed in 15 and tied in four. The two-sided sign test gave p = 0.860. Reordering rows in six runs and changing the held labels in six checks produced no changes to predictions or fitted states. These checks cannot establish when the original lines and settlement data became available.
+
 ## Winner replay and historical model comparison
 
 Open the [V16 winner replay](https://nfl.janusforecast.com/#tab=desk&week=REG-10&game=2026_10_LA_ARI&source=kalshi&market=winner&cutoff=T15M&basis=legacy&design=native&review=NFL-V16-W-LEGACY-T15) or use **V16 winner** on any matchup. The switch selects only **NFL-V16-W-LEGACY-T15** with the original Kalshi native market, 15 minutes before kickoff. Its season-selected replay scored **140/193** against **131/193** for the matched control, with 192 direct calls and one fallback. This full-period record includes model selection. It is separate from each team's earlier games, weekly locks and verified forward issues.
@@ -12,13 +42,13 @@ Open the [V16 winner replay](https://nfl.janusforecast.com/#tab=desk&week=REG-10
 | Spread | Nonlinear form logistic (269/501, 53.696%) | 16 games / Random Forest (269/501, 53.690%) |
 | Total | Lagged count model (282/502, 56.169%) | Trend / Random Forest (272/502, 54.181%) |
 
-The comparison uses the same 507 winners, 501 spreads and 502 totals for each method. Weekly lines lack verified venue and cutoff stamps. The 72,480 additional historical calls count one call per method per eligible game and market. The rankings include model selection. The 2026 replay, 648 weekly locks, Circa selections and independent record retain their prior evidence. Where an earlier-only weekly comparison lacks its matched control, the board identifies the gap.
+The comparison uses the same 507 winners, 501 spreads and 502 totals for each method. Weekly lines lack verified venue and cutoff stamps. The 72,480 additional historical calls count one call per method per eligible game and market. The rankings include model selection. The 2026 replay, 648 weekly locks, Circa selections and independent record retain their prior evidence. All 52 published weekly summaries have matched controls.
 
 ## 2026 replay through December 11 at 10:22 pm Pacific
 
 [Open the Game Center](https://nfl.janusforecast.com/) · [Offline edition](Janus-NFL-V17.html) · [Matched comparisons](matched.csv) · [All five choices](top-five.csv) · [87 estimators](sklearn-models.csv)
 
-This edition uses observations through December 11 at 10:22:50 pm Pacific, December 12 at 06:22:50 UTC. The board was generated 34 seconds later. The 285 fixture slots include 194 finals with one tie and 91 future slots including 13 playoff placeholders. Each game appears at ten times before kickoff for all four sources and three questions. The 34,200 cells expand into 260 comparisons across two time rules and a second Kalshi Winner design.
+The original replay uses observations through December 11 at 10:22:50 pm Pacific, December 12 at 06:22:50 UTC. The board was generated 34 seconds later. The 285 fixture slots include 194 finals with one tie and 91 future slots including 13 playoff placeholders. Each game appears at ten times before kickoff for all four sources and three questions. The 34,200 cells expand into 260 comparisons across two time rules and a second Kalshi Winner design.
 
 The 48 new configurations improved the leading count on 52 Spread and 23 Total comparisons. None displaced a historical leader on the 2024–25 equal-season comparison. The season replay includes model selection and repeated games at different times. It has no independent V17 forward grades. The price feed refreshed 3,276 preview observations across 30 games and 32 prices changed. Rechecking all earlier matched decisions found no changes to their predictions.
 
