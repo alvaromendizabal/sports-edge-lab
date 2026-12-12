@@ -1,0 +1,686 @@
+{
+  "sport": "NFL",
+  "color_audit": {
+    "digital_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams",
+    "checked_on_utc": "2026-12-12",
+    "digital_fields": [
+      "abbreviation",
+      "color",
+      "alternateColor",
+      "displayName"
+    ],
+    "season": 2026,
+    "espn_registry_matches": 32,
+    "espn_registry_mismatches": [],
+    "club_guide_exceptions": [
+      {
+        "team": "PHI",
+        "name": "Midnight Green",
+        "espn": "#06424D",
+        "club": "#004851"
+      }
+    ],
+    "color_name_source": "https://www.trucolor.net/portfolio/national-football-league-official-colors-franchise-records-1920-through-present/",
+    "color_name_record_date": "2026-09-30",
+    "registry_sha256": "adcfe68cfc88bb292be76344a09341b8068de42522987eb7659d4fda78e3d6a7",
+    "method": "Each source pair matches the 2026 ESPN team data by mapped abbreviation and full name. Color names correspond to current franchise palettes in TruColor. Its Pantone conversions are independent of the display values. Washington matches the 2026 club guide. Philadelphia\u2019s published Midnight Green takes precedence over the broadcast value. Exact club-guide verification is incomplete for the other 30 teams."
+  },
+  "season": 2026,
+  "as_of_utc": "2026-12-12T00:56:48.028387+00:00",
+  "asset_retrieval_utc": "2026-12-11T22:06:23Z",
+  "source": "Bundled NFL V17 registry and full-color WebP marks, hash verified. Identity references are for comparison only.",
+  "usage": "Unchanged marks on neutral backplates in all modes. Preserve team names with verified color initials if a mark fails. Keep unknown playoff opponents labeled TBD.",
+  "reference": "https://www.nfl.com/teams/",
+  "color_reference": "https://media.washington.1rmg.com/wp-content/uploads/2026/04/29105311/Commanders-Logo-Slick-2026.pdf#page=1",
+  "status": "All team identities matched by visual comparison. All 64 source values match ESPN. Philadelphia uses a club-guide override for its primary green. Club-by-club documentation of exact official values remains incomplete. This audit does not certify licensing.",
+  "teams": 32,
+  "team_slots": 544,
+  "known_slots_with_marks": 544,
+  "unannounced_playoff_slots": 26,
+  "broken_or_swapped": 0,
+  "versioned_teams": {
+    "ARI": {
+      "name": "Arizona Cardinals",
+      "regular_season_slots": 17,
+      "identity_reference": "https://static.www.nfl.com/image/private/f_auto/league/u9fltoslqdsyao8cpm0k",
+      "webp_sha256": "362facd12a3531951f2691372ced5967285035229e40493d82f86eee1a086128",
+      "pixels": [
+        128,
+        128
+      ],
+      "primary": "#A40227",
+      "secondary": "#FFFFFF",
+      "color_source": "ESPN NFL 2026 team data",
+      "color_team_id": "ARI",
+      "espn_pair_verified": true,
+      "palette_since": 2023,
+      "primary_name": "Cardinal Red",
+      "secondary_name": "White",
+      "display_primary": "#A40227",
+      "display_secondary": "#FFFFFF"
+    },
+    "ATL": {
+      "name": "Atlanta Falcons",
+      "regular_season_slots": 17,
+      "identity_reference": "https://static.www.nfl.com/image/private/f_auto/league/d8m7hzpsbrl6pnqht8op",
+      "webp_sha256": "034ea771d9059c0dcdd88f908c59518422a1c246e8bc052df1104d17a87c0683",
+      "pixels": [
+        128,
+        128
+      ],
+      "primary": "#A71930",
+      "secondary": "#000000",
+      "color_source": "ESPN NFL 2026 team data",
+      "color_team_id": "ATL",
+      "espn_pair_verified": true,
+      "palette_since": 2012,
+      "primary_name": "Red",
+      "secondary_name": "Black",
+      "display_primary": "#A71930",
+      "display_secondary": "#000000"
+    },
+    "BAL": {
+      "name": "Baltimore Ravens",
+      "regular_season_slots": 17,
+      "identity_reference": "https://static.www.nfl.com/image/private/f_auto/league/ucsdijmddsqcj1i9tddd",
+      "webp_sha256": "54de84901da96e216cbb2f1a678f6674db61075c9a81e546d9a3a532763bad9b",
+      "pixels": [
+        128,
+        128
+      ],
+      "primary": "#29126F",
+      "secondary": "#000000",
+      "color_source": "ESPN NFL 2026 team data",
+      "color_team_id": "BAL",
+      "espn_pair_verified": true,
+      "palette_since": 2002,
+      "primary_name": "Purple",
+      "secondary_name": "Black",
+      "display_primary": "#29126F",
+      "display_secondary": "#000000"
+    },
+    "BUF": {
+      "name": "Buffalo Bills",
+      "regular_season_slots": 17,
+      "identity_reference": "https://static.www.nfl.com/image/private/f_auto/league/giphcy6ie9mxbnldntsf",
+      "webp_sha256": "39b402986d2c0be617a602ef5afbe5e6d4cad2d70f2746c6aab982d22762a691",
+      "pixels": [
+        128,
+        128
+      ],
+      "primary": "#00338D",
+      "secondary": "#D50A0A",
+      "color_source": "ESPN NFL 2026 team data",
+      "color_team_id": "BUF",
+      "espn_pair_verified": true,
+      "palette_since": 2021,
+      "primary_name": "Royal Blue",
+      "secondary_name": "Scarlet Red",
+      "display_primary": "#00338D",
+      "display_secondary": "#D50A0A"
+    },
+    "CAR": {
+      "name": "Carolina Panthers",
+      "regular_season_slots": 17,
+      "identity_reference": "https://static.www.nfl.com/image/private/f_auto/league/ervfzgrqdpnc7lh5gqwq",
+      "webp_sha256": "393e97362300de89fd355086925ff65bef9a29e4156360212e054e5f89f35774",
+      "pixels": [
+        128,
+        128
+      ],
+      "primary": "#0085CA",
+      "secondary": "#000000",
+      "color_source": "ESPN NFL 2026 team data",
+      "color_team_id": "CAR",
+      "espn_pair_verified": true,
+      "palette_since": 2012,
+      "primary_name": "Panther Blue",
+      "secondary_name": "Black",
+      "display_primary": "#0085CA",
+      "display_secondary": "#000000"
+    },
+    "CHI": {
+      "name": "Chicago Bears",
+      "regular_season_slots": 17,
+      "identity_reference": "https://static.www.nfl.com/image/private/f_auto/league/ijrplti0kmzsyoaikhv1",
+      "webp_sha256": "78c28a0dc902a6bfea2d8e6c1a248a37461974d90d53592dd0d4446001368b3b",
+      "pixels": [
+        128,
+        128
+      ],
+      "primary": "#0B1C3A",
+      "secondary": "#E64100",
+      "color_source": "ESPN NFL 2026 team data",
+      "color_team_id": "CHI",
+      "espn_pair_verified": true,
+      "palette_since": 2002,
+      "primary_name": "Dark Navy",
+      "secondary_name": "Orange",
+      "display_primary": "#0B1C3A",
+      "display_secondary": "#E64100"
+    },
+    "CIN": {
+      "name": "Cincinnati Bengals",
+      "regular_season_slots": 17,
+      "identity_reference": "https://static.www.nfl.com/image/private/f_auto/league/okxpteoliyayufypqalq",
+      "webp_sha256": "7f1bd11d2a11c59d976711bfaed008891ebb6870d074aa088e4571f320d52a9f",
+      "pixels": [
+        128,
+        128
+      ],
+      "primary": "#FB4F14",
+      "secondary": "#000000",
+      "color_source": "ESPN NFL 2026 team data",
+      "color_team_id": "CIN",
+      "espn_pair_verified": true,
+      "palette_since": 2021,
+      "primary_name": "Orange",
+      "secondary_name": "Black",
+      "display_primary": "#FB4F14",
+      "display_secondary": "#000000"
+    },
+    "CLE": {
+      "name": "Cleveland Browns",
+      "regular_season_slots": 17,
+      "identity_reference": "https://static.www.nfl.com/image/upload/f_auto/league/bedyixmmjhszfcx5wv2l",
+      "webp_sha256": "6e30f6811372d27b18f8cef79837bbae196b42851ddd47feb98c75c3d0faf758",
+      "pixels": [
+        128,
+        128
+      ],
+      "primary": "#472A08",
+      "secondary": "#FF3C00",
+      "color_source": "ESPN NFL 2026 team data",
+      "color_team_id": "CLE",
+      "espn_pair_verified": true,
+      "palette_since": 2026,
+      "primary_name": "Brown",
+      "secondary_name": "Orange",
+      "display_primary": "#472A08",
+      "display_secondary": "#FF3C00"
+    },
+    "DAL": {
+      "name": "Dallas Cowboys",
+      "regular_season_slots": 17,
+      "identity_reference": "https://static.www.nfl.com/image/private/f_auto/league/ieid8hoygzdlmzo0tnf6",
+      "webp_sha256": "f16848222897bd062bd7ce08937207d82a66de78af852f3bae7ee5be5ddc0d9a",
+      "pixels": [
+        128,
+        128
+      ],
+      "primary": "#002A5C",
+      "secondary": "#B0B7BC",
+      "color_source": "ESPN NFL 2026 team data",
+      "color_team_id": "DAL",
+      "espn_pair_verified": true,
+      "palette_since": 2020,
+      "primary_name": "Navy",
+      "secondary_name": "Silver",
+      "display_primary": "#002A5C",
+      "display_secondary": "#B0B7BC"
+    },
+    "DEN": {
+      "name": "Denver Broncos",
+      "regular_season_slots": 17,
+      "identity_reference": "https://static.www.nfl.com/image/private/f_auto/league/t0p7m5cjdjy18rnzzqbx",
+      "webp_sha256": "2c854d70405d71fb345469e9e04d471fda205c1cbaf2cf331f8a9e236c1defb4",
+      "pixels": [
+        128,
+        128
+      ],
+      "primary": "#0A2343",
+      "secondary": "#FC4C02",
+      "color_source": "ESPN NFL 2026 team data",
+      "color_team_id": "DEN",
+      "espn_pair_verified": true,
+      "palette_since": 2024,
+      "primary_name": "Midnight Navy",
+      "secondary_name": "Sunset Orange",
+      "display_primary": "#0A2343",
+      "display_secondary": "#FC4C02"
+    },
+    "DET": {
+      "name": "Detroit Lions",
+      "regular_season_slots": 17,
+      "identity_reference": "https://static.www.nfl.com/image/private/f_auto/league/ocvxwnapdvwevupe4tpr",
+      "webp_sha256": "7d7208880afe1f82fe2d1f6b2cca8067fc433941700e5c3131adc3ad3a43d2a1",
+      "pixels": [
+        128,
+        128
+      ],
+      "primary": "#0076B6",
+      "secondary": "#BBBBBB",
+      "color_source": "ESPN NFL 2026 team data",
+      "color_team_id": "DET",
+      "espn_pair_verified": true,
+      "palette_since": 2024,
+      "primary_name": "Honolulu Blue",
+      "secondary_name": "Silver",
+      "display_primary": "#0076B6",
+      "display_secondary": "#BBBBBB"
+    },
+    "GB": {
+      "name": "Green Bay Packers",
+      "regular_season_slots": 17,
+      "identity_reference": "https://static.www.nfl.com/image/private/f_auto/league/gppfvr7n8gljgjaqux2x",
+      "webp_sha256": "b6dcffe6493b4c2b4872e2c509bc155cf9af9db6e45261c78758016a03f89b48",
+      "pixels": [
+        128,
+        128
+      ],
+      "primary": "#204E32",
+      "secondary": "#FFB612",
+      "color_source": "ESPN NFL 2026 team data",
+      "color_team_id": "GB",
+      "espn_pair_verified": true,
+      "palette_since": 2002,
+      "primary_name": "Dark Green",
+      "secondary_name": "Gold",
+      "display_primary": "#204E32",
+      "display_secondary": "#FFB612"
+    },
+    "HOU": {
+      "name": "Houston Texans",
+      "regular_season_slots": 17,
+      "identity_reference": "https://static.www.nfl.com/image/upload/f_auto/league/u6camnphqvjc6mku6u3c",
+      "webp_sha256": "9aa41dd16d5f7febc40971d504c4881bbb74dc8bd0d11a369740e4ae939bf125",
+      "pixels": [
+        128,
+        128
+      ],
+      "primary": "#021018",
+      "secondary": "#EB0028",
+      "color_source": "ESPN NFL 2026 team data",
+      "color_team_id": "HOU",
+      "espn_pair_verified": true,
+      "palette_since": 2024,
+      "primary_name": "Deep Steel Blue",
+      "secondary_name": "Battle Red",
+      "display_primary": "#021018",
+      "display_secondary": "#EB0028"
+    },
+    "IND": {
+      "name": "Indianapolis Colts",
+      "regular_season_slots": 17,
+      "identity_reference": "https://static.www.nfl.com/image/private/f_auto/league/ketwqeuschqzjsllbid5",
+      "webp_sha256": "1da64eccadbce4e20abd1b593811cc7efe6db96c7f2f3afca93d162428c3ea00",
+      "pixels": [
+        128,
+        128
+      ],
+      "primary": "#003B75",
+      "secondary": "#FFFFFF",
+      "color_source": "ESPN NFL 2026 team data",
+      "color_team_id": "IND",
+      "espn_pair_verified": true,
+      "palette_since": 2020,
+      "primary_name": "Speed Blue",
+      "secondary_name": "White",
+      "display_primary": "#003B75",
+      "display_secondary": "#FFFFFF"
+    },
+    "JAX": {
+      "name": "Jacksonville Jaguars",
+      "regular_season_slots": 17,
+      "identity_reference": "https://static.www.nfl.com/image/private/f_auto/league/qycbib6ivrm9dqaexryk",
+      "webp_sha256": "45c009dd4873f0062a0fec51b055949f89fd44b65110a1b5e2de580e53eba0e2",
+      "pixels": [
+        128,
+        128
+      ],
+      "primary": "#007487",
+      "secondary": "#D7A22A",
+      "color_source": "ESPN NFL 2026 team data",
+      "color_team_id": "JAX",
+      "espn_pair_verified": true,
+      "palette_since": 2013,
+      "primary_name": "Teal",
+      "secondary_name": "Bold Gold",
+      "display_primary": "#007487",
+      "display_secondary": "#D7A22A"
+    },
+    "KC": {
+      "name": "Kansas City Chiefs",
+      "regular_season_slots": 17,
+      "identity_reference": "https://static.www.nfl.com/image/private/f_auto/league/ujshjqvmnxce8m4obmvs",
+      "webp_sha256": "be9f0d569416a319eaea9938d1cc964b4072aa10510f8d2bffaca9ba99a81881",
+      "pixels": [
+        128,
+        128
+      ],
+      "primary": "#E31837",
+      "secondary": "#FFB612",
+      "color_source": "ESPN NFL 2026 team data",
+      "color_team_id": "KC",
+      "espn_pair_verified": true,
+      "palette_since": 2012,
+      "primary_name": "Red",
+      "secondary_name": "Gold",
+      "display_primary": "#E31837",
+      "display_secondary": "#FFB612"
+    },
+    "LV": {
+      "name": "Las Vegas Raiders",
+      "regular_season_slots": 17,
+      "identity_reference": "https://static.www.nfl.com/image/private/f_auto/league/gzcojbzcyjgubgyb6xf2",
+      "webp_sha256": "cd5b071518ae8de24bb4ac96c3587ddc829f4daae953348a29da8a66d7f2f179",
+      "pixels": [
+        128,
+        128
+      ],
+      "primary": "#000000",
+      "secondary": "#A5ACAF",
+      "color_source": "ESPN NFL 2026 team data",
+      "color_team_id": "LV",
+      "espn_pair_verified": true,
+      "palette_since": 2025,
+      "primary_name": "Black",
+      "secondary_name": "Silver",
+      "display_primary": "#000000",
+      "display_secondary": "#A5ACAF"
+    },
+    "LAC": {
+      "name": "Los Angeles Chargers",
+      "regular_season_slots": 17,
+      "identity_reference": "https://static.www.nfl.com/image/private/f_auto/league/dhfidtn8jrumakbogeu4",
+      "webp_sha256": "27e4392499f47b226b7a1c79adab46f883babe674ad29b83921018b1c9ff0a37",
+      "pixels": [
+        128,
+        128
+      ],
+      "primary": "#0080C6",
+      "secondary": "#FFC20E",
+      "color_source": "ESPN NFL 2026 team data",
+      "color_team_id": "LAC",
+      "espn_pair_verified": true,
+      "palette_since": 2025,
+      "primary_name": "Powder Blue",
+      "secondary_name": "Sunshine Gold",
+      "display_primary": "#0080C6",
+      "display_secondary": "#FFC20E"
+    },
+    "LA": {
+      "name": "Los Angeles Rams",
+      "regular_season_slots": 17,
+      "identity_reference": "https://static.www.nfl.com/image/upload/f_auto/league/ssfh7d2tbkbltexf0xqg",
+      "webp_sha256": "e017dea559a1849702f0dc55b656bc9086f7cb9936c3b789cfab41fdc3985171",
+      "pixels": [
+        128,
+        128
+      ],
+      "primary": "#003594",
+      "secondary": "#FFD100",
+      "color_source": "ESPN NFL 2026 team data",
+      "color_team_id": "LAR",
+      "espn_pair_verified": true,
+      "palette_since": 2026,
+      "primary_name": "Rams Royal",
+      "secondary_name": "Sol",
+      "display_primary": "#003594",
+      "display_secondary": "#FFD100"
+    },
+    "MIA": {
+      "name": "Miami Dolphins",
+      "regular_season_slots": 17,
+      "identity_reference": "https://static.www.nfl.com/image/private/f_auto/league/lits6p8ycthy9to70bnt",
+      "webp_sha256": "666054273992911fcda3e43c8c983c7f8a098fff82c76acb1e0026ff8241f11f",
+      "pixels": [
+        128,
+        128
+      ],
+      "primary": "#008E97",
+      "secondary": "#FC4C02",
+      "color_source": "ESPN NFL 2026 team data",
+      "color_team_id": "MIA",
+      "espn_pair_verified": true,
+      "palette_since": 2018,
+      "primary_name": "Aqua",
+      "secondary_name": "Orange",
+      "display_primary": "#008E97",
+      "display_secondary": "#FC4C02"
+    },
+    "MIN": {
+      "name": "Minnesota Vikings",
+      "regular_season_slots": 17,
+      "identity_reference": "https://static.www.nfl.com/image/private/f_auto/league/teguylrnqqmfcwxvcmmz",
+      "webp_sha256": "ef46e3cd24ea53e8cb95765d751df5571bf53a9ec92fd610530900aec6faf473",
+      "pixels": [
+        128,
+        128
+      ],
+      "primary": "#4F2683",
+      "secondary": "#FFC62F",
+      "color_source": "ESPN NFL 2026 team data",
+      "color_team_id": "MIN",
+      "espn_pair_verified": true,
+      "palette_since": 2013,
+      "primary_name": "Purple",
+      "secondary_name": "Gold",
+      "display_primary": "#4F2683",
+      "display_secondary": "#FFC62F"
+    },
+    "NE": {
+      "name": "New England Patriots",
+      "regular_season_slots": 17,
+      "identity_reference": "https://static.www.nfl.com/image/private/f_auto/league/moyfxx3dq5pio4aiftnc",
+      "webp_sha256": "f764ff1e66bae64c713ae21e1e312f158da933e8589206f9e6c061a9b364b5b4",
+      "pixels": [
+        128,
+        128
+      ],
+      "primary": "#002A5C",
+      "secondary": "#C60C30",
+      "color_source": "ESPN NFL 2026 team data",
+      "color_team_id": "NE",
+      "espn_pair_verified": true,
+      "palette_since": 2019,
+      "primary_name": "Nautical Blue",
+      "secondary_name": "Red",
+      "display_primary": "#002A5C",
+      "display_secondary": "#C60C30"
+    },
+    "NO": {
+      "name": "New Orleans Saints",
+      "regular_season_slots": 17,
+      "identity_reference": "https://static.www.nfl.com/image/private/f_auto/league/grhjkahghjkk17v43hdx",
+      "webp_sha256": "a79959b7d71732f40d0ba922ede4e59f5214e596147a4e6facd533155dbabbba",
+      "pixels": [
+        128,
+        128
+      ],
+      "primary": "#D3BC8D",
+      "secondary": "#000000",
+      "color_source": "ESPN NFL 2026 team data",
+      "color_team_id": "NO",
+      "espn_pair_verified": true,
+      "palette_since": 2017,
+      "primary_name": "Old Gold",
+      "secondary_name": "Black",
+      "display_primary": "#D3BC8D",
+      "display_secondary": "#000000"
+    },
+    "NYG": {
+      "name": "New York Giants",
+      "regular_season_slots": 17,
+      "identity_reference": "https://static.www.nfl.com/image/private/f_auto/league/t6mhdmgizi6qhndh8b9p",
+      "webp_sha256": "9b1ec4cbb06112fa3d28ed2ee65a5a5d334e528d05c0eb9f602592631c5fe6e6",
+      "pixels": [
+        128,
+        128
+      ],
+      "primary": "#003C7F",
+      "secondary": "#C9243F",
+      "color_source": "ESPN NFL 2026 team data",
+      "color_team_id": "NYG",
+      "espn_pair_verified": true,
+      "palette_since": 2012,
+      "primary_name": "Dark Blue",
+      "secondary_name": "Red",
+      "display_primary": "#003C7F",
+      "display_secondary": "#C9243F"
+    },
+    "NYJ": {
+      "name": "New York Jets",
+      "regular_season_slots": 17,
+      "identity_reference": "https://static.www.nfl.com/image/upload/f_auto/league/vdqo4iiufmdrimkaxslj",
+      "webp_sha256": "fe42164765872ad79fbbdf8923aca9b72c1474da5f37dadf82528c7439de16ba",
+      "pixels": [
+        128,
+        128
+      ],
+      "primary": "#115740",
+      "secondary": "#FFFFFF",
+      "color_source": "ESPN NFL 2026 team data",
+      "color_team_id": "NYJ",
+      "espn_pair_verified": true,
+      "palette_since": 2024,
+      "primary_name": "Gotham Green",
+      "secondary_name": "Legacy White",
+      "display_primary": "#115740",
+      "display_secondary": "#FFFFFF"
+    },
+    "PHI": {
+      "name": "Philadelphia Eagles",
+      "regular_season_slots": 17,
+      "identity_reference": "https://static.www.nfl.com/image/private/f_auto/league/puhrqgj71gobgdkdo6uq",
+      "webp_sha256": "698acc76d897f5fb151222ac276c18afb8161188bd86b3e739bcc4899e894874",
+      "pixels": [
+        128,
+        128
+      ],
+      "primary": "#06424D",
+      "secondary": "#000000",
+      "color_source": "ESPN NFL 2026 team data",
+      "color_team_id": "PHI",
+      "espn_pair_verified": true,
+      "palette_since": 2020,
+      "primary_name": "Midnight Green",
+      "secondary_name": "Black",
+      "display_primary": "#004851",
+      "display_secondary": "#000000",
+      "team_brand_reference": "https://static.clubs.nfl.com/image/upload/eagles/y6lxfulpwjfqjppvcnot.pdf#page=23",
+      "display_color_source": "Philadelphia Eagles brand guide, primary palette"
+    },
+    "PIT": {
+      "name": "Pittsburgh Steelers",
+      "regular_season_slots": 17,
+      "identity_reference": "https://static.www.nfl.com/image/private/f_auto/league/xujg9t3t4u5nmjgr54wx",
+      "webp_sha256": "40e7a8070bbbf22d6b9e6d0049a84e7e44e05c3a513ed7dc23138de89072dce7",
+      "pixels": [
+        128,
+        128
+      ],
+      "primary": "#000000",
+      "secondary": "#FFB612",
+      "color_source": "ESPN NFL 2026 team data",
+      "color_team_id": "PIT",
+      "espn_pair_verified": true,
+      "palette_since": 2012,
+      "primary_name": "Black",
+      "secondary_name": "Gold",
+      "display_primary": "#000000",
+      "display_secondary": "#FFB612"
+    },
+    "SF": {
+      "name": "San Francisco 49ers",
+      "regular_season_slots": 17,
+      "identity_reference": "https://static.www.nfl.com/image/private/f_auto/league/dxibuyxbk0b9ua5ih9hn",
+      "webp_sha256": "f8726a9d2b0caad82fb6e0f0787a6af5cf8f6d006f6b576c601f70085ca4f020",
+      "pixels": [
+        128,
+        128
+      ],
+      "primary": "#AA0000",
+      "secondary": "#B3995D",
+      "color_source": "ESPN NFL 2026 team data",
+      "color_team_id": "SF",
+      "espn_pair_verified": true,
+      "palette_since": 2025,
+      "primary_name": "Montana Red",
+      "secondary_name": "Gold Rush",
+      "display_primary": "#AA0000",
+      "display_secondary": "#B3995D"
+    },
+    "SEA": {
+      "name": "Seattle Seahawks",
+      "regular_season_slots": 17,
+      "identity_reference": "https://static.www.nfl.com/image/private/f_auto/league/gcytzwpjdzbpwnwxincg",
+      "webp_sha256": "062821a17df20ec3bdd8758f17e109b2785d3d912617fbf533e9332a93666622",
+      "pixels": [
+        128,
+        128
+      ],
+      "primary": "#002A5C",
+      "secondary": "#69BE28",
+      "color_source": "ESPN NFL 2026 team data",
+      "color_team_id": "SEA",
+      "espn_pair_verified": true,
+      "palette_since": 2012,
+      "primary_name": "College Navy",
+      "secondary_name": "Action Green",
+      "display_primary": "#002A5C",
+      "display_secondary": "#69BE28"
+    },
+    "TB": {
+      "name": "Tampa Bay Buccaneers",
+      "regular_season_slots": 17,
+      "identity_reference": "https://static.www.nfl.com/image/private/f_auto/league/v8uqiualryypwqgvwcih",
+      "webp_sha256": "273305ff9b141265f401a1f8baf3834760dd702e7856f59a6e50aaf42c0767ed",
+      "pixels": [
+        128,
+        128
+      ],
+      "primary": "#BD1C36",
+      "secondary": "#3E3A35",
+      "color_source": "ESPN NFL 2026 team data",
+      "color_team_id": "TB",
+      "espn_pair_verified": true,
+      "palette_since": 2020,
+      "primary_name": "Buccaneer Red",
+      "secondary_name": "Pewter",
+      "display_primary": "#BD1C36",
+      "display_secondary": "#3E3A35"
+    },
+    "TEN": {
+      "name": "Tennessee Titans",
+      "regular_season_slots": 17,
+      "identity_reference": "https://static.www.nfl.com/image/upload/f_auto/league/wxdf3ixx9hqg4k9bw5ju",
+      "webp_sha256": "d9d36afe994db3ad1e8167170f940edfbfd87a656a09d97b2f7065d1fce7a330",
+      "pixels": [
+        128,
+        128
+      ],
+      "primary": "#4495D2",
+      "secondary": "#001532",
+      "color_source": "ESPN NFL 2026 team data",
+      "color_team_id": "TEN",
+      "espn_pair_verified": true,
+      "palette_since": 2026,
+      "primary_name": "Titans Blue",
+      "secondary_name": "Navy",
+      "display_primary": "#4495D2",
+      "display_secondary": "#001532",
+      "team_brand_reference": "https://www.tennesseetitans.com/brand/"
+    },
+    "WAS": {
+      "name": "Washington Commanders",
+      "regular_season_slots": 17,
+      "identity_reference": "https://static.www.nfl.com/image/private/f_auto/league/xymxwrxtyj9fhaemhdyd",
+      "webp_sha256": "ef88c5b04a15a49a1ca5e66ea4239f4fa3b7ff67932af010a127f5daed19bdac",
+      "pixels": [
+        128,
+        128
+      ],
+      "primary": "#5A1414",
+      "secondary": "#FFB612",
+      "color_source": "ESPN NFL 2026 team data and Commanders 2026 logo guide",
+      "color_team_id": "WSH",
+      "espn_pair_verified": true,
+      "palette_since": 2022,
+      "primary_name": "Burgundy",
+      "secondary_name": "Gold",
+      "display_primary": "#5A1414",
+      "display_secondary": "#FFB612"
+    }
+  }
+}

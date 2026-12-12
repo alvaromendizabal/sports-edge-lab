@@ -19,3 +19,7 @@ The review also covered scoring form, opponent strength, market effects, feature
 ## Remaining evidence
 
 A new possession model still needs timestamped drive observations. Offensive-line continuity, snap-weighted availability, pressure, coverage, explosive plays, game situation, travel, injury updates and wind still need verified publication histories. The next checks should compare those inputs with delayed releases on identical games. The original weekly elections and Circa remain separate. No replay in this study earns independent forward credit.
+
+## Matched forest extension
+
+The [additional study](forest-study.md) compares eight further Extra Trees and Random Forest variants on these exact held fixtures. Four processes fitted 48 models using earlier seasons, with preprocessing fitted within each training block. The [combined 73-policy file](held-73.csv) includes all five year weightings and the [paired sensitivity file](forest-pairs.csv) includes uncertainty by resampled week. The 2026 rankings and earlier-only choices are unaffected.

@@ -1,0 +1,85 @@
+market,contrast,challenger,comparison,challenger_only_right,comparison_only_right,delta_pp,low_95_pp,high_95_pp,p_raw,holm_p
+winner,Baseline,Extra Trees / weekly / bootstrap,Prior-season scoring,95,50,8.866826,3.561276,14.119774,0.004005,0.240278
+winner,Leader,Extra Trees / weekly / bootstrap,Market information,34,40,-1.182658,-4.298852,1.974754,,
+winner,Splits,Extra Trees / weekly / bootstrap,Random Forest / weekly / bootstrap,20,12,1.578693,-0.397414,3.572844,0.160385,1.000000
+winner,Features,Extra Trees / weekly / bootstrap,Extra Trees / lagged / bootstrap,57,34,4.533784,0.370561,8.732452,0.050161,1.000000
+winner,Sampling,Extra Trees / weekly / bootstrap,Extra Trees / weekly / full sample,6,4,0.395257,-0.597610,1.556421,0.687500,1.000000
+winner,Baseline,Extra Trees / weekly / full sample,Prior-season scoring,94,51,8.471570,3.076042,13.855422,0.007404,0.436813
+winner,Leader,Extra Trees / weekly / full sample,Market information,32,40,-1.577915,-4.592350,1.581254,,
+winner,Splits,Extra Trees / weekly / full sample,Random Forest / weekly / full sample,25,16,1.773210,-0.596435,4.143234,0.191391,1.000000
+winner,Features,Extra Trees / weekly / full sample,Extra Trees / lagged / full sample,58,32,5.122779,0.755705,9.561212,0.038293,1.000000
+winner,Baseline,Random Forest / weekly / bootstrap,Prior-season scoring,87,50,7.288133,2.265219,12.251829,0.012395,0.706538
+winner,Leader,Random Forest / weekly / bootstrap,Market information,36,50,-2.761352,-6.479147,1.010533,,
+winner,Features,Random Forest / weekly / bootstrap,Random Forest / lagged / bootstrap,48,34,2.758240,-0.583658,6.007759,0.135303,1.000000
+winner,Sampling,Random Forest / weekly / bootstrap,Random Forest / weekly / full sample,12,9,0.589773,-1.374095,2.779360,0.685364,1.000000
+winner,Baseline,Random Forest / weekly / full sample,Prior-season scoring,87,53,6.698360,1.788792,11.461657,0.015919,0.891475
+winner,Leader,Random Forest / weekly / full sample,Market information,38,55,-3.351125,-6.517341,-0.179667,,
+winner,Features,Random Forest / weekly / full sample,Random Forest / lagged / full sample,49,33,3.154275,-0.212101,6.553198,0.092449,1.000000
+winner,Baseline,Random Forest / lagged / bootstrap,Prior-season scoring,64,41,4.529893,0.548521,8.575615,0.050238,1.000000
+winner,Leader,Random Forest / lagged / bootstrap,Market information,47,75,-5.519592,-9.041997,-1.829184,,
+winner,Sampling,Random Forest / lagged / bootstrap,Random Forest / lagged / full sample,19,14,0.985808,-0.980392,2.983406,0.386353,1.000000
+winner,Baseline,Extra Trees / lagged / bootstrap,Prior-season scoring,50,28,4.333043,1.180911,7.493586,0.021532,1.000000
+winner,Leader,Extra Trees / lagged / bootstrap,Market information,44,73,-5.716442,-10.094211,-1.408506,,
+winner,Splits,Extra Trees / lagged / bootstrap,Random Forest / lagged / bootstrap,23,24,-0.196850,-3.285659,2.969232,0.929597,1.000000
+winner,Sampling,Extra Trees / lagged / bootstrap,Extra Trees / lagged / full sample,12,7,0.984252,-0.588161,2.460383,0.328491,1.000000
+winner,Baseline,Random Forest / lagged / full sample,Prior-season scoring,64,46,3.544085,-0.974401,8.019405,0.160445,1.000000
+winner,Leader,Random Forest / lagged / full sample,Market information,45,78,-6.505400,-10.236321,-2.519380,,
+winner,Baseline,Extra Trees / lagged / full sample,Prior-season scoring,48,31,3.348791,0.292060,6.339800,0.054247,1.000000
+winner,Leader,Extra Trees / lagged / full sample,Market information,41,75,-6.700694,-11.027488,-2.528498,,
+winner,Splits,Extra Trees / lagged / full sample,Random Forest / lagged / full sample,26,27,-0.195294,-3.308370,2.929800,0.960143,1.000000
+spread,Baseline,Extra Trees / weekly / full sample,Prior-season scoring,146,132,2.796813,-3.969140,9.666925,0.436524,1.000000
+spread,Leader,Extra Trees / weekly / full sample,Lagged count model,114,124,-1.992032,-6.902216,2.830185,,
+spread,Splits,Extra Trees / weekly / full sample,Random Forest / weekly / full sample,44,41,0.600797,-3.103050,4.377251,0.746239,1.000000
+spread,Features,Extra Trees / weekly / full sample,Extra Trees / lagged / full sample,87,63,4.790438,-0.162888,9.689595,0.073897,1.000000
+spread,Baseline,Extra Trees / weekly / bootstrap,Prior-season scoring,146,135,2.199203,-4.903837,9.439061,0.557982,1.000000
+spread,Leader,Extra Trees / weekly / bootstrap,Lagged count model,107,120,-2.589641,-7.312407,2.145450,,
+spread,Splits,Extra Trees / weekly / bootstrap,Random Forest / weekly / bootstrap,56,34,4.393625,0.625326,8.172803,0.032848,1.000000
+spread,Features,Extra Trees / weekly / bootstrap,Extra Trees / lagged / bootstrap,88,70,3.594422,-1.388930,8.532037,0.166934,1.000000
+spread,Sampling,Extra Trees / weekly / bootstrap,Extra Trees / weekly / full sample,26,29,-0.597610,-3.644288,2.483889,0.756838,1.000000
+spread,Baseline,Random Forest / weekly / full sample,Prior-season scoring,143,132,2.196016,-5.683690,10.048934,0.598502,1.000000
+spread,Leader,Random Forest / weekly / full sample,Lagged count model,107,120,-2.592829,-8.146591,2.751218,,
+spread,Features,Random Forest / weekly / full sample,Random Forest / lagged / full sample,90,80,1.996813,-2.838621,6.722065,0.424551,1.000000
+spread,Baseline,Random Forest / lagged / bootstrap,Prior-season scoring,135,132,0.600000,-6.410734,7.681659,0.869664,1.000000
+spread,Leader,Random Forest / lagged / bootstrap,Lagged count model,93,114,-4.188845,-8.780957,0.208616,,
+spread,Sampling,Random Forest / lagged / bootstrap,Random Forest / lagged / full sample,36,34,0.400797,-1.758736,2.509766,0.690323,1.000000
+spread,Baseline,Random Forest / lagged / full sample,Prior-season scoring,144,143,0.199203,-7.388098,7.846854,0.965321,1.000000
+spread,Leader,Random Forest / lagged / full sample,Lagged count model,93,116,-4.589641,-9.260490,-0.184547,,
+spread,Baseline,Extra Trees / lagged / bootstrap,Prior-season scoring,139,146,-1.395219,-9.214493,6.400332,0.746054,1.000000
+spread,Leader,Extra Trees / lagged / bootstrap,Lagged count model,89,120,-6.184064,-11.122451,-1.414439,,
+spread,Splits,Extra Trees / lagged / bootstrap,Random Forest / lagged / bootstrap,42,52,-1.995219,-6.188933,1.981794,0.378229,1.000000
+spread,Sampling,Extra Trees / lagged / bootstrap,Extra Trees / lagged / full sample,44,41,0.598406,-2.589677,3.675814,0.752247,1.000000
+spread,Baseline,Extra Trees / lagged / full sample,Prior-season scoring,138,148,-1.993625,-9.480034,5.625784,0.632280,1.000000
+spread,Leader,Extra Trees / lagged / full sample,Lagged count model,94,128,-6.782470,-11.965119,-1.870457,,
+spread,Splits,Extra Trees / lagged / full sample,Random Forest / lagged / full sample,40,51,-2.192829,-5.773078,1.207216,0.276562,1.000000
+spread,Baseline,Random Forest / weekly / bootstrap,Prior-season scoring,130,141,-2.194422,-8.921357,4.378475,0.543727,1.000000
+spread,Leader,Random Forest / weekly / bootstrap,Lagged count model,98,133,-6.983267,-11.755471,-2.432450,,
+spread,Features,Random Forest / weekly / bootstrap,Random Forest / lagged / bootstrap,70,84,-2.794422,-6.305578,0.795961,0.141485,1.000000
+spread,Sampling,Random Forest / weekly / bootstrap,Random Forest / weekly / full sample,26,48,-4.390438,-7.737259,-1.003196,0.018286,1.000000
+total,Baseline,Extra Trees / weekly / full sample,Prior-season scoring,114,89,4.921260,-0.239314,9.972491,0.091336,1.000000
+total,Leader,Extra Trees / weekly / full sample,Lagged count model,90,104,-2.855918,-8.087801,2.343384,,
+total,Splits,Extra Trees / weekly / full sample,Random Forest / weekly / full sample,45,40,0.974727,-2.793126,4.410518,0.665796,1.000000
+total,Features,Extra Trees / weekly / full sample,Extra Trees / lagged / full sample,63,33,5.924562,2.149367,9.694817,0.008583,0.497842
+total,Baseline,Random Forest / weekly / bootstrap,Prior-season scoring,119,98,4.152908,-0.494751,8.659391,0.103578,1.000000
+total,Leader,Random Forest / weekly / bootstrap,Lagged count model,91,109,-3.624270,-7.395445,0.000000,,
+total,Features,Random Forest / weekly / bootstrap,Random Forest / lagged / bootstrap,71,61,1.949454,-1.739283,5.682663,0.381196,1.000000
+total,Sampling,Random Forest / weekly / bootstrap,Random Forest / weekly / full sample,31,30,0.206375,-3.116705,3.534144,0.900922,1.000000
+total,Baseline,Random Forest / weekly / full sample,Prior-season scoring,117,97,3.946533,-1.027996,8.687848,0.144136,1.000000
+total,Leader,Random Forest / weekly / full sample,Lagged count model,92,111,-3.830645,-8.626375,0.950486,,
+total,Features,Random Forest / weekly / full sample,Random Forest / lagged / full sample,89,70,3.725870,-1.597935,9.165749,0.228343,1.000000
+total,Baseline,Extra Trees / weekly / bootstrap,Prior-season scoring,114,95,3.730632,-1.695307,9.110975,0.218747,1.000000
+total,Leader,Extra Trees / weekly / bootstrap,Lagged count model,89,109,-4.046546,-9.531477,1.357226,,
+total,Splits,Extra Trees / weekly / bootstrap,Random Forest / weekly / bootstrap,34,36,-0.422276,-3.598408,2.584963,0.744394,1.000000
+total,Features,Extra Trees / weekly / bootstrap,Extra Trees / lagged / bootstrap,57,38,3.744920,0.388958,7.207255,0.060011,1.000000
+total,Sampling,Extra Trees / weekly / bootstrap,Extra Trees / weekly / full sample,17,23,-1.190627,-3.393683,0.792468,0.293976,1.000000
+total,Baseline,Random Forest / lagged / bootstrap,Prior-season scoring,109,98,2.203454,-3.129194,7.269539,0.416746,1.000000
+total,Leader,Random Forest / lagged / bootstrap,Lagged count model,85,113,-5.573724,-10.413879,-0.728311,,
+total,Sampling,Random Forest / lagged / bootstrap,Random Forest / lagged / full sample,33,23,1.982791,-0.974062,4.863989,0.209232,1.000000
+total,Baseline,Random Forest / lagged / full sample,Prior-season scoring,104,103,0.220663,-5.718690,5.708686,0.927965,1.000000
+total,Leader,Random Forest / lagged / full sample,Lagged count model,77,115,-7.556515,-12.968207,-2.177210,,
+total,Baseline,Extra Trees / lagged / bootstrap,Prior-season scoring,98,98,-0.014288,-4.788979,4.652368,0.983081,1.000000
+total,Leader,Extra Trees / lagged / bootstrap,Lagged count model,89,128,-7.791466,-13.026562,-2.613708,,
+total,Splits,Extra Trees / lagged / bootstrap,Random Forest / lagged / bootstrap,31,42,-2.217742,-6.006337,1.365529,0.230095,1.000000
+total,Sampling,Extra Trees / lagged / bootstrap,Extra Trees / lagged / full sample,10,5,0.989014,-0.413223,2.495858,0.275391,1.000000
+total,Baseline,Extra Trees / lagged / full sample,Prior-season scoring,98,103,-1.003302,-5.871264,3.707402,0.689812,1.000000
+total,Leader,Extra Trees / lagged / full sample,Lagged count model,87,131,-8.780480,-13.934984,-3.650142,,
+total,Splits,Extra Trees / lagged / full sample,Random Forest / lagged / full sample,32,38,-1.223965,-4.909729,2.390479,0.491815,1.000000
