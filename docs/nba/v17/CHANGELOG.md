@@ -1,10 +1,10 @@
 # Janus Forecast · NBA V17 edition
 
-Data time: 2026-12-12T00:14:42.747598Z
+Data time: 2026-12-12T01:47:15.578198Z
 
-Catalog SHA-256: `a8d3531e6a8ab638edbd4a936afe81d065a5b2046612d2a5e2eda80541f8caf9`
+Catalog SHA-256: `2607ef4c9f0533d1058012c69553e3e87caff18d9743bac05fa7a83d00382071`
 
-Complete scientific public ledger SHA-256: `950753bd8b609a4caf4dac782b303886c2a1090de9ae1752a4b5549cd9f20179`
+Complete scientific public ledger SHA-256: `4417f10b1f5953ee828351b58958add1ec72806dc8ef242a4d86690a094129d9`
 
 1231 fixtures and available slots remain represented across ten cutoffs, four products and three questions. Closest historical and available-at-decision results retain separate clocks and denominators. Unsupported products, models and dates remain explicit gaps. V16 history is preserved.
 
