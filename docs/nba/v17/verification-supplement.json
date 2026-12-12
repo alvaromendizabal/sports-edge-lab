@@ -1,0 +1,265 @@
+{
+  "schema": "nba.v17.verification-supplement.v1",
+  "supplement_id": "NBA-V17-VERIFY-20261212-R1",
+  "sport": "basketball_nba",
+  "season": "2026-27",
+  "prepared_at_utc": "2026-12-12T19:14:31.982141+00:00",
+  "base_edition": {
+    "edition": "NBA V17 R1",
+    "edition_manifest_sha256": "a989ace422cf123977faf764c89dd3b70920981082c1520394340200c7da2199",
+    "full_public_data_sha256": "c92c468a3641ef8a3e0450c6031de16f59232cf4498525694e22137cb31f4624",
+    "catalog_sha256": "ed4b3bc9b5f86079d38627407b92cb4320b54c3672fe6a282f88dc5a4aa1d2b5",
+    "history_digest": "0e4b7c55bedd18d382b776161294a9032659e06179918fbca0f6a499f10b2397",
+    "executable_sha256": "9c6acf1dd9674c499851d2583f4dd934b31d9c451dde211241a5e3ea673829c5",
+    "snapshot_at_utc": "2026-12-12T11:42:03.284976Z",
+    "fixture_count": 1231,
+    "final_count": 355,
+    "scheduled_count": 876,
+    "scope": "Frozen scientific snapshot. These counts are not a refreshed current-season census.",
+    "offline_artifact_sha256": "72b0bf81948f8872ed18535230c43cef314bad4f0454292601468f7bfd8f053e",
+    "offline_artifact_bytes": 54839330
+  },
+  "preservation": {
+    "base_scientific_data_changed": false,
+    "base_policy_choices_changed": false,
+    "base_grades_changed": false,
+    "base_denominators_changed": false,
+    "original_issue_clocks_changed": false,
+    "main_launched": false,
+    "supplement_changes_the_base_release_qualification": false
+  },
+  "cup_result": {
+    "game_id": "0062600001",
+    "phase": "cup_final",
+    "home": {
+      "code": "BOS",
+      "name": "Boston Celtics",
+      "score": 94
+    },
+    "away": {
+      "code": "SAS",
+      "name": "San Antonio Spurs",
+      "score": 84
+    },
+    "status": "final",
+    "counts_toward_regular_season_standings": false,
+    "neutral_site": true,
+    "venue": "Hinkle Fieldhouse, Indianapolis",
+    "observed_at_utc": "2026-12-12T19:06:36+00:00",
+    "result_available_at_utc_conservative": "2026-12-12T19:06:36+00:00",
+    "source_published_at_utc": null,
+    "source_clock_note": "The displayed official update time has no explicit timezone; it is not used as an earlier knowledge clock.",
+    "source_url": "https://www.nba.com/news/emirates-nba-cup-key-dates-schedule",
+    "official_game_url": "https://www.nba.com/game/sas-vs-bos-0062600001",
+    "source_mode": "Official NBA web result; native CDN schedule and box-score requests returned403.",
+    "frozen_fixture_status": "scheduled",
+    "frozen_target_panels": 240,
+    "frozen_unresolved_panels": 240,
+    "frozen_own_model_ballots": 0,
+    "frozen_control_picks": 0,
+    "grades_added": 0
+  },
+  "postseason": {
+    "play_in": {
+      "announced_game_slots": 6,
+      "phase_window_start": "2027-04-13",
+      "phase_window_end": "2027-04-16",
+      "native_fixture_ids": [],
+      "teams": [],
+      "tipoff_times": [],
+      "fixture_rows_added": 0,
+      "scope": "Announced tournament slots, with no fabricated game identities or deadlines.",
+      "source_url": "https://pr.nba.com/2026-27-nba-regular-season-schedule",
+      "date_source_url": "https://www.nba.com/news/key-dates"
+    },
+    "playoffs": {
+      "date_status": "source_year_conflict",
+      "source_literal": "April 17: NBA Playoffs 2026 begin",
+      "source_season_context": "2026-27",
+      "verified_corrected_date": null,
+      "native_fixture_ids": [],
+      "fixture_rows_added": 0,
+      "source_url": "https://www.nba.com/news/key-dates"
+    }
+  },
+  "branding_evidence": {
+    "team": "MIN",
+    "effective_season": "2026-27",
+    "dated_release_url": "https://www.nba.com/news/timberwolves-unveil-all-new-logo-uniforms-and-courts",
+    "announcement_at_utc": "2026-06-07T21:39:00+00:00",
+    "team_release_url": "https://www.nba.com/timberwolves/news/timberwolves-unveil-all-new-logo-uniforms-and-courts",
+    "current_mark_preserved": true,
+    "new_numeric_primary_secondary_certification": false
+  },
+  "new_science": {
+    "status": "completed_supplementary_preparation",
+    "alias": "Bounded score-only preparation study",
+    "included_in_base_scorecard": false,
+    "selection_track": "validation-frozen supplementary replay",
+    "eligibility": "not_qualified_for_promotion",
+    "completed_tasks": 90,
+    "new_fit_and_calibration_calls": 120,
+    "workers": 4,
+    "strict_witnessed_historical_feature_coverage": {
+      "covered": 0,
+      "eligible": 2629
+    },
+    "validation_availability_assumption": "Scheduled tipoff plus 24 hours for score-release availability",
+    "independent_forward_issues": 0,
+    "source_final_fixture_count": 355,
+    "cup_result_included": false,
+    "public_receipt_status": "Verified against completed supplementary study evidence; no promotion qualification claimed.",
+    "qualification_note": "Not qualified for promotion. Earlier validation assumes each final score was available 24 hours after scheduled tipoff; strict witnessed historical feature coverage is 0/2,629. These current results are retrospective supplementary replay on 355 prior finals, with 355 direct calls and 0 fallback for each displayed row. Independent forward issues: 0. The study does not establish 70% across winner, spread and total.",
+    "rows": [
+      {
+        "label": "Winner \u00b7 60 min",
+        "cutoff": "T1H",
+        "market": "winner",
+        "source": "kalshi",
+        "correct": 221,
+        "graded": 355,
+        "accuracy": 0.6225352112676056,
+        "control_correct": 236,
+        "control_graded": 355,
+        "control_accuracy": 0.6647887323943662,
+        "direct": 355,
+        "fallback": 0,
+        "record": "221 / 355 (62.3%)",
+        "control": "236 / 355 (66.5%)",
+        "track": "Supplementary replay"
+      },
+      {
+        "label": "Spread \u00b7 60 min",
+        "cutoff": "T1H",
+        "market": "spread",
+        "source": "kalshi",
+        "correct": 192,
+        "graded": 355,
+        "accuracy": 0.5408450704225352,
+        "control_correct": 185,
+        "control_graded": 355,
+        "control_accuracy": 0.5211267605633803,
+        "direct": 355,
+        "fallback": 0,
+        "record": "192 / 355 (54.1%)",
+        "control": "185 / 355 (52.1%)",
+        "track": "Supplementary replay"
+      },
+      {
+        "label": "Total \u00b7 60 min",
+        "cutoff": "T1H",
+        "market": "total",
+        "source": "kalshi",
+        "correct": 184,
+        "graded": 355,
+        "accuracy": 0.5183098591549296,
+        "control_correct": 191,
+        "control_graded": 355,
+        "control_accuracy": 0.5380281690140845,
+        "direct": 355,
+        "fallback": 0,
+        "record": "184 / 355 (51.8%)",
+        "control": "191 / 355 (53.8%)",
+        "track": "Supplementary replay"
+      },
+      {
+        "label": "Winner \u00b7 15 min",
+        "cutoff": "T15M",
+        "market": "winner",
+        "source": "kalshi",
+        "correct": 217,
+        "graded": 355,
+        "accuracy": 0.6112676056338028,
+        "control_correct": 234,
+        "control_graded": 355,
+        "control_accuracy": 0.6591549295774648,
+        "direct": 355,
+        "fallback": 0,
+        "record": "217 / 355 (61.1%)",
+        "control": "234 / 355 (65.9%)",
+        "track": "Supplementary replay"
+      },
+      {
+        "label": "Spread \u00b7 15 min",
+        "cutoff": "T15M",
+        "market": "spread",
+        "source": "kalshi",
+        "correct": 186,
+        "graded": 355,
+        "accuracy": 0.523943661971831,
+        "control_correct": 189,
+        "control_graded": 355,
+        "control_accuracy": 0.532394366197183,
+        "direct": 355,
+        "fallback": 0,
+        "record": "186 / 355 (52.4%)",
+        "control": "189 / 355 (53.2%)",
+        "track": "Supplementary replay"
+      },
+      {
+        "label": "Total \u00b7 15 min",
+        "cutoff": "T15M",
+        "market": "total",
+        "source": "kalshi",
+        "correct": 184,
+        "graded": 355,
+        "accuracy": 0.5183098591549296,
+        "control_correct": 207,
+        "control_graded": 355,
+        "control_accuracy": 0.5830985915492958,
+        "direct": 355,
+        "fallback": 0,
+        "record": "184 / 355 (51.8%)",
+        "control": "207 / 355 (58.3%)",
+        "track": "Supplementary replay"
+      }
+    ],
+    "full_public_report_path": "science-supplement.json",
+    "full_public_report_sha256": "194cb1d2c22d208709b22e72e5900e57ae055aed20813413a75b38425c62d1c8",
+    "scientific_evidence_sha256": "8464d20954234e7324067609dbe020111ab7b8053ba64210450db578eefe2fde",
+    "native_panels": 120,
+    "graded_source_cells": 8732,
+    "missing_or_ungraded_source_cells": 33868,
+    "source_cells": 42600,
+    "native_grade_disagreements": 0,
+    "selection_current_outcomes_used": false,
+    "exploratory_adjusted_significant_panels": 0,
+    "selected_T1H_winner_validation": {
+      "cutoff": "T1H",
+      "equal_weight_accuracy": 0.6519566991336354,
+      "seasons": [
+        {
+          "accuracy": 0.6461187214611872,
+          "correct": 849,
+          "descriptive_wilson95": [
+            0.6198725337512982,
+            0.6715130478979789
+          ],
+          "direct": 1314,
+          "fallback": 0,
+          "graded": 1314,
+          "home_control_correct": 717,
+          "season": "2024-25"
+        },
+        {
+          "accuracy": 0.6577946768060836,
+          "correct": 865,
+          "descriptive_wilson95": [
+            0.631725017143376,
+            0.682945102774671
+          ],
+          "direct": 1315,
+          "fallback": 0,
+          "graded": 1315,
+          "home_control_correct": 729,
+          "season": "2025-26"
+        }
+      ]
+    }
+  },
+  "links": {
+    "game_center": "./index.html",
+    "offline_download": "./offline.html",
+    "owner_directive": "https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v17/nba/owner.md"
+  }
+}
