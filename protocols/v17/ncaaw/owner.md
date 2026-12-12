@@ -14,6 +14,14 @@ Test possession efficiency, opponent strength, shooting tails, pace, late foulin
 
 Publish the women-only board independently of men’s progress. Qualify only the intended production route and test isolation. Shared caches and worker leases may be reused. Assert that the men’s fixture, ranking, issue and publication digests are unchanged.
 
+## Storage and Game Center additions
+
+Apply the [full supplement](supplement.md), [V57 storage rules](../storage.md) and [palette correction](../dashboard.md#game-center-identity-and-team-history) on each invocation. Keep this competition on V17. Target 1 TB free on the shared volume. Use verified private S3 archive and on-demand recall for eligible closed work. Keep active, uncertain and protected dependencies local. Report actual free bytes, holds and the remaining gap.
+
+Default to gold koi on black, without a green tile. Theme the Janus mark across all 50 palettes. Preserve both official team marks and provide each selectable model’s version-specific Team history on the live site, GitHub and offline edition.
+
+Use women’s team IDs and season membership, including small programs, early events, neutral sites and postseason. Check same-name schools and large signed spreads. Never borrow men’s picks, IDs or grades. Keep the men’s project and publication unchanged. Use “Before tipoff.” Test tied prices in both order orientations and keep ambiguous evidence unresolved.
+
 ## Nonnegotiable outputs
 
 - Use **2026–27** as the current season, including postseason. Use 2020–21 onward, held 2024–25 and 2025–26 for chronological validation. Keep current outcomes out of canonical selection. Show season-selected replays, earlier-only locks and independent forward records separately. Seek 70% winner, 70% spread and 70% total accuracy independently.

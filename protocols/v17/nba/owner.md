@@ -14,6 +14,14 @@ Test rotation and minutes projections, confirmed starters, workload, injury revi
 
 Retain Game Center week navigation, all-cutoff matchup comparison, actual starter publication times, and the visible nested fit counter. Check sample model disagreements, a late scratch and an unopened book after publishing.
 
+## Storage and Game Center additions
+
+Apply the [full supplement](supplement.md), [V57 storage rules](../storage.md) and [palette correction](../dashboard.md#game-center-identity-and-team-history) on each invocation. Keep this competition on V17. Target 1 TB free on the shared volume. Use verified private S3 archive and on-demand recall for eligible closed work. Keep active, uncertain and protected dependencies local. Report actual free bytes, holds and the remaining gap.
+
+Default to gold koi on black, without a green tile. Theme the Janus mark across all 50 palettes. Preserve both official team marks and provide each selectable model’s version-specific Team history on the live site, GitHub and offline edition.
+
+Preserve NBA Cup games and distinct Cup final treatment, play-in, playoffs, postponed fixtures, lineup clocks and native overtime terms. Map dated franchise IDs and logo changes. Use “Before tipoff.”
+
 ## Nonnegotiable outputs
 
 - Use **2026–27** as the current season, including postseason. Use 2020–21 onward, held 2024–25 and 2025–26 for chronological validation. Keep current outcomes out of canonical selection. Show season-selected replays, earlier-only locks and independent forward records separately. Seek 70% winner, 70% spread and 70% total accuracy independently.

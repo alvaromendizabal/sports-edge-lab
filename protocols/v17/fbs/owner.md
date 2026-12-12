@@ -14,6 +14,14 @@ Test opponent and conference strength with common opponents, returning productio
 
 Serve every week through the announced postseason. Verify memory-bounded loading, a complete wrong-side example and true distinct model switches on a phone. Confirm the browser’s published data digest and date after any presentation repair.
 
+## Storage and Game Center additions
+
+Apply the [full supplement](supplement.md), [V57 storage rules](../storage.md) and [palette correction](../dashboard.md#game-center-identity-and-team-history) on each invocation. Keep this competition on V17. Target 1 TB free on the shared volume. Use verified private S3 archive and on-demand recall for eligible closed work. Keep active, uncertain and protected dependencies local. Report actual free bytes, holds and the remaining gap.
+
+Default to gold koi on black, without a green tile. Theme the Janus mark across all 50 palettes. Preserve both official team marks and provide each selectable model’s version-specific Team history on the live site, GitHub and offline edition.
+
+Include every FBS opponent, including FCS, neutral sites, conference titles, bowls and CFP games across New Year. Resolve school aliases and conference changes by season. Keep sparse histories and unknown bracket opponents visible. Use “Before kickoff.”
+
 ## Nonnegotiable outputs
 
 - Use **2026** as the current season, including postseason. Use 2020 onward, held 2024 and 2025 for chronological validation. Keep current outcomes out of canonical selection. Show season-selected replays, earlier-only locks and independent forward records separately. Seek 70% winner, 70% spread and 70% total accuracy independently.

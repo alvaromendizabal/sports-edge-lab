@@ -14,6 +14,14 @@ Test quarterback and offensive line continuity, snap-weighted availability, pres
 
 **Circa stays independent.** Use actual contest lines, published contest cutoff and grading rules. Rank eligible distinct games by P(cover) + 0.5 × P(push), break ties by stable fixture ID, select five where possible and report shortages. Preserve its own receipt, push half-credit, denominator and pending grades. Keep the T−5d and T−1d ranked forecast lists separate from Circa and from the five model roles.
 
+## Storage and Game Center additions
+
+Apply the [full supplement](supplement.md), [V57 storage rules](../storage.md) and [palette correction](../dashboard.md#game-center-identity-and-team-history) on each invocation. Keep this competition on V17. Target 1 TB free on the shared volume. Use verified private S3 archive and on-demand recall for eligible closed work. Keep active, uncertain and protected dependencies local. Report actual free bytes, holds and the remaining gap.
+
+Default to gold koi on black, without a green tile. Theme the Janus mark across all 50 palettes. Preserve both official team marks and provide each selectable model’s version-specific Team history on the live site, GitHub and offline edition.
+
+Keep the original weekly locks, flex-time versions, ties and postseason. Keep Circa’s five contest picks, actual contest lines, deadlines and push half-credit in their own ledger. Use “Before kickoff.” Keep the original V16 140/193 winner selectable under its original basis. Preserve the 648 historical elections and their matched controls.
+
 ## Nonnegotiable outputs
 
 - Use **2026** as the current season, including postseason. Use 2020 onward, held 2024 and 2025 for chronological validation. Keep current outcomes out of canonical selection. Show season-selected replays, earlier-only locks and independent forward records separately. Seek 70% winner, 70% spread and 70% total accuracy independently.

@@ -19,6 +19,12 @@ Use this on each sport’s own release. Record **pass**, **failed**, **blocked**
 | Dual publication | GitHub bytes, matching served host, correct sport and division, same edition hash, UTC and Pacific times and offline readback | Claiming deployment from a commit alone, stale host, wrong division, mismatched data or hidden partial failure |
 | Delivery | Cold/warm/resume tests on actual package, installed and remote readback SHA-256, verified return parts, one guarded command | Local-only package called uploaded, obsolete command or unverified recovery |
 
+### Storage, logo and history checks
+
+- Apply the [storage rules](storage.md). Reconcile the private inventory to measured home free space and the shared 1 TB goal. Show protected, recoverable, archived and released bytes separately. Test a live dependency, an unrelated eligible group, a changed source, bad readback, interrupted recall, disk pressure and atomic restore. A missing restore path or uncertain custody must block that release. Report any capacity shortfall without inventing a new scientific eligibility rule.
+- Apply the [Game Center checks](dashboard.md#game-center-identity-and-team-history) on desktop and phone across all three editions. Verify each of the 50 theme choices, persistence, fallback and reset. Fail Black Gold if its koi are green or the tile is green. Require the gold foreground on black. Reconcile both official team marks and colors on every matchup surface, including ledgers. Report real exceptions.
+- Recompute the pinned model's team history and controls from eligible prior rows. Reconcile all side counts, a real loss, direct and fallback use and exclusions. Reject mixed identities, changed grades after a palette switch, future results or borrowed calls.
+
 ### Sport-specific regressions
 
 - NFL keeps ties, original weekly selections and the distinct Circa contest denominator.
