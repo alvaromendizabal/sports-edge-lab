@@ -49,6 +49,7 @@ REVIEWED_TEXT_ASSETS = {
 BOARD = "docs/fbs/spread-totals/"
 HOME_TARGET = "spread-totals/"
 EXCLUSIONS = HERE / "public_export_exclusions.json"
+REVIEWED_V17_FILENAME = "public_export_v17_assets.json"
 UNAVAILABLE = "unavailable in this public snapshot"
 
 
@@ -67,11 +68,51 @@ def load_exclusions():
     return files
 
 
-def select_public_names(entries, excluded):
-    """Authenticate exclusions with Git metadata without opening their bodies."""
+def reviewed_v17_identity(name, identity):
+    # This is an exact-blob exception, never permission for a new extension.
+    require(isinstance(name, str) and re.fullmatch(
+        r"docs/fbs/v17/(?:assets/fbs-(?:data|part|replay)-[0-9a-f]{64}\.bin|"
+        r"offline/game-center-v193-r[0-9]+-[0-9a-f]{12}\.zip)", name),
+        "reviewed V17 asset escaped its finite public scope")
+    require(type(identity) is dict and set(identity) == {"git_blob_sha1", "bytes"} and
+            isinstance(identity["git_blob_sha1"], str) and
+            re.fullmatch(r"[0-9a-f]{40}", identity["git_blob_sha1"]) and
+            type(identity["bytes"]) is int and identity["bytes"] > 0,
+            "reviewed V17 identity is not exact")
+
+
+def load_reviewed_v17():
+    path = HERE / REVIEWED_V17_FILENAME
+    # Earlier/invented public trees have no V17 exception inventory. Any new
+    # binary in such a tree still fails the ordinary unreviewed-type check.
+    if not path.exists():
+        return {}
+    manifest = json.loads(path.read_bytes())
+    require(manifest.get("schema") == "FBS_STATIC_EXPORT_REVIEWED_V17_BLOBS_V1",
+            "unknown reviewed V17 manifest")
+    files = manifest.get("files")
+    require(type(files) is dict and files, "reviewed V17 inventory is empty")
+    for name, identity in files.items():
+        reviewed_v17_identity(name, identity)
+    return files
+
+
+def select_public_names(entries, excluded, reviewed_v17=None):
+    """Authenticate finite public exceptions and exclusions by Git metadata.
+
+    Excluded bodies are never opened. JSON/gzip publication remains governed by
+    the prior public-type boundary; only these separately reviewed binary blobs
+    are admitted without changing ALLOWED.
+    """
     names = set(entries)
     require(names and all(n.startswith("docs/fbs/") for n in names), "FBS public tree missing")
-    unreviewed = {n for n in names if not public_kind(n)}
+    reviewed_v17 = {} if reviewed_v17 is None else reviewed_v17
+    require(type(reviewed_v17) is dict and not set(reviewed_v17).intersection(excluded),
+            "reviewed V17 assets overlap the excluded inventory")
+    for name, identity in reviewed_v17.items():
+        reviewed_v17_identity(name, identity)
+        require(entries.get(name) == identity, "reviewed V17 source identity changed: " + name)
+    unreviewed = {n for n in names if not public_kind(n) and n not in reviewed_v17}
     require(unreviewed == set(excluded), "unreviewed public file type or exclusion inventory drift")
     for name, identity in excluded.items():
         require(entries[name] == identity, "excluded source identity changed: " + name)
@@ -344,7 +385,10 @@ def export(commit, output):
     subprocess.run(["git", "cat-file", "-e", commit + "^{commit}"], cwd=ROOT, check=True)
     output = Path(output).resolve()
     require(not output.exists() or not any(output.iterdir()), "export destination must be empty")
-    for name in ("build_board.py", "board.html.in", "export_site.py", "render_phone_cards.py", "public_export_exclusions.json"):
+    helpers = ("build_board.py", "board.html.in", "export_site.py", "render_phone_cards.py", "public_export_exclusions.json")
+    if (HERE / REVIEWED_V17_FILENAME).exists():
+        helpers += (REVIEWED_V17_FILENAME,)
+    for name in helpers:
         rel = "examples/fbs_contracts/spread_totals/" + name
         require(committed(commit, rel) == (ROOT / rel).read_bytes(), "helper differs from exact commit: " + rel)
     spec = importlib.util.spec_from_file_location("fbs_spread_totals_exact_export", HERE / "build_board.py")
@@ -372,7 +416,8 @@ def export(commit, output):
         require(kind == "blob" and mode in {"100644", "100755"}, "nonregular public tree member")
         entries[name] = {"git_blob_sha1": blob, "bytes": int(size)}
     excluded = load_exclusions()
-    names = select_public_names(entries, excluded)
+    reviewed_v17 = load_reviewed_v17()
+    names = select_public_names(entries, excluded, reviewed_v17)
     navigation = navigation_for_commit(commit, entries)
     for name in set(names).intersection(REVIEWED_TEXT_ASSETS):
         require(hashlib.sha256(committed(commit, name)).hexdigest() == REVIEWED_TEXT_ASSETS[name],
@@ -417,6 +462,9 @@ def export(commit, output):
                "source_json_sha256": hashlib.sha256(data_raw).hexdigest(), "science_sha256": digest,
                "release": data["release"], "clocks": data["clocks"], "population": data["population"],
                "public_files": [records[n] for n in sorted(records)], "owner_runs_started": 0,
+               "reviewed_v17_assets": {"count": len(reviewed_v17),
+                   "manifest_sha256": hashlib.sha256((HERE / REVIEWED_V17_FILENAME).read_bytes()).hexdigest() if reviewed_v17 else None,
+                   "source_blob_metadata_verified": True, "new_extensions_allowed": False},
                "excluded_public_assets": {"count": len(excluded), "manifest_sha256": hashlib.sha256(EXCLUSIONS.read_bytes()).hexdigest(),
                    "source_blob_metadata_verified": True, "excluded_bodies_read_or_copied": 0,
                    "new_links_to_excluded_sources": 0, "derived_navigation_transformations": projection_changes},
@@ -440,3 +488,4 @@ if __name__ == "__main__":
     parser.add_argument("--output", required=True)
     args = parser.parse_args()
     print(json.dumps(export(args.commit, args.output), sort_keys=True))
+

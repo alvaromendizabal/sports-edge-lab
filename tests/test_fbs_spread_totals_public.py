@@ -495,6 +495,58 @@ class ExactStaticExportTests(unittest.TestCase):
             self._export()
         self.assertFalse(self.output.exists())
 
+    def _reviewed_v17_fixture(self):
+        import gzip
+        import io
+        import zipfile
+        raw = gzip.compress(b'{"scope":"invented-public-fixture"}\n', mtime=0)
+        binary = 'docs/fbs/v17/assets/fbs-data-' + hashlib.sha256(raw).hexdigest() + '.bin'
+        html = b'<!doctype html><p>Invented offline public view.</p>'
+        offline = 'docs/fbs/v17/offline/game-center-v193-r9-' + hashlib.sha256(html).hexdigest()[:12] + '.zip'
+        stream = io.BytesIO()
+        with zipfile.ZipFile(stream, 'w') as archive:
+            archive.writestr('invented-public.html', html)
+        bodies = {binary: raw, offline: stream.getvalue()}
+        identities = {}
+        for name, body in bodies.items():
+            path = self.repo / name
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_bytes(body)
+            identities[name] = {'git_blob_sha1': hashlib.sha1(
+                b'blob ' + str(len(body)).encode() + b'\0' + body).hexdigest(), 'bytes': len(body)}
+        manifest = self.helpers / export_site.REVIEWED_V17_FILENAME
+        manifest.write_text(json.dumps({'schema': 'FBS_STATIC_EXPORT_REVIEWED_V17_BLOBS_V1',
+                                        'files': identities}, sort_keys=True) + '\n')
+        self.commit = self._commit()
+        return bodies, manifest
+
+    def test_reviewed_v17_binary_and_offline_archive_copy_exactly(self):
+        bodies, _ = self._reviewed_v17_fixture()
+        self._export()
+        for name, body in bodies.items():
+            self.assertEqual((self.output / name.removeprefix('docs/fbs/')).read_bytes(), body)
+        receipt = json.loads((self.output / 'published-snapshot.json').read_text())
+        self.assertEqual(receipt['reviewed_v17_assets']['count'], 2)
+        self.assertFalse(receipt['reviewed_v17_assets']['new_extensions_allowed'])
+        self.assertEqual(receipt['root_redirect_target'], 'spread-totals/')
+        self.assertEqual(receipt['excluded_public_assets']['excluded_bodies_read_or_copied'], 0)
+
+    def test_reviewed_v17_changed_blob_stops_before_writing(self):
+        bodies, _ = self._reviewed_v17_fixture()
+        name = next(iter(bodies))
+        (self.repo / name).write_bytes(bodies[name] + b'changed')
+        self.commit = self._commit()
+        with self.assertRaisesRegex(ValueError, 'reviewed V17 source identity changed'):
+            self._export()
+        self.assertFalse(self.output.exists())
+
+    def test_reviewed_v17_manifest_has_the_same_exact_helper_pin(self):
+        _, manifest = self._reviewed_v17_fixture()
+        manifest.write_bytes(manifest.read_bytes() + b'\n')
+        with self.assertRaisesRegex(ValueError, 'helper differs from exact commit'):
+            self._export()
+        self.assertFalse(self.output.exists())
+
 
 class V123ReleaseStatusTests(unittest.TestCase):
     """Protect the approved preparation-only claims and dated science boundary."""

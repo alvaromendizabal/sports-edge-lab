@@ -90,6 +90,75 @@ class StaticExportBoundary(unittest.TestCase):
         self.assertEqual(export.public_markdown(markdown, 'docs/fbs/index.md', self.excluded), (markdown, 0))
 
 
+class ReviewedV17BinaryBoundary(unittest.TestCase):
+    def setUp(self):
+        self.binary = 'docs/fbs/v17/assets/fbs-data-' + '1' * 64 + '.bin'
+        self.offline = 'docs/fbs/v17/offline/game-center-v193-r9-' + '2' * 12 + '.zip'
+        self.reviewed = {
+            self.binary: {'git_blob_sha1': 'a' * 40, 'bytes': 150},
+            self.offline: {'git_blob_sha1': 'b' * 40, 'bytes': 250},
+        }
+        self.excluded = {'docs/fbs/v15/owner-runs/invented/board.zip':
+                         {'git_blob_sha1': 'c' * 40, 'bytes': 350}}
+        self.entries = {**deepcopy(self.reviewed), **deepcopy(self.excluded),
+                        'docs/fbs/index.html': {'git_blob_sha1': 'd' * 40, 'bytes': 20}}
+
+    def test_exact_binary_exceptions_do_not_expand_extension_policy(self):
+        actual = export.select_public_names(self.entries, self.excluded, self.reviewed)
+        self.assertEqual(actual, sorted([self.binary, self.offline, 'docs/fbs/index.html']))
+        self.assertNotIn('.bin', export.ALLOWED)
+        self.assertNotIn('.zip', export.ALLOWED)
+        self.assertNotIn('.py', export.ALLOWED)
+
+    def test_unknown_binary_inside_or_outside_v17_remains_rejected(self):
+        for name in ('docs/fbs/v17/assets/fbs-part-' + '3' * 64 + '.bin',
+                     'docs/fbs/v17/offline/unknown.zip', 'docs/fbs/unknown.zip',
+                     'docs/fbs/v17/private.py', 'docs/fbs/unknown.bin'):
+            changed = {**self.entries, name: {'git_blob_sha1': 'e' * 40, 'bytes': 15}}
+            with self.subTest(name=name), self.assertRaisesRegex(ValueError, 'unreviewed public file type'):
+                export.select_public_names(changed, self.excluded, self.reviewed)
+
+    def test_changed_or_missing_reviewed_blob_rejects(self):
+        for name in self.reviewed:
+            for changed in (
+                {**self.entries, name: {'git_blob_sha1': 'f' * 40, 'bytes': self.entries[name]['bytes']}},
+                {**self.entries, name: {'git_blob_sha1': self.entries[name]['git_blob_sha1'], 'bytes': 1}},
+                {n: v for n, v in self.entries.items() if n != name},
+            ):
+                with self.subTest(name=name), self.assertRaisesRegex(ValueError, 'reviewed V17 source identity changed'):
+                    export.select_public_names(changed, self.excluded, self.reviewed)
+
+    def test_exception_registry_cannot_admit_other_payload_types_or_paths(self):
+        for name in ('docs/nba/v17/assets/fbs-data-' + '1' * 64 + '.bin',
+                     'docs/fbs/v17/assets/../../private.bin', 'docs/fbs/v17/private.py',
+                     'docs/fbs/v17/offline/owner-package.pyz', 'docs/fbs/v17/assets/arbitrary.bin'):
+            identity = {'git_blob_sha1': 'a' * 40, 'bytes': 10}
+            with self.subTest(name=name), self.assertRaises(ValueError):
+                export.select_public_names({**self.entries, name: identity}, self.excluded,
+                                           {**self.reviewed, name: identity})
+
+    def test_malformed_identity_and_exclusion_overlap_reject(self):
+        for identity in ({'git_blob_sha1': 'a' * 40, 'bytes': True},
+                         {'git_blob_sha1': 'not-an-object-id', 'bytes': 20},
+                         {'git_blob_sha1': 'a' * 40, 'bytes': -1},
+                         {'git_blob_sha1': 'a' * 40, 'bytes': 20, 'allow_any': True}):
+            with self.subTest(identity=identity), self.assertRaisesRegex(ValueError, 'identity is not exact'):
+                export.select_public_names(self.entries, self.excluded,
+                                           {**self.reviewed, self.binary: identity})
+        with self.assertRaisesRegex(ValueError, 'overlap'):
+            export.select_public_names(self.entries, {**self.excluded, self.binary: self.reviewed[self.binary]},
+                                       self.reviewed)
+
+    def test_ordinary_future_json_gzip_and_historical_exclusions_keep_prior_rules(self):
+        name = 'docs/fbs/v17/weekly/invented/panels/selected.json.gz'
+        entries = {**self.entries, name: {'git_blob_sha1': 'e' * 40, 'bytes': 15}}
+        self.assertIn(name, export.select_public_names(entries, self.excluded, self.reviewed))
+        blocked = next(iter(self.excluded))
+        entries[blocked] = {'git_blob_sha1': 'f' * 40, 'bytes': 350}
+        with self.assertRaisesRegex(ValueError, 'excluded source identity changed'):
+            export.select_public_names(entries, self.excluded, self.reviewed)
+
+
 class ReviewedOutsideNavigation(unittest.TestCase):
     @staticmethod
     def identity(raw):
