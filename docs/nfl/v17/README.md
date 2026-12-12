@@ -1,5 +1,11 @@
 # Janus Forecast · NFL 2026
 
+## Winner replay and historical model comparison
+
+Open the [V16 winner replay](https://nfl.janusforecast.com/#tab=desk&week=REG-10&game=2026_10_LA_ARI&source=kalshi&market=winner&cutoff=T15M&basis=legacy&design=native&review=NFL-V16-W-LEGACY-T15) or use **V16 winner** on any matchup. The switch selects only **NFL-V16-W-LEGACY-T15** with the original Kalshi native market, 15 minutes before kickoff. Its season-selected replay scored **140/193** against **131/193** for the matched control, with 192 direct calls and one fallback. This full-period record includes model selection. It is separate from each team's earlier games, weekly locks and verified forward issues.
+
+[Compare 79 methods](https://nfl.janusforecast.com/#tab=records&track=historic&market=winner) in each market or [download the full table](held-79.csv). Six new methods add 36 fits across three markets and two historical test seasons. Five weighting choices reorder the 2024 and 2025 results on matched games. The weekly spread and total lines lack verified venue and cutoff stamps. These comparisons leave 2026 model selections, locks and Circa unchanged.
+
 [Weekly picks](https://nfl.janusforecast.com/) · [Download the offline board](https://github.com/alvaromendizabal/sports-edge-lab/raw/refs/heads/main/docs/nfl/v17/Janus-NFL-V17.html) · [Previous edition](https://nfl.janusforecast.com/v16.html)
 
 **V17 R1** covers all 285 schedule slots. The 194 finals include one tie. The other 91 slots include 13 postseason games. The latest source collection ended on December 11, 2026 at 5:11:51 pm Pacific (01:11:51 UTC on December 12). The board was generated at 5:12:29 pm Pacific (01:12:29 UTC on December 12). Individual quotes, calculations, calls and source revisions keep their own times.
@@ -16,9 +22,9 @@ The 5:12 pm replay covered 74,100 targets. Two new responses and 179 reused resp
 
 [Team marks and colors](team-assets.json) cover 544 named team slots. All 32 identities matched the NFL directory. The two ESPN colors per team match the retained registry. Philadelphia’s first-party guide overrides its digital green with #004851. Thirty teams still lack full first-party hexadecimal confirmation. Twenty-six playoff team slots await opponents.
 
-[Eight additional forest variants](forest-study.md) bring the [combined comparison](held-73.csv) to 73 per market. All 12,080 new predictions reproduced. At equal annual weights the leaders remain unchanged. Tests cover the served and offline programs in a JavaScript harness, including storage denial, all ten cutoffs and all 1,000 supported model switches. Physical phone and browser appearance remain unconfirmed.
+[Eight additional forest variants](forest-study.md) expanded the [previous comparison](held-73.csv) to 73 per market. All 12,080 forest predictions reproduced. The [79-method study](held-79.csv) adds six more methods. At equal yearly weights, nonlinear form logistic and the lagged count model both got 269/501 spreads right. Nonlinear form gained six in 2024 and lost six in 2025. The years have 250 and 251 graded spreads, so the yearly average narrowly favors nonlinear form. Tests cover the served and offline programs in a JavaScript harness, including storage denial, all ten cutoffs and all 1,000 supported model switches. Physical phone and browser appearance remain unconfirmed.
 
-## What the models got right
+## V17 season replay by cutoff
 
 These are **season-selected replays** of prices available at the decision. Each row compares the leader with the fixed shorter-payout control on the same games. The figures in parentheses give the direct and fallback counts. Kalshi winner here uses both sides of one contract.
 
@@ -26,8 +32,8 @@ These are **season-selected replays** of prices available at the decision. Each 
 | --- | --- | --- | --- |
 | Five days | 12 vs 10 of 17 (3 + 14) | 104 vs 83 of 182 (182 + 0) | 105 vs 96 of 182 (182 + 0) |
 | One hour | 126 vs 120 of 179 (179 + 0) | 121 vs 106 of 194 (18 + 176) | 122 vs 106 of 194 (179 + 15) |
-| Fifteen minutes | 136 vs 131 of 193 (193 + 0) | 114 vs 100 of 194 (194 + 0) | 122 vs 101 of 194 (194 + 0) |
-| Five minutes | 136 vs 131 of 193 (193 + 0) | 114 vs 109 of 194 (144 + 50) | 126 vs 96 of 194 (192 + 2) |
+| Fifteen minutes | [V17 at 15 min](https://nfl.janusforecast.com/#tab=records&source=kalshi&market=winner&cutoff=T15M&basis=causal&design=native&track=season) | 114 vs 100 of 194 (194 + 0) | 122 vs 101 of 194 (194 + 0) |
+| Five minutes | [V17 at 5 min](https://nfl.janusforecast.com/#tab=records&source=kalshi&market=winner&cutoff=T5M&basis=causal&design=native&track=season) | 114 vs 109 of 194 (144 + 50) | 126 vs 96 of 194 (192 + 2) |
 
 ### The five-minute record
 
@@ -60,3 +66,9 @@ The two five-minute Extra Trees leaders disagreed only twice. In Week 10, the fi
 The two evidence bases share the 34,200 primary source cells. Opposing-team YES supplies one extra winner design. The 260 panels span both bases and all ten cutoffs. In the downloads, causal means available by the cutoff and closest means nearest pregame. Each unavailable row in the exception file retains its reason and any known neighboring clocks. Blank values mean unavailable. The graded cohort hash binds the selected question, observation and rules. The 369,340 evaluations count policies across panels, including repeated policies and equivalent ballots. The first five distinct side vectors on each supported panel appear in rank order. Accuracy breaks first, then Brier when comparable across the whole tie group, then stable order.
 
 The matched file reports the unrestricted leader, strongest ordinary policy and strongest new or restored challenger. The Wilson and paired week-block intervals are descriptive after selection. No current-season contrast cleared the conservative full-search correction. The public version omits raw quotes, private model probabilities and recipes. This is a partial evidence release. The original issue history, selection-exposed replays and historical validation answer separate questions.
+
+### V16 matched sides
+
+The archived model cards now show the matched market side for all 5,012 graded game entries across 28 panels. These entries cover the same games at different cutoffs and with different market definitions. Each comparison uses the original game, market, source, contract design, cutoff and observation. The 15-minute review uses the preferred series. The V16 target clock and replay quote clock differ by 10.37 seconds on 41 Winner entries. Those entries share the same observation and deadline. The display retains the replay clock.
+
+All 25,060 model picks reconcile with the original model IDs, signed lines or totals where applicable, and final scores. Each control grade matches its earlier weekly ledger. All 140 policy records reconcile, including the 140/193 Winner replay. The reconstruction changes no picks, results, ranks, lock times or forward records.

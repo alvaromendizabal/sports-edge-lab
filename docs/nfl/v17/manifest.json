@@ -2,7 +2,7 @@
   "sport": "NFL",
   "season": 2026,
   "edition": "NFL-V17-R1",
-  "data_sha256": "0a82f1875da557d984e0362d185ff45c5426dacf7e464e59361c60af5a49e790",
+  "data_sha256": "8c4d2e5a19e810987e67bbecc4e2e93e34de616216bd5b4fe02a4d1c029d5deb",
   "generated_utc": "2026-12-12T01:12:29.631047+00:00",
   "generated_pacific": "2026-12-11T17:12:29-08:00",
   "data_as_of_utc": "2026-12-12T01:11:51.360246Z",
@@ -20,13 +20,13 @@
   "v17_graded_panels": 200,
   "v17_roles": 1000,
   "v17_full_top_five": 200,
-  "offline_sha256": "9609211bbe085a6d43b44beb156b2acaeb1d7614e8bea1a141f4600d8b97530b",
+  "offline_sha256": "fc09a21e18912be0573b02fc5a4d2c9569efbd58b9befb74283dc995c0218799",
   "files": {
-    "nfl17-0.js": "6556a266047b076d17c35f49d416e231de6e7df99c86d2fd1fa90ecef8942c7b",
-    "nfl17-1.js": "59647f834e9ea498f782498b2a5137cb4630ad7ae1d585a045ce2c5b96b77d9f",
+    "nfl17-0.js": "084d4a527474758c0a1fe96c98fb72d8e4d53fe65fdb31e941257d392d49a43d",
+    "nfl17-1.js": "950f2fcc6d3b9117d7086a6a8a66b19a6abda4621a523db17a42c74ffcfb82b8",
     "nfl17-marks.js": "12ae015cab3035384bff942c2f603b1a2ffc95d63c843ceb275def56c06f6bfc",
-    "nfl17-offline.js": "bb7c48eca737b5f89c956a3717ef273e7f466811129adc2f4f2fafb3c6f2efa3",
-    "index.html": "73a5fadda85e9867aaa7ab2b13628e8815d69bbd4e81988711aa498123e6d74d"
+    "nfl17-offline.js": "25b3cb770a37d0386ad50e77961f7b63ca019765fe93672599a7256653360cff",
+    "index.html": "991ac641ac7b7c0dfe49d0acf16a254fcf66e14dc557ed48efdae6a91f1dcfdd"
   },
   "protocol_revision": "1bd49bdf6fe328c93bda5e6df5c85d31bd963dcf",
   "destination": "https://nfl.janusforecast.com/",
@@ -89,11 +89,34 @@
       "foreground": "vars.focus",
       "background": "vars.bg",
       "scope": "#janusKoi"
+    },
+    "v16_control_recovery": {
+      "calls": 25060,
+      "games": 5012,
+      "control_hits": 2987,
+      "policies": 140,
+      "panels": 28,
+      "distinct_clock_rows": 41,
+      "bindings_sha256": "7d654dc825de9b4bfdbdc04ab58e31cf302e1ca00b5d4fbb12de9d989e37517c",
+      "public_v16_data_sha256": "7c6ec60df15b81321ec52d00663a8f8563609d532dbe29ba0a69dc31cb20c195"
+    },
+    "historical79": {
+      "sha256": "4c31ba1b503db6ffb0917c900de1f91da712b1278d746e38cb1d24ebd86cf321",
+      "models": 79,
+      "new": 6,
+      "new_fits": 36,
+      "seasons": [
+        2024,
+        2025
+      ],
+      "mixes": 5,
+      "markets": 3,
+      "changed_locks": 0
     }
   },
   "supplements": {
-    "Janus-NFL-V17.html": "9609211bbe085a6d43b44beb156b2acaeb1d7614e8bea1a141f4600d8b97530b",
-    "README.md": "1f61d7db77c8c95f11ed667ca20314529358bdc09328e4055f1322408605a521",
+    "Janus-NFL-V17.html": "fc09a21e18912be0573b02fc5a4d2c9569efbd58b9befb74283dc995c0218799",
+    "README.md": "b7844830962627a09dc19cdad1c8d1fa2e7739265c4e9702cdf609835279c987",
     "exceptions.csv.gz": "2dac1e184cd1534a5df2fc55629252a4d1629b02ec79eecbdf3142d50266e4ce",
     "forest-pairs.csv": "438a0c2d7a86fd174c25f4b4f962740c49d34159974b6d9fe42730ec9b39f0bb",
     "forest-study.md": "595e6ea29c77e028cef5cb757044c4c1a7ce5049ceb3e92642743c261ddf3418",
@@ -105,7 +128,8 @@
     "study-register.jsonl": "1145167e0068a35e7647a91cf85c8f3e39d4f3080dd8fd5fe699f9d7ddf576e5",
     "team-assets.json": "9819900c78ebfd24f7c853dd9ba4b04c05dfd3fd012f17efacc4c5effc37909b",
     "top-five.csv": "99305c08cde3e56ee92eb02a3fe3110dc2150d12ab3ba7006f50f89b231c8747",
-    "validation.md": "d16944aa3061e58557eba374a1c811dc9896edbd55aea3735ffa7bb8cc7022d7"
+    "validation.md": "d16944aa3061e58557eba374a1c811dc9896edbd55aea3735ffa7bb8cc7022d7",
+    "held-79.csv": "4c31ba1b503db6ffb0917c900de1f91da712b1278d746e38cb1d24ebd86cf321"
   },
   "suite_panels": 200,
   "suite_estimators": [
@@ -147,22 +171,23 @@
   "source_revision": "1bd49bdf6fe328c93bda5e6df5c85d31bd963dcf",
   "bytes": {
     "nfl17-0.js": 495023,
-    "nfl17-1.js": 381555,
+    "nfl17-1.js": 392391,
     "nfl17-marks.js": 327332,
-    "nfl17-offline.js": 83475,
-    "index.html": 197236
+    "nfl17-offline.js": 108351,
+    "index.html": 249842
   },
   "change_from": {
-    "github_commit": "197d492675321ab5a87153f795b32e830b8a2b40",
-    "site_version": 206,
-    "data_sha256": "bf4ab7a1d62464153f0b762b2360a93e5b2a69418077cad161c825e877ea9811",
-    "preview_rows_changed": 3288,
-    "games_changed": 30,
-    "gross_updates": 134,
-    "line_changes": 16,
-    "preview_model_pick_changes": 80,
-    "changed_completed_ranks": 0
+    "github_commit": "46dfe55490083eb6ef2b84ad952b8383ba257a84",
+    "site_version": 207,
+    "data_sha256": "0a82f1875da557d984e0362d185ff45c5426dacf7e464e59361c60af5a49e790",
+    "preview_rows_changed": 0,
+    "games_changed": 0,
+    "gross_updates": 0,
+    "line_changes": 0,
+    "preview_model_pick_changes": 0,
+    "changed_completed_ranks": 0,
+    "restored_v16_controls": 5012
   },
   "interface": "Janus Game Center R1",
-  "ui_prepared_utc": "2026-12-12T02:29:18.836610+00:00"
+  "ui_prepared_utc": "2026-12-12T04:22:14.212267+00:00"
 }
