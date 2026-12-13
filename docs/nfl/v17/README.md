@@ -1,6 +1,14 @@
 # Janus Forecast · NFL 2026 · R218
 
-[Week 14](https://nfl.janusforecast.com/#tab=sunday) · [Game desk](https://nfl.janusforecast.com/#tab=desk) · [Black Gold](https://nfl.janusforecast.com/?theme=gold) · [Offline edition](Janus-NFL-V17.html)
+[Week 14](https://nfl.janusforecast.com/#tab=sunday) · [Game desk](https://nfl.janusforecast.com/#tab=desk) · [Porcelain](https://nfl.janusforecast.com/?theme=porcelain) · [Offline edition](Janus-NFL-V17.html)
+
+## Afternoon window · December 13, 2:38 PM Pacific
+
+The in-game snapshot shows Kalshi prices and score displays for Chargers–Raiders, Giants–Seahawks and Rams–49ers. The game pages are linked on the cards. Prices can move after capture. Select a row for the five pregame models. In-game observations never enter the pregame record.
+
+The second close verified 34,210 jobs. All 1,000 top-five ranks held. The 2:31 PM Pacific recheck reproduced all 543 calls from the pregame snapshot. Totals covered 450/450 references, spreads 448/450 and winner designs 593/600. Of the 1,491 covered slots, 650 had been calculated by the selected cutoff. No new forward issues, results, fits or grades were added by this refresh.
+
+Porcelain is the default. Choose the palette icon for 186 options, including 96 team colorways with current club logos. Previous custom themes stay in place. The old Black Gold default migrates to Porcelain, and Black Gold remains selectable. Cutback #53 follows the accent on the header, favicon and home-screen icon.
 
 ## R218 first batch · December 13, 1:14 PM Pacific
 
@@ -60,7 +68,7 @@ Polymarket US lacks verified contract and settlement evidence. All 60 affected p
 
 [Team records](team-records.csv.gz) cover 32 clubs, 217 model IDs and 36,480 team records, including earlier comparisons. Thirty rows lack eligible grades. Each season record separates sides, direct decisions and fallbacks. Select a team or model to see individual games and exclusions.
 
-The [theme picker](https://nfl.janusforecast.com/?theme=gold) opens in Black Gold, with [Cutback #53](Janus-53-Cutback.svg) in gold `#F5C66D` on black `#111113`. The masthead, browser tab and home-screen icon follow all 178 themes. A saved theme or valid theme link takes precedence. Reset returns to Black Gold. The New filter offers eight light and eight dark palettes. The original 66 palettes and 96 uniform themes remain available. Club colors come from the [digital registry](team-assets.json) with the Philadelphia guide override. Historical colors approximate uniforms on screen. Classic themes display original varsity monograms in the picker and matchups. Modern and White show current club logos. See the edition footer for all 32 club references.
+The palette icon opens all 186 themes. Reset restores Porcelain. Current team logos identify modern, white and classic colors.
 
 [Validation and coverage](validation.md) · [Panel register](study-register.jsonl) · [Prior edition](https://github.com/alvaromendizabal/sports-edge-lab/tree/3951a0baf1f4fbe8a775f73ecd7c870271f17ec5/docs/nfl/v17)
 
@@ -86,7 +94,7 @@ The original 194 Kalshi questions kept their signed lines, kickoff times, deadli
 
 The [team ledger](team-records.csv.gz) has 36,480 records for 32 teams, 215 model IDs, 1,140 ranked selections and 429,540 team observations. Thirty records have no eligible grades at the five-day Kalshi native winner setting. This includes Baltimore, Indianapolis and the Jets. The main interface shows the reason when a grade is unavailable.
 
-The [theme picker](https://nfl.janusforecast.com/?theme=gold) opens in Black Gold, with [Cutback #53](Janus-53-Cutback.svg) in gold `#F5C66D` on black `#111113`. The masthead, browser tab and home-screen icon follow all 178 themes. A saved theme or valid theme link takes precedence. Reset returns to Black Gold. The New filter offers eight light and eight dark palettes. The original 66 palettes and 96 uniform themes remain available. Club colors come from the [digital registry](team-assets.json) with the Philadelphia guide override. Historical colors approximate uniforms on screen. Classic themes display original varsity monograms in the picker and matchups. Modern and White show current club logos. See the edition footer for all 32 club references.
+The palette icon opens all 186 themes. Reset restores Porcelain. Current team logos identify modern, white and classic colors.
 
 ---
 
