@@ -20,13 +20,13 @@
   "v17_graded_panels": 200,
   "v17_roles": 1000,
   "v17_full_top_five": 200,
-  "offline_sha256": "00eb1a9d2fa3cbe1b222afd8588262331a9c258aefbfce9e185ee0c9813e4222",
+  "offline_sha256": "696ff79b5bec2f7dda4a0221e4b68ae30d372971f4a14ad9367fa9524e9061f3",
   "files": {
     "nfl17-0.js": "df5c6424e3ea57e683fddf2cae5f22489767a805a8ffc41cc3df7b772c1fd36a",
     "nfl17-1.js": "429e23c767f12067dece9643d445cda284993d0ecea38a9125a82cbcfb3e50e7",
     "nfl17-marks.js": "12ae015cab3035384bff942c2f603b1a2ffc95d63c843ceb275def56c06f6bfc",
-    "nfl17-offline.js": "05f5e20c261bfb0005cd2bae944393f034892bc01a3422c20e0d40bd931b8c76",
-    "index.html": "38543017f3a379b4a636ff9bc262653c8b70539d94cbda6d2aaec2bac7eae50a"
+    "nfl17-offline.js": "6bbd53a847510f3cfdfbb585e6f201fcd22bf98f60385ae598d11ed93399ade3",
+    "index.html": "0b256ebc9f20d46b556fd8a4862fdd68b62c45eb57232da263f0de893c754386"
   },
   "protocol_revision": "1bd49bdf6fe328c93bda5e6df5c85d31bd963dcf",
   "destination": "https://nfl.janusforecast.com/",
@@ -67,28 +67,13 @@
       "PHI"
     ],
     "official_brand_certification": "partial",
-    "theme_choices": 50,
+    "theme_choices": 66,
     "japanese_inspired": 12,
-    "koi_sha256": "486dbe2013296dd5a7b543064569437c4d2d0d4a8115bcc9f85a70dfbe8f60d6",
-    "interface_checks": "Both editions checked in a JavaScript VM. Native canvas pixel checks cover the header and icon in 50 themes. Separate browser and device checks required.",
+    "interface_checks": "Hosted and offline model switches, Cutback geometry, theme colors, icon pixels and persistence.",
     "new_fits": 675,
     "matched_replay_cpu_seconds": 139.602,
     "matched_replay_seconds": 9.766,
     "matched_replay_failures": 0,
-    "koi_display": {
-      "default": "gold",
-      "default_filter": "url(#janusKoiPalette)",
-      "filtered_themes": 50,
-      "other_themes": 49,
-      "default_fish": "#F5C66D",
-      "default_background": "#111113",
-      "favicon": "#janusIcon",
-      "touch_icon": "#janusTouchIcon",
-      "foreground": "vars.focus",
-      "background": "vars.bg",
-      "scope": "#janusMark, #janusKoi",
-      "render": "Native 267 × 259 two-color canvas with inline SVG filter fallback"
-    },
     "v16_control_recovery": {
       "calls": 25060,
       "games": 5012,
@@ -175,11 +160,38 @@
       "changed_scores": 0,
       "changed_issues": 0,
       "refreshed_preview_rows": 3126
+    },
+    "cutback_sha256": "ffb8adef61b7465bfde5792cd8572f60edae55c8a09ec5cc3bb18f533d507e91",
+    "cutback_display": {
+      "default": "gold",
+      "background": "#111113",
+      "accent": "#F5C66D",
+      "retained_palettes": 50,
+      "new_light": 8,
+      "new_dark": 8,
+      "foreground": "vars.focus",
+      "tile": "vars.bg",
+      "favicon": "#janusIcon",
+      "touch_icon": "#janusTouchIcon",
+      "logo": "#janusMark"
+    },
+    "team_records": {
+      "clubs": 32,
+      "panels": 228,
+      "model_selections": 1140,
+      "model_ids": 189,
+      "records": 36480,
+      "graded_calls": 214915,
+      "team_grades": 429830,
+      "team_fixtures": 620160,
+      "zero_graded_records": 30,
+      "no_grades": "BAL, IND, NYJ · Kalshi native winner T5D · by deadline and V16 comparison",
+      "file": "team-records.csv.gz"
     }
   },
   "supplements": {
-    "Janus-NFL-V17.html": "00eb1a9d2fa3cbe1b222afd8588262331a9c258aefbfce9e185ee0c9813e4222",
-    "README.md": "23c44896fec130c2271eea3151a9f76f195446ee65b6258349a45a8c42e15b98",
+    "Janus-NFL-V17.html": "696ff79b5bec2f7dda4a0221e4b68ae30d372971f4a14ad9367fa9524e9061f3",
+    "README.md": "952d93e43c10625f0532e1e0cc21d853dff09d13cf0bcdc6f527d1a9269cb4f5",
     "exceptions.csv.gz": "2dac1e184cd1534a5df2fc55629252a4d1629b02ec79eecbdf3142d50266e4ce",
     "forest-pairs.csv": "438a0c2d7a86fd174c25f4b4f962740c49d34159974b6d9fe42730ec9b39f0bb",
     "forest-study.md": "595e6ea29c77e028cef5cb757044c4c1a7ce5049ceb3e92642743c261ddf3418",
@@ -195,7 +207,9 @@
     "held-79.csv": "4c31ba1b503db6ffb0917c900de1f91da712b1278d746e38cb1d24ebd86cf321",
     "held-127.csv": "50ed00f75f1a12103234e4c9a0e8fd14f7a6e898d4c431e457ce39679f4d6213",
     "held-qualification.csv": "f72b2c583170541fa7b26d4dab1663f04a2b72d604c592d9857dba3158d9c95b",
-    "held-qualification.jsonl": "b804f51b3267de5af35c9d679e51b40bd8c25573925d67d12e184810835f5635"
+    "held-qualification.jsonl": "b804f51b3267de5af35c9d679e51b40bd8c25573925d67d12e184810835f5635",
+    "Janus-53-Cutback.svg": "ffb8adef61b7465bfde5792cd8572f60edae55c8a09ec5cc3bb18f533d507e91",
+    "team-records.csv.gz": "09942bf62433436412567191d6f440fa884b6536f7743bf46b59b8a00549f3a5"
   },
   "suite_panels": 200,
   "suite_estimators": [
@@ -293,8 +307,8 @@
     "nfl17-0.js": 495023,
     "nfl17-1.js": 411839,
     "nfl17-marks.js": 327332,
-    "nfl17-offline.js": 135471,
-    "index.html": 316852
+    "nfl17-offline.js": 136343,
+    "index.html": 334605
   },
   "change_from": {
     "github_commit": "bffcde1fb1eed6ef0f7ebd7714bb4c7f0d3aa75f",
@@ -306,8 +320,8 @@
     "changed_completed_ranks": 449,
     "improved_leader_panels": 75
   },
-  "interface": "Janus Game Center R1 · weekly and clock review",
-  "ui_prepared_utc": "2026-12-12T23:54:22+00:00",
+  "interface": "Janus Game Center R1 · Cutback and full team records",
+  "ui_prepared_utc": "2026-12-13T01:29:33+00:00",
   "preview_update": {
     "previewAsOf": "2026-12-12T07:39:00.024963Z",
     "previewBuild": "2026-12-12T21:41:47.492632+00:00",
@@ -326,12 +340,12 @@
       "side_changes": 0
     }
   },
-  "ui_prepared_pacific": "2026-12-12T15:54:22-08:00",
-  "display_revision": "20261212-lock-review",
+  "ui_prepared_pacific": "2026-12-12T17:29:33-08:00",
+  "display_revision": "20261212-cutback-records-2",
   "previous_display": {
-    "site_version": 212,
-    "index_sha256": "76c4dbcd8d76ff4e2f07a9fc4139de2eafbcc49f46c8714166c33d3b231f596b",
-    "data_sha256": "c21dbcbda28c1899aed908679fcbf4c2e2cf12e9c07170620e7a70d758f07178",
-    "source_commit": "9259750eb34e8dd89df39b24621c4829e3caff20"
+    "site_version": 214,
+    "index_sha256": "387884bd2c3b162e2c8b092a16a6ed65210ecd7c6c5d68fe3dbf00a46734cfb9",
+    "data_sha256": "496857df98a9c0dc7fd1f2f229e4caa8ebfa3b61fac1991257150fce2d18b5df",
+    "source_commit": "92447492d4b32baa50d520f1421be18e248bfe4f"
   }
 }

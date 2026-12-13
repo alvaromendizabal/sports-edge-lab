@@ -1,5 +1,19 @@
 # Janus Forecast · NFL 2026
 
+## Team records · December 12
+
+[Open the Rams’ team record](https://nfl.janusforecast.com/#tab=records&track=teams&team=LA&market=total&source=kalshi&cutoff=T5M&basis=causal&model=NFL-V16-T-ef334436e6) or [download all 36,480 records](team-records.csv.gz). The [offline edition](Janus-NFL-V17.html) includes the same interactive ledgers.
+
+Select a team and one of the five ranked models to see all 17 assigned games. Break down winner and spread calls by picks for and against the team, or totals by Over and Under. The ledger shows direct calls, fallbacks, control decisions, ties, pushes and missing calls. The comparison table lists all 32 clubs for that model. The Rams example shows 8 correct in 12 graded totals, including 3 of 5 Overs and 5 of 7 Unders. Its [Week 10 matchup](https://nfl.janusforecast.com/#tab=desk&game=2026_10_LA_ARI&week=REG-10&source=kalshi&market=total&cutoff=T5M&basis=causal&design=native) shows only the nine results available before that pick.
+
+The download covers 200 supported V17 panels and 28 V16 comparisons. Each panel fixes a market, source, product, cutoff and timing rule. The 1,140 ranked selections use 189 distinct model IDs. Each graded call counts once for each participant, so 214,915 graded calls yield 429,830 team observations. A game can recur across models and panels. Accuracy uses graded calls only. Side frequency uses all calls on completed games.
+
+All 272 assigned matchups appear, including 194 finals. The remaining 13 postseason slots have no assigned clubs yet. On five-day Kalshi native winners, Baltimore, Indianapolis and the Jets lacked qualifying calls for all 12 finals under the by-deadline rule and in the V16 comparison. Those 30 records show exclusions and no accuracy. The season review is retrospective. Pregame history, weekly locks, Circa and independently issued forecasts remain separate.
+
+## Cutback #53
+
+The [original vector](Janus-53-Cutback.svg) follows each theme in the header, theme picker, favicon and home-screen icon. Black Gold uses #111113 and #F5C66D. The 50 existing palette choices retain saved preferences. The New filter adds eight light and eight dark choices.
+
 ## December 12 preview and weekly review
 
 The interface was updated 2026-12-12T15:54:22-08:00 Pacific (2026-12-12T23:54:22+00:00). The original forecast snapshot ends at 06:22:50 UTC on December 12. All historical calls, ranks, weekly freezes, Circa records, issued picks and confidence lists remain tied to their original evidence. No grade changed.
@@ -12,7 +26,7 @@ Of 23,034 historical sportsbook rows graded in both snapshots, 2,939 had identic
 
 [Team history](https://nfl.janusforecast.com/#tab=desk&week=REG-12&game=2026_12_DEN_PIT&source=kalshi&market=spread&cutoff=T5D&basis=causal) now withholds scores until after the latest linked exchange settlement for each of 194 finals, rounded up to the minute. Pittsburgh at Philadelphia had already started when Denver at Pittsburgh reached five days before kickoff. Its final was still unavailable and is excluded. This conservative proxy does not establish the official publication time of a score. Eight kickoffs differ from the saved original schedule. Both dates are visible in Coverage.
 
-The forecast comparison still covers 200 of 260 panels. No new coverage is claimed for the 60 unresolved Polymarket US panels. All preview lists retain their actual calculation or issue times. The native team marks and 50 palette definitions are unchanged.
+The forecast comparison still covers 200 of 260 panels. No new coverage is claimed for the 60 unresolved Polymarket US panels. All preview lists retain their actual calculation or issue times. The original 50 color combinations and all team marks remain available.
 
 ## Bounded historical qualification
 
@@ -113,4 +127,4 @@ The 200 supported panels have five distinct choices each. Sixty Polymarket US pa
 
 The current comparison ran 383,380 policy evaluations. That count includes repeated policies and equivalent choices. The five roles are distinct by their full graded side vectors. Accuracy comes first, then Brier where comparable, then stable model identity. Team history uses the model version and same market, source, cutoff and track. Games still in progress at the relevant observation and the selected game are excluded. A fallback uses the stated market control only for a known question.
 
-The original koi artwork supplies the silhouette. The displayed fish and its background follow the selected palette. Black Gold is the default. All 32 team marks match the approved registry. Two palettes have direct club-guide references, and 30 still await that additional check.
+All 32 team marks match the approved registry. Two palettes have direct club-guide references, and 30 still await that additional check.
