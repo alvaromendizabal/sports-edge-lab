@@ -20,13 +20,13 @@
   "v17_graded_panels": 200,
   "v17_roles": 1000,
   "v17_full_top_five": 200,
-  "offline_sha256": "9f2f3db0d9c09b6d66463bc2749c1eab740bd15dd020c6a11b45d976fb2a42f7",
+  "offline_sha256": "4b17b6e74dfe76ed3c404e09179f62a7406b3b6d008c7322b24feb07ce4e44d5",
   "files": {
     "nfl17-0.js": "1a832a8abacac57b7c8d06a6cd257174206180ff6c04b02bff902afa70c26703",
     "nfl17-1.js": "512c055950e4c3aa1ea95112967037cef0c8150c6f1b4ba6223cc0e9b0e801b6",
     "nfl17-marks.js": "12ae015cab3035384bff942c2f603b1a2ffc95d63c843ceb275def56c06f6bfc",
-    "nfl17-offline.js": "7d3299abe5663b9d1cfc09b7fa5b1750af5e991b570805621c1f9b8aceff21e3",
-    "index.html": "100e24c491218ad54a8d1feaf970ea87b007b7f7fb32cd8f797aca1b7b5b08f2"
+    "nfl17-offline.js": "9120a6496b80e4711861f71da6368edd71f779331ecab480d4e7a459759d27b1",
+    "index.html": "ad2d2292889cf97782aeffb19525262e6e373ab6a3ce227fa367a763d0937fb8"
   },
   "protocol_revision": "1bd49bdf6fe328c93bda5e6df5c85d31bd963dcf",
   "destination": "https://nfl.janusforecast.com/",
@@ -309,11 +309,11 @@
     "nfl17-0.js": 441723,
     "nfl17-1.js": 441727,
     "nfl17-marks.js": 327332,
-    "nfl17-offline.js": 160579,
-    "index.html": 433445
+    "nfl17-offline.js": 179515,
+    "index.html": 547245
   },
-  "interface": "Janus Game Center · Sunday 9 and club uniforms",
-  "ui_prepared_utc": "2026-12-13T06:04:32+00:00",
+  "interface": "Janus Game Center · Week 14 repriced leaders and archived Sunday 9",
+  "ui_prepared_utc": "2026-12-13T18:04:51Z",
   "preview_update": {
     "generated_utc": "2026-12-13T05:35:06.203287+00:00",
     "observed_through": "2026-12-12T07:39:00.024963Z",
@@ -322,12 +322,82 @@
     "v17_signed": 0,
     "sunday_2026_12_13": 9
   },
-  "ui_prepared_pacific": "2026-12-12T22:04:32-08:00",
-  "display_revision": "20261212-r216-club-kits-mobile",
+  "ui_prepared_pacific": "2026-12-13T10:04:51-08:00",
+  "display_revision": "20261213-r216-refresh-180439",
   "previous_display": {
-    "site_version": 215,
-    "index_sha256": "0b256ebc9f20d46b556fd8a4862fdd68b62c45eb57232da263f0de893c754386",
-    "data_sha256": "496857df98a9c0dc7fd1f2f229e4caa8ebfa3b61fac1991257150fce2d18b5df",
-    "source_commit": "6ed073591caffd1a7fbf746f5dc68b5aaee47877"
+    "site_version": 221,
+    "index_sha256": "db8ab2d2b28328cd484e924fc77ba3c3d46ef164a3418546e92fdde7d8d911a1",
+    "data_sha256": "897eea4761cf5aa4e19a972b1c98823c8e5ed531f4370c62d971db09879a03b9",
+    "source_commit": "1955f833425b9f767c0d659c1f2cc6c6d77650a6"
+  },
+  "leader_refresh": {
+    "built_utc": "2026-12-13T18:04:39Z",
+    "earliest_source_utc": "2026-12-13T17:31:00Z",
+    "latest_source_utc": "2026-12-13T18:02:00Z",
+    "nfl215_inputs_through_utc": "2026-11-25T02:39:13Z",
+    "latest_model_input_utc": "2026-12-06T01:10:36Z",
+    "early_snapshot_utc": "2026-12-13T17:59:51Z",
+    "previews_only": true,
+    "games_by_source": {
+      "kalshi": 14,
+      "draftkings": 14,
+      "fanduel": 14
+    },
+    "distinct_verified_methods": 112,
+    "slots": {
+      "kalshi total": {
+        "calls": 609,
+        "requested": 700,
+        "leaders": 130
+      },
+      "kalshi spread": {
+        "calls": 654,
+        "requested": 700,
+        "leaders": 129
+      },
+      "kalshi winner": {
+        "calls": 626,
+        "requested": 700,
+        "leaders": 129
+      },
+      "kalshi two": {
+        "calls": 647,
+        "requested": 700,
+        "leaders": 140
+      },
+      "draftkings total": {
+        "calls": 674,
+        "requested": 700,
+        "leaders": 140
+      },
+      "draftkings spread": {
+        "calls": 649,
+        "requested": 700,
+        "leaders": 131
+      },
+      "draftkings winner": {
+        "calls": 682,
+        "requested": 700,
+        "leaders": 140
+      },
+      "fanduel total": {
+        "calls": 674,
+        "requested": 700,
+        "leaders": 140
+      },
+      "fanduel spread": {
+        "calls": 667,
+        "requested": 700,
+        "leaders": 131
+      },
+      "fanduel winner": {
+        "calls": 682,
+        "requested": 700,
+        "leaders": 140
+      }
+    },
+    "coverage": "Chiefs at Bengals uses the revised 10 AM Pacific kickoff. The original cutoff record retains the earlier schedule. Missing verified results are marked unavailable.",
+    "issues": 0,
+    "scope": "Ungraded preview · saved model rankings, frozen features, repriced main lines"
   }
 }
