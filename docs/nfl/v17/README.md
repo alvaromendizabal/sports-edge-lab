@@ -1,8 +1,32 @@
-# Janus Forecast · NFL 2026 · R217
+# Janus Forecast · NFL 2026 · R218
 
 [Week 14](https://nfl.janusforecast.com/#tab=sunday) · [Game desk](https://nfl.janusforecast.com/#tab=desk) · [Black Gold](https://nfl.janusforecast.com/?theme=gold) · [Offline edition](Janus-NFL-V17.html)
 
-## December 13, 11:46 AM Pacific
+## R218 first batch · December 13, 1:14 PM Pacific
+
+The first R218 review retained every R217 rank. The matched 2026 replay still shows **124/194 Kalshi spreads at T−1h** and **128/194 Kalshi totals at T−5m**. The 194 games, controls, settlement rules and observation clocks are unchanged. These are season-selected replays. The review added no independent issues and collected no new prices. [Week 14](https://nfl.janusforecast.com/#tab=sunday) and [Game desk](https://nfl.janusforecast.com/#tab=desk) retain the 12:36 PM Pacific pregame update.
+
+Training reached the time limit after 16,931 of 65,480 jobs. The first batch completed 84,655 fits across five chronological origins with up to 168 workers. It covered 272 of 1,023 designated feature combinations. Eight shuffled-label controls were excluded from selection. The remaining 48,549 jobs were deferred and zero jobs failed. Any later batch needs its own evidence.
+
+### Historical selection and matched replay
+
+Selection used each method’s two annual rates with equal weight. The 2026 outcomes played no part in historical selection. The table gives the top historical method for each market using archived weekly lines, with pushes excluded.
+
+| Market | 2024 correct / graded | 2025 correct / graded |
+| --- | ---: | ---: |
+| Spread | 144/250 | 133/251 |
+| Total | 115/248 | 153/254 |
+| Winner | 188/254 | 166/253 |
+
+The historical screen selected 64 methods for each market before replay. Reversed total methods flipped only direct decisions. The 16,640 added comparisons used the same targets and controls as the existing replays. The remaining coverage gaps include Polymarket US contract evidence, player availability, weather vintages and postseason inputs.
+
+All 1,000 ranked positions in the [five-model table](top-five.csv) remain unchanged across 200 supported comparisons. The 60 unsupported comparisons have no verified Polymarket US contract. All 224,130 model calls and 189,710 graded calls match the prior edition. The [team records](team-records.csv.gz), 648 earlier weekly elections and independent Circa record are preserved.
+
+The board export lacked two closing characters. The review copy restores only those characters. All 260 panels match their separately saved records. The original archive is unchanged.
+
+[Coverage](https://nfl.janusforecast.com/#tab=coverage) · [Edition manifest](manifest.json) · [Preserved R217 edition](https://github.com/alvaromendizabal/sports-edge-lab/tree/b16f7d9892a9f82bf58fffe6929b5249f1483049/docs/nfl/v17)
+
+## R217 · December 13, 11:46 AM Pacific
 
 R217 kept all 200 first-place models. Nine of 1,000 ranked positions changed across four comparisons. Each ranking uses the same games, lines and settlement rules for each contender and its control. The [five-model table](top-five.csv) lists every supported comparison. The [matched results](matched.csv) include disagreement counts, uncertainty, fallbacks and the original and reversed totals.
 

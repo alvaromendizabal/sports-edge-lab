@@ -1,7 +1,7 @@
 {
   "sport": "NFL",
   "season": 2026,
-  "edition": "NFL-V17-R217",
+  "edition": "NFL-V17-R218",
   "data_sha256": "e923bfd041991143f8a8214b24b2dcb3cac091adfe9970d2f79826ecd7ff8550",
   "generated_utc": "2026-12-13T19:46:16.081558+00:00",
   "generated_pacific": "2026-12-13T11:46:16-08:00",
@@ -20,13 +20,13 @@
   "v17_graded_panels": 200,
   "v17_roles": 1000,
   "v17_full_top_five": 200,
-  "offline_sha256": "97a134ff38a1223d7e7fd1d261f54fa2151cac4ae38077c7e5bd9e1e129c07e5",
+  "offline_sha256": "129cdee1f564b21dd1302cfd8aaa790c969a3e2cccd392f2016c510d774d1826",
   "files": {
     "nfl17-0.js": "c390c1ae03e3bbf69e9f07a78c6fb4073f0a714cca0a66a822e3ee8884f78d3a",
     "nfl17-1.js": "dffe7e85d9059556b42729e159a03c2e86a6a7cfa1c15ef78dc57043c99f1913",
     "nfl17-marks.js": "12ae015cab3035384bff942c2f603b1a2ffc95d63c843ceb275def56c06f6bfc",
-    "nfl17-offline.js": "a411704c30561b4f5e8c8d8db39fb1dd286c10f44c3ff7a91e65e9ed773cef73",
-    "index.html": "21f1c4b2441756ce69410d9166466e36f5699241cb69e7c6700fa2d56d186f52"
+    "nfl17-offline.js": "687bcb9bff76ed98321fbdd31b3ba12dec6ce6d6dc5091f33f264e4e12ea6d3f",
+    "index.html": "c86fb3b3ef95880015bed892bc85a9ca9deed7bd5149a183648d8163ccbd9d18"
   },
   "protocol_revision": "1bd49bdf6fe328c93bda5e6df5c85d31bd963dcf",
   "destination": "https://nfl.janusforecast.com/",
@@ -219,11 +219,139 @@
       "modern": 32,
       "classic": 32,
       "white": 32
+    },
+    "r218_first_batch": {
+      "status": "Partial study, first closed batch only",
+      "recorded_utc": "2026-12-13T21:14:57.052852+00:00",
+      "recorded_pacific": "2026-12-13T13:14:57.052852-08:00",
+      "archive_sha256": "0a9edfd865bb6a6f12b48ee61d4a90d39cec16f4f7a7373d148d775158fc4eb4",
+      "reported_ranking_edition": "NFL-V17-R217",
+      "verified_panels": 260,
+      "matched_views": 74100,
+      "role_calls": 224130,
+      "graded_calls": 189710,
+      "top_five_sha256": "9fdb72fce30473edc168b23ab8ac1d1c3dcd3d9b8728c7e6b749c8185c8d01fc",
+      "new_ranked_models": 0,
+      "changed_positions": 0,
+      "changed_leaders": 0,
+      "unchanged_positions": 1000,
+      "independent_issues": 0,
+      "independent_grades": 0,
+      "jobs": {
+        "planned": 65480,
+        "completed": 16931,
+        "new": 16931,
+        "reused": 0,
+        "failed": 0,
+        "deferred": 48549,
+        "fits": 84655,
+        "tested_masks": 272,
+        "possible_masks": 1023,
+        "controls_completed": 8
+      },
+      "max_workers": 168,
+      "origins": 5,
+      "additional_comparisons": 16640,
+      "season_replay_trials": 13866720,
+      "historical_weekly_correct_graded": {
+        "spread": [
+          [
+            144,
+            250
+          ],
+          [
+            133,
+            251
+          ]
+        ],
+        "total": [
+          [
+            115,
+            248
+          ],
+          [
+            153,
+            254
+          ]
+        ],
+        "winner": [
+          [
+            188,
+            254
+          ],
+          [
+            166,
+            253
+          ]
+        ]
+      },
+      "training_label_shuffle_correct_graded": {
+        "spread": [
+          [
+            "122/250",
+            "127/251"
+          ],
+          [
+            "127/250",
+            "129/251"
+          ],
+          [
+            "121/250",
+            "127/251"
+          ],
+          [
+            "124/250",
+            "129/251"
+          ]
+        ],
+        "total": [
+          [
+            "119/248",
+            "130/254"
+          ],
+          [
+            "112/248",
+            "121/254"
+          ],
+          [
+            "118/248",
+            "129/254"
+          ],
+          [
+            "112/248",
+            "116/254"
+          ]
+        ],
+        "winner": [
+          [
+            "133/254",
+            "134/253"
+          ],
+          [
+            "183/254",
+            "165/253"
+          ],
+          [
+            "133/254",
+            "134/253"
+          ],
+          [
+            "183/254",
+            "165/253"
+          ]
+        ]
+      },
+      "historical_annual_weights": [
+        0.5,
+        0.5
+      ],
+      "board_recovery": "The board export lacked two closing characters. The review copy restores only those characters. All 260 panels match their separately saved records. The original archive is unchanged.",
+      "market_price_changes_from_batch": 0
     }
   },
   "supplements": {
-    "Janus-NFL-V17.html": "97a134ff38a1223d7e7fd1d261f54fa2151cac4ae38077c7e5bd9e1e129c07e5",
-    "README.md": "25b71e07219efdd4f9f20f97f1d9ec96aa95a936f9bb3f6be16b807b8352c0cc",
+    "Janus-NFL-V17.html": "129cdee1f564b21dd1302cfd8aaa790c969a3e2cccd392f2016c510d774d1826",
+    "README.md": "59c97bbc28255f694231b281c398dd8af2af4f8fc1b2cd24fbaa9d846f4d2550",
     "exceptions.csv.gz": "30b01e47eebe14ec5781bd85ffb5fe7335387419d524aa64fd3dafea7f363566",
     "forest-pairs.csv": "438a0c2d7a86fd174c25f4b4f962740c49d34159974b6d9fe42730ec9b39f0bb",
     "forest-study.md": "595e6ea29c77e028cef5cb757044c4c1a7ce5049ceb3e92642743c261ddf3418",
@@ -339,11 +467,11 @@
     "nfl17-0.js": 442703,
     "nfl17-1.js": 442703,
     "nfl17-marks.js": 327332,
-    "nfl17-offline.js": 184531,
-    "index.html": 1960152
+    "nfl17-offline.js": 186087,
+    "index.html": 1964939
   },
-  "interface": "Janus Game Center · R217 matched rankings and Week 14 pregame snapshots · Black Gold Cutback #53",
-  "ui_prepared_utc": "2026-12-13T20:43:16Z",
+  "interface": "Janus Game Center · R218 first batch · R217 rankings and Week 14 pregame snapshots · Black Gold Cutback #53",
+  "ui_prepared_utc": "2026-12-13T21:25:33Z",
   "preview_update": {
     "generated_utc": "2026-12-13T19:46:16.081558+00:00",
     "observed_through": "2026-12-12T07:39:00.024963Z",
@@ -353,13 +481,13 @@
     "sunday_2026_12_13": 9,
     "calculated_after_kickoff": 1800
   },
-  "ui_prepared_pacific": "2026-12-13T12:43:16-08:00",
-  "display_revision": "20261213-r217-cutback-204316",
+  "ui_prepared_pacific": "2026-12-13T13:25:33-08:00",
+  "display_revision": "20261213-r218-review-212533",
   "previous_display": {
-    "site_version": 226,
-    "index_sha256": "d42e11bdb492df1a62e1bdd2be5d9daf59a5ff28c3be50e8f0741dc835950149",
+    "site_version": 227,
+    "index_sha256": "21f1c4b2441756ce69410d9166466e36f5699241cb69e7c6700fa2d56d186f52",
     "data_sha256": "e923bfd041991143f8a8214b24b2dcb3cac091adfe9970d2f79826ecd7ff8550",
-    "source_commit": "4f056925d3ba5aedeeb042d52feb7ac03c44bd7d"
+    "source_commit": "d2891a5f62e6ca15dac4e4e91897fd2f7b35520b"
   },
   "leader_refresh": {
     "built_utc": "2026-12-13T20:36:22.453096+00:00",
