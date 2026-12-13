@@ -1,6 +1,10 @@
 # Janus Forecast · NFL 2026 · R216
 
-[Sunday 9](https://nfl.janusforecast.com/#tab=sunday) · [Game desk](https://nfl.janusforecast.com/#tab=desk) · [Jets classic](https://nfl.janusforecast.com/?theme=classic-nyj) · [Offline edition](Janus-NFL-V17.html)
+[Week 14](https://nfl.janusforecast.com/#tab=sunday) · [Game desk](https://nfl.janusforecast.com/#tab=desk) · [Jets classic](https://nfl.janusforecast.com/?theme=classic-nyj) · [Offline edition](Janus-NFL-V17.html)
+
+## December 13 Pacific
+
+The Week 14 board compares repriced previews for 14 games using observations through 10:02 AM Pacific. Each game uses a pregame observation. Game desk retains the earlier lines and calculation times for comparison. The 6,564 available calls across 7,000 model slots include repeated lines across cutoffs. The remaining 436 slots lack verified calls. This display update leaves the historical rankings, weekly locks, Circa and forward grades unchanged.
 
 ## December 12 Pacific
 
@@ -18,7 +22,7 @@ The original 194 Kalshi questions kept their signed lines, kickoff times, deadli
 
 The [team ledger](team-records.csv.gz) has 36,480 records for 32 teams, 215 model IDs, 1,140 ranked selections and 429,540 team observations. Thirty records have no eligible grades at the five-day Kalshi native winner setting. This includes Baltimore, Indianapolis and the Jets. The main interface shows the reason when a grade is unavailable.
 
-The [theme picker](https://nfl.janusforecast.com/?theme=team-nyj) starts in Jets green #115740, white #FFFFFF and black #000000. All 66 original palettes remain selectable, along with three uniform-inspired choices for each team. Club colors come from the [digital registry](team-assets.json) with the Philadelphia guide override. Historical colors approximate uniforms on screen. Classic themes display original varsity monograms in the picker and matchups. Modern and White show current club logos. See the edition footer for all 32 club references.
+The [theme picker](https://nfl.janusforecast.com/?theme=gold) opens in Black Gold, with the Janus koi in gold `#F5C66D` on black `#111113`. The masthead and icons follow all 162 themes. A saved theme or valid theme link takes precedence. Reset returns to Black Gold. All 66 original palettes remain selectable, along with three uniform-inspired choices for each team. Club colors come from the [digital registry](team-assets.json) with the Philadelphia guide override. Historical colors approximate uniforms on screen. Classic themes display original varsity monograms in the picker and matchups. Modern and White show current club logos. See the edition footer for all 32 club references.
 
 ---
 
