@@ -2091,6 +2091,302 @@ const PALETTES=[
       "rule": "#948FB4"
     },
     "min": 4.96
+  },
+  {
+    "id": "frost",
+    "name": "Frost",
+    "mode": "light",
+    "bg": "#F4F7FC",
+    "surface": "#FFFFFF",
+    "card": "#FFFFFF",
+    "accent": "#2451B6",
+    "light": "#152238",
+    "muted": "#52627A",
+    "line": "#CFD9E8",
+    "vars": {
+      "bg": "#F4F7FC",
+      "surface": "#FFFFFF",
+      "card": "#FFFFFF",
+      "ink": "#152238",
+      "focus": "#2451B6",
+      "muted": "#52627A",
+      "edge": "#CFD9E8",
+      "on": "#FFFFFF",
+      "soft": "#EDF1F9",
+      "mist": "#EAEFF8",
+      "glow": "#EBEFF8",
+      "wing": "#F6F8FC",
+      "core": "#EBEFF8",
+      "leader": "#EDF1F9",
+      "secondary": "#435A82",
+      "track": "#858C98",
+      "rule": "#8A909C",
+      "gridline": "#15223809",
+      "positive": "#DDF4E8",
+      "ok": "#155D46",
+      "negative": "#FCE6E8",
+      "bad": "#932C3A"
+    },
+    "min": 5.38
+  },
+  {
+    "id": "mintstudio",
+    "name": "Mint Studio",
+    "mode": "light",
+    "bg": "#F0F8F5",
+    "surface": "#F9FFFC",
+    "card": "#FFFFFF",
+    "accent": "#08624F",
+    "light": "#11372E",
+    "muted": "#48695E",
+    "line": "#C3DED1",
+    "vars": {
+      "bg": "#F0F8F5",
+      "surface": "#F9FFFC",
+      "card": "#FFFFFF",
+      "ink": "#11372E",
+      "focus": "#08624F",
+      "muted": "#48695E",
+      "edge": "#C3DED1",
+      "on": "#FFFFFF",
+      "soft": "#EBF2F1",
+      "mist": "#E4F0ED",
+      "glow": "#E9F1EF",
+      "wing": "#F5F9F8",
+      "core": "#E9F1EF",
+      "leader": "#EBF2F1",
+      "secondary": "#276C5B",
+      "track": "#839792",
+      "rule": "#889B96",
+      "gridline": "#11372E09",
+      "positive": "#DDF4E8",
+      "ok": "#155D46",
+      "negative": "#FCE6E8",
+      "bad": "#932C3A"
+    },
+    "min": 5.29
+  },
+  {
+    "id": "rosequartz",
+    "name": "Rose Quartz",
+    "mode": "light",
+    "bg": "#FBF4F7",
+    "surface": "#FFF9FB",
+    "card": "#FFFFFF",
+    "accent": "#953D72",
+    "light": "#3B2033",
+    "muted": "#755B6C",
+    "line": "#E4CAD7",
+    "vars": {
+      "bg": "#FBF4F7",
+      "surface": "#FFF9FB",
+      "card": "#FFFFFF",
+      "ink": "#3B2033",
+      "focus": "#953D72",
+      "muted": "#755B6C",
+      "edge": "#E4CAD7",
+      "on": "#FFFFFF",
+      "soft": "#F7EFF4",
+      "mist": "#F6EBF0",
+      "glow": "#F5EEF2",
+      "wing": "#FBF7F9",
+      "core": "#F5EEF2",
+      "leader": "#F7EFF4",
+      "secondary": "#824A69",
+      "track": "#998B95",
+      "rule": "#9D9099",
+      "gridline": "#3B203309",
+      "positive": "#DDF4E8",
+      "ok": "#155D46",
+      "negative": "#FCE6E8",
+      "bad": "#932C3A"
+    },
+    "min": 5.3
+  },
+  {
+    "id": "orchidpaper",
+    "name": "Orchid Paper",
+    "mode": "light",
+    "bg": "#F6F4FE",
+    "surface": "#FCFAFF",
+    "card": "#FFFFFF",
+    "accent": "#6443AC",
+    "light": "#292043",
+    "muted": "#6C6084",
+    "line": "#DAD1EF",
+    "vars": {
+      "bg": "#F6F4FE",
+      "surface": "#FCFAFF",
+      "card": "#FFFFFF",
+      "ink": "#292043",
+      "focus": "#6443AC",
+      "muted": "#6C6084",
+      "edge": "#DAD1EF",
+      "on": "#FFFFFF",
+      "soft": "#F3F0F8",
+      "mist": "#EFEBFA",
+      "glow": "#F1EEF8",
+      "wing": "#F9F7FC",
+      "core": "#F1EEF8",
+      "leader": "#F3F0F8",
+      "secondary": "#6B538F",
+      "track": "#908B9D",
+      "rule": "#9490A1",
+      "gridline": "#29204309",
+      "positive": "#DDF4E8",
+      "ok": "#155D46",
+      "negative": "#FCE6E8",
+      "bad": "#932C3A"
+    },
+    "min": 5.03
+  },
+  {
+    "id": "graphite",
+    "name": "Graphite",
+    "mode": "dark",
+    "bg": "#14171C",
+    "surface": "#1C2229",
+    "card": "#232B34",
+    "accent": "#A8D9FF",
+    "light": "#EFF5FA",
+    "muted": "#B3C2D0",
+    "line": "#3C4A59",
+    "vars": {
+      "bg": "#14171C",
+      "surface": "#1C2229",
+      "card": "#232B34",
+      "ink": "#EFF5FA",
+      "focus": "#A8D9FF",
+      "muted": "#B3C2D0",
+      "edge": "#3C4A59",
+      "on": "#14171C",
+      "soft": "#2E3944",
+      "mist": "#1B2127",
+      "glow": "#2F3B46",
+      "wing": "#28323C",
+      "core": "#2F3B46",
+      "leader": "#2E3944",
+      "secondary": "#A8C2D6",
+      "track": "#8D949B",
+      "rule": "#899097",
+      "gridline": "#EFF5FA09",
+      "positive": "#18453D",
+      "ok": "#ABF6D6",
+      "negative": "#532E30",
+      "bad": "#FFDBD2"
+    },
+    "min": 6.19
+  },
+  {
+    "id": "cobaltnight",
+    "name": "Cobalt Night",
+    "mode": "dark",
+    "bg": "#0B1228",
+    "surface": "#131D39",
+    "card": "#1A2847",
+    "accent": "#94B8FF",
+    "light": "#EEF3FF",
+    "muted": "#B4C3DF",
+    "line": "#334768",
+    "vars": {
+      "bg": "#0B1228",
+      "surface": "#131D39",
+      "card": "#1A2847",
+      "ink": "#EEF3FF",
+      "focus": "#94B8FF",
+      "muted": "#B4C3DF",
+      "edge": "#334768",
+      "on": "#0B1228",
+      "soft": "#243456",
+      "mist": "#121A33",
+      "glow": "#253558",
+      "wing": "#1F2E4E",
+      "core": "#253558",
+      "leader": "#243456",
+      "secondary": "#B5C6F8",
+      "track": "#8892A7",
+      "rule": "#848EA3",
+      "gridline": "#EEF3FF09",
+      "positive": "#18453D",
+      "ok": "#ABF6D6",
+      "negative": "#532E30",
+      "bad": "#FFDBD2"
+    },
+    "min": 6.11
+  },
+  {
+    "id": "aurora",
+    "name": "Aurora",
+    "mode": "dark",
+    "bg": "#071E22",
+    "surface": "#0D2B30",
+    "card": "#14383D",
+    "accent": "#7CE5C4",
+    "light": "#EAFBF8",
+    "muted": "#A6CBC8",
+    "line": "#31575A",
+    "vars": {
+      "bg": "#071E22",
+      "surface": "#0D2B30",
+      "card": "#14383D",
+      "ink": "#EAFBF8",
+      "focus": "#7CE5C4",
+      "muted": "#A6CBC8",
+      "edge": "#31575A",
+      "on": "#071E22",
+      "soft": "#1C4648",
+      "mist": "#0D282A",
+      "glow": "#1D4849",
+      "wing": "#183F42",
+      "core": "#1D4849",
+      "leader": "#1C4648",
+      "secondary": "#9EDDCB",
+      "track": "#839D9E",
+      "rule": "#7F9A9A",
+      "gridline": "#EAFBF809",
+      "positive": "#18453D",
+      "ok": "#ABF6D6",
+      "negative": "#532E30",
+      "bad": "#FFDBD2"
+    },
+    "min": 5.78
+  },
+  {
+    "id": "plumneon",
+    "name": "Plum Neon",
+    "mode": "dark",
+    "bg": "#1A1229",
+    "surface": "#261B38",
+    "card": "#302343",
+    "accent": "#E6A7F3",
+    "light": "#F8F1FF",
+    "muted": "#C9B4D9",
+    "line": "#57416C",
+    "vars": {
+      "bg": "#1A1229",
+      "surface": "#261B38",
+      "card": "#302343",
+      "ink": "#F8F1FF",
+      "focus": "#E6A7F3",
+      "muted": "#C9B4D9",
+      "edge": "#57416C",
+      "on": "#1A1229",
+      "soft": "#3F2E51",
+      "mist": "#241933",
+      "glow": "#402F53",
+      "wing": "#37284A",
+      "core": "#402F53",
+      "leader": "#3F2E51",
+      "secondary": "#D6BBE9",
+      "track": "#988EA5",
+      "rule": "#948AA1",
+      "gridline": "#F8F1FF09",
+      "positive": "#18453D",
+      "ok": "#ABF6D6",
+      "negative": "#532E30",
+      "bad": "#FFDBD2"
+    },
+    "min": 6.3
   }
 ];
 const JAPANESE=['sumi','aizome','tsukimi','ume','sakura','matcha','washi','hakuji','kintsugi','momiji','koipond','fuji'];
@@ -2107,47 +2403,28 @@ function applyPalette(palette,root,boards=[]){
  const rgb=palette.vars.bg.slice(1).match(/../g).map(x=>parseInt(x,16));root.style.colorScheme=(rgb[0]*.2126+rgb[1]*.7152+rgb[2]*.0722)>150?'light':'dark';
  root.dataset.theme=palette.id;
 }
-const KOI_SOURCE_URI='data:image/webp;base64,UklGRiwPAABXRUJQVlA4WAoAAAAgAAAACgEAAgEASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDggPg0AABBCAJ0BKgsBAwE+bTaZSCQjIqEllClogA2JZW7hZ5DFoR2/HrNdOZcBuBccu9RO2s82HnZ2VZkRHnr+19sX945ZeZ/YZ/AP8fhX+MOoF7E/v+9tgA/Pv7D6ME03IA4DCgB4iX1P57vqL2Dv2D9Kj19/tZ///eA/aog5K06RG5K0SclaRot2TnWzaU8BTIYfvj9N6n+jGl5Gm3F+N8Lswe1cs5/Ft+14IKuUn74Czl9qwFLslP18sUgxPFnfHX2GVdvjBL+JmKBnWgNlDummpW+wo1vkmrjgFde/XGSXC8KJ/xoB45p7wpK8GPg8TP44t24EIu7uY45B1dSXxdKDUk8U6mmob24fOkWOoCQN8T1eHXNizflDwdbL3a4DqDSGUySgj6kNt1pEtNtKrUlFScntMYnsaLWP7gfuyjHEjcrBsTwl65gNZj5ug4SPB4VytjL8fDEATuimNayfbh7JTJ/mZNAlbpEn9Kn9dPE6LBKd3/n/IimXuntA3Qe+xDJ1MQJBc2LAtcJBD+ADq1B7aGJYQLb8QIlsOuSvoAUFH2r5pHnyIGCsotOsyyFMywLlDGMmT0SzP1kBvJ6qZTNSoXM3xbXXtPXiAimGwo0VJkaOMU5mW+OO2+626vofHHl+8J6wuxZB+8S2uBvq4b//TVID7Jph829iFTAbAUwOUI+tWc8enSPCqwukabX5LIBHrRERt1qfFHQGQAD+/WDy8br5YxrV23O4yJD6cmgAnIBeUdlBe1pByFXT9AgWCRIZF4FJ3TX0/e7eJCqflJJ3QYOp1PVy148ojbZUj0b96kHhUdztUdDzyh0qVqe9v90/XpXmTPaLZVvP5YKfyVybemLGr/8gPRKmbf1fC3TfS9/SeU3vEVAhOsz7bpYcFj3cr9UB6kkhOyYggCxRtKhqaE+0dsqOjP56Cqrwkp+qaHWtaDeVk18Xja4em+MN3f2RbpPPAZmGeQW14vFcBMD5VelbuE7qWPHzBAmTSKT+TiTtmjm7uvOfap4gYhooPtW3FO86f7Ab0VYO7gHJtDIDjopOtMeQJg6rib09JY6jS+geYBs8by9u+qgFzTQ6gZK7syZ3kFbILYDyH2Ga+QmTGuMl/ZrfXPI9r7ELvnYX9nO0XcQt6Do6qELLAHQ7AxAqOM6Vsx+X56q7czhwDs88AErfRFymDkk0OPp0yS5K7Y468Y//yf2UbKz28pGFURcMYMkjafzYW1mTSbJWK/yIqnclEoV27IpV+rsXAs0F8DzlC71Jv+UobrwAtVnhH0C2vZj4/1iwMyKDwmSp7GIKZ/qWHSQbKeOig4guZzvjJkfhRcDRiV/4QELRMK0AWHQX5P3dOxqCQeabv2eqZBNu9GmDBIXJU1VWilPrbk1t559tf3jWL815YN2lmyyRzFYzj1/3gElRdIjCI301vocEFP+LGiwSvygE3p320VV+UE8vnOKj5iX2UvZYl9KXsSOfJfAGW0L+6dxV2lajzB1hzl9pzjo6iWqb/k+kGzjynJgi0qEtyIIQa3d3ScQdBwQ2hArc485v7Vgmb7rZ283xsPPJKBrLX+3ehQZxjnzSCpFUcxZvt6gw/vWe0nAEn2yl3/ZsL+uKC7DetYBi8lXCqUcmQuwFOidzKAZsx+zcHG+PMG+PfB9vCZEssTrzW9dOSomfePXEYkr/qgG3QfJFMbgrXBLK/6xspwciH+g4B9L9jgmnq57Z4eqxBNo4j0FGw7+PZpcMgx4Q81Qy5WfE8IA0OsjVKP+D0WAGNsGSNQ01S7RTyQJMcoa6msWsavWEwh18/NE9jgOanc8Eim9tz3pTx3gyMMkM041mDizSZ82Yku6WvIFL39b0H1mfP3kuZgOhphC3s+VT8tUrs2PPSuD8m65aSNFzfEWzZkmg1kklYYXy/t95gn0yD/E7p/Np2facTDGLfBIPbcKUxs2HMd59G0QCVLQxlwfpMkGrbbu8+osPlrJOyvaItxRo/0YwdQsOiz2Fz39PFY1uTd92H4CX4E8cU+o0gSB9hb5ROXJvha2nTSqYY57r4/gR8BuejuxDkxzWg5sl5qbBLqauapb2QHKs2HGKX+HCIhnuhwKNZjN0rdySpfYmjuJ+XY1BUPNkEXXJb968NDeKOxwXeS++4BOWFeimCHP32gCxlA6jo4dxo/zGrKrqaGC57Qgg4Fk7vHkLrkPJLKxRvHyYrf54Tey5UdzAuOYaty/kFH4vDs6SJti3KxVVkvqpsIPpgEENVGwwFOh2jWZ+TxT8r68vK62lHRta7VRootgcMB7zO2M/CoEsuPBQtTIp2tZ+zGSIZYlMBDFk+r4uMmzEx7qVMJNeMA9GbrDoBaWQkmcKQ+p4M6Jde8zUUNFWRRBb7/ZlgwA5dqTto8egW+Gag7OX8I1W4t1ZOyBdALtQ3dxWUGNQjgCca8iXRHlMth+OVcEIJZpCQGLoj0uWjVNU9v9sFelxEDf1jMCW1FS0gjz2OOjjjI2EX28HAE0cEwckAwoQ0UQUUVWkSwjOwxeVtSrP5x3fQ7c3NHAjufdAK7L7zQRH05d9teVS1ulBEX6TTueGS6LmIYY8tIzVE+AD8JWLhd9DhVR6dSoIvUqANEYYUXkG+tDxlXxBwxc8IVF9GHoXJKIiJzSnzWF/pFeQSZ4WT4pJuckGlehMnQ5RKOChnZ9UalIVU7mr8WaSHimAch2wS80mjZv6lT1CuS7ktcTXcXqTjBypubue6OAcmv1vgKm/H1NLsH36P8AhkmJ58eAYobRFaOU6P3nO3h0Hn1PjnDjzcpzyGZ6LyX69AWEUxeWgsyImVDZ3NTsKd/KhU81iML1yMWWt+pcTt8S5v+1YK+AVHAcdTxKH6mSQRcWT6Yo3NFIhZU5+lJnvNdyeGqrA/WvuLjh0lZWyhY3W31XiwB70qHFRvejfybyUS1+0Yt+NY/rUuLiWzCsZOiaDcPtUSHvZndsz4MVA2oAvmsDzXSAWUBtyZ2ouXb8+MPj4mTGcw1wFIO+m5+r4eCVNOkS+J6W9IjOkcgTYpAxQtfVyJLaCaXzkp65UAcsSIPNptzKa4evmd7nMzxtP/cxCvUYD51+M2LHhiYmlcBcmFbLnAPnSuNJcvPpF9sFt8BET3wJ1KigIEJvqytihbEvWHobjy+IsTosLzskEdcXZtFueLPrRHnAY/9qU5UWWw9bWKsegyYGCspl3SXKTWSBlthyE+5M9jPn/N32rr0IEnAZrFCXxnwIEJjJFxYr00Pcy5s/e0GnUlvvDVmNSW41x+ehhqu0lVGcVPATpZfUh3LLZ1ZBI76anvPQFYVmdP27LtKRibgWfxQD6ANykIqUZnEkSZYRxU3QHkxGcQkclTpl7uMUxOU3zv/tYHi0Xn3EPK8EHmTOlODLfqjv21Vy+7y+6xVl3yc9HDd28KTcGfrjlW2sVdNaEYPm4iOmXRWYaXr9k+fuJADrCqG/kPpc8bVR+NGDdVvtKe/av8tNJxHocSkQv7lOn9qOpX5YP72cEi9KxTrphB3fcib5W2FwqxaGxyjpuLts2OagQmBrvvG4vsmbackBti1dHoJkre2mJsCPrsC/tJrTjzexx9/0xoqBlTiM1A0rD6H71pSBPJe8ms75ukA1ddyHCW+8xkon1pk+STVuD/zRNpMRRz63v8qDiRLrUg75ZDVfKf2I1FsUcDbm10UuvUlkcvIv/bz7dq8LafrMz0elGpLo3YXsbzXhhM1YFHqKj11UZTkTeTEdfAehQYTUGIcRdIcOlyUTijGLJkzvLN0eCLTt4oDvtujOMngI2zlRZSjloT2J8KYjK+vcYuhqHMH585k0JYlM2mUDFTJvrch4yhLImn7DX49uIaL5QACq49fGhSjfWlxbAL8+llkbBJ5GajAKddKl8uduYPiPQKs098NGqwutz/5sWWRQfu/gjRRrbcVmYBtC9cY/GPrkzOHYvv4el649K1Hz2o/QYBj68QQjty9JPFbRJLMkmUTmqE/ew0vGhAtZm5chO28KmD1hfhF1stzaFrNXXCvuU+fMnbzyDdrGlvgZUlq/xG3BDAewC61ppN/JzCQf9+Lr8NQqn4rrKTlwSJbu7qqFtWE33AmYnEUu9PI1ybUguxBlDPjwuGIIUvLPf2LIUNmzcEQy/LcMzqNVM/iDffU5CweyfgIA5jhD6AiqEvyrsdK2U97tmY2SvpRrLO6QOmuYTH1wdg9aLZ26eg1frWsb9SmwV3idFfPBumZE4tVc/hxL8ktSnFmn17t8QcHNXvHJia2wdKZbTk4kk0UpHkdLhcqOlMLtp9Nb/pohrvfkiT1waoVxx3nx9b3SlQdF0g5+MtTUaTJe+BRJxtcpMUH1eb06gROBcHkUqaFWxGq7EqJVrIoFsL6qnVFqXqubxaWbMtp6X31L34nCbqQ0f+LHRMgVn8N5FnCVf1/FPiIPFTnn8uKhH1PVVbJsp/g0m5uIIqnjYO89XVQXn2X8bssJqVSEtR3gbd8QYbNFxN90AwK6MxxNu3nuQCeTBeIjUUxALbQdVMAAAAA==';
-
-/* Janus koi palette filter v1: original artwork bytes are preserved. */
-// Luminance references use the modal sRGB source colors (5,40,35), (246,231,207).
-// Applying one linear map preserves the original geometry and antialiased edges.
-const KOI_SOURCE_DARK=(5*.2126+40*.7152+35*.0722)/255;
-const KOI_SOURCE_LIGHT=(246*.2126+231*.7152+207*.0722)/255;
-function koiColorMap(palette){
- const foreground=palette.vars.focus,background=palette.vars.bg;
- const rgb=hex=>hex.slice(1).match(/../g).map(x=>parseInt(x,16)/255);
- const fg=rgb(foreground),bg=rgb(background),range=KOI_SOURCE_LIGHT-KOI_SOURCE_DARK;
- return {foreground,background,channels:fg.map((value,i)=>{
-  const slope=(value-bg[i])/range;return {slope,intercept:bg[i]-slope*KOI_SOURCE_DARK};
- })};
+const LOGO_SOURCE="<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 128 128\" fill=\"currentColor\" ><title>Janus Forecast \u2014 53 Cutback</title><g transform=\"translate(64 64) scale(0.950000) translate(-64.00000 -64.00000)\"><path d=\"M7 49L61 16H124L34 69L45 76L7 68Z\"/><g transform=\"rotate(180 64 64)\"><path d=\"M7 49L61 16H124L34 69L45 76L7 68Z\"/></g></g></svg>";
+const LOGO_SHA256='ffb8adef61b7465bfde5792cd8572f60edae55c8a09ec5cc3bb18f533d507e91';
+const MODERN=["frost", "mintstudio", "rosequartz", "orchidpaper", "graphite", "cobaltnight", "aurora", "plumneon"];
+function logoColorMap(palette){return {foreground:palette.vars.focus,background:palette.vars.bg};}
+function logoSVG(palette){const map=logoColorMap(palette);return LOGO_SOURCE.replace('fill="currentColor"','fill="'+map.foreground+'"').replace('<g ','<rect width="128" height="128" fill="'+map.background+'"/><g ');}
+function logoIconURL(palette){return 'data:image/svg+xml,'+encodeURIComponent(logoSVG(palette));}
+function applyLogoPalette(palette,doc){
+ const map=logoColorMap(palette),uri=logoIconURL(palette);
+ doc?.documentElement?.style.setProperty('--janus-logo-foreground',map.foreground);
+ doc?.documentElement?.style.setProperty('--janus-logo-background',map.background);
+ doc?.querySelectorAll('link[data-janus-icon]').forEach(node=>{node.href=uri;node.dataset.logoTheme=palette.id;});
+ doc?.querySelectorAll('svg.janus-mark').forEach(node=>{node.style.color=map.foreground;node.style.backgroundColor=map.background;node.dataset.logoTheme=palette.id;node.dataset.logoForeground=map.foreground;node.dataset.logoBackground=map.background;});
+ return map;
 }
-function koiIconSVG(palette){
- const map=koiColorMap(palette),channels=['R','G','B'].map((c,i)=>'<feFunc'+c+' type="linear" slope="'+map.channels[i].slope+'" intercept="'+map.channels[i].intercept+'"></feFunc'+c+'>').join('');
- return '<svg xmlns="http://www.w3.org/2000/svg" width="267" height="259" viewBox="0 0 267 259"><defs><filter id="k" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values=".2126 .7152 .0722 0 0 .2126 .7152 .0722 0 0 .2126 .7152 .0722 0 0 0 0 0 1 0"></feColorMatrix><feComponentTransfer>'+channels+'</feComponentTransfer></filter></defs><image width="267" height="259" href="'+KOI_SOURCE_URI+'" filter="url(#k)"/></svg>';
-}
-function koiIconURL(palette){return 'data:image/svg+xml,'+encodeURIComponent(koiIconSVG(palette));}
-function applyKoiPalette(palette,doc){
- const map=koiColorMap(palette),filter=doc?.getElementById('janus-koi-theme');
- const iconURL=koiIconURL(palette);
- doc?.querySelectorAll('link[data-janus-icon]').forEach(icon=>{icon.href=iconURL;icon.dataset.koiTheme=palette.id;});
- if(!filter)return map;
- ['R','G','B'].forEach((channel,i)=>{const node=filter.querySelector('feFunc'+channel);
-  if(node){node.setAttribute('slope',String(map.channels[i].slope));node.setAttribute('intercept',String(map.channels[i].intercept));}});
- doc.querySelectorAll('img.janus-koi').forEach(img=>{
-  img.style.filter='url("#janus-koi-theme")';img.dataset.koiTheme=palette.id;
-  img.dataset.koiForeground=map.foreground;img.dataset.koiBackground=map.background;
- });return map;
-}
-
-const api={palettes:PALETTES,japanese:JAPANESE,storageKey:STORAGE_KEY,initialId,applyPalette,koiColorMap,koiIconSVG,koiIconURL,applyKoiPalette};
+const api={palettes:PALETTES,japanese:JAPANESE,modern:MODERN,storageKey:STORAGE_KEY,initialId,applyPalette,logoSHA256:LOGO_SHA256,logoColorMap,logoSVG,logoIconURL,applyLogoPalette};
 if(typeof module!=='undefined'&&module.exports)module.exports=api;
 if(typeof document==='undefined')return;
 let chosen='gold',storage=null;try{storage=globalThis.localStorage;}catch{}
 function apply(id,{persist=true,link=true}={}){
  const palette=byId.get(id)||byId.get('gold');chosen=palette.id;
  applyPalette(palette,document.documentElement,document.querySelectorAll('[data-janus-board]'));
- applyKoiPalette(palette,document);
+ applyLogoPalette(palette,document);
  const meta=document.querySelector('meta[name="theme-color"]');if(meta)meta.content=palette.vars.bg;
  const name=document.getElementById('theme-name'),swatch=document.getElementById('theme-swatch');if(name)name.textContent=palette.name;if(swatch)swatch.style.background=palette.vars.focus;
  document.querySelectorAll('[data-theme-id]').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.themeId===chosen)));
@@ -2159,7 +2436,7 @@ function reapplyBoards(){apply(byId.has(chosen)?chosen:'gold',{persist:false,lin
 function close(){const panel=document.getElementById('theme-panel'),button=document.getElementById('theme-toggle');if(panel)panel.hidden=true;if(button)button.setAttribute('aria-expanded','false');}
 function init(){
  const panel=document.getElementById('theme-panel'),button=document.getElementById('theme-toggle');
- if(panel)panel.innerHTML=`<div class="theme-panel-head"><h2>Choose a theme</h2><button type="button" class="icon-button" data-theme-close aria-label="Close themes">×</button></div><p>The same forecasts, in your colors.</p><div class="theme-groups">${[['Japanese-inspired',PALETTES.filter(p=>JAPANESE.includes(p.id))],['All earlier palettes',PALETTES.filter(p=>!JAPANESE.includes(p.id))]].map(([label,items])=>`<section><h3>${label}</h3><div class="theme-grid">${items.map(p=>`<button type="button" data-theme-id="${p.id}" aria-pressed="false"><span class="theme-chip" style="background:${esc(p.vars.bg)};border-color:${esc(p.vars.edge)}"><i style="background:${esc(p.vars.focus)}"></i><i style="background:${esc(p.vars.ink)}"></i></span><span>${esc(p.name)}</span></button>`).join('')}</div></section>`).join('')}</div><button type="button" class="theme-reset" data-theme-id="gold">Reset to Black Gold</button>`;
+ if(panel)panel.innerHTML=`<div class="theme-panel-head"><h2>Choose a theme</h2><button type="button" class="icon-button" data-theme-close aria-label="Close themes">×</button></div><p>The same forecasts, in your colors.</p><div class="theme-groups">${[['Modern · light',PALETTES.filter(p=>MODERN.includes(p.id)&&p.mode==='light')],['Modern · dark',PALETTES.filter(p=>MODERN.includes(p.id)&&p.mode==='dark')],['Japanese-inspired',PALETTES.filter(p=>JAPANESE.includes(p.id))],['Original collection',PALETTES.filter(p=>!JAPANESE.includes(p.id)&&!MODERN.includes(p.id))]].map(([label,items])=>`<section><h3>${label}</h3><div class="theme-grid">${items.map(p=>`<button type="button" data-theme-id="${p.id}" aria-pressed="false"><span class="theme-chip" style="background:${esc(p.vars.bg)};border-color:${esc(p.vars.edge)}"><i style="background:${esc(p.vars.focus)}"></i><i style="background:${esc(p.vars.ink)}"></i></span><span>${esc(p.name)}</span></button>`).join('')}</div></section>`).join('')}</div><button type="button" class="theme-reset" data-theme-id="gold">Reset to Black Gold</button>`;
  chosen=initialId(location.search,storage);apply(chosen,{persist:false,link:false});
  button?.addEventListener('click',()=>{if(!panel)return;panel.hidden=!panel.hidden;button.setAttribute('aria-expanded',String(!panel.hidden));if(!panel.hidden)panel.querySelector('[data-theme-id="'+chosen+'"]')?.focus();});
  panel?.addEventListener('click',event=>{const choice=event.target.closest('[data-theme-id]');if(choice)apply(choice.dataset.themeId);if(event.target.closest('[data-theme-close]')){close();button?.focus();}});
