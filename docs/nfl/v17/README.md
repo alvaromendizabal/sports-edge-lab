@@ -2,6 +2,16 @@
 
 [Week 14](https://nfl.janusforecast.com/#tab=sunday) · [Game desk](https://nfl.janusforecast.com/#tab=desk) · [Porcelain](https://nfl.janusforecast.com/?theme=porcelain) · [Offline edition](Janus-NFL-V17.html)
 
+## Challenger tests and Sunday replay
+
+[Matched tests](https://nfl.janusforecast.com/#tab=records&track=tests&market=total&source=kalshi&cutoff=T5M&basis=causal&design=native) · [2026 CSV](challenger-tests.csv) · [2024–25 validation CSV](challenger-validation.csv) · [All games](all-games/)
+
+December 13, 2026. The third R218 return verified 50,633 of 65,480 jobs with no failures. The original five ranks held. Separately, 144 new origin fits cover XGBoost, CatBoost, LightGBM, TensorFlow, PyTorch, Ridge, Random Forest and Extra Trees. Another 786 fits cover 102 scikit-learn configurations including weekly policies and regressors. The test export has 17,600 model and panel comparisons. These reuse games across cutoffs and markets.
+
+Seasons 2024 and 2025 receive equal weight for model selection. Model fitting uses earlier seasons. The 2026 results are retrospective tests. Matched accuracy compares the same graded games against a saved leader and market control. The strict columns require inputs and quotes by the deadline. They do not certify a forward issue. Morning previews came after the ranking deadlines. Weekly models can lack timely markets. A named fallback uses past scores where indicated. The control is omitted whenever the model is missing. Blends, stacking, ablations, reversed policies and calibration have their own rows. Lower Brier loss measures probability quality. It does not establish a higher hit rate.
+
+Sunday and Monday night previews were recomputed at 3:36 PM Pacific using observed Kalshi prices and the last available DraftKings and FanDuel prices reported by the linked aggregators. Aggregator update times may differ from exchange trades. The snapshot covers 955 of 1,000 ranking slots. Earlier pregame calls are unchanged. No additional signed forecasts or promotions are claimed.
+
 ## Model accuracy through the 10 AM games
 
 [All 500 updated records](week14-model-accuracy.csv) · [Game desk](https://nfl.janusforecast.com/#tab=desk&week=REG-14&game=2026_14_PIT_JAX&source=kalshi&market=total&cutoff=T5M&basis=causal&design=native&record=0)
