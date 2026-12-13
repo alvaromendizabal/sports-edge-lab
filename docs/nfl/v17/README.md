@@ -2,6 +2,14 @@
 
 [Week 14](https://nfl.janusforecast.com/#tab=sunday) · [Game desk](https://nfl.janusforecast.com/#tab=desk) · [Porcelain](https://nfl.janusforecast.com/?theme=porcelain) · [Offline edition](Janus-NFL-V17.html)
 
+## Model accuracy through the 10 AM games
+
+[All 500 updated records](week14-model-accuracy.csv) · [Game desk](https://nfl.janusforecast.com/#tab=desk&week=REG-14&game=2026_14_PIT_JAX&source=kalshi&market=total&cutoff=T5M&basis=causal&design=native&record=0)
+
+The updated replay combines each selected model’s own previous record with its available pregame calls for nine newly finished games. Match by model ID, source, market, winner design and ranking time. Of 4,500 morning slots, 4,120 had a call. Each missing slot excludes the control as well. The 90 control sides were reconstructed from the same two-sided prices. The control takes the lower gross payout, breaking equal prices by Kalshi NO or by sportsbook home or Under. Morning results use final scores at the saved main lines.
+
+The calls were calculated at 9:59:51 AM Pacific, after every ranking deadline. The updated replay is descriptive and does not qualify as a by-deadline or independently verified result. The original ranks, signed-issue record, archive statistics, weekly elections and Circa are preserved. The Records tab separates the morning games, season replay and the original archive. The team history beside each matchup still uses only earlier results known at its forecast time.
+
 ## Week 14 · Sunday morning finals and night games
 
 Sunday, December 13 · 2:47 PM Pacific. The [Week 14 board](https://nfl.janusforecast.com/#tab=sunday) shows all nine 10 AM finals, Sunday night in Green Bay and Monday night in Jacksonville. Select a market to open its five Game desk calls. Switch the source and ranking time in All picks.
