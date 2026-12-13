@@ -13,3 +13,17 @@
 
 /* Exact Cutback #53 paths inherit the selected palette; no raster/filter. */
 .janus-mark{display:block;height:auto;aspect-ratio:1;fill:currentColor;color:var(--janus-logo-foreground,#F5C66D);background:var(--janus-logo-background,#111113);border-radius:8px;filter:none;flex:0 0 auto;print-color-adjust:exact;-webkit-print-color-adjust:exact}.janus-mark path{fill:currentColor;stroke:none}
+
+/* Public across-cutoff comparison. Uses existing theme variables and layout. */
+.review-controls{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 16px}
+.review-controls button{min-height:40px;white-space:normal}
+.across-disclosure{padding:14px 16px;border:1px solid var(--edge);border-radius:var(--radius);background:var(--surface);font-size:.78rem;line-height:1.7;margin:0 0 20px;overflow-wrap:anywhere}
+.across-population{font-size:.68rem;line-height:1.6;color:var(--muted);margin:12px 0}
+.across-ranking-card .ranking-numbers{flex-wrap:wrap}
+.across-inspect{display:block;min-height:40px;margin-top:8px;text-align:left;white-space:normal;overflow-wrap:anywhere;max-width:100%}
+.across-exclusions{font-size:.69rem;line-height:1.65;color:var(--muted);margin-top:15px;overflow-wrap:anywhere}
+.across-exclusions summary{min-height:36px;cursor:pointer}
+.across-exclusions ul{padding-left:18px;margin:8px 0 0}
+.across-exclusions li{margin-bottom:7px}
+.across-footnote{max-width:100%;font-size:.71rem;line-height:1.75;color:var(--muted);margin:17px 0 0;overflow-wrap:anywhere}
+@media(max-width:440px){.review-controls{display:grid;grid-template-columns:1fr}.review-controls button{width:100%}.across-disclosure{padding:12px}.across-ranking-card .ranking-head{align-items:flex-start;flex-wrap:wrap}}

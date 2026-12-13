@@ -21,3 +21,10 @@ BRK/BKN and PHO/PHX resolve through the supplied 2026–27 registry scope. Unkno
 All 1,231 fixtures, 25 week shards and 913 exact-policy history shards remain unchanged. The scientific SHA-256 is `c92c468a3641ef8a3e0450c6031de16f59232cf4498525694e22137cb31f4624`; the history digest is `0e4b7c55bedd18d382b776161294a9032659e06179918fbca0f6a499f10b2397`.
 
 The same app and registry changes are included in the standalone offline edition. Existing scientific and original-issue limitations remain in force. This preparation alone does not prove that any website was published.
+
+
+## 2026-12-13 UTC · Across-cutoff interface review
+
+Added a descriptive top-five view of the published model–cutoff records, with separate Spread, Total and Winner panels. Complete final-game coverage, explicit timing/evidence basis and contract-basis reconciliation are required; partial records stay in their cutoff views. Equal counts do not prove identical cross-cutoff targets, and the view does not promote an incumbent or add forward credit. The existing R1 scientific payload, own picks, model histories, 58 themes and Cutback identity are unchanged. Only the interface and its offline presentation derivatives were updated; this is not a new scientific qualification.
+
+The interface also retains the concurrent portable section-link repair. Zero-graded preview records have an explicit gap label; eligible counts and ranked records are unchanged. The standalone copy keeps local fragment navigation and explicit web links for optional report/download fallbacks.
