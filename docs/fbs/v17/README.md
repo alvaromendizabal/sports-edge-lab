@@ -1,22 +1,22 @@
 # Janus Forecast · FBS Game Center
 
-[Open the live Game Center](https://cfb.janusforecast.com/) · [Open the matching GitHub edition](index.html) · [Download the verified offline edition](https://cfb.janusforecast.com/offline/cutback53-20261212/index.html)
+[Open the live Game Center](https://cfb.janusforecast.com/) · [Open the matching GitHub edition](index.html) · [Download the verified offline edition](https://cfb.janusforecast.com/offline/cutback53-r2-20261212/index.html)
 
 The root page retains the verified **V193** predictions captured on December 11, 2026 at 2:12 PM PST. Its original V16 selection definitions, source clocks and missing-evidence states remain explicit. The [prepared V194 edition](editions/v194-prepared-20261212/index.html) is a separate dated view. A presentation update does not refresh prices, fit models or create a forecast issue.
 
 The Game Center uses the supplied **Cutback #53** mark and **62 themes**: the original 50 palettes, including the 12 Japanese-inspired choices, plus six new light and six new dark palettes. **Black Gold** defaults to `#111113` with accent `#F5C66D`. Logo and favicon colors follow the selected theme. Both team marks and version-specific model histories retain their source identities.
 
-All ten cutoff controls remain available, with five independent ranked policy choices where supported. The interface counts actual own calls separately from ranked policy slots and keeps missing-call cards visible.
+All ten cutoff controls remain available, with five independent ranked policy choices where supported. The interface counts actual own calls separately from ranked policy slots and keeps missing-call cards available. **All five** shows the ranked list, **Pinned model** isolates the exact chosen policy, and **Split comparison** shows the selected pair. Returning from team history restores all five. An unavailable policy or own call remains explicit.
 
-## Offline edition · December 12, 2026
+## Offline edition · revision 2 · December 12, 2026
 
-The [new offline explanation and manifest](offline/cutback53-20261212/README.md) identify the retained V193 data with the updated presentation. Five immutable parts are hosted on the FBS Site; the downloader verifies every part and the complete ZIP before saving.
+The [revision 2 explanation and manifest](offline/cutback53-r2-20261212/README.md) identify the retained V193 data with the corrected model-mode display. The downloader reuses the original five immutable parts and a small data-only COPY/INSERT update. It verifies every part, the complete original ZIP, the update, and the complete revision 2 ZIP before saving.
 
 - Public prediction data SHA-256: `d4771e6e73e18017607ee51a750766e5757329b483fa8ec73f9ea3dc1250fc90`.
-- New offline ZIP SHA-256: `c13b340b67c08e5c243bcbd91cc0c30e2666cc020949ef1d4b91976e64a23fa2`, **86,417,783 bytes**.
+- New offline ZIP SHA-256: `106fa4b82358f6621988d670e491b6515675a2410adb5f86ee5326de671b1da2`, **86,417,944 bytes**.
 - All **747 embedded resources**, containing **87,841,349 decoded bytes**, retain their original identities. Saved data, histories, team assets and dated status records are preserved.
-- Actual offline renderer checks passed for all 62 palette icons, default/persistence/reset, own-call counts, timeout behavior and every embedded resource through file-mode transport with zero network requests. A real browser file-origin visual check remains unclaimed.
+- Actual offline renderer checks passed for all 62 palette icons, default/persistence/reset, own-call counts, model-mode isolation, timeout behavior and every embedded resource through file-mode transport with zero network requests. A real browser file-origin visual check remains unclaimed.
 
-The [December 11 offline archive](offline/status-20261211/README.md) and older R9 repository ZIP remain immutable historical presentations. The earlier R3 HTML SHA-256 was `3b6fc0f43f0c46c3477d91faa08063c3aff3a34704002246e7ccbe311fc794b3`; it is preserved as dated provenance, not the identity of the current presentation.
+The [original Cutback presentation](offline/cutback53-20261212/README.md), [December 11 offline archive](offline/status-20261211/README.md) and older R9 repository ZIP remain immutable historical presentations. The earlier R3 HTML SHA-256 was `3b6fc0f43f0c46c3477d91faa08063c3aff3a34704002246e7ccbe311fc794b3`; it is preserved as dated provenance, not the identity of the current presentation.
 
 Read the [dated publication status](status/README.md) and [machine-readable status](status/latest.json) in their recorded historical context. The owner alone launches production main.
