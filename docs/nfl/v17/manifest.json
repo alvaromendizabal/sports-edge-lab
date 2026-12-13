@@ -20,13 +20,13 @@
   "v17_graded_panels": 200,
   "v17_roles": 1000,
   "v17_full_top_five": 200,
-  "offline_sha256": "84cd8aee53a067b192a8d0672b12ded6a3834d96090d063c9c90e91ab042735f",
+  "offline_sha256": "9f2f3db0d9c09b6d66463bc2749c1eab740bd15dd020c6a11b45d976fb2a42f7",
   "files": {
     "nfl17-0.js": "1a832a8abacac57b7c8d06a6cd257174206180ff6c04b02bff902afa70c26703",
     "nfl17-1.js": "512c055950e4c3aa1ea95112967037cef0c8150c6f1b4ba6223cc0e9b0e801b6",
     "nfl17-marks.js": "12ae015cab3035384bff942c2f603b1a2ffc95d63c843ceb275def56c06f6bfc",
-    "nfl17-offline.js": "0ef88cb1c78518bb1136ca5d9a9ab52472a5a56033b68600d283c878241e52f9",
-    "index.html": "bfdefbc64331139da743f3e7d0f843350d610b295f97e51955b7a9fc4ee8d9a8"
+    "nfl17-offline.js": "7d3299abe5663b9d1cfc09b7fa5b1750af5e991b570805621c1f9b8aceff21e3",
+    "index.html": "100e24c491218ad54a8d1feaf970ea87b007b7f7fb32cd8f797aca1b7b5b08f2"
   },
   "protocol_revision": "1bd49bdf6fe328c93bda5e6df5c85d31bd963dcf",
   "destination": "https://nfl.janusforecast.com/",
@@ -192,7 +192,7 @@
     "team_themes": 96
   },
   "supplements": {
-    "Janus-NFL-V17.html": "84cd8aee53a067b192a8d0672b12ded6a3834d96090d063c9c90e91ab042735f",
+    "Janus-NFL-V17.html": "9f2f3db0d9c09b6d66463bc2749c1eab740bd15dd020c6a11b45d976fb2a42f7",
     "README.md": "f85249240ac1c09fc0ba9cbfa84a46bec180220f9386ac88055f41993077b1aa",
     "exceptions.csv.gz": "30b01e47eebe14ec5781bd85ffb5fe7335387419d524aa64fd3dafea7f363566",
     "forest-pairs.csv": "438a0c2d7a86fd174c25f4b4f962740c49d34159974b6d9fe42730ec9b39f0bb",
@@ -309,11 +309,11 @@
     "nfl17-0.js": 441723,
     "nfl17-1.js": 441727,
     "nfl17-marks.js": 327332,
-    "nfl17-offline.js": 160395,
-    "index.html": 432951
+    "nfl17-offline.js": 160579,
+    "index.html": 433445
   },
   "interface": "Janus Game Center · Sunday 9 and club uniforms",
-  "ui_prepared_utc": "2026-12-13T05:54:53+00:00",
+  "ui_prepared_utc": "2026-12-13T06:04:32+00:00",
   "preview_update": {
     "generated_utc": "2026-12-13T05:35:06.203287+00:00",
     "observed_through": "2026-12-12T07:39:00.024963Z",
@@ -322,8 +322,8 @@
     "v17_signed": 0,
     "sunday_2026_12_13": 9
   },
-  "ui_prepared_pacific": "2026-12-12T21:54:53-08:00",
-  "display_revision": "20261212-r216-club-kits",
+  "ui_prepared_pacific": "2026-12-12T22:04:32-08:00",
+  "display_revision": "20261212-r216-club-kits-mobile",
   "previous_display": {
     "site_version": 215,
     "index_sha256": "0b256ebc9f20d46b556fd8a4862fdd68b62c45eb57232da263f0de893c754386",
