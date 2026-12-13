@@ -20,13 +20,13 @@
   "v17_graded_panels": 200,
   "v17_roles": 1000,
   "v17_full_top_five": 200,
-  "offline_sha256": "8137f070b140cb03653eb08aa82725ee7031d410a739188cc593e14842aea2e5",
+  "offline_sha256": "dcd4042acec5080a78cbac4f71bc3f34468e53fc0645ca289f3e28d6f8c4eefa",
   "files": {
     "nfl17-0.js": "c390c1ae03e3bbf69e9f07a78c6fb4073f0a714cca0a66a822e3ee8884f78d3a",
     "nfl17-1.js": "dffe7e85d9059556b42729e159a03c2e86a6a7cfa1c15ef78dc57043c99f1913",
     "nfl17-marks.js": "12ae015cab3035384bff942c2f603b1a2ffc95d63c843ceb275def56c06f6bfc",
-    "nfl17-offline.js": "1bbc1d41ce969d1db38c792315325ff3cad2139854010882dba964a0e9600893",
-    "index.html": "eb1a073a1eba9d2cb5101c5696a2f6a5289a5692fe35ea9cf158b2ab401ed84d"
+    "nfl17-offline.js": "564f467846523b2b84f9497126c8ceea141e4ee4dd3d12a23790442d128778ef",
+    "index.html": "c95f4961b8f56cf8028f3307f730996b30bf2b5a4672557c5392b1c3c44297fc"
   },
   "protocol_revision": "1bd49bdf6fe328c93bda5e6df5c85d31bd963dcf",
   "destination": "https://nfl.janusforecast.com/",
@@ -216,10 +216,16 @@
       "fit_count",
       "reused_fits",
       "new_fits"
-    ]
+    ],
+    "single_page_delivery": {
+      "embedded_data": true,
+      "embedded_team_marks": true,
+      "embedded_export": true,
+      "external_startup_scripts": 0
+    }
   },
   "supplements": {
-    "Janus-NFL-V17.html": "8137f070b140cb03653eb08aa82725ee7031d410a739188cc593e14842aea2e5",
+    "Janus-NFL-V17.html": "dcd4042acec5080a78cbac4f71bc3f34468e53fc0645ca289f3e28d6f8c4eefa",
     "README.md": "aa7d864cd092cecbdfb48b37698bf0d342b154413331cc480502c3778c250a4b",
     "exceptions.csv.gz": "30b01e47eebe14ec5781bd85ffb5fe7335387419d524aa64fd3dafea7f363566",
     "forest-pairs.csv": "438a0c2d7a86fd174c25f4b4f962740c49d34159974b6d9fe42730ec9b39f0bb",
@@ -336,11 +342,11 @@
     "nfl17-0.js": 442703,
     "nfl17-1.js": 442703,
     "nfl17-marks.js": 327332,
-    "nfl17-offline.js": 192355,
-    "index.html": 566233
+    "nfl17-offline.js": 192627,
+    "index.html": 1972292
   },
   "interface": "Janus Game Center · R217 matched rankings and Week 14 pregame snapshots · Black Gold koi",
-  "ui_prepared_utc": "2026-12-13T19:51:46Z",
+  "ui_prepared_utc": "2026-12-13T20:05:19Z",
   "preview_update": {
     "generated_utc": "2026-12-13T19:46:16.081558+00:00",
     "observed_through": "2026-12-12T07:39:00.024963Z",
@@ -350,13 +356,13 @@
     "sunday_2026_12_13": 9,
     "calculated_after_kickoff": 1800
   },
-  "ui_prepared_pacific": "2026-12-13T11:51:46-08:00",
-  "display_revision": "20261213-r217-koi-195146",
+  "ui_prepared_pacific": "2026-12-13T12:05:19-08:00",
+  "display_revision": "20261213-r217-single-200519",
   "previous_display": {
-    "site_version": 223,
-    "index_sha256": "f14cb911a2ebf67a5acf3d8cef2dc6c844131238fe143603990df589738a83f4",
-    "data_sha256": "897eea4761cf5aa4e19a972b1c98823c8e5ed531f4370c62d971db09879a03b9",
-    "source_commit": "9935b088ecf138e49fc13540600b3f94d3f95964"
+    "site_version": 224,
+    "index_sha256": "eb1a073a1eba9d2cb5101c5696a2f6a5289a5692fe35ea9cf158b2ab401ed84d",
+    "data_sha256": "e923bfd041991143f8a8214b24b2dcb3cac091adfe9970d2f79826ecd7ff8550",
+    "source_commit": "b4b9f8cc5a8e759577d0f7f4837e4e3456821354"
   },
   "leader_refresh": {
     "built_utc": "2026-12-13T18:04:39Z",
