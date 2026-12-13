@@ -4,6 +4,7 @@ Use this on each sport’s own release. Record **pass**, **failed**, **blocked**
 
 | Gate | Evidence required | What must fail |
 | --- | --- | --- |
+| [Accuracy priorities](accuracy-priorities.md) | Report spread and total progress independently at 66.9% then 70%, with denominators, matched controls, selection status and unrounded evidence | Tied or lower score billed as an improvement, winner milestone, pooled markets, threshold crossed only by rounding, missing grades counted as correct, or an incomplete search presented as final |
 | Custody | Latest signed production, later partials, qualified package, current public edition and failure journal identified separately | An older handoff overwriting a newer return or a qualification advancing production |
 | Population | Official unique game ledger, all future slots, postseason, ten times, three questions, four sources, 120 source rows per fixture | Lost games, one duplicate counted as two, guessed start time or unmatched source silently dropped |
 | Timing | For each time test exact, earlier, later-nearer, equidistant, missing, old, withdrawn, early start, changed schedule and DST | A positive offset receiving earlier credit, two fifteen-minute tabs or hindsight assigned to a pending time |
