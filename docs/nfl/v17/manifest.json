@@ -20,13 +20,13 @@
   "v17_graded_panels": 200,
   "v17_roles": 1000,
   "v17_full_top_five": 200,
-  "offline_sha256": "8217bd17279062f6534355eee5da517ffb60f3bb946612312e4a4350d3854749",
+  "offline_sha256": "c2ed4943357406b9e0ea4ba86f3a7144dee8bcf280842960ced3d3bfd8691b2c",
   "files": {
     "nfl17-0.js": "c390c1ae03e3bbf69e9f07a78c6fb4073f0a714cca0a66a822e3ee8884f78d3a",
     "nfl17-1.js": "dffe7e85d9059556b42729e159a03c2e86a6a7cfa1c15ef78dc57043c99f1913",
     "nfl17-marks.js": "12ae015cab3035384bff942c2f603b1a2ffc95d63c843ceb275def56c06f6bfc",
-    "nfl17-offline.js": "15d0084bb6ba5d37f7f70e4c252837ab25771ff90beaf88ff669eef4b2f3beba",
-    "index.html": "85787b9067ad0585d1c20662e835c48fc92397650e5221f7bfde3de1db930034"
+    "nfl17-offline.js": "73c8d1301810285137a8a20dc62c8d192b5a90ac4c401b632fd452e4e6002676",
+    "index.html": "0ce8c14018f8b81ddba5e92aa9212ea6bcab013e2ebd25e654b283e0b3be4ccd"
   },
   "protocol_revision": "1bd49bdf6fe328c93bda5e6df5c85d31bd963dcf",
   "destination": "https://nfl.janusforecast.com/",
@@ -589,11 +589,25 @@
       "signed_issues": 0,
       "archive_changed": false,
       "description": "Pregame calls computed after the selected ranking cutoff. Grades apply to the saved line only."
+    },
+    "week14_model_accuracy": {
+      "archive_finals": 194,
+      "added_finals": 9,
+      "replay_finals": 203,
+      "role_records": 500,
+      "panel_count": 100,
+      "matched_control_pairs": 90,
+      "added_grades": 4120,
+      "missing": 380,
+      "held_ranks": true,
+      "independent_issues": 0,
+      "basis": "Archived records plus available late pregame previews, matched separately by model and line.",
+      "export": "week14-model-accuracy.csv"
     }
   },
   "supplements": {
-    "Janus-NFL-V17.html": "8217bd17279062f6534355eee5da517ffb60f3bb946612312e4a4350d3854749",
-    "README.md": "ea0250ae6ca69d091c1ffb5111fddd156227918be9793d5654fe093ceb43697c",
+    "Janus-NFL-V17.html": "c2ed4943357406b9e0ea4ba86f3a7144dee8bcf280842960ced3d3bfd8691b2c",
+    "README.md": "c56656d34ac84a60572bf1c05178e6b305751ec5c22e174d82740d553ba1b294",
     "exceptions.csv.gz": "30b01e47eebe14ec5781bd85ffb5fe7335387419d524aa64fd3dafea7f363566",
     "forest-pairs.csv": "438a0c2d7a86fd174c25f4b4f962740c49d34159974b6d9fe42730ec9b39f0bb",
     "forest-study.md": "595e6ea29c77e028cef5cb757044c4c1a7ce5049ceb3e92642743c261ddf3418",
@@ -611,7 +625,8 @@
     "held-qualification.csv": "f72b2c583170541fa7b26d4dab1663f04a2b72d604c592d9857dba3158d9c95b",
     "held-qualification.jsonl": "b804f51b3267de5af35c9d679e51b40bd8c25573925d67d12e184810835f5635",
     "Janus-53-Cutback.svg": "ffb8adef61b7465bfde5792cd8572f60edae55c8a09ec5cc3bb18f533d507e91",
-    "team-records.csv.gz": "fbefa41517187422bc78596c5cdb61dc10afe5961b4f9be6e61423cc271c8b1b"
+    "team-records.csv.gz": "fbefa41517187422bc78596c5cdb61dc10afe5961b4f9be6e61423cc271c8b1b",
+    "week14-model-accuracy.csv": "81faad37c2bbda93abe2950a68abe78eddc6a2309a9f0da30b0c5d2d742bd305"
   },
   "suite_panels": 200,
   "suite_estimators": [
@@ -709,11 +724,12 @@
     "nfl17-0.js": 442703,
     "nfl17-1.js": 442703,
     "nfl17-marks.js": 327332,
-    "nfl17-offline.js": 195227,
-    "index.html": 2001782
+    "nfl17-offline.js": 200135,
+    "index.html": 2028710,
+    "week14-model-accuracy.csv": 142770
   },
-  "interface": "Janus Game Center · Porcelain · Week 14 results and night games",
-  "ui_prepared_utc": "2026-12-13T22:50:30Z",
+  "interface": "Janus Game Center · Week 14 model accuracy",
+  "ui_prepared_utc": "2026-12-13T23:00:22Z",
   "preview_update": {
     "generated_utc": "2026-12-13T19:46:16.081558+00:00",
     "observed_through": "2026-12-12T07:39:00.024963Z",
@@ -723,13 +739,13 @@
     "sunday_2026_12_13": 9,
     "calculated_after_kickoff": 1800
   },
-  "ui_prepared_pacific": "2026-12-13T14:50:30-08:00",
-  "display_revision": "20261213-r218-week14-225030",
+  "ui_prepared_pacific": "2026-12-13T15:00:22-08:00",
+  "display_revision": "20261213-r218-accuracy-230022",
   "previous_display": {
-    "site_version": 229,
-    "index_sha256": "dd8ef01e38dd4e7938f428ee24db0d9186914e0e0aab499e1d9a2cc368bb8a84",
+    "site_version": 230,
+    "index_sha256": "85787b9067ad0585d1c20662e835c48fc92397650e5221f7bfde3de1db930034",
     "data_sha256": "e923bfd041991143f8a8214b24b2dcb3cac091adfe9970d2f79826ecd7ff8550",
-    "source_commit": "35087e287b9721919465e0f0e9bf63003de840cc"
+    "source_commit": "3bd734879ca79486b5d780afcdb1e7eefc12c424"
   },
   "leader_refresh": {
     "built_utc": "2026-12-13T22:47:42.515397+00:00",
