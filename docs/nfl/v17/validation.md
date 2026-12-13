@@ -1,5 +1,30 @@
 # NFL validation design
 
+## R217 chronological checks
+
+We used earlier seasons to fit each model, then held out 2024 and 2025 in sequence. Each season contributed half the selection score. Giving 2025 weights of 60%, 70%, 80% and 90% changed the leading historical selection in both markets without refitting. We kept the original weighting. The historical checks use weekly reference lines. The 2026 exchange and sportsbook replays use separate evidence.
+
+Of 285 scheduled games in each held season, 254 had the required weekly timestamps. The 31 missing per season include all 13 postseason games. Pushes further reduce each market's graded count. The new joint-score study tested 1,023 of 1,023 nonempty combinations of ten available feature groups, including single groups and leave-one-out comparisons. This covers the registered groups only. It excludes unverified weather and personnel releases.
+
+| Historical screen | 2024 | 2025 |
+| --- | ---: | ---: |
+| Selected spread model | 147/250 | 139/251 |
+| Selected total model | 149/248 | 142/254 |
+| Spread with shuffled outcome labels, control A | 124/250 | 120/251 |
+| Spread with shuffled outcome labels, control B | 125/250 | 120/251 |
+| Total with shuffled outcome labels, control A | 125/248 | 122/254 |
+| Total with shuffled outcome labels, control B | 123/248 | 125/254 |
+
+The controls could not enter selection. The selected figures are subject to search bias. We resampled weeks together for paired uncertainty. The intervals in [matched results](matched.csv) do not adjust for the search.
+
+### Search and replay
+
+R217 verified and reused 52,773 historical jobs covering 263,865 fits, along with 831 base fits. It checked all 63 registered recombinations covering 390 model and market pairs. The new study completed 4,094 jobs across five chronological origins, or 20,470 fits including two shuffled-label jobs. The run compared 13,850,080 model and panel combinations. That figure counts repeated evaluations.
+
+All 260 panels retained the full schedule of 285 slots, including 13 postseason placeholders. The 200 graded panels supported five ranks each. We reconciled 189,710 graded calls including 37,942 first-ranked calls. First-ranked calls matched R216. The 120 supplemental price comparisons remained separate from the 200 supported panels and 60 unavailable panels. Eleven of the 272 assigned 2026 games lack eligible weekly and market feature timestamps.
+
+## Earlier validation studies
+
 [Review the expanded comparison](held-comparison.md) · [All 65 policies](held-comparison.csv) · [2026 replay by estimator](sklearn-models.csv)
 
 The two earlier seasons determine the historical comparison. The current-season leaderboard ranks a separate, retrospective search. The fixed control in the earlier study uses prior-season scoring. The current-season control uses the shorter payout on the identical market.

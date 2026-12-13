@@ -1,10 +1,10 @@
 {
   "sport": "NFL",
   "season": 2026,
-  "edition": "NFL-V17-R216",
-  "data_sha256": "897eea4761cf5aa4e19a972b1c98823c8e5ed531f4370c62d971db09879a03b9",
-  "generated_utc": "2026-12-13T05:35:06.203287+00:00",
-  "generated_pacific": "2026-12-12T21:35:06-08:00",
+  "edition": "NFL-V17-R217",
+  "data_sha256": "e923bfd041991143f8a8214b24b2dcb3cac091adfe9970d2f79826ecd7ff8550",
+  "generated_utc": "2026-12-13T19:46:16.081558+00:00",
+  "generated_pacific": "2026-12-13T11:46:16-08:00",
   "data_as_of_utc": "2026-12-12T07:39:00.024963Z",
   "data_as_of_pacific": "2026-12-11T23:39:00-08:00",
   "v16_as_of_utc": "2026-12-11T17:36:55.084029Z",
@@ -20,25 +20,25 @@
   "v17_graded_panels": 200,
   "v17_roles": 1000,
   "v17_full_top_five": 200,
-  "offline_sha256": "b2137922c6ba68a03b2ee187b780e0ffb30aff8c95700875369de8c9641567c0",
+  "offline_sha256": "8137f070b140cb03653eb08aa82725ee7031d410a739188cc593e14842aea2e5",
   "files": {
-    "nfl17-0.js": "1a832a8abacac57b7c8d06a6cd257174206180ff6c04b02bff902afa70c26703",
-    "nfl17-1.js": "512c055950e4c3aa1ea95112967037cef0c8150c6f1b4ba6223cc0e9b0e801b6",
+    "nfl17-0.js": "c390c1ae03e3bbf69e9f07a78c6fb4073f0a714cca0a66a822e3ee8884f78d3a",
+    "nfl17-1.js": "dffe7e85d9059556b42729e159a03c2e86a6a7cfa1c15ef78dc57043c99f1913",
     "nfl17-marks.js": "12ae015cab3035384bff942c2f603b1a2ffc95d63c843ceb275def56c06f6bfc",
-    "nfl17-offline.js": "9190f4e7062ddc87a9ea9f1177dd9a30a21cfb96de56f15d739e0a1e67177c74",
-    "index.html": "f14cb911a2ebf67a5acf3d8cef2dc6c844131238fe143603990df589738a83f4"
+    "nfl17-offline.js": "1bbc1d41ce969d1db38c792315325ff3cad2139854010882dba964a0e9600893",
+    "index.html": "eb1a073a1eba9d2cb5101c5696a2f6a5289a5692fe35ea9cf158b2ab401ed84d"
   },
   "protocol_revision": "1bd49bdf6fe328c93bda5e6df5c85d31bd963dcf",
   "destination": "https://nfl.janusforecast.com/",
   "github": "docs/nfl/v17/",
   "status": "Partial evidence · 0 independent V17 grades",
   "checks": {
-    "policy_evaluations": 13836820,
+    "policy_evaluations": 13850080,
     "independent_targets": 74100,
     "unverified_us_panels": 60,
     "fit_count": 831,
     "reused_fits": 831,
-    "actual_workers": 160,
+    "actual_workers": 168,
     "scoreable_panels": 200,
     "matched_panel_targets": 37942,
     "selected_switches": 1000,
@@ -59,8 +59,8 @@
     "japanese_inspired": 12,
     "interface_checks": "Hosted and offline model switches, original koi source, theme colors, icon bindings and persistence.",
     "new_fits": 0,
-    "matched_replay_cpu_seconds": 236.142,
-    "matched_replay_seconds": 6.003,
+    "matched_replay_cpu_seconds": 287.875,
+    "matched_replay_seconds": 6.444,
     "matched_replay_failures": 0,
     "v16_control_recovery": {
       "calls": 25060,
@@ -153,7 +153,7 @@
       "clubs": 32,
       "panels": 228,
       "model_selections": 1140,
-      "model_ids": 215,
+      "model_ids": 217,
       "records": 36480,
       "graded_calls": 214770,
       "team_grades": 429540,
@@ -165,8 +165,8 @@
     "origin_grid": {
       "jobs": 52773,
       "completed": 52773,
-      "new": 13773,
-      "reused": 39000,
+      "new": 0,
+      "reused": 52773,
       "failed": 0,
       "deferred": 0,
       "origins": 5,
@@ -194,29 +194,51 @@
       "modern": 32,
       "classic": 32,
       "white": 32
-    }
+    },
+    "r217_chronological": {
+      "completed": 4094,
+      "fits": 20470,
+      "new": 4094,
+      "reused": 0,
+      "failed": 0,
+      "deferred": 0,
+      "tested_masks": 1023,
+      "possible_masks": 1023,
+      "controls_completed": 2
+    },
+    "r217_rank_changes": {
+      "changed_positions": 9,
+      "changed_panels": 4,
+      "changed_leaders": 0,
+      "unchanged_first_ranked_grades": 37942
+    },
+    "base_fit_counts_only": [
+      "fit_count",
+      "reused_fits",
+      "new_fits"
+    ]
   },
   "supplements": {
-    "Janus-NFL-V17.html": "b2137922c6ba68a03b2ee187b780e0ffb30aff8c95700875369de8c9641567c0",
-    "README.md": "bc155446cceb24e1201ea1cf454c4229b03d467065281053fb13183a4e41b410",
+    "Janus-NFL-V17.html": "8137f070b140cb03653eb08aa82725ee7031d410a739188cc593e14842aea2e5",
+    "README.md": "aa7d864cd092cecbdfb48b37698bf0d342b154413331cc480502c3778c250a4b",
     "exceptions.csv.gz": "30b01e47eebe14ec5781bd85ffb5fe7335387419d524aa64fd3dafea7f363566",
     "forest-pairs.csv": "438a0c2d7a86fd174c25f4b4f962740c49d34159974b6d9fe42730ec9b39f0bb",
     "forest-study.md": "595e6ea29c77e028cef5cb757044c4c1a7ce5049ceb3e92642743c261ddf3418",
     "held-73.csv": "0d9b4bf74572c105413419392bc2c4fba71a3267c654f8453334175d0aa64fe4",
     "held-comparison.csv": "56b94fd66748a9df62b8a33bdfaf24ee4fa8a99aa18f26452bc5d658f1a60835",
     "held-comparison.md": "e8648a39bcfd7e67d6dcc6a3aae5e51e36a4026f04e9abe2d0a2517f2c1aee01",
-    "matched.csv": "12a557175b1823b1b434fd7504fd280c2ff0be5595c2e08e1f9be98aa949b181",
+    "matched.csv": "e34f82f92ff37efdbd667fe5c7f3e3049eaca0503efdb1b45c55716b3277b2b1",
     "sklearn-models.csv": "97d69d2f1bbffafb6eebd7fa98ce70252fc67afd5aba6689aa420bca33275241",
-    "study-register.jsonl": "5d8bf7c848014d775bad6d91b055480d724697468e4bd02f8f05c62eb0005761",
+    "study-register.jsonl": "a57b6a236b2ce41c9b7f099cb47a6e1eb042717b1ccc2b5e8a318ad6acf2e12d",
     "team-assets.json": "9819900c78ebfd24f7c853dd9ba4b04c05dfd3fd012f17efacc4c5effc37909b",
-    "top-five.csv": "86a3880c69e5857e9f066f6a265e925bd2b8a2eee5743255deae918af85947f2",
-    "validation.md": "d16944aa3061e58557eba374a1c811dc9896edbd55aea3735ffa7bb8cc7022d7",
+    "top-five.csv": "9fdb72fce30473edc168b23ab8ac1d1c3dcd3d9b8728c7e6b749c8185c8d01fc",
+    "validation.md": "a8dfe4950303d4057480a92f058b49d3f7860c046281205bfa74adffc207573e",
     "held-79.csv": "4c31ba1b503db6ffb0917c900de1f91da712b1278d746e38cb1d24ebd86cf321",
     "held-127.csv": "50ed00f75f1a12103234e4c9a0e8fd14f7a6e898d4c431e457ce39679f4d6213",
     "held-qualification.csv": "f72b2c583170541fa7b26d4dab1663f04a2b72d604c592d9857dba3158d9c95b",
     "held-qualification.jsonl": "b804f51b3267de5af35c9d679e51b40bd8c25573925d67d12e184810835f5635",
     "Janus-53-Cutback.svg": "ffb8adef61b7465bfde5792cd8572f60edae55c8a09ec5cc3bb18f533d507e91",
-    "team-records.csv.gz": "a40d93a3b99077465bf76a2c14a67ab3126637a44b5b6b5b75065f2210f9decb"
+    "team-records.csv.gz": "fbefa41517187422bc78596c5cdb61dc10afe5961b4f9be6e61423cc271c8b1b"
   },
   "suite_panels": 200,
   "suite_estimators": [
@@ -311,29 +333,30 @@
   "suite_rows": 17400,
   "source_revision": "1bd49bdf6fe328c93bda5e6df5c85d31bd963dcf",
   "bytes": {
-    "nfl17-0.js": 441723,
-    "nfl17-1.js": 441727,
+    "nfl17-0.js": 442703,
+    "nfl17-1.js": 442703,
     "nfl17-marks.js": 327332,
-    "nfl17-offline.js": 191999,
-    "index.html": 565553
+    "nfl17-offline.js": 192355,
+    "index.html": 566233
   },
-  "interface": "Janus Game Center · Week 14 repriced leaders and archived Sunday 9 · Black Gold koi",
-  "ui_prepared_utc": "2026-12-13T19:32:08Z",
+  "interface": "Janus Game Center · R217 matched rankings and Week 14 pregame snapshots · Black Gold koi",
+  "ui_prepared_utc": "2026-12-13T19:51:46Z",
   "preview_update": {
-    "generated_utc": "2026-12-13T05:35:06.203287+00:00",
+    "generated_utc": "2026-12-13T19:46:16.081558+00:00",
     "observed_through": "2026-12-12T07:39:00.024963Z",
     "preview_rows": 6618,
-    "calculated_late": 824,
+    "calculated_late": 2142,
     "v17_signed": 0,
-    "sunday_2026_12_13": 9
+    "sunday_2026_12_13": 9,
+    "calculated_after_kickoff": 1800
   },
-  "ui_prepared_pacific": "2026-12-13T11:32:08-08:00",
-  "display_revision": "20261213-r216-koi-193208",
+  "ui_prepared_pacific": "2026-12-13T11:51:46-08:00",
+  "display_revision": "20261213-r217-koi-195146",
   "previous_display": {
-    "site_version": 222,
-    "index_sha256": "ad2d2292889cf97782aeffb19525262e6e373ab6a3ce227fa367a763d0937fb8",
+    "site_version": 223,
+    "index_sha256": "f14cb911a2ebf67a5acf3d8cef2dc6c844131238fe143603990df589738a83f4",
     "data_sha256": "897eea4761cf5aa4e19a972b1c98823c8e5ed531f4370c62d971db09879a03b9",
-    "source_commit": "bfde6772c694f42ab7f343a726c635b4fba3b89d"
+    "source_commit": "9935b088ecf138e49fc13540600b3f94d3f95964"
   },
   "leader_refresh": {
     "built_utc": "2026-12-13T18:04:39Z",
@@ -350,28 +373,28 @@
     },
     "distinct_verified_methods": 112,
     "slots": {
-      "kalshi total": {
-        "calls": 609,
+      "kalshi winner": {
+        "calls": 626,
         "requested": 700,
-        "leaders": 130
+        "leaders": 129
       },
       "kalshi spread": {
         "calls": 654,
         "requested": 700,
         "leaders": 129
       },
-      "kalshi winner": {
-        "calls": 626,
+      "kalshi total": {
+        "calls": 600,
         "requested": 700,
-        "leaders": 129
+        "leaders": 130
       },
       "kalshi two": {
         "calls": 647,
         "requested": 700,
         "leaders": 140
       },
-      "draftkings total": {
-        "calls": 674,
+      "draftkings winner": {
+        "calls": 682,
         "requested": 700,
         "leaders": 140
       },
@@ -380,13 +403,13 @@
         "requested": 700,
         "leaders": 131
       },
-      "draftkings winner": {
-        "calls": 682,
+      "draftkings total": {
+        "calls": 674,
         "requested": 700,
         "leaders": 140
       },
-      "fanduel total": {
-        "calls": 674,
+      "fanduel winner": {
+        "calls": 682,
         "requested": 700,
         "leaders": 140
       },
@@ -395,14 +418,17 @@
         "requested": 700,
         "leaders": 131
       },
-      "fanduel winner": {
-        "calls": 682,
+      "fanduel total": {
+        "calls": 660,
         "requested": 700,
         "leaders": 140
       }
     },
     "coverage": "Chiefs at Bengals uses the revised 10 AM Pacific kickoff. The original cutoff record retains the earlier schedule. Missing verified results are marked unavailable.",
     "issues": 0,
-    "scope": "Ungraded preview · saved model rankings, frozen features, repriced main lines"
+    "scope": "R217 ranked methods matched by exact ID to saved Week 14 pregame quotes. No independent issues or in-play updates.",
+    "supported_slots": 6541,
+    "unsupported_slots": 459,
+    "original_snapshot_calls": 6564
   }
 }
