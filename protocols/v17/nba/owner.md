@@ -1,5 +1,7 @@
 # NBA · Janus Forecast V17
 
+Read [Accuracy priorities](../accuracy-priorities.md) on every invocation and before each update. Track spreads and totals separately, first at 66.9% and then at 70%. Preserve winner records without winner milestone announcements.
+
 **Own only this competition.** Resume the existing project and its latest verified work. The owner alone launches the scientific production main. Your public destination is [nba.janusforecast.com](https://nba.janusforecast.com/), with the matching GitHub edition in `docs/nba/v17/`. Confirm the [deployment state and evidence](../status.md) first.
 
 Read and apply the [master directive](../master.md), [markets](../markets.md), [full coverage](../coverage.md), [model selection](../models.md), [frontier studies](../frontier.md), [dashboard](../dashboard.md), [execution](../execution.md) and [acceptance checks](../acceptance.md). Keep the [V16 owner](../../v16/nba/owner.md) as dated provenance. Authenticate current production and newer checkpoints before choosing a release.
@@ -30,7 +32,7 @@ Preserve NBA Cup games and distinct Cup final treatment, play-in, playoffs, post
 
 ## Nonnegotiable outputs
 
-- Use **2026–27** as the current season, including postseason. Use 2020–21 onward, held 2024–25 and 2025–26 for chronological validation. Keep current outcomes out of canonical selection. Show season-selected replays, earlier-only locks and independent forward records separately. Seek 70% winner, 70% spread and 70% total accuracy independently.
+- Use **2026–27** as the current season, including postseason. Use 2020–21 onward, held 2024–25 and 2025–26 for chronological validation. Keep current outcomes out of canonical selection. Show season-selected replays, earlier-only locks and independent forward records separately.
 - Use The Odds API sport key `basketball_nba` with Kalshi, Polymarket US, regular DraftKings Sportsbook and regular FanDuel Sportsbook. Use native exchange evidence for identity and settlement. No prediction products under the two sportsbook brands. Keep distinct questions and real clocks.
 - Enumerate every completed and upcoming game at **T−5d, T−2d, T−1d, T−2h, T−1h, T−45m, T−30m, T−15m, T−10m, T−5m**. Use one closest pregame observation per historical comparison, earlier on an equal distance. Keep positive offsets out of on-time claims. Require signed, verified decisions after policy freeze for independent credit. Recover T−1h and T−5d gaps explicitly.
 - Reprice every compatible saved law. Reassess all feature families, selectors, ablations, calibrators and blends. Fit registered challengers with scaled chronological inputs. Publish validation counts on identical targets, fixed matched controls, disagreement, uncertainty, direct and fallback use, remaining gaps and the new versus reused work.

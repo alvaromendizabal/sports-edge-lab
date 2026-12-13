@@ -2,6 +2,10 @@
 
 Read CONTRIBUTING.md and docs/PUBLICATION_BOUNDARY.md before changes. Preserve existing research and provenance. Inspect current main and open PRs before writing or merging.
 
+## Janus Forecast reporting
+
+Read [Accuracy priorities](protocols/v17/accuracy-priorities.md) before every sports forecasting run, status update, publication and handoff. Only spreads and totals have accuracy milestones. Assess them separately at 66.9%, then 70%. For progress updates give the incumbents and only strictly better matched results. Preserve winner records without announcing winner milestones.
+
 ## Scope ownership
 
 Track-specific work belongs in its established track or example directory. NFL work must not change FBS, NBA or NCAA modeling results. Shared README, navigation, CI and publication policy changes require one explicit integration owner who reconciles active branches and preserves other tracks' dated evidence.

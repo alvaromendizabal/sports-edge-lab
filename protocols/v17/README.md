@@ -25,7 +25,7 @@ Use [V57 storage and recall](storage.md) with the [Game Center correction](dashb
 - **Ten distinct times** cover T−5d, T−2d, T−1d, T−2h, T−1h, T−45m, T−30m, T−15m, T−10m and T−5m. One selector per time. The closest historical pregame observation carries its real timestamp. Only information available by the deadline can support an on-time claim.
 - **Four venues** cover Kalshi, Polymarket US, DraftKings Sportsbook and FanDuel Sportsbook. Use The Odds API for the regular sportsbooks. Keep native contracts, controls, terms and denominators distinct.
 - **Five selectable policies** make their own supported picks. Every game, including future games, remains visible at every time. A preview retains its label until verification. A missed cutoff stays visible.
-- **Three accuracy objectives** each target 70%. Preserve common-row validation, selection exposure, earlier-only weekly decisions and independent forward results. Separate price analysis from model selection.
+- **[Accuracy priorities](accuracy-priorities.md)** apply before every update. Spreads and totals each target 66.9% first, then 70%. Keep winner scores separate from milestones. Preserve common-row validation, selection exposure, earlier-only weekly decisions and independent forward results. Separate price analysis from model selection.
 - **Every invocation** delivers visual multicore progress, new or resumed research and a verified GitHub and website update. Preserve the last good edition if publication is partial.
 
 ## Read by task

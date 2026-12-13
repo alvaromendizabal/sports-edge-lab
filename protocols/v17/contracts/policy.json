@@ -79,6 +79,8 @@
   },
   "selection": {
     "objective": "accuracy",
+    "milestone_markets": ["spread", "total"],
+    "first_milestone": 0.669,
     "ambition": 0.7,
     "roles": 5,
     "annual_weights": [

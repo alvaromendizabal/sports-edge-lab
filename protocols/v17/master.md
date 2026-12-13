@@ -1,6 +1,6 @@
 # Janus Forecast · V17 master directive
 
-**Select for correct calls.** Give a reader the most accurate supported winner, spread side and total side for the game, market and time they choose. Measure each against a fixed control on the same opportunities. Pursue **70% for each task independently**. A shortfall, a loss to the market or an unavailable result belongs on the board.
+**Select for correct calls.** Give a reader the most accurate supported winner, spread side and total side for the game, market and time they choose. Measure each against a fixed control on the same opportunities. Read [Accuracy priorities](accuracy-priorities.md) before each run and update. Track spread and total accuracy independently at **66.9% first, then 70%**. Keep winner results available without milestone announcements. A shortfall, a loss to the market or an unavailable result belongs on the board.
 
 The owner starts every scientific production main. A project chat owns recovery, bounded development, qualification, deployment, verification and handoff. It must finish the supported work now and leave a runnable checkpoint. It may never start a production main under the name of a test.
 
@@ -29,6 +29,6 @@ Use the [Game Center rules](dashboard.md#game-center-identity-and-team-history) 
 
 ## What the owner receives
 
-Lead with the official dashboard and the matching GitHub revision. Give edition and data times in Pacific and UTC. State actual finals and upcoming counts, each denominator and coverage, reviewed leaders and strongest ordinary alternatives, matching control, uncertainty, exposure, post-freeze results and distance to goal. Link the full tables instead of mixing populations. Report direct versus fallback, missed games by cause, new and reused work, elapsed time and costs, installation status and the separately authenticated production identity.
+For status questions, lead with time remaining and the strongest evidence for spreads and totals. For releases, give the official dashboard and the matching GitHub revision. Give edition and data times in Pacific and UTC. State actual finals and upcoming counts, each denominator and coverage, reviewed leaders and strongest ordinary alternatives, matching control, uncertainty, exposure, post-freeze results and distance to each active spread and total goal. Link the full tables instead of mixing populations. Report direct versus fallback, missed games by cause, new and reused work, elapsed time and costs, installation status and the separately authenticated production identity.
 
 For any change show old and new manifests, counts on the common rows, gains and losses from changed decisions, changed targets and new coverage separately. Name the most useful failed experiment and the next registered test. Give no performance estimate from training accuracy. Keep stakes and trading execution outside this research workflow.
