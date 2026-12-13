@@ -2,6 +2,14 @@
 
 [Week 14](https://nfl.janusforecast.com/#tab=sunday) · [Game desk](https://nfl.janusforecast.com/#tab=desk) · [Porcelain](https://nfl.janusforecast.com/?theme=porcelain) · [Offline edition](Janus-NFL-V17.html)
 
+## Week 14 · Sunday morning finals and night games
+
+Sunday, December 13 · 2:47 PM Pacific. The [Week 14 board](https://nfl.janusforecast.com/#tab=sunday) shows all nine 10 AM finals, Sunday night in Green Bay and Monday night in Jacksonville. Select a market to open its five Game desk calls. Switch the source and ranking time in All picks.
+
+The nine [final scores](https://www.cbssports.com/nfl/scoreboard/2026/regular/14/) grade only the saved previews. Those calls were computed at 9:59:51 AM Pacific, after their ranking cutoffs. The original 194-game archive, weekly locks, Circa and signed issues are unchanged.
+
+Night prices were checked on Kalshi at 2:46 PM Pacific. DraftKings and FanDuel use the last reported updates linked on each game. The fixed models cover 955 of 1,000 night selections across ten ranking times. All existing calls held and ten additional selections are available. Forty lack a saved forecast at the line, two lack verified inputs, two missed confidence requirements and one tied. Overall coverage is 6,566 of 7,000 across 14 games. Counts include repeated models. No in-game data entered pregame picks.
+
 ## Afternoon window · December 13, 2:38 PM Pacific
 
 The in-game snapshot shows Kalshi prices and score displays for Chargers–Raiders, Giants–Seahawks and Rams–49ers. The game pages are linked on the cards. Prices can move after capture. Select a row for the five pregame models. In-game observations never enter the pregame record.
