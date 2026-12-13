@@ -20,13 +20,13 @@
   "v17_graded_panels": 200,
   "v17_roles": 1000,
   "v17_full_top_five": 200,
-  "offline_sha256": "c2ed4943357406b9e0ea4ba86f3a7144dee8bcf280842960ced3d3bfd8691b2c",
+  "offline_sha256": "a0b55f767246c5bebbdb7659d1ff71a321a5f11e989bbae1e42c03bd42520a2d",
   "files": {
     "nfl17-0.js": "c390c1ae03e3bbf69e9f07a78c6fb4073f0a714cca0a66a822e3ee8884f78d3a",
     "nfl17-1.js": "dffe7e85d9059556b42729e159a03c2e86a6a7cfa1c15ef78dc57043c99f1913",
     "nfl17-marks.js": "12ae015cab3035384bff942c2f603b1a2ffc95d63c843ceb275def56c06f6bfc",
-    "nfl17-offline.js": "73c8d1301810285137a8a20dc62c8d192b5a90ac4c401b632fd452e4e6002676",
-    "index.html": "0ce8c14018f8b81ddba5e92aa9212ea6bcab013e2ebd25e654b283e0b3be4ccd"
+    "nfl17-offline.js": "c766437c24feab2b66a108323910460ad015de3ca019560fbfe1e66e2a20bec9",
+    "index.html": "cd2aa740c880d634ff6668f22a3e560f02c998fcf379bd7f1f8abfdec318a0f9"
   },
   "protocol_revision": "1bd49bdf6fe328c93bda5e6df5c85d31bd963dcf",
   "destination": "https://nfl.janusforecast.com/",
@@ -396,72 +396,72 @@
       }
     },
     "in_game_snapshot": {
-      "at": "2026-12-13T22:38:09.861Z",
+      "at": "2026-12-13T23:35:02.806Z",
       "games": {
         "2026_14_LAC_LV": {
           "score": [
-            21,
-            6
+            27,
+            12
           ],
-          "period": "Halftime",
+          "period": "Q4 · 7:40",
           "win": [
-            85,
-            16
+            99,
+            1
           ],
-          "spread": 10.5,
+          "spread": 16.5,
           "fav": "LAC",
           "spreadPrice": [
-            49,
-            52
+            30,
+            71
           ],
-          "total": 50.5,
+          "total": 47.5,
           "totalPrice": [
-            47,
-            54
+            28,
+            73
           ]
         },
         "2026_14_NYG_SEA": {
           "score": [
-            7,
-            10
+            10,
+            24
           ],
-          "period": "Q2 · 2:00",
+          "period": "Q3 · 4:45",
           "win": [
-            14,
-            87
+            3,
+            98
           ],
-          "spread": 9.5,
+          "spread": 17.5,
           "fav": "SEA",
           "spreadPrice": [
-            57,
-            45
+            50,
+            51
           ],
-          "total": 40.5,
+          "total": 49.5,
           "totalPrice": [
-            61,
-            41
+            41,
+            63
           ]
         },
         "2026_14_LA_SF": {
           "score": [
-            6,
-            17
+            9,
+            24
           ],
-          "period": "Q2 · 0:16",
+          "period": "Q3 · 0:32",
           "win": [
-            11,
-            90
+            3,
+            99
           ],
-          "spread": 13.5,
+          "spread": 16.5,
           "fav": "SF",
           "spreadPrice": [
-            49,
-            52
+            54,
+            47
           ],
           "total": 45.5,
           "totalPrice": [
-            51,
-            50
+            53,
+            48
           ]
         }
       },
@@ -603,11 +603,37 @@
       "independent_issues": 0,
       "basis": "Archived records plus available late pregame previews, matched separately by model and line.",
       "export": "week14-model-accuracy.csv"
+    },
+    "r218_third_batch": {
+      "completed": 50633,
+      "planned": 65480,
+      "failed": 0,
+      "deferred": 14847,
+      "changed_positions": 0,
+      "verified_panels": 260,
+      "matched_comparisons": 16640
+    },
+    "challengers": {
+      "r219_fits": 144,
+      "r219_models": 48,
+      "r220_fits": 786,
+      "r220_models": 102,
+      "combination_methods": 26,
+      "tests": 17600,
+      "validation": 528,
+      "selection": [
+        2024,
+        2025
+      ],
+      "test_season": 2026,
+      "panels": 100,
+      "signed_issues": 0,
+      "changed_positions": 0
     }
   },
   "supplements": {
-    "Janus-NFL-V17.html": "c2ed4943357406b9e0ea4ba86f3a7144dee8bcf280842960ced3d3bfd8691b2c",
-    "README.md": "c56656d34ac84a60572bf1c05178e6b305751ec5c22e174d82740d553ba1b294",
+    "Janus-NFL-V17.html": "a0b55f767246c5bebbdb7659d1ff71a321a5f11e989bbae1e42c03bd42520a2d",
+    "README.md": "0f996d80b6a376a2d92fe8a5e5d925926ab786ef445cef0e19e1e0aee30a7a39",
     "exceptions.csv.gz": "30b01e47eebe14ec5781bd85ffb5fe7335387419d524aa64fd3dafea7f363566",
     "forest-pairs.csv": "438a0c2d7a86fd174c25f4b4f962740c49d34159974b6d9fe42730ec9b39f0bb",
     "forest-study.md": "595e6ea29c77e028cef5cb757044c4c1a7ce5049ceb3e92642743c261ddf3418",
@@ -626,7 +652,12 @@
     "held-qualification.jsonl": "b804f51b3267de5af35c9d679e51b40bd8c25573925d67d12e184810835f5635",
     "Janus-53-Cutback.svg": "ffb8adef61b7465bfde5792cd8572f60edae55c8a09ec5cc3bb18f533d507e91",
     "team-records.csv.gz": "fbefa41517187422bc78596c5cdb61dc10afe5961b4f9be6e61423cc271c8b1b",
-    "week14-model-accuracy.csv": "81faad37c2bbda93abe2950a68abe78eddc6a2309a9f0da30b0c5d2d742bd305"
+    "week14-model-accuracy.csv": "81faad37c2bbda93abe2950a68abe78eddc6a2309a9f0da30b0c5d2d742bd305",
+    "totals/index.html": "2636c8504272c2fcf3d26ed5624e2a7ed93cb4404a5f301a6818a2d7f207b223",
+    "against-the-spread/index.html": "39e0bdcd86133c01eaa563dbbad09548cd63ac77c31d2335cc09541d1ab3f9ff",
+    "all-games/index.html": "f4acf9d295cf42d199e6e0056b7871092da3b902f696c9e98f276c5ef7428730",
+    "challenger-tests.csv": "ff048aedeaab0e1d2b2331c165acab7e91772107382b1966819b987b15693573",
+    "challenger-validation.csv": "bf40c5969e05806cb168b8102c162cbc36988bf427f26bc4d21f72c941990e5f"
   },
   "suite_panels": 200,
   "suite_estimators": [
@@ -724,12 +755,17 @@
     "nfl17-0.js": 442703,
     "nfl17-1.js": 442703,
     "nfl17-marks.js": 327332,
-    "nfl17-offline.js": 200135,
-    "index.html": 2028710,
-    "week14-model-accuracy.csv": 142770
+    "nfl17-offline.js": 237967,
+    "index.html": 2276987,
+    "week14-model-accuracy.csv": 142770,
+    "totals/index.html": 629,
+    "against-the-spread/index.html": 634,
+    "all-games/index.html": 666,
+    "challenger-tests.csv": 4514160,
+    "challenger-validation.csv": 86980
   },
-  "interface": "Janus Game Center · Week 14 model accuracy",
-  "ui_prepared_utc": "2026-12-13T23:00:22Z",
+  "interface": "Janus Game Center · Week 14 · Challenger tests",
+  "ui_prepared_utc": "2026-12-13T23:37:47Z",
   "preview_update": {
     "generated_utc": "2026-12-13T19:46:16.081558+00:00",
     "observed_through": "2026-12-12T07:39:00.024963Z",
@@ -739,18 +775,18 @@
     "sunday_2026_12_13": 9,
     "calculated_after_kickoff": 1800
   },
-  "ui_prepared_pacific": "2026-12-13T15:00:22-08:00",
-  "display_revision": "20261213-r218-accuracy-230022",
+  "ui_prepared_pacific": "2026-12-13T15:37:47-08:00",
+  "display_revision": "20261213-r220-tests-233747",
   "previous_display": {
-    "site_version": 230,
-    "index_sha256": "85787b9067ad0585d1c20662e835c48fc92397650e5221f7bfde3de1db930034",
+    "site_version": 231,
+    "index_sha256": "0ce8c14018f8b81ddba5e92aa9212ea6bcab013e2ebd25e654b283e0b3be4ccd",
     "data_sha256": "e923bfd041991143f8a8214b24b2dcb3cac091adfe9970d2f79826ecd7ff8550",
-    "source_commit": "3bd734879ca79486b5d780afcdb1e7eefc12c424"
+    "source_commit": "3e7e1cab8e5167cb2e26745f039c3421eb74816c"
   },
   "leader_refresh": {
-    "built_utc": "2026-12-13T22:47:42.515397+00:00",
+    "built_utc": "2026-12-13T23:36:14.440148+00:00",
     "earliest_source_utc": "2026-12-13T17:31:00Z",
-    "latest_source_utc": "2026-12-13T22:46:39.284Z",
+    "latest_source_utc": "2026-12-13T23:35:02.806Z",
     "nfl215_inputs_through_utc": "2026-11-25T02:39:13Z",
     "latest_model_input_utc": "2026-12-11T01:15:00Z",
     "early_snapshot_utc": "2026-12-13T17:59:51Z",
@@ -840,7 +876,7 @@
       "scope": "Pregame main-line repricing with frozen inputs. No signed decisions, trades or in-play prices."
     },
     "night_update": {
-      "sealed_utc": "2026-12-13T22:47:42.515397+00:00",
+      "sealed_utc": "2026-12-13T23:36:14.440148+00:00",
       "slots": {
         "requested": 1000,
         "prior": 945,
@@ -850,9 +886,20 @@
         "changed": 0,
         "leading": 195,
         "leading_requested": 200,
-        "calculated_before_deadline": 737
+        "calculated_before_deadline": 689
       },
       "by_game": {
+        "2026_14_BUF_GB": {
+          "requested": 500,
+          "prior": 472,
+          "supported": 477,
+          "added": 5,
+          "lost": 0,
+          "changed": 0,
+          "leading": 97,
+          "leading_requested": 100,
+          "calculated_before_deadline": 298
+        },
         "2026_14_PIT_JAX": {
           "requested": 500,
           "prior": 473,
@@ -863,17 +910,6 @@
           "leading": 98,
           "leading_requested": 100,
           "calculated_before_deadline": 391
-        },
-        "2026_14_BUF_GB": {
-          "requested": 500,
-          "prior": 472,
-          "supported": 477,
-          "added": 5,
-          "lost": 0,
-          "changed": 0,
-          "leading": 97,
-          "leading_requested": 100,
-          "calculated_before_deadline": 346
         }
       },
       "by_market": {
@@ -886,7 +922,7 @@
           "changed": 0,
           "leading": 56,
           "leading_requested": 60,
-          "calculated_before_deadline": 213
+          "calculated_before_deadline": 200
         },
         "spread": {
           "requested": 300,
@@ -897,7 +933,7 @@
           "changed": 0,
           "leading": 60,
           "leading_requested": 60,
-          "calculated_before_deadline": 225
+          "calculated_before_deadline": 210
         },
         "winner": {
           "requested": 400,
@@ -908,7 +944,7 @@
           "changed": 0,
           "leading": 79,
           "leading_requested": 80,
-          "calculated_before_deadline": 299
+          "calculated_before_deadline": 279
         }
       },
       "by_cutoff": {
@@ -954,7 +990,7 @@
           "changed": 0,
           "leading": 20,
           "leading_requested": 20,
-          "calculated_before_deadline": 96
+          "calculated_before_deadline": 48
         },
         "T1H": {
           "requested": 100,
@@ -1031,8 +1067,8 @@
       },
       "new_training": 0,
       "issued": 0,
-      "books.json_sha256": "58b8dfebe3d09d9c23ce66a21b57c6c03f8b25a2778e5f8aa93e7234dcf12f68",
-      "calls.json_sha256": "c6ced3c891097fd13815adba1e2c0e7d92ad5d668786bd4a6522a432c4aed7b1"
+      "books.json_sha256": "8704ff1c9f509115fb29eb49abf752f4e13483ca75da22c363859aede58e77c4",
+      "calls.json_sha256": "35fb43729a2ba028dc5527c09407151c603b03a2f68a5e265ff5c7d63a13c5d6"
     }
   }
 }
