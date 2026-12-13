@@ -20,13 +20,13 @@
   "v17_graded_panels": 200,
   "v17_roles": 1000,
   "v17_full_top_five": 200,
-  "offline_sha256": "dcd4042acec5080a78cbac4f71bc3f34468e53fc0645ca289f3e28d6f8c4eefa",
+  "offline_sha256": "97a134ff38a1223d7e7fd1d261f54fa2151cac4ae38077c7e5bd9e1e129c07e5",
   "files": {
     "nfl17-0.js": "c390c1ae03e3bbf69e9f07a78c6fb4073f0a714cca0a66a822e3ee8884f78d3a",
     "nfl17-1.js": "dffe7e85d9059556b42729e159a03c2e86a6a7cfa1c15ef78dc57043c99f1913",
     "nfl17-marks.js": "12ae015cab3035384bff942c2f603b1a2ffc95d63c843ceb275def56c06f6bfc",
-    "nfl17-offline.js": "564f467846523b2b84f9497126c8ceea141e4ee4dd3d12a23790442d128778ef",
-    "index.html": "c95f4961b8f56cf8028f3307f730996b30bf2b5a4672557c5392b1c3c44297fc"
+    "nfl17-offline.js": "a411704c30561b4f5e8c8d8db39fb1dd286c10f44c3ff7a91e65e9ed773cef73",
+    "index.html": "21f1c4b2441756ce69410d9166466e36f5699241cb69e7c6700fa2d56d186f52"
   },
   "protocol_revision": "1bd49bdf6fe328c93bda5e6df5c85d31bd963dcf",
   "destination": "https://nfl.janusforecast.com/",
@@ -55,9 +55,9 @@
       "PHI"
     ],
     "official_brand_certification": "partial",
-    "theme_choices": 162,
+    "theme_choices": 178,
     "japanese_inspired": 12,
-    "interface_checks": "Hosted and offline model switches, original koi source, theme colors, icon bindings and persistence.",
+    "interface_checks": "Hosted and offline model switches, Cutback geometry, first paint, theme persistence, icon bindings and text contrast.",
     "new_fits": 0,
     "matched_replay_cpu_seconds": 287.875,
     "matched_replay_seconds": 6.444,
@@ -173,28 +173,6 @@
       "fits": 263865
     },
     "team_themes": 96,
-    "koi_sha256": "486dbe2013296dd5a7b543064569437c4d2d0d4a8115bcc9f85a70dfbe8f60d6",
-    "koi_display": {
-      "default": "gold",
-      "background": "#111113",
-      "accent": "#F5C66D",
-      "original": [
-        267,
-        259
-      ],
-      "palettes": 162,
-      "base": 50,
-      "new_light": 8,
-      "new_dark": 8,
-      "foreground": "vars.focus",
-      "tile": "vars.bg",
-      "favicon": "#janusIcon",
-      "touch_icon": "#janusTouchIcon",
-      "logo": "#janusMark",
-      "modern": 32,
-      "classic": 32,
-      "white": 32
-    },
     "r217_chronological": {
       "completed": 4094,
       "fits": 20470,
@@ -222,11 +200,30 @@
       "embedded_team_marks": true,
       "embedded_export": true,
       "external_startup_scripts": 0
+    },
+    "cutback_sha256": "ffb8adef61b7465bfde5792cd8572f60edae55c8a09ec5cc3bb18f533d507e91",
+    "cutback_display": {
+      "default": "gold",
+      "background": "#111113",
+      "accent": "#F5C66D",
+      "palettes": 178,
+      "retained_palettes": 162,
+      "new_light": 8,
+      "new_dark": 8,
+      "min_new_text_contrast": 5.3,
+      "foreground": "vars.focus",
+      "tile": "vars.bg",
+      "favicon": "#janusIcon",
+      "touch_icon": "#janusTouchIcon",
+      "logo": "#janusMark",
+      "modern": 32,
+      "classic": 32,
+      "white": 32
     }
   },
   "supplements": {
-    "Janus-NFL-V17.html": "dcd4042acec5080a78cbac4f71bc3f34468e53fc0645ca289f3e28d6f8c4eefa",
-    "README.md": "aa7d864cd092cecbdfb48b37698bf0d342b154413331cc480502c3778c250a4b",
+    "Janus-NFL-V17.html": "97a134ff38a1223d7e7fd1d261f54fa2151cac4ae38077c7e5bd9e1e129c07e5",
+    "README.md": "25b71e07219efdd4f9f20f97f1d9ec96aa95a936f9bb3f6be16b807b8352c0cc",
     "exceptions.csv.gz": "30b01e47eebe14ec5781bd85ffb5fe7335387419d524aa64fd3dafea7f363566",
     "forest-pairs.csv": "438a0c2d7a86fd174c25f4b4f962740c49d34159974b6d9fe42730ec9b39f0bb",
     "forest-study.md": "595e6ea29c77e028cef5cb757044c4c1a7ce5049ceb3e92642743c261ddf3418",
@@ -342,11 +339,11 @@
     "nfl17-0.js": 442703,
     "nfl17-1.js": 442703,
     "nfl17-marks.js": 327332,
-    "nfl17-offline.js": 192627,
-    "index.html": 1972292
+    "nfl17-offline.js": 184531,
+    "index.html": 1960152
   },
-  "interface": "Janus Game Center · R217 matched rankings and Week 14 pregame snapshots · Black Gold koi",
-  "ui_prepared_utc": "2026-12-13T20:05:19Z",
+  "interface": "Janus Game Center · R217 matched rankings and Week 14 pregame snapshots · Black Gold Cutback #53",
+  "ui_prepared_utc": "2026-12-13T20:43:16Z",
   "preview_update": {
     "generated_utc": "2026-12-13T19:46:16.081558+00:00",
     "observed_through": "2026-12-12T07:39:00.024963Z",
@@ -356,20 +353,20 @@
     "sunday_2026_12_13": 9,
     "calculated_after_kickoff": 1800
   },
-  "ui_prepared_pacific": "2026-12-13T12:05:19-08:00",
-  "display_revision": "20261213-r217-single-200519",
+  "ui_prepared_pacific": "2026-12-13T12:43:16-08:00",
+  "display_revision": "20261213-r217-cutback-204316",
   "previous_display": {
-    "site_version": 224,
-    "index_sha256": "eb1a073a1eba9d2cb5101c5696a2f6a5289a5692fe35ea9cf158b2ab401ed84d",
+    "site_version": 226,
+    "index_sha256": "d42e11bdb492df1a62e1bdd2be5d9daf59a5ff28c3be50e8f0741dc835950149",
     "data_sha256": "e923bfd041991143f8a8214b24b2dcb3cac091adfe9970d2f79826ecd7ff8550",
-    "source_commit": "b4b9f8cc5a8e759577d0f7f4837e4e3456821354"
+    "source_commit": "4f056925d3ba5aedeeb042d52feb7ac03c44bd7d"
   },
   "leader_refresh": {
-    "built_utc": "2026-12-13T18:04:39Z",
+    "built_utc": "2026-12-13T20:36:22.453096+00:00",
     "earliest_source_utc": "2026-12-13T17:31:00Z",
-    "latest_source_utc": "2026-12-13T18:02:00Z",
+    "latest_source_utc": "2026-12-13T20:34:05.766Z",
     "nfl215_inputs_through_utc": "2026-11-25T02:39:13Z",
-    "latest_model_input_utc": "2026-12-06T01:10:36Z",
+    "latest_model_input_utc": "2026-12-11T01:15:00Z",
     "early_snapshot_utc": "2026-12-13T17:59:51Z",
     "previews_only": true,
     "games_by_source": {
@@ -377,30 +374,30 @@
       "draftkings": 14,
       "fanduel": 14
     },
-    "distinct_verified_methods": 112,
+    "distinct_verified_methods": 117,
     "slots": {
-      "kalshi winner": {
-        "calls": 626,
+      "kalshi total": {
+        "calls": 606,
         "requested": 700,
-        "leaders": 129
+        "leaders": 130
       },
       "kalshi spread": {
         "calls": 654,
         "requested": 700,
         "leaders": 129
       },
-      "kalshi total": {
-        "calls": 600,
+      "kalshi winner": {
+        "calls": 629,
         "requested": 700,
-        "leaders": 130
+        "leaders": 129
       },
       "kalshi two": {
-        "calls": 647,
+        "calls": 650,
         "requested": 700,
         "leaders": 140
       },
-      "draftkings winner": {
-        "calls": 682,
+      "draftkings total": {
+        "calls": 674,
         "requested": 700,
         "leaders": 140
       },
@@ -409,13 +406,13 @@
         "requested": 700,
         "leaders": 131
       },
-      "draftkings total": {
-        "calls": 674,
+      "draftkings winner": {
+        "calls": 682,
         "requested": 700,
         "leaders": 140
       },
-      "fanduel winner": {
-        "calls": 682,
+      "fanduel total": {
+        "calls": 663,
         "requested": 700,
         "leaders": 140
       },
@@ -424,8 +421,8 @@
         "requested": 700,
         "leaders": 131
       },
-      "fanduel total": {
-        "calls": 660,
+      "fanduel winner": {
+        "calls": 682,
         "requested": 700,
         "leaders": 140
       }
@@ -433,8 +430,28 @@
     "coverage": "Chiefs at Bengals uses the revised 10 AM Pacific kickoff. The original cutoff record retains the earlier schedule. Missing verified results are marked unavailable.",
     "issues": 0,
     "scope": "R217 ranked methods matched by exact ID to saved Week 14 pregame quotes. No independent issues or in-play updates.",
-    "supported_slots": 6541,
-    "unsupported_slots": 459,
-    "original_snapshot_calls": 6564
+    "supported_slots": 6556,
+    "unsupported_slots": 444,
+    "original_snapshot_calls": 6564,
+    "afternoon_update": {
+      "games": [
+        "2026_14_LAC_LV",
+        "2026_14_NYG_SEA",
+        "2026_14_LA_SF"
+      ],
+      "preserved_games": 11,
+      "previous_snapshot_utc": "2026-12-13T18:04:39Z",
+      "calculated_utc": "2026-12-13T20:36:22.453096+00:00",
+      "earliest_source_utc": "2026-12-13T20:29:04Z",
+      "latest_source_utc": "2026-12-13T20:34:05.766Z",
+      "views": 300,
+      "source_markets": 30,
+      "calls": 1491,
+      "missing": 9,
+      "requested": 1500,
+      "leader_calls": 299,
+      "independent_issues": 0,
+      "scope": "Pregame main-line repricing with frozen inputs. No signed decisions, trades or in-play prices."
+    }
   }
 }
