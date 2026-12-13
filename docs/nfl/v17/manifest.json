@@ -1,12 +1,12 @@
 {
   "sport": "NFL",
   "season": 2026,
-  "edition": "NFL-V17-R1",
-  "data_sha256": "496857df98a9c0dc7fd1f2f229e4caa8ebfa3b61fac1991257150fce2d18b5df",
-  "generated_utc": "2026-12-12T06:23:24.168985+00:00",
-  "generated_pacific": "2026-12-11T22:23:24-08:00",
-  "data_as_of_utc": "2026-12-12T06:22:50.781356Z",
-  "data_as_of_pacific": "2026-12-11T22:22:50-08:00",
+  "edition": "NFL-V17-R216",
+  "data_sha256": "897eea4761cf5aa4e19a972b1c98823c8e5ed531f4370c62d971db09879a03b9",
+  "generated_utc": "2026-12-13T05:35:06.203287+00:00",
+  "generated_pacific": "2026-12-12T21:35:06-08:00",
+  "data_as_of_utc": "2026-12-12T07:39:00.024963Z",
+  "data_as_of_pacific": "2026-12-11T23:39:00-08:00",
   "v16_as_of_utc": "2026-12-11T17:36:55.084029Z",
   "v16_site_source": "eb14c5ea0513b1ac695351c8d66de991c1fa04fc",
   "fixtures": 285,
@@ -20,39 +20,27 @@
   "v17_graded_panels": 200,
   "v17_roles": 1000,
   "v17_full_top_five": 200,
-  "offline_sha256": "696ff79b5bec2f7dda4a0221e4b68ae30d372971f4a14ad9367fa9524e9061f3",
+  "offline_sha256": "b2137922c6ba68a03b2ee187b780e0ffb30aff8c95700875369de8c9641567c0",
   "files": {
-    "nfl17-0.js": "df5c6424e3ea57e683fddf2cae5f22489767a805a8ffc41cc3df7b772c1fd36a",
-    "nfl17-1.js": "429e23c767f12067dece9643d445cda284993d0ecea38a9125a82cbcfb3e50e7",
+    "nfl17-0.js": "1a832a8abacac57b7c8d06a6cd257174206180ff6c04b02bff902afa70c26703",
+    "nfl17-1.js": "512c055950e4c3aa1ea95112967037cef0c8150c6f1b4ba6223cc0e9b0e801b6",
     "nfl17-marks.js": "12ae015cab3035384bff942c2f603b1a2ffc95d63c843ceb275def56c06f6bfc",
-    "nfl17-offline.js": "6bbd53a847510f3cfdfbb585e6f201fcd22bf98f60385ae598d11ed93399ade3",
-    "index.html": "0b256ebc9f20d46b556fd8a4862fdd68b62c45eb57232da263f0de893c754386"
+    "nfl17-offline.js": "9190f4e7062ddc87a9ea9f1177dd9a30a21cfb96de56f15d739e0a1e67177c74",
+    "index.html": "f14cb911a2ebf67a5acf3d8cef2dc6c844131238fe143603990df589738a83f4"
   },
   "protocol_revision": "1bd49bdf6fe328c93bda5e6df5c85d31bd963dcf",
   "destination": "https://nfl.janusforecast.com/",
   "github": "docs/nfl/v17/",
   "status": "Partial evidence · 0 independent V17 grades",
   "checks": {
-    "policy_evaluations": 383380,
+    "policy_evaluations": 13836820,
     "independent_targets": 74100,
-    "cold_workers": 4,
-    "warm_panels": 260,
-    "repaired": 1,
     "unverified_us_panels": 60,
-    "fit_count": 399,
-    "reused_fits": 156,
-    "qualified_runtime": "Python 3.13, scikit-learn 1.9.1",
-    "frameworks": {
-      "catboost": "1.2.10",
-      "keras": "3.15.1",
-      "lightgbm": "4.7.0",
-      "tensorflow": "2.21.0",
-      "torch": "2.12.0",
-      "xgboost": "3.3.1"
-    },
-    "actual_workers": 15,
+    "fit_count": 831,
+    "reused_fits": 831,
+    "actual_workers": 160,
     "scoreable_panels": 200,
-    "matched_panel_targets": 37971,
+    "matched_panel_targets": 37942,
     "selected_switches": 1000,
     "legacy_switches": 140,
     "replayed_original_grades": 465,
@@ -67,12 +55,12 @@
       "PHI"
     ],
     "official_brand_certification": "partial",
-    "theme_choices": 66,
+    "theme_choices": 162,
     "japanese_inspired": 12,
-    "interface_checks": "Hosted and offline model switches, Cutback geometry, theme colors, icon pixels and persistence.",
-    "new_fits": 675,
-    "matched_replay_cpu_seconds": 139.602,
-    "matched_replay_seconds": 9.766,
+    "interface_checks": "Hosted and offline model switches, original koi source, theme colors, icon bindings and persistence.",
+    "new_fits": 0,
+    "matched_replay_cpu_seconds": 236.142,
+    "matched_replay_seconds": 6.003,
     "matched_replay_failures": 0,
     "v16_control_recovery": {
       "calls": 25060,
@@ -161,55 +149,74 @@
       "changed_issues": 0,
       "refreshed_preview_rows": 3126
     },
-    "cutback_sha256": "ffb8adef61b7465bfde5792cd8572f60edae55c8a09ec5cc3bb18f533d507e91",
-    "cutback_display": {
+    "team_records": {
+      "clubs": 32,
+      "panels": 228,
+      "model_selections": 1140,
+      "model_ids": 215,
+      "records": 36480,
+      "graded_calls": 214770,
+      "team_grades": 429540,
+      "team_fixtures": 620160,
+      "zero_graded_records": 30,
+      "no_grades": "BAL, IND, NYJ · Kalshi native winner T5D · by deadline and V16 comparison",
+      "file": "team-records.csv.gz"
+    },
+    "origin_grid": {
+      "jobs": 52773,
+      "completed": 52773,
+      "new": 13773,
+      "reused": 39000,
+      "failed": 0,
+      "deferred": 0,
+      "origins": 5,
+      "fits": 263865
+    },
+    "team_themes": 96,
+    "koi_sha256": "486dbe2013296dd5a7b543064569437c4d2d0d4a8115bcc9f85a70dfbe8f60d6",
+    "koi_display": {
       "default": "gold",
       "background": "#111113",
       "accent": "#F5C66D",
-      "retained_palettes": 50,
+      "original": [
+        267,
+        259
+      ],
+      "palettes": 162,
+      "base": 50,
       "new_light": 8,
       "new_dark": 8,
       "foreground": "vars.focus",
       "tile": "vars.bg",
       "favicon": "#janusIcon",
       "touch_icon": "#janusTouchIcon",
-      "logo": "#janusMark"
-    },
-    "team_records": {
-      "clubs": 32,
-      "panels": 228,
-      "model_selections": 1140,
-      "model_ids": 189,
-      "records": 36480,
-      "graded_calls": 214915,
-      "team_grades": 429830,
-      "team_fixtures": 620160,
-      "zero_graded_records": 30,
-      "no_grades": "BAL, IND, NYJ · Kalshi native winner T5D · by deadline and V16 comparison",
-      "file": "team-records.csv.gz"
+      "logo": "#janusMark",
+      "modern": 32,
+      "classic": 32,
+      "white": 32
     }
   },
   "supplements": {
-    "Janus-NFL-V17.html": "696ff79b5bec2f7dda4a0221e4b68ae30d372971f4a14ad9367fa9524e9061f3",
-    "README.md": "952d93e43c10625f0532e1e0cc21d853dff09d13cf0bcdc6f527d1a9269cb4f5",
-    "exceptions.csv.gz": "2dac1e184cd1534a5df2fc55629252a4d1629b02ec79eecbdf3142d50266e4ce",
+    "Janus-NFL-V17.html": "b2137922c6ba68a03b2ee187b780e0ffb30aff8c95700875369de8c9641567c0",
+    "README.md": "bc155446cceb24e1201ea1cf454c4229b03d467065281053fb13183a4e41b410",
+    "exceptions.csv.gz": "30b01e47eebe14ec5781bd85ffb5fe7335387419d524aa64fd3dafea7f363566",
     "forest-pairs.csv": "438a0c2d7a86fd174c25f4b4f962740c49d34159974b6d9fe42730ec9b39f0bb",
     "forest-study.md": "595e6ea29c77e028cef5cb757044c4c1a7ce5049ceb3e92642743c261ddf3418",
     "held-73.csv": "0d9b4bf74572c105413419392bc2c4fba71a3267c654f8453334175d0aa64fe4",
     "held-comparison.csv": "56b94fd66748a9df62b8a33bdfaf24ee4fa8a99aa18f26452bc5d658f1a60835",
     "held-comparison.md": "e8648a39bcfd7e67d6dcc6a3aae5e51e36a4026f04e9abe2d0a2517f2c1aee01",
-    "matched.csv": "a68ea88ea6d7834bd55d5e38b898403de76479fbe61e30bb30080f54eb4c90a6",
-    "sklearn-models.csv": "2482680dd4f129eade051f70348d7eb6519fbf399876cb6f532387adc0f93a51",
-    "study-register.jsonl": "f2b0ccf4fcc0c27690247cfebb31ed9f559d0ac7bf4f4165ae7d8c239700002b",
+    "matched.csv": "12a557175b1823b1b434fd7504fd280c2ff0be5595c2e08e1f9be98aa949b181",
+    "sklearn-models.csv": "97d69d2f1bbffafb6eebd7fa98ce70252fc67afd5aba6689aa420bca33275241",
+    "study-register.jsonl": "5d8bf7c848014d775bad6d91b055480d724697468e4bd02f8f05c62eb0005761",
     "team-assets.json": "9819900c78ebfd24f7c853dd9ba4b04c05dfd3fd012f17efacc4c5effc37909b",
-    "top-five.csv": "0ad2660bb773bce1efa6ca6dba4bf6e97d68c2cf99f407a2645c82ac88014af3",
+    "top-five.csv": "86a3880c69e5857e9f066f6a265e925bd2b8a2eee5743255deae918af85947f2",
     "validation.md": "d16944aa3061e58557eba374a1c811dc9896edbd55aea3735ffa7bb8cc7022d7",
     "held-79.csv": "4c31ba1b503db6ffb0917c900de1f91da712b1278d746e38cb1d24ebd86cf321",
     "held-127.csv": "50ed00f75f1a12103234e4c9a0e8fd14f7a6e898d4c431e457ce39679f4d6213",
     "held-qualification.csv": "f72b2c583170541fa7b26d4dab1663f04a2b72d604c592d9857dba3158d9c95b",
     "held-qualification.jsonl": "b804f51b3267de5af35c9d679e51b40bd8c25573925d67d12e184810835f5635",
     "Janus-53-Cutback.svg": "ffb8adef61b7465bfde5792cd8572f60edae55c8a09ec5cc3bb18f533d507e91",
-    "team-records.csv.gz": "09942bf62433436412567191d6f440fa884b6536f7743bf46b59b8a00549f3a5"
+    "team-records.csv.gz": "a40d93a3b99077465bf76a2c14a67ab3126637a44b5b6b5b75065f2210f9decb"
   },
   "suite_panels": 200,
   "suite_estimators": [
@@ -304,48 +311,98 @@
   "suite_rows": 17400,
   "source_revision": "1bd49bdf6fe328c93bda5e6df5c85d31bd963dcf",
   "bytes": {
-    "nfl17-0.js": 495023,
-    "nfl17-1.js": 411839,
+    "nfl17-0.js": 441723,
+    "nfl17-1.js": 441727,
     "nfl17-marks.js": 327332,
-    "nfl17-offline.js": 136343,
-    "index.html": 334605
+    "nfl17-offline.js": 191999,
+    "index.html": 565553
   },
-  "change_from": {
-    "github_commit": "bffcde1fb1eed6ef0f7ebd7714bb4c7f0d3aa75f",
-    "site_version": 211,
-    "data_sha256": "58d7afb172c080ac767389488800acf2932c9c8822434a9ac6c47b31cb21e2f9",
-    "preview_rows_changed": 3276,
-    "games_changed": 30,
-    "gross_updates": 32,
-    "changed_completed_ranks": 449,
-    "improved_leader_panels": 75
-  },
-  "interface": "Janus Game Center R1 · Cutback and full team records",
-  "ui_prepared_utc": "2026-12-13T01:29:33+00:00",
+  "interface": "Janus Game Center · Week 14 repriced leaders and archived Sunday 9 · Black Gold koi",
+  "ui_prepared_utc": "2026-12-13T19:32:08Z",
   "preview_update": {
-    "previewAsOf": "2026-12-12T07:39:00.024963Z",
-    "previewBuild": "2026-12-12T21:41:47.492632+00:00",
-    "delta_sha256": "583fb2db582c572e22446bfe3fd86c9fc2bf3c112e83f83af363121fc6b96b71",
-    "by_source": {
-      "draftkings": 1563,
-      "fanduel": 1563
-    },
-    "counts": {
-      "updated_rows": 3126,
-      "fixtures_updated": 30,
-      "pick_changes": 0,
-      "line_changes": 0,
-      "control_changes": 0,
-      "direct_changes": 0,
-      "side_changes": 0
-    }
+    "generated_utc": "2026-12-13T05:35:06.203287+00:00",
+    "observed_through": "2026-12-12T07:39:00.024963Z",
+    "preview_rows": 6618,
+    "calculated_late": 824,
+    "v17_signed": 0,
+    "sunday_2026_12_13": 9
   },
-  "ui_prepared_pacific": "2026-12-12T17:29:33-08:00",
-  "display_revision": "20261212-cutback-records-2",
+  "ui_prepared_pacific": "2026-12-13T11:32:08-08:00",
+  "display_revision": "20261213-r216-koi-193208",
   "previous_display": {
-    "site_version": 214,
-    "index_sha256": "387884bd2c3b162e2c8b092a16a6ed65210ecd7c6c5d68fe3dbf00a46734cfb9",
-    "data_sha256": "496857df98a9c0dc7fd1f2f229e4caa8ebfa3b61fac1991257150fce2d18b5df",
-    "source_commit": "92447492d4b32baa50d520f1421be18e248bfe4f"
+    "site_version": 222,
+    "index_sha256": "ad2d2292889cf97782aeffb19525262e6e373ab6a3ce227fa367a763d0937fb8",
+    "data_sha256": "897eea4761cf5aa4e19a972b1c98823c8e5ed531f4370c62d971db09879a03b9",
+    "source_commit": "bfde6772c694f42ab7f343a726c635b4fba3b89d"
+  },
+  "leader_refresh": {
+    "built_utc": "2026-12-13T18:04:39Z",
+    "earliest_source_utc": "2026-12-13T17:31:00Z",
+    "latest_source_utc": "2026-12-13T18:02:00Z",
+    "nfl215_inputs_through_utc": "2026-11-25T02:39:13Z",
+    "latest_model_input_utc": "2026-12-06T01:10:36Z",
+    "early_snapshot_utc": "2026-12-13T17:59:51Z",
+    "previews_only": true,
+    "games_by_source": {
+      "kalshi": 14,
+      "draftkings": 14,
+      "fanduel": 14
+    },
+    "distinct_verified_methods": 112,
+    "slots": {
+      "kalshi total": {
+        "calls": 609,
+        "requested": 700,
+        "leaders": 130
+      },
+      "kalshi spread": {
+        "calls": 654,
+        "requested": 700,
+        "leaders": 129
+      },
+      "kalshi winner": {
+        "calls": 626,
+        "requested": 700,
+        "leaders": 129
+      },
+      "kalshi two": {
+        "calls": 647,
+        "requested": 700,
+        "leaders": 140
+      },
+      "draftkings total": {
+        "calls": 674,
+        "requested": 700,
+        "leaders": 140
+      },
+      "draftkings spread": {
+        "calls": 649,
+        "requested": 700,
+        "leaders": 131
+      },
+      "draftkings winner": {
+        "calls": 682,
+        "requested": 700,
+        "leaders": 140
+      },
+      "fanduel total": {
+        "calls": 674,
+        "requested": 700,
+        "leaders": 140
+      },
+      "fanduel spread": {
+        "calls": 667,
+        "requested": 700,
+        "leaders": 131
+      },
+      "fanduel winner": {
+        "calls": 682,
+        "requested": 700,
+        "leaders": 140
+      }
+    },
+    "coverage": "Chiefs at Bengals uses the revised 10 AM Pacific kickoff. The original cutoff record retains the earlier schedule. Missing verified results are marked unavailable.",
+    "issues": 0,
+    "scope": "Ungraded preview · saved model rankings, frozen features, repriced main lines"
   }
 }

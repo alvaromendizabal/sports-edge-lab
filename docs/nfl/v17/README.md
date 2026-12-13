@@ -1,4 +1,35 @@
-# Janus Forecast · NFL 2026
+# Janus Forecast · NFL 2026 · R216
+
+[Week 14](https://nfl.janusforecast.com/#tab=sunday) · [Game desk](https://nfl.janusforecast.com/#tab=desk) · [Jets classic](https://nfl.janusforecast.com/?theme=classic-nyj) · [Offline edition](Janus-NFL-V17.html)
+
+## December 13 Pacific
+
+The Week 14 board compares repriced previews for 14 games using observations through 10:02 AM Pacific. Each game uses a pregame observation. Game desk retains the earlier lines and calculation times for comparison. The 6,564 available calls across 7,000 model slots include repeated lines across cutoffs. The remaining 436 slots lack verified calls. This display update leaves the historical rankings, weekly locks, Circa and forward grades unchanged.
+
+## December 12 Pacific
+
+This edition uses market observations through December 11 at 11:39 PM Pacific. The December 12 model run generated the board at 9:35 PM Pacific. The new run used 39,000 verified jobs and completed the other 13,773. Each job used five historical origins. The search had no failures or deferrals. All 260 panels were processed. Sixty Polymarket US panels still lack verified native coverage. No V17 issue has a forward grade.
+
+### Nine Sunday previews
+
+The [December 13 schedule](https://amp.nfl.com/news/week-14-schedule-change) contains 13 games. The screen compares the two-hour DraftKings previews with a separate [line snapshot](https://sportsfbi.com/nfl/odds) from 9:40 PM Pacific on December 12. A separate line check does not refresh any input. Of 26 spreads and totals, 21 lines matched and 16 had five direct calls with at least four supporting the leader. The ordered list uses agreement, support across the last seven cutoffs, quoted payout and game ID. Only the first pick per game qualifies. The page shows the first nine of ten qualifying games. Shared observations and related models make these votes correlated. They do not estimate the probability of winning.
+
+### Matched review
+
+The original 194 Kalshi questions kept their signed lines, kickoff times, deadlines and observations. One-hour spread calls improved from 121 to 124, gaining 42 and losing 39. Five-minute totals improved from 126 to 128, gaining 24 and losing 22. Each leader had 180 direct decisions and 14 fallbacks. These are season-selected replays. Historical validation, the 648 original weekly elections, Circa and independently signed results remain separate.
+
+### Team records and themes
+
+The [team ledger](team-records.csv.gz) has 36,480 records for 32 teams, 215 model IDs, 1,140 ranked selections and 429,540 team observations. Thirty records have no eligible grades at the five-day Kalshi native winner setting. This includes Baltimore, Indianapolis and the Jets. The main interface shows the reason when a grade is unavailable.
+
+The [theme picker](https://nfl.janusforecast.com/?theme=gold) opens in Black Gold, with the Janus koi in gold `#F5C66D` on black `#111113`. The masthead and icons follow all 162 themes. A saved theme or valid theme link takes precedence. Reset returns to Black Gold. All 66 original palettes remain selectable, along with three uniform-inspired choices for each team. Club colors come from the [digital registry](team-assets.json) with the Philadelphia guide override. Historical colors approximate uniforms on screen. Classic themes display original varsity monograms in the picker and matchups. Modern and White show current club logos. See the edition footer for all 32 club references.
+
+---
+
+## Archived notes for the preceding edition
+
+The notes below describe the earlier comparison. All relative links to current downloads now open the R216 edition.
+
 
 ## Team records · December 12
 
