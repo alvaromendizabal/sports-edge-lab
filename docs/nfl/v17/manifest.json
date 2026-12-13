@@ -20,13 +20,13 @@
   "v17_graded_panels": 200,
   "v17_roles": 1000,
   "v17_full_top_five": 200,
-  "offline_sha256": "af7dd61d9b734edff99c8b2556419c2054ac97b1ecaf364c52586eed35f3f859",
+  "offline_sha256": "696ff79b5bec2f7dda4a0221e4b68ae30d372971f4a14ad9367fa9524e9061f3",
   "files": {
     "nfl17-0.js": "df5c6424e3ea57e683fddf2cae5f22489767a805a8ffc41cc3df7b772c1fd36a",
     "nfl17-1.js": "429e23c767f12067dece9643d445cda284993d0ecea38a9125a82cbcfb3e50e7",
     "nfl17-marks.js": "12ae015cab3035384bff942c2f603b1a2ffc95d63c843ceb275def56c06f6bfc",
-    "nfl17-offline.js": "e79dbb432b7ba9b98c5bd37be2eb2af40e92355612298edd805ae1e4f559ed40",
-    "index.html": "387884bd2c3b162e2c8b092a16a6ed65210ecd7c6c5d68fe3dbf00a46734cfb9"
+    "nfl17-offline.js": "6bbd53a847510f3cfdfbb585e6f201fcd22bf98f60385ae598d11ed93399ade3",
+    "index.html": "0b256ebc9f20d46b556fd8a4862fdd68b62c45eb57232da263f0de893c754386"
   },
   "protocol_revision": "1bd49bdf6fe328c93bda5e6df5c85d31bd963dcf",
   "destination": "https://nfl.janusforecast.com/",
@@ -190,7 +190,7 @@
     }
   },
   "supplements": {
-    "Janus-NFL-V17.html": "af7dd61d9b734edff99c8b2556419c2054ac97b1ecaf364c52586eed35f3f859",
+    "Janus-NFL-V17.html": "696ff79b5bec2f7dda4a0221e4b68ae30d372971f4a14ad9367fa9524e9061f3",
     "README.md": "952d93e43c10625f0532e1e0cc21d853dff09d13cf0bcdc6f527d1a9269cb4f5",
     "exceptions.csv.gz": "2dac1e184cd1534a5df2fc55629252a4d1629b02ec79eecbdf3142d50266e4ce",
     "forest-pairs.csv": "438a0c2d7a86fd174c25f4b4f962740c49d34159974b6d9fe42730ec9b39f0bb",
@@ -307,8 +307,8 @@
     "nfl17-0.js": 495023,
     "nfl17-1.js": 411839,
     "nfl17-marks.js": 327332,
-    "nfl17-offline.js": 136115,
-    "index.html": 334039
+    "nfl17-offline.js": 136343,
+    "index.html": 334605
   },
   "change_from": {
     "github_commit": "bffcde1fb1eed6ef0f7ebd7714bb4c7f0d3aa75f",
@@ -321,7 +321,7 @@
     "improved_leader_panels": 75
   },
   "interface": "Janus Game Center R1 · Cutback and full team records",
-  "ui_prepared_utc": "2026-12-13T01:22:06+00:00",
+  "ui_prepared_utc": "2026-12-13T01:29:33+00:00",
   "preview_update": {
     "previewAsOf": "2026-12-12T07:39:00.024963Z",
     "previewBuild": "2026-12-12T21:41:47.492632+00:00",
@@ -340,12 +340,12 @@
       "side_changes": 0
     }
   },
-  "ui_prepared_pacific": "2026-12-12T17:22:06-08:00",
-  "display_revision": "20261212-cutback-records",
+  "ui_prepared_pacific": "2026-12-12T17:29:33-08:00",
+  "display_revision": "20261212-cutback-records-2",
   "previous_display": {
-    "site_version": 213,
-    "index_sha256": "38543017f3a379b4a636ff9bc262653c8b70539d94cbda6d2aaec2bac7eae50a",
+    "site_version": 214,
+    "index_sha256": "387884bd2c3b162e2c8b092a16a6ed65210ecd7c6c5d68fe3dbf00a46734cfb9",
     "data_sha256": "496857df98a9c0dc7fd1f2f229e4caa8ebfa3b61fac1991257150fce2d18b5df",
-    "source_commit": "2394c6e066707d2977f20af40b1c6ada7254da9f"
+    "source_commit": "92447492d4b32baa50d520f1421be18e248bfe4f"
   }
 }
