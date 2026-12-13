@@ -14,6 +14,20 @@ Test opponent and conference strength with common opponents, returning productio
 
 Serve every week through the announced postseason. Verify memory-bounded loading, a complete wrong-side example and true distinct model switches on a phone. Confirm the browser’s published data digest and date after any presentation repair.
 
+## Storage and Game Center additions
+
+Apply the [full supplement](supplement.md), [V57 storage rules](../storage.md) and [palette correction](../dashboard.md#game-center-identity-and-team-history) on each invocation. Keep this competition on V17. Target 1 TB free on the shared volume. Archive eligible work to verified private S3 in order of the oldest authenticated closure first, breaking ties by greater recoverable physical bytes. Use verified recall for eligible archived dependencies. Keep active, uncertain and protected dependencies local. Report actual free bytes, holds and the remaining gap.
+
+Use the [shared layout](../storage.md#one-project-layout) under `~/Janus/fbs/`. Write new work only in the assigned folders. After cleanup and before V17 research, [refresh features incrementally](../storage.md#incremental-feature-refresh). Keep one latest verified entry per unique feature with historical views by evidence clock. Extend only exact, causally equivalent overlaps. Branch on corrections or changed definitions. Preserve original locks, issues and recovery generations. Use the narrowest proven lossless types that maintain reader and fit speed.
+
+Keep every feature generation immediately usable locally through the shared data and indexes. Release only proven redundant feature copies with matching content, semantics, provenance, version and availability clock, and a tested equally fast local path. Adopt compressed partitioned Parquet for reusable tables only after [fidelity, reader, fit and cold/warm throughput checks](../storage.md#local-feature-access). Retain required memory-mapped arrays and fast materializations.
+
+Never exclude a candidate because of storage. Register systematic feature combinations, recombinations and ablations across compatible generations. Validate chronologically with leakage controls and report [attempted versus possible coverage and gaps](../frontier.md#feature-search-coverage).
+
+Default to gold koi on black, without a green tile. Theme the Janus mark across all 50 palettes. Preserve both official team marks and provide each selectable model’s version-specific Team history on the live site, GitHub and offline edition.
+
+Include every FBS opponent, including FCS, neutral sites, conference titles, bowls and CFP games across New Year. Resolve school aliases and conference changes by season. Keep sparse histories and unknown bracket opponents visible. Use “Before kickoff.”
+
 ## Nonnegotiable outputs
 
 - Use **2026** as the current season, including postseason. Use 2020 onward, held 2024 and 2025 for chronological validation. Keep current outcomes out of canonical selection. Show season-selected replays, earlier-only locks and independent forward records separately. Seek 70% winner, 70% spread and 70% total accuracy independently.

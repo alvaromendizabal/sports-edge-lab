@@ -1,0 +1,16 @@
+{
+  "schema": "nba.v17.public-verification-delta-manifest.v1",
+  "created_at_utc": "2026-12-12T23:48:33.062339+00:00",
+  "files": {
+    "verification-delta-20261212.html": {
+      "sha256": "d59f32b4a5aebc357ea08bbaf758134db5cf43fd804e7fcea3325db9b3a78c65",
+      "bytes": 11883
+    },
+    "verification-delta-20261212.json": {
+      "sha256": "bfa1c993c860c71c5484a6141571689508d7db90cd48a427b2595fa67a202254",
+      "bytes": 2382
+    }
+  },
+  "scientific_ledger_sha256": "c92c468a3641ef8a3e0450c6031de16f59232cf4498525694e22137cb31f4624",
+  "publication_performed": false
+}

@@ -56,9 +56,7 @@ Across all graded outright outcomes the highest record was 704/901.
 
 The preseason winner rule scored 616/816, the weekly rule scored 618/816, and Kalshi scored 620/816.
 
-**Picks · 2026-12-11 through 2026-12-18, Pacific**
-
-No FBS-involved game is scheduled for 2026-12-11.
+**Picks · 2026-12-12 through 2026-12-19, Pacific**
 
 | Game | T−15 Pacific | Winner | Spread | Total | Issue |
 |---|---|---|---|---|---|
@@ -69,6 +67,9 @@ No FBS-involved game is scheduled for 2026-12-11.
 | UConn vs Florida Atlantic | Dec 18, 07:45 AM PST | Florida Atlantic 51.1% · quoted Dec 08 09:33:15 PST · issued Dec 08 09:33:51 PST | no reported live pair; no two-sided Kalshi price with a frozen issue is available | no reported live pair; no two-sided Kalshi price with a frozen issue is available | The Odds API / Kalshi |
 | Cincinnati vs Alabama | Dec 18, 11:15 AM PST | Alabama 65.3% · quoted Dec 08 09:33:15 PST · issued Dec 08 09:33:51 PST | no reported live pair; no two-sided Kalshi price with a frozen issue is available | no reported live pair; no two-sided Kalshi price with a frozen issue is available | The Odds API / Kalshi |
 | Indiana vs BYU | Dec 18, 04:45 PM PST | BYU 51.1% · quoted Dec 08 09:33:15 PST · issued Dec 08 09:33:51 PST | BYU -1.5 50.5% · quoted Dec 08 09:33:15 PST · issued Dec 08 09:33:51 PST | no reported live pair; no two-sided Kalshi price with a frozen issue is available | The Odds API / Kalshi |
+| Iowa vs Tennessee | Dec 19, 08:45 AM PST | Tennessee 55.8% · quoted Dec 08 09:33:15 PST · issued Dec 08 09:33:51 PST | Iowa +4.5 51.1% · quoted Dec 08 09:33:15 PST · issued Dec 08 09:33:51 PST | no reported live pair; no two-sided Kalshi price with a frozen issue is available | The Odds API / Kalshi |
+| Boise State vs Texas | Dec 19, 12:15 PM PST | Boise State 53.7% · quoted Dec 08 09:33:15 PST · issued Dec 08 09:33:51 PST | Boise State +20.5 85.7% · quoted Dec 08 09:33:15 PST · issued Dec 08 09:33:51 PST | no reported live pair; no two-sided Kalshi price with a frozen issue is available | The Odds API / Kalshi |
+| Texas Tech vs Miami | Dec 19, 04:15 PM PST | Miami 51.1% · quoted Dec 08 09:33:15 PST · issued Dec 08 09:33:51 PST | Texas Tech +6.5 56.8% · quoted Dec 08 09:33:15 PST · issued Dec 08 09:33:51 PST | no reported live pair; no two-sided Kalshi price with a frozen issue is available | The Odds API / Kalshi |
 
 **Six registered V160 challenger methods** · Best of six registered challengers on held-out games. The choice among the six uses 2026 validation outcomes.
 

@@ -16,6 +16,10 @@
 
 Paste one short prompt into the corresponding project chat. The links lead to independent owners. NCAA infrastructure can be shared while each study owns its own fixtures, fits, choices, frozen issues, forecasts and publication receipt.
 
+## Shared additions for the next run
+
+Use [V57 storage and recall](storage.md) with the [Game Center correction](dashboard.md#game-center-identity-and-team-history). The scientific edition remains V17. Use [one project layout](storage.md#one-project-layout) below `~/Janus/`. After cleanup, [refresh the latest verified feature data](storage.md#incremental-feature-refresh) before research. Maintain one current entry per feature. Retain fast, local, time-specific views of all generations through shared data and indexes. The [feature access checks](storage.md#local-feature-access) apply before releasing a redundant copy. Start with the oldest eligible closed generations and retain [search coverage](frontier.md#feature-search-coverage) across storage changes. Each short prompt invokes its updated owner guide. The full additions can also be copied from [NFL](nfl/supplement.md), [FBS](fbs/supplement.md), [NBA](nba/supplement.md), [NCAA men](ncaam/supplement.md) or [NCAA women](ncaaw/supplement.md).
+
 ## What changes
 
 - **Ten distinct times** cover T−5d, T−2d, T−1d, T−2h, T−1h, T−45m, T−30m, T−15m, T−10m and T−5m. One selector per time. The closest historical pregame observation carries its real timestamp. Only information available by the deadline can support an on-time claim.

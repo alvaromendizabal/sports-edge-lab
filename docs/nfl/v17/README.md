@@ -1,62 +1,116 @@
 # Janus Forecast · NFL 2026
 
-[Weekly picks](https://nfl.janusforecast.com/) · [Download the offline board](https://github.com/alvaromendizabal/sports-edge-lab/raw/refs/heads/main/docs/nfl/v17/Janus-NFL-V17.html) · [Previous edition](https://nfl.janusforecast.com/v16.html)
+## December 12 preview and weekly review
 
-**V17 R1** covers all 285 schedule slots. The 194 finals include one tie. The other 91 slots include 13 postseason games. The latest source collection ended on December 11, 2026 at 3:25:00 pm Pacific (23:25:00 UTC). The board was generated at 3:25:47 pm Pacific (23:25:47 UTC). Individual quotes, calculations, calls and source revisions keep their own times.
+The interface was updated 2026-12-12T15:54:22-08:00 Pacific (2026-12-12T23:54:22+00:00). The original forecast snapshot ends at 06:22:50 UTC on December 12. All historical calls, ranks, weekly freezes, Circa records, issued picks and confidence lists remain tied to their original evidence. No grade changed.
 
-Choose the week, game, source, market and cutoff. Select a model to isolate its vote, compare two or restore all five. A model keeps its own identity across questions. A missing companion call stays blank. The two confidence lists rank games, while the model controls compare five different policies on one game. An upcoming call is a preview until an original issue can be verified.
+The [updated sportsbook previews](https://nfl.janusforecast.com/#tab=desk&week=REG-15&game=2026_15_SF_LAC&source=draftkings&market=winner&cutoff=T5D&basis=causal) use observations between 07:31:36 and 07:31:59 UTC on December 12. We verified the feed through 11:39 pm Pacific on December 11 (2026-12-12T07:39:00.024963Z). The calculation completed at 1:41 pm Pacific on December 12 (2026-12-12T21:41:47.492632+00:00). Across 30 scheduled games, DraftKings and FanDuel each supplied 1,563 refreshed rows. All 15,630 model picks, lines, controls and direct or fallback designations remained the same. We kept 144 earlier rows where the new calculation missed the cutoff. Another six lacked an exact match to the original fitted model or forecast. No preview earned forward credit.
 
-## December 11 Game Center update
+Of 23,034 historical sportsbook rows graded in both snapshots, 2,939 had identical targets. Other rows changed timing, prices, lines or source evidence. Eight rows gained grades and 37 lost them. Those revisions remain under review. These counts repeat games across markets, cutoffs and timing rules.
 
-The default is Black Gold with the original Janus koi. Theme offers 50 choices and a reset. Open [the Week 10 Rams total](https://nfl.janusforecast.com/#tab=desk&week=REG-10&game=2026_10_LA_ARI&source=kalshi&market=total&cutoff=T5M&basis=causal&design=native&th=NFL-V16-T-ef334436e6&club=LA&side=all&route=2026_10_LA_ARI~kalshi~native~total~T5M~causal) and choose either team. The history shows each policy’s own earlier calls at the displayed cutoff. Results without a publication clock are labeled as retrospective. Weekly decisions and historical validation have separate records. An unpublished history or missing companion is unavailable.
+[Compare all five](https://nfl.janusforecast.com/#tab=desk&week=REG-10&game=2026_10_LA_ARI&source=kalshi&market=total&cutoff=T5M&basis=causal) under **All ten cutoffs**. Choose any call to open its own policy and cutoff. [Weekly locks](https://nfl.janusforecast.com/#tab=records&track=weekly&market=spread&source=kalshi&basis=legacy&cutoff=T15M) now show all 648 elections across 36 series, including 144 archived rows at the earlier and exact 15-minute observations. The 6,548 graded decisions reconcile to their matched controls, with 5,817 direct calls and 731 fallbacks. These are retrospective comparisons. None earned independent issue credit.
 
-The Rams’ respective market leaders at five minutes were 6/9 for Winner (5/8 for, 1/1 against), 8/9 for Spread (5/6 for, 3/3 against) and 5/9 for Total (2/4 Over, 3/5 Under) before this fixture. The Over 48.5 at Washington lost 20–13. The selected game and subsequent games do not contribute. A market switch changes the policy.
+[Team history](https://nfl.janusforecast.com/#tab=desk&week=REG-12&game=2026_12_DEN_PIT&source=kalshi&market=spread&cutoff=T5D&basis=causal) now withholds scores until after the latest linked exchange settlement for each of 194 finals, rounded up to the minute. Pittsburgh at Philadelphia had already started when Denver at Pittsburgh reached five days before kickoff. Its final was still unavailable and is excluded. This conservative proxy does not establish the official publication time of a score. Eight kickoffs differ from the saved original schedule. Both dates are visible in Coverage.
 
-Repricing reproduced 74,100 targets. Two new responses and 177 reused responses updated 3,288 preview observations for 30 games, including 136 payout changes. None changed a graded leader, line or control choice. Nine workers completed 260 comparisons in 12.28 seconds with 99.64 CPU seconds. All five policies are available on 200 panels. Sixty US exchange panels remain unsupported. An independent check of 465 grades concerns one legacy game. None qualify as V17 forward issues.
+The forecast comparison still covers 200 of 260 panels. No new coverage is claimed for the 60 unresolved Polymarket US panels. All preview lists retain their actual calculation or issue times. The native team marks and 50 palette definitions are unchanged.
 
-[Team marks and colors](team-assets.json) cover 544 named team slots. All 32 identities matched the NFL directory. The two ESPN colors per team match the retained registry. Philadelphia’s first-party guide overrides its digital green with #004851. Thirty teams still lack full first-party hexadecimal confirmation. Twenty-six playoff team slots await opponents.
+## Bounded historical qualification
 
-[Eight additional forest variants](forest-study.md) bring the [combined comparison](held-73.csv) to 73 per market. All 12,080 new predictions reproduced. At equal annual weights the leaders remain unchanged. Tests cover the served and offline programs in a JavaScript harness, including storage denial, all ten cutoffs and all 1,000 supported model switches. Physical phone and browser appearance remain unconfirmed.
+[Review the rankings](https://nfl.janusforecast.com/#tab=records&track=historic&market=winner) · [All 72 comparisons and five year weights](held-qualification.csv) · [Study summaries](held-qualification.jsonl)
 
-## What the models got right
+In 2024 and 2025, the leading winner challenger got one more game right than the leader of the earlier 127-method study. Spread and total challengers finished behind their earlier leaders. The fixed comparison uses market logistic regression. Counts pool the games in both seasons. The ranking gives each season equal weight by default.
 
-These are **season-selected replays** of prices available at the decision. Each row compares the leader with the fixed shorter-payout control on the same games. The figures in parentheses give the direct and fallback counts. Kalshi winner here uses both sides of one contract.
+| Market | Evaluations | Prior leader | Fixed control | Challenger leader | 2024 | 2025 | Weighted accuracy |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Winner | 18 | 349/507 | 348/507 | 350/507 | 185/254 | 165/253 | 69.026% |
+| Spread | 18 | 269/501 | 260/501 | 263/501 | 136/250 | 127/251 | 52.499% |
+| Total | 36 | 282/502 | 234/502 | 280/502 | 144/248 | 136/254 | 55.804% |
 
-| Cutoff | Winner vs control | Spread vs control | Total vs control |
-| --- | --- | --- | --- |
-| Five days | 12 vs 10 of 17 (3 + 14) | 104 vs 83 of 182 (182 + 0) | 105 vs 96 of 182 (182 + 0) |
-| One hour | 126 vs 120 of 179 (179 + 0) | 121 vs 106 of 194 (18 + 176) | 122 vs 106 of 194 (179 + 15) |
-| Fifteen minutes | 136 vs 131 of 193 (193 + 0) | 114 vs 100 of 194 (194 + 0) | 122 vs 101 of 194 (194 + 0) |
-| Five minutes | 136 vs 131 of 193 (193 + 0) | 114 vs 109 of 194 (144 + 50) | 126 vs 96 of 194 (192 + 2) |
+The totals comparison includes both directions. Those rows share the same games. Earlier results were known before testing. No gain over the fixed control passed the Holm adjustment at 5%. These diagnostics use historical scores and weekly thresholds without verified venue or cutoff timestamps. They have no effect on the 2026 picks, weekly locks, Circa or forward record.
 
-### The five-minute record
+**Spread remains under review.** A shuffled control scored 266/501 against 263/501 for the leading challenger. Across 36 weeks the control led in 17, trailed in 15 and tied in four. The two-sided sign test gave p = 0.860. Reordering rows in six runs and changing the held labels in six checks produced no changes to predictions or fitted states. These checks cannot establish when the original lines and settlement data became available.
 
-[Compare the two totals leaders](https://nfl.janusforecast.com/#tab=desk&week=REG-10&game=2026_10_LA_ARI&source=kalshi&market=total&cutoff=T5M&basis=causal&design=native). Both scored **126/194 (64.95%)** with different picks. Rank one used 192 direct forecasts and two fallbacks. Rank two used 194 direct forecasts. Their picks and fallback flags match the two archived V16 records on all 194 games. Equivalent policies share one ranking slot, so the displayed identifiers can change. The top reversal changed 125 of the original policy’s calls, lifting its score from 95 to 126. The strongest ordinary total scored 107.
+## Winner replay and historical model comparison
 
-An earlier V17 check rejected every forecast tied to a rescheduled game. Comparing the original inputs restored the unchanged forecasts, including the correct unders for Pittsburgh at Philadelphia (37.5) and Jacksonville at the Giants (44.5). The Las Vegas at San Francisco over (51.5) kept its side. These three calls explain the move from 189 direct picks and 124 correct to 192 direct and 126 correct. The prices, deadlines and graded games stayed fixed. Forecasts with changed inputs remain excluded from direct use.
+Open the [V16 winner replay](https://nfl.janusforecast.com/#tab=desk&week=REG-10&game=2026_10_LA_ARI&source=kalshi&market=winner&cutoff=T15M&basis=legacy&design=native&review=NFL-V16-W-LEGACY-T15) or use **V16 winner** on any matchup. The switch selects only **NFL-V16-W-LEGACY-T15** with the original Kalshi native market, 15 minutes before kickoff. Its season-selected replay scored **140/193** against **131/193** for the matched control, with 192 direct calls and one fallback. This full-period record includes model selection. It is separate from each team's earlier games, weekly locks and verified forward issues.
 
-The five-minute winner reached 70.5% of binary finals. Its 95% Wilson interval spans 63.7% to 76.5%. Spread and total needed 22 and 10 more correct calls to reach 70%. Earlier-only weekly choices scored 130/193, 101/194 and 108/194 on this edition’s five-minute targets.
+[Compare 127 methods](https://nfl.janusforecast.com/#tab=records&track=historic&market=winner) in each market or [download all five weighting choices](held-127.csv). The 48 new configurations test recent form over four, eight and sixteen games, prior-season results, opponent strength, variability, calibration and combinations of models. The 288 historical fits use the installed SageMaker release. Local histogram boosting scores differed, so this table uses the verified SageMaker results for all 48 new configurations. The strongest new spread model, a 16-game Random Forest, tied the previous correct count. The previous leader remains slightly ahead when each year gets equal weight. The table counts correct calls across both seasons and gives each season half the weight when computing accuracy.
 
-The strongest spread on all 194 finals was **121/194 at one hour**. Only 18 picks came directly from the model. The other 176 used its fallback rule. The earlier-only weekly spread ballot scored 100/194 against 106/194 for the fixed control. A season-selected record cannot establish an advantage on future games.
+| Market | Best of the previous 79 | Best new configuration |
+|---|---|---|
+| Winner | Market information (349/507, 68.829%) | Trend / Residual CDF (329/507, 64.894%) |
+| Spread | Nonlinear form logistic (269/501, 53.696%) | 16 games / Random Forest (269/501, 53.690%) |
+| Total | Lagged count model (282/502, 56.169%) | Trend / Random Forest (272/502, 54.181%) |
 
-### New comparisons
+The comparison uses the same 507 winners, 501 spreads and 502 totals for each method. Weekly lines lack verified venue and cutoff stamps. The 72,480 additional historical calls count one call per method per eligible game and market. The rankings include model selection. The 2026 replay, 648 weekly locks, Circa selections and independent record retain their prior evidence. All 52 published weekly summaries have matched controls.
 
-The [65-policy validation](held-comparison.md) uses equal weights for 2024 and 2025. Gaussian naive Bayes led the original 21 direct classifiers on totals at 53.98%. Bayesian ridge reached 55.55% as a score regressor. Neither displaced the 56.17% lagged count model. The historical weekly lines have no verified venue attribution.
+## 2026 replay through December 11 at 10:22 pm Pacific
 
-The authenticated production run trained XGBoost, LightGBM, CatBoost, PyTorch and TensorFlow classifiers alongside 16 scikit-learn classifiers and 12 scikit-learn regressors. Both types of Histogram Gradient Boosting and Random Forest are included. Among the 21 direct classifiers, CatBoost led winner picks at 64.49% and XGBoost led spread picks at 52.29%. The two neural frameworks used the same architecture and starting weights. They returned identical sides and count as a single ballot wherever they agree on every eligible game.
+[Open the Game Center](https://nfl.janusforecast.com/) · [Offline edition](Janus-NFL-V17.html) · [Matched comparisons](matched.csv) · [All five choices](top-five.csv) · [87 estimators](sklearn-models.csv)
 
-The two five-minute Extra Trees leaders disagreed only twice. In Week 10, the first ballot used a fallback over 32.5 for the Rams at Arizona. The second took the under. The over was correct. In Week 12, the first used a fallback under 41.5 for New England at the Chargers. The second took the over and was correct. Both leaders therefore finished with the same record. At one hour, the spread leader was right on 14 of 18 direct calls and 107 of 176 fallback calls.
+The original replay uses observations through December 11 at 10:22:50 pm Pacific, December 12 at 06:22:50 UTC. The board was generated 34 seconds later. The 285 fixture slots include 194 finals with one tie and 91 future slots including 13 playoff placeholders. Each game appears at ten times before kickoff for all four sources and three questions. The 34,200 cells expand into 260 comparisons across two time rules and a second Kalshi Winner design.
 
-[All 260 comparisons](matched.csv) · [Five distinct roles per supported panel](top-five.csv) · [33 estimators across six modeling libraries](sklearn-models.csv) · [Validation design](validation.md) · [Coverage exceptions](exceptions.csv.gz) · [Study results](study-register.jsonl) · [File hashes](manifest.json)
+The 48 new configurations improved the leading count on 52 Spread and 23 Total comparisons. None displaced a historical leader on the 2024–25 equal-season comparison. The season replay includes model selection and repeated games at different times. It has no independent V17 forward grades. The price feed refreshed 3,276 preview observations across 30 games and 32 prices changed. Rechecking all earlier matched decisions found no changes to their predictions.
 
-## Coverage and issue history
+### Available by the decision time
 
-- Five-day same-contract winners had 177 later-only observations. At one hour, 14 were later only and one was a tie. The five-day point markets each lack 12 timely pairs. The closest historical comparison permits later pregame prices and breaks equal distances toward the earlier one. It grades 193 winners, 194 spreads and 194 totals at each cutoff. At five days 189, 17 and 17 of those respective grades use later observations. The separate opposing-team YES design cannot fill the single-contract winner gaps.
-- Reconciliation of three provider event clocks added 240 sportsbook observations without shifting official deadlines. Regular DraftKings and FanDuel each paired all 194 finals at five days and one hour. Book results are score-derived with pushes excluded. The Polymarket US contract and settlement evidence remains incomplete. Its 60 comparisons are unavailable, and no four-venue claim is possible. The archive remains incomplete and executable size and fees are unverified.
-- The 648 frozen weekly elections and 6,548 original decision rows remain separate. Of 508 legacy records reviewed, 472 settled references all concerned Minnesota at New England. All 465 with an identified policy reproduced. Seven lacked a selected policy. No independent V17 issue or grade exists. Circa Week 14 has five frozen selections, one win and four pending. A push earns half a point. No contest entry was submitted.
+At five minutes before kickoff the leading Kalshi Spread replay moved from 114 to 118 correct with 194 direct calls. Total remained at 126 correct with 192 direct calls and two fallbacks. At one hour the higher Spread count relies heavily on the fixed control. The following comparisons show the difference. A missing quote remains outside the graded denominator.
 
-## How to read the files
+| Source | Market | Before kickoff | Correct / graded | Control | Direct | Fallback |
+|---|---|---|---|---|---|---|
+| DraftKings | Spread | 15m | 115/188 | 88 | 188 | 0 |
+| DraftKings | Spread | 1h | 115/188 | 89 | 188 | 0 |
+| DraftKings | Spread | 5d | 118/188 | 90 | 188 | 0 |
+| DraftKings | Spread | 5m | 115/188 | 89 | 188 | 0 |
+| DraftKings | Total | 15m | 118/194 | 102 | 191 | 3 |
+| DraftKings | Total | 1h | 118/194 | 97 | 191 | 3 |
+| DraftKings | Total | 5d | 115/194 | 111 | 16 | 178 |
+| DraftKings | Total | 5m | 118/194 | 95 | 191 | 3 |
+| DraftKings | Winner | 15m | 133/193 | 130 | 177 | 16 |
+| DraftKings | Winner | 1h | 133/193 | 130 | 177 | 16 |
+| DraftKings | Winner | 5d | 129/193 | 127 | 16 | 177 |
+| DraftKings | Winner | 5m | 133/193 | 130 | 177 | 16 |
+| FanDuel | Spread | 15m | 118/191 | 95 | 191 | 0 |
+| FanDuel | Spread | 1h | 118/191 | 95 | 191 | 0 |
+| FanDuel | Spread | 5d | 118/189 | 89 | 189 | 0 |
+| FanDuel | Spread | 5m | 117/192 | 98 | 192 | 0 |
+| FanDuel | Total | 15m | 117/194 | 104 | 194 | 0 |
+| FanDuel | Total | 1h | 117/194 | 104 | 194 | 0 |
+| FanDuel | Total | 5d | 114/194 | 97 | 191 | 3 |
+| FanDuel | Total | 5m | 117/194 | 107 | 194 | 0 |
+| FanDuel | Winner | 15m | 133/193 | 131 | 177 | 16 |
+| FanDuel | Winner | 1h | 133/193 | 131 | 177 | 16 |
+| FanDuel | Winner | 5d | 129/193 | 128 | 16 | 177 |
+| FanDuel | Winner | 5m | 133/193 | 130 | 177 | 16 |
+| Kalshi | Spread | 15m | 117/194 | 100 | 194 | 0 |
+| Kalshi | Spread | 1h | 121/194 | 106 | 18 | 176 |
+| Kalshi | Spread | 5d | 112/182 | 83 | 182 | 0 |
+| Kalshi | Spread | 5m | 118/194 | 109 | 194 | 0 |
+| Kalshi | Total | 15m | 122/194 | 101 | 194 | 0 |
+| Kalshi | Total | 1h | 122/194 | 106 | 179 | 15 |
+| Kalshi | Total | 5d | 106/182 | 96 | 182 | 0 |
+| Kalshi | Total | 5m | 126/194 | 96 | 192 | 2 |
+| Kalshi | Winner | 15m | 136/193 | 131 | 193 | 0 |
+| Kalshi | Winner | 1h | 126/179 | 120 | 179 | 0 |
+| Kalshi | Winner | 5d | 12/17 | 10 | 3 | 14 |
+| Kalshi | Winner | 5m | 136/193 | 131 | 193 | 0 |
+| Polymarket US | Spread | 15m | Unavailable | — | — | — |
+| Polymarket US | Spread | 1h | Unavailable | — | — | — |
+| Polymarket US | Spread | 5d | Unavailable | — | — | — |
+| Polymarket US | Spread | 5m | Unavailable | — | — | — |
+| Polymarket US | Total | 15m | Unavailable | — | — | — |
+| Polymarket US | Total | 1h | Unavailable | — | — | — |
+| Polymarket US | Total | 5d | Unavailable | — | — | — |
+| Polymarket US | Total | 5m | Unavailable | — | — | — |
+| Polymarket US | Winner | 15m | Unavailable | — | — | — |
+| Polymarket US | Winner | 1h | Unavailable | — | — | — |
+| Polymarket US | Winner | 5d | Unavailable | — | — | — |
+| Polymarket US | Winner | 5m | Unavailable | — | — | — |
 
-The two evidence bases share the 34,200 primary source cells. Opposing-team YES supplies one extra winner design. The 260 panels span both bases and all ten cutoffs. In the downloads, causal means available by the cutoff and closest means nearest pregame. Each unavailable row in the exception file retains its reason and any known neighboring clocks. Blank values mean unavailable. The graded cohort hash binds the selected question, observation and rules. The 369,340 evaluations count policies across panels, including repeated policies and equivalent ballots. The first five distinct side vectors on each supported panel appear in rank order. Accuracy breaks first, then Brier when comparable across the whole tie group, then stable order.
+## Evidence and coverage
 
-The matched file reports the unrestricted leader, strongest ordinary policy and strongest new or restored challenger. The Wilson and paired week-block intervals are descriptive after selection. No current-season contrast cleared the conservative full-search correction. The public version omits raw quotes, private model probabilities and recipes. This is a partial evidence release. The original issue history, selection-exposed replays and historical validation answer separate questions.
+The 200 supported panels have five distinct choices each. Sixty Polymarket US panels still need native contract and settlement evidence. Prices alone do not certify a market. Earlier and nearest quotes are separate. All 52 published weekly summaries now show the matched control. The 648 election rows, original issue times and five Circa selections retain their original identities. Circa uses its own deadline, actual lines and one half of a point for a push. The public view omits private contest entries.
+
+The current comparison ran 383,380 policy evaluations. That count includes repeated policies and equivalent choices. The five roles are distinct by their full graded side vectors. Accuracy comes first, then Brier where comparable, then stable model identity. Team history uses the model version and same market, source, cutoff and track. Games still in progress at the relevant observation and the selected game are excluded. A fallback uses the stated market control only for a known question.
+
+The original koi artwork supplies the silhouette. The displayed fish and its background follow the selected palette. Black Gold is the default. All 32 team marks match the approved registry. Two palettes have direct club-guide references, and 30 still await that additional check.

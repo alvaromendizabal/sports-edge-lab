@@ -2,6 +2,14 @@
 
 Use the [shared live supervisor](../../runtime/execution/README.md) or a proven equivalent. The [activation guide](../../runtime/execution/ACTIVATION_AND_SCOPE.md) describes the existing outer process. The [V17 reference](reference/README.md) supplies a compact display and an offline concurrency check.
 
+## Shared storage on every invocation
+
+Follow [V57 storage and recovery](storage.md). Review the latest whole-home inventory and current filesystem measurements. Declare the active dependencies and peak staging budget before work begins. Use authenticated recall for eligible archived dependencies before treating a file as missing. Prove the reader supports restoration before releasing an eligible local replica. Keep unresolved, protected and active dependencies in place. On closure supply a manifest of eligible outputs and a separate list of protected paths to the shared coordinator. Keep the 1 TB free-space goal and all existing storage and launch guards.
+
+Use the [standard folders](storage.md#one-project-layout) under `~/Janus/<sport>/` for new work. Inventory legacy locations, deduplicate verified material and retain existing bindings until every reader and lock is safe. Queue fully closed eligible generations by verified closure time, oldest first, then by greater recoverable physical space. Preserve an authenticated, equally fast local path for every feature generation and every reader. Follow the [local feature checks](storage.md#local-feature-access) for compressed partitioned Parquet, exact fidelity, reader and fit parity, cold and warm throughput and any needed memory-mapped arrays. Reconcile [trial coverage](frontier.md#feature-search-coverage) before and after storage changes. If a local dependency fails, retain the candidate, flag the blockage and repair it before claiming complete evaluation.
+
+After cleanup and headroom checks, [refresh the feature catalog](storage.md#incremental-feature-refresh) before V17 research. Append new rows only to a verified base with exact overlap and unchanged causal definitions. Isolate corrections and time-specific branches. Recheck bit widths, compression, speed and round-trip fidelity before promotion. Freeze each run’s immutable catalog and dependency identities. Resume against that snapshot even if the current selection advances. Treat verified reuse and data refresh separately from training.
+
 ## Plan and admit work
 
 - Honor `--cores N|auto`, `--max-workers N`, `--max-compute-cost-usd 200` and the existing 24-hour ceiling. Aim for 4–42 genuinely busy workers. Never exceed 42 shared worker tokens. Honor lower explicit limits, affinity, CPU quota, measured RAM per process, disk reserve, I/O saturation, concurrent leases and the number of eligible tasks. Count native BLAS, OpenMP and estimator threads. Set them to one for process-parallel fits unless a measured, bounded allocation replaces it. A claimed pool size is not measured parallelism.
