@@ -20,13 +20,13 @@
   "v17_graded_panels": 200,
   "v17_roles": 1000,
   "v17_full_top_five": 200,
-  "offline_sha256": "8aaf49047729fd85774b61f1b31fdb519b133ec654eab02201734a5cce23e779",
+  "offline_sha256": "a7f45a309df124c27522bae7c9ce4fa478b4850ce18411d2f1544a2689ba5384",
   "files": {
     "nfl17-0.js": "c390c1ae03e3bbf69e9f07a78c6fb4073f0a714cca0a66a822e3ee8884f78d3a",
     "nfl17-1.js": "dffe7e85d9059556b42729e159a03c2e86a6a7cfa1c15ef78dc57043c99f1913",
     "nfl17-marks.js": "12ae015cab3035384bff942c2f603b1a2ffc95d63c843ceb275def56c06f6bfc",
-    "nfl17-offline.js": "78848e6fb27c6a2db7e5e37a5050d1aeba9d8a1f831b39ffc8ccc5415991dc5e",
-    "index.html": "dca930ff0ec0548a042e6c48c3aad1cffa4ea49a998e00ec9bb2c60ed09a6697"
+    "nfl17-offline.js": "7f1f4897bbd286a7ad9d456d54b4ac4683e52d52aedc3a3084d97ec6fddec478",
+    "index.html": "ea59d12d8a98e03b6c84ca849b599e67d29b02d53b3f7d32df2cbcc3553b479a"
   },
   "protocol_revision": "1bd49bdf6fe328c93bda5e6df5c85d31bd963dcf",
   "destination": "https://nfl.janusforecast.com/",
@@ -852,7 +852,7 @@
     }
   },
   "supplements": {
-    "Janus-NFL-V17.html": "8aaf49047729fd85774b61f1b31fdb519b133ec654eab02201734a5cce23e779",
+    "Janus-NFL-V17.html": "a7f45a309df124c27522bae7c9ce4fa478b4850ce18411d2f1544a2689ba5384",
     "README.md": "e7dedb3bbf49772ae754668cf6798e85fc9e132f1c401b42cf16f1b0e62d26d1",
     "exceptions.csv.gz": "30b01e47eebe14ec5781bd85ffb5fe7335387419d524aa64fd3dafea7f363566",
     "forest-pairs.csv": "438a0c2d7a86fd174c25f4b4f962740c49d34159974b6d9fe42730ec9b39f0bb",
@@ -996,8 +996,8 @@
     "nfl17-0.js": 442703,
     "nfl17-1.js": 442703,
     "nfl17-marks.js": 327332,
-    "nfl17-offline.js": 1370835,
-    "index.html": 4639422,
+    "nfl17-offline.js": 1370999,
+    "index.html": 4640643,
     "week14-model-accuracy.csv": 213113,
     "totals/index.html": 629,
     "against-the-spread/index.html": 634,
