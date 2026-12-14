@@ -25,6 +25,21 @@ class KalshiCoverage(unittest.TestCase):
                                  "alternates", "native bid/ask", "pending"):
                         self.assertIn(term.lower(), first.lower())
 
+    def test_line_inputs_follow_coverage(self):
+        for key in POLICY["projects"]:
+            for name in ("owner", "run", "supplement"):
+                guide = (ROOT / key / (name + ".md")).read_text()
+                self.assertIn("(../line-inputs.md)", guide.split("\n\n")[2])
+                if name != "owner":
+                    prompt = guide.split("```text\n")[1].split("\n```")[0]
+                    paragraph = prompt.split("\n\n")[2]
+                    for term in ("signed spread", "both quoted payouts", "winners",
+                                 "price-free", "line-only", "missing training prices"):
+                        self.assertIn(term, paragraph)
+        for name in ("kalshi", "master", "README", "short-prompts", "models",
+                     "features", "dashboard", "markets", "acceptance"):
+            self.assertIn("(line-inputs.md)", (ROOT / (name + ".md")).read_text())
+
     def test_timing_and_source_rules(self):
         sheet = (ROOT / "kalshi.md").read_text()
         for term in ["bookmakers=kalshi", "previous_timestamp", "next_timestamp",

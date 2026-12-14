@@ -18,6 +18,9 @@ Rank frozen candidates on 2025 only. Require an immutable lock of every listed c
 
 ## Five-project checks
 
+- [price_features.py](price_features.py) builds two-sided numeric inputs from a single authenticated question. See [the line and price rules](../line-inputs.md) and [invented pairs](test_price_features.py). Check the training schema and the actual inference inputs separately. An eligible quote alone does not prove a fitted model used it.
+- [test_kalshi_coverage.py](test_kalshi_coverage.py) verifies the [coverage directive](../kalshi.md), prompt placement and expected panel counts on synthetic IDs. Live coverage requires independent receipts.
+
 - [game_ledger.py](game_ledger.py) audits every expected panel against an independent list of official IDs. Pass separate ledgers for each method and timing basis. Include gaps and additional contracts even when a whole panel is unavailable. Feed only already authenticated targets and native settlements. Use `paired_counts` on audited rows sharing the same target and panel. The tests cover missing, duplicate, substituted and ungraded rows.
 - [election.py](election.py) selects distinct eligible delegates from the local 2025 validation season alone and computes three votes. Supply the registered identities and authenticated, clock-checked decisions. Keep an unsupported question separate from an empty election. See [invented examples](test_election.py) and the [election procedure](../caucus.md).
 - [test_exchange.py](test_exchange.py) checks project routing, anchored evidence, the design template and the prompt pack against the [policy contract](../contracts/policy.json). The [trial catalog](../contracts/exchange.csv) lists proposals, not promotions.
