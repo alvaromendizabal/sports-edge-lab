@@ -1,0 +1,831 @@
+{
+  "schema": 1,
+  "sport": "NFL",
+  "season": 2026,
+  "week": 14,
+  "timezone": "America/Los_Angeles",
+  "stories": [
+    {
+      "slug": "detroit-injury-replacements",
+      "route": "#tab=stories&season=2026&week=14&story=detroit-injury-replacements",
+      "title": "How is Detroit still winning?",
+      "type": "team-analysis",
+      "teams": [
+        "DET"
+      ],
+      "fixture": null,
+      "edition_date_pt": "2026-12-14",
+      "game_date_pt": null,
+      "status": "retrospective",
+      "coverage_through_week": 14,
+      "sources": [
+        [
+          "Detroit schedule",
+          "https://www.detroitlions.com/schedule/2026/"
+        ],
+        [
+          "Rookie scouting report",
+          "https://www.detroitlions.com/news/a-closer-look-edge-rusher-derrick-moore"
+        ],
+        [
+          "Pass rush comparison",
+          "https://www.pff.com/news/nfl-aidan-hutchinson-injury-lions-pass-rush"
+        ],
+        [
+          "Week 14 game book",
+          "https://static.www.nfl.com/image/upload/v1797197064/gamecenter/ac208ebc-4feb-11f1-abca-2c54536568a9.pdf#page=3"
+        ]
+      ],
+      "cover_graphic": 1,
+      "editions": [
+        {
+          "id": "analysis",
+          "cards": [
+            {
+              "position": 1,
+              "path": "graphics/detroit-injury-replacements/analysis/01.png",
+              "title": "How is Detroit still winning?",
+              "alt": "Detroit’s 10–3 record hides two different stories. Its defense first won games when the offense scored very little. Later, Detroit found enough offense to win with a depleted defense.",
+              "width": 1290,
+              "height": 2796,
+              "sha256": "f4f3d75b46ef277fdebdb0315e318544dea5bb310efa2b486b692ede8033c3fc",
+              "context": "Detroit scored 20 or fewer in wins over Green Bay, Minnesota, Miami and Atlanta. In each of its six other wins, Detroit put up at least 31. The five games before the bye added up to 164–148. The next eight added up to 210–147. All figures include overtime.",
+              "sources": [
+                [
+                  "Detroit schedule and finals",
+                  "https://www.detroitlions.com/schedule/2026/"
+                ],
+                [
+                  "Team statistics",
+                  "https://www.detroitlions.com/team/stats/2026/REG"
+                ],
+                [
+                  "Tennessee recap",
+                  "https://www.detroitlions.com/news/recap-lions-vs-titans-goff-williams-wonnum"
+                ]
+              ],
+              "thumb": "thumbs/detroit-injury-replacements/analysis/01.webp",
+              "thumb_sha256": "46d28af7cfb9296b435f1221f7b8823e46890edf9f01a49246de236fd5f2bb50"
+            },
+            {
+              "position": 2,
+              "path": "graphics/detroit-injury-replacements/analysis/02.png",
+              "title": "When did it turn?",
+              "alt": "Detroit’s average margin rose from +3.2 in the opening five games to +10.5 in the next four. It settled at +5.25 in the last four.",
+              "width": 1290,
+              "height": 2796,
+              "sha256": "cbbdfae22f9a7b50b7b24aad000a125beb51ce6b238fb75513a1ffceea6a19d4",
+              "context": "Weeks 1–5, 7–10 and 11–14 produced scores of 164–148, 93–51 and 117–96. The last two periods averaged 23.25 and 29.25 points scored, with 12.75 and 24.00 allowed. The gap in points allowed is 11.25. Week 10 includes Hutchinson’s early exit. Scores count every phase of play.",
+              "sources": [
+                [
+                  "Detroit schedule",
+                  "https://www.detroitlions.com/schedule/2026/"
+                ],
+                [
+                  "New England recap",
+                  "https://www.detroitlions.com/news/recap-lions-vs-patriots-stbrown-goff-gibbs"
+                ],
+                [
+                  "Hutchinson injury timing",
+                  "https://www.detroitlions.com/news/campbell-hutchinson-out-for-season-with-knee-injury"
+                ]
+              ],
+              "thumb": "thumbs/detroit-injury-replacements/analysis/02.webp",
+              "thumb_sha256": "27631b07dbaffc4ee162dc2041ba0cf274a64639e17a581c62b019c2827841cf"
+            },
+            {
+              "position": 3,
+              "path": "graphics/detroit-injury-replacements/analysis/03.png",
+              "title": "Who was missing?",
+              "alt": "Campbell’s tackling and communication disappeared first. The edge rush lost Hutchinson next. The Week 14 absences on offense happened much later.",
+              "width": 1290,
+              "height": 2796,
+              "sha256": "62dea5dc9971ab5884e068bc7360e2805a801cdab79420d5a5d1a921f5cab022",
+              "context": "Of these seven selected players, four appeared in Week 10 and three appeared in Week 14. The colors show participation at any point in a game. Hutchinson’s partial Week 10 and Sewell’s partial Week 13 therefore count. No weighting for role, snap count or effectiveness is implied.",
+              "sources": [
+                [
+                  "Jack Campbell",
+                  "https://www.detroitlions.com/team/players-roster/jack-campbell/"
+                ],
+                [
+                  "Aidan Hutchinson",
+                  "https://www.detroitlions.com/team/players-roster/aidan-hutchinson/logs/"
+                ],
+                [
+                  "Penei Sewell",
+                  "https://www.detroitlions.com/team/players-roster/penei-sewell/logs/"
+                ],
+                [
+                  "Jahmyr Gibbs",
+                  "https://www.detroitlions.com/team/players-roster/jahmyr-gibbs/logs/"
+                ],
+                [
+                  "Brian Branch",
+                  "https://www.detroitlions.com/team/players-roster/brian-branch/logs/"
+                ],
+                [
+                  "Kerby Joseph",
+                  "https://www.detroitlions.com/team/players-roster/kerby-joseph/logs/"
+                ],
+                [
+                  "Devin White",
+                  "https://www.detroitlions.com/news/if-you-want-to-lean-on-somebody-lean-on-me-white-leading-on-and-off-the-field"
+                ],
+                [
+                  "Week 14 snaps",
+                  "https://www.prideofdetroit.com/detroit-lions-analysis/185169/detroit-lions-week-14-snap-counts-next-man-up-mantra-tested-again"
+                ],
+                [
+                  "Week 14 inactives",
+                  "https://www.detroitlions.com/news/inactives-lions-vs-titans-moore-gibbs-wagner"
+                ]
+              ],
+              "thumb": "thumbs/detroit-injury-replacements/analysis/03.webp",
+              "thumb_sha256": "3379cefc6e567475c1e546f676d4f396e2976b3d5c7e7a0ca9457d88da87853f"
+            },
+            {
+              "position": 4,
+              "path": "graphics/detroit-injury-replacements/analysis/04.png",
+              "title": "What Detroit lost.",
+              "alt": "Hutchinson generated 52 pressures on 347 rushes, a 15.0% pressure rate. PFF separately measures how often he beat his block. His win rate was 21.9%.",
+              "width": 1290,
+              "height": 2796,
+              "sha256": "17bad7ff53d282a90f378051d95bcf6f2a18119c1f46e1e561df81aeed02d954",
+              "context": "The other three edges produced 19, 15 and eight pressures on 231, 118 and 109 rushes respectively. For team sacks, omit Week 10 on both sides. Eight earlier games had 313 opponent throws and 27 sacks. The four later games had 158 throws and 13 sacks. The change was −0.34 percentage points. A similar sack rate says little about hurries, opponent strength or sustainability.",
+              "sources": [
+                [
+                  "PFF through Week 10",
+                  "https://www.pff.com/news/nfl-aidan-hutchinson-injury-lions-pass-rush"
+                ],
+                [
+                  "NFL season totals",
+                  "https://www.detroitlions.com/team/stats/2026/REG"
+                ],
+                [
+                  "Patriots attempts and sacks",
+                  "https://www.statmuse.com/nfl/ask/patriots-passing-stats-2026-by-game"
+                ],
+                [
+                  "Opponent passing log",
+                  "https://www.statmuse.com/nfl/ask/detroit-lions-passing-defense-by-game-this-season"
+                ],
+                [
+                  "Injury update",
+                  "https://www.detroitlions.com/news/campbell-hutchinson-out-for-season-with-knee-injury"
+                ]
+              ],
+              "thumb": "thumbs/detroit-injury-replacements/analysis/04.webp",
+              "thumb_sha256": "626310be836c13034d51005afb0e9ca3b9ce13115e3a44fdcbe439d402fa3e13"
+            },
+            {
+              "position": 5,
+              "path": "graphics/detroit-injury-replacements/analysis/05.png",
+              "title": "Why Derrick Moore?",
+              "alt": "The strongest clue before the injury was the Miami start. Moore had led the Big Ten in pressure rate, then produced five pressures in a larger NFL role when Wonnum was out.",
+              "width": 1290,
+              "height": 2796,
+              "sha256": "844d6885870d053324b055ad82eb22815945ebfbcc686bc51ba64bd93e7cc4e1",
+              "context": "The Week 10 comparison includes the injury game. Entering Week 11, Moore’s pressure rate was higher, but Wonnum had a better PFF pass-rush win rate, 12.0% to 9.1%. In Weeks 11–14, NFL sack credits ran 0.5, 2, absent and 1 for Moore, and 1, 0, 0 and 2 for Wonnum. Opportunity was easier to anticipate than the exact sack split.",
+              "sources": [
+                [
+                  "Detroit draft profile, April 24",
+                  "https://www.detroitlions.com/news/a-closer-look-edge-rusher-derrick-moore"
+                ],
+                [
+                  "Miami usage before the injury",
+                  "https://www.prideofdetroit.com/detroit-lions-analysis/180315/detroit-lions-week-9-snap-counts-malcolm-rodriguez-rock-ya-sin-step-into-larger-roles"
+                ],
+                [
+                  "Moore’s early pressure history",
+                  "https://www.detroitlions.com/news/moore-building-confidence-and-slowing-down-the-game-mcneill-wonnum"
+                ],
+                [
+                  "PFF rushes, pressures and wins",
+                  "https://www.pff.com/news/nfl-aidan-hutchinson-injury-lions-pass-rush"
+                ],
+                [
+                  "Moore game log",
+                  "https://www.detroitlions.com/team/players-roster/derrick-moore/logs/"
+                ],
+                [
+                  "Wonnum game log",
+                  "https://www.detroitlions.com/team/players-roster/d-j-wonnum/logs/"
+                ],
+                [
+                  "Week 14 sack credits",
+                  "https://www.detroitlions.com/news/detroit-lions-week-14-observations-williams-joseph-wagner"
+                ],
+                [
+                  "Atlanta absence",
+                  "https://www.detroitlions.com/news/inactives-lions-vs-titans-moore-gibbs-wagner"
+                ]
+              ],
+              "thumb": "thumbs/detroit-injury-replacements/analysis/05.webp",
+              "thumb_sha256": "d13d13d893d7436485ad9144fcb8f6b124829f900a4b6670971cad5adc35a9ba"
+            },
+            {
+              "position": 6,
+              "path": "graphics/detroit-injury-replacements/analysis/06.png",
+              "title": "Behind the blitz.",
+              "alt": "Through Week 11, opponents gained 2.5 fewer yards and 0.51 fewer expected points per dropback against Detroit blitzes after the early change.",
+              "width": 1290,
+              "height": 2796,
+              "sha256": "042db4582a28b0ffdc8eb2014c29056cc60caaa06ba17ab06606d173e5f5ae23",
+              "context": "The comparison uses Weeks 1–4 and 5–11. Across all coverage calls, a separate TruMedia tally showed 20.1% man in the first four games and 50.9% at Arizona in Week 5. Branch returned in Week 7, so he could reinforce an existing change. Sports Info Solutions reported opponent EPA per dropback of −0.07 with Branch and +0.18 without him through Week 11. Different opponents and game states limit player attribution.",
+              "sources": [
+                [
+                  "FOX Sports with Next Gen Stats and SIS, Nov. 23",
+                  "https://www.foxsports.com/stories/nfl/how-the-detroit-lions-defense-transformed-into-capable-unit-ahead-of-matchup-vs-bears"
+                ],
+                [
+                  "Detroit coverage data from TruMedia",
+                  "https://www.detroitlions.com/news/going-back-to-our-dna-lions-secondary-looks-to-build-on-week-5-performance-following-bye-mccreary-abney"
+                ],
+                [
+                  "Branch’s seven alignments, Dec. 11",
+                  "https://www.detroitlions.com/news/lions-using-branch-s-versatility-on-defense-clark-sheppard-joseph"
+                ]
+              ],
+              "thumb": "thumbs/detroit-injury-replacements/analysis/06.webp",
+              "thumb_sha256": "bf00073f7ee688312baf6de9b09455605f5b831d4532feb6e42752865dfcd97b"
+            },
+            {
+              "position": 7,
+              "path": "graphics/detroit-injury-replacements/analysis/07.png",
+              "title": "Who made the calls?",
+              "alt": "Jack Campbell had 57 tackles in seven games. Detroit initially divided his responsibilities between Derrick Barnes and Malcolm Rodriguez. White later took the radio and an every-down role.",
+              "width": 1290,
+              "height": 2796,
+              "sha256": "0602db5daa3add11c638292836b5c7c323f5d47fc146c6df764a3092870a815e",
+              "context": "Rodriguez was dealing with an ankle injury before Atlanta. White’s earlier high for defensive playing time in a Detroit game was 43.5%. His 1,118 snaps for Las Vegas in 2025 covered 99.38% of that defense’s plays. That experience supported a larger role if healthy. A sack and an interception in the same game were much harder to anticipate.",
+              "sources": [
+                [
+                  "Campbell’s seven starts",
+                  "https://www.detroitlions.com/team/players-roster/jack-campbell/"
+                ],
+                [
+                  "Roles against Miami",
+                  "https://www.detroitlions.com/news/detroit-lions-week-9-observations-mcneill-fox-goff"
+                ],
+                [
+                  "Linebacker availability",
+                  "https://www.detroitlions.com/news/notebook-lions-sign-wagner-to-practice-squad-pacheco-returns-to-practice"
+                ],
+                [
+                  "2025 Raiders snap counts",
+                  "https://www.pro-football-reference.com/teams/rai/2025-snap-counts.htm"
+                ],
+                [
+                  "White’s return against Atlanta",
+                  "https://www.detroitlions.com/news/if-you-want-to-lean-on-somebody-lean-on-me-white-leading-on-and-off-the-field"
+                ],
+                [
+                  "Tennessee snap counts",
+                  "https://www.prideofdetroit.com/detroit-lions-analysis/185169/detroit-lions-week-14-snap-counts-next-man-up-mantra-tested-again"
+                ]
+              ],
+              "thumb": "thumbs/detroit-injury-replacements/analysis/07.webp",
+              "thumb_sha256": "d1ce705b9bf3358139cb4eef4121678b163d7f7c747ce997f2ef553bd528e720"
+            },
+            {
+              "position": 8,
+              "path": "graphics/detroit-injury-replacements/analysis/08.png",
+              "title": "Who protected Goff?",
+              "alt": "The most relevant tape was Borom at left tackle against Atlanta. His rougher Buffalo start came on the other side of the line.",
+              "width": 1290,
+              "height": 2796,
+              "sha256": "20df884440e53859f2d24cb4a2987392794bb00064668db275ad0c445f295474",
+              "context": "Week 14 snaps count both tackle jobs on each offensive play. Borom played 66 on the left. Miller played five and Cochran 61 on the right. The reserves covered 127 of 132, or 96.2%. One sack on Goff is a team outcome. Protection help, play calls and how soon he released the ball also mattered. Tennessee came in last in total defense.",
+              "sources": [
+                [
+                  "Borom’s side-specific evidence, Dec. 9",
+                  "https://www.detroitlions.com/news/notebook-borom-ready-for-opportunity-at-left-tackle-sewell-gibbs"
+                ],
+                [
+                  "Pregame matchup",
+                  "https://www.detroitlions.com/news/inactives-lions-vs-titans-moore-gibbs-wagner"
+                ],
+                [
+                  "Tackle assignments",
+                  "https://www.prideofdetroit.com/detroit-lions-analysis/185169/detroit-lions-week-14-snap-counts-next-man-up-mantra-tested-again"
+                ],
+                [
+                  "NFL passing totals, page 3",
+                  "https://static.www.nfl.com/image/upload/v1797197064/gamecenter/ac208ebc-4feb-11f1-abca-2c54536568a9.pdf#page=3"
+                ]
+              ],
+              "thumb": "thumbs/detroit-injury-replacements/analysis/08.webp",
+              "thumb_sha256": "830bb04c160b19ea7b7a5ad068e395519d51d5bbd13f59c0b95ce623a92792ca"
+            },
+            {
+              "position": 9,
+              "path": "graphics/detroit-injury-replacements/analysis/09.png",
+              "title": "Two backs for Gibbs.",
+              "alt": "Gibbs had 1,337 rushing yards on 260 carries and 542 receiving yards on 55 catches through 12 games. He accounted for 47.5% of Detroit’s touchdowns.",
+              "width": 1290,
+              "height": 2796,
+              "sha256": "96321002f605130b906a7285a50c04faf51a8b1e49791fa8ac61326cefd21613",
+              "context": "Detroit scored 44 touchdowns through Week 14, four of them against Tennessee. Relative to Gibbs’s 315 touches and 1,879 yards in 12 games, Vaki and Pacheco’s 25 touches equaled 95.2% of a typical workload and 121 yards equaled 77.3% of his output. Vaki was already part of the backfield, so the whole-group comparison on card 11 is essential.",
+              "sources": [
+                [
+                  "Detroit rushing, receiving and scoring totals",
+                  "https://www.detroitlions.com/team/stats/2026/REG"
+                ],
+                [
+                  "Inactives before Tennessee",
+                  "https://www.detroitlions.com/news/inactives-lions-vs-titans-moore-gibbs-wagner"
+                ],
+                [
+                  "NFL game book, page 3",
+                  "https://static.www.nfl.com/image/upload/v1797197064/gamecenter/ac208ebc-4feb-11f1-abca-2c54536568a9.pdf#page=3"
+                ],
+                [
+                  "Vaki’s exit and Pacheco’s role",
+                  "https://www.prideofdetroit.com/detroit-lions-analysis/185169/detroit-lions-week-14-snap-counts-next-man-up-mantra-tested-again"
+                ]
+              ],
+              "thumb": "thumbs/detroit-injury-replacements/analysis/09.webp",
+              "thumb_sha256": "77c63fef0dbf2df71209cb9541e78c0ca92c51334d3ff805d59f5f2f3b19b9f2"
+            },
+            {
+              "position": 10,
+              "path": "graphics/detroit-injury-replacements/analysis/10.png",
+              "title": "Could we see it coming?",
+              "alt": "Vaki had first-team reps and had caught 12 of 14 targets. His 319 scrimmage yards on 64 touches entering Week 14 worked out to 4.98 per touch. In Week 14 he gained 44 on nine, or 4.89 per touch.",
+              "width": 1290,
+              "height": 2796,
+              "sha256": "29fd9622af295748a127dab927786f6e79e4d23cef6ba7e6d134411e1d07ea18",
+              "context": "Reconstruction using pregame rates. For the rushing estimate only, weight Vaki’s 231 yards on 52 prior carries and Pacheco’s 462 on 118 in Kansas City in 2025 by their assumed shares. The 25%–75% examples describe workloads, not statistical confidence. Even shares yield 4.18 yards per carry. The actual 7–15 split would imply 89.8 yards, compared with 93. The exercise uses no opponent adjustment and was designed after the game.",
+              "sources": [
+                [
+                  "Vaki’s practice role and pregame stats, Dec. 10",
+                  "https://www.detroitlions.com/news/notebook-lions-confident-in-vaki-pacheco-if-gibbs-can-t-go-nowaske"
+                ],
+                [
+                  "Pacheco’s Kansas City record",
+                  "https://www.detroitlions.com/team/players-roster/isiah-pacheco/career"
+                ],
+                [
+                  "Detroit player totals",
+                  "https://www.detroitlions.com/team/stats/2026/REG"
+                ],
+                [
+                  "NFL game book",
+                  "https://static.www.nfl.com/image/upload/v1797197064/gamecenter/ac208ebc-4feb-11f1-abca-2c54536568a9.pdf#page=3"
+                ]
+              ],
+              "thumb": "thumbs/detroit-injury-replacements/analysis/10.webp",
+              "thumb_sha256": "dee75fe2f9431a86754792cbae57a73a36f9cb5532c9651415dc21c3a9dcaf65"
+            },
+            {
+              "position": 11,
+              "path": "graphics/detroit-injury-replacements/analysis/11.png",
+              "title": "Where did the yards go?",
+              "alt": "The two receivers gained 82.7 more yards than their earlier combined average. The backs lost 57.9 and everyone else lost 41.3. The entire team was only 16.6 yards below its previous average.",
+              "width": 1290,
+              "height": 2796,
+              "sha256": "a1b31ccf6a1937949e12d6d0c4c28b0b25c725a13ee2c902d65fad8f6135feb5",
+              "context": "Detroit had 1,759 rushing and 3,601 gross receiving yards through Week 14. Against Tennessee it had 101 and 296. Removing those leaves 4,963 for the first 12. Backs had 2,207 of those yards. Williams and St. Brown had 1,732. Against Tennessee the groups had 126 and 227, including five for Saylors and Williams’s three-yard run. Scrimmage yards exclude sack losses. Net team offense moved from 400.25 to 388.",
+              "sources": [
+                [
+                  "Season totals through Week 14",
+                  "https://www.detroitlions.com/team/stats/2026/REG"
+                ],
+                [
+                  "NFL player totals, page 3",
+                  "https://static.www.nfl.com/image/upload/v1797197064/gamecenter/ac208ebc-4feb-11f1-abca-2c54536568a9.pdf#page=3"
+                ],
+                [
+                  "NFL team totals, page 4",
+                  "https://static.www.nfl.com/image/upload/v1797197064/gamecenter/ac208ebc-4feb-11f1-abca-2c54536568a9.pdf#page=4"
+                ],
+                [
+                  "Scoring plays",
+                  "https://www.detroitlions.com/news/recap-lions-vs-titans-goff-williams-wonnum"
+                ]
+              ],
+              "thumb": "thumbs/detroit-injury-replacements/analysis/11.webp",
+              "thumb_sha256": "d619971ce3f62e5600c349d463e5e53b772415f75d876d8e68db10e7f3c1cbfe"
+            },
+            {
+              "position": 12,
+              "path": "graphics/detroit-injury-replacements/analysis/12.png",
+              "title": "Would it hold up?",
+              "alt": "The three teams Detroit beat entered 3–6, 3–8 and 2–10. Against those opponents, Detroit’s average margin was +8.3. It lost by four to the only winning opponent.",
+              "width": 1290,
+              "height": 2796,
+              "sha256": "9e688980c68ce69f2a48de2bdff97ed1dccd90cdaefba0c5f6af5a3be74250f4",
+              "context": "Before Thanksgiving, Chicago’s Caleb Williams averaged +0.25 EPA per dropback against man coverage. His final 345 passing yards came against every coverage combined. That game is a useful warning about matchups. Four games cannot isolate an injury effect. For the next absence, estimate the available snaps, check prior work at that exact assignment, and then ask how the opponent attacks it.",
+              "sources": [
+                [
+                  "NFL Week 11 capsule, page 6",
+                  "https://media.nfl.com/content/dam/communications/football-communications/2026/capsules/Week%2011%20Capsules.pdf#page=6"
+                ],
+                [
+                  "NFL Week 12 capsule, page 2",
+                  "https://media.nfl.com/content/dam/communications/football-communications/2026/capsules/Week%2012%20Capsules.pdf#page=2"
+                ],
+                [
+                  "NFL Week 13 capsule, page 2",
+                  "https://media.nfl.com/content/dam/communications/football-communications/2026/capsules/Week%2013%20Capsules.pdf#page=2"
+                ],
+                [
+                  "NFL Week 14 capsule, page 6",
+                  "https://media.nfl.com/content/dam/communications/football-communications/2026/capsules/Week%2014%20Capsules.pdf#page=6"
+                ],
+                [
+                  "Pre-Thanksgiving matchup evidence",
+                  "https://www.foxsports.com/stories/nfl/how-the-detroit-lions-defense-transformed-into-capable-unit-ahead-of-matchup-vs-bears"
+                ],
+                [
+                  "Chicago passing line",
+                  "https://www.statmuse.com/nfl/ask/detroit-lions-passing-defense-by-game-this-season"
+                ]
+              ],
+              "thumb": "thumbs/detroit-injury-replacements/analysis/12.webp",
+              "thumb_sha256": "85783491ac8009b64b4456a17f7f770e9ef27ff1b8ff24359660349262670059"
+            }
+          ],
+          "label": "Team analysis",
+          "note": "Through Week 14. The pregame estimates based on earlier rates are reconstructions made after the game."
+        }
+      ],
+      "cover": "covers/detroit-injury-replacements.webp",
+      "season": 2026,
+      "week": 14,
+      "summary": "How a depleted defense kept Detroit in games and where the Lions found yards without Jahmyr Gibbs.",
+      "cover_sha256": "72a6eb5a6f6355c42518c21c1380134bcadfe0b6775c51ce5737263f774ce052"
+    },
+    {
+      "slug": "rams-at-49ers",
+      "route": "#tab=stories&season=2026&week=14&story=rams-at-49ers",
+      "title": "Can four get to Purdy?",
+      "type": "game-preview",
+      "teams": [
+        "LA",
+        "SF"
+      ],
+      "fixture": "2026_14_LA_SF",
+      "edition_date_pt": "2026-12-10",
+      "game_date_pt": "2026-12-13",
+      "status": "archived-pregame",
+      "coverage_through_week": null,
+      "sources": [
+        [
+          "Corum game log",
+          "https://www.nfl.com/players/blake-corum/stats/logs/"
+        ],
+        [
+          "Williams game log",
+          "https://www.therams.com/team/players-roster/kyren-williams/logs/"
+        ],
+        [
+          "Sharp Football",
+          "https://www.sharpfootballanalysis.com/fantasy/rams-49ers-week-14-fantasy-football-preview-nfl-worksheet-rich-hribar-2026/"
+        ],
+        [
+          "NFL game center",
+          "https://www.nfl.com/games/rams-at-49ers-2026-reg-14"
+        ]
+      ],
+      "cover_graphic": 3,
+      "editions": [
+        {
+          "id": "field-notes",
+          "cards": [
+            {
+              "position": 1,
+              "path": "graphics/rams-at-49ers/field-notes/01.png",
+              "title": "The price of six",
+              "alt": "A six-point 49ers win covers minus 5.5 and loses at minus 6.5. The chart compares the different returns on the same stake.",
+              "width": 1290,
+              "height": 2796,
+              "sha256": "6093fc4feb7b7e0b51f2b72b8d3962fdb32e2fec0e3074d515890d992c5a0bf0",
+              "thumb": "thumbs/rams-at-49ers/field-notes/01.webp",
+              "thumb_sha256": "18e0aeb909a4fff2fd5fcaf2386f02053543136ffb17682eeb194543ae578bac",
+              "context": "At noon PT on December 10, DraftKings showed San Francisco −5.5 at −114 and FanDuel showed −6.5 at +100. On a $100 stake, a win by exactly six would have meant a profit of $87.72 at the first price and a loss of $100 at the second. From 2015 through 2025, 12 of the 120 comparable home favorites who won by at least six won by exactly six.",
+              "sources": []
+            },
+            {
+              "position": 2,
+              "path": "graphics/rams-at-49ers/field-notes/02.png",
+              "title": "Purdy’s early downs. Corum’s long runs.",
+              "alt": "San Francisco led the league in early-down dropback efficiency. The Rams ranked second on designed runs and faced a defense that had allowed no rush beyond 17 yards in that sample.",
+              "width": 1290,
+              "height": 2796,
+              "sha256": "e68f5c9022e8672f50ef786bea7f92be6138a9b53bb913c57550977475536e32",
+              "thumb": "thumbs/rams-at-49ers/field-notes/02.webp",
+              "thumb_sha256": "17dac5751c0e9c3b75daaafaa471df6d963cb4a0d971c6065dd7cfb8d47575f1",
+              "context": "Through Week 13, San Francisco gained 0.293 expected points per early-down dropback. Even in Brock Purdy’s three starts without Mike Evans, that figure was 0.207 on 80 plays. On the other side, San Francisco had allowed no runs of 20 or more yards in 264 designed attempts, excluding quarterback scrambles.",
+              "sources": []
+            },
+            {
+              "position": 3,
+              "path": "graphics/rams-at-49ers/field-notes/03.png",
+              "title": "Can four get to Purdy?",
+              "alt": "Brock Purdy’s 11.4 yards per throw against the blitz makes pressure with four rushers especially important for the Rams.",
+              "width": 1290,
+              "height": 2796,
+              "sha256": "a29dbe50069d718e677f814bd4072716054bd18a2155b5e2f1ed22aa03a63a4d",
+              "thumb": "thumbs/rams-at-49ers/field-notes/03.webp",
+              "thumb_sha256": "03580836996f505eba4a26eb440954f2bb1a869a5349927c44c825b90c4dd27d",
+              "context": "Purdy averaged 11.4 yards per attempt against the blitz. Since Myles Garrett’s Week 9 return, the Rams blitzed on 12.2% of plays when he rushed and 29.3% when he was off the field. Their pressure rates were 38.0% and 35.8%, respectively. The question was whether Garrett could disrupt Purdy without an extra rusher.",
+              "sources": []
+            },
+            {
+              "position": 4,
+              "path": "graphics/rams-at-49ers/field-notes/04.png",
+              "title": "Get L.A. to third-and-long.",
+              "alt": "When both starting receivers missed time, the Rams converted 3 of 13 third downs needing at least seven yards.",
+              "width": 1290,
+              "height": 2796,
+              "sha256": "7c26f365be38fc447cbe008014c866cba7cf2189069dda13d4aa423d326e7519",
+              "thumb": "thumbs/rams-at-49ers/field-notes/04.webp",
+              "thumb_sha256": "8d12cdf2383fcb18626ff1da6d2d0ed76be55d57e49090a05024483c9b015949",
+              "context": "With both starting receivers out for three games, the Rams converted 9 of 11 third downs with 1–3 yards to go, 8 of 15 with 4–6 yards and 3 of 13 with at least seven. San Francisco had forced opponents into that last group on 77 of 159 third downs. The Rams faced it on just 13 of 39 in those three games.",
+              "sources": []
+            },
+            {
+              "position": 5,
+              "path": "graphics/rams-at-49ers/field-notes/05.png",
+              "title": "Who gets the carries?",
+              "alt": "Blake Corum took 68 carries and Kyren Williams took 28 in the three games without both starting receivers.",
+              "width": 1290,
+              "height": 2796,
+              "sha256": "3b245e9d05712f905c8275dd7eb45d92162e8947c18882c9a0c2211c15d36e87",
+              "thumb": "thumbs/rams-at-49ers/field-notes/05.webp",
+              "thumb_sha256": "be74fe283f0d7544b8f800add04c523bd5b5c998428543ecbcf48588168a25c6",
+              "context": "Against Arizona, Green Bay and Kansas City, the Rams ran by design on 59% of plays, compared with 39% in their other nine games. Corum recorded 391 rushing yards on 68 carries. Williams gained 83 on 28 and drew 12 targets to Corum’s nine. The run shares exclude quarterback scrambles.",
+              "sources": []
+            },
+            {
+              "position": 6,
+              "path": "graphics/rams-at-49ers/field-notes/06.png",
+              "title": "The side is San Francisco.",
+              "alt": "Archived Thursday snapshot. San Francisco minus 5.5. The five-minute preview leaned Over 46.5 and the 15-minute preview leaned Under.",
+              "width": 1290,
+              "height": 2796,
+              "sha256": "6897e15fc002525b0b9b088a4a12e69c7bda38857e752095c9be6f3a15bb24c4",
+              "thumb": "thumbs/rams-at-49ers/field-notes/06.webp",
+              "thumb_sha256": "21fcb8d0ddce4acf3eb432de679756b32cc50b7384d4dbd0294635674f5991ff",
+              "context": "The December 10 Kalshi quote was observed at 12:54 p.m. PT. All five 15-minute spread models favored San Francisco −5.5. The five-minute total model favored Over 46.5 but the 15-minute leader chose Under 46.5. The 114/193, 123/193 and 121/193 counts come from retrospective selection. The Sunday cutoffs shown were 1:10 and 1:20 p.m. PT.",
+              "sources": []
+            },
+            {
+              "position": 7,
+              "path": "graphics/rams-at-49ers/field-notes/07.png",
+              "title": "Who can play on Sunday?",
+              "alt": "Availability report from December 10. Puka Nacua, Davante Adams, Deebo Samuel and Mike Evans appear with their reported status.",
+              "width": 1290,
+              "height": 2796,
+              "sha256": "6a8b7141848cc75cad178af86f63e63627aecd89d8ef616f5c7d20f473b7e8c7",
+              "thumb": "thumbs/rams-at-49ers/field-notes/07.webp",
+              "thumb_sha256": "10ad28abefe1fffc715d927b3cf66d15715c06a7b550288d16fbcd12884ef77d",
+              "context": "On December 10, Puka Nacua and Davante Adams were on injured reserve. Deebo Samuel Sr. returned to practice while Mike Evans missed a second session. Kyren Williams had missed Wednesday practice, Sean McVay expected Myles Garrett to play and Dominick Puni missed Thursday practice. Practice reports preceded the game-day inactive lists.",
+              "sources": []
+            }
+          ],
+          "label": "Field notes",
+          "note": "December 10. The five-minute model took Over 46.5 and the 15-minute model took Under 46.5."
+        }
+      ],
+      "cover": "covers/rams-at-49ers.webp",
+      "season": 2026,
+      "week": 14,
+      "summary": "Brock Purdy punished the blitz. Could the Rams get pressure with four rushers and leave seven in coverage?",
+      "cover_sha256": "1bcb71af40bbf3ebf6da2fb7e31da4bbf77a880678a36ed99cbe8cbbfa1c0f29"
+    },
+    {
+      "slug": "vikings-at-patriots",
+      "route": "#tab=stories&season=2026&week=14&story=vikings-at-patriots",
+      "title": "A game of first reads.",
+      "type": "game-preview",
+      "teams": [
+        "MIN",
+        "NE"
+      ],
+      "fixture": "2026_14_MIN_NE",
+      "edition_date_pt": "2026-12-10",
+      "game_date_pt": "2026-12-10",
+      "status": "archived-pregame",
+      "coverage_through_week": null,
+      "sources": [
+        [
+          "Sharp Football",
+          "https://www.sharpfootballanalysis.com/fantasy/vikings-patriots-week-14-fantasy-football-preview-nfl-worksheet-rich-hribar-2026/"
+        ],
+        [
+          "NBC Sports Boston",
+          "https://www.nbcsportsboston.com/nfl/new-england-patriots/patriots-vikings-preview-what-devito-must-do-to-solve-minnesotas-pass-rush/818711/"
+        ],
+        [
+          "Patriots matchup notes",
+          "https://www.patriots.com/news/patriots-gameplan-how-do-the-patriots-solve-brian-flores-s-defense-cover-justin-jefferson-in-thursday-night-s-showdown-vs-the-vikings"
+        ],
+        [
+          "Patriots game center",
+          "https://www.patriots.com/game-day/2026/reg-week14/vikings-at-patriots/"
+        ]
+      ],
+      "cover_graphic": 1,
+      "editions": [
+        {
+          "id": "pregame",
+          "cards": [
+            {
+              "position": 1,
+              "path": "graphics/vikings-at-patriots/pregame/01.png",
+              "title": "A game of first reads.",
+              "alt": "Minnesota minus 4.5 and Under 39.5. Two illustrative scores show how these picks would settle.",
+              "width": 1290,
+              "height": 2796,
+              "sha256": "2dcfd154284ea9e5127ccbebe5aff4ce770737e22628710ad5ba3d3bf597a220",
+              "thumb": "thumbs/vikings-at-patriots/pregame/01.webp",
+              "thumb_sha256": "e0733cc4fdd36b8cfd47e6e0e6a421c48be9d9f060d8bf5d9ae9128a4e2d7fff",
+              "context": "The December 10 winner preview at 3:06 p.m. PT favored Minnesota. Both illustrated finishes cover Minnesota −4.5. At 22–17 the teams combine for 39, so Under 39.5 wins. At 23–17 they combine for 40 and the Under loses. These are settlement examples only.",
+              "sources": []
+            },
+            {
+              "position": 2,
+              "path": "graphics/vikings-at-patriots/pregame/02.png",
+              "title": "Sell the run fake.",
+              "alt": "Kirk Cousins used play action on 42.1% of the measured plays. The graphic compares New England’s yards allowed with and without that fake.",
+              "width": 1290,
+              "height": 2796,
+              "sha256": "9c4f415aeae4a2703c4ce028d8a0cf522eebe94c2723ae2ec6a06ff8c2ee9bc9",
+              "thumb": "thumbs/vikings-at-patriots/pregame/02.webp",
+              "thumb_sha256": "bfe4cec375b9165159682c6bb9b65d6ee927d27ec775c1aa6c79b23399a5f400",
+              "context": "New England allowed 9.9 yards per attempt on play action, compared with 6.9 on other throws. In four Cousins starts Minnesota averaged +0.047 expected points per play, up from −0.113 over its first eight games. Cousins averaged 8.4 yards per throw with a clean pocket and 4.1 under pressure.",
+              "sources": []
+            },
+            {
+              "position": 3,
+              "path": "graphics/vikings-at-patriots/pregame/03.png",
+              "title": "Throw behind the blitz.",
+              "alt": "The preview looks at throws between the numbers as a possible answer to Minnesota’s blitz rate.",
+              "width": 1290,
+              "height": 2796,
+              "sha256": "3fdf2af0f5cdfce7e1e8cb89139db85d310b86033e4ca0d5d67723f364b2327d",
+              "thumb": "thumbs/vikings-at-patriots/pregame/03.webp",
+              "thumb_sha256": "3c18eb0b3bbddb14ae628addf2f78728f16ab763b472c00dd4462f1fe6c5ef0b",
+              "context": "Minnesota blitzed on 67.7% of plays in the comparison. DeVito averaged 11.4 yards per throw between the numbers and Minnesota allowed 8.9 there. In DeVito’s two starts without Drake Maye, the Patriots took sacks on eight of 59 team dropbacks.",
+              "sources": []
+            },
+            {
+              "position": 4,
+              "path": "graphics/vikings-at-patriots/pregame/04.png",
+              "title": "Where the lines split.",
+              "alt": "Pregame comparison of Minnesota minus 4.5 and minus 5.5 with totals at 39.5 and 40.5.",
+              "width": 1290,
+              "height": 2796,
+              "sha256": "1daa726e17bc04deb8658e9e6f14f0e0cbd5473f102a810a26c70237b4bef69f",
+              "thumb": "thumbs/vikings-at-patriots/pregame/04.webp",
+              "thumb_sha256": "46e83ffb730fb9b5488888f49104803084c082a28d4742935f0f1cccafe26bef",
+              "context": "At 3:10–3:11 p.m. PT on December 10, a five-point Minnesota win would have earned $90.91 on a $100 stake at −4.5 (Fanatics −110) and lost $100 at −5.5 (DraftKings −105). A total of 40 would have lost Under 39.5 (DraftKings −105) and won Under 40.5 (Tipico −120).",
+              "sources": []
+            },
+            {
+              "position": 5,
+              "path": "graphics/vikings-at-patriots/pregame/05.png",
+              "title": "The missing starters.",
+              "alt": "Pre-kickoff availability report on Drake Maye, Andrew Van Ginkel and both teams’ missing players.",
+              "width": 1290,
+              "height": 2796,
+              "sha256": "a4b7bd354511a6bb2f758e2f4cd66c8ee2b511ebcafb37b0d617ef3a3ec81c6b",
+              "thumb": "thumbs/vikings-at-patriots/pregame/05.webp",
+              "thumb_sha256": "478c8ffb823933e36bda3fbb644dcfff647f0406c233219c2a30627cd40fc13b",
+              "context": "The 3:22 p.m. PT check on December 10 recorded Drake Maye and Andrew Van Ginkel as out. Tommy DeVito would start. Minnesota also ruled out Isaiah Rodgers and Myles Price. New England expected Christian Barmore and Carlton Davis III back. The official game-day inactive lists were still pending.",
+              "sources": []
+            }
+          ],
+          "label": "Pregame preview",
+          "note": "December 10. The two scorelines illustrate how the lines settle. Both are hypothetical."
+        }
+      ],
+      "cover": "covers/vikings-at-patriots.webp",
+      "season": 2026,
+      "week": 14,
+      "summary": "Could a run fake free Justin Jefferson? Could Tommy DeVito find the middle before Minnesota’s blitz arrived?",
+      "cover_sha256": "0d25767b9f4853631e0cd5584b2b7948573028d605190327941746a0ec82dfc7"
+    },
+    {
+      "slug": "giants-at-seahawks",
+      "route": "#tab=stories&season=2026&week=14&story=giants-at-seahawks",
+      "title": "Does flying west cost wins?",
+      "type": "game-preview",
+      "teams": [
+        "NYG",
+        "SEA"
+      ],
+      "fixture": "2026_14_NYG_SEA",
+      "edition_date_pt": "2026-12-13",
+      "game_date_pt": "2026-12-13",
+      "status": "archived-pregame",
+      "coverage_through_week": null,
+      "sources": [],
+      "cover_graphic": 1,
+      "editions": [
+        {
+          "id": "pregame",
+          "cards": [
+            {
+              "position": 1,
+              "path": "graphics/giants-at-seahawks/pregame/01.png",
+              "title": "Does flying west cost wins?",
+              "alt": "A map shows the 2,400-mile trip from East Rutherford to Seattle. Eastern teams won 42.4% of December games out west, matching their other road games.",
+              "width": 709,
+              "height": 1536,
+              "sha256": "0b08ec06f7a40e782af3e8edecb543c4f7b880674f0536e8432c5cd32382af66",
+              "thumb": "thumbs/giants-at-seahawks/pregame/01.webp",
+              "thumb_sha256": "cfef701072a3c0d8f5391aa186d65d4130acafef16e0b073845ff11c2c4b33ff",
+              "context": "From 2006 to 2025, Eastern Time teams went 36–49 in 85 December trips west. Each trip was compared with that team’s road games outside Pacific Time in the same season. Across 64 late Sunday starts, visitors won 29 second halves, lost 29 and tied six.",
+              "sources": [
+                [
+                  "nflverse schedules and game logs",
+                  "https://nflreadr.nflverse.com/reference/load_schedules.html"
+                ],
+                [
+                  "NFL quarter scores",
+                  "https://www.nfl.com/scores/2026/week-13"
+                ]
+              ]
+            },
+            {
+              "position": 2,
+              "path": "graphics/giants-at-seahawks/pregame/02.png",
+              "title": "Scoring drops in Seattle.",
+              "alt": "Eastern visitors went 6–10 in Seattle in December from 2006 through 2025. They averaged 16.4 points there and 20.0 on other road trips outside Pacific Time.",
+              "width": 709,
+              "height": 1536,
+              "sha256": "e2c867fef90a8d27bdbe78acf3a54053bdaff09e31fbbc42d16428b0f89e96d6",
+              "thumb": "thumbs/giants-at-seahawks/pregame/02.webp",
+              "thumb_sha256": "e0a161b62b068ba65d36a76eab530b0b12d966164f306890c4d537f8f073d1a5",
+              "context": "Seattle had also allowed 16.4 points per home game through Week 13 of 2026. On December 6, 2020, the Giants came back from a 5–0 halftime deficit to win 17–12 in Seattle. Wayne Gallman had 135 of New York’s 190 rushing yards.",
+              "sources": [
+                [
+                  "nflverse schedules and game logs",
+                  "https://nflreadr.nflverse.com/reference/load_schedules.html"
+                ],
+                [
+                  "NFL gamebook · December 6, 2020",
+                  "https://static.www.nfl.com/image/upload/v1677629290/gamecenter/10012020-1206-0982-2b99-6852db97abc1.pdf"
+                ]
+              ]
+            },
+            {
+              "position": 3,
+              "path": "graphics/giants-at-seahawks/pregame/03.png",
+              "title": "Five trips. Zero halftime leads.",
+              "alt": "The Giants were 3–1–1 on the road despite never leading at halftime. They trailed by five on average, while Seattle led by 5.1 at home.",
+              "width": 709,
+              "height": 1536,
+              "sha256": "0d28f1549d16b529645b12abc4fe6681bce6d5612c9991d0ff7ef30df8033866",
+              "thumb": "thumbs/giants-at-seahawks/pregame/03.webp",
+              "thumb_sha256": "32a3a5dcc374d4837982962204917cd4805b98237c789ec903c540674702aa02",
+              "context": "New York lost 28–6 to the Rams and tied Washington 27–27. After a 14–14 first half in Houston, the Giants won 27–21. They rallied from halftime deficits to beat Philadelphia 19–11 and Indianapolis 34–30.",
+              "sources": [
+                [
+                  "NFL quarter scores",
+                  "https://www.nfl.com/scores/2026/week-13"
+                ]
+              ]
+            },
+            {
+              "position": 4,
+              "path": "graphics/giants-at-seahawks/pregame/04.png",
+              "title": "Can the Giants run on Seattle?",
+              "alt": "Seattle allowed a league-low 3.4 yards per carry and 87 rushing yards per game. The Giants averaged 107.3 rushing yards.",
+              "width": 1290,
+              "height": 2796,
+              "sha256": "b8e380a42e9e7a726ab12ba82b2204a78d0eae4f8884703d2a61e765c247f4e1",
+              "thumb": "thumbs/giants-at-seahawks/pregame/04.webp",
+              "thumb_sha256": "50d2e74dafcb963b77af68c1b3bc717281c473ab0664d4c6e1083e92eac55f95",
+              "context": "Through Week 13, the Giants averaged 223.6 passing yards and Seattle allowed 159.3. The Seahawks averaged 204.8 passing and 122.2 rushing yards against a Giants defense allowing 202.4 and 124.8. Jaxon Smith-Njigba had 88 receptions for 1,377 yards and 11 touchdowns, with nine 100-yard games in 12 games.",
+              "sources": [
+                [
+                  "NFL Week 14 capsules",
+                  "https://media.nfl.com/content/dam/communications/football-communications/2026/capsules/Week%2014%20Capsules.pdf#page=12"
+                ],
+                [
+                  "NFL Game Center",
+                  "https://www.nfl.com/games/giants-at-seahawks-2026-reg-14"
+                ],
+                [
+                  "Giants.com",
+                  "https://www.giants.com/schedule/2026/"
+                ]
+              ]
+            }
+          ],
+          "label": "Pregame preview",
+          "note": "December 13. Travel comparisons cover the 2006–2025 regular seasons. Team statistics for 2026 run through Week 13."
+        }
+      ],
+      "cover": "covers/giants-at-seahawks.webp",
+      "season": 2026,
+      "week": 14,
+      "summary": "Eastern teams won at the same rate out west as on other road trips. What made December in Seattle different?",
+      "cover_sha256": "a2f138f664efdfbc7db2d77d3d622647c533f9ff3b5c61aff3c93f645cb22ce7"
+    }
+  ]
+}

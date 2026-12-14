@@ -1,0 +1,247 @@
+/* Stories inherits the Game Center palette. Each illustrated print keeps its own paper and ink. */
+.jsHidden{position:absolute;clip-path:inset(50%);height:1px;width:1px;overflow:hidden;white-space:nowrap}
+.jsShelf{padding:25px 0 42px;min-width:0}
+.jsShelf:focus{outline:0}
+.jsShelfTop,.jsShelfTop>div,.jsGroup,.jsShelfClear,.jsTileTop,.jsClubs,.jsClub,.jsTileFoot,.jsCrumbs,.jsTail,.jsEditions,.jsStep,.jsStep>div,.jsActions,.jsClubActions{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+.jsShelfTop,.jsStep{justify-content:space-between}
+.jsShelfTop{margin-bottom:22px;gap:16px}
+.jsShelfTop>div:first-child,.jsGroup{align-items:baseline;gap:17px}
+.jsShelfTop h1{font-size:clamp(1.6rem,2.2vw,2rem);letter-spacing:-.045em;line-height:1.14}
+.jsShelfTop span,.jsGroup span,.jsSub,.jsCount,.jsShelfClear,.jsCrumbs,.jsTail{font-size:.88rem;color:var(--muted);font-weight:450}
+.jsShelfTop .jsFilters{flex:1;display:grid;grid-template-columns:1fr .93fr 1.35fr 1.15fr 1.4fr;max-width:850px;min-width:min(675px,100%);gap:9px}
+.jsFilters label{display:block;min-width:0}
+.jsFilters select{width:100%;font-size:.87rem;font-weight:600;padding:9px 27px 9px 11px;min-height:43px;text-overflow:ellipsis;border:1px solid var(--edge);background-color:var(--card);border-radius:9px;color:var(--ink)}
+.jsFilters select:has(option:checked:not([value=""])){border-color:var(--focus);color:var(--focus);background-color:var(--soft)}
+.jsShelfClear{margin:-6px 0 18px;gap:22px}
+.jsCrumbs,.jsTail{gap:16px 24px;line-height:1.5}
+.jsCrumbs{margin-bottom:18px}
+.jsTail{margin-top:18px}
+.jsCrumbs a,.jsTail a,.jsToStories,.jsShelfClear a{color:var(--focus);font-weight:650;text-decoration:none}
+.jsCrumbs a:hover,.jsTail a:hover,.jsShelfClear a:hover,.jsToStories:hover{text-decoration:underline}
+.jsToStories{font-size:.86rem;white-space:nowrap;line-height:1.5}
+.jsGroup{margin:26px 0 14px}
+.jsGroup,.jsGroup h2{font-size:1.34rem;font-weight:670;letter-spacing:-.035em}
+.jsGroup span{letter-spacing:0}
+.jsTwo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:21px}
+.jsTile,.jsRelatedArt{position:relative;isolation:isolate;overflow:hidden;background:#fff;color:#101c40;--st-blue:#183fad;--st-sub:#384362;color-scheme:light}
+.jsTile{border-radius:17px;border:1px solid #c9d1e0;transition:border-color .15s,box-shadow .15s}
+.jsTile:hover,.jsTile:focus-within{border-color:var(--focus);box-shadow:0 4px 14px #1425520e}
+.jsTile+.jsTile{margin-top:0}
+.jsLead+.jsLead{margin-top:22px}
+.jsLead{padding:clamp(26px,2.35vw,36px);min-height:clamp(335px,27vw,378px)}
+.jsLead+.jsCount{margin-top:16px}
+.jsTileTop{gap:10px 28px}
+.jsClubs{gap:.42em;font-size:.9rem;font-weight:600;line-height:1.28}
+.jsClubs>span{font-size:.9em;font-weight:450}
+.jsClub{display:inline-flex;flex-wrap:nowrap;gap:7px;color:inherit;text-decoration:none}
+.jsTile .jsClub{position:relative;z-index:2}
+.jsClub .mark{flex:none;width:30px;height:29px;background:#fff;border-radius:6px;padding:1px}
+.jsTile .mark{background:transparent}
+.jsClub:hover{text-decoration:underline}
+.jsKicker,.jsTile time{font:400 .75rem/1.4 JFMono,monospace;letter-spacing:.065em;text-transform:uppercase}
+.jsKicker{color:var(--focus)}
+.jsTile .jsKicker,.jsTile time{color:var(--st-sub)}
+.jsLead .jsKicker{color:var(--st-blue)}
+.jsTile h2,.jsTile h3,.jsStoryHdr h1,.jsRelated strong{font-family:JFSerif,Georgia,serif;font-weight:400;letter-spacing:-.048em;text-wrap:balance}
+.jsLead h2{font-size:clamp(46px,4.7vw,68px);line-height:1.03;margin:13px 0 20px;max-width:51%}
+.jsTile .jsOpen,.jsTile .jsOpen:hover{color:inherit;text-decoration:none}
+.jsOpen:after{content:"";position:absolute;inset:0;z-index:1}
+.jsTile em{display:block;color:var(--st-blue);font-weight:400}
+.jsLead p{width:46%;max-width:488px;color:#19264a;font-size:clamp(1rem,1.17vw,1.125rem);line-height:1.48;text-wrap:pretty}
+.jsTileFoot{gap:19px;margin-top:21px;font-size:.85rem;font-weight:600;color:var(--st-sub)}
+.jsRead,.jsBtn,.jsTeamLink{border:1px solid var(--edge);background:var(--card);font-size:.9rem;color:var(--focus);padding:9px 16px;border-radius:9px;font-weight:650;line-height:1.2;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;min-height:44px;gap:18px}
+.jsRead,.jsRead:hover,.jsBtn[aria-current]{background:var(--focus);border-color:var(--focus);color:var(--on)}
+.jsTile .jsRead{background:#183fad;border-color:#183fad;color:#fff;padding-inline:18px}
+.jsRead:hover,.jsBtn:hover,.jsTeamLink:hover,.jsTile:hover .jsRead,.jsRelated:hover .jsRead{filter:brightness(1.09);text-decoration:none}
+.jsBtn:hover:not(:disabled),.jsTeamLink:hover{border-color:var(--focus)}
+.jsCover{position:absolute;width:54%;height:auto;bottom:0;right:0;z-index:-1;pointer-events:none;max-height:100%;object-fit:contain;object-position:right bottom}
+.jsGame{padding:18px 22px 21px;min-height:212px}
+.jsGame .jsTileTop{justify-content:space-between;gap:5px;margin-bottom:22px}
+.jsGame .jsClubs{font-size:clamp(.76rem,1.025vw,.92rem)}
+.jsGame .jsClub{gap:5px}
+.jsGame time{display:flex;align-items:center;gap:12px;letter-spacing:0;text-transform:none;font-family:inherit;font-size:.86rem;font-weight:600}
+.jsGame time:after{color:var(--st-blue)}
+.jsGame>.jsKicker{font-size:clamp(.61rem,.78vw,.71rem);letter-spacing:.05em}
+.jsGame h3{font-size:clamp(32px,2.95vw,45px);line-height:1.05;max-width:53%;margin:5px 0 10px}
+.jsGame .jsTileFoot{margin-top:22px}
+.jsGame .jsCover{width:49%;max-height:75%}
+[data-skin="rams-at-49ers"]{background-color:#f4eddf;--st-blue:#972e26}
+[data-skin="rams-at-49ers"].jsGame .jsCover{width:55%}
+[data-skin="vikings-at-patriots"]{--st-blue:#522988}
+[data-skin="giants-at-seahawks"]{background:#102735;color:#fcfcf3;--st-blue:#d3fe89;--st-sub:#dbeae8}
+[data-skin="giants-at-seahawks"] .jsCover{mask-image:linear-gradient(to right,transparent,#000 9%),linear-gradient(to bottom,transparent,#000 8%,#000 93%,transparent);mask-composite:intersect;width:51%}
+[data-skin="giants-at-seahawks"] .mark{background:#f7faf7;padding:3px}
+.jsGame .jsNoArt,.jsLead .jsNoArt{max-height:74%;right:3%;width:32%;bottom:8%}
+.jsEmpty{border:1px solid var(--edge);border-radius:14px;padding:32px;background:var(--card);display:grid;justify-items:start;gap:18px}
+.jsClubActions{justify-content:center;gap:5px;margin-top:7px}
+.club .jsClubActions button.th-short,.club .jsTeamLink{margin:0;padding:6px 9px;min-height:37px;font-size:.78rem;font-weight:600}
+.jsTeamLink{border-color:var(--focus);background:var(--card);color:var(--focus)}
+.jsRelated{display:grid;grid-template-columns:minmax(106px,23%) minmax(0,1fr) auto;align-items:center;gap:24px;background:var(--card);color:var(--ink);text-decoration:none;border:1px solid var(--edge);border-radius:14px;overflow:hidden;margin:14px 0;min-height:114px}
+.jsRelated:hover{border-color:var(--focus);text-decoration:none}
+.jsRelatedArt{align-self:stretch}
+.jsRelatedArt .jsCover{width:100%}
+.jsRelated>span:nth-child(2){padding:12px 0}
+.jsRelated .jsKicker{display:block;font-size:.67rem}
+.jsRelated strong{display:block;font-size:clamp(1.4rem,2.1vw,2rem);line-height:1.16;margin:4px 0}
+.jsRelated .jsRead{margin-right:20px}
+.jsReader{display:grid;grid-template-columns:minmax(300px, min(45svh,440px)) minmax(0,1fr);grid-template-rows:auto auto 1fr;column-gap:clamp(26px,4vw,62px);align-items:start;max-width:1110px;margin:0 auto;padding:clamp(20px,2vw,34px);border-radius:17px;border:1px solid var(--edge);background:var(--card)}
+.jsStoryHdr,.jsStoryDetail,.jsPaging{grid-column:2;min-width:0}
+.jsPrint{grid-column:1;grid-row:1/4;display:grid;gap:10px;text-align:center;min-width:0}
+#jsImage{display:block;border-radius:8px;overflow:hidden;width:100%;background:#fff;cursor:zoom-in;border:1px solid var(--edge);padding:0;touch-action:pan-y pinch-zoom}
+#jsImage img{width:100%;height:auto;user-select:none;touch-action:pan-y pinch-zoom}
+.jsStoryHdr h1{font-size:clamp(2.2rem,3.2vw,3rem);line-height:1.09;margin:9px 0 16px}
+.jsStoryHdr .jsClubs{margin:0 0 11px}
+.jsSub{font-size:.83rem;line-height:1.5}
+.jsPaging{margin:18px 0 12px;padding-top:15px;border-top:1px solid var(--edge)}
+.jsEditions{margin-bottom:12px}
+.jsStep>div{gap:6px}
+.jsStep strong{font-size:.97rem}
+.jsFilm{display:flex;gap:6px;overflow:auto;position:relative;padding:4px 3px 8px;scrollbar-width:thin;overscroll-behavior-inline:contain}
+.jsThumb{border:1px solid var(--edge);flex:0 0 48px;border-radius:6px;overflow:hidden;display:block;text-align:center;font:400 .75rem/1.8 JFMono,monospace;text-decoration:none;color:var(--ink);background:var(--surface)}
+.jsThumb img{width:100%;height:65px;object-fit:cover;object-position:top}
+.jsThumb:is(:hover,[aria-current]){background:var(--focus);color:var(--on);outline:2px solid var(--focus);outline-offset:1px;border-color:var(--card);text-decoration:none}
+.jsActions{margin-top:13px;gap:8px}
+#jsMsg:not(:empty){font-size:.88rem;color:var(--focus);margin-top:10px}
+#jsMsg input{width:100%}
+.jsText{line-height:1.56;margin-top:19px;border-top:1px solid var(--edge);padding-top:16px}
+.jsText h2{font-size:1.24rem;line-height:1.23;margin-bottom:8px;text-wrap:pretty;letter-spacing:-.02em}
+.jsText p+p{margin-top:.68em}
+.jsText details{margin-top:14px;font-size:.88rem}
+.jsText summary{color:var(--focus);font-weight:650}
+.jsText ul{padding-left:20px}
+.jsText li{margin-bottom:6px;overflow-wrap:anywhere}
+#jsZoom{padding:0;max-height:97dvh;width:min(96vw,1290px);max-width:96vw;overflow:auto;color:var(--ink);background:var(--card);border:1px solid var(--edge);border-radius:12px;overscroll-behavior:contain}
+#jsZoom::backdrop{background:#040919bd}
+#jsZoom>div{position:sticky;top:0;left:0;display:flex;justify-content:flex-end;gap:8px;padding:6px;background:var(--card);border-bottom:1px solid var(--edge)}
+#jsZoom>img{width:100%;height:auto}
+#jsZoom.jsNative>img{width:auto;max-width:none}
+body:has(#jsZoom[open]){overflow:hidden}
+@media(max-width:1120px){
+ .jsShelfTop .jsFilters{max-width:100%;flex-basis:100%}
+ .jsGame{padding:16px}
+ .jsGame .jsClubs,.jsGame .jsTileTop{gap:4px}
+ .jsGame .mark{width:23px;height:23px}
+ .jsGame time{font-size:.76rem}
+ .jsGame time:after{display:none}
+ .jsTwo{gap:15px}
+ .jsRelated{gap:15px}
+}
+@media(max-width:940px){
+ .jsTwo{grid-template-columns:1fr}
+ .jsGame{padding:17px 22px}
+ .jsGame .jsCover{max-height:78%;width:46%;object-fit:contain}
+ .jsGame h3{font-size:2.5rem}
+ .jsGame .jsClubs{font-size:.92rem}
+ .jsGame .jsTileTop{margin-bottom:16px}
+ .jsTileFoot{margin-top:13px}
+ .jsRelated .jsRead{display:none}
+ .jsRelated{grid-template-columns:minmax(94px,23%) minmax(0,1fr);padding-right:12px;min-height:96px}
+}
+@media(max-width:780px){
+ .mast #nav{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;width:100%;gap:1px!important;overflow:visible}
+ .mast #nav a{padding:3px 1px!important;white-space:normal!important;line-height:1.22;min-width:0;min-height:43px;font-size:clamp(.73rem,3.05vw,.91rem);text-align:center;justify-content:center;align-items:center;display:flex}
+ .jsReader{display:flex;flex-direction:column;align-items:stretch;padding:16px;gap:0;max-width:560px}
+ .jsStoryHdr h1{font-size:2rem;margin:5px 0 9px}
+ .jsPaging{margin-top:10px;padding-top:9px;margin-bottom:10px}
+ .jsPrint{gap:5px}
+ .jsFilm{margin-top:9px}
+ .jsFilters{grid-template-columns:repeat(6,minmax(0,1fr))!important;gap:7px!important}
+ .jsFilters label{grid-column:span 2}
+ .jsFilters label:nth-child(3){grid-row:2;grid-column:span 3}
+ .jsFilters label:last-child{grid-column:span 3}
+ .jsShelfTop{margin-bottom:15px;gap:13px}
+ .jsShelf{padding:17px 0 32px}
+ .jsLead{padding:20px}
+ .jsLead h2{font-size:2.9rem}
+ .jsLead p{font-size:.94rem;width:55%}
+ .jsLead .jsCover{width:47%}
+ .jsClubActions{gap:4px}
+ .club .jsClubActions button.th-short,.club .jsTeamLink{padding:5px;font-size:.74rem;min-height:35px;max-width:100%}
+}
+@media(max-width:600px){
+ .jsShelfTop span,.jsGroup span,.jsCount,.jsSub{font-size:.78rem}
+ .jsShelfTop>div:first-child,.jsGroup{gap:12px}
+ .jsFilters select{font-size:clamp(.72rem,3.23vw,.9rem);padding:6px 4px;min-height:41px}
+ .jsLead,.jsGame{padding:16px 16px 0}
+ .jsLead{display:flex;flex-direction:column}
+ .jsLead .jsTileTop{justify-content:space-between;gap:4px}
+ .jsLead .jsCover{width:96%;position:static;align-self:flex-end;margin:12px -12px 0 0}
+ .jsTile .jsKicker,.jsStoryHdr .jsKicker{font-size:clamp(.59rem,2.45vw,.73rem);letter-spacing:.03em}
+ .jsLead h2{font-size:clamp(2.35rem,10.5vw,3.3rem);max-width:100%;margin:9px 0 14px}
+ .jsLead p{width:100%;font-size:.94rem}
+ .jsGame{min-height:0;padding-bottom:15px}
+ .jsGame h3{font-size:clamp(1.7rem,6.9vw,2.25rem);max-width:60%}
+ .jsClubs,.jsGame .jsClubs{font-size:clamp(.7rem,3vw,.9rem);gap:4px}
+ .jsGame .jsClub,.jsClub{gap:3px}
+ .jsClub .mark{width:23px;height:22px}
+ .jsGame .jsTileTop{gap:3px;margin-bottom:16px}
+ .jsGame .jsCover{width:47%;max-height:60%}
+ .jsGame .jsTileFoot{font-size:.78rem;margin-top:16px}
+ .jsGroup,.jsGroup h2{font-size:1.15rem}
+ .jsRead,.jsBtn{padding:9px 12px;font-size:.88rem}
+ .jsReader{padding:14px 11px}
+ .jsStoryHdr h1{font-size:clamp(1.7rem,7vw,2.1rem)}
+ .jsText{font-size:.95rem}
+ .jsStep strong{font-size:.87rem}
+ .jsStep .jsBtn{min-height:41px}
+ .jsCrumbs,.jsTail{gap:6px 14px;font-size:.8rem;margin-bottom:9px}
+ .jsRelated{margin:10px 0;gap:10px;min-height:85px;grid-template-columns:26% 1fr}
+ .jsRelated strong{font-size:1.24rem}
+ .jsRelated .jsKicker{font-size:.6rem}
+ .jsRelated>span:nth-child(2){padding:8px 0}
+ .jsRelated .jsCount{font-size:.72rem}
+ .jsActions{gap:5px}
+ .jsActions>*{flex:1 auto;padding:8px 6px;font-size:.84rem}
+ .jsLead .jsNoArt{max-height:190px;width:auto;margin:12px auto 0}
+}
+@media(max-width:380px){
+ .jsTileTop .jsClub .mark{width:19px;height:20px}
+ .jsLead,.jsGame{padding-inline:12px}
+ .jsGame .jsTileTop time{display:none}
+ .jsLead .jsTileTop{gap:3px}
+ .jsActions>*{font-size:.78rem}
+ .jsClub .mark{width:18px;height:19px}
+ .jsClubs,.jsGame .jsClubs{font-size:.67rem}
+ .jsTile .jsKicker{font-size:.56rem}
+ .jsLead .jsTileFoot{gap:11px}
+ .jsLead .jsRead{padding:7px 12px}
+}
+.jsFilters label{position:relative}
+.jsFilters select{appearance:none;padding-right:25px;background-image:none!important}
+.jsFilters label:after{content:"";position:absolute;top:calc(50% - 5px);right:12px;width:6px;height:6px;border:solid var(--muted);border-width:0 1.6px 1.6px 0;transform:rotate(45deg);pointer-events:none}
+.jsGame>.jsKicker,.jsRelated .jsKicker{font-size:.75rem}
+.jsGame h3{max-width:55%}
+@media(max-width:600px){
+ .jsTile .jsKicker,.jsStoryHdr .jsKicker,.jsRelated .jsKicker{font-size:.75rem;letter-spacing:0}
+ .jsClubs,.jsGame .jsClubs{font-size:.79rem}
+ .jsFilters select{padding-right:19px;padding-left:7px;font-size:.81rem}
+ .jsFilters label:after{right:8px;width:5px;height:5px}
+ .jsGame h3{max-width:58%}
+ .jsLead p,.jsText{font-size:1rem}
+ .jsGame time{font-size:.75rem}
+}
+@media(max-width:380px){
+ .jsFilters select{font-size:.75rem;padding-left:4px;padding-right:14px}
+ .jsFilters label:after{right:6px}
+ .jsGame .jsClubs,.jsClubs{font-size:.75rem}
+ .jsGame .jsClub .mark{width:18px}
+}
+
+@media(min-width:941px){
+ .jsTwo .jsGame:last-child:nth-child(odd){grid-column:1/-1}
+ .jsTwo .jsGame:last-child:nth-child(odd) .jsCover{right:4%;width:42%;max-height:98%;object-position:center bottom}
+ .jsTwo .jsGame:last-child:nth-child(odd) h3{max-width:58%;margin:9px 0}
+ .jsTwo .jsGame:last-child:nth-child(odd) h3 em{display:inline}
+ .jsTwo .jsGame:last-child:nth-child(odd) .jsSynopsis{display:block;max-width:48%;line-height:1.5;font-size:1rem}
+ .jsTwo .jsGame:last-child:nth-child(odd) .jsTileFoot{margin-top:13px}
+}
+.jsSynopsis{display:none}
+@media(max-width:380px){
+ .jsFilters label:first-child{grid-column:span 3}
+ .jsFilters label:nth-child(2){grid-column:span 3}
+ .jsFilters label:nth-child(4){grid-column:span 3}
+ .jsFilters label:last-child{grid-column:1/-1}
+ .jsFilters select{padding-left:8px;padding-right:23px;font-size:.85rem}
+ .jsFilters label:after{right:12px}
+ .jsTile .jsKicker{line-height:1.34}
+}

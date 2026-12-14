@@ -1,0 +1,20 @@
+{
+  "2026_14_LA_SF": {
+    "week_key": "REG-14",
+    "away": "LA",
+    "home": "SF",
+    "kickoff_utc": "2026-12-13T21:25:00+00:00"
+  },
+  "2026_14_MIN_NE": {
+    "week_key": "REG-14",
+    "away": "MIN",
+    "home": "NE",
+    "kickoff_utc": "2026-12-11T01:15:00+00:00"
+  },
+  "2026_14_NYG_SEA": {
+    "week_key": "REG-14",
+    "away": "NYG",
+    "home": "SEA",
+    "kickoff_utc": "2026-12-13T21:25:00+00:00"
+  }
+}
