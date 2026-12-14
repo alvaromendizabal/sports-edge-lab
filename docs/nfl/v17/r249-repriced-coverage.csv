@@ -1,0 +1,321 @@
+source,design,market,cutoff,basis,finals,original,added,graded,missing,late_observation,low_turnout,signed_issues,exclusions,question_set_sha256
+kalshi,native,spread,T5D,causal,207,182,24,206,1,0,191,0,1 Later observation only,110efa50ea445f4d97b06d2bff4ce276412dc5031fcc0597fe4bea804328d0da
+kalshi,native,spread,T5D,nearest,207,194,13,207,0,20,191,0,,4a51beab1382bb00bdae2ee99b3ab89a85d224f250775af3c9cc28947d3fcb31
+kalshi,native,spread,T2D,causal,207,193,13,206,1,0,33,0,1 Later observation only,b2f223698649e3e45a16c51c400ee01e06b9c3bb4172e92bcb18c0fe18853586
+kalshi,native,spread,T2D,nearest,207,194,13,207,0,34,33,0,,d1a3606b7bf8f3e895c03eb2b09f1a5868e6e9f0b92d1903c6243f211538de64
+kalshi,native,spread,T1D,causal,207,193,13,206,1,0,29,0,1 Later observation only,918c33387d00ba1b24edcca7ad0f6337291597d267022464a3fa753b3f711d6f
+kalshi,native,spread,T1D,nearest,207,194,13,207,0,5,29,0,,d1559f611f6a9ccf97aec93cbe30fcc8ef883bce57320291022de352293dcfe5
+kalshi,native,spread,T2H,causal,207,194,13,207,0,0,28,0,,35e61992e5aa9b56df17ebf6cfc6fc68a25be398e138a7b30b9e3c25b1493fa0
+kalshi,native,spread,T2H,nearest,207,194,13,207,0,18,28,0,,c163568b86a29be8d76fa7b0172128e3cf944d4ce910b0b9a974f4417f20e113
+kalshi,native,spread,T1H,causal,207,194,13,207,0,0,28,0,,6cc740573b22a68cc7278035f4a75b5f6b8945434f5b47ce52b2855cc9e47f09
+kalshi,native,spread,T1H,nearest,207,194,13,207,0,78,28,0,,ba007f4c21a5de4791e92c9cb9bb2aac1a6ac84949df5efba72ce636e55a4ec3
+kalshi,native,spread,T45M,causal,207,194,13,207,0,0,28,0,,8d32d9265140e4685808ce8384c743f66ae09d55f77b8bb1d83ec4510709b7fc
+kalshi,native,spread,T45M,nearest,207,194,13,207,0,4,28,0,,fccaee4c376cce41ebd71357b9bbf8dac4539c7398106bb99fd165a309689aea
+kalshi,native,spread,T30M,causal,207,194,13,207,0,0,28,0,,8744bb5c422f3625c38448a33c54da27a942663c0310403082918e12268a0dcf
+kalshi,native,spread,T30M,nearest,207,194,13,207,0,15,28,0,,b87068bc001cb4496964324f8ac32a398ddfb2ff367466fcdea29da8c83fd7c5
+kalshi,native,spread,T15M,causal,207,194,13,207,0,0,28,0,,cd6062a1b264b2c671bc76faa50c586828ec3019a111d8fd3c1f1b51f3d7cf2f
+kalshi,native,spread,T15M,nearest,207,194,13,207,0,0,28,0,,defec7885b43712a47dbc316abde3851b0b94b92cb96bcae4aabc6abbc3974cd
+kalshi,native,spread,T10M,causal,207,194,13,207,0,0,28,0,,cc3fb0dbc3c36caaf80110a0c233e80ed1b86cb11f95c80d80361802bf23e399
+kalshi,native,spread,T10M,nearest,207,194,13,207,0,173,28,0,,085094a073114ad03af04d540a826a00f12bff45b97ccbe3116fa3c8ccf1bce6
+kalshi,native,spread,T5M,causal,207,194,13,207,0,0,28,0,,2a7cfef47408d79950c5040716df786a7dedfec477415352c48f3a01377494ea
+kalshi,native,spread,T5M,nearest,207,194,13,207,0,0,28,0,,440340944a3383dae3a52eab94f5fec3ebf49d7f82ab3cc53d46e436c87589de
+kalshi,native,total,T5D,causal,207,182,24,206,1,0,191,0,1 Later observation only,ef022ec790f8c6307151feb0ee9b5946c3f779ee9fc2e786c97f96deaad14385
+kalshi,native,total,T5D,nearest,207,194,13,207,0,17,190,0,,15d06883e46d1aec7771dabe4d82bb73c04732a63dd981456ab0ef2aa4156430
+kalshi,native,total,T2D,causal,207,192,13,205,2,0,37,0,2 Later observation only,e608b2f6e777981338a51372386c0224f2bece34914250a459a4f5f2745c1620
+kalshi,native,total,T2D,nearest,207,194,13,207,0,39,33,0,,92aa56d2c91adc67740f5f5ccfd2b641053597f4f81c398c466a16eb53bbbee6
+kalshi,native,total,T1D,causal,207,192,13,205,2,0,29,0,2 Later observation only,dc85a5ec7432b5703c7ed2e17c71f4ce2f8db2b480239cfcc2856f30203fd6e6
+kalshi,native,total,T1D,nearest,207,194,13,207,0,12,29,0,,855241bcf4c5ad00e39367ceb543984271ce32322678a14aad394524706e5d12
+kalshi,native,total,T2H,causal,207,194,13,207,0,0,28,0,,d535171929607e518f887e2d3349546308369370fdfcac10d35bcc657d0d79ad
+kalshi,native,total,T2H,nearest,207,194,13,207,0,10,28,0,,7b9854fb08d18be45e6f5be0d426a214666bc865b52a47d45304b638c59d49da
+kalshi,native,total,T1H,causal,207,194,13,207,0,0,28,0,,9861e6e7703b71cf58db3a024ef5360536d12c68b19bbc58785bdf8a0eced8c1
+kalshi,native,total,T1H,nearest,207,194,13,207,0,71,28,0,,b96aac18ece8b6b16b17ddde63ddec83eff49d71062ccc3fcacadd7a8cb3982a
+kalshi,native,total,T45M,causal,207,194,13,207,0,0,28,0,,41b23229cbf52bcdc805fe0a1fb5e5e8d5939afedfacd59cb6b5970385a6fc05
+kalshi,native,total,T45M,nearest,207,194,13,207,0,4,28,0,,c70eeb508f7d122f27087e2c2e9e7424fe2a06abfdd5e705c8b513a40d70aed7
+kalshi,native,total,T30M,causal,207,194,13,207,0,0,28,0,,9fd2c63e428fd40a3147ad11b47117bf4a096d2a5c236c54fe5e481e470b95db
+kalshi,native,total,T30M,nearest,207,194,13,207,0,16,28,0,,80e73b4c7f1edd9132b7b7ddcc17fa9ac5dd48a71f10bb44ba4633458046d572
+kalshi,native,total,T15M,causal,207,194,13,207,0,0,28,0,,052b660d637306762d8b8fe5824054ba0d302ad5b367c0b1087392f5200115db
+kalshi,native,total,T15M,nearest,207,194,13,207,0,0,28,0,,9ceeb607598a82eec21f03e54374a3e5bbcc15db641df6a940f765ab344a4126
+kalshi,native,total,T10M,causal,207,194,13,207,0,0,28,0,,2c1be7aa8d156177724b447efe76aa811d823ab851703d54d4789b71e43eceaf
+kalshi,native,total,T10M,nearest,207,194,13,207,0,171,28,0,,2838a906a2bc791ee4ed7b20d9b30d05b1daa5943fe731265ea8694f3536d36c
+kalshi,native,total,T5M,causal,207,194,13,207,0,0,28,0,,9a9def22b814973db2639844407bf3a1bd1564b3a8958631bc5fc5ec7ee5cf89
+kalshi,native,total,T5M,nearest,207,194,13,207,0,0,28,0,,0e15324fc536ac1e5a1799251941154c8d60c4d4316b66784be488dc53d30f4d
+kalshi,native,winner,T5D,causal,207,17,24,41,166,0,29,0,166 Later observation only,150b0b7548c65e6e9f5b2a403fc49eff45bfee5c0cd9670d155b53606979d1c9
+kalshi,native,winner,T5D,nearest,207,193,13,206,1,194,45,0,1 Official tie / nonbinary,dd46e69de6c1a89bc51c9e9b541ec6a64962ead693c1e7e3a36201ced617e333
+kalshi,native,winner,T2D,causal,207,42,13,55,152,0,41,0,152 Later observation only,3c625341e43f85748a236282f575d9b726499fd3c4842e95a58910ebb4c55a74
+kalshi,native,winner,T2D,nearest,207,193,13,206,1,196,21,0,1 Official tie / nonbinary,c7df4d7eac1a2491b816c561fe968702e6ec6e9e9c02f2c1202c839119c762ee
+kalshi,native,winner,T1D,causal,207,46,13,59,148,0,44,0,148 Later observation only,fed1a9642cb6ab1c20ff1ccc72d9d057e0f5fa4dffbed780d9024d37efa17ec5
+kalshi,native,winner,T1D,nearest,207,193,13,206,1,188,18,0,1 Official tie / nonbinary,39324102f82cd8819be562e9dd6ad18bcff6cf25845c581b69c3f47a4e00eccb
+kalshi,native,winner,T2H,causal,207,179,13,192,15,0,55,0,14 Later observation only | 1 Official tie / nonbinary,3c47856f71271346aef7fd2b9db33e7f68f02a13eae2a5821f5a767cfc0050d5
+kalshi,native,winner,T2H,nearest,207,193,13,206,1,58,15,0,1 Official tie / nonbinary,43f2454bc7854ad949846e135cfce102ca8bc1537d436b40084a97907cda57ac
+kalshi,native,winner,T1H,causal,207,179,13,192,15,0,55,0,14 Later observation only | 1 Official tie / nonbinary,6a756808ebb444f2fbbacbef0d59ab624db0346d8fb572a0c3476d1fd3c6b833
+kalshi,native,winner,T1H,nearest,207,193,13,206,1,58,15,0,1 Official tie / nonbinary,0f13598272bf8d83f17212a5d026a2988aa11df32f20c298c30058b1e2bf2af3
+kalshi,native,winner,T45M,causal,207,179,13,192,15,0,55,0,14 Later observation only | 1 Official tie / nonbinary,3ac46535fc05b83ff8f806ea11b7b06b99bba71f3a954edaaac32abe6a52bf4d
+kalshi,native,winner,T45M,nearest,207,193,13,206,1,58,15,0,1 Official tie / nonbinary,e40e5351c583b696fc09706a2b1767b6bf87902cba77c8f4ee8915a1ffbac548
+kalshi,native,winner,T30M,causal,207,179,13,192,15,0,55,0,14 Later observation only | 1 Official tie / nonbinary,c1cefff690c5840858056cb560542f5cf1e2da9b4be993b353fa05474177e867
+kalshi,native,winner,T30M,nearest,207,193,13,206,1,177,15,0,1 Official tie / nonbinary,ba4cbd0ba15e82444dd03f7f45f4275c1606d880f25b0ae1561b11e406cfc198
+kalshi,native,winner,T15M,causal,207,193,13,206,1,0,15,0,1 Official tie / nonbinary,b1ca041b0b7db7c1c22f627290f20dd298a9b3db336834513bcc765347324a7c
+kalshi,native,winner,T15M,nearest,207,193,13,206,1,0,15,0,1 Official tie / nonbinary,8c088a53fba17c1704e5336b2238bce5b8597f9120d3f3f14fd138e210ba2821
+kalshi,native,winner,T10M,causal,207,193,13,206,1,0,15,0,1 Official tie / nonbinary,1b19198ca3fc33e6a2024e186c0ee4306da398ed0c90d0d144c7d50f0d9d1a0f
+kalshi,native,winner,T10M,nearest,207,193,13,206,1,0,15,0,1 Official tie / nonbinary,f783285bd135d3c9feaafcb2d0d64d09a1f8e5a31ce98adb39fddd6492863b39
+kalshi,native,winner,T5M,causal,207,193,13,206,1,0,15,0,1 Official tie / nonbinary,3603c44a6a0feb42f174c3364541063457da11ec68b186623ff9ba82f7c077ef
+kalshi,native,winner,T5M,nearest,207,193,13,206,1,0,15,0,1 Official tie / nonbinary,dad1d71781c7f5288eea879656ee74b3279730ad5a2abbcb9bfc56c1e7e1d0ed
+kalshi,two_yes,winner,T5D,causal,207,185,0,185,22,0,170,0,8 Later observation only | 13 No reconstructed question | 1 Official tie / nonbinary,544e9838666af986ab4e4ae700b9521076a07ebc3bee8ba97c84b41e092e6b6b
+kalshi,two_yes,winner,T5D,nearest,207,193,0,193,14,14,170,0,13 No reconstructed question | 1 Official tie / nonbinary,2f05465f93a9be3d67b9b4052e35e79e887773975ed20fcfcffeb33355c8f51d
+kalshi,two_yes,winner,T2D,causal,207,187,0,187,20,0,156,0,6 Later observation only | 13 No reconstructed question | 1 Official tie / nonbinary,23a7aa42edcc3836ca1806303a369315383c8179d36c8e0c973d0a45ce3bcadf
+kalshi,two_yes,winner,T2D,nearest,207,193,0,193,14,161,42,0,13 No reconstructed question | 1 Official tie / nonbinary,cb4e13bc8b5a8301bbc015db9210342e6459be804d27c2663106cdbe528be635
+kalshi,two_yes,winner,T1D,causal,207,187,0,187,20,0,18,0,6 Later observation only | 13 No reconstructed question | 1 Official tie / nonbinary,773d0755c188d272fec6ee9ba69ef47eb891f8fbb7f5cbb6e3d2d1fbf6ac4f9f
+kalshi,two_yes,winner,T1D,nearest,207,193,0,193,14,13,15,0,13 No reconstructed question | 1 Official tie / nonbinary,02627fea545e487c09052fadf3b5f1248f691984aaa0ab602af2a9a7876a4c57
+kalshi,two_yes,winner,T2H,causal,207,193,0,193,14,0,16,0,13 No reconstructed question | 1 Official tie / nonbinary,1f4d4be1fbc6616807787424b24de2218cc3d6de9b5f32e6d431177e06f0661f
+kalshi,two_yes,winner,T2H,nearest,207,193,0,193,14,60,14,0,13 No reconstructed question | 1 Official tie / nonbinary,12ebfe763e5ba7eb3f3260d3c9271a446b494acc9345c37b115cfb53b765caaf
+kalshi,two_yes,winner,T1H,causal,207,193,0,193,14,0,16,0,13 No reconstructed question | 1 Official tie / nonbinary,02cdb2f63f77356f65eab9240a09012b08b48a4695b43b0a4a46e1a66b7baa88
+kalshi,two_yes,winner,T1H,nearest,207,193,0,193,14,59,14,0,13 No reconstructed question | 1 Official tie / nonbinary,d10177fe5aa4d3e9b0b95b25c2f05f1d594fa02800ef8c097121cca4eb85ca15
+kalshi,two_yes,winner,T45M,causal,207,193,0,193,14,0,16,0,13 No reconstructed question | 1 Official tie / nonbinary,f04412949c6bf70faa9687ec7c6bd9f615fd9a35ce5d3ca30ac2710264d2125a
+kalshi,two_yes,winner,T45M,nearest,207,193,0,193,14,4,14,0,13 No reconstructed question | 1 Official tie / nonbinary,d69668e5c88bae0283977e03872ee0ec1ed7216da7f63d4dd72356aab83caa90
+kalshi,two_yes,winner,T30M,causal,207,193,0,193,14,0,16,0,13 No reconstructed question | 1 Official tie / nonbinary,fdfb273a36e5a1283ad36bd3e540f59f662518d66c04194667fc67724c0d59aa
+kalshi,two_yes,winner,T30M,nearest,207,193,0,193,14,14,14,0,13 No reconstructed question | 1 Official tie / nonbinary,65581d0f029bc398e41ba7c9d05a6b748112dd1b7eb45c7cdfb71dda9c0ca155
+kalshi,two_yes,winner,T15M,causal,207,193,0,193,14,0,14,0,13 No reconstructed question | 1 Official tie / nonbinary,d91c6c074f72630a2542c0ac75d061f2a599a0b9455b3340297279365f627071
+kalshi,two_yes,winner,T15M,nearest,207,193,0,193,14,1,14,0,13 No reconstructed question | 1 Official tie / nonbinary,2fa50fb2dbf5d75847af0daab33eb86c6b82c63c75aaee04101e87ef1ebe30e1
+kalshi,two_yes,winner,T10M,causal,207,193,0,193,14,0,14,0,13 No reconstructed question | 1 Official tie / nonbinary,6173b52a8a2313b1e972845583c301bdabfa1ef9c442c4a39e4e0bb3adc81be5
+kalshi,two_yes,winner,T10M,nearest,207,193,0,193,14,170,14,0,13 No reconstructed question | 1 Official tie / nonbinary,9e4063647fff97a5cdab983753cae6abd61ea2d653efb65812bfd90afe349bc8
+kalshi,two_yes,winner,T5M,causal,207,193,0,193,14,0,14,0,13 No reconstructed question | 1 Official tie / nonbinary,051663d72478e7863cfb82281953f7faaca5b44e2598e3616085669d025bb600
+kalshi,two_yes,winner,T5M,nearest,207,193,0,193,14,0,14,0,13 No reconstructed question | 1 Official tie / nonbinary,73066519df02e1b7fc2930b23a0c6016f64e6ae96d33c0df0f4c22dbe118daec
+draftkings,main,spread,T5D,causal,207,188,13,201,6,0,186,0,6 Official tie / push or refund,802ada22f1c62f4dea4a35433678631673211a03f0ce35c1f81299ac9e45f086
+draftkings,main,spread,T5D,nearest,207,188,13,201,6,192,186,0,6 Official tie / push or refund,6ba92d0aad459f5cec18a6d1a3d3bba8aa17d055471ec796fd08609e053174ef
+draftkings,main,spread,T2D,causal,207,189,13,202,5,0,32,0,1 Later observation only | 4 Official tie / push or refund,7dd2205558c802ac56f94c5d304f9ec4278917916be3c462cb46c4ebfb55634a
+draftkings,main,spread,T2D,nearest,207,190,13,203,4,35,32,0,4 Official tie / push or refund,0eb5c774a6501152b9fdf5d535e66153ffb373336b0dea388c11b966405c7b68
+draftkings,main,spread,T1D,causal,207,187,13,200,7,0,28,0,7 Official tie / push or refund,fef784617866b3a0230a418430efc6a91361ce0d297ff6183e9c0b3b6f142483
+draftkings,main,spread,T1D,nearest,207,187,13,200,7,31,28,0,7 Official tie / push or refund,f4915ab2d3e53056ae32104610753b0282304dad2ee5fbc34ffb5ab0747e8e34
+draftkings,main,spread,T2H,causal,207,188,13,201,6,0,27,0,6 Official tie / push or refund,800e16af552883c5d226c2da51e60b1ee8be6c104ece9cbb0be9db86c93d9f07
+draftkings,main,spread,T2H,nearest,207,188,13,201,6,9,27,0,6 Official tie / push or refund,f17961a90181efdc91d7d6ce85e6b0c49ba5e6129eed608d3c8e2a4b07631982
+draftkings,main,spread,T1H,causal,207,188,13,201,6,0,27,0,6 Official tie / push or refund,6a3cbad62dd3959875b93da262c54b133e6dd04c94db6e9e723314f05759ca30
+draftkings,main,spread,T1H,nearest,207,188,13,201,6,200,27,0,6 Official tie / push or refund,3aa3e934e888a61fafcdb6b68e207d3d0305f8ac406dfd81d10569c26bb1c7b4
+draftkings,main,spread,T45M,causal,207,188,13,201,6,0,27,0,6 Official tie / push or refund,a6735d55001b1fe9cad2537239367ae7f685f83a8084b26d0c0c16bdb8c94414
+draftkings,main,spread,T45M,nearest,207,188,13,201,6,17,27,0,6 Official tie / push or refund,8ef4356393309283f0e9291e7a74cf538b9d7e4dba7a47167bb836d2568e0c90
+draftkings,main,spread,T30M,causal,207,187,13,200,7,0,27,0,7 Official tie / push or refund,e1ec6bce4b6408ac1c05374096d18883a4e03fe10e66fd77bdd13841386fa8f2
+draftkings,main,spread,T30M,nearest,207,187,13,200,7,42,27,0,7 Official tie / push or refund,22c54c526a5a5a82f46a42cf90c43cf4501ad9d92e098d38592925b18eec4824
+draftkings,main,spread,T15M,causal,207,187,13,200,7,0,27,0,7 Official tie / push or refund,1e3423fd3da64e1bfa4dcd6fdf5d541913bdb76691f3e7d6a3c24b5be5912adc
+draftkings,main,spread,T15M,nearest,207,187,13,200,7,149,27,0,7 Official tie / push or refund,d3073dd354d7ea925111c8cee24afd555e5c2aed9d52bfcb936b950792b7b6b6
+draftkings,main,spread,T10M,causal,207,187,13,200,7,0,27,0,7 Official tie / push or refund,71a1f9fa9467e79fd6730b127d820e43919901f3c79c69d43182f20e5c1f464d
+draftkings,main,spread,T10M,nearest,207,187,13,200,7,102,27,0,7 Official tie / push or refund,ac5e16e89faf70b77f31bcbbe2d089cfd9412a2060f3a1db9929aaf6c2b18648
+draftkings,main,spread,T5M,causal,207,187,13,200,7,0,27,0,7 Official tie / push or refund,0fffafe79b5a7cad39633d92c68315e6eb522499d1273c1f03b33c9759dfe581
+draftkings,main,spread,T5M,nearest,207,187,13,200,7,3,27,0,7 Official tie / push or refund,93817863332e48c557b3202af5bf720e31000e7b67dc69dcf2ff11c7fe0c8f93
+draftkings,main,total,T5D,causal,207,194,13,207,0,0,192,0,,5b543ea47a1a0f48f6ede1a7f3e13928074b0e46dfc4a3668b00d726092079e5
+draftkings,main,total,T5D,nearest,207,194,13,207,0,198,192,0,,9879252f4dfae4ab1c27d96a074fea7c68318dc744033a43b01ef22fc04e7812
+draftkings,main,total,T2D,causal,207,193,13,206,1,0,33,0,1 Later observation only,bc3c0105b0e71ecd01e935788e40ab005e208ff05dce81c84ca93aef931a965c
+draftkings,main,total,T2D,nearest,207,194,13,207,0,36,33,0,,dda9b97c41880a63bfffb8557cd240d30d9369b07e69b85ac019413aa027009f
+draftkings,main,total,T1D,causal,207,194,13,207,0,0,29,0,,9eca743ce4da09704fe62a858915cd9ac6b96f550c3417fe038106dd5c59f399
+draftkings,main,total,T1D,nearest,207,194,13,207,0,32,29,0,,1744e946351f9fb8e2b0849e7723f29d85e9306a6986e36cb80f51ae837cd554
+draftkings,main,total,T2H,causal,207,194,13,207,0,0,28,0,,73cf16d70aaf4f9320eaeaa4899845e21f99af2b2b742cb45981551f14c0c96b
+draftkings,main,total,T2H,nearest,207,194,13,207,0,9,28,0,,a4a5d5d28ba707306bd92341a5616aeecb523c56063388dbbf2a38eaa84068b7
+draftkings,main,total,T1H,causal,207,194,13,207,0,0,28,0,,5c388eb733b3ace7e68086545ba7015263b3f6845417e3a034d24aa355e9ab9a
+draftkings,main,total,T1H,nearest,207,194,13,207,0,206,28,0,,1d4c9df361efe3d35bcec93f2b779164cd703af2debb2d0a44138006f92c6ea7
+draftkings,main,total,T45M,causal,207,194,13,207,0,0,28,0,,15f23e062b77a1e81ac7db37f3379cd346305f25d6520017b59780c78dd9370b
+draftkings,main,total,T45M,nearest,207,194,13,207,0,17,28,0,,602923fb4a101a9b4c20cf43b04a351dcbb2bfbebb6252a87221dc90958f7259
+draftkings,main,total,T30M,causal,207,194,13,207,0,0,28,0,,6d1ae4b311a2723d1b919cd7c04fda67c9802142cef7382424afdea04d1c6586
+draftkings,main,total,T30M,nearest,207,194,13,207,0,44,28,0,,d460c84209f97e4a7b01f2cae52583feacb12282c8fd3da547a52186ee8776fd
+draftkings,main,total,T15M,causal,207,194,13,207,0,0,28,0,,7bd41b9231d8e2880f700a1245443c454bd1ff1d82d3bc0f05ddd2296d505fa2
+draftkings,main,total,T15M,nearest,207,194,13,207,0,154,28,0,,a10ce07326f8e9423d5a1a0229a7d2488bf6c5a185469579be44be4d478803fd
+draftkings,main,total,T10M,causal,207,194,13,207,0,0,28,0,,5654c7d31cc9c99e369743d56f52b6190a5368d42d830ea1699b4c0e1f59f738
+draftkings,main,total,T10M,nearest,207,194,13,207,0,107,28,0,,143973ae58b4fc124285e93d85b918f902739344cbbeee15677abac261cb8c08
+draftkings,main,total,T5M,causal,207,194,13,207,0,0,28,0,,292f1f936b55dbc9306e9d83878c0bba6ad9da5041134c1e871d8cce416cd99c
+draftkings,main,total,T5M,nearest,207,194,13,207,0,3,28,0,,fa8182ee0dc4473611721525609b9538c65a5487f23b73eecafff68f2c070ef9
+draftkings,main,winner,T5D,causal,207,193,13,206,1,0,178,0,1 Official tie / push or refund,e5e6379e7e07c8230c8e469d2753d48009f15b4e959e50f18cabd83b1e43a575
+draftkings,main,winner,T5D,nearest,207,193,13,206,1,197,178,0,1 Official tie / push or refund,f8ea6cca103a95a870ebb6a4d9912c7c5275bc4e577d9159e250a2dc2e6d0bff
+draftkings,main,winner,T2D,causal,207,192,13,205,2,0,20,0,1 Later observation only | 1 Official tie / push or refund,85fbd934b758e90c45eb48715daa1d895980a699271379f5737a6b1db013f3f1
+draftkings,main,winner,T2D,nearest,207,193,13,206,1,36,20,0,1 Official tie / push or refund,3239b14b77b7250382157224e978c49bda153ea6a7fc8a80d7f59d2460ede95d
+draftkings,main,winner,T1D,causal,207,193,13,206,1,0,16,0,1 Official tie / push or refund,41f05dcf4cfb30c25be7a68f103a6215c0e598c6ec71d7151fe79a8389fa78c1
+draftkings,main,winner,T1D,nearest,207,193,13,206,1,32,16,0,1 Official tie / push or refund,e4a6305c03e53cf5f197b99587e66ee4ed843be58be496c974f323cf8308d25e
+draftkings,main,winner,T2H,causal,207,193,13,206,1,0,15,0,1 Official tie / push or refund,df8428f2d02c52c7f7bc2f9451fd351cdcdac24b2273ce0cfc9a735f5c43c7cf
+draftkings,main,winner,T2H,nearest,207,193,13,206,1,9,15,0,1 Official tie / push or refund,7a39d508ad96d586fb6451a4078cda18e72e1ccfd12a3a58cd23cc7fad914778
+draftkings,main,winner,T1H,causal,207,193,13,206,1,0,15,0,1 Official tie / push or refund,a9ff34fcd7412a318681cf4c40e0f4805e6057d77abcf68bdd80f14fba047dc5
+draftkings,main,winner,T1H,nearest,207,193,13,206,1,205,15,0,1 Official tie / push or refund,570729c760218897d2c8d9e26a05aea886567155540ceefddb7ae128a4c3914e
+draftkings,main,winner,T45M,causal,207,193,13,206,1,0,15,0,1 Official tie / push or refund,4f38d0df9fac32a929b6674dc7463a6b1da3d925acef90aab49b4098db9f3f70
+draftkings,main,winner,T45M,nearest,207,193,13,206,1,17,15,0,1 Official tie / push or refund,226baa42b8c0ba7d9937a56a082b422dbbed3c9eb83c65321d6d775fd7051f37
+draftkings,main,winner,T30M,causal,207,193,13,206,1,0,15,0,1 Official tie / push or refund,7899c0bc6616a6ec624016f373abb1f9353738c357d365c7a50085c127701517
+draftkings,main,winner,T30M,nearest,207,193,13,206,1,44,15,0,1 Official tie / push or refund,f8c7427dc84017677bcf7a620fe4ad5b78baf0eb6d018dd49b3404caddbf2fa3
+draftkings,main,winner,T15M,causal,207,193,13,206,1,0,15,0,1 Official tie / push or refund,9d0d4880a7bfd71abe6f5ea4a7ca6d50377e7264a35c69dd0226726960843048
+draftkings,main,winner,T15M,nearest,207,193,13,206,1,153,15,0,1 Official tie / push or refund,182bfded3aabd6f60ee85a1a16c5685782088a0ff2333e672093865ff162b3f3
+draftkings,main,winner,T10M,causal,207,193,13,206,1,0,15,0,1 Official tie / push or refund,162306e628fe1f03c7549402e24809e74059ed773c2b3ceb72508f57f6f72c68
+draftkings,main,winner,T10M,nearest,207,193,13,206,1,106,15,0,1 Official tie / push or refund,020d59d1f16cd7a1b83f3a1cc0851732ec37a942e9c2bf66898faa1689c5a8b8
+draftkings,main,winner,T5M,causal,207,193,13,206,1,0,15,0,1 Official tie / push or refund,e2439367638e0a18ce8f3df8d3a93c6e5fb27c1eec9d0b3ed7177892fa424fa6
+draftkings,main,winner,T5M,nearest,207,193,13,206,1,3,15,0,1 Official tie / push or refund,241aa924f9f9ca8e2c11547cd02df66e84d4172f400a1286d7cc58a2b4d88c9d
+fanduel,main,spread,T5D,causal,207,189,13,202,5,0,187,0,5 Official tie / push or refund,e7a40155941c3f0249a1e38cb622b3efdf74e631b48893249261107d13cb21c9
+fanduel,main,spread,T5D,nearest,207,189,13,202,5,193,187,0,5 Official tie / push or refund,6cb902a60f7ee4e472c649dd5185cfbbdb9463a85d670fe1d1913cbc070d9e19
+fanduel,main,spread,T2D,causal,207,191,13,204,3,0,33,0,1 Later observation only | 2 Official tie / push or refund,45fa442bb0066d28b5fa2e992649a0051f2c3570386da2b7dfb1996cca7d3dc6
+fanduel,main,spread,T2D,nearest,207,192,13,205,2,36,33,0,2 Official tie / push or refund,e5a5fb92b5b5f2907e817d38a738dcb9b718fdef6750bba39dd0615779cfbf81
+fanduel,main,spread,T1D,causal,207,192,13,205,2,0,29,0,2 Official tie / push or refund,3986a29a4ea724f3bbd5350cb49ac1501ce9c5db8c87b484b0f4001c5338edb1
+fanduel,main,spread,T1D,nearest,207,192,13,205,2,32,29,0,2 Official tie / push or refund,95819c927ae39cf172043b89f21dd5c768a0567e718c31b44d7399039373f783
+fanduel,main,spread,T2H,causal,207,190,13,203,4,0,28,0,4 Official tie / push or refund,7939a54081b1c736635ff542be60f1420af33a69612d8dba6075b692acf79456
+fanduel,main,spread,T2H,nearest,207,190,13,203,4,9,28,0,4 Official tie / push or refund,0c264c80d1422ed979f19b803ea6fa08b2f59e7f2b9a14f435c46caf6ca14973
+fanduel,main,spread,T1H,causal,207,190,13,203,4,0,28,0,4 Official tie / push or refund,c1a1ba044508c9b1969883e281e5650de0bc575fa494d22bbb0008c733b1cae1
+fanduel,main,spread,T1H,nearest,207,191,13,204,3,203,28,0,3 Official tie / push or refund,2c942f5017a2254fd179d11880828849743bdda9c39997ba62a435dcfa9e1b66
+fanduel,main,spread,T45M,causal,207,191,13,204,3,0,28,0,3 Official tie / push or refund,739d075cebe833e73c97ce7069e549015521dbd2f7a158067d71f72a0d797c85
+fanduel,main,spread,T45M,nearest,207,191,13,204,3,17,28,0,3 Official tie / push or refund,d93b4b5931c800f096033a4a6c20c38a187fe07414f875e5ab9d05a17995fc02
+fanduel,main,spread,T30M,causal,207,191,13,204,3,0,28,0,3 Official tie / push or refund,354707a77aa5935ded1413359317bcc93ae7d25f0ba302a18220db06c9df282f
+fanduel,main,spread,T30M,nearest,207,191,13,204,3,43,28,0,3 Official tie / push or refund,78bf8d6636908b462b121f66f5260d812ab02cb94ae05beff4bceb316625377e
+fanduel,main,spread,T15M,causal,207,191,13,204,3,0,28,0,3 Official tie / push or refund,1fc7f1fee49b5f64b27bfe07bfa19f257947c7190d34062d6ad30e706754958d
+fanduel,main,spread,T15M,nearest,207,191,13,204,3,150,28,0,3 Official tie / push or refund,87439df6a76311beabe2f08e3ecef6747a0896ac8733d5bcedbf7e66d4a0334c
+fanduel,main,spread,T10M,causal,207,190,13,203,4,0,27,0,1 Later observation only | 3 Official tie / push or refund,96b3212a5b376638dcfc803e3647e1b466da0bd43465359595f8d369168fa647
+fanduel,main,spread,T10M,nearest,207,191,13,204,3,104,28,0,3 Official tie / push or refund,4104d7e4f0f2a77057b2b07ed855ff11fab50d832fc0943005cd97076944e539
+fanduel,main,spread,T5M,causal,207,191,13,204,3,0,28,0,3 Official tie / push or refund,2ac9f084dea4a0dbc52466648f5398f95463f788f1dff15cdd065bf122e48291
+fanduel,main,spread,T5M,nearest,207,191,13,204,3,3,28,0,3 Official tie / push or refund,a62a025902c00d9c45d19ada4dc4f0e74fe19c034da98a29c6e86c6661f83bc4
+fanduel,main,total,T5D,causal,207,194,13,207,0,0,192,0,,75e40f18fe1814d9e0f74040b3fee4987db1a0e04839dcb654130fdb60a430da
+fanduel,main,total,T5D,nearest,207,194,13,207,0,198,192,0,,1b39dda5c541e8e8b6349e80140d45b282685ff9e0e82f5aa7552eb716177ae6
+fanduel,main,total,T2D,causal,207,193,13,206,1,0,33,0,1 Later observation only,4aa5e2dc672b31dc9b57719122d698ca67b51765c20a9c0407da4c4a4710f458
+fanduel,main,total,T2D,nearest,207,194,13,207,0,36,33,0,,ff1467f4d824a99ebb7bb0bd04db0d301c5e911b202aaffdbec216a00cf459c3
+fanduel,main,total,T1D,causal,207,194,13,207,0,0,29,0,,6d6b8d1de386eac14b955708e6bf9bf5acc312e55bd335b9110922946482db34
+fanduel,main,total,T1D,nearest,207,194,13,207,0,32,29,0,,240b56e5ffd97012fb589080be4c74e26cc3001652f97294f6c14461d8e96f1c
+fanduel,main,total,T2H,causal,207,194,13,207,0,0,28,0,,c5322dbb7523757335b11c8697eabad9b87dc53718cd165edd6d7b29d090c863
+fanduel,main,total,T2H,nearest,207,194,13,207,0,9,28,0,,618cc050ff859d3eb94e0a8be7acda0bc120d1b2a2524cae3102b2e7dc755279
+fanduel,main,total,T1H,causal,207,194,13,207,0,0,28,0,,3e085800e3ae9218e3acebaac6d5d3ac097c39e36a66ec87da0a1bbcf3c86626
+fanduel,main,total,T1H,nearest,207,194,13,207,0,206,28,0,,ad88ffb1f3326878c0923508da1ff0859bdff16d0b7b6d39095507375306f785
+fanduel,main,total,T45M,causal,207,194,13,207,0,0,28,0,,debbc3ff7803d9dd0f5bff3f0cdcb5111e4b6562eec9f400ad1afb39fcdef2f9
+fanduel,main,total,T45M,nearest,207,194,13,207,0,17,28,0,,230760855cf038714f916933fc6b6888270faf9e0d8ee1a0b2c0a5892650ab63
+fanduel,main,total,T30M,causal,207,194,13,207,0,0,28,0,,eb1347958040a6fd9bce55e979d940c87cc78bc410c23ccf790fc01dfa491669
+fanduel,main,total,T30M,nearest,207,194,13,207,0,44,28,0,,504e02498fc3a85f380d698f0edb6e380bc87d8c4a6e9a3d923e9106de0eb3f4
+fanduel,main,total,T15M,causal,207,194,13,207,0,0,28,0,,2abb09975875a5456ca8151aa181af8ceb94001aa54219a44aa2d50084fbaf2c
+fanduel,main,total,T15M,nearest,207,194,13,207,0,153,28,0,,a480dfb2ced55cd82063c85e4a7527edf9685326a3cd44f238e019385bc89268
+fanduel,main,total,T10M,causal,207,193,13,206,1,0,27,0,1 Later observation only,762e9c0ffbc72a8150f6c5308f909db1c87c851e27d17cc2b6305b4f6236b190
+fanduel,main,total,T10M,nearest,207,194,13,207,0,107,28,0,,06bab756a4f7f860b14bf48ec3ec48bf4356527be79995537bea8994596ad91c
+fanduel,main,total,T5M,causal,207,194,13,207,0,0,28,0,,7ee32f0f3e3c5a1c71dd9b99604226ced60946ffef53cc471e86e77baa6cbfe5
+fanduel,main,total,T5M,nearest,207,194,13,207,0,3,28,0,,5209414387bbcbc8f45ba6aa69a1dfd733695cf940505f9467b86fc457af7622
+fanduel,main,winner,T5D,causal,207,193,13,206,1,0,178,0,1 Official tie / push or refund,ce18e026005a6082535ccb3c8ca8022af1c6e83f9b9fe670f2edd6fa66b40665
+fanduel,main,winner,T5D,nearest,207,193,13,206,1,197,178,0,1 Official tie / push or refund,2e77f9192a5e37f95853e6d31e897c2f55f3050b0be77aba48620a0ded575aa8
+fanduel,main,winner,T2D,causal,207,192,13,205,2,0,20,0,1 Later observation only | 1 Official tie / push or refund,a9348ab8a3eec064a2bd9905232d5fa764d1c21b580030247436c595d19c6805
+fanduel,main,winner,T2D,nearest,207,193,13,206,1,36,20,0,1 Official tie / push or refund,45267353a23fdcf624458f5f2ef500ff105b0fd667239a96496b129b5f4dc502
+fanduel,main,winner,T1D,causal,207,193,13,206,1,0,16,0,1 Official tie / push or refund,e1b39d54144f7f7af1324e2b041f2d388e2c0f8ce9b79a7975cf7e57b0c618bf
+fanduel,main,winner,T1D,nearest,207,193,13,206,1,32,16,0,1 Official tie / push or refund,122f5ebf593c51e5775e28001ce01212048b58d5281faa75c1c5a24cba27a749
+fanduel,main,winner,T2H,causal,207,193,13,206,1,0,15,0,1 Official tie / push or refund,d30ba6f88488f0ff653affd16606a0bac0d47b7fdfccc5d858092e0948699c19
+fanduel,main,winner,T2H,nearest,207,193,13,206,1,9,15,0,1 Official tie / push or refund,9d752c2202a271373c067a053545a7d83f19557235e573f6b3986651debeebd5
+fanduel,main,winner,T1H,causal,207,193,13,206,1,0,15,0,1 Official tie / push or refund,fceeb8eacfe832119125d34a28fb0b80bcd9c4d939e6b6ea253df92689c2d15a
+fanduel,main,winner,T1H,nearest,207,193,13,206,1,205,15,0,1 Official tie / push or refund,c046ef4367ba0c131044adf28175a8592a5889d760487514cf441639a4b74b3d
+fanduel,main,winner,T45M,causal,207,193,13,206,1,0,15,0,1 Official tie / push or refund,36e202d4af5586f77b7afab1a5a9c9f3e2953144f6063666754a45acde98c392
+fanduel,main,winner,T45M,nearest,207,193,13,206,1,17,15,0,1 Official tie / push or refund,535a7ac03771f2c20377b9991175a5c23429e5051cb77dd34fe980101ffccb6e
+fanduel,main,winner,T30M,causal,207,193,13,206,1,0,15,0,1 Official tie / push or refund,14ca21f3c5a2bd9129848555cf3612f14e59e2ceccc230cbd9381558bb8a7cb7
+fanduel,main,winner,T30M,nearest,207,193,13,206,1,44,15,0,1 Official tie / push or refund,1163cfb251a5224004e924b0da0b872b2e9046129b0ee947cc25d5739015d444
+fanduel,main,winner,T15M,causal,207,193,13,206,1,0,15,0,1 Official tie / push or refund,c222697fd3b995e30e5d8f349e99ce4da2e2758748c43775837093ab7ba1d104
+fanduel,main,winner,T15M,nearest,207,193,13,206,1,152,15,0,1 Official tie / push or refund,5f99f064bd8c0a7aec3bf54a2250a2cf88919edc0807a3e2bae4327e327fec90
+fanduel,main,winner,T10M,causal,207,192,13,205,2,0,14,0,1 Later observation only | 1 Official tie / push or refund,f4617ebbeea34d1be5079cbfacdcbf94d58b15403963da10cc2d59c8c3ce8348
+fanduel,main,winner,T10M,nearest,207,193,13,206,1,106,15,0,1 Official tie / push or refund,d147e3f2388af9c6c2b5bce09774b6f86ce9ddbca5c0e20626d814526ff64874
+fanduel,main,winner,T5M,causal,207,193,13,206,1,0,15,0,1 Official tie / push or refund,20a3c88d32bf09fa52722bf8bcd2f8f8b6950f2d08b04aa62bdd137fac422a52
+fanduel,main,winner,T5M,nearest,207,193,13,206,1,3,15,0,1 Official tie / push or refund,576eb9546ec1f9881ab06a8117820b8de27e5c76aaf01c0982d109fbe84882a9
+kalshi,main,spread,T5D,causal,207,0,0,0,207,0,0,0,195 No reconstructed question | 12 Unverified exchange,
+kalshi,main,spread,T5D,nearest,207,0,0,0,207,0,0,0,193 No reconstructed question | 14 Unverified exchange,
+kalshi,main,spread,T2D,causal,207,0,0,0,207,0,0,0,195 No reconstructed question | 12 Unverified exchange,
+kalshi,main,spread,T2D,nearest,207,0,0,0,207,0,0,0,195 No reconstructed question | 12 Unverified exchange,
+kalshi,main,spread,T1D,causal,207,0,0,0,207,0,0,0,195 No reconstructed question | 12 Unverified exchange,
+kalshi,main,spread,T1D,nearest,207,0,0,0,207,0,0,0,195 No reconstructed question | 12 Unverified exchange,
+kalshi,main,spread,T2H,causal,207,0,0,0,207,0,0,0,195 No reconstructed question | 12 Unverified exchange,
+kalshi,main,spread,T2H,nearest,207,0,0,0,207,0,0,0,195 No reconstructed question | 12 Unverified exchange,
+kalshi,main,spread,T1H,causal,207,0,0,0,207,0,0,0,195 No reconstructed question | 12 Unverified exchange,
+kalshi,main,spread,T1H,nearest,207,0,0,0,207,0,0,0,195 No reconstructed question | 12 Unverified exchange,
+kalshi,main,spread,T45M,causal,207,0,0,0,207,0,0,0,195 No reconstructed question | 12 Unverified exchange,
+kalshi,main,spread,T45M,nearest,207,0,0,0,207,0,0,0,195 No reconstructed question | 12 Unverified exchange,
+kalshi,main,spread,T30M,causal,207,0,0,0,207,0,0,0,195 No reconstructed question | 12 Unverified exchange,
+kalshi,main,spread,T30M,nearest,207,0,0,0,207,0,0,0,195 No reconstructed question | 12 Unverified exchange,
+kalshi,main,spread,T15M,causal,207,0,0,0,207,0,0,0,195 No reconstructed question | 12 Unverified exchange,
+kalshi,main,spread,T15M,nearest,207,0,0,0,207,0,0,0,195 No reconstructed question | 12 Unverified exchange,
+kalshi,main,spread,T10M,causal,207,0,0,0,207,0,0,0,195 No reconstructed question | 12 Unverified exchange,
+kalshi,main,spread,T10M,nearest,207,0,0,0,207,0,0,0,195 No reconstructed question | 12 Unverified exchange,
+kalshi,main,spread,T5M,causal,207,0,0,0,207,0,0,0,195 No reconstructed question | 12 Unverified exchange,
+kalshi,main,spread,T5M,nearest,207,0,0,0,207,0,0,0,195 No reconstructed question | 12 Unverified exchange,
+kalshi,main,total,T5D,causal,207,0,0,0,207,0,0,0,195 No reconstructed question | 12 Unverified exchange,
+kalshi,main,total,T5D,nearest,207,0,0,0,207,0,0,0,193 No reconstructed question | 14 Unverified exchange,
+kalshi,main,total,T2D,causal,207,0,0,0,207,0,0,0,195 No reconstructed question | 12 Unverified exchange,
+kalshi,main,total,T2D,nearest,207,0,0,0,207,0,0,0,195 No reconstructed question | 12 Unverified exchange,
+kalshi,main,total,T1D,causal,207,0,0,0,207,0,0,0,195 No reconstructed question | 12 Unverified exchange,
+kalshi,main,total,T1D,nearest,207,0,0,0,207,0,0,0,195 No reconstructed question | 12 Unverified exchange,
+kalshi,main,total,T2H,causal,207,0,0,0,207,0,0,0,195 No reconstructed question | 12 Unverified exchange,
+kalshi,main,total,T2H,nearest,207,0,0,0,207,0,0,0,195 No reconstructed question | 12 Unverified exchange,
+kalshi,main,total,T1H,causal,207,0,0,0,207,0,0,0,195 No reconstructed question | 12 Unverified exchange,
+kalshi,main,total,T1H,nearest,207,0,0,0,207,0,0,0,195 No reconstructed question | 12 Unverified exchange,
+kalshi,main,total,T45M,causal,207,0,0,0,207,0,0,0,195 No reconstructed question | 12 Unverified exchange,
+kalshi,main,total,T45M,nearest,207,0,0,0,207,0,0,0,195 No reconstructed question | 12 Unverified exchange,
+kalshi,main,total,T30M,causal,207,0,0,0,207,0,0,0,195 No reconstructed question | 12 Unverified exchange,
+kalshi,main,total,T30M,nearest,207,0,0,0,207,0,0,0,195 No reconstructed question | 12 Unverified exchange,
+kalshi,main,total,T15M,causal,207,0,0,0,207,0,0,0,195 No reconstructed question | 12 Unverified exchange,
+kalshi,main,total,T15M,nearest,207,0,0,0,207,0,0,0,195 No reconstructed question | 12 Unverified exchange,
+kalshi,main,total,T10M,causal,207,0,0,0,207,0,0,0,195 No reconstructed question | 12 Unverified exchange,
+kalshi,main,total,T10M,nearest,207,0,0,0,207,0,0,0,195 No reconstructed question | 12 Unverified exchange,
+kalshi,main,total,T5M,causal,207,0,0,0,207,0,0,0,195 No reconstructed question | 12 Unverified exchange,
+kalshi,main,total,T5M,nearest,207,0,0,0,207,0,0,0,195 No reconstructed question | 12 Unverified exchange,
+kalshi,main,winner,T5D,causal,207,0,0,0,207,0,0,0,193 No reconstructed question | 14 Unverified exchange,
+kalshi,main,winner,T5D,nearest,207,0,0,0,207,0,0,0,192 No reconstructed question | 15 Unverified exchange,
+kalshi,main,winner,T2D,causal,207,0,0,0,207,0,0,0,195 No reconstructed question | 12 Unverified exchange,
+kalshi,main,winner,T2D,nearest,207,0,0,0,207,0,0,0,195 No reconstructed question | 12 Unverified exchange,
+kalshi,main,winner,T1D,causal,207,0,0,0,207,0,0,0,195 No reconstructed question | 12 Unverified exchange,
+kalshi,main,winner,T1D,nearest,207,0,0,0,207,0,0,0,195 No reconstructed question | 12 Unverified exchange,
+kalshi,main,winner,T2H,causal,207,0,0,0,207,0,0,0,195 No reconstructed question | 12 Unverified exchange,
+kalshi,main,winner,T2H,nearest,207,0,0,0,207,0,0,0,195 No reconstructed question | 12 Unverified exchange,
+kalshi,main,winner,T1H,causal,207,0,0,0,207,0,0,0,195 No reconstructed question | 12 Unverified exchange,
+kalshi,main,winner,T1H,nearest,207,0,0,0,207,0,0,0,195 No reconstructed question | 12 Unverified exchange,
+kalshi,main,winner,T45M,causal,207,0,0,0,207,0,0,0,195 No reconstructed question | 12 Unverified exchange,
+kalshi,main,winner,T45M,nearest,207,0,0,0,207,0,0,0,195 No reconstructed question | 12 Unverified exchange,
+kalshi,main,winner,T30M,causal,207,0,0,0,207,0,0,0,195 No reconstructed question | 12 Unverified exchange,
+kalshi,main,winner,T30M,nearest,207,0,0,0,207,0,0,0,195 No reconstructed question | 12 Unverified exchange,
+kalshi,main,winner,T15M,causal,207,0,0,0,207,0,0,0,195 No reconstructed question | 12 Unverified exchange,
+kalshi,main,winner,T15M,nearest,207,0,0,0,207,0,0,0,195 No reconstructed question | 12 Unverified exchange,
+kalshi,main,winner,T10M,causal,207,0,0,0,207,0,0,0,195 No reconstructed question | 12 Unverified exchange,
+kalshi,main,winner,T10M,nearest,207,0,0,0,207,0,0,0,195 No reconstructed question | 12 Unverified exchange,
+kalshi,main,winner,T5M,causal,207,0,0,0,207,0,0,0,195 No reconstructed question | 12 Unverified exchange,
+kalshi,main,winner,T5M,nearest,207,0,0,0,207,0,0,0,195 No reconstructed question | 12 Unverified exchange,
+polymarket_us,main,spread,T5D,causal,207,0,0,0,207,0,0,0,13 No reconstructed question | 193 US exchange contract and settlement not verified | 1 Unverified exchange,
+polymarket_us,main,spread,T5D,nearest,207,0,0,0,207,0,0,0,193 US exchange contract and settlement not verified | 14 Unverified exchange,
+polymarket_us,main,spread,T2D,causal,207,0,0,0,207,0,0,0,13 No reconstructed question | 194 US exchange contract and settlement not verified,
+polymarket_us,main,spread,T2D,nearest,207,0,0,0,207,0,0,0,194 US exchange contract and settlement not verified | 13 Unverified exchange,
+polymarket_us,main,spread,T1D,causal,207,0,0,0,207,0,0,0,13 No reconstructed question | 194 US exchange contract and settlement not verified,
+polymarket_us,main,spread,T1D,nearest,207,0,0,0,207,0,0,0,194 US exchange contract and settlement not verified | 13 Unverified exchange,
+polymarket_us,main,spread,T2H,causal,207,0,0,0,207,0,0,0,13 No reconstructed question | 194 US exchange contract and settlement not verified,
+polymarket_us,main,spread,T2H,nearest,207,0,0,0,207,0,0,0,194 US exchange contract and settlement not verified | 13 Unverified exchange,
+polymarket_us,main,spread,T1H,causal,207,0,0,0,207,0,0,0,194 US exchange contract and settlement not verified | 13 Unverified exchange,
+polymarket_us,main,spread,T1H,nearest,207,0,0,0,207,0,0,0,194 US exchange contract and settlement not verified | 13 Unverified exchange,
+polymarket_us,main,spread,T45M,causal,207,0,0,0,207,0,0,0,194 US exchange contract and settlement not verified | 13 Unverified exchange,
+polymarket_us,main,spread,T45M,nearest,207,0,0,0,207,0,0,0,194 US exchange contract and settlement not verified | 13 Unverified exchange,
+polymarket_us,main,spread,T30M,causal,207,0,0,0,207,0,0,0,194 US exchange contract and settlement not verified | 13 Unverified exchange,
+polymarket_us,main,spread,T30M,nearest,207,0,0,0,207,0,0,0,194 US exchange contract and settlement not verified | 13 Unverified exchange,
+polymarket_us,main,spread,T15M,causal,207,0,0,0,207,0,0,0,194 US exchange contract and settlement not verified | 13 Unverified exchange,
+polymarket_us,main,spread,T15M,nearest,207,0,0,0,207,0,0,0,194 US exchange contract and settlement not verified | 13 Unverified exchange,
+polymarket_us,main,spread,T10M,causal,207,0,0,0,207,0,0,0,194 US exchange contract and settlement not verified | 13 Unverified exchange,
+polymarket_us,main,spread,T10M,nearest,207,0,0,0,207,0,0,0,194 US exchange contract and settlement not verified | 13 Unverified exchange,
+polymarket_us,main,spread,T5M,causal,207,0,0,0,207,0,0,0,1 No reconstructed question | 194 US exchange contract and settlement not verified | 12 Unverified exchange,
+polymarket_us,main,spread,T5M,nearest,207,0,0,0,207,0,0,0,1 No reconstructed question | 194 US exchange contract and settlement not verified | 12 Unverified exchange,
+polymarket_us,main,total,T5D,causal,207,0,0,0,207,0,0,0,13 No reconstructed question | 193 US exchange contract and settlement not verified | 1 Unverified exchange,
+polymarket_us,main,total,T5D,nearest,207,0,0,0,207,0,0,0,193 US exchange contract and settlement not verified | 14 Unverified exchange,
+polymarket_us,main,total,T2D,causal,207,0,0,0,207,0,0,0,13 No reconstructed question | 194 US exchange contract and settlement not verified,
+polymarket_us,main,total,T2D,nearest,207,0,0,0,207,0,0,0,194 US exchange contract and settlement not verified | 13 Unverified exchange,
+polymarket_us,main,total,T1D,causal,207,0,0,0,207,0,0,0,13 No reconstructed question | 194 US exchange contract and settlement not verified,
+polymarket_us,main,total,T1D,nearest,207,0,0,0,207,0,0,0,194 US exchange contract and settlement not verified | 13 Unverified exchange,
+polymarket_us,main,total,T2H,causal,207,0,0,0,207,0,0,0,13 No reconstructed question | 194 US exchange contract and settlement not verified,
+polymarket_us,main,total,T2H,nearest,207,0,0,0,207,0,0,0,194 US exchange contract and settlement not verified | 13 Unverified exchange,
+polymarket_us,main,total,T1H,causal,207,0,0,0,207,0,0,0,194 US exchange contract and settlement not verified | 13 Unverified exchange,
+polymarket_us,main,total,T1H,nearest,207,0,0,0,207,0,0,0,194 US exchange contract and settlement not verified | 13 Unverified exchange,
+polymarket_us,main,total,T45M,causal,207,0,0,0,207,0,0,0,194 US exchange contract and settlement not verified | 13 Unverified exchange,
+polymarket_us,main,total,T45M,nearest,207,0,0,0,207,0,0,0,194 US exchange contract and settlement not verified | 13 Unverified exchange,
+polymarket_us,main,total,T30M,causal,207,0,0,0,207,0,0,0,194 US exchange contract and settlement not verified | 13 Unverified exchange,
+polymarket_us,main,total,T30M,nearest,207,0,0,0,207,0,0,0,194 US exchange contract and settlement not verified | 13 Unverified exchange,
+polymarket_us,main,total,T15M,causal,207,0,0,0,207,0,0,0,194 US exchange contract and settlement not verified | 13 Unverified exchange,
+polymarket_us,main,total,T15M,nearest,207,0,0,0,207,0,0,0,194 US exchange contract and settlement not verified | 13 Unverified exchange,
+polymarket_us,main,total,T10M,causal,207,0,0,0,207,0,0,0,194 US exchange contract and settlement not verified | 13 Unverified exchange,
+polymarket_us,main,total,T10M,nearest,207,0,0,0,207,0,0,0,194 US exchange contract and settlement not verified | 13 Unverified exchange,
+polymarket_us,main,total,T5M,causal,207,0,0,0,207,0,0,0,1 No reconstructed question | 194 US exchange contract and settlement not verified | 12 Unverified exchange,
+polymarket_us,main,total,T5M,nearest,207,0,0,0,207,0,0,0,1 No reconstructed question | 194 US exchange contract and settlement not verified | 12 Unverified exchange,
+polymarket_us,main,winner,T5D,causal,207,0,0,0,207,0,0,0,187 US exchange contract and settlement not verified | 20 Unverified exchange,
+polymarket_us,main,winner,T5D,nearest,207,0,0,0,207,0,0,0,187 US exchange contract and settlement not verified | 20 Unverified exchange,
+polymarket_us,main,winner,T2D,causal,207,0,0,0,207,0,0,0,194 US exchange contract and settlement not verified | 13 Unverified exchange,
+polymarket_us,main,winner,T2D,nearest,207,0,0,0,207,0,0,0,194 US exchange contract and settlement not verified | 13 Unverified exchange,
+polymarket_us,main,winner,T1D,causal,207,0,0,0,207,0,0,0,194 US exchange contract and settlement not verified | 13 Unverified exchange,
+polymarket_us,main,winner,T1D,nearest,207,0,0,0,207,0,0,0,194 US exchange contract and settlement not verified | 13 Unverified exchange,
+polymarket_us,main,winner,T2H,causal,207,0,0,0,207,0,0,0,194 US exchange contract and settlement not verified | 13 Unverified exchange,
+polymarket_us,main,winner,T2H,nearest,207,0,0,0,207,0,0,0,194 US exchange contract and settlement not verified | 13 Unverified exchange,
+polymarket_us,main,winner,T1H,causal,207,0,0,0,207,0,0,0,194 US exchange contract and settlement not verified | 13 Unverified exchange,
+polymarket_us,main,winner,T1H,nearest,207,0,0,0,207,0,0,0,194 US exchange contract and settlement not verified | 13 Unverified exchange,
+polymarket_us,main,winner,T45M,causal,207,0,0,0,207,0,0,0,194 US exchange contract and settlement not verified | 13 Unverified exchange,
+polymarket_us,main,winner,T45M,nearest,207,0,0,0,207,0,0,0,194 US exchange contract and settlement not verified | 13 Unverified exchange,
+polymarket_us,main,winner,T30M,causal,207,0,0,0,207,0,0,0,194 US exchange contract and settlement not verified | 13 Unverified exchange,
+polymarket_us,main,winner,T30M,nearest,207,0,0,0,207,0,0,0,194 US exchange contract and settlement not verified | 13 Unverified exchange,
+polymarket_us,main,winner,T15M,causal,207,0,0,0,207,0,0,0,194 US exchange contract and settlement not verified | 13 Unverified exchange,
+polymarket_us,main,winner,T15M,nearest,207,0,0,0,207,0,0,0,194 US exchange contract and settlement not verified | 13 Unverified exchange,
+polymarket_us,main,winner,T10M,causal,207,0,0,0,207,0,0,0,194 US exchange contract and settlement not verified | 13 Unverified exchange,
+polymarket_us,main,winner,T10M,nearest,207,0,0,0,207,0,0,0,194 US exchange contract and settlement not verified | 13 Unverified exchange,
+polymarket_us,main,winner,T5M,causal,207,0,0,0,207,0,0,0,194 US exchange contract and settlement not verified | 13 Unverified exchange,
+polymarket_us,main,winner,T5M,nearest,207,0,0,0,207,0,0,0,194 US exchange contract and settlement not verified | 13 Unverified exchange,
