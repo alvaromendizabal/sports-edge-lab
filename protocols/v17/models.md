@@ -28,6 +28,10 @@ Use the [shared caucus procedure](caucus.md) in all five projects. Select conten
 
 An ensemble improves accuracy only when the members correct enough different errors. Count repeated decisions, common residual errors, direct turnout by family and directional imbalances. Test a genuine reserve and calibrated specialists with fixed eligibility on earlier chronological folds. An exchange candidate enters as a local challenger and must pass the [transfer gates](exchange.md). Use the same frozen selection rule for a loss as for a gain.
 
+## New inputs and ensembles
+
+Use the [feature engineering guide](features.md) to build new measurements and interactions. Compare sparse and broad models with identical budgets and controls. For cross-family blends and stacks, train each new stage only on earlier out-of-fold inputs. Test the contribution of every constituent against its inclusion cost, lost coverage, shared mistakes and strongest individual alternative. Preserve input provenance, forecast lineage and the actual fallback for [public model summaries](features.md#what-this-model-uses).
+
 ## Selection across feature versions
 
 Apply the [feature search checks](frontier.md#feature-search-coverage) before election. Pin the exact feature generation used for each prediction. Resolve historical folds using the evidence clock, independent of the current catalog pointer. When an [incremental refresh](storage.md#incremental-feature-refresh) adds rows, separate coverage changes from decision changes on identical rows. Multiple encodings of the same observations earn no extra votes or trials. Compare the trial registry, versioned feature IDs, as-known rows and matched controls across storage migrations. Require the same eligible population and common-row hashes. Preserve unavailable trials as unresolved and repair access. A partial search must show its attempted and possible scope, gaps and selection exposure. Never promote an unevaluated contender or convert reuse, an in-sample search or a retrospective replay into prospective evidence.

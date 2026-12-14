@@ -16,6 +16,8 @@ Use the [common layout](storage.md#one-project-layout) under `~/Janus/` for all 
 
 Use the [Game Center rules](dashboard.md#game-center-identity-and-team-history) in each release. Use only Cutback #53 for every mark and icon. Default and reset to **Porcelain** on all five hosts and their offline editions. Never tint either team mark.
 
+Apply [feature engineering](features.md) after refresh. Each round should build and test new sport-specific inputs and interactions alongside large searches. Separate measured progress from blocked ideas. Show a brief, verified explanation of the features behind each selected model and identify the actual source of each decision.
+
 ## One research process, five independent competitions
 
 Before registering a round, read new entries in the [shared exchange](exchange.md), each project’s latest authorized comparison and its failed studies. Rebuild compatible challengers locally. Compare each [caucus](caucus.md) with the incumbent and control on the same priced games, including direct calls, abstentions and fallbacks. Keep all official IDs in every panel. Report the explained difference between complete schedule coverage and gradeable rows.

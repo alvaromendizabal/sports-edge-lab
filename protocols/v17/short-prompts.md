@@ -2,7 +2,7 @@
 
 Choose **one** project and paste its block into the matching chat. The short prompt invokes the full owner guide. Each competition owns its data and results. Each also contributes tested ideas, failed trials and coverage repairs to the [shared exchange](exchange.md).
 
-[Owner guides](README.md) · [Voting rules](caucus.md) · [Full coverage](coverage.md) · [Training and cost](execution.md#workers-cost-and-launch)
+[Feature engineering](features.md) · [Owner guides](README.md) · [Voting rules](caucus.md) · [Full coverage](coverage.md) · [Training and cost](execution.md#workers-cost-and-launch)
 
 You launch production by default. To delegate a specific run, replace the final ownership instruction with “You launch this run and give me the live terminal.” An infrastructure start or resize still requires authorization.
 
@@ -16,6 +16,8 @@ Follow https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v
 Resume NFL only. Preserve weekly locks, flex revisions and Circa. Keep the 207-final snapshot and append new finals. Recover verified work in ~/Janus/nfl/. Apply V57 verified private S3 archiving, oldest eligible closed work first, targeting 1 TB free. Refresh one current entry per feature before research. Keep fast exact local history and qualified lossless Parquet.
 
 Include every official game at all ten cutoffs and four venues. Reprice supported lines. Show every gap, direct call and fallback. Separate on-time decisions, reconstructions and verified forward issues.
+
+Build new football features and interactions. Audit pregame weather, availability, markets, passing, pressure, rushing, turnovers, penalties and coaching. Test schedule strength, common and unique opponents, matchup ratings and earlier mistakes. Compare sparse models and cross-family ensembles. Give each model a brief feature summary in plain language from verified inputs. Flag gaps and fallbacks.
 
 Review all five projects. Refit promising models, calibrations, blends and policies locally. Test combinations, recombinations and ablations chronologically. Elect up to 100 diverse delegates per family and market on held seasons only. Compare popular, equal-family and validation-weighted votes against the incumbent and market on identical questions. Share turnout, disagreements, gains and failures. Target 75% separately for spreads and totals.
 
@@ -33,6 +35,8 @@ Resume FBS only. Include FBS–FCS, conference titles, bowls and the CFP across 
 
 Include every official game at all ten cutoffs and four venues. Reprice supported lines. Show every gap, direct call and fallback. Separate on-time decisions, reconstructions and verified forward issues.
 
+Build new football features and interactions. Audit pregame weather, availability, markets, passing, pressure, rushing, turnovers, penalties and coaching. Test schedule strength, common and unique opponents, matchup ratings and earlier mistakes. Compare sparse models and cross-family ensembles. Give each model a brief feature summary in plain language from verified inputs. Flag gaps and fallbacks.
+
 Review all five projects. Refit promising models, calibrations, blends and policies locally. Test combinations, recombinations and ablations chronologically. Elect up to 100 diverse delegates per family and market on held seasons only. Compare popular, equal-family and validation-weighted votes against the incumbent and market on identical questions. Share turnout, disagreements, gains and failures. Target 75% separately for spreads and totals.
 
 Publish switchable top-five winner, spread and total picks to cfb.janusforecast.com, GitHub and offline. Use only Cutback #53 on every palette and icon. Default and reset to Porcelain. Show multicore progress, up to 47 qualified workers solo or 42 or fewer shared. Verify $2.57/hour on ml.c7i.12xlarge. Show elapsed compute separately from the $200 guard. Qualify and upload. Return one guarded command. I launch the main. Only launch for me on explicit request for this run.
@@ -48,6 +52,8 @@ Follow https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v
 Resume NBA only. Preserve lineup clocks, the Cup and its separate final, play-in and playoffs. Recover verified work in ~/Janus/nba/. Apply V57 verified private S3 archiving, oldest eligible closed work first, targeting 1 TB free. Refresh one current entry per feature before research. Keep fast exact local history and qualified lossless Parquet.
 
 Include every official game at all ten cutoffs and four venues. Reprice supported lines. Show every gap, direct call and fallback. Separate on-time decisions, reconstructions and verified forward issues.
+
+Build new basketball features and interactions. Audit pace, shot quality, rotations, availability, markets, coaching, travel, rest and back-to-backs. Test schedule strength, common and unique opponents, matchup ratings and earlier mistakes. Compare sparse models and cross-family ensembles. Give each model a brief feature summary in plain language from verified inputs. Flag gaps and fallbacks.
 
 Review all five projects. Refit promising models, calibrations, blends and policies locally. Test combinations, recombinations and ablations chronologically. Elect up to 100 diverse delegates per family and market on held seasons only. Compare popular, equal-family and validation-weighted votes against the incumbent and market on identical questions. Share turnout, disagreements, gains and failures. Target 75% separately for spreads and totals.
 
@@ -65,6 +71,8 @@ Resume Division I men only. Keep separate team IDs, fits, locks and grades. Incl
 
 Include every official game at all ten cutoffs and four venues. Reprice supported lines. Show every gap, direct call and fallback. Separate on-time decisions, reconstructions and verified forward issues.
 
+Build new basketball features and interactions. Audit pace, shot quality, rotations, availability, markets, coaching, travel, rest and back-to-backs. Test schedule strength, common and unique opponents, matchup ratings and earlier mistakes. Compare sparse models and cross-family ensembles. Give each model a brief feature summary in plain language from verified inputs. Flag gaps and fallbacks.
+
 Review all five projects. Refit promising models, calibrations, blends and policies locally. Test combinations, recombinations and ablations chronologically. Elect up to 100 diverse delegates per family and market on held seasons only. Compare popular, equal-family and validation-weighted votes against the incumbent and market on identical questions. Share turnout, disagreements, gains and failures. Target 75% separately for spreads and totals.
 
 Publish switchable top-five winner, spread and total picks to ncaam.janusforecast.com, GitHub and offline. Use only Cutback #53 on every palette and icon. Default and reset to Porcelain. Show multicore progress, up to 47 qualified workers solo or 42 or fewer shared. Verify $2.57/hour on ml.c7i.12xlarge. Show elapsed compute separately from the $200 guard. Qualify and upload. Return one guarded command. I launch the main. Only launch for me on explicit request for this run.
@@ -80,6 +88,8 @@ Follow https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v
 Resume Division I women only. Keep separate team IDs, fits, locks and grades. Include small programs, neutral events, conference tournaments and national postseason. Recover verified work in ~/Janus/ncaaw/. Apply V57 verified private S3 archiving, oldest eligible closed work first, targeting 1 TB free. Refresh one current entry per feature before research. Keep fast exact local history and qualified lossless Parquet.
 
 Include every official game at all ten cutoffs and four venues. Reprice supported lines. Show every gap, direct call and fallback. Separate on-time decisions, reconstructions and verified forward issues.
+
+Build new basketball features and interactions. Audit pace, shot quality, rotations, availability, markets, coaching, travel, rest and back-to-backs. Test schedule strength, common and unique opponents, matchup ratings and earlier mistakes. Compare sparse models and cross-family ensembles. Give each model a brief feature summary in plain language from verified inputs. Flag gaps and fallbacks.
 
 Review all five projects. Refit promising models, calibrations, blends and policies locally. Test combinations, recombinations and ablations chronologically. Elect up to 100 diverse delegates per family and market on held seasons only. Compare popular, equal-family and validation-weighted votes against the incumbent and market on identical questions. Share turnout, disagreements, gains and failures. Target 75% separately for spreads and totals.
 

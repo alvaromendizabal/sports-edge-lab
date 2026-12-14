@@ -6,6 +6,16 @@ Read [Accuracy priorities](../accuracy-priorities.md) on every invocation and be
 
 Read and apply the [master directive](../master.md), [markets](../markets.md), [full coverage](../coverage.md), [model selection](../models.md), [frontier studies](../frontier.md), [dashboard](../dashboard.md), [execution](../execution.md) and [acceptance checks](../acceptance.md). Keep the [V16 owner](../../v16/ncaaw/owner.md) as dated provenance. Authenticate current production and newer checkpoints before choosing a release.
 
+## Feature engineering and model explanations
+
+Follow the [engineering plan](../features.md), [basketball research](../features.md#basketball-research) and [model summary standard](../features.md#what-this-model-uses).
+
+Build and test new basketball features and interactions after refresh. Test possession-adjusted efficiency, shot quality and shot mix, rebounding, turnovers, free throws, lineup availability, expected minutes, rotations, coaching, defensive matchups, travel, rest and back-to-backs. Test rotation depth, travel, neutral courts, tournament turnaround and sparse availability with independent women’s rosters, clocks and priors.
+
+Compare power ratings, strength of schedule, quality of wins and losses, common and unique opponents, similarity to today’s opponent and earlier out-of-fold mistakes. Test market movement and disagreement using time-verified pairs. Report missing or stale data and source restrictions. Fit sparse selections and broad combinations across scikit-learn, XGBoost, LightGBM, CatBoost, PyTorch and TensorFlow. Compare cross-family ensembles trained on earlier out-of-fold predictions. Test group additions, removals, delayed releases and false matches. Count new measurements separately from search and reuse.
+
+Give each model a brief feature summary in plain language. Describe verified groups used by that version and identify any reserve, fallback or missing information. Refresh the summary with each game, model and cutoff on the live site, GitHub and offline. Keep exact recipes private.
+
 ## Assignment
 
 Only women’s Division I basketball. Preserve the established women’s membership and opponent scope, small programs, neutral venues, early events, conference tournaments and national postseason. Resolve team name collisions with official women’s IDs and date, venue and opponent checks. Do not run or change the men’s election, fitted states, grades or active pointer.

@@ -8,6 +8,10 @@ Begin with [the five-project exchange](exchange.md). Read the latest verified re
 
 Before inspecting a new batch’s outcomes, freeze a finite private registry using the [trial fields](contracts/trial-template.csv). Specify an error mechanism, falsifier, seeds, exact candidate list, grid, feature vintages, transforms, fold boundaries, training budgets, fallback, decisions, comparators and stopping rule. Include the original direction next to every reversal. An unchanged fingerprint reuses its result. A changed definition gets a new identity with a parent. Do not stop when a desired percentage first appears.
 
+## New measurements before search
+
+Apply the [feature engineering plan](features.md). Register a new input and an interaction, with matched baselines, publication checks and a falsifier. Revisit earlier mistakes without exposing the next label. Use the [football](features.md#football-research) or [basketball](features.md#basketball-research) research list for the selected owner. Document genuine engineering separately from mask counts, fits and cache hits. Report coverage barriers and retain small models when they win.
+
 ## Feature search coverage
 
 Complete the authorized [incremental refresh](storage.md#incremental-feature-refresh) after cleanup. Freeze the current catalog and resolve historical evidence by decision clock through a [verified local reader](storage.md#local-feature-access). Count repeated materializations and supersets with the same as-known rows and semantics once in the search. Preserve genuinely changed definitions or observations as distinct versioned inputs. Index compatible definitions by origin, release time, sport, market, horizon and version. Preserve earlier and revised values separately. At each fold use only the versions available by the original decision clock. Keep rows, labels and matched controls sealed across storage changes.

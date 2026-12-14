@@ -10,6 +10,7 @@ https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v17/cauc
 https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v17/exchange.md
 https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v17/coverage.md
 https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v17/models.md
+https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v17/features.md
 https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v17/execution.md#workers-cost-and-launch
 https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v17/nfl/caucus.md
 https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v17/storage.md
@@ -19,6 +20,12 @@ https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v17/acce
 Reconcile the official schedule and keep every game and unresolved slot at all ten deadlines. Append new finals by stable ID. Preserve the original schedule versions. For N completed games, require N unique rows per panel, 120N base opportunities across three markets, four venues and ten cutoffs, then record additional designs separately. Show direct grades, fallback grades and exclusions summing to N. Retain gaps when prices, settlement, inputs or clocks cannot be verified. Recover earlier snapshots without backdating a forecast. Never count the same game as multiple independent observations.
 
 Read new evidence from NFL, FBS, NBA and both Division I projects, including failed tests. Register a receiving trial for each applicable method or explain a deferral. Refit on this competition’s earlier data only. Recreate the same folds for the local challenger, incumbent and control. Never import another project’s fits, prices, grades, delegates or weights. Send verified results, negative controls, unresolved gaps and planned retests back to the exchange with evidence links.
+
+Build and test new football features and interactions after refresh. Test forecast weather, roof and surface, player and unit availability, air yards, sack rate, tackles for loss, turnovers, penalties, drive efficiency, coverage, coaching and opponent matchups. Test quarterback and line availability, short weeks, roof status and pregame wind against passing depth. Preserve the original weekly picks, flex versions and Circa.
+
+Compare power ratings, strength of schedule, quality of wins and losses, common and unique opponents, similarity to today’s opponent and earlier out-of-fold mistakes. Test market movement and disagreement using time-verified pairs. Report missing or stale data and source restrictions. Fit sparse selections and broad combinations across scikit-learn, XGBoost, LightGBM, CatBoost, PyTorch and TensorFlow. Compare cross-family ensembles trained on earlier out-of-fold predictions. Test group additions, removals, delayed releases and false matches. Count new measurements separately from search and reuse.
+
+Give each model a brief feature summary in plain language. Describe verified groups used by that version and identify any reserve, fallback or missing information. Refresh the summary with each game, model and cutoff on the live site, GitHub and offline. Keep exact recipes private.
 
 Run the eight-family study and the compatible supplemental methods. Rebuild the local caucus after each verified round. Elect up to 100 delegates per family and market on equally weighted 2024 and 2025 held seasons. Rank by matched accuracy, comparable Brier loss and stable identity. Require distinct masks and at least 5% disagreement with each seated family member. Lock before scoring. Show popular, equal-family and validation-weighted votes, the prior election, five ranked and five direct models, the incumbent and control on the same questions. Report turnout, gaps, direct-only results, control use, directional bias and disagreement wins. Test dropping one family, correlated errors and availability. No automatic promotion.
 

@@ -6,6 +6,16 @@ Read [Accuracy priorities](../accuracy-priorities.md) on every invocation and be
 
 Read and apply the [master directive](../master.md), [markets](../markets.md), [full coverage](../coverage.md), [model selection](../models.md), [frontier studies](../frontier.md), [dashboard](../dashboard.md), [execution](../execution.md) and [acceptance checks](../acceptance.md). Keep the [V16 owner](../../v16/fbs/owner.md) as dated provenance. Authenticate current production and newer checkpoints before choosing a release.
 
+## Feature engineering and model explanations
+
+Follow the [engineering plan](../features.md), [football research](../features.md#football-research) and [model summary standard](../features.md#what-this-model-uses).
+
+Build and test new football features and interactions after refresh. Test forecast weather, roof and surface, player and unit availability, air yards, sack rate, tackles for loss, turnovers, penalties, drive efficiency, coverage, coaching and opponent matchups. Test roster turnover, transfers, FBS–FCS schedule gaps, coaching changes, bowl absences and archived ESPN SP+ only if authorized and available by the decision.
+
+Compare power ratings, strength of schedule, quality of wins and losses, common and unique opponents, similarity to today’s opponent and earlier out-of-fold mistakes. Test market movement and disagreement using time-verified pairs. Report missing or stale data and source restrictions. Fit sparse selections and broad combinations across scikit-learn, XGBoost, LightGBM, CatBoost, PyTorch and TensorFlow. Compare cross-family ensembles trained on earlier out-of-fold predictions. Test group additions, removals, delayed releases and false matches. Count new measurements separately from search and reuse.
+
+Give each model a brief feature summary in plain language. Describe verified groups used by that version and identify any reserve, fallback or missing information. Refresh the summary with each game, model and cutoff on the live site, GitHub and offline. Keep exact recipes private.
+
 ## Assignment
 
 Include every game involving an FBS team, including FBS–FCS, neutral sites, conference championships, bowls and the College Football Playoff across New Year. Keep provisional bracket positions and schedule versions. Check the FCS event catalog where appropriate for identity matching, retaining only official FBS-scope fixtures. Never filter away an opponent for sparse history.
