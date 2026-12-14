@@ -1,0 +1,11 @@
+card,position,game,card_pick,caucus_pick,families_home,families_away,tied_families,missing_families,delegates_home,delegates_away,home_points,away_points,eligible_delegates,available_families,signed_forward,away_score,home_score,card_grade,caucus_grade
+Janus,1,2026_14_IND_PHI,IND +3,IND +3,4,11,0,3,220,432,2250,6640,652,15,0,27,0,W,W
+Janus,2,2026_14_LAC_LV,LV -3,LAC +3,4,11,0,3,238,414,2347,6543,652,15,0,41,18,L,W
+Janus,3,2026_14_CHI_MIA,MIA +15.5,MIA +15.5,14,1,0,3,611,41,8346,544,652,15,0,29,23,W,W
+Janus,4,2026_14_DEN_NYJ,DEN -3,DEN -3,4,11,0,3,294,358,2320,6570,652,15,0,24,22,L,L
+Janus,5,2026_14_NO_CAR,CAR -5.5,NO +5.5,7,8,0,3,280,372,3950,4940,652,15,0,35,52,W,L
+FOX,1,2026_14_KC_CIN,CIN +2.5,No call,0,0,0,18,0,0,0,0,0,0,0,20,30,W,NA
+FOX,2,2026_14_DEN_NYJ,NYJ +2.5,DEN -2.5,4,11,0,3,264,388,2320,6570,652,15,0,24,22,W,L
+FOX,3,2026_14_ATL_CLE,ATL +3.5,ATL +3.5,1,14,0,3,103,549,544,8346,652,15,0,13,27,L,L
+FOX,4,2026_14_LA_SF,LA +6.5,LA +6.5,1,14,0,3,100,552,544,8346,652,15,0,12,27,L,L
+FOX,5,2026_14_LAC_LV,LV -3,LAC +3,4,11,0,3,238,414,2347,6543,652,15,0,41,18,L,W

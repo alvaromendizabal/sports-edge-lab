@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-14T02:46:37.339678+00:00",
+  "as_of": "2026-12-14T04:00:37.091645+00:00",
   "fixtures": 285,
   "finals": 206,
   "scheduled_with_kickoff": 41,
@@ -253,5 +253,5 @@
     "selection_after_computation_among_graded_selected": 51,
     "independent_v17_grades": 0
   },
-  "census_sha256": "7447bec902bf0aa337aa1a050eb54cb0702fa8d4614b6ec09023a6d1afe46a7d"
+  "census_sha256": "6c851dbd237b88d52c6e8f043363a183224c1dcd5a6554c72ed643eeb8d4ae18"
 }
