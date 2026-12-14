@@ -1,0 +1,143 @@
+{
+  "schema": "fbs.public-presentation-provenance.v1",
+  "datePacific": "2026-12-14",
+  "baseCommit": "c4e1aed5490be543d61f006708741af81e135df0",
+  "scope": "FBS model-input explanations and dated retained-source/issued-control review",
+  "publicationStatus": "Prepared for review; deployment and native qualification are not asserted",
+  "scientificProgramsChanged": false,
+  "sourceConfigurationChanged": false,
+  "savedModelDataChanged": false,
+  "newModelFits": 0,
+  "newPredictions": 0,
+  "newElections": 0,
+  "nativeQualification": false,
+  "verifiedFittedInputBindings": 0,
+  "missingText": "Input details unavailable for this version.",
+  "reviewedV193PreviewContract": {
+    "publicDataDigest": "d4771e6e73e18017607ee51a750766e5757329b483fa8ec73f9ea3dc1250fc90",
+    "rankingTrack": "season_selected_replay",
+    "basis": "legacy_v16_definition",
+    "callTrack": "Own preserved display-state mapping; distinct from ranking cohort"
+  },
+  "localEngineeringQualification": {
+    "tests": 25,
+    "passed": 25,
+    "failed": 0,
+    "receiptSha256": "8a44efce18152f8c78df092229031c58fb094a72cb6f978b0029d657c914e605",
+    "actualBrowserVisualQaClaimed": false,
+    "actualBrowserFileOriginQaClaimed": false,
+    "nativeQualificationClaimed": false
+  },
+  "repositoryChecks": {
+    "modelIdentityAndHostedRendererTests": 12,
+    "datedSourceReviewTests": 2,
+    "actualShippedDownloaderTests": 7,
+    "command": "node --test tests/fbs/test-model-input-details.cjs tests/fbs/test-source-review.cjs tests/fbs/test-model-inputs-offline.cjs",
+    "status": "PASS_LOCAL",
+    "tests": 21,
+    "passed": 21,
+    "failed": 0,
+    "additionalUnchangedThemeTestsPassed": 13,
+    "staticExportBoundaryTestsPassed": 27,
+    "retainedModelModeIsolationCasesPassed": 32,
+    "retainedOwnCallCountCasesPassed": 14,
+    "retainedPublicTimeoutCasesPassed": 20
+  },
+  "datedReview": {
+    "fixtureIds": 949,
+    "finals": 902,
+    "futureOrBracketSlots": 47,
+    "preparedModelCohortFinalsUnchanged": 901,
+    "nativeAdmission": "PENDING",
+    "strictModelForwardQualified": false,
+    "preservedFallbackLosses": 3,
+    "correctDecisionGain": 0,
+    "coverageIsNotAccuracy": true
+  },
+  "offlineArchive": {
+    "bytes": 86438362,
+    "filename": "Janus-FBS-V193-Model-Inputs-20261214.zip",
+    "sha256": "193627f3e137140f7ef0c3b2d005c53c1f9436e8a2525550b3a20611939906e3"
+  },
+  "offlineHtmlSha256": "3cf681034dde5fc3ea01f2e5dd2f67eb9f2e3bf0e892279845d8b051f9caccf0",
+  "offlineDelta": {
+    "bytes": 324409,
+    "sha256": "02bd8eff3ae15d21d6675fa76e4b2a3351ee2b06baccb8d2c12ffd7c913d0aa0",
+    "url": "https://cfb.janusforecast.com/offline/model-inputs-20261214/patch-02bd8eff3ae15d21d6675fa76e4b2a3351ee2b06baccb8d2c12ffd7c913d0aa0.bin"
+  },
+  "offlinePreservation": {
+    "resourceBlocks": 747,
+    "decodedBytes": 87841349,
+    "allResourceBytesUnchanged": true,
+    "previousArchivesPreserved": true
+  },
+  "presentation": {
+    "defaultAndReset": "Porcelain",
+    "palettes": 63,
+    "mark": "Cutback #53",
+    "markSha256": "ffb8adef61b7465bfde5792cd8572f60edae55c8a09ec5cc3bb18f533d507e91"
+  },
+  "publicOverlayFiles": [
+    {
+      "githubPath": "docs/fbs/v17/editions/v194-prepared-20261212/index.html",
+      "bytes": 1277725,
+      "sha256": "3d3d8743df3819b043fb6a4bef93dacebed87b237ca1becb29f0cff0ea154bca"
+    },
+    {
+      "githubPath": "docs/fbs/v17/index.html",
+      "bytes": 1264877,
+      "sha256": "aa9bed2d4360a04c2e0010585957994578eac6042c5cc205a80b047965807d0c"
+    },
+    {
+      "githubPath": "docs/fbs/v17/offline/model-inputs-20261214/README.md",
+      "bytes": 2052,
+      "sha256": "76fb7430abb84f7427ef664d6ff06a460d6b770aa2141b39cc4fd10b6d7fa458"
+    },
+    {
+      "githubPath": "docs/fbs/v17/offline/model-inputs-20261214/index.html",
+      "bytes": 24856,
+      "sha256": "05bc772b00ef8f9d90563af4684ab6b8341da6c354b8a0734226efc6cf82bfcc"
+    },
+    {
+      "githubPath": "docs/fbs/v17/offline/model-inputs-20261214/manifest.json",
+      "bytes": 5568,
+      "sha256": "9cc6d5c73071af1d434de32b6b6959cf8155421a653a1ad24cd300a36126496d"
+    },
+    {
+      "githubPath": "docs/fbs/v17/offline/model-inputs-20261214/patch-02bd8eff3ae15d21d6675fa76e4b2a3351ee2b06baccb8d2c12ffd7c913d0aa0.bin",
+      "bytes": 324409,
+      "sha256": "02bd8eff3ae15d21d6675fa76e4b2a3351ee2b06baccb8d2c12ffd7c913d0aa0"
+    },
+    {
+      "githubPath": "docs/fbs/v17/presentation/model-inputs-20261214.json",
+      "bytes": 2052,
+      "sha256": "40e3d0e3623f4277ca8e2994266e24a046ae8a2825b825681c1dc50b96b4d8a9"
+    },
+    {
+      "githubPath": "docs/fbs/v17/reviews/20261214-source-and-issues/data.json",
+      "bytes": 121771,
+      "sha256": "9093fc1c4a97bc0edfa481022af11b677bdd0c6b44cc980264befd71105fdaa4"
+    },
+    {
+      "githubPath": "docs/fbs/v17/reviews/20261214-source-and-issues/index.html",
+      "bytes": 74370,
+      "sha256": "72e8908cb2eb7b189cd2de1b183d614d0135b11f9dd7ae82d9be8dc0cdd46e64"
+    },
+    {
+      "githubPath": "docs/fbs/v17/reviews/20261214-source-and-issues/panels.csv",
+      "bytes": 20222,
+      "sha256": "4db009efbda198d44870edd130be8b753c2ec5a2f0725e433da47bd542921aa6"
+    }
+  ],
+  "limits": [
+    "No catalog label is treated as a fitted input selection.",
+    "Declared fallback does not identify a reserve supplier or a reason without an exact verified binding.",
+    "This review does not establish original issue-time native rule-version possession.",
+    "The public binary exception admits only this exact reviewed dated delta; other binaries retain their existing exclusion rules."
+  ],
+  "whitespacePreservation": {
+    "sixInheritedWhitespaceOnlyLinesRetained": true,
+    "spacesPerLine": 2,
+    "reason": "Keep the exact reviewed root and prepared HTML bytes identical across the hosted and GitHub publications; no scientific or presentation behavior changes."
+  }
+}

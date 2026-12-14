@@ -380,6 +380,10 @@
       "bytes": 86411813,
       "git_blob_sha1": "57bc486ae48e7a1c9d6428a7c701d88812d65b90"
     },
+    "docs/fbs/v17/offline/model-inputs-20261214/patch-02bd8eff3ae15d21d6675fa76e4b2a3351ee2b06baccb8d2c12ffd7c913d0aa0.bin": {
+      "bytes": 324409,
+      "git_blob_sha1": "334b537862e34168c57fe7eefbc43dddddbff660"
+    },
     "docs/fbs/v17/offline/porcelain-20261214/patch-86bede0dc3fff88a8135d4dfcebcc780019095a5588c790b98d5837dfb5e9c3b.bin": {
       "bytes": 304786,
       "git_blob_sha1": "5381eadf1a14f2d2f4fafb2dd99154262b296ae6"

@@ -1,0 +1,42 @@
+{
+  "competition": "fbs",
+  "entries": [],
+  "gaps": [
+    "Catalog labels do not bind the actual fitted input selection to each game and input snapshot.",
+    "A saved fitted-state identity alone does not establish the input groups used by that fitted state.",
+    "These older call records do not separately establish a supplying reserve model or the exact fallback branch."
+  ],
+  "missingText": "Input details unavailable for this version.",
+  "presentationOnly": true,
+  "protocolRevision": "2e1eebcf6424df4176a5ab25e126de4401242b70",
+  "publicationBaseRevision": "b7a5cfd08e7bc176db30b0fa3122be3c403811b2",
+  "revision": "model-inputs-20261214",
+  "rules": [
+    "Keep model, policy and head versions, direction, source, contract, market, cutoff, evidence track and game together.",
+    "Report direct, declared fallback, missing and contradictory paths from the exact own record.",
+    "Use a broad input group only after a verified fitted selection and eligible game snapshot bind it.",
+    "A strike used for pricing does not establish a learned market input.",
+    "A model switch changes the explanation with the selected model; rank alone is never an input identity."
+  ],
+  "schema": "janus.fbs.model-input-details.v1",
+  "scientificDataChanged": false,
+  "sources": [
+    {
+      "historyIndexSha256": "cbb014127d726c17303e1986a901dbcbb809b4ea0e7c7a26c6507b8ece1c2b06",
+      "publicDataDigest": "d4771e6e73e18017607ee51a750766e5757329b483fa8ec73f9ea3dc1250fc90",
+      "reviewedHistoryParts": 411,
+      "reviewedModelDescriptors": 1024,
+      "sourceEdition": "V193",
+      "verifiedGameSpecificInputBindings": 0
+    },
+    {
+      "historyIndexSha256": "128e105808dae0dbad32076623d02ccab2c09ebea3df02475a168380260a80f9",
+      "publicDataDigest": "af30ef08ec085643c9c72b12c3153fd07160c8cbd345d61a5fb3e1116c81ea85",
+      "reviewedHistoryParts": 991,
+      "reviewedModelDescriptors": 94,
+      "reviewedSelectedRoles": 400,
+      "sourceEdition": "V194 historical preparation",
+      "verifiedGameSpecificInputBindings": 0
+    }
+  ]
+}
