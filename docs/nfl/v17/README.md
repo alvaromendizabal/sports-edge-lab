@@ -3,6 +3,12 @@
 
 [Week 14](https://nfl.janusforecast.com/#tab=sunday) · [Game desk](https://nfl.janusforecast.com/#tab=desk) · [Porcelain](https://nfl.janusforecast.com/?theme=porcelain) · [Offline edition](Janus-NFL-V17.html)
 
+## Pittsburgh at Jacksonville · Pregame research
+
+[Monday Game desk](https://nfl.janusforecast.com/#tab=desk&week=REG-14&game=2026_14_PIT_JAX&source=kalshi&market=total&cutoff=T5M&basis=causal&design=native&record=0) · [Saved projection](monday-snapshot.json) · [508 historical errors](monday-errors.csv)
+
+The unsigned comparison holds the December 13 Kalshi snapshot fixed. The team model projected a 5.2-point Jacksonville margin and 42.5 total points. Median absolute errors in earlier-week replays were 7.9 and 8.5 points respectively. Both are larger than the distance from the archived line. The 12 settings are correlated. The record was checked after the one-day cutoff and has no independent grade. Keep any subsequent refresh separate.
+
 ## December 13 · Updated research and input audit
 
 [Research](https://nfl.janusforecast.com/#tab=records&track=research&market=total&source=kalshi&cutoff=T5M&basis=causal&design=native) · [Scoring methods and data](research-methods.md) · [Correction log](market-gate.csv) · [Timing audit](deadline-audit.csv)
