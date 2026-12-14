@@ -4,10 +4,10 @@ Read this document before starting or resuming a project and before every progre
 
 ## Two separate goals
 
-| Market | First milestone | Next milestone |
-| --- | ---: | ---: |
-| Spread side | 66.9% | 70% |
-| Total side | 66.9% | 70% |
+| Market | First checkpoint | Second checkpoint | Goal |
+| --- | ---: | ---: | ---: |
+| Spread side | 66.9% | 70% | 75% |
+| Total side | 66.9% | 70% | 75% |
 
 Track each market independently. Report which market reached which level. A combined claim requires both to qualify separately on the stated evidence basis. Never average the two markets, substitute a winner result or pool games from different sports to reach a threshold.
 
@@ -17,7 +17,7 @@ Keep winner predictions, ranks, model histories and frozen records available. Ne
 
 Lead with the best verified spread and total records for the project. Name a challenger in a progress update only when it strictly beats the incumbent on the same eligible games, market, lines, settlement rules, timing and evidence basis. A tie retains the incumbent. If there is no improvement, say so and leave lower scores in the detailed audit. Keep negative findings and controls available for review. Distinguish a new record from reaching a milestone.
 
-For the NFL 2026 replay through the first 194 finals, retain these Kalshi records from the [published comparison](https://github.com/alvaromendizabal/sports-edge-lab/blob/80ea54669f13a0c5d6dda78b1565f2077955c0b4/docs/nfl/v17/top-five.csv).
+As a dated baseline for the first 194 NFL finals, retain these original Kalshi records from the [published comparison](https://github.com/alvaromendizabal/sports-edge-lab/blob/80ea54669f13a0c5d6dda78b1565f2077955c0b4/docs/nfl/v17/top-five.csv).
 
 | Market | By-deadline cutoff | Record | First improvement | First milestone | Next milestone |
 | --- | --- | ---: | ---: | ---: | ---: |
@@ -25,6 +25,12 @@ For the NFL 2026 replay through the first 194 finals, retain these Kalshi record
 | Total | T−5m | 126/194 | 127/194 | 130/194 | 136/194 |
 
 These are season-selected replays. Compare a new model against these records on the original questions. Another cutoff can lead its own panel. When the season grows, keep the original comparison and also rescore the incumbent and challenger on the expanded matched cohort. A different denominator, historical fold or restricted subset cannot displace a published record.
+
+## Distinguish the comparison from the target
+
+[The NFL R248 audit](../../docs/nfl/v17/r248-207.md) recorded 124/194 one-hour spreads and 130/198 five-minute totals on questions by the deadline. The broader 207-game replay included 13 late spreads and nine late totals. Its published leaders scored 129/207 and 135/207. Neither comparison is an independent issue ledger. Later reconstructions stay in their own edition. Each sport must load its own latest verified records and schedule.
+
+For a binary panel with N graded calls, the 75% threshold is `ceil(3 × N / 4)`. With 207 grades, it takes 156 correct. Always display graded calls divided by eligible finals as coverage beside the accuracy. Freeze gate criteria before reviewing results. A full schedule with partially graded lines cannot establish full-season accuracy. A control filling an empty election cannot be counted as a direct caucus call.
 
 ## How to answer a progress question
 

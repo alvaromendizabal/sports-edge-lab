@@ -1,6 +1,8 @@
 # NFL V17 · How the model caucus votes
 
-[Owner guide](owner.md) · [Execution prompt](run.md) · [207-game comparison](../../../docs/nfl/v17/r247-207.md) · [Game center](https://nfl.janusforecast.com/)
+[Owner guide](owner.md) · [Execution prompt](run.md) · [R248 comparison](../../../docs/nfl/v17/r248-207.md) · [R247 archive](../../../docs/nfl/v17/r247-207.md) · [Game center](https://nfl.janusforecast.com/)
+
+Apply the [shared election](../caucus.md) with these NFL-specific clocks, frozen populations and contest rules. Before each round consume the [other projects’ trials](../exchange.md) and return matched findings.
 
 The caucus is a vote among models. Each **family** is a forecasting method. Each **delegate** is one trained model with a particular set of inputs and a fixed rule for choosing a side. Each **ballot** answers one exact question, such as whether the home team will cover a particular spread at a particular book. Elect separately for spread, total and winner. Report spread and total accuracy separately.
 
@@ -51,6 +53,12 @@ Freeze the 207 official finals through December 13, 2026. Keep their IDs and app
 Compare the five selectable models, published leader, control, previous election and three voting rules on identical questions. Keep one row even if a participant abstained, the price was unavailable or a settlement was unresolved. Separate missing inputs from missing quotes. Preserve signed lines, offer and calculation times, turnout and the reason for every exclusion. A control fallback can cover a tie or empty election only on an eligible, verified question under the recorded replay rule. Record gaps for unsupported questions.
 
 Show the official count, graded count and each ungraded reason in every panel and export. The graded count plus all ungraded counts must equal the official count. Report accuracy as correct divided by graded decisions on the matched subset. Display direct decisions and fallback-inclusive results separately. Keep the on-time comparison, broader pregame replay and later reconstruction distinct. A recovered quote never backdates a calculation or creates a signed grade. Keep the first 194 finals available on the original basis alongside the expanded comparison. Retain weekly locks and the separate Circa card.
+
+## Recheck the cause of a loss
+
+In the R248 [207-game replay](../../../docs/nfl/v17/r248-207.md), the popular vote lost disagreements with the published first rank 28 to 53 on spreads and 38 to 77 on totals. The first rank used season results. In a separate [reconstruction](../../../docs/nfl/v17/r248-repriced.md), the vote beat the new validation leader but trailed the market control in both markets. Compare the correct opponent on each line. Do not merge these two tables.
+
+Use [the turnout audit](../../../docs/nfl/v17/r248-turnout.csv) to separate missing inputs from correlated errors. On 179 games with 800 voters the popular vote chose the home team to cover 107 times and Over 130 times. The observed counts were 79 and 94. For the next test, freeze the direction and availability checks on earlier folds. Test a market-independent reserve, raw versus calibrated forecasts and each family’s removal. Keep the original ballot as a comparator. Do not derive a live threshold by fitting these 179 results.
 
 ## 5. Score, audit and publish
 

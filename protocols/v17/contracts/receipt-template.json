@@ -12,12 +12,85 @@
   "trials_sha256": null,
   "issue_ledger_sha256": null,
   "forward_verifier_sha256": null,
-  "activity": {"new": null, "reused": null, "failed": null, "deferred": null, "remaining": null},
-  "counts": {"official_finals": null, "upcoming": null, "coverage_ledger_sha256": null, "scorecards_sha256": null},
-  "github": {"commit": null, "url": null, "data_sha256": null, "readback_utc": null},
-  "site": {"url": null, "deployment": null, "data_sha256": null, "https_checked_utc": null, "division_checked": false},
-  "offline": {"sha256": null, "checked": false},
-  "release": {"installed_sha256": null, "uploaded_sha256": null, "launcher_sha256": null, "verified": false},
+  "activity": {
+    "new": null,
+    "reused": null,
+    "failed": null,
+    "deferred": null,
+    "remaining": null
+  },
+  "counts": {
+    "official_finals": null,
+    "upcoming": null,
+    "coverage_ledger_sha256": null,
+    "scorecards_sha256": null
+  },
+  "github": {
+    "commit": null,
+    "url": null,
+    "data_sha256": null,
+    "readback_utc": null
+  },
+  "site": {
+    "url": null,
+    "deployment": null,
+    "data_sha256": null,
+    "https_checked_utc": null,
+    "division_checked": false
+  },
+  "offline": {
+    "sha256": null,
+    "checked": false
+  },
+  "release": {
+    "installed_sha256": null,
+    "uploaded_sha256": null,
+    "launcher_sha256": null,
+    "verified": false
+  },
   "blocked": [],
-  "production_launched_by_assistant": false
+  "production_launched_by_assistant": false,
+  "election": {
+    "roster_sha256": null,
+    "validation_sha256": null,
+    "points_sha256": null,
+    "turnout_sha256": null,
+    "direct_and_fallback_sha256": null,
+    "paired_disagreements_sha256": null,
+    "decision": null
+  },
+  "research_exchange": {
+    "source_revisions": null,
+    "trial_ids": null,
+    "local_folds_sha256": null,
+    "event_ids": null,
+    "public_report": null,
+    "disposition": null
+  },
+  "coverage": {
+    "official_ids_sha256": null,
+    "panel_set_sha256": null,
+    "base_opportunities": null,
+    "extended_opportunities": null,
+    "missing_by_reason_sha256": null,
+    "timing_sha256": null,
+    "comparison_sha256": null
+  },
+  "compute": {
+    "instance": null,
+    "rate_evidence": null,
+    "verified_hourly_usd": null,
+    "elapsed_seconds": null,
+    "run_estimate_usd": null,
+    "observed_workers": null,
+    "prior_reservations": null,
+    "guard_limit_usd": null,
+    "guard_result": null
+  },
+  "launch": {
+    "authority": null,
+    "run_id": null,
+    "launcher_digest": null,
+    "terminal": null
+  }
 }

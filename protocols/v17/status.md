@@ -1,4 +1,12 @@
-# Opening evidence and deployment register
+# Evidence and deployment register
+
+## December 14 · Shared V17 procedure
+
+All five owners use the [election](caucus.md), [exchange](exchange.md), [coverage](coverage.md) and [cost reporting](execution.md#workers-cost-and-launch) procedures. This is a specification change. Verify each sport’s actual runtime, latest return and deployed edition independently. A newly proposed receiving trial has no performance claim.
+
+The [NFL R248 review](../../docs/nfl/v17/round-248.md) covers 207 finals. It preserves the earlier 194-game comparison, [deadline grading](../../docs/nfl/v17/r248-207.md) and a [separate price reconstruction](../../docs/nfl/v17/r248-repriced.md). The reconstruction had all 207 games in both reference markets, and 31 of 160 by-deadline panels had 207 grades. No signed forward grade was added. The other four projects must establish their own current totals. The [research catalog](contracts/exchange.csv) links dated source evidence and states each limitation.
+
+## Opening evidence
 
 **December 11, 2026 · V17 protocol release.** These are dated V16 recovery points. Refresh official fixtures and recheck private pointers on every invocation. No V17 production results are claimed. Never train on a reported test-set success or reuse the selected score as a future guarantee.
 

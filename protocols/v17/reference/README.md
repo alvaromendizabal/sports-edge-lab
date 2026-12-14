@@ -10,6 +10,15 @@ node protocols/v17/reference/test_host.cjs
 
 The [policy](../contracts/policy.json) drives all ten horizons. The [V16 inventory](../contracts/v16-sources.json) pins the original source at a specific Git revision. If later archival files move, compare the pinned revision before altering any manifest.
 
+## Five-project checks
+
+- [game_ledger.py](game_ledger.py) audits every expected panel against an independent list of official IDs. Pass separate ledgers for each method and timing basis. Include gaps and additional contracts even when a whole panel is unavailable. Feed only already authenticated targets and native settlements. Use `paired_counts` on audited rows sharing the same target and panel. The tests cover missing, duplicate, substituted and ungraded rows.
+- [election.py](election.py) selects distinct eligible delegates from two local held seasons and computes three votes. Supply the registered identities and authenticated, clock-checked decisions. Keep an unsupported question separate from an empty election. See [invented examples](test_election.py) and the [election procedure](../caucus.md).
+- [test_exchange.py](test_exchange.py) checks project routing, anchored evidence, the design template and the prompt pack against the [policy contract](../contracts/policy.json). The [trial catalog](../contracts/exchange.csv) lists proposals, not promotions.
+- [test_progress.py](test_progress.py) tests qualified solo and shared capacity, price verification, elapsed-time estimates and guard enforcement. The input grant and rate must come from the actual host. Never use a demo as a lease or invoice.
+
+Run these checks inside the complete repository so relative links and the historical source inventory can be verified. Synthetic tests certify the reference behavior only. Each installed sport release needs its own authorization, evidence and checks.
+
 ## Integrate these components
 
 - [janus.py](janus.py) expands the source-specific fixture grid, selects nearest and deadline observations, selects two-sided prices, checks issue timing, scores matched binary questions and returns up to five distinct side vectors. Input observations must be reconciled to one source, full-game question, revision and design. The adapter verifies side identity, lifecycle, settlement, publication time, authorized source, schedule and feature evidence. A prediction’s state is computed from independently verified receipts. The functions cannot authenticate raw vendor data by themselves.
