@@ -1,0 +1,255 @@
+{
+  "edition": "Janus Forecast V18",
+  "cutoffs": [
+    {
+      "key": "T5D",
+      "label": "T−5d",
+      "minutes": 7200
+    },
+    {
+      "key": "T2D",
+      "label": "T−2d",
+      "minutes": 2880
+    },
+    {
+      "key": "T1D",
+      "label": "T−1d",
+      "minutes": 1440
+    },
+    {
+      "key": "T2H",
+      "label": "T−2h",
+      "minutes": 120
+    },
+    {
+      "key": "T1H",
+      "label": "T−1h",
+      "minutes": 60
+    },
+    {
+      "key": "T45M",
+      "label": "T−45m",
+      "minutes": 45
+    },
+    {
+      "key": "T30M",
+      "label": "T−30m",
+      "minutes": 30
+    },
+    {
+      "key": "T15M",
+      "label": "T−15m",
+      "minutes": 15
+    },
+    {
+      "key": "T10M",
+      "label": "T−10m",
+      "minutes": 10
+    },
+    {
+      "key": "T5M",
+      "label": "T−5m",
+      "minutes": 5
+    }
+  ],
+  "markets": [
+    "winner",
+    "spread",
+    "total"
+  ],
+  "venues": [
+    "kalshi",
+    "polymarket_us",
+    "draftkings",
+    "fanduel"
+  ],
+  "books": [
+    "draftkings",
+    "fanduel"
+  ],
+  "exchanges": [
+    "kalshi",
+    "polymarket_us"
+  ],
+  "feed": "The Odds API",
+  "snapshots": {
+    "historical": "minimum absolute pregame distance, earlier on ties",
+    "decision": "latest eligible by deadline",
+    "forward": "original verified issue only"
+  },
+  "selection": {
+    "objective": "accuracy",
+    "milestone_markets": [
+      "spread",
+      "total"
+    ],
+    "first_milestone": 0.669,
+    "ambition": 0.75,
+    "roles": 5,
+    "fallback": "registered_before_outcomes",
+    "ties": [
+      "comparable_brier",
+      "stable_id"
+    ],
+    "goal": 0.75,
+    "milestones": [
+      0.669,
+      0.7,
+      0.75
+    ],
+    "rank_season": 2025
+  },
+  "execution": {
+    "worker_target": [
+      4,
+      42
+    ],
+    "absolute_shared_max": 42,
+    "heartbeat_seconds": [
+      10,
+      15
+    ],
+    "max_compute_cost_usd": 200,
+    "max_hours": 24,
+    "max_part_mib": 512,
+    "owner_launch_only": true,
+    "qualified_solo_max": 47,
+    "coordination_vcpus": 1,
+    "preferred_instance": "ml.c7i.12xlarge",
+    "example_verified_rate_usd_per_hour": 2.57,
+    "rate_verification_required": true,
+    "estimate_basis": "monotonic_elapsed_seconds_this_invocation * verified_host_rate / 3600",
+    "guard_separate": true,
+    "delegation": "explicit_current_run_only"
+  },
+  "projects": {
+    "nfl": {
+      "sport_key": "americanfootball_nfl",
+      "season": "2026",
+      "host": "https://nfl.janusforecast.com/",
+      "owner": "https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v18/nfl/owner.md",
+      "github_edition": "docs/nfl/v18/",
+      "history": "Train 2020–2024, validate 2025, test 2026 by official season start year including postseason"
+    },
+    "fbs": {
+      "sport_key": "americanfootball_ncaaf",
+      "season": "2026",
+      "host": "https://cfb.janusforecast.com/",
+      "owner": "https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v18/fbs/owner.md",
+      "github_edition": "docs/fbs/v18/",
+      "history": "Train 2020–2024, validate 2025, test 2026 by official season start year including postseason"
+    },
+    "nba": {
+      "sport_key": "basketball_nba",
+      "season": "2026–27",
+      "host": "https://nba.janusforecast.com/",
+      "owner": "https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v18/nba/owner.md",
+      "github_edition": "docs/nba/v18/",
+      "history": "Train 2020–2024, validate 2025, test 2026 by official season start year including postseason"
+    },
+    "ncaam": {
+      "sport_key": "basketball_ncaab",
+      "season": "2026–27",
+      "host": "https://ncaam.janusforecast.com/",
+      "owner": "https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v18/ncaam/owner.md",
+      "github_edition": "docs/ncaam/v18/",
+      "history": "Train 2020–2024, validate 2025, test 2026 by official season start year including postseason"
+    },
+    "ncaaw": {
+      "sport_key": "basketball_wncaab",
+      "season": "2026–27",
+      "host": "https://ncaaw.janusforecast.com/",
+      "owner": "https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v18/ncaaw/owner.md",
+      "github_edition": "docs/ncaaw/v18/",
+      "history": "Train 2020–2024, validate 2025, test 2026 by official season start year including postseason"
+    }
+  },
+  "coverage": {
+    "population": "all official fixtures and postseason slots by stable ID",
+    "base_opportunities_per_game": 120,
+    "compare_every_final": true,
+    "reconcile": [
+      "direct_graded",
+      "fallback_graded",
+      "ungraded_with_reason"
+    ],
+    "fixed_game_count": null
+  },
+  "caucus": {
+    "families": [
+      "XGBoost",
+      "LightGBM",
+      "CatBoost",
+      "TensorFlow",
+      "PyTorch",
+      "Ridge",
+      "ExtraTrees",
+      "RandomForest"
+    ],
+    "max_per_family_market": 100,
+    "min_pairwise_disagreement": 0.05,
+    "distinct_masks": true,
+    "votes": [
+      "popular",
+      "equal_family",
+      "validation_weighted"
+    ],
+    "points": 10000,
+    "cap_per_family": 2000,
+    "low_turnout_fraction": 0.1,
+    "min_families_with_majority_and_turnout": 5,
+    "automatic_promotion": false
+  },
+  "exchange": {
+    "catalog": "exchange.csv",
+    "return_template": "transfer-template.csv",
+    "local_refit_required": true,
+    "share_fitted_state": false
+  },
+  "brand": {
+    "mark": "Cutback #53",
+    "first_visit": "Porcelain",
+    "reset": "Porcelain",
+    "accent": "#183FAD",
+    "background": "#F2F6FE"
+  },
+  "research_requirements": {
+    "distinct_sklearn_minimum_per_sport": 25,
+    "named_methods_to_attempt": 28,
+    "manifest": "protocols/v18/contracts/algorithms.json",
+    "exclude_variants": true,
+    "extras": [
+      "XGBoost",
+      "LightGBM",
+      "CatBoost",
+      "PyTorch",
+      "TensorFlow"
+    ],
+    "injury_impact": "protocols/v18/injuries.md",
+    "approved_stories": "protocols/v18/stories.md",
+    "algorithm_leaderboard_required": true
+  },
+  "version": 18,
+  "season_split": {
+    "season_key": "official_start_year",
+    "include_postseason": true,
+    "train": [
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ],
+    "oof_origins": [
+      2022,
+      2023,
+      2024
+    ],
+    "validation": 2025,
+    "test": 2026,
+    "missing_clocked_inputs": "partial_only",
+    "fit_on_validation": false,
+    "fit_on_test": false,
+    "lock_before_test": true
+  }
+}

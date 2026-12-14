@@ -4,7 +4,7 @@ Read CONTRIBUTING.md and docs/PUBLICATION_BOUNDARY.md before changes. Preserve e
 
 ## Janus Forecast reporting
 
-Read [Accuracy priorities](protocols/v17/accuracy-priorities.md) before every sports forecasting run, status update, publication and handoff. Only spreads and totals have accuracy milestones. Assess them separately at 66.9%, then 70%. For progress updates give the incumbents and only strictly better matched results. Preserve winner records without announcing winner milestones.
+Read [Accuracy priorities](protocols/v18/accuracy-priorities.md) before every sports forecasting run, status update, publication and handoff. Only spreads and totals have accuracy milestones. Assess them separately at 66.9%, then 70%. For progress updates give the incumbents and only strictly better matched results. Preserve winner records without announcing winner milestones.
 
 ## Scope ownership
 

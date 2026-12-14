@@ -1,0 +1,113 @@
+{
+  "forecast_families": [
+    "XGBoost",
+    "LightGBM",
+    "CatBoost",
+    "TensorFlow",
+    "PyTorch",
+    "Ridge",
+    "ExtraTrees",
+    "RandomForest"
+  ],
+  "classifiers_and_policies": [
+    "DecisionTreeClassifier",
+    "ExtraTreeClassifier",
+    "RandomForestClassifier",
+    "ExtraTreesClassifier",
+    "AdaBoostClassifier",
+    "GradientBoostingClassifier",
+    "HistGradientBoostingClassifier",
+    "BaggingClassifier",
+    "VotingClassifier",
+    "StackingClassifier",
+    "GaussianNB",
+    "BernoulliNB",
+    "LogisticRegression",
+    "LinearDiscriminantAnalysis",
+    "KNeighborsClassifier",
+    "CalibratedClassifierCV",
+    "WeeklyMarketLogistic",
+    "WeeklyFormLogistic",
+    "WeeklyCombinedLogistic",
+    "WeeklyNonlinearLogistic",
+    "WeeklyShrunkGaussianNB",
+    "WeeklyRidgeResidual",
+    "SGDClassifier",
+    "MLPClassifier",
+    "QuadraticDiscriminantAnalysis",
+    "ComplementNB",
+    "WeeklyMarketLogisticLagFallback",
+    "WeeklyFormLogisticLagFallback",
+    "WeeklyCombinedLogisticLagFallback",
+    "WeeklyNonlinearLogisticLagFallback",
+    "WeeklyShrunkGaussianNBLagFallback",
+    "WeeklyRidgeResidualLagFallback"
+  ],
+  "regressors": [
+    "DecisionTreeRegressor",
+    "ExtraTreeRegressor",
+    "RandomForestRegressor",
+    "ExtraTreesRegressor",
+    "AdaBoostRegressor",
+    "GradientBoostingRegressor",
+    "HistGradientBoostingRegressor",
+    "BaggingRegressor",
+    "VotingRegressor",
+    "StackingRegressor",
+    "KNeighborsRegressor",
+    "BayesianRidge",
+    "HuberRegressor",
+    "ElasticNet",
+    "TweedieRegressor",
+    "PoissonRegressor",
+    "KernelRidge",
+    "SVR",
+    "MLPRegressor",
+    "Ridge",
+    "PLSRegression",
+    "MedianHistogramBoost"
+  ],
+  "scope": "Local review catalog for five competitions. Keep supported methods, genuine controls and explicit exclusions. Multiple settings never create new voting families.",
+  "contract": "Use local eligibility, training origins and target semantics. Preserve the NFL-specific roster independently.",
+  "calibrations": [
+    "uncalibrated",
+    "logistic",
+    "isotonic",
+    "predeclared conditional"
+  ],
+  "combinations": [
+    "mean",
+    "reverse mean",
+    "Brier-weighted mean",
+    "majority vote",
+    "logistic stack",
+    "Platt mean",
+    "isotonic mean"
+  ],
+  "ablations": [
+    "omit each family",
+    "retain each group alone",
+    "omit each group"
+  ],
+  "policies": [
+    "direct",
+    "reversed",
+    "market-independent reserve",
+    "market control",
+    "no call on missing evidence"
+  ],
+  "votes": [
+    "popular",
+    "equal_family",
+    "validation_weighted"
+  ],
+  "local_adaptations": [
+    "previous-period baselines",
+    "short, medium and long histories",
+    "opponent and dispersion ablations",
+    "matchup and trend models",
+    "form-only models",
+    "residual distributions",
+    "secondary score models"
+  ]
+}
