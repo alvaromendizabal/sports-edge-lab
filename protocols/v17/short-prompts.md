@@ -1,53 +1,87 @@
 # Five short execution prompts
 
-Copy one block into its own project chat. Each owner starts from the same [master directive](master.md) and its own evidence. Only the owner launches production.
+Choose **one** project and paste its block into the matching chat. The short prompt invokes the full owner guide. Each competition owns its data and results. Each also contributes tested ideas, failed trials and coverage repairs to the [shared exchange](exchange.md).
+
+[Owner guides](README.md) · [Voting rules](caucus.md) · [Full coverage](coverage.md) · [Training and cost](execution.md#workers-cost-and-launch)
+
+You launch production by default. To delegate a specific run, replace the final ownership instruction with “You launch this run and give me the live terminal.” An infrastructure start or resize still requires authorization.
 
 ## NFL
 
-[Authoritative owner guide](nfl/owner.md) · [NFL caucus rules](nfl/caucus.md) · [Full supplement](nfl/supplement.md)
+[Owner guide](nfl/owner.md) · [Full supplement](nfl/supplement.md) · [Project prompt](nfl/run.md)
 
 ```text
 Follow https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v17/nfl/owner.md
 
-Resume NFL only. Keep weekly locks and Circa. Recover verified work. Reprice every game at all ten cutoffs, train challengers and rank by matched accuracy. Apply the NFL caucus rules. Elect up to 100 diverse delegates per family and market using 2024–25 validation only. Compare popular, equal-family and validation-weighted votes with the leader and control on identical questions. Show turnout, abstentions and fallbacks. Include all 207 finals in every comparison and append later finals. Show gaps by game. Separate on-time grades from broader replays. Report spread and total accuracy separately against the 75% goal. Publish switchable top-five winner, spread and total picks to nfl.janusforecast.com and GitHub. Verify forward issues, show multicore progress, qualify and upload the release. Centralize in ~/Janus/nfl/. Apply V57 verified private S3 archiving, oldest eligible closed work first, targeting 1 TB free. After cleanup, refresh one current entry per unique feature before research. Keep exact local history fast. Use qualified compact lossless Parquet. Test combinations, recombinations and ablations chronologically. Report coverage and gaps. Use only Cutback #53 on every palette and icon. Default and reset to Porcelain. Prefer ml.c7i.12xlarge with 48 vCPUs. Show estimated compute for this run at the verified $2.57/hour rate on each terminal update. Count elapsed time once across all workers. Keep the $200 safety guard and prior reservations separate. On an otherwise idle host, use a qualified runner to keep up to 47 workers busy and reserve one vCPU for coordination. With contention, use 42 or fewer. Return one guarded command. I launch the main unless I explicitly ask you to launch this run.
+Resume NFL only. Preserve weekly locks, flex revisions and Circa. Keep the 207-final snapshot and append new finals. Recover verified work in ~/Janus/nfl/. Apply V57 verified private S3 archiving, oldest eligible closed work first, targeting 1 TB free. Refresh one current entry per feature before research. Keep fast exact local history and qualified lossless Parquet.
+
+Include every official game at all ten cutoffs and four venues. Reprice supported lines. Show every gap, direct call and fallback. Separate on-time decisions, reconstructions and verified forward issues.
+
+Review all five projects. Refit promising models, calibrations, blends and policies locally. Test combinations, recombinations and ablations chronologically. Elect up to 100 diverse delegates per family and market on held seasons only. Compare popular, equal-family and validation-weighted votes against the incumbent and market on identical questions. Share turnout, disagreements, gains and failures. Target 75% separately for spreads and totals.
+
+Publish switchable top-five winner, spread and total picks to nfl.janusforecast.com, GitHub and offline. Use only Cutback #53 on every palette and icon. Default and reset to Porcelain. Show multicore progress, up to 47 qualified workers solo or 42 or fewer shared. Verify $2.57/hour on ml.c7i.12xlarge. Show elapsed compute separately from the $200 guard. Qualify and upload. Return one guarded command. I launch the main. Only launch for me on explicit request for this run.
 ```
 
 ## FBS college football
 
-[Authoritative owner guide](fbs/owner.md) · [Full supplement](fbs/supplement.md)
+[Owner guide](fbs/owner.md) · [Full supplement](fbs/supplement.md) · [Project prompt](fbs/run.md)
 
 ```text
 Follow https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v17/fbs/owner.md
 
-Resume FBS only, including FBS–FCS, bowls and CFP. Recover verified work. Reprice every game at all ten cutoffs, train challengers and rank by matched accuracy. Publish switchable top-five winner, spread and total picks to cfb.janusforecast.com and GitHub. Verify forward issues, show multicore progress, qualify and upload the release. Centralize in ~/Janus/fbs/. Apply V57 verified private S3 archiving, oldest eligible closed work first, targeting 1 TB free. After cleanup, refresh one current entry per unique feature before research. Keep exact local history fast. Use qualified compact lossless Parquet. Test combinations, recombinations and ablations chronologically. Report coverage and gaps. Theme the koi on all 50 palettes. Default to gold on black. Return one guarded command. I launch the main.
+Resume FBS only. Include FBS–FCS, conference titles, bowls and the CFP across New Year. Recover verified work in ~/Janus/fbs/. Apply V57 verified private S3 archiving, oldest eligible closed work first, targeting 1 TB free. Refresh one current entry per feature before research. Keep fast exact local history and qualified lossless Parquet.
+
+Include every official game at all ten cutoffs and four venues. Reprice supported lines. Show every gap, direct call and fallback. Separate on-time decisions, reconstructions and verified forward issues.
+
+Review all five projects. Refit promising models, calibrations, blends and policies locally. Test combinations, recombinations and ablations chronologically. Elect up to 100 diverse delegates per family and market on held seasons only. Compare popular, equal-family and validation-weighted votes against the incumbent and market on identical questions. Share turnout, disagreements, gains and failures. Target 75% separately for spreads and totals.
+
+Publish switchable top-five winner, spread and total picks to cfb.janusforecast.com, GitHub and offline. Use only Cutback #53 on every palette and icon. Default and reset to Porcelain. Show multicore progress, up to 47 qualified workers solo or 42 or fewer shared. Verify $2.57/hour on ml.c7i.12xlarge. Show elapsed compute separately from the $200 guard. Qualify and upload. Return one guarded command. I launch the main. Only launch for me on explicit request for this run.
 ```
 
 ## NBA
 
-[Authoritative owner guide](nba/owner.md) · [Full supplement](nba/supplement.md)
+[Owner guide](nba/owner.md) · [Full supplement](nba/supplement.md) · [Project prompt](nba/run.md)
 
 ```text
 Follow https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v17/nba/owner.md
 
-Resume NBA only, including the Cup, play-in and playoffs. Recover verified work. Reprice every game at all ten cutoffs, train challengers and rank by matched accuracy. Publish switchable top-five winner, spread and total picks to nba.janusforecast.com and GitHub. Verify forward issues, show multicore progress, qualify and upload the release. Centralize in ~/Janus/nba/. Apply V57 verified private S3 archiving, oldest eligible closed work first, targeting 1 TB free. After cleanup, refresh one current entry per unique feature before research. Keep exact local history fast. Use qualified compact lossless Parquet. Test combinations, recombinations and ablations chronologically. Report coverage and gaps. Theme the koi on all 50 palettes. Default to gold on black. Return one guarded command. I launch the main.
+Resume NBA only. Preserve lineup clocks, the Cup and its separate final, play-in and playoffs. Recover verified work in ~/Janus/nba/. Apply V57 verified private S3 archiving, oldest eligible closed work first, targeting 1 TB free. Refresh one current entry per feature before research. Keep fast exact local history and qualified lossless Parquet.
+
+Include every official game at all ten cutoffs and four venues. Reprice supported lines. Show every gap, direct call and fallback. Separate on-time decisions, reconstructions and verified forward issues.
+
+Review all five projects. Refit promising models, calibrations, blends and policies locally. Test combinations, recombinations and ablations chronologically. Elect up to 100 diverse delegates per family and market on held seasons only. Compare popular, equal-family and validation-weighted votes against the incumbent and market on identical questions. Share turnout, disagreements, gains and failures. Target 75% separately for spreads and totals.
+
+Publish switchable top-five winner, spread and total picks to nba.janusforecast.com, GitHub and offline. Use only Cutback #53 on every palette and icon. Default and reset to Porcelain. Show multicore progress, up to 47 qualified workers solo or 42 or fewer shared. Verify $2.57/hour on ml.c7i.12xlarge. Show elapsed compute separately from the $200 guard. Qualify and upload. Return one guarded command. I launch the main. Only launch for me on explicit request for this run.
 ```
 
 ## NCAA Division I men’s basketball
 
-[Authoritative owner guide](ncaam/owner.md) · [Full supplement](ncaam/supplement.md)
+[Owner guide](ncaam/owner.md) · [Full supplement](ncaam/supplement.md) · [Project prompt](ncaam/run.md)
 
 ```text
 Follow https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v17/ncaam/owner.md
 
-Resume Division I men only. Keep independent fits, locks and grades. Recover verified work. Reprice every game at all ten cutoffs, train challengers and rank by matched accuracy. Publish switchable top-five winner, spread and total picks to ncaam.janusforecast.com and GitHub. Verify forward issues, show multicore progress, qualify and upload the release. Centralize in ~/Janus/ncaam/. Apply V57 verified private S3 archiving, oldest eligible closed work first, targeting 1 TB free. After cleanup, refresh one current entry per unique feature before research. Keep exact local history fast. Use qualified compact lossless Parquet. Test combinations, recombinations and ablations chronologically. Report coverage and gaps. Theme the koi on all 50 palettes. Default to gold on black. Return one guarded command. I launch the main.
+Resume Division I men only. Keep separate team IDs, fits, locks and grades. Include neutral events, conference tournaments and national postseason. Recover verified work in ~/Janus/ncaam/. Apply V57 verified private S3 archiving, oldest eligible closed work first, targeting 1 TB free. Refresh one current entry per feature before research. Keep fast exact local history and qualified lossless Parquet.
+
+Include every official game at all ten cutoffs and four venues. Reprice supported lines. Show every gap, direct call and fallback. Separate on-time decisions, reconstructions and verified forward issues.
+
+Review all five projects. Refit promising models, calibrations, blends and policies locally. Test combinations, recombinations and ablations chronologically. Elect up to 100 diverse delegates per family and market on held seasons only. Compare popular, equal-family and validation-weighted votes against the incumbent and market on identical questions. Share turnout, disagreements, gains and failures. Target 75% separately for spreads and totals.
+
+Publish switchable top-five winner, spread and total picks to ncaam.janusforecast.com, GitHub and offline. Use only Cutback #53 on every palette and icon. Default and reset to Porcelain. Show multicore progress, up to 47 qualified workers solo or 42 or fewer shared. Verify $2.57/hour on ml.c7i.12xlarge. Show elapsed compute separately from the $200 guard. Qualify and upload. Return one guarded command. I launch the main. Only launch for me on explicit request for this run.
 ```
 
 ## NCAA Division I women’s basketball
 
-[Authoritative owner guide](ncaaw/owner.md) · [Full supplement](ncaaw/supplement.md)
+[Owner guide](ncaaw/owner.md) · [Full supplement](ncaaw/supplement.md) · [Project prompt](ncaaw/run.md)
 
 ```text
 Follow https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v17/ncaaw/owner.md
 
-Resume Division I women only. Keep independent fits, locks and grades. Recover verified work. Reprice every game at all ten cutoffs, train challengers and rank by matched accuracy. Publish switchable top-five winner, spread and total picks to ncaaw.janusforecast.com and GitHub. Verify forward issues, show multicore progress, qualify and upload the release. Centralize in ~/Janus/ncaaw/. Apply V57 verified private S3 archiving, oldest eligible closed work first, targeting 1 TB free. After cleanup, refresh one current entry per unique feature before research. Keep exact local history fast. Use qualified compact lossless Parquet. Test combinations, recombinations and ablations chronologically. Report coverage and gaps. Theme the koi on all 50 palettes. Default to gold on black. Return one guarded command. I launch the main.
+Resume Division I women only. Keep separate team IDs, fits, locks and grades. Include small programs, neutral events, conference tournaments and national postseason. Recover verified work in ~/Janus/ncaaw/. Apply V57 verified private S3 archiving, oldest eligible closed work first, targeting 1 TB free. Refresh one current entry per feature before research. Keep fast exact local history and qualified lossless Parquet.
+
+Include every official game at all ten cutoffs and four venues. Reprice supported lines. Show every gap, direct call and fallback. Separate on-time decisions, reconstructions and verified forward issues.
+
+Review all five projects. Refit promising models, calibrations, blends and policies locally. Test combinations, recombinations and ablations chronologically. Elect up to 100 diverse delegates per family and market on held seasons only. Compare popular, equal-family and validation-weighted votes against the incumbent and market on identical questions. Share turnout, disagreements, gains and failures. Target 75% separately for spreads and totals.
+
+Publish switchable top-five winner, spread and total picks to ncaaw.janusforecast.com, GitHub and offline. Use only Cutback #53 on every palette and icon. Default and reset to Porcelain. Show multicore progress, up to 47 qualified workers solo or 42 or fewer shared. Verify $2.57/hour on ml.c7i.12xlarge. Show elapsed compute separately from the $200 guard. Qualify and upload. Return one guarded command. I launch the main. Only launch for me on explicit request for this run.
 ```

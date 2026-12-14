@@ -1,5 +1,11 @@
 # V16 recovery and V17 migration
 
+## Updating an existing V17 project
+
+Keep the current project and verified history. Record the source, version and effective time of the new [election](caucus.md), [exchange](exchange.md), [coverage](coverage.md) and [execution](execution.md#workers-cost-and-launch) rules. A change in voters, grading, terms or fallback creates a different comparison. Reconstruct it on a separate track. Preserve the old roster, failed trials, original issues and signed weekly decisions. Keep historical captures intact when applying Cutback #53 and Porcelain to a new edition. Do not relabel a prior run as conforming without evidence.
+
+## Earlier V16 material
+
 The [source inventory](contracts/v16-sources.json) pins all 24 files under [V16](https://github.com/alvaromendizabal/sports-edge-lab/tree/1fc95f6aebe738b8c58f7a83211f928a84bdc337/protocols/v16). Verify the Git blob identities and SHA-256 before using an older procedure. The [project evidence](status.md) has its own date. Newer validated private production outranks a dated locator.
 
 | V16 source | V17 disposition |

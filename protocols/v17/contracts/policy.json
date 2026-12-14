@@ -79,7 +79,10 @@
   },
   "selection": {
     "objective": "accuracy",
-    "milestone_markets": ["spread", "total"],
+    "milestone_markets": [
+      "spread",
+      "total"
+    ],
     "first_milestone": 0.669,
     "ambition": 0.7,
     "roles": 5,
@@ -109,6 +112,12 @@
     "ties": [
       "comparable_brier",
       "stable_id"
+    ],
+    "goal": 0.75,
+    "milestones": [
+      0.669,
+      0.7,
+      0.75
     ]
   },
   "execution": {
@@ -124,7 +133,15 @@
     "max_compute_cost_usd": 200,
     "max_hours": 24,
     "max_part_mib": 512,
-    "owner_launch_only": true
+    "owner_launch_only": true,
+    "qualified_solo_max": 47,
+    "coordination_vcpus": 1,
+    "preferred_instance": "ml.c7i.12xlarge",
+    "example_verified_rate_usd_per_hour": 2.57,
+    "rate_verification_required": true,
+    "estimate_basis": "monotonic_elapsed_seconds_this_invocation * verified_host_rate / 3600",
+    "guard_separate": true,
+    "delegation": "explicit_current_run_only"
   },
   "projects": {
     "nfl": {
@@ -167,5 +184,54 @@
       "github_edition": "docs/ncaaw/v17/",
       "history": "2020–21 onward, held 2024–25 and 2025–26"
     }
+  },
+  "coverage": {
+    "population": "all official fixtures and postseason slots by stable ID",
+    "base_opportunities_per_game": 120,
+    "compare_every_final": true,
+    "reconcile": [
+      "direct_graded",
+      "fallback_graded",
+      "ungraded_with_reason"
+    ],
+    "fixed_game_count": null
+  },
+  "caucus": {
+    "families": [
+      "XGBoost",
+      "LightGBM",
+      "CatBoost",
+      "TensorFlow",
+      "PyTorch",
+      "Ridge",
+      "ExtraTrees",
+      "RandomForest"
+    ],
+    "max_per_family_market": 100,
+    "min_pairwise_disagreement": 0.05,
+    "distinct_masks": true,
+    "votes": [
+      "popular",
+      "equal_family",
+      "validation_weighted"
+    ],
+    "points": 10000,
+    "cap_per_family": 2000,
+    "low_turnout_fraction": 0.1,
+    "min_families_with_majority_and_turnout": 5,
+    "automatic_promotion": false
+  },
+  "exchange": {
+    "catalog": "exchange.csv",
+    "return_template": "transfer-template.csv",
+    "local_refit_required": true,
+    "share_fitted_state": false
+  },
+  "brand": {
+    "mark": "Cutback #53",
+    "first_visit": "Porcelain",
+    "reset": "Porcelain",
+    "accent": "#183FAD",
+    "background": "#F2F6FE"
   }
 }

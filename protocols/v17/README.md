@@ -1,6 +1,6 @@
 # Janus Forecast · V17
 
-**Which model has made the most correct calls on the same games, at this decision time, against this market?** V17 answers that question separately for winners, spreads and totals. The owner starts the scientific production runs.
+**Which model has made the most correct calls on the same games, at this decision time, against this market?** V17 answers that question separately for winners, spreads and totals. The owner starts production by default and may explicitly delegate a particular run.
 
 [Five prompts to copy](short-prompts.md) · [Master directive](master.md) · [Evidence and deployment status](status.md) · [Acceptance checks](acceptance.md)
 
@@ -16,6 +16,16 @@
 
 Paste one short prompt into the corresponding project chat. The links lead to independent owners. NCAA infrastructure can be shared while each study owns its own fixtures, fits, choices, frozen issues, forecasts and publication receipt.
 
+## What the five projects share
+
+[How the caucus votes](caucus.md) · [What to test next](exchange.md) · [Candidate catalog](contracts/exchange.csv) · [Complete game coverage](coverage.md) · [Worker and cost rules](execution.md#workers-cost-and-launch)
+
+**Every project sends and receives research.** Use the shared catalog to identify a model, calibration, decision rule, blend or election worth testing. Refit it with local clocks, local identities and local held seasons. Record the result even if it fails. An idea from a different sport cannot displace the local leader without its own evidence.
+
+**Every final has a row.** Compare the incumbent, five selectable roles, direct alternatives, market, previous election and all three caucuses on the same question. Show how much of the schedule each comparison covers and where predictions or grades are missing. Results on 207 NFL games belong to the NFL snapshot alone.
+
+**Every release keeps its identity.** Use Cutback #53 for all palettes and icons. Porcelain is the default and reset. Meter one elapsed compute estimate per run and keep the $200 guard separate. The procedure is shared. The results, capabilities and deployed editions remain independently verified.
+
 ## Shared additions for the next run
 
 Use [V57 storage and recall](storage.md) with the [Game Center correction](dashboard.md#game-center-identity-and-team-history). The scientific edition remains V17. Use [one project layout](storage.md#one-project-layout) below `~/Janus/`. After cleanup, [refresh the latest verified feature data](storage.md#incremental-feature-refresh) before research. Maintain one current entry per feature. Retain fast, local, time-specific views of all generations through shared data and indexes. The [feature access checks](storage.md#local-feature-access) apply before releasing a redundant copy. Start with the oldest eligible closed generations and retain [search coverage](frontier.md#feature-search-coverage) across storage changes. Each short prompt invokes its updated owner guide. The full additions can also be copied from [NFL](nfl/supplement.md), [FBS](fbs/supplement.md), [NBA](nba/supplement.md), [NCAA men](ncaam/supplement.md) or [NCAA women](ncaaw/supplement.md).
@@ -25,7 +35,7 @@ Use [V57 storage and recall](storage.md) with the [Game Center correction](dashb
 - **Ten distinct times** cover T−5d, T−2d, T−1d, T−2h, T−1h, T−45m, T−30m, T−15m, T−10m and T−5m. One selector per time. The closest historical pregame observation carries its real timestamp. Only information available by the deadline can support an on-time claim.
 - **Four venues** cover Kalshi, Polymarket US, DraftKings Sportsbook and FanDuel Sportsbook. Use The Odds API for the regular sportsbooks. Keep native contracts, controls, terms and denominators distinct.
 - **Five selectable policies** make their own supported picks. Every game, including future games, remains visible at every time. A preview retains its label until verification. A missed cutoff stays visible.
-- **[Accuracy priorities](accuracy-priorities.md)** apply before every update. Spreads and totals each target 66.9% first, then 70%. Keep winner scores separate from milestones. Preserve common-row validation, selection exposure, earlier-only weekly decisions and independent forward results. Separate price analysis from model selection.
+- **[Accuracy priorities](accuracy-priorities.md)** apply before every update. For each of spreads and totals, track 66.9%, then 70%, then 75%. Keep winner scores separate from milestones. Preserve common-row validation, selection exposure, earlier-only weekly decisions and independent forward results. Separate price analysis from model selection.
 - **Every invocation** delivers visual multicore progress, new or resumed research and a verified GitHub and website update. Preserve the last good edition if publication is partial.
 
 ## Read by task
@@ -36,6 +46,8 @@ Use [V57 storage and recall](storage.md) with the [Game Center correction](dashb
 | Select observations, line and side, including alternate strikes | [Markets and timing](markets.md) · [Machine-readable rules](contracts/policy.json) |
 | Reconcile schedules and repair one-hour and five-day gaps | [Coverage](coverage.md) |
 | Rank five on matched rows and verify genuine forward decisions | [Model selection](models.md) |
+| Choose delegates, measure abstentions and compare three votes | [Caucus](caucus.md) · [NFL-specific history](nfl/caucus.md) |
+| Register a receiving trial and return the outcome | [Exchange](exchange.md) · [Trial evidence](contracts/transfer-template.csv) |
 | Design, falsify and transfer a finite research batch | [Research plan](frontier.md) · [Trial template](contracts/trial-template.csv) |
 | Build the week, game, comparison, team and coverage views | [Dashboard and publishing](dashboard.md) |
 | Parallelize useful work, monitor the terminal and verify a release | [Execution](execution.md) · [Receipt template](contracts/receipt-template.json) |

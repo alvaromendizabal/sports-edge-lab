@@ -16,13 +16,17 @@ Test quarterback and offensive line continuity, snap-weighted availability, pres
 
 **Circa stays independent.** Use actual contest lines, published contest cutoff and grading rules. Rank eligible distinct games by P(cover) + 0.5 × P(push), break ties by stable fixture ID, select five where possible and report shortages. Preserve its own receipt, push half-credit, denominator and pending grades. Keep the T−5d and T−1d ranked forecast lists separate from Circa and from the five model roles.
 
+## Research shared with the other four projects
+
+Read the [shared catalog](../contracts/exchange.csv) and each owner’s latest report before registering work. Apply the [exchange procedure](../exchange.md) in both directions. For example, compare basketball probability calibration on NFL spread decisions and test availability fallbacks on cold starts. Refit using only NFL data available at each decision, preserve the original weekly election and never import another competition’s seats, thresholds or fitted parameters. Record matched gains, losses, abstentions and failed controls. Return evidence so the next owner can reproduce the design or explain why it does not apply.
+
 ## Model caucus
 
-Apply the [NFL caucus rules](caucus.md) on every run. Elect diverse delegates for each market from the verified training results. Show the popular vote, equal-family vote and validation points beside the published leader and control. Include actual participation, missing inputs, tied families and points cast. Flag low turnout without changing the recorded decision. A unanimous vote among a handful of delegates can still have weak support.
+Apply the [common election](../caucus.md) and the [NFL caucus rules](caucus.md) on every run. Elect diverse delegates for each market from the verified training results. Show the popular vote, equal-family vote and validation points beside the published leader and control. Include actual participation, missing inputs, tied families and points cast. Flag low turnout without changing the recorded decision. A unanimous vote among a handful of delegates can still have weak support.
 
 Keep the caucus exploratory until independent qualification. Publish spread and total correct counts and denominators on the same lines and cutoffs, separately for direct calls and the full matched replay with labeled control fallbacks. Preserve the original roster, weekly locks, Circa and every signed decision. Reconcile new seats, eligible votes and results with the previous election. Report unfinished work and the last verified election when a new one cannot be authenticated.
 
-Apply the [complete game ledger](caucus.md#the-complete-game-ledger) to every comparison. Freeze all 207 official finals through December 13, 2026 and append later finals by stable game ID. Keep one row per game even if neither side can be scored. Show matched grades, control fallbacks and gaps for each comparison. Keep the first 194 finals as a separate historical benchmark.
+Use [all 120 base opportunities per fixture](../coverage.md) before additional designs. Apply the [complete game ledger](caucus.md#the-complete-game-ledger) to every comparison. Freeze all 207 official finals through December 13, 2026 and append later finals by stable game ID. Keep one row per game even if neither side can be scored. Show matched grades, control fallbacks and gaps for each comparison. Keep the first 194 finals as a separate historical benchmark.
 
 ## Storage and Game Center additions
 
@@ -34,7 +38,7 @@ Keep every feature generation immediately usable locally through the shared data
 
 Never exclude a candidate because of storage. Register systematic feature combinations, recombinations and ablations across compatible generations. Validate chronologically with leakage controls and report [attempted versus possible coverage and gaps](../frontier.md#feature-search-coverage).
 
-For NFL, use only [Janus Cutback #53](../../../docs/nfl/v17/Janus-53-Cutback.svg) on every palette. This NFL rule supersedes the shared mark instructions. Default and reset to Porcelain with #183FAD on #F2F6FE. Use the same mark on desktop, mobile, icons, theme previews, GitHub and offline exports. Discard obsolete emblem preferences and links. Preserve both official team marks and provide each selectable model’s version-specific Team history on the live site, GitHub and offline edition.
+For NFL, use only [Janus Cutback #53](../../../docs/nfl/v17/Janus-53-Cutback.svg) on every palette. Default and reset to Porcelain with #183FAD on #F2F6FE. Use the same mark on desktop, mobile, icons, theme previews, GitHub and offline exports. Discard obsolete emblem preferences and links. Preserve both official team marks and provide each selectable model’s version-specific Team history on the live site, GitHub and offline edition.
 
 Keep the original weekly locks, flex-time versions, ties and postseason. Keep Circa’s five contest picks, actual contest lines, deadlines and push half-credit in their own ledger. Use “Before kickoff.” Keep the original V16 140/193 winner selectable under its original basis. Preserve the 648 historical elections and their matched controls.
 

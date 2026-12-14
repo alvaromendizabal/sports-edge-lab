@@ -2,6 +2,8 @@
 
 Use the [machine-readable contract](contracts/policy.json) and [clock and pricing reference](reference/README.md) in every sport. The schedule is independent of the offers.
 
+Before scoring a [caucus](caucus.md), top-five lineup or [transferred method](exchange.md), seal one common target and control per decision. Every competitor sees the identical event revision, period, orientation, line, price pair, product, settlement and evidence clock. A new question needs a new target ID. Leave a reasoned gap for any method whose original prediction cannot answer it. Preserve the official [game ledger](coverage.md) independent of the number of offers.
+
 ## One selector with ten times
 
 | Label | Key | Elapsed minutes to start |

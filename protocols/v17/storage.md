@@ -2,6 +2,8 @@
 
 This V57 storage policy applies to NFL, FBS, NBA, NCAA Division I men and NCAA Division I women. V17 still defines the scientific work, coverage, outcomes, production launch authority and publication gates. V57 identifies the storage rules. Applying these instructions does not by itself install a cleaner or make an existing reader capable of restoring a file.
 
+For [cross-project research](exchange.md), retain each project’s own immutable trial receipts, manifests, target keys, missingness ledger and ballot versions. Share an approved aggregate and reference. A similar method in another sport does not establish identical data, ownership or permission to release a copy. Protect both sides of every active dependency during cleanup. Keep private object paths and release artifacts out of the public exchange.
+
 ## One project layout
 
 Write new project work beneath `~/Janus/`. Use exactly one competition root per owner, named `nfl`, `fbs`, `nba`, `ncaam` or `ncaaw`. Do not create additional research folders at the home root. Keep each competition's data, authorization and scientific identities separate.

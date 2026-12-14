@@ -1,8 +1,8 @@
 # Janus Forecast · V17 master directive
 
-**Select for correct calls.** Give a reader the most accurate supported winner, spread side and total side for the game, market and time they choose. Measure each against a fixed control on the same opportunities. Read [Accuracy priorities](accuracy-priorities.md) before each run and update. Track spread and total accuracy independently at **66.9% first, then 70%**. Keep winner results available without milestone announcements. A shortfall, a loss to the market or an unavailable result belongs on the board.
+**Select for correct calls.** Give a reader the most accurate supported winner, spread side and total side for the game, market and time they choose. Measure each against a fixed control on the same opportunities. Read [Accuracy priorities](accuracy-priorities.md) before each run and update. Track spread and total accuracy independently at **66.9%, then 70%, then 75%**. Keep winner results available without milestone announcements. A shortfall, a loss to the market or an unavailable result belongs on the board.
 
-The owner starts every scientific production main. A project chat owns recovery, bounded development, qualification, deployment, verification and handoff. It must finish the supported work now and leave a runnable checkpoint. It may never start a production main under the name of a test.
+The owner starts each production main unless they explicitly delegate that particular run. A past authorization does not carry over to another sport or run. A project chat owns recovery, bounded development, qualification, deployment, verification and handoff. It must finish the supported work now and leave a runnable checkpoint. It may never start a production main under the name of a test.
 
 ## Authority and scope
 
@@ -14,9 +14,17 @@ Apply the [V57 storage rules](storage.md) before recovery, during execution and 
 
 Use the [common layout](storage.md#one-project-layout) under `~/Janus/` for all new work. Centralize each competition separately. After cleanup, [refresh features incrementally](storage.md#incremental-feature-refresh) before V17 research. Maintain one current entry per unique feature and fast local historical views by evidence clock. Preserve revisions, earlier decisions and original recovery generations. Require lossless widths, exact overlapping rows and causal equivalence for any extension. Apply the [feature access checks](storage.md#local-feature-access) before adopting compressed partitioned Parquet or releasing a redundant copy. Start with the oldest fully closed eligible generation, then break ties by recoverable physical space. Storage decisions must preserve every eligible candidate. Register [feature combinations, recombinations and ablations](frontier.md#feature-search-coverage) and report attempted versus possible coverage, gaps and limits.
 
-Use the [Game Center rules](dashboard.md#game-center-identity-and-team-history) in each release. The owner's palette correction takes precedence over older artwork instructions. Preserve the original koi geometry and recolor the displayed mark for every theme. Black Gold defaults to **gold koi on black**. Never tint either team mark.
+Use the [Game Center rules](dashboard.md#game-center-identity-and-team-history) in each release. Use only Cutback #53 for every mark and icon. Default and reset to **Porcelain** on all five hosts and their offline editions. Never tint either team mark.
 
-## Order of work on every invocation
+## One research process, five independent competitions
+
+Before registering a round, read new entries in the [shared exchange](exchange.md), each project’s latest authorized comparison and its failed studies. Rebuild compatible challengers locally. Compare each [caucus](caucus.md) with the incumbent and control on the same priced games, including direct calls, abstentions and fallbacks. Keep all official IDs in every panel. Report the explained difference between complete schedule coverage and gradeable rows.
+
+Publish a sanitized return to the exchange with the source, receiving trial, local validation evidence, decision and limitations. No project can inherit another’s grades or promotion. A study registered because of an observed current-season result stays exposed on that season. Keep recipients’ prospective tests independent.
+
+Use one [worker allocation and cost meter](execution.md#workers-cost-and-launch) per host and run. Show elapsed estimated compute at the verified instance rate on each update and keep the $200 guard separate. Keep research and release actions within the requested scope. An update to these instructions does not launch a main, refresh live picks or authorize spending.
+
+## Order of work on every research invocation
 
 1. **Identify the predecessor.** Read [recovery notes](status.md), the sport's V16 guide, the current site edition, GitHub main and open sport changes, the private production pointer, relocation receipts, failed launches, later committed partials and active leases. Authenticate manifests, part hashes, installed executable, scientific inputs and output identities. Record last production, newest qualified package, latest preparation and latest publication separately. Select by verified lineage and chronology. Resume a failed step under bounded qualification. Protect other projects and work in progress.
 2. **Account for the season.** Freeze an as-known official fixture manifest before joining markets. Refresh every completed game and all announced future dates, including postseason. Expand every fixture across ten horizons, four sources and three questions. Reconcile source events both ways. Publish the complete skeleton even when a market, date, lineup or model is absent. [Coverage and recovery](coverage.md)
