@@ -4,6 +4,8 @@
 
 [Five prompts to copy](short-prompts.md) · [Master directive](master.md) · [Evidence and deployment status](status.md) · [Acceptance checks](acceptance.md)
 
+[Build new features](features.md) · [Football](features.md#football-research) · [Basketball](features.md#basketball-research) · [What this model uses](features.md#what-this-model-uses)
+
 ## Choose the project
 
 | Competition | Authoritative directive | Short execution prompt | Official website |
