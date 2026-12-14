@@ -1,0 +1,166 @@
+{
+  "game": "2026_14_PIT_JAX",
+  "scope": "pregame research only",
+  "signed": false,
+  "grade": null,
+  "source": "kalshi",
+  "n_finals": 206,
+  "last_included_kickoff": "2026-12-13T21:25:00Z",
+  "data_clock": "2026-12-14T00:45:50Z",
+  "archived_quote": "2026-12-14T01:02:01.921Z",
+  "provider_observed": "2026-12-14T01:02:27.565297Z",
+  "kickoff": "2026-12-15T01:15:00Z",
+  "rechecked": "2026-12-14T01:49:59.541180Z",
+  "thresholds": {
+    "home_margin": 6.5,
+    "total": 37.5
+  },
+  "fields": [
+    "setting",
+    "home_minus_away",
+    "total"
+  ],
+  "laws": [
+    [
+      "rolling235_s1_d1_normal",
+      5.564626641218489,
+      42.40542231576834
+    ],
+    [
+      "rolling235_s1_d1_huber",
+      5.556358028301872,
+      42.40793132087548
+    ],
+    [
+      "rolling235_s1_d2_normal",
+      3.9836010066904457,
+      41.70576767893702
+    ],
+    [
+      "rolling235_s1_d2_huber",
+      3.9798889527548837,
+      41.69077713432016
+    ],
+    [
+      "rolling235_s2_d1_normal",
+      6.126540456752586,
+      44.468809000783416
+    ],
+    [
+      "rolling235_s2_d1_huber",
+      6.121425828004938,
+      44.47138746207021
+    ],
+    [
+      "rolling235_s2_d2_normal",
+      5.2222898648125735,
+      43.71296224514406
+    ],
+    [
+      "rolling235_s2_d2_huber",
+      5.2357650992190905,
+      43.69378971432984
+    ],
+    [
+      "rolling235_s3_d1_normal",
+      6.211324473676935,
+      42.1662734767996
+    ],
+    [
+      "rolling235_s3_d1_huber",
+      6.1961542101936296,
+      42.17715564115271
+    ],
+    [
+      "rolling235_s3_d2_normal",
+      4.219820469266683,
+      40.77121143167459
+    ],
+    [
+      "rolling235_s3_d2_huber",
+      4.221144212238414,
+      40.75417006887979
+    ]
+  ],
+  "mean": {
+    "home_minus_away": 5.219911603594212,
+    "total": 42.535471457561265,
+    "home_points": 23.87769153057774,
+    "away_points": 18.657779926983526,
+    "margin_minus_hurdle": -1.2800883964057883,
+    "total_minus_hurdle": 5.035471457561265,
+    "spread": "PIT +6.5",
+    "total_side": "Over 37.5"
+  },
+  "counts": {
+    "PIT +6.5": 12,
+    "JAX -6.5": 0,
+    "Over 37.5": 12,
+    "Under 37.5": 0
+  },
+  "sha256": {
+    "season.json": "9b70f35c14bf93f51a6ac56ef83a5f2ef4ba17feb0923e20ab25caebad40dbee",
+    "books.json": "516de0d36d349e60ae2d99bd9031dbc7a0aac28c4d50973446ee31f05197df0f",
+    "provider.json": "4db26dc66f717b3ea7cd5363b944d6373edece6047a8e4fe5eb0df659ab0e2d4",
+    "dynamic235.py": "e62cac19a5b28aba4062e5619d716aad467eb0f5d0592608f565b6b0f05f4a06",
+    "rolling235.py": "bafedf11202c257abf2d12a815bf389a738d8f69858b4d42428a8dbeaa7eec39",
+    "prior_training_release": "b86d27c9abd1ccc4a6f7bacda79f67c86a1fc749a00bc569eb66e0268e70be04"
+  },
+  "error_summary": {
+    "2024": {
+      "spread": {
+        "n": 254,
+        "mean_absolute_error": 10.04170324267849,
+        "median_absolute_error": 7.627664620498945,
+        "p80_absolute_error": 16.943603379561733,
+        "mean_signed_error": 0.5385936818961401
+      },
+      "total": {
+        "n": 254,
+        "mean_absolute_error": 10.007015039620384,
+        "median_absolute_error": 8.267511208966702,
+        "p80_absolute_error": 15.63461886498171,
+        "mean_signed_error": 0.8183326796534646
+      }
+    },
+    "2025": {
+      "spread": {
+        "n": 254,
+        "mean_absolute_error": 10.354965717122733,
+        "median_absolute_error": 8.317310351641288,
+        "p80_absolute_error": 17.200596811128342,
+        "mean_signed_error": -0.20479731472363577
+      },
+      "total": {
+        "n": 254,
+        "mean_absolute_error": 10.562689184615701,
+        "median_absolute_error": 8.613315556422364,
+        "p80_absolute_error": 17.238186264231736,
+        "mean_signed_error": -0.22045333230317427
+      }
+    },
+    "pooled": {
+      "spread": {
+        "n": 508,
+        "mean_absolute_error": 10.198334479900614,
+        "median_absolute_error": 7.913577542746999,
+        "p80_absolute_error": 17.041580016569934,
+        "mean_signed_error": 0.16689818358625216
+      },
+      "total": {
+        "n": 508,
+        "mean_absolute_error": 10.284852112118042,
+        "median_absolute_error": 8.505932254493782,
+        "p80_absolute_error": 16.69708678549687,
+        "mean_signed_error": 0.298939673675145
+      }
+    }
+  },
+  "verification": "Unsigned pregame research. One game, one equal-weight model, 12 related settings. The one-day deadline had passed. No official issue, independent grade or contest change.",
+  "method": "Use Jacksonville minus Pittsburgh for spread and the sum for total. Hold +6.5 and 37.5 constant for the comparison. Grade only at the final score including overtime. Void an abandoned game. Compare the point forecast to the score, without rounding. Count the two markets separately. No abstention or re-election.",
+  "limits": "Historical errors are from regular-season weekly replays on the archived comparison cohort. They use only earlier weeks, with a minimum seven-day kickoff separation from the first game of each forecast week. Monday additionally incorporates completed same-week scores from the 206-game snapshot. Historical errors do not measure same-week accuracy, probability of winning or independent performance.",
+  "raw_screen_verified": true,
+  "raw_checkpoints_byte_identical": false,
+  "half_point_comparisons_identical": true,
+  "errors_csv_sha256": "7080090ab9cac4865f783f9d82308ca9a966b739e8ff349d26a1b8b650b9298f"
+}
