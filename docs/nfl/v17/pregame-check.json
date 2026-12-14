@@ -10,21 +10,21 @@
   "direct_exchange_updated": true,
   "clock": {
     "kalshi": {
-      "t": "2026-12-14T18:35:56.454Z",
-      "captured": "2026-12-14T18:35:56.454Z",
-      "calc": "2026-12-14T18:36:34.964030Z",
+      "t": "2026-12-14T19:53:19.469Z",
+      "captured": "2026-12-14T19:53:19.469Z",
+      "calc": "2026-12-14T19:56:43.093190Z",
       "kick": "2026-12-15T01:15:00.000Z"
     },
     "draftkings": {
-      "t": "2026-12-14T18:35:10Z",
-      "captured": "2026-12-14T18:35:51.081634Z",
-      "calc": "2026-12-14T18:36:34.963874Z",
+      "t": "2026-12-14T19:53:04Z",
+      "captured": "2026-12-14T19:53:14.304707Z",
+      "calc": "2026-12-14T19:56:43.093019Z",
       "kick": "2026-12-15T01:15:00.000Z"
     },
     "fanduel": {
-      "t": "2026-12-14T18:35:46Z",
-      "captured": "2026-12-14T18:35:51.081634Z",
-      "calc": "2026-12-14T18:36:34.963910Z",
+      "t": "2026-12-14T19:52:55Z",
+      "captured": "2026-12-14T19:53:14.304707Z",
+      "calc": "2026-12-14T19:56:43.093083Z",
       "kick": "2026-12-15T01:15:00.000Z"
     }
   },
@@ -39,8 +39,8 @@
           "1.89",
           "1.93"
         ],
-        "asof": "2026-12-14T18:35:10Z",
-        "observed": "2026-12-14T18:35:51.081634Z"
+        "asof": "2026-12-14T19:53:04Z",
+        "observed": "2026-12-14T19:53:14.304707Z"
       },
       "total": {
         "labels": [
@@ -51,8 +51,8 @@
           "1.88",
           "1.94"
         ],
-        "asof": "2026-12-14T18:35:10Z",
-        "observed": "2026-12-14T18:35:51.081634Z"
+        "asof": "2026-12-14T19:53:04Z",
+        "observed": "2026-12-14T19:53:14.304707Z"
       },
       "winner": {
         "labels": [
@@ -60,11 +60,11 @@
           "PIT"
         ],
         "gross": [
-          "1.35",
-          "3.32"
+          "1.36",
+          "3.26"
         ],
-        "asof": "2026-12-14T18:35:10Z",
-        "observed": "2026-12-14T18:35:51.081634Z"
+        "asof": "2026-12-14T19:53:04Z",
+        "observed": "2026-12-14T19:53:14.304707Z"
       }
     },
     "fanduel": {
@@ -77,8 +77,8 @@
           "1.87",
           "1.95"
         ],
-        "asof": "2026-12-14T18:35:46Z",
-        "observed": "2026-12-14T18:35:51.081634Z"
+        "asof": "2026-12-14T19:52:55Z",
+        "observed": "2026-12-14T19:53:14.304707Z"
       },
       "total": {
         "labels": [
@@ -89,8 +89,8 @@
           "1.91",
           "1.91"
         ],
-        "asof": "2026-12-14T18:35:46Z",
-        "observed": "2026-12-14T18:35:51.081634Z"
+        "asof": "2026-12-14T19:52:55Z",
+        "observed": "2026-12-14T19:53:14.304707Z"
       },
       "winner": {
         "labels": [
@@ -101,22 +101,22 @@
           "1.36",
           "3.25"
         ],
-        "asof": "2026-12-14T18:35:46Z",
-        "observed": "2026-12-14T18:35:51.081634Z"
+        "asof": "2026-12-14T19:52:55Z",
+        "observed": "2026-12-14T19:53:14.304707Z"
       }
     },
     "kalshi": {
       "spread": {
         "labels": [
-          "JAX -6.5",
-          "PIT +6.5"
+          "JAX -5.5",
+          "PIT +5.5"
         ],
         "gross": [
-          "2.08",
-          "1.89"
+          "1.92",
+          "2.04"
         ],
-        "asof": "2026-12-14T18:35:42Z",
-        "observed": "2026-12-14T18:35:51.081634Z"
+        "asof": "2026-12-14T19:53:03Z",
+        "observed": "2026-12-14T19:53:14.304707Z"
       },
       "total": {
         "labels": [
@@ -127,8 +127,8 @@
           "1.92",
           "2.04"
         ],
-        "asof": "2026-12-14T18:35:42Z",
-        "observed": "2026-12-14T18:35:51.081634Z"
+        "asof": "2026-12-14T19:53:03Z",
+        "observed": "2026-12-14T19:53:14.304707Z"
       },
       "winner": {
         "labels": [
@@ -139,22 +139,22 @@
           "1.41",
           "3.33"
         ],
-        "asof": "2026-12-14T18:35:42Z",
-        "observed": "2026-12-14T18:35:51.081634Z"
+        "asof": "2026-12-14T19:53:03Z",
+        "observed": "2026-12-14T19:53:14.304707Z"
       }
     },
     "polymarket_us": {
       "spread": {
         "labels": [
-          "JAX -6.5",
-          "PIT +6.5"
+          "JAX -5.5",
+          "PIT +5.5"
         ],
         "gross": [
-          "2.08",
-          "1.9"
+          "1.92",
+          "2.06"
         ],
-        "asof": "2026-12-14T18:35:15Z",
-        "observed": "2026-12-14T18:35:51.081634Z"
+        "asof": "2026-12-14T19:53:00Z",
+        "observed": "2026-12-14T19:53:14.304707Z"
       },
       "total": {
         "labels": [
@@ -165,8 +165,8 @@
           "1.96",
           "2.02"
         ],
-        "asof": "2026-12-14T18:35:15Z",
-        "observed": "2026-12-14T18:35:51.081634Z"
+        "asof": "2026-12-14T19:53:00Z",
+        "observed": "2026-12-14T19:53:14.304707Z"
       },
       "winner": {
         "labels": [
@@ -177,20 +177,470 @@
           "1.42",
           "3.36"
         ],
-        "asof": "2026-12-14T18:35:46Z",
-        "observed": "2026-12-14T18:35:51.081634Z"
+        "asof": "2026-12-14T19:52:57Z",
+        "observed": "2026-12-14T19:53:14.304707Z"
       }
     }
   },
   "provider_price_changes": 3,
-  "provider_line_changes": 1,
-  "coverage": 414,
+  "provider_line_changes": 2,
+  "coverage": 364,
   "slots": 500,
-  "leaders": 81,
+  "leaders": 71,
   "matched_pick_changes": 0,
   "signed": 0,
   "graded": 0,
   "missing": [
+    [
+      "2026_14_PIT_JAX",
+      "kalshi",
+      "spread",
+      "native",
+      "T5D",
+      1,
+      "NFL-V17-8238885ed6"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "kalshi",
+      "spread",
+      "native",
+      "T5D",
+      2,
+      "NFL-V17-d23cdd5cd9"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "kalshi",
+      "spread",
+      "native",
+      "T5D",
+      3,
+      "NFL215-98e2159e8882a32a"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "kalshi",
+      "spread",
+      "native",
+      "T5D",
+      4,
+      "NFL-V17-ac5344ef53"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "kalshi",
+      "spread",
+      "native",
+      "T5D",
+      5,
+      "NFL215-3a1a3d76115f8d82"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "kalshi",
+      "spread",
+      "native",
+      "T2D",
+      1,
+      "NFL215-3ac2f4e92784f621"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "kalshi",
+      "spread",
+      "native",
+      "T2D",
+      2,
+      "NFL215-02b93dd0f2348b1b"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "kalshi",
+      "spread",
+      "native",
+      "T2D",
+      3,
+      "NFL215-6ba7d6efa8ec061d"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "kalshi",
+      "spread",
+      "native",
+      "T2D",
+      4,
+      "NFL215-f019403f6356b676"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "kalshi",
+      "spread",
+      "native",
+      "T2D",
+      5,
+      "NFL215-5ff4f7bdcdedca04"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "kalshi",
+      "spread",
+      "native",
+      "T1D",
+      1,
+      "NFL215-1586db71e8df0abd"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "kalshi",
+      "spread",
+      "native",
+      "T1D",
+      2,
+      "NFL215-3ac2f4e92784f621"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "kalshi",
+      "spread",
+      "native",
+      "T1D",
+      3,
+      "NFL215-20411d2f0c97e752"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "kalshi",
+      "spread",
+      "native",
+      "T1D",
+      4,
+      "NFL215-6ba7d6efa8ec061d"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "kalshi",
+      "spread",
+      "native",
+      "T1D",
+      5,
+      "NFL215-f019403f6356b676"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "kalshi",
+      "spread",
+      "native",
+      "T2H",
+      1,
+      "NFL215-3ac2f4e92784f621"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "kalshi",
+      "spread",
+      "native",
+      "T2H",
+      2,
+      "NFL215-20411d2f0c97e752"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "kalshi",
+      "spread",
+      "native",
+      "T2H",
+      3,
+      "NFL215-58d9f8b1ad14043f"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "kalshi",
+      "spread",
+      "native",
+      "T2H",
+      4,
+      "NFL215-6ba7d6efa8ec061d"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "kalshi",
+      "spread",
+      "native",
+      "T2H",
+      5,
+      "NFL215-b59bd875a0d9e08f"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "kalshi",
+      "spread",
+      "native",
+      "T1H",
+      1,
+      "NFL215-3ac2f4e92784f621"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "kalshi",
+      "spread",
+      "native",
+      "T1H",
+      2,
+      "NFL215-20411d2f0c97e752"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "kalshi",
+      "spread",
+      "native",
+      "T1H",
+      3,
+      "NFL215-ef1a8fc317d21ed7"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "kalshi",
+      "spread",
+      "native",
+      "T1H",
+      4,
+      "NFL215-1586db71e8df0abd"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "kalshi",
+      "spread",
+      "native",
+      "T1H",
+      5,
+      "NFL215-6ba7d6efa8ec061d"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "kalshi",
+      "spread",
+      "native",
+      "T45M",
+      1,
+      "NFL215-ef1a8fc317d21ed7"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "kalshi",
+      "spread",
+      "native",
+      "T45M",
+      2,
+      "NFL215-3ac2f4e92784f621"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "kalshi",
+      "spread",
+      "native",
+      "T45M",
+      3,
+      "NFL215-20411d2f0c97e752"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "kalshi",
+      "spread",
+      "native",
+      "T45M",
+      4,
+      "NFL215-1586db71e8df0abd"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "kalshi",
+      "spread",
+      "native",
+      "T45M",
+      5,
+      "NFL215-4baa50364645870f"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "kalshi",
+      "spread",
+      "native",
+      "T30M",
+      1,
+      "NFL215-3ac2f4e92784f621"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "kalshi",
+      "spread",
+      "native",
+      "T30M",
+      2,
+      "NFL215-20411d2f0c97e752"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "kalshi",
+      "spread",
+      "native",
+      "T30M",
+      3,
+      "NFL215-ef1a8fc317d21ed7"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "kalshi",
+      "spread",
+      "native",
+      "T30M",
+      4,
+      "NFL215-1586db71e8df0abd"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "kalshi",
+      "spread",
+      "native",
+      "T30M",
+      5,
+      "NFL215-877060979c4304a0"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "kalshi",
+      "spread",
+      "native",
+      "T15M",
+      1,
+      "NFL215-ef1a8fc317d21ed7"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "kalshi",
+      "spread",
+      "native",
+      "T15M",
+      2,
+      "NFL215-3ac2f4e92784f621"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "kalshi",
+      "spread",
+      "native",
+      "T15M",
+      3,
+      "NFL215-20411d2f0c97e752"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "kalshi",
+      "spread",
+      "native",
+      "T15M",
+      4,
+      "NFL215-877060979c4304a0"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "kalshi",
+      "spread",
+      "native",
+      "T15M",
+      5,
+      "NFL215-98e2159e8882a32a"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "kalshi",
+      "spread",
+      "native",
+      "T10M",
+      1,
+      "NFL215-877060979c4304a0"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "kalshi",
+      "spread",
+      "native",
+      "T10M",
+      2,
+      "NFL215-3ac2f4e92784f621"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "kalshi",
+      "spread",
+      "native",
+      "T10M",
+      3,
+      "NFL215-20411d2f0c97e752"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "kalshi",
+      "spread",
+      "native",
+      "T10M",
+      4,
+      "NFL215-ef1a8fc317d21ed7"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "kalshi",
+      "spread",
+      "native",
+      "T10M",
+      5,
+      "NFL215-98e2159e8882a32a"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "kalshi",
+      "spread",
+      "native",
+      "T5M",
+      1,
+      "NFL215-98e2159e8882a32a"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "kalshi",
+      "spread",
+      "native",
+      "T5M",
+      2,
+      "NFL215-ef1a8fc317d21ed7"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "kalshi",
+      "spread",
+      "native",
+      "T5M",
+      3,
+      "NFL215-81cc5686323fb695"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "kalshi",
+      "spread",
+      "native",
+      "T5M",
+      4,
+      "NFL215-877060979c4304a0"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "kalshi",
+      "spread",
+      "native",
+      "T5M",
+      5,
+      "NFL215-20411d2f0c97e752"
+    ],
     [
       "2026_14_PIT_JAX",
       "kalshi",
@@ -967,33 +1417,33 @@
     ]
   ],
   "routes": {
-    "R246 archived calls at identical question": 165,
+    "R247 archived calls at identical question": 147,
     "R241 earlier calls restored on verified strike": 0
   },
-  "matched_picks": 414,
-  "distinct_calls": 165,
+  "matched_picks": 364,
+  "distinct_calls": 147,
   "changed_question_slots": 50,
   "changed_question_covered": 0,
   "change_in_question": [
     {
-      "source": "fanduel",
+      "source": "kalshi",
       "market": "spread",
       "prior": "JAX -6.5",
       "new": "JAX -5.5"
     }
   ],
   "by_time": {
-    "after cutoff": 127,
-    "early preview": 287
+    "after cutoff": 112,
+    "early preview": 252
   },
   "prior_edition": {
-    "monday-prices-0958.json": "2eabdd86387e3d1169850f92ab8cff4ca88aca5b5befba7228d73b6fd5efceff",
-    "monday-0958.csv": "0ea68b9696ed18b637cd6393f4dbc9f92a2f2a4684823b677c3b98155dbf271f",
-    "monday-votes-0958.json": "c157ff9fa96979db8d852b004fb7b1f1e666c8352dcf45904483e31b8d1dfd19"
+    "monday-prices-1035.json": "650a88a804070eb0f060f0aeec197809cc5b001481252f0d46c30ba967c6dce2",
+    "monday-1035.csv": "a925a3823bb4f7ef2c4ae6fa00ec9928a1e50914e6f767ba85c8f3741db1829c",
+    "monday-votes-1035.json": "c157ff9fa96979db8d852b004fb7b1f1e666c8352dcf45904483e31b8d1dfd19"
   },
   "notes": {
-    "kalshi": "Native listing observed at 2026-12-14T18:35:56.454Z. Page timer lag -0.5 s. The observation time is used. No trade time, executable depth, or complete strike menu is certified.",
-    "fanduel|spread": "Changed line, no identical saved decision"
+    "kalshi": "Native listing observed at 2026-12-14T19:53:19.469Z. Page timer lag 0.5 s. The observation time is used. No trade time, executable depth, or complete strike menu is certified.",
+    "kalshi|spread": "Changed line, no identical saved decision"
   },
   "method": "Original positions retain their archived decision at unchanged lines. The refresh pairs them with current observed prices. No new signed issue. Changed strikes require an exact earlier decision or are withheld.",
   "above_first_deadline": "The earlier price and preview remain in the prior record. A later refresh never earns credit for an earlier deadline.",
