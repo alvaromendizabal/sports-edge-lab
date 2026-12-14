@@ -1,0 +1,136 @@
+{
+  "schema": "janus.fbs.porcelain.public-presentation-change.v1",
+  "presentationDatePacific": "2026-12-14",
+  "sourceBaseCommit": "c36dee559887dd641162e4421a0fdbe49258d61b",
+  "scope": "FBS presentation only",
+  "rootSourceEdition": "V193",
+  "preparedSourceEdition": "V194",
+  "sciencePromotion": false,
+  "sourceDataSha256": "d4771e6e73e18017607ee51a750766e5757329b483fa8ec73f9ea3dc1250fc90",
+  "preparedSourceDataSha256": "af30ef08ec085643c9c72b12c3153fd07160c8cbd345d61a5fb3e1116c81ea85",
+  "scientificProgramsAndSourceIdentitiesUnchanged": true,
+  "previousOfflinePartsAndManifestsUnchanged": true,
+  "preparedTransportAlignment": [
+    {
+      "path": "docs/fbs/v17/editions/v194-prepared-20261212/index.html",
+      "field": "remoteEditionBaseURL",
+      "value": "https://raw.githubusercontent.com/alvaromendizabal/sports-edge-lab/4d33a338c5bcf2344e0eb724482a1ed173645a5d/docs/fbs/v17/editions/v194-prepared-20261212/",
+      "reason": "Carry forward the existing hosted prepared-view public asset fallback; scientific source identities and clocks are unchanged."
+    }
+  ],
+  "defaultTheme": {
+    "id": "porcelain",
+    "name": "Porcelain",
+    "background": "#F2F6FE",
+    "accent": "#183FAD"
+  },
+  "themeCount": 63,
+  "original50ThemesPreserved": true,
+  "modern12ThemesPreserved": true,
+  "markSha256": "ffb8adef61b7465bfde5792cd8572f60edae55c8a09ec5cc3bb18f533d507e91",
+  "offlineArchive": {
+    "bytes": 86418740,
+    "filename": "Janus-FBS-V193-Porcelain-20261214.zip",
+    "sha256": "d2da741331d6fbae1fe8aa545d1eb356dd3d953ac6b0c9b9d3217c0ce95797ca"
+  },
+  "offlineResourcesVerified": 747,
+  "offlineResourceDecodedBytes": 87841349,
+  "checks": [
+    {
+      "suite": "porcelain-theme",
+      "cases": 13,
+      "status": "PASS"
+    },
+    {
+      "suite": "porcelain-offline-local-streaming",
+      "cases": 7,
+      "status": "PASS"
+    },
+    {
+      "suite": "own-call-counts",
+      "pages": 2,
+      "cases": 14,
+      "status": "PASS"
+    },
+    {
+      "suite": "model-mode-isolation",
+      "pages": 2,
+      "cases": 32,
+      "status": "PASS"
+    },
+    {
+      "suite": "public-timeout-retry",
+      "pages": 2,
+      "cases": 20,
+      "status": "PASS"
+    }
+  ],
+  "newBrowserVerificationClaimed": false,
+  "newPublicHostVerificationClaimed": false,
+  "newScientificPerformanceClaimed": false,
+  "presentationFiles": [
+    {
+      "path": "docs/fbs/v17/assets/Janus-Themes.json",
+      "bytes": 59608,
+      "sha256": "54553b5652128512e7e49159c2b4f90d527c406281c196011810b4d1e659e6e2",
+      "hostedBytes": 59608,
+      "hostedSha256": "54553b5652128512e7e49159c2b4f90d527c406281c196011810b4d1e659e6e2",
+      "hostedByteIdentical": true,
+      "differenceFromHosted": null
+    },
+    {
+      "path": "docs/fbs/v17/editions/v194-prepared-20261212/index.html",
+      "bytes": 1261906,
+      "sha256": "3c808c4a667dc6ec72b0bce368c3fa83841dce5ac78feb790b350a973a32f06e",
+      "hostedBytes": 1261912,
+      "hostedSha256": "7e38b5dfbbc8e625b2ffb4e7a93a2126be996d54b55b1b0ed073e2a7af9959bf",
+      "hostedByteIdentical": false,
+      "differenceFromHosted": "Three empty-line indentations removed; six ASCII spaces only."
+    },
+    {
+      "path": "docs/fbs/v17/index.html",
+      "bytes": 1249058,
+      "sha256": "972e154de242b4bc876434705cb0f2ed9ed0d1651e321608947798a730f954f2",
+      "hostedBytes": 1249064,
+      "hostedSha256": "73160bb85d79160f5492e961e51368c9c4025a4daa641857cc74c476c9d00077",
+      "hostedByteIdentical": false,
+      "differenceFromHosted": "Three empty-line indentations removed; six ASCII spaces only."
+    },
+    {
+      "path": "docs/fbs/v17/offline/porcelain-20261214/README.md",
+      "bytes": 1513,
+      "sha256": "b739f9f283fb82a47f7147ee9f702a170a94c2013bc44beb8b77708c26e92b58",
+      "hostedBytes": 1513,
+      "hostedSha256": "b739f9f283fb82a47f7147ee9f702a170a94c2013bc44beb8b77708c26e92b58",
+      "hostedByteIdentical": true,
+      "differenceFromHosted": null
+    },
+    {
+      "path": "docs/fbs/v17/offline/porcelain-20261214/index.html",
+      "bytes": 23845,
+      "sha256": "1c3e1c0db4bf96dde063636b20b5c1cd480f264f3720440b05f8ced92cb7eaf7",
+      "hostedBytes": 23845,
+      "hostedSha256": "1c3e1c0db4bf96dde063636b20b5c1cd480f264f3720440b05f8ced92cb7eaf7",
+      "hostedByteIdentical": true,
+      "differenceFromHosted": null
+    },
+    {
+      "path": "docs/fbs/v17/offline/porcelain-20261214/manifest.json",
+      "bytes": 4763,
+      "sha256": "68cfe77f310fe0abf4649d71cb168d08deca489be47e15d223560e8b6f2ab822",
+      "hostedBytes": 4763,
+      "hostedSha256": "68cfe77f310fe0abf4649d71cb168d08deca489be47e15d223560e8b6f2ab822",
+      "hostedByteIdentical": true,
+      "differenceFromHosted": null
+    },
+    {
+      "path": "docs/fbs/v17/offline/porcelain-20261214/patch-86bede0dc3fff88a8135d4dfcebcc780019095a5588c790b98d5837dfb5e9c3b.bin",
+      "bytes": 304786,
+      "sha256": "86bede0dc3fff88a8135d4dfcebcc780019095a5588c790b98d5837dfb5e9c3b",
+      "hostedBytes": 304786,
+      "hostedSha256": "86bede0dc3fff88a8135d4dfcebcc780019095a5588c790b98d5837dfb5e9c3b",
+      "hostedByteIdentical": true,
+      "differenceFromHosted": null
+    }
+  ]
+}

@@ -72,7 +72,8 @@ def reviewed_v17_identity(name, identity):
     # This is an exact-blob exception, never permission for a new extension.
     require(isinstance(name, str) and re.fullmatch(
         r"docs/fbs/v17/(?:assets/fbs-(?:data|part|replay)-[0-9a-f]{64}\.bin|"
-        r"offline/game-center-v193-r[0-9]+-[0-9a-f]{12}\.zip)", name),
+        r"offline/game-center-v193-r[0-9]+-[0-9a-f]{12}\.zip|"
+        r"offline/porcelain-20261214/patch-[0-9a-f]{64}\.bin)", name),
         "reviewed V17 asset escaped its finite public scope")
     require(type(identity) is dict and set(identity) == {"git_blob_sha1", "bytes"} and
             isinstance(identity["git_blob_sha1"], str) and
