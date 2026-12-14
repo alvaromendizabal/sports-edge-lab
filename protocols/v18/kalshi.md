@@ -26,6 +26,10 @@ NFL validation requires 285 games and 8,550 Kalshi questions. The original 207 e
 4. Check eligible native Kalshi archives independently for historical bids and asks, ticker lifecycle, active menus, withdrawals, fees, precision and depth. Only a coherent executable pair from the same contract and instant qualifies under [the pricing rules](markets.md). Do not infer quotes from trades, candle ranges, midpoints, final prices, opposite team contracts or other venues. Do not stitch sources or carry a withdrawn offer forward.
 5. Before the next stage, archive the dated grid, source manifests, query receipts, unresolved IDs, last cursors, quota costs and hashes under the [private storage rules](storage.md). Retain both raw and normalized history. Report quota or access limits and the next distinct recovery action. Never publish licensed payloads.
 
+## Preserve the model inputs
+
+[Use the actual line and both quoted payouts as model inputs](line-inputs.md) in training and at inference. Reprice every supported target at its cutoff. Test price-free, line-only, paired-price, movement and interaction variants chronologically. Report gaps in historical training prices separately.
+
 ## Report what was actually found
 
 For each sport, season, cohort, market and cutoff show expected, due, pending, excluded, covered and unresolved counts. Reconcile the IDs as well as totals. Split native-only, provider-only and independently verified overlaps. Count each supported question once. Show timing and source quality separately.

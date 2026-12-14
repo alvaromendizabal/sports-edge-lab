@@ -2,6 +2,8 @@
 
 **[Kalshi coverage first](kalshi.md).** Before training or selection, recover winner, spread and total prices for every game at all ten cutoffs in 2025–26 validation and 2026–27 testing. Archive both ledgers and report gaps separately. Keep all four venues. Never select on test data. NFL validation covers 285 games including 13 postseason games. Keep the 207 exposed test finals separate and append new finals.
 
+[Use the actual line and both quoted payouts as model inputs](line-inputs.md) in training and at inference. Reprice every supported target at its cutoff. Test price-free, line-only, paired-price, movement and interaction variants chronologically. Report gaps in historical training prices separately.
+
 [Season rules](seasons.md) · Train on 2020–21 through 2024–25. Validate on 2025–26 only. Freeze before testing on 2026–27. Football uses the starting year. No refit on validation or test.
 
 Apply the same full-season check separately to NFL, FBS, NBA, NCAA Division I men and NCAA Division I women. Start each edition with the official schedule and results known at a recorded UTC time. Pin their source revisions and reconcile additions, removals, changed starts and corrected results to the preceding edition. Preserve the original edition and its denominator. Never derive the game list from prices, grades, ballots or available features.
