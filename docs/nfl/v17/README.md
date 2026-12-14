@@ -1,24 +1,28 @@
 # Janus Forecast · NFL 2026 · V17
 
-## December 13 · Five spreads each and Monday update
+## December 13 · Model suite and corrected Week 14 ballots
 
-[Week 14 results](https://nfl.janusforecast.com/#tab=sunday) · [Card and caucus review](week14-cards.md) · [Frozen five-model votes](frozen-vote.csv) · [Repricing](cached-cutoffs.md) · [New model tests](nested-methods.md) · [Coverage](season-census.md)
+[Week 14](https://nfl.janusforecast.com/#tab=sunday) · [Game desk](https://nfl.janusforecast.com/#tab=desk) · [Top five](https://nfl.janusforecast.com/#tab=records) · [Coverage](season-census.md) · [Offline edition](https://nfl.janusforecast.com/Janus-NFL-V17.html)
 
-**Janus 3–2, J-Mac 2–3.** Two games overlapped. The retrospective family caucus went 3–2 on the Janus games. On the four FOX games with a qualifying ballot both J-Mac and the caucus went 1–3. Cincinnati, his other winner, had no qualifying vote. These rankings are separate from the earlier mixed nine and the five Circa projections. No private messages, transactions or unpublished data are included.
+### What changed on the five-pick cards?
+
+Janus’s five ranked spreads finished **3–2** and J-Mac’s five sides finished **2–3**. The earlier comparison admitted 365 delegates per covered game that lacked weekly market inputs. After checking the values and presence flags, 287 qualified. On Indianapolis at Philadelphia, 150 delegates picked the Colts and 137 picked the Eagles. Philadelphia won the family vote 7–6 with one tie and led in validation points. The Colts covered.
+
+The [corrected replay](week14-cards.md) went 3–2 by popular vote and 2–3 under both equal-family and validation weighting. All three went 1–3 on the four comparable FOX games. None qualified for Cincinnati. These corrections preserve the original card grades, 648 earlier weekly elections and the independent Circa ledger. The earlier [cards](week14-cards-v240.csv) and [ballots](week14-ballots-v240.csv) remain available for comparison.
+
+### Eight model families
+
+The [nonlinear qualification](q241-methods.md) completed all 2,824 planned checkpoints with no failures. Eight families each tested 22 of 1,023 feature subsets. The sweep completed 14,080 ordinary annual fits, 40 shuffled controls and 48 ensemble comparisons. The [validation table](suite-validation.csv) gives both annual counts and their equally weighted average. The separate [family audit](family-coverage.md) lists the older full searches and remaining work.
+
+The new [matched replay](q241-paired.md) includes [960 comparisons](q241-paired.csv) across all ten cutoffs, three venues and two timing rules. None beat the corresponding published leader. Of 184,440 historical decisions, 154,224 had direct predictions and 30,216 required the market control. These are repeated questions about the same games.
+
+### Ten deadlines
+
+The [matched replay](quorum-methods.md) tested 74,100 game, market, venue and timing combinations before filtering, including closest and by-deadline observations. The earlier five-model majority held at 128/194 spreads at one hour and 132/194 totals at five minutes. On a separate five-minute spread panel the direct vote scored 136/194, or 135/194 after refitting and checking inputs. On five-minute totals the stricter direct rule scored 131/194. All 194 decisions were calculated retrospectively. No gain survived correction for all 2,545 comparisons. No independent threshold is claimed.
 
 ### Monday night
 
-Prices for Pittsburgh at Jacksonville were observed at 7:58–7:59 PM Pacific and the preview was calculated at 8:00 PM. Two of twelve main price pairs changed since the [6:46 PM calculation](monday-1846.csv). No main lines or matched picks changed. All five leading Kalshi calls at the featured cutoffs still favor Jacksonville, Jacksonville −6.5 and Under 37.5. The earlier family vote disagrees on the total. Full [price and calculation times](pregame-prices.csv) cover 499 of 500 previews. The fifth opposing-team YES policy at T−1d has no eligible pick. The 149 late and 350 early previews remain unsigned.
-
-### Five models versus first rank
-
-The Kalshi spread majority at T−1h scored 128/194 against the first model’s 124/194. The T−5m total majority scored 132/194 against 128/194. Both comparisons used the same lines and retained 14 fallback games each. The updated timing check gives 128/194 for spread and 133/197 for total. Twelve additional spreads and nine totals missed the deadline. The rank-one models were selected after season results were known. Neither paired improvement establishes superior forward performance. We retained the published ranks, earlier weekly elections and original forecasts.
-
-### Research and limits
-
-The new election study trained 245,520 annual models plus 240 shuffled controls using four workers. The 1,023 nonempty input combinations per family were limited to three families in this round. On 60 matched panels the new primary policy never beat the first-ranked model. The full cross-family search remains incomplete. The standings use the original stored decisions where local refitting differed. No new signed grades were added.
-
-
+At 8:18–8:19 PM Pacific we checked Pittsburgh at Jacksonville. The 8:20 PM preview has all 100 leaders and 499 of 500 slots. One provider price changed from the [8 PM archive](monday-2000.csv). Polymarket US moved Jacksonville −6.5 from 2.06 to 2.04. No main line or supported pick changed. At the featured cutoffs all five models chose Jacksonville, Jacksonville −6.5 and Under 37.5. The earlier family vote chose Over 37.5. Of the supported slots, 350 are early and 149 missed their deadline. No preview earned independent credit. The Buffalo at Green Bay pregame snapshot remains frozen.
 
 ## Previous review at 6:46 PM Pacific
 

@@ -1,11 +1,11 @@
-card,position,game,card_pick,caucus_pick,families_home,families_away,tied_families,missing_families,delegates_home,delegates_away,home_points,away_points,eligible_delegates,available_families,signed_forward,away_score,home_score,card_grade,caucus_grade
-Janus,1,2026_14_IND_PHI,IND +3,IND +3,4,11,0,3,220,432,2250,6640,652,15,0,27,0,W,W
-Janus,2,2026_14_LAC_LV,LV -3,LAC +3,4,11,0,3,238,414,2347,6543,652,15,0,41,18,L,W
-Janus,3,2026_14_CHI_MIA,MIA +15.5,MIA +15.5,14,1,0,3,611,41,8346,544,652,15,0,29,23,W,W
-Janus,4,2026_14_DEN_NYJ,DEN -3,DEN -3,4,11,0,3,294,358,2320,6570,652,15,0,24,22,L,L
-Janus,5,2026_14_NO_CAR,CAR -5.5,NO +5.5,7,8,0,3,280,372,3950,4940,652,15,0,35,52,W,L
-FOX,1,2026_14_KC_CIN,CIN +2.5,No call,0,0,0,18,0,0,0,0,0,0,0,20,30,W,NA
-FOX,2,2026_14_DEN_NYJ,NYJ +2.5,DEN -2.5,4,11,0,3,264,388,2320,6570,652,15,0,24,22,W,L
-FOX,3,2026_14_ATL_CLE,ATL +3.5,ATL +3.5,1,14,0,3,103,549,544,8346,652,15,0,13,27,L,L
-FOX,4,2026_14_LA_SF,LA +6.5,LA +6.5,1,14,0,3,100,552,544,8346,652,15,0,12,27,L,L
-FOX,5,2026_14_LAC_LV,LV -3,LAC +3,4,11,0,3,238,414,2347,6543,652,15,0,41,18,L,W
+card,position,game,card_pick,caucus_pick,families_home,families_away,tied_families,missing_families,delegates_home,delegates_away,home_points,away_points,eligible_delegates,available_families,signed_forward,equal_pick,popular_pick,weighted_pick,away_score,home_score,card_grade,caucus_grade,equal_grade,popular_grade,weighted_grade
+Janus,1,2026_14_IND_PHI,IND +3,PHI -3,7,6,1,4,137,150,4273,3407,287,13,0,PHI -3,IND +3,PHI -3,27,0,W,L,L,W,L
+Janus,2,2026_14_LAC_LV,LV -3,LAC +3,5,9,0,4,117,170,2840,5506,287,14,0,LAC +3,LAC +3,LAC +3,41,18,L,W,W,W,W
+Janus,3,2026_14_CHI_MIA,MIA +15.5,MIA +15.5,14,0,0,4,272,15,8346,0,287,14,0,MIA +15.5,MIA +15.5,MIA +15.5,29,23,W,W,W,W,W
+Janus,4,2026_14_DEN_NYJ,DEN -3,DEN -3,2,11,1,4,93,194,1086,6567,287,13,0,DEN -3,DEN -3,DEN -3,24,22,L,L,L,L,L
+Janus,5,2026_14_NO_CAR,CAR -5.5,NO +5.5,6,8,0,4,142,145,3406,4940,287,14,0,NO +5.5,NO +5.5,NO +5.5,35,52,W,L,L,L,L
+FOX,1,2026_14_KC_CIN,CIN +2.5,No call,0,0,0,18,0,0,0,0,0,0,0,No call,No call,No call,20,30,W,NA,NA,NA,NA
+FOX,2,2026_14_DEN_NYJ,NYJ +2.5,DEN -2.5,2,12,0,4,78,209,1086,7260,287,14,0,DEN -2.5,DEN -2.5,DEN -2.5,24,22,W,L,L,L,L
+FOX,3,2026_14_ATL_CLE,ATL +3.5,ATL +3.5,0,14,0,4,50,237,0,8346,287,14,0,ATL +3.5,ATL +3.5,ATL +3.5,13,27,L,L,L,L,L
+FOX,4,2026_14_LA_SF,LA +6.5,LA +6.5,0,14,0,4,53,234,0,8346,287,14,0,LA +6.5,LA +6.5,LA +6.5,12,27,L,L,L,L,L
+FOX,5,2026_14_LAC_LV,LV -3,LAC +3,5,9,0,4,117,170,2840,5506,287,14,0,LAC +3,LAC +3,LAC +3,41,18,L,W,W,W,W

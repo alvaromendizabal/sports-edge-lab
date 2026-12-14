@@ -1,0 +1,124 @@
+release,unit,method,valid_masks,completed_masks,ordinary_configurations,origins,heads,ordinary_fit_units,control_fit_units,additional_backup_fits,missing_configurations,note,scheduled_masks,scheduled_configurations,ordinary_configurations_outside_schedule,configs_in_repaired_packs
+R221,Joint annual score fit,XGBoost,1023,1023,16368,5,2,81840,20,0,0,"Four settings, two recency rules and two target styles. Outputs are home margin and total.",1023,16368,0,0
+R221,Joint annual score fit,LightGBM,1023,1023,16368,5,2,81840,20,0,0,"Four settings, two recency rules and two target styles. Outputs are home margin and total.",1023,16368,0,0
+R221,Joint annual score fit,CatBoost,1023,1023,16368,5,2,81840,20,0,0,"Four settings, two recency rules and two target styles. Outputs are home margin and total.",1023,16368,0,0
+R221,Joint annual score fit,TensorFlow,1023,1023,16368,5,2,81840,20,0,0,"Four settings, two recency rules and two target styles. Outputs are home margin and total.",1023,16368,0,0
+R221,Joint annual score fit,PyTorch,1023,1023,16368,5,2,81840,20,0,0,"Four settings, two recency rules and two target styles. Outputs are home margin and total.",1023,16368,0,0
+R221,Joint annual score fit,Ridge,1023,1023,16368,5,2,81840,20,0,0,"Four settings, two recency rules and two target styles. Outputs are home margin and total.",1023,16368,0,0
+R221,Joint annual score fit,ExtraTrees,1023,1023,16368,5,2,81840,20,0,0,"Four settings, two recency rules and two target styles. Outputs are home margin and total.",1023,16368,0,0
+R221,Joint annual score fit,RandomForest,1023,1023,16368,5,2,81840,20,0,0,"Four settings, two recency rules and two target styles. Outputs are home margin and total.",1023,16368,0,0
+R221,generic classification,AdaBoostClassifier,1023,1023,1023,5,3,15345,0,0,0,Per-market fits. Classifiers require the archived strike.,1023,1023,0,0
+R221,generic regression,AdaBoostRegressor,1023,1023,1023,5,2,5115,0,0,0,Paired team score fit.,1023,1023,0,0
+R221,generic classification,BaggingClassifier,1023,1023,1023,5,3,15345,0,0,0,Per-market fits. Classifiers require the archived strike.,1023,1023,0,182
+R221,generic regression,BaggingRegressor,1023,1023,1023,5,2,5115,0,0,0,Paired team score fit.,1023,1023,0,0
+R221,generic regression,BayesianRidge,1023,1023,1023,5,2,5115,0,0,0,Paired team score fit.,1023,1023,0,0
+R221,generic classification,BernoulliNB,1023,1023,1023,5,3,15345,0,0,0,Per-market fits. Classifiers require the archived strike.,1023,1023,0,0
+R221,generic classification,CalibratedClassifierCV,1023,1023,1023,4,3,12276,0,0,0,Per-market fits. Classifiers require the archived strike. 2022 has no inner calibration year.,1023,1023,0,0
+R221,generic classification,ComplementNB,1023,1023,1023,5,3,15345,0,0,0,Per-market fits. Classifiers require the archived strike.,1023,1023,0,0
+R221,generic classification,DecisionTreeClassifier,1023,1023,1023,5,3,15345,0,0,0,Per-market fits. Classifiers require the archived strike.,1023,1023,0,0
+R221,generic regression,DecisionTreeRegressor,1023,1023,1023,5,2,5115,0,0,0,Paired team score fit.,1023,1023,0,0
+R221,generic regression,ElasticNet,1023,1023,1023,5,2,5115,0,0,0,Paired team score fit.,1023,1023,0,0
+R221,generic classification,ExtraTreeClassifier,1023,1023,1023,5,3,15345,0,0,0,Per-market fits. Classifiers require the archived strike.,1023,1023,0,0
+R221,generic regression,ExtraTreeRegressor,1023,1023,1023,5,2,5115,0,0,0,Paired team score fit.,1023,1023,0,0
+R221,generic classification,ExtraTreesClassifier,1023,1023,1023,5,3,15345,0,0,0,Per-market fits. Classifiers require the archived strike.,1023,1023,0,0
+R221,generic regression,ExtraTreesRegressor,1023,1023,1023,5,2,5115,0,0,0,Paired team score fit.,1023,1023,0,0
+R221,generic classification,GaussianNB,1023,1023,1023,5,3,15345,0,0,0,Per-market fits. Classifiers require the archived strike.,1023,1023,0,0
+R221,generic classification,GradientBoostingClassifier,1023,1023,1023,5,3,15345,0,0,0,Per-market fits. Classifiers require the archived strike.,1023,1023,0,0
+R221,generic regression,GradientBoostingRegressor,1023,1023,1023,5,2,5115,0,0,0,Paired team score fit.,1023,1023,0,0
+R221,generic classification,HistGradientBoostingClassifier,1023,1023,1023,5,3,15345,0,0,0,Per-market fits. Classifiers require the archived strike.,1023,1023,0,182
+R221,generic regression,HistGradientBoostingRegressor,1023,1023,1023,5,2,5115,0,0,0,Paired team score fit.,1023,1023,0,0
+R221,generic regression,HuberRegressor,1023,1023,1023,5,2,5115,0,0,0,Paired team score fit.,1023,1023,0,0
+R221,generic classification,KNeighborsClassifier,1023,1023,1023,5,3,15345,0,0,0,Per-market fits. Classifiers require the archived strike.,1023,1023,0,182
+R221,generic regression,KNeighborsRegressor,1023,1023,1023,5,2,5115,0,0,0,Paired team score fit.,1023,1023,0,0
+R221,generic regression,KernelRidge,1023,1023,1023,5,2,5115,0,0,0,Paired team score fit.,1023,1023,0,0
+R221,generic classification,LinearDiscriminantAnalysis,1023,1023,1023,5,3,15345,0,0,0,Per-market fits. Classifiers require the archived strike.,1023,1023,0,182
+R221,generic classification,LogisticRegression,1023,1023,1023,5,3,15345,0,0,0,Per-market fits. Classifiers require the archived strike.,1023,1023,0,0
+R221,generic classification,MLPClassifier,1023,1023,1023,5,3,15345,0,0,0,Per-market fits. Classifiers require the archived strike.,1023,1023,0,182
+R221,generic regression,MLPRegressor,1023,1023,1023,5,2,5115,0,0,0,Paired team score fit.,1023,1023,0,357
+R221,generic regression,MedianHistogramBoost,1023,1023,1023,5,2,5115,0,0,0,Paired team score fit.,1023,1023,0,357
+R221,lag classification,NFLFormOnlyLogit,1,1,1,5,3,15,0,0,0,Per-market fits. Classifiers require the archived strike.,1,1,0,0
+R221,lag classification,NFLFormOnlyTrees,1,1,1,5,3,15,0,0,0,Per-market fits. Classifiers require the archived strike.,1,1,0,0
+R221,lag classification,NFLLongExtraTrees,3,3,3,5,3,45,0,0,0,Per-market fits. Classifiers require the archived strike.,3,3,0,0
+R221,lag classification,NFLLongHistBoost,3,3,3,5,3,45,0,0,0,Per-market fits. Classifiers require the archived strike.,3,3,0,0
+R221,lag classification,NFLLongRandomForest,3,3,3,5,3,45,0,0,0,Per-market fits. Classifiers require the archived strike.,3,3,0,0
+R221,lag classification,NFLLongRecencyLogit,3,3,3,5,3,45,0,0,0,Per-market fits. Classifiers require the archived strike.,3,3,0,0
+R221,lag classification,NFLLongResidualCDF,3,3,3,5,3,45,0,0,0,Per-market fits. Classifiers require the archived strike.,3,3,0,0
+R221,lag classification,NFLMatchupExtraTrees,3,3,3,5,3,45,0,0,0,Per-market fits. Classifiers require the archived strike.,3,3,0,0
+R221,lag classification,NFLMatchupHistBoost,3,3,3,5,3,45,0,0,0,Per-market fits. Classifiers require the archived strike.,3,3,0,0
+R221,lag classification,NFLMatchupRandomForest,3,3,3,5,3,45,0,0,0,Per-market fits. Classifiers require the archived strike.,3,3,0,0
+R221,lag classification,NFLMatchupRecencyLogit,3,3,3,5,3,45,0,0,0,Per-market fits. Classifiers require the archived strike.,3,3,0,0
+R221,lag classification,NFLMatchupResidualCDF,3,3,3,5,3,45,0,0,0,Per-market fits. Classifiers require the archived strike.,3,3,0,0
+R221,lag classification,NFLMediumExtraTrees,3,3,3,5,3,45,0,0,0,Per-market fits. Classifiers require the archived strike.,3,3,0,0
+R221,lag classification,NFLMediumHistBoost,3,3,3,5,3,45,0,0,0,Per-market fits. Classifiers require the archived strike.,3,3,0,0
+R221,lag classification,NFLMediumRandomForest,3,3,3,5,3,45,0,0,0,Per-market fits. Classifiers require the archived strike.,3,3,0,0
+R221,lag classification,NFLMediumRecencyLogit,3,3,3,5,3,45,0,0,0,Per-market fits. Classifiers require the archived strike.,3,3,0,0
+R221,lag classification,NFLMediumResidualCDF,3,3,3,5,3,45,0,0,0,Per-market fits. Classifiers require the archived strike.,3,3,0,0
+R221,lag classification,NFLNoDispersionExtraTrees,3,3,3,5,3,45,0,0,0,Per-market fits. Classifiers require the archived strike.,3,3,0,0
+R221,lag classification,NFLNoDispersionHistBoost,3,3,3,5,3,45,0,0,0,Per-market fits. Classifiers require the archived strike.,3,3,0,0
+R221,lag classification,NFLNoDispersionRandomForest,3,3,3,5,3,45,0,0,0,Per-market fits. Classifiers require the archived strike.,3,3,0,0
+R221,lag classification,NFLNoDispersionRecencyLogit,3,3,3,5,3,45,0,0,0,Per-market fits. Classifiers require the archived strike.,3,3,0,0
+R221,lag classification,NFLNoDispersionResidualCDF,3,3,3,5,3,45,0,0,0,Per-market fits. Classifiers require the archived strike.,3,3,0,0
+R221,lag classification,NFLNoOpponentExtraTrees,3,3,3,5,3,45,0,0,0,Per-market fits. Classifiers require the archived strike.,3,3,0,0
+R221,lag classification,NFLNoOpponentHistBoost,3,3,3,5,3,45,0,0,0,Per-market fits. Classifiers require the archived strike.,3,3,0,0
+R221,lag classification,NFLNoOpponentRandomForest,3,3,3,5,3,45,0,0,0,Per-market fits. Classifiers require the archived strike.,3,3,0,0
+R221,lag classification,NFLNoOpponentRecencyLogit,3,3,3,5,3,45,0,0,0,Per-market fits. Classifiers require the archived strike.,3,3,0,0
+R221,lag classification,NFLNoOpponentResidualCDF,3,3,3,5,3,45,0,0,0,Per-market fits. Classifiers require the archived strike.,3,3,0,0
+R221,lag classification,NFLPreviousExtraTrees,1,1,1,5,3,15,0,0,0,Per-market fits. Classifiers require the archived strike.,1,1,0,0
+R221,lag classification,NFLPreviousHistBoost,1,1,1,5,3,15,0,0,0,Per-market fits. Classifiers require the archived strike.,1,1,0,0
+R221,lag classification,NFLPreviousRandomForest,1,1,1,5,3,15,0,0,0,Per-market fits. Classifiers require the archived strike.,1,1,0,0
+R221,lag classification,NFLPreviousRecencyLogit,1,1,1,5,3,15,0,0,0,Per-market fits. Classifiers require the archived strike.,1,1,0,0
+R221,lag classification,NFLPreviousResidualCDF,1,1,1,5,3,15,0,0,0,Per-market fits. Classifiers require the archived strike.,1,1,0,0
+R221,lag classification,NFLShortExtraTrees,3,3,3,5,3,45,0,0,0,Per-market fits. Classifiers require the archived strike.,3,3,0,0
+R221,lag classification,NFLShortHistBoost,3,3,3,5,3,45,0,0,0,Per-market fits. Classifiers require the archived strike.,3,3,0,0
+R221,lag classification,NFLShortRandomForest,3,3,3,5,3,45,0,0,0,Per-market fits. Classifiers require the archived strike.,3,3,0,0
+R221,lag classification,NFLShortRecencyLogit,3,3,3,5,3,45,0,0,0,Per-market fits. Classifiers require the archived strike.,3,3,0,0
+R221,lag classification,NFLShortResidualCDF,3,3,3,5,3,45,0,0,0,Per-market fits. Classifiers require the archived strike.,3,3,0,0
+R221,lag classification,NFLTrendCalIso,3,3,3,4,3,36,0,0,0,Per-market fits. Classifiers require the archived strike. 2022 has no inner calibration year.,3,3,0,0
+R221,lag classification,NFLTrendCalLogit,3,3,3,4,3,36,0,0,0,Per-market fits. Classifiers require the archived strike. 2022 has no inner calibration year.,3,3,0,0
+R221,lag classification,NFLTrendExtraTrees,3,3,3,5,3,45,0,0,0,Per-market fits. Classifiers require the archived strike.,3,3,0,0
+R221,lag classification,NFLTrendHistBoost,3,3,3,5,3,45,0,0,0,Per-market fits. Classifiers require the archived strike.,3,3,0,0
+R221,lag classification,NFLTrendKernel,3,3,3,5,3,45,0,0,0,Per-market fits. Classifiers require the archived strike.,3,3,0,0
+R221,lag classification,NFLTrendNB,3,3,3,5,3,45,0,0,0,Per-market fits. Classifiers require the archived strike.,3,3,0,0
+R221,lag classification,NFLTrendRandomForest,3,3,3,5,3,45,0,0,0,Per-market fits. Classifiers require the archived strike.,3,3,0,0
+R221,lag classification,NFLTrendRecencyLogit,3,3,3,5,3,45,0,0,0,Per-market fits. Classifiers require the archived strike.,3,3,0,0
+R221,lag classification,NFLTrendResidualCDF,3,3,3,5,3,45,0,0,0,Per-market fits. Classifiers require the archived strike.,3,3,0,0
+R221,lag classification,NFLTrendStack,3,3,3,4,3,36,0,0,0,Per-market fits. Classifiers require the archived strike. 2022 has no inner calibration year.,3,3,0,0
+R221,lag classification,NFLTrendStudent,3,3,3,5,3,45,0,0,0,Per-market fits. Classifiers require the archived strike.,3,3,0,0
+R221,generic regression,PLSRegression,1023,1023,1023,5,2,5115,0,0,0,Paired team score fit.,1023,1023,0,0
+R221,generic regression,PoissonRegressor,1023,1023,1023,5,2,5115,0,0,0,Paired team score fit.,1023,1023,0,0
+R221,generic classification,QuadraticDiscriminantAnalysis,1023,1023,1023,5,3,15345,0,0,0,Per-market fits. Classifiers require the archived strike.,1023,1023,0,0
+R221,generic classification,RandomForestClassifier,1023,1023,1023,5,3,15345,0,0,0,Per-market fits. Classifiers require the archived strike.,1023,1023,0,0
+R221,generic regression,RandomForestRegressor,1023,1023,1023,5,2,5115,0,0,0,Paired team score fit.,1023,1023,0,0
+R221,generic regression,Ridge,1023,1023,1023,5,2,5115,0,0,0,Paired team score fit.,1023,1023,0,0
+R221,generic classification,SGDClassifier,1023,1023,1023,5,3,15345,0,0,0,Per-market fits. Classifiers require the archived strike.,1023,1023,0,0
+R221,generic regression,SVR,1023,1023,1023,5,2,5115,0,0,0,Paired team score fit.,1023,1023,0,357
+R221,generic classification,StackingClassifier,1023,1023,1023,4,3,12276,0,0,0,Per-market fits. Classifiers require the archived strike. 2022 has no inner calibration year.,1023,1023,0,0
+R221,generic regression,StackingRegressor,1023,1023,1023,4,2,4092,0,0,0,Paired team score fit. 2022 has no inner calibration year.,1023,1023,0,0
+R221,generic regression,TweedieRegressor,1023,1023,1023,5,2,5115,0,0,0,Paired team score fit.,1023,1023,0,0
+R221,generic classification,VotingClassifier,1023,1023,1023,5,3,15345,0,0,0,Per-market fits. Classifiers require the archived strike.,1023,1023,0,182
+R221,generic regression,VotingRegressor,1023,1023,1023,5,2,5115,0,0,0,Paired team score fit.,1023,1023,0,357
+R221,weekly classification,WeeklyCombinedLogistic,64,64,64,5,3,960,0,0,0,Per-market fits. Classifiers require the archived strike.,64,64,0,0
+R221,weekly-lag classification,WeeklyCombinedLogisticLagFallback,64,64,64,5,3,960,0,0,0,Per-market fits. Classifiers require the archived strike. Shared backup training is counted separately.,64,64,0,0
+R221,weekly classification,WeeklyFormLogistic,63,63,63,5,3,945,0,0,0,Per-market fits. Classifiers require the archived strike.,63,63,0,0
+R221,weekly-lag classification,WeeklyFormLogisticLagFallback,63,63,63,5,3,945,0,0,0,Per-market fits. Classifiers require the archived strike. Shared backup training is counted separately.,63,63,0,0
+R221,weekly classification,WeeklyMarketLogistic,1,1,1,5,3,15,0,0,0,Per-market fits. Classifiers require the archived strike.,1,1,0,0
+R221,weekly-lag classification,WeeklyMarketLogisticLagFallback,1,1,1,5,3,15,0,0,0,Per-market fits. Classifiers require the archived strike. Shared backup training is counted separately.,1,1,0,0
+R221,weekly classification,WeeklyNonlinearLogistic,64,64,64,5,3,960,0,0,0,Per-market fits. Classifiers require the archived strike.,64,64,0,0
+R221,weekly-lag classification,WeeklyNonlinearLogisticLagFallback,64,64,64,5,3,960,0,0,0,Per-market fits. Classifiers require the archived strike. Shared backup training is counted separately.,64,64,0,0
+R221,weekly classification,WeeklyRidgeResidual,64,64,64,5,3,960,0,0,0,Per-market fits. Classifiers require the archived strike.,64,64,0,0
+R221,weekly-lag classification,WeeklyRidgeResidualLagFallback,64,64,64,5,3,960,0,0,0,Per-market fits. Classifiers require the archived strike. Shared backup training is counted separately.,64,64,0,0
+R221,weekly classification,WeeklyShrunkGaussianNB,64,64,64,5,3,960,0,0,0,Per-market fits. Classifiers require the archived strike.,64,64,0,0
+R221,weekly-lag classification,WeeklyShrunkGaussianNBLagFallback,64,64,64,5,3,960,0,0,0,Per-market fits. Classifiers require the archived strike. Shared backup training is counted separately.,64,64,0,0
+R221,Shared weekly backup,Lagged logistic shared across a pack,64,64,0,1,1,0,0,64,0,"Additional backup fits logged separately, excluded from candidate and family counts.",64,0,0,0
+R218,Annual spread score law,ExtraTreeHonest,1023,1023,16368,5,1,81840,20,0,0,Separate target. Shape zero controls were assigned to the randomized tree only.,1023,16368,0,0
+R218,Annual spread score law,DecisionTreeHonest,1023,1023,16368,5,1,81840,0,0,0,Separate target. Shape zero controls were assigned to the randomized tree only.,1023,16368,0,0
+R218,Annual total score law,ExtraTreeHonest,1023,1023,16368,5,1,81840,20,0,0,Separate target. Shape zero controls were assigned to the randomized tree only.,1023,16368,0,0
+R218,Annual total score law,DecisionTreeHonest,1023,1023,16368,5,1,81840,0,0,0,Separate target. Shape zero controls were assigned to the randomized tree only.,1023,16368,0,0
+Q241,Nonlinear qualification,CatBoost,1023,22,352,5,2,1760,5,0,0,All scheduled fits passed. Only 22 masks were scheduled for this transformed design.,22,352,16016,0
+Q241,Nonlinear qualification,ExtraTrees,1023,22,352,5,2,1760,5,0,0,All scheduled fits passed. Only 22 masks were scheduled for this transformed design.,22,352,16016,0
+Q241,Nonlinear qualification,LightGBM,1023,22,352,5,2,1760,5,0,0,All scheduled fits passed. Only 22 masks were scheduled for this transformed design.,22,352,16016,0
+Q241,Nonlinear qualification,PyTorch,1023,22,352,5,2,1760,5,0,0,All scheduled fits passed. Only 22 masks were scheduled for this transformed design.,22,352,16016,0
+Q241,Nonlinear qualification,RandomForest,1023,22,352,5,2,1760,5,0,0,All scheduled fits passed. Only 22 masks were scheduled for this transformed design.,22,352,16016,0
+Q241,Nonlinear qualification,Ridge,1023,22,352,5,2,1760,5,0,0,All scheduled fits passed. Only 22 masks were scheduled for this transformed design.,22,352,16016,0
+Q241,Nonlinear qualification,TensorFlow,1023,22,352,5,2,1760,5,0,0,All scheduled fits passed. Only 22 masks were scheduled for this transformed design.,22,352,16016,0
+Q241,Nonlinear qualification,XGBoost,1023,22,352,5,2,1760,5,0,0,All scheduled fits passed. Only 22 masks were scheduled for this transformed design.,22,352,16016,0
