@@ -20,13 +20,13 @@
   "v17_graded_panels": 200,
   "v17_roles": 1000,
   "v17_full_top_five": 200,
-  "offline_sha256": "c7a10a3ec37e0fce7c17a85830d3e8fc00265257ac5bfe6dc75d594d8752470b",
+  "offline_sha256": "65cbb3df7b7761c3fac7e5863c1443a53115cb05257ac8abdf161aca49a0c113",
   "files": {
     "nfl17-0.js": "c390c1ae03e3bbf69e9f07a78c6fb4073f0a714cca0a66a822e3ee8884f78d3a",
     "nfl17-1.js": "dffe7e85d9059556b42729e159a03c2e86a6a7cfa1c15ef78dc57043c99f1913",
     "nfl17-marks.js": "12ae015cab3035384bff942c2f603b1a2ffc95d63c843ceb275def56c06f6bfc",
-    "nfl17-offline.js": "b3f75144e25d6a18295c208e3e2ba53d2413a9b50622633eae2736f7643b56dc",
-    "index.html": "bf3c94c91cb2e3f572e34e5f2141347518857aa6ca8347edad0a406abdaf218b"
+    "nfl17-offline.js": "3332f338637f1f563efaa1ea046865266e5cf6dff1b66f853e76c54a2a80f1f0",
+    "index.html": "e9aa132d0e5abe666af4e76a3eff01a4a7300125893dfc9759a5f4e093a0a303"
   },
   "protocol_revision": "1bd49bdf6fe328c93bda5e6df5c85d31bd963dcf",
   "destination": "https://nfl.janusforecast.com/",
@@ -696,7 +696,16 @@
       "member_variants_per_setting": 55,
       "snapshot_complete": true
     },
-    "caucus": {
+    "archived_r218_third_batch": {
+      "completed": 50633,
+      "planned": 65480,
+      "failed": 0,
+      "deferred": 14847,
+      "changed_positions": 0,
+      "verified_panels": 260,
+      "matched_comparisons": 16640
+    },
+    "original_caucus": {
       "asof": "2026-12-14T01:04:30.768246Z",
       "research_only": true,
       "qa": false,
@@ -769,19 +778,74 @@
         }
       }
     },
-    "archived_r218_third_batch": {
-      "completed": 50633,
-      "planned": 65480,
-      "failed": 0,
-      "deferred": 14847,
-      "changed_positions": 0,
-      "verified_panels": 260,
-      "matched_comparisons": 16640
+    "research235": {
+      "coverage": {
+        "spread": 5747,
+        "total": 5840
+      },
+      "election": "b271408d6b7cc803255b41a5a23d1373540d2ffdf27341fe53044bb3110fb331",
+      "entries": 11587,
+      "individual_panels": 25200,
+      "issues": 0,
+      "outcome": {
+        "loss": 60
+      },
+      "panels": 60,
+      "validation": 840,
+      "historical_screen": 65536,
+      "feature_sets": 1023,
+      "fits": 81840,
+      "placebo": 80,
+      "adjusted_wins": 0,
+      "alternate_direct_and_reverse": 32736,
+      "corrected_caucus": {
+        "spread final_rows": 6068,
+        "spread final_weekly_block_unavailable": 1288,
+        "spread final_changed": 90,
+        "spread final_ballots_affected": 360,
+        "spread final_equal_changed": 60,
+        "spread final_weighted_changed": 60,
+        "spread final_popular_changed": 70,
+        "spread preview_rows": 80,
+        "spread preview_weekly_block_unavailable": 80,
+        "spread preview_ballots_affected": 80,
+        "spread preview_equal_changed": 40,
+        "spread preview_weighted_changed": 40,
+        "spread preview_popular_changed": 40,
+        "spread preview_changed": 40,
+        "total final_rows": 6161,
+        "total final_weekly_block_unavailable": 1312,
+        "total final_changed": 120,
+        "total final_ballots_affected": 360,
+        "total final_weighted_changed": 90,
+        "total final_equal_changed": 60,
+        "total final_popular_changed": 90,
+        "total preview_rows": 80,
+        "total preview_weekly_block_unavailable": 80,
+        "total preview_ballots_affected": 80,
+        "total preview_changed": 0,
+        "winner final_rows": 7647,
+        "winner final_weekly_block_unavailable": 1944,
+        "winner final_changed": 40,
+        "winner final_ballots_affected": 479,
+        "winner final_equal_changed": 40,
+        "winner final_weighted_changed": 40,
+        "winner final_popular_changed": 40,
+        "winner preview_rows": 100,
+        "winner preview_weekly_block_unavailable": 100,
+        "winner preview_ballots_affected": 100,
+        "winner preview_changed": 0
+      },
+      "input_date_count": 997,
+      "weekly_locks_changed": 0,
+      "circa_changes": 0,
+      "official_ranks_changed": 0,
+      "independent_issues": 0
     }
   },
   "supplements": {
-    "Janus-NFL-V17.html": "c7a10a3ec37e0fce7c17a85830d3e8fc00265257ac5bfe6dc75d594d8752470b",
-    "README.md": "88ac385387e1f92deb0fed66e0042f357009201d194783fd32c8c524f7411f90",
+    "Janus-NFL-V17.html": "65cbb3df7b7761c3fac7e5863c1443a53115cb05257ac8abdf161aca49a0c113",
+    "README.md": "9ef71671f1a15331775f888c5fa383f76754bf5c4f4b45f29918bba8bb7bd7ae",
     "exceptions.csv.gz": "30b01e47eebe14ec5781bd85ffb5fe7335387419d524aa64fd3dafea7f363566",
     "forest-pairs.csv": "438a0c2d7a86fd174c25f4b4f962740c49d34159974b6d9fe42730ec9b39f0bb",
     "forest-study.md": "595e6ea29c77e028cef5cb757044c4c1a7ce5049ceb3e92642743c261ddf3418",
@@ -809,7 +873,22 @@
     "week14-team-records.csv.gz": "3131379faa47bb0e2cb0bfff5726a49d5a1415c9f06148bab5a5d3d4f57c3cf0",
     "week14-replay-slots.csv.gz": "8e81b88273fe059d23c60977c232570eca4ac150b17762224e09346ae721ebab",
     "caucus-roster.csv": "110b7223680ba5bbe5d52ee0dd5d877ebb7c89b51f0b693ae60b55a54bceb46c",
-    "caucus-panels.csv": "a392ff2711e05714d58d0be0444bb5d9c06dc46f83aa3770d4951b73aba72bee"
+    "caucus-panels.csv": "a392ff2711e05714d58d0be0444bb5d9c06dc46f83aa3770d4951b73aba72bee",
+    "grid-validation.csv.gz": "2ad3e137861177dc10d4afb6e6be9153776540ee020f994eb3217a4f91155b31",
+    "corrected-caucus-panels.csv": "a3fa1739b23ad2894e1e0545519b545e5edb4993ff1504f068f4d7574ca26b83",
+    "market-gate.csv": "20fcf6509f29437635e356b6d7f34a69d3850d077b9a70cdaf3efe9c44804505",
+    "adaptive-panels.csv": "0bafcb2429859e4f97c7323257f0c37a9e91b69853cd0b8effc2fe71234e1c0b",
+    "adaptive-methods.md": "1fcfa605acf203566f43198930d5432ddf01cb9104dc3e9be1965412d46f0ab6",
+    "grid-replay.csv": "060c68efe1ffbf3c95217dc11151f2c91051f8ecd5245a365797f473ddaa5c9a",
+    "grid-methods.md": "055c1d93eca5dbb7233fa0b89784c372fd86b46bbd5429c73321fd485ba195d5",
+    "research-validation.csv": "ddee8be75a2d07f45847be71f549da19efe7867e352c4ff7a3e3788010b7eb25",
+    "sensitivity.csv": "13f41bfa6690b289890a4307451be26c4d1f1f676ab9773a2c030d828a853771",
+    "research-reliability.csv": "4e25d2a171232ee5bdde0b50b23958ee00f11e2dfa0a84e4676f7fd09ce685ce",
+    "research-comparisons.csv": "e03c7ad7b02919293147c69dea816c92a9c73fe2dc9efb2c32447bb9c6982a03",
+    "research-diagnostics.csv": "4b841748490949728834b60849f277228eda81a658e6c2554f841b5c2e62cde5",
+    "research-methods.md": "308652cfe4204d5180e49ffce68a0a03226137ee0050d3aeb5403c1a55612fb6",
+    "research-panels.csv": "1f80d335fd2e650e530726f33d9ecbdbce83200756efbb81b5fdcd1827d32d8f",
+    "deadline-audit.csv": "99ee7c4e01ed0bc012148b4e5846418c0cf33f65d901ba90798cb754dc9a8921"
   },
   "suite_panels": 200,
   "suite_estimators": [
@@ -907,8 +986,8 @@
     "nfl17-0.js": 442703,
     "nfl17-1.js": 442703,
     "nfl17-marks.js": 327332,
-    "nfl17-offline.js": 1360159,
-    "index.html": 4547835,
+    "nfl17-offline.js": 1370311,
+    "index.html": 4637968,
     "week14-model-accuracy.csv": 213113,
     "totals/index.html": 629,
     "against-the-spread/index.html": 634,
@@ -918,10 +997,25 @@
     "week14-team-records.csv.gz": 140065,
     "week14-replay-slots.csv.gz": 33477,
     "caucus-roster.csv": 999118,
-    "caucus-panels.csv": 39095
+    "caucus-panels.csv": 39095,
+    "grid-validation.csv.gz": 1378505,
+    "corrected-caucus-panels.csv": 39063,
+    "market-gate.csv": 32863,
+    "adaptive-panels.csv": 20288,
+    "adaptive-methods.md": 3723,
+    "grid-replay.csv": 22271,
+    "grid-methods.md": 4467,
+    "research-validation.csv": 154797,
+    "sensitivity.csv": 1332,
+    "research-reliability.csv": 27158,
+    "research-comparisons.csv": 2567423,
+    "research-diagnostics.csv": 8505,
+    "research-methods.md": 7730,
+    "research-panels.csv": 18726,
+    "deadline-audit.csv": 47520
   },
-  "interface": "Janus Game Center · Week 14 · 206 finals · Model caucus",
-  "ui_prepared_utc": "2026-12-14T01:05:14Z",
+  "interface": "Janus Game Center · Week 14 · NFL research and timing audit",
+  "ui_prepared_utc": "2026-12-14T01:40:38Z",
   "preview_update": {
     "generated_utc": "2026-12-13T19:46:16.081558+00:00",
     "observed_through": "2026-12-12T07:39:00.024963Z",
@@ -931,13 +1025,13 @@
     "sunday_2026_12_13": 9,
     "calculated_after_kickoff": 1800
   },
-  "ui_prepared_pacific": "2026-12-13T17:05:14-08:00",
-  "display_revision": "20261214-nfl-sunday-010514",
+  "ui_prepared_pacific": "2026-12-13T17:40:38-08:00",
+  "display_revision": "20261214-nfl-research-014038",
   "previous_display": {
-    "site_version": 233,
-    "index_sha256": "3da96042583b49563f8f5634790eaf88edb37632685594e43d8d1d0dc270c8a0",
+    "site_version": 234,
+    "index_sha256": "bf3c94c91cb2e3f572e34e5f2141347518857aa6ca8347edad0a406abdaf218b",
     "data_sha256": "e923bfd041991143f8a8214b24b2dcb3cac091adfe9970d2f79826ecd7ff8550",
-    "source_commit": "bcbf3cea207e0ca1cbd4012b5228c5e4309a3487"
+    "source_commit": "f996ed0f2f989e8ab5e2d66a4816a68c46abc7bc"
   },
   "leader_refresh": {
     "built_utc": "2026-12-14T01:03:35.035698+00:00",

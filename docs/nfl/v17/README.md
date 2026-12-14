@@ -1,6 +1,17 @@
-# Janus Forecast · NFL 2026 · R218
+# Janus Forecast · NFL 2026 · R235
+
 
 [Week 14](https://nfl.janusforecast.com/#tab=sunday) · [Game desk](https://nfl.janusforecast.com/#tab=desk) · [Porcelain](https://nfl.janusforecast.com/?theme=porcelain) · [Offline edition](Janus-NFL-V17.html)
+
+## December 13 · Updated research and input audit
+
+[Research](https://nfl.janusforecast.com/#tab=records&track=research&market=total&source=kalshi&cutoff=T5M&basis=causal&design=native) · [Scoring methods and data](research-methods.md) · [Correction log](market-gate.csv) · [Timing audit](deadline-audit.csv)
+
+We retained the ranked picks across 60 spread and total comparisons. Neither the earlier-season selection nor the weekly adaptive vote beat the existing leader on matching games. The [full replay search](grid-methods.md) found apparent improvements in seven spread and four total comparisons after the results were known. None survived the search adjustment.
+
+The [corrected caucus](corrected-caucus-panels.csv) excludes delegates that depend on unavailable market inputs. We preserved the original night previews and all contest records. The Buffalo–Green Bay change is a post-kickoff audit only. For Monday, the desk shows a separate team estimate from 206 completed games. The five original model cards now separate feature dates from quote dates. No new signed grades were added.
+
+## Previous release history
 
 ## Week 14 · Results and night games
 
