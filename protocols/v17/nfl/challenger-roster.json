@@ -154,5 +154,82 @@
       "Without R220 classifiers",
       "Without R220 regressors"
     ]
+  },
+  "full_search": {
+    "groups": [
+      "prior",
+      "lag",
+      "strength",
+      "venue",
+      "scoring",
+      "opponents",
+      "dispersion",
+      "trends",
+      "short",
+      "market"
+    ],
+    "subsets": "Every nonempty subset, including each single group and each leave-one-group-out combination.",
+    "unrestricted_masks": 1023,
+    "paired_families": [
+      "XGBoost",
+      "LightGBM",
+      "CatBoost",
+      "TensorFlow",
+      "PyTorch",
+      "Ridge",
+      "ExtraTrees",
+      "RandomForest"
+    ],
+    "settings_per_family": 4,
+    "weights": [
+      "uniform",
+      "0.68 annual decay"
+    ],
+    "target_styles": [
+      "score",
+      "market residual"
+    ],
+    "outputs": [
+      "home margin",
+      "total"
+    ],
+    "origins": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "annual_fits_per_family_excluding_controls": 81840,
+    "shuffled_control_fits_per_family": 20,
+    "per_family": [
+      "base",
+      "reverse",
+      "Platt",
+      "isotonic"
+    ],
+    "combined": [
+      "mean",
+      "reverse mean",
+      "Brier-weighted mean",
+      "majority vote",
+      "logistic stack",
+      "Platt mean",
+      "isotonic mean"
+    ],
+    "ablations": [
+      "omit each family",
+      "retain each group alone",
+      "omit each group"
+    ],
+    "groups_for_ensembles": [
+      "boost",
+      "net",
+      "linear",
+      "forest"
+    ],
+    "validation": "Fit on earlier origins only. Weight 2024 and 2025 equally on common support. Freeze before inspecting 2026 results.",
+    "additional_sklearn": "Use every mask for generic estimators. Keep the input contract of lag and weekly estimators. Enumerate their valid subsets and report exclusions separately.",
+    "reporting": "Separate scheduled work from new, reused, failed, and pending work. Show completed masks, settings, annual fits, controls and strategy comparisons by family. Separate counts for model fits and market outputs. Keep all round continuations within the same authorized cost cap."
   }
 }
