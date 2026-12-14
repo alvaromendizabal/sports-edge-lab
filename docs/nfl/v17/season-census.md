@@ -1,4 +1,4 @@
-# NFL 2026 coverage · December 13, 6:11 PM Pacific
+# NFL 2026 coverage · December 13, 6:46 PM Pacific
 
 [Every fixture and cutoff](season-census.csv.gz) · [Counts and receipt audit](season-census.json)
 

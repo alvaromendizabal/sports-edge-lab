@@ -30,3 +30,9 @@ Comparisons repeat games across three sources and ten cutoffs. The historical so
 - Simulated CPU admission at 4, 8, 16, 32, 48, 64, 96 and 192 logical CPUs. The limits were 4, 8, 16, 32, 42, 56, 84 and 168 when otherwise idle and unconstrained. Peer reservations reduce the shared limit to 42 total or the lower host capacity. Available memory, actual idle capacity and I/O pressure may reduce each grant further. These are simulated ceilings. Native qualification and the production receipt remain separate.
 
 The production launcher retains the shared cumulative cost estimate and prices the authorized Space at launch. Its cost ceiling is $200 with a safety reserve. Storage and other provider charges are separate. It validates the existing catalog, keeps hot data local, and requires verified private readback of all raw and summary archives. It never starts another cleaner or removes historical evidence.
+
+## Installed release and second check
+
+The installed R236 executable passed its native qualification. A separate readback of the encrypted private copy matched the installed SHA-256. Production remains with the owner. The launch command limits the request to 42 shared workers. Qualification used two workers and tested all 1,024 packs, including the shuffled control.
+
+The cross-environment check matched the elected identities, decisions, matched grades and per-game ledger. Predictions matched after rounding probabilities to six decimal places and score outputs to four. The unrounded validation export had a different digest. The [72 calibration rows](calibration236.csv) and [6,480 matched comparisons](matched236.csv) are from local qualification. The selected, calibrated, popular and weighted policies each beat the original first rank in zero of 60 paired comparisons. These comparisons leave the original leaderboard unchanged.

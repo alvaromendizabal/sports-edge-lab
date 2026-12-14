@@ -1,0 +1,31 @@
+{
+  "season": 2026,
+  "week": 14,
+  "finals": 206,
+  "score_snapshot_utc": "2026-12-14T00:45:50Z",
+  "circa": {
+    "scope": "Analytical forecasts graded on original contest lines",
+    "selections": 5,
+    "graded": 5,
+    "wins": 2,
+    "losses": 3,
+    "pushes": 0,
+    "pending": 0,
+    "points": 2.0,
+    "possible_points": 5,
+    "contest_entries_submitted": 0,
+    "rank_change": false
+  },
+  "weekly": {
+    "scope": "Original earlier-only weekly elections, separate from the V17 ten-cutoff replay",
+    "elections": 648,
+    "week14_elections": 36,
+    "archived_decisions": 6548,
+    "distinct_graded_games": 194,
+    "week14_decisions": 31,
+    "week14_distinct_games": 1,
+    "week14_finals_without_archived_decisions": 12,
+    "re_elections": 0
+  },
+  "signed_v17_grades_added": 0
+}
