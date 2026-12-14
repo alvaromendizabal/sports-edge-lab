@@ -1,0 +1,13 @@
+# Q241 · NFL model compatibility test
+
+The qualification tests how eight regressors handle nonlinear interactions in the same historical design. It preserves the earlier predictions, private weekly elections and Circa. There is no production entry point, forward issue or change to the leaderboard in this test.
+
+Each learner receives a shared seeded projection of the chosen standardized feature groups. The projection adds separate positive and negative tail terms and products of adjacent bounded components. Means and scales are estimated within each training fold. Imputation, clipping, field order and availability come from verified annual R221 and R218 inputs. Feature history starts in 2020 and complete weekly lines start in 2021. Training for an annual fold stops before the prediction season.
+
+The planned sample covers 22 of the 1,023 nonempty feature-group combinations. It includes all ten single groups, all ten leave-one-group-out combinations, all groups together and prior plus lag. Each of eight families has four settings, both age weights and direct or market-residual targets. A separate all-feature run shuffles paired training labels within each season.
+
+A checkpoint contains five annual fits from 2022 through 2026, with two score outputs per origin. Across all eight engines the plan contains 2,816 ordinary checkpoints and eight control checkpoints, or 14,080 ordinary and 40 control fits. The eight engines are XGBoost, LightGBM, CatBoost, PyTorch, TensorFlow, ExtraTrees, RandomForest and Ridge. This is a bounded qualification sample. It covers neither all feature subsets nor all classifier families.
+
+Predicted scores are compared to historical weekly lines, excluding pushes. Each full candidate receives the same 250 and 251 spread questions and 248 and 254 total questions in 2024 and 2025 respectively. We fit probability adjustments on previous out-of-fold years only. We compare ordinary calls, inversions, logistic and isotonic calibration. Selection uses equal-season accuracy, then mean annual Brier loss, then a stable identity. The selected validation maximum is exposed to the candidate search. Blending, voting, stacking and family removal are also checked on common completed configurations for the full, no-market and prior-plus-lag subsets. Missing fits remain gaps.
+
+The 2026 design masks outcomes. Market-dependent predictions require finite weekly inputs, three presence flags, finite strike levels and a valid pregame clock. A 2026 projection alone cannot establish that a specific quote arrived in time. That requires comparing the clock to the actual observation. This test provides no 2026 grades and cannot qualify an improvement at any of the ten deadlines.
