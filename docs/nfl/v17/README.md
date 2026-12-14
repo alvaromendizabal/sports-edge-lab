@@ -1,4 +1,21 @@
-# Janus Forecast · NFL 2026 · R235
+# Janus Forecast · NFL 2026 · V17
+
+## December 13 · Monday preview and matched rankings
+
+[Monday Game desk](https://nfl.janusforecast.com/#tab=desk&week=REG-14&game=2026_14_PIT_JAX&source=kalshi&market=total&cutoff=T5M&basis=causal&design=native&record=0) · [Compare five models](https://nfl.janusforecast.com/#tab=records&track=matched&source=kalshi&market=spread&cutoff=T45M&basis=causal&design=native) · [Family votes](vote-methods.md) · [Season coverage](season-census.md) · [Black Gold](https://nfl.janusforecast.com/?theme=gold&emblem=koi)
+
+Pittsburgh at Jacksonville was checked again at 6:11 PM Pacific. Four of twelve main price pairs changed across Kalshi, Polymarket US, DraftKings and FanDuel. All twelve strikes held. All 100 leaders and 499 of 500 model slots have previews. The earlier one-day record and Buffalo at Green Bay pregame snapshot are preserved. No refreshed prediction earns retroactive credit.
+
+The 206 completed games include the nine Sunday morning and three afternoon finals. Matched rankings require all five policies on the same eligible games. The default matched view drops late calculations. A separate inclusive view shows how they affect the comparison. The original ratings, weekly locks and Circa decisions remain intact. Across 800 paired comparisons, no change passed adjustment for repeated tests. There are no independently verified V17 grades.
+
+We compared equal, popular and validation-weighted votes with a fourth method that discounts families with similar past votes. Removing a single family never produced a qualifying improvement. The latest [supplemental study](qualification236.md) has passed qualification. Its separate production run remains with the owner.
+
+[Monday preview changes](pregame-prices.csv) · [Observation times](pregame-check.json) · [Matched grades](matched-ranks.csv) · [Calculation details](matched-ranks.json) · [All fixtures and cutoffs](season-census.csv.gz) · [Offline edition](Janus-NFL-V17.html)
+
+The gold koi on Black Gold is the new default. The 186 palettes include all original themes. Select Cutback #53 or the koi from the palette menu. Team marks keep their official colors.
+
+## Earlier editions
+
 
 
 [Week 14](https://nfl.janusforecast.com/#tab=sunday) · [Game desk](https://nfl.janusforecast.com/#tab=desk) · [Porcelain](https://nfl.janusforecast.com/?theme=porcelain) · [Offline edition](Janus-NFL-V17.html)
@@ -111,7 +128,7 @@ Polymarket US lacks verified contract and settlement evidence. All 60 affected p
 
 [Team records](team-records.csv.gz) cover 32 clubs, 217 model IDs and 36,480 team records, including earlier comparisons. Thirty rows lack eligible grades. Each season record separates sides, direct decisions and fallbacks. Select a team or model to see individual games and exclusions.
 
-The palette icon opens all 186 themes. Reset restores Porcelain. Current team logos identify modern, white and classic colors.
+The palette icon opens all 186 themes. Reset restores the gold koi on Black Gold. Cutback #53 remains selectable. Current team logos identify modern, white and classic colors.
 
 [Validation and coverage](validation.md) · [Panel register](study-register.jsonl) · [Prior edition](https://github.com/alvaromendizabal/sports-edge-lab/tree/3951a0baf1f4fbe8a775f73ecd7c870271f17ec5/docs/nfl/v17)
 
@@ -137,7 +154,7 @@ The original 194 Kalshi questions kept their signed lines, kickoff times, deadli
 
 The [team ledger](team-records.csv.gz) has 36,480 records for 32 teams, 215 model IDs, 1,140 ranked selections and 429,540 team observations. Thirty records have no eligible grades at the five-day Kalshi native winner setting. This includes Baltimore, Indianapolis and the Jets. The main interface shows the reason when a grade is unavailable.
 
-The palette icon opens all 186 themes. Reset restores Porcelain. Current team logos identify modern, white and classic colors.
+The palette icon opens all 186 themes. Reset restores the gold koi on Black Gold. Cutback #53 remains selectable. Current team logos identify modern, white and classic colors.
 
 ---
 
