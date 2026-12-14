@@ -30,6 +30,14 @@ Default to gold koi on black, without a green tile. Theme the Janus mark across 
 
 Keep the original weekly locks, flex-time versions, ties and postseason. Keep Circa’s five contest picks, actual contest lines, deadlines and push half-credit in their own ledger. Use “Before kickoff.” Keep the original V16 140/193 winner selectable under its original basis. Preserve the 648 historical elections and their matched controls.
 
+## R235 · Spread and total research
+
+The long-term NFL target is 75% for each market separately, following the earlier 66.9% and 70% checkpoints. Report only matched improvements. Keep validation selections, retrospective search maxima, earlier-only replays and original signed grades separate. Count 75% only at full precision on a stated eligible cohort. A search over completed games never establishes independent performance.
+
+A timestamp alone cannot qualify a market feature. Require the actual archived input, finite levels and all required availability flags by the quote. Exclude incompatible delegates and preserve their original votes for the audit. Show model-input time, observation time and calculation time separately. Post-kickoff corrections stay in the audit. Retain original model ranks, weekly locks and Circa.
+
+Compare the full [research protocol and results](../../../docs/nfl/v17/research-methods.md) before extending the grid. Use [timing evidence](../../../docs/nfl/v17/deadline-audit.csv) and [matched search diagnostics](../../../docs/nfl/v17/grid-methods.md) for replay claims. Recheck exact forecast identities across compute environments and document any nonidentical validation exports.
+
 ## Nonnegotiable outputs
 
 - Use **2026** as the current season, including postseason. Use 2020 onward, held 2024 and 2025 for chronological validation. Keep current outcomes out of canonical selection. Show season-selected replays, earlier-only locks and independent forward records separately.
