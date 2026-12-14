@@ -3,8 +3,8 @@
   "season": 2026,
   "edition": "NFL-V17-R218",
   "data_sha256": "e923bfd041991143f8a8214b24b2dcb3cac091adfe9970d2f79826ecd7ff8550",
-  "generated_utc": "2026-12-14T19:00:35Z",
-  "generated_pacific": "2026-12-14T11:00:35-08:00",
+  "generated_utc": "2026-12-14T19:07:06Z",
+  "generated_pacific": "2026-12-14T11:07:06-08:00",
   "data_as_of_utc": "2026-12-14T18:35:56.454Z",
   "data_as_of_pacific": "2026-12-14T10:35:56.454000-08:00",
   "v16_as_of_utc": "2026-12-11T17:36:55.084029Z",
@@ -20,13 +20,13 @@
   "v17_graded_panels": 200,
   "v17_roles": 1000,
   "v17_full_top_five": 200,
-  "offline_sha256": "759b74aea5b358de27ab35df4373cfb70af3611cc8c5d12b6447d568cebc26d9",
+  "offline_sha256": "c12ad909b2c4f69b874bdf931e51e5b05d61e79f5017a3170efd7014f4425ef7",
   "files": {
     "nfl17-0.js": "c390c1ae03e3bbf69e9f07a78c6fb4073f0a714cca0a66a822e3ee8884f78d3a",
     "nfl17-1.js": "dffe7e85d9059556b42729e159a03c2e86a6a7cfa1c15ef78dc57043c99f1913",
     "nfl17-marks.js": "12ae015cab3035384bff942c2f603b1a2ffc95d63c843ceb275def56c06f6bfc",
-    "nfl17-offline.js": "ebe5f6ef5c863883f40d3ff80f909ac2177222a0eb3b3dbd34a2a568a9e6d95a",
-    "index.html": "0899d5f356a6bb5a2860a6b96db920496f4827cbe01ed64ab89a43f3068ae388"
+    "nfl17-offline.js": "52a897fc8fa26291932386b9be7309b59d1db56818b75a96821e61cdde3f0e8f",
+    "index.html": "03951752e1e14d8baaa79c0f72e67f24f78c839a99a66879cf1d68113837f7f1"
   },
   "protocol_revision": "1bd49bdf6fe328c93bda5e6df5c85d31bd963dcf",
   "destination": "https://nfl.janusforecast.com/",
@@ -1364,7 +1364,7 @@
     }
   },
   "supplements": {
-    "Janus-NFL-V17.html": "759b74aea5b358de27ab35df4373cfb70af3611cc8c5d12b6447d568cebc26d9",
+    "Janus-NFL-V17.html": "c12ad909b2c4f69b874bdf931e51e5b05d61e79f5017a3170efd7014f4425ef7",
     "README.md": "95b5393d22f6891372f2da8e73f16f0fd666b433f08da6542bbd648681bf0798",
     "exceptions.csv.gz": "30b01e47eebe14ec5781bd85ffb5fe7335387419d524aa64fd3dafea7f363566",
     "forest-pairs.csv": "438a0c2d7a86fd174c25f4b4f962740c49d34159974b6d9fe42730ec9b39f0bb",
@@ -1736,8 +1736,8 @@
     "nfl17-0.js": 442703,
     "nfl17-1.js": 442703,
     "nfl17-marks.js": 327332,
-    "nfl17-offline.js": 1662003,
-    "index.html": 7453617,
+    "nfl17-offline.js": 1662119,
+    "index.html": 7454243,
     "week14-model-accuracy.csv": 213113,
     "totals/index.html": 629,
     "against-the-spread/index.html": 634,
@@ -1779,7 +1779,7 @@
     "season-census.json": 6688,
     "season-census.md": 2793,
     "qualification236.md": 5312,
-    "Janus-NFL-V17.html": 5791597,
+    "Janus-NFL-V17.html": 5792107,
     "README.md": 58729,
     "week14-aggregate.json": 796,
     "monday-1811.csv": 115943,
@@ -1997,7 +1997,7 @@
     "round-247.md": 4436
   },
   "interface": "Janus Game Center · NFL · R247 caucus and Week 15 previews",
-  "ui_prepared_utc": "2026-12-14T19:00:35Z",
+  "ui_prepared_utc": "2026-12-14T19:07:06Z",
   "preview_update": {
     "game": "2026_14_PIT_JAX",
     "built_utc": "2026-12-14T18:36:34.964030Z",
@@ -2031,9 +2031,9 @@
     "earlier_preview": "Earlier Monday picks through 9:58 AM PT December 14 retained",
     "outcomes_added": 0
   },
-  "ui_prepared_pacific": "2026-12-14T11:00:35-08:00",
-  "display_revision": "20261214-nfl-porcelain-190035",
-  "previous_display": "20261214-nfl-porcelain-180600",
+  "ui_prepared_pacific": "2026-12-14T11:07:06-08:00",
+  "display_revision": "20261214-nfl-porcelain-190706",
+  "previous_display": "20261214-nfl-porcelain-190035",
   "leader_refresh": {
     "game": "2026_14_PIT_JAX",
     "built_utc": "2026-12-14T18:36:34.964030Z",
