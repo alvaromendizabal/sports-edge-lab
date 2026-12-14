@@ -1,0 +1,14 @@
+# What happened when the first five agreed?
+
+We checked the same Kalshi questions as the two published leaders. The five models in each column were selected by equal-weight 2024 and 2025 weekly accuracy, with no weekly market inputs. Each model needed its own inputs to be available by the time of the archived quote. These calls were calculated after the games. In this diagnostic we count unanimous calls only and compare the original leader and control on precisely those games. The model identities can change between rounds. That can change the unanimous group.
+
+| Market | Round | Full sample | All five agree | Vote correct | Published correct | Control correct |
+|---|---|---:|---:|---:|---:|---:|
+| Spread · 1 hour | R245 | 194 | 62 | 28 | 39 | 36 |
+| Spread · 1 hour | R246 | 194 | 12 | 8 | 9 | 6 |
+| Total · 5 minutes | R245 | 198 | 91 | 36 | 57 | 50 |
+| Total · 5 minutes | R246 | 198 | 100 | 43 | 59 | 58 |
+
+A unanimous vote does not establish a win probability. These are retrospective subsets. The 2026 results helped identify the published leaders. No vote in this study earned a signed grade.
+
+The [complete comparison](r246-support.csv.gz) keeps every original question. The majority rule counts eligible ballots, resolving a tie or no votes with the control. The unanimity rule requires every member to vote the same way and uses the control otherwise. We repeated both rules using the first one, three, five and seven distinct families in each selection. The one-member rules coincide. Individual paired tests are descriptive, with no promotion or threshold claim from this comparison.

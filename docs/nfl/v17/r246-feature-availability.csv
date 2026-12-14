@@ -1,0 +1,31 @@
+cutoff,cohort,fixtures,weekly_ready,nonmarket_ready,all_ready,earlier_team_games_since_archive
+T5D,all 207 finals,207,28,28,15,28
+T5D,44 finals after archive time,44,28,28,15,28
+T5D,Week 14 including Monday,15,14,14,0,15
+T2D,all 207 finals,207,187,187,174,28
+T2D,44 finals after archive time,44,39,39,26,28
+T2D,Week 14 including Monday,15,14,14,0,15
+T1D,all 207 finals,207,191,191,178,28
+T1D,44 finals after archive time,44,42,42,29,28
+T1D,Week 14 including Monday,15,14,14,0,15
+T2H,all 207 finals,207,192,192,179,28
+T2H,44 finals after archive time,44,43,43,30,28
+T2H,Week 14 including Monday,15,14,14,0,15
+T1H,all 207 finals,207,192,192,179,28
+T1H,44 finals after archive time,44,43,43,30,28
+T1H,Week 14 including Monday,15,14,14,0,15
+T45M,all 207 finals,207,192,192,179,28
+T45M,44 finals after archive time,44,43,43,30,28
+T45M,Week 14 including Monday,15,14,14,0,15
+T30M,all 207 finals,207,192,192,179,28
+T30M,44 finals after archive time,44,43,43,30,28
+T30M,Week 14 including Monday,15,14,14,0,15
+T15M,all 207 finals,207,192,192,179,28
+T15M,44 finals after archive time,44,43,43,30,28
+T15M,Week 14 including Monday,15,14,14,0,15
+T10M,all 207 finals,207,192,192,179,28
+T10M,44 finals after archive time,44,43,43,30,28
+T10M,Week 14 including Monday,15,14,14,0,15
+T5M,all 207 finals,207,192,192,179,28
+T5M,44 finals after archive time,44,43,43,30,28
+T5M,Week 14 including Monday,15,14,14,0,15

@@ -1,0 +1,501 @@
+source,market,design,cutoff,rank,model,new_pick,quote,calculated,asof,input_utc,market_in_registered_inputs,market_after_fitting_transform,input_review,signed
+kalshi,winner,native,T5D,1,NFL-V17-26243a2ec7,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,after cutoff,2026-11-25T02:39:13Z,,,Separate model family,0
+kalshi,winner,native,T5D,2,NFL-V17-e757c214cf,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,after cutoff,2026-08-15T23:45:14Z,,,Separate model family,0
+kalshi,winner,native,T5D,3,NFL-V17-30358fb54a,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,after cutoff,2026-11-25T02:39:13Z,,,Separate model family,0
+kalshi,winner,native,T5D,4,NFL215-c299009e3ecdfa6d,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,after cutoff,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+kalshi,winner,native,T5D,5,NFL-V16-W-2060cf00bc,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,after cutoff,2026-12-06T01:10:36+00:00,,,Separate model family,0
+kalshi,winner,native,T2D,1,NFL-V16-W-2060cf00bc,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,after cutoff,2026-12-06T01:10:36+00:00,,,Separate model family,0
+kalshi,winner,native,T2D,2,NFL-V16-W-ad908afe43,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,after cutoff,2026-12-06T01:10:36+00:00,,,Separate model family,0
+kalshi,winner,native,T2D,3,NFL-V16-W-a362ac690a,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,after cutoff,2026-12-06T01:10:36+00:00,,,Separate model family,0
+kalshi,winner,native,T2D,4,NFL215-ed30f46590404593,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,after cutoff,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,winner,native,T2D,5,NFL-V17-0425bb810f,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,after cutoff,2026-11-25T02:39:13+00:00,,,Separate model family,0
+kalshi,winner,native,T1D,1,NFL-V16-W-2060cf00bc,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,after cutoff,2026-12-06T01:10:36+00:00,,,Separate model family,0
+kalshi,winner,native,T1D,2,NFL-V16-W-4eff4b7270,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,after cutoff,2026-12-06T01:10:36+00:00,,,Separate model family,0
+kalshi,winner,native,T1D,3,NFL215-ed30f46590404593,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,after cutoff,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,winner,native,T1D,4,NFL-V17-0425bb810f,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,after cutoff,2026-11-25T02:39:13+00:00,,,Separate model family,0
+kalshi,winner,native,T1D,5,NFL-V17-049d5afb57,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,after cutoff,2026-12-08T06:43:49.812536+00:00,,,Separate model family,0
+kalshi,winner,native,T2H,1,NFL215-89407cc83d62c831,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+kalshi,winner,native,T2H,2,NFL215-6cdd318a50e3b10e,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,winner,native,T2H,3,NFL215-7d2571a22583ba25,PIT,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,winner,native,T2H,4,NFL215-9e52d91d13757d73,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+kalshi,winner,native,T2H,5,NFL215-7ac5dc3709707ad1,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+kalshi,winner,native,T1H,1,NFL215-89407cc83d62c831,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+kalshi,winner,native,T1H,2,NFL215-6cdd318a50e3b10e,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,winner,native,T1H,3,NFL215-7d2571a22583ba25,PIT,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,winner,native,T1H,4,NFL215-9e52d91d13757d73,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+kalshi,winner,native,T1H,5,NFL215-7ac5dc3709707ad1,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+kalshi,winner,native,T45M,1,NFL215-89407cc83d62c831,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+kalshi,winner,native,T45M,2,NFL215-6cdd318a50e3b10e,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,winner,native,T45M,3,NFL215-7d2571a22583ba25,PIT,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,winner,native,T45M,4,NFL215-9e52d91d13757d73,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+kalshi,winner,native,T45M,5,NFL215-7ac5dc3709707ad1,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+kalshi,winner,native,T30M,1,NFL215-89407cc83d62c831,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+kalshi,winner,native,T30M,2,NFL215-6cdd318a50e3b10e,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,winner,native,T30M,3,NFL215-7d2571a22583ba25,PIT,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,winner,native,T30M,4,NFL215-0cb19b4a2886af7f,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+kalshi,winner,native,T30M,5,NFL215-12633d5d3903e2df,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,winner,native,T15M,1,NFL215-6cdd318a50e3b10e,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,winner,native,T15M,2,NFL215-8a15c4a3d47bfaef,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,winner,native,T15M,3,NFL215-14095b6e2bbf37fc,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,winner,native,T15M,4,NFL-V16-W-4eff4b7270,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-12-06T01:10:36+00:00,,,Separate model family,0
+kalshi,winner,native,T15M,5,NFL-V16-W-a362ac690a,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-12-06T01:10:36+00:00,,,Separate model family,0
+kalshi,winner,native,T10M,1,NFL215-6cdd318a50e3b10e,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,winner,native,T10M,2,NFL215-8a15c4a3d47bfaef,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,winner,native,T10M,3,NFL215-14095b6e2bbf37fc,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,winner,native,T10M,4,NFL-V16-W-4eff4b7270,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-12-06T01:10:36+00:00,,,Separate model family,0
+kalshi,winner,native,T10M,5,NFL-V16-W-a362ac690a,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-12-06T01:10:36+00:00,,,Separate model family,0
+kalshi,winner,native,T5M,1,NFL215-6cdd318a50e3b10e,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,winner,native,T5M,2,NFL215-8a15c4a3d47bfaef,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,winner,native,T5M,3,NFL215-14095b6e2bbf37fc,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,winner,native,T5M,4,NFL-V16-W-4eff4b7270,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-12-06T01:10:36+00:00,,,Separate model family,0
+kalshi,winner,native,T5M,5,NFL-V16-W-a362ac690a,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-12-06T01:10:36+00:00,,,Separate model family,0
+kalshi,spread,native,T5D,1,NFL-V17-8238885ed6,JAX -6.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,after cutoff,2026-11-25T02:39:13Z,,,Separate model family,0
+kalshi,spread,native,T5D,2,NFL-V17-d23cdd5cd9,JAX -6.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,after cutoff,2026-11-25T02:39:13Z,,,Separate model family,0
+kalshi,spread,native,T5D,3,NFL215-98e2159e8882a32a,PIT +6.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,after cutoff,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+kalshi,spread,native,T5D,4,NFL-V17-ac5344ef53,JAX -6.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,after cutoff,2026-11-25T02:39:13Z,,,Separate model family,0
+kalshi,spread,native,T5D,5,NFL215-3a1a3d76115f8d82,PIT +6.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,after cutoff,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+kalshi,spread,native,T2D,1,NFL215-3ac2f4e92784f621,JAX -6.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,after cutoff,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,spread,native,T2D,2,NFL215-02b93dd0f2348b1b,JAX -6.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,after cutoff,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,spread,native,T2D,3,NFL215-6ba7d6efa8ec061d,JAX -6.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,after cutoff,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,spread,native,T2D,4,NFL215-f019403f6356b676,JAX -6.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,after cutoff,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,spread,native,T2D,5,NFL215-5ff4f7bdcdedca04,JAX -6.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,after cutoff,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,spread,native,T1D,1,NFL215-1586db71e8df0abd,JAX -6.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,after cutoff,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+kalshi,spread,native,T1D,2,NFL215-3ac2f4e92784f621,JAX -6.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,after cutoff,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,spread,native,T1D,3,NFL215-20411d2f0c97e752,JAX -6.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,after cutoff,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,spread,native,T1D,4,NFL215-6ba7d6efa8ec061d,JAX -6.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,after cutoff,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,spread,native,T1D,5,NFL215-f019403f6356b676,JAX -6.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,after cutoff,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,spread,native,T2H,1,NFL215-3ac2f4e92784f621,JAX -6.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,spread,native,T2H,2,NFL215-20411d2f0c97e752,JAX -6.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,spread,native,T2H,3,NFL215-58d9f8b1ad14043f,PIT +6.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+kalshi,spread,native,T2H,4,NFL215-6ba7d6efa8ec061d,JAX -6.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,spread,native,T2H,5,NFL215-b59bd875a0d9e08f,PIT +6.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+kalshi,spread,native,T1H,1,NFL215-3ac2f4e92784f621,JAX -6.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,spread,native,T1H,2,NFL215-20411d2f0c97e752,JAX -6.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,spread,native,T1H,3,NFL215-ef1a8fc317d21ed7,JAX -6.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+kalshi,spread,native,T1H,4,NFL215-1586db71e8df0abd,JAX -6.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+kalshi,spread,native,T1H,5,NFL215-6ba7d6efa8ec061d,JAX -6.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,spread,native,T45M,1,NFL215-ef1a8fc317d21ed7,JAX -6.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+kalshi,spread,native,T45M,2,NFL215-3ac2f4e92784f621,JAX -6.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,spread,native,T45M,3,NFL215-20411d2f0c97e752,JAX -6.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,spread,native,T45M,4,NFL215-1586db71e8df0abd,JAX -6.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+kalshi,spread,native,T45M,5,NFL215-4baa50364645870f,JAX -6.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+kalshi,spread,native,T30M,1,NFL215-3ac2f4e92784f621,JAX -6.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,spread,native,T30M,2,NFL215-20411d2f0c97e752,JAX -6.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,spread,native,T30M,3,NFL215-ef1a8fc317d21ed7,JAX -6.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+kalshi,spread,native,T30M,4,NFL215-1586db71e8df0abd,JAX -6.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+kalshi,spread,native,T30M,5,NFL215-877060979c4304a0,JAX -6.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+kalshi,spread,native,T15M,1,NFL215-ef1a8fc317d21ed7,JAX -6.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+kalshi,spread,native,T15M,2,NFL215-3ac2f4e92784f621,JAX -6.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,spread,native,T15M,3,NFL215-20411d2f0c97e752,JAX -6.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,spread,native,T15M,4,NFL215-877060979c4304a0,JAX -6.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+kalshi,spread,native,T15M,5,NFL215-98e2159e8882a32a,PIT +6.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+kalshi,spread,native,T10M,1,NFL215-877060979c4304a0,JAX -6.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+kalshi,spread,native,T10M,2,NFL215-3ac2f4e92784f621,JAX -6.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,spread,native,T10M,3,NFL215-20411d2f0c97e752,JAX -6.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,spread,native,T10M,4,NFL215-ef1a8fc317d21ed7,JAX -6.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+kalshi,spread,native,T10M,5,NFL215-98e2159e8882a32a,PIT +6.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+kalshi,spread,native,T5M,1,NFL215-98e2159e8882a32a,PIT +6.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+kalshi,spread,native,T5M,2,NFL215-ef1a8fc317d21ed7,JAX -6.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+kalshi,spread,native,T5M,3,NFL215-81cc5686323fb695,JAX -6.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+kalshi,spread,native,T5M,4,NFL215-877060979c4304a0,JAX -6.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+kalshi,spread,native,T5M,5,NFL215-20411d2f0c97e752,JAX -6.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,total,native,T5D,1,NFL215-589d1abe234533be-R,Under 37.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,after cutoff,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+kalshi,total,native,T5D,2,NFL215-fe7fd097f7fd8801-R,Under 37.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,after cutoff,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+kalshi,total,native,T5D,3,NFL217-86395c5d1f08cb47-R,Under 37.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,after cutoff,2026-11-25T02:39:13Z,,,Separate model family,0
+kalshi,total,native,T5D,4,NFL215-45cdaf65053ca96b-R,Under 37.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,after cutoff,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+kalshi,total,native,T5D,5,NFL215-50d92cd4ac46b0a8-R,Under 37.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,after cutoff,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+kalshi,total,native,T2D,1,NFL215-e111c5790c3c1146-R,Over 37.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,after cutoff,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,total,native,T2D,2,NFL215-c1fbbbef28ae1dfc-R,Over 37.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,after cutoff,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,total,native,T2D,3,NFL-V16-T-ba76c443a7,Under 37.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,after cutoff,2026-12-10T01:20:00Z,,,Separate model family,0
+kalshi,total,native,T2D,4,NFL215-2ea1daa023bbcded-R,Under 37.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,after cutoff,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+kalshi,total,native,T2D,5,NFL215-38c811a10991e6df-R,Under 37.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,after cutoff,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+kalshi,total,native,T1D,1,NFL215-76a7f6fb68affd75-R,Over 37.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,after cutoff,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+kalshi,total,native,T1D,2,NFL215-00ab1f37c3629256-R,Under 37.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,after cutoff,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+kalshi,total,native,T1D,3,NFL215-5f4b77655ea66600-R,Under 37.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,after cutoff,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+kalshi,total,native,T1D,4,NFL215-61381c5d18b6a9f6-R,Under 37.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,after cutoff,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+kalshi,total,native,T1D,5,NFL215-cee259cd6f9c4b5e-R,Under 37.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,after cutoff,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+kalshi,total,native,T2H,1,NFL215-d2507f49499f2f69-R,Under 37.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+kalshi,total,native,T2H,2,NFL215-76a7f6fb68affd75-R,Over 37.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+kalshi,total,native,T2H,3,NFL215-91af0138e9e91371-R,Under 37.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+kalshi,total,native,T2H,4,NFL215-bea35e4438c0089d-R,Over 37.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,total,native,T2H,5,NFL215-e111c5790c3c1146-R,Over 37.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,total,native,T1H,1,NFL215-76a7f6fb68affd75-R,Over 37.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+kalshi,total,native,T1H,2,NFL-V16-T-bfd81d3216,Under 37.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13+00:00,,,Separate model family,0
+kalshi,total,native,T1H,3,NFL215-e111c5790c3c1146-R,Over 37.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,total,native,T1H,4,NFL-V16-T-bab30618d5,Under 37.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13+00:00,,,Separate model family,0
+kalshi,total,native,T1H,5,NFL-V16-T-5fcc90e39f,Under 37.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13+00:00,,,Separate model family,0
+kalshi,total,native,T45M,1,NFL215-3975876e0cfe3433-R,Under 37.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,total,native,T45M,2,NFL215-3d754d2a6fc0bc6e-R,Under 37.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,total,native,T45M,3,NFL215-c6d9ea256630ba91-R,Under 37.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,total,native,T45M,4,NFL215-09ea2301ff127208-R,Under 37.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,total,native,T45M,5,NFL215-22166a187aa926b5-R,Under 37.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,total,native,T30M,1,NFL215-c6d9ea256630ba91-R,Under 37.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,total,native,T30M,2,NFL215-41abd2bef016f38a-R,Under 37.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,total,native,T30M,3,NFL215-adbc39762ec63557-R,Under 37.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,total,native,T30M,4,NFL215-2c2a5d33c111513a-R,Under 37.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,total,native,T30M,5,NFL215-edf0dcf03ded9074-R,Under 37.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,total,native,T15M,1,NFL215-c6d9ea256630ba91-R,Under 37.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,total,native,T15M,2,NFL215-a1c3be90cb109ad7-R,Under 37.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,total,native,T15M,3,NFL215-adbc39762ec63557-R,Under 37.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,total,native,T15M,4,NFL215-c3093110647028f1-R,Under 37.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,total,native,T15M,5,NFL215-3975876e0cfe3433-R,Under 37.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,total,native,T10M,1,NFL215-adbc39762ec63557-R,Under 37.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,total,native,T10M,2,NFL215-c6d9ea256630ba91-R,Under 37.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,total,native,T10M,3,NFL215-c3093110647028f1-R,Under 37.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,total,native,T10M,4,NFL215-0922e5f621f36646-R,Under 37.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,total,native,T10M,5,NFL215-39e5a813b590b237-R,Under 37.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,total,native,T5M,1,NFL215-5000bac0c11c1f3c-R,Under 37.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,total,native,T5M,2,NFL215-a1c3be90cb109ad7-R,Under 37.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,total,native,T5M,3,NFL215-3975876e0cfe3433-R,Under 37.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,total,native,T5M,4,NFL215-41abd2bef016f38a-R,Under 37.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,total,native,T5M,5,NFL215-adbc39762ec63557-R,Under 37.5,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,winner,two_yes,T5D,1,NFL215-950242e29836909d,PIT,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,after cutoff,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+kalshi,winner,two_yes,T5D,2,NFL-V16-W-295eeae802,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,after cutoff,2026-12-10T01:20:00Z,,,Separate model family,0
+kalshi,winner,two_yes,T5D,3,NFL-V16-W-5c39cf78ff,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,after cutoff,2026-12-06T01:10:36+00:00,,,Separate model family,0
+kalshi,winner,two_yes,T5D,4,NFL215-0526fcaa5a81db3e,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,after cutoff,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,winner,two_yes,T5D,5,NFL215-16ab6ed1bb24950d,PIT,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,after cutoff,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+kalshi,winner,two_yes,T2D,1,NFL-V16-W-5c39cf78ff,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,after cutoff,2026-12-06T01:10:36+00:00,,,Separate model family,0
+kalshi,winner,two_yes,T2D,2,NFL215-0a0ca7c497a24213,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,after cutoff,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+kalshi,winner,two_yes,T2D,3,NFL215-0f4a03773d8cf9bf,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,after cutoff,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,winner,two_yes,T2D,4,NFL215-44b0e2a9bd6e624e,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,after cutoff,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,winner,two_yes,T2D,5,NFL215-48702220ac922b11,PIT,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,after cutoff,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,winner,two_yes,T1D,1,NFL215-a8315ee3b3758456,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,after cutoff,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,winner,two_yes,T1D,2,NFL215-8a15c4a3d47bfaef,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,after cutoff,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,winner,two_yes,T1D,3,NFL215-951f2322bcab2e27,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,after cutoff,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,winner,two_yes,T1D,4,NFL215-48072eface53cb29,PIT,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,after cutoff,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,winner,two_yes,T1D,5,NFL-V16-W-a254448e2e,,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,after cutoff,,,,Abstained,0
+kalshi,winner,two_yes,T2H,1,NFL215-6cdd318a50e3b10e,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,winner,two_yes,T2H,2,NFL215-8a15c4a3d47bfaef,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,winner,two_yes,T2H,3,NFL215-14095b6e2bbf37fc,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,winner,two_yes,T2H,4,NFL215-4123b98f6ee6a88a,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,winner,two_yes,T2H,5,NFL215-a8315ee3b3758456,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,winner,two_yes,T1H,1,NFL215-6cdd318a50e3b10e,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,winner,two_yes,T1H,2,NFL215-8a15c4a3d47bfaef,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,winner,two_yes,T1H,3,NFL215-14095b6e2bbf37fc,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,winner,two_yes,T1H,4,NFL215-4123b98f6ee6a88a,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,winner,two_yes,T1H,5,NFL215-a8315ee3b3758456,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,winner,two_yes,T45M,1,NFL215-6cdd318a50e3b10e,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,winner,two_yes,T45M,2,NFL215-8a15c4a3d47bfaef,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,winner,two_yes,T45M,3,NFL215-14095b6e2bbf37fc,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,winner,two_yes,T45M,4,NFL215-4123b98f6ee6a88a,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,winner,two_yes,T45M,5,NFL215-a8315ee3b3758456,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,winner,two_yes,T30M,1,NFL-V16-W-4eff4b7270,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-12-06T01:10:36+00:00,,,Separate model family,0
+kalshi,winner,two_yes,T30M,2,NFL215-6cdd318a50e3b10e,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,winner,two_yes,T30M,3,NFL215-8a15c4a3d47bfaef,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,winner,two_yes,T30M,4,NFL215-14095b6e2bbf37fc,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,winner,two_yes,T30M,5,NFL215-1fa8a914c4c43f14,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,winner,two_yes,T15M,1,NFL215-6cdd318a50e3b10e,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,winner,two_yes,T15M,2,NFL215-8a15c4a3d47bfaef,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,winner,two_yes,T15M,3,NFL215-14095b6e2bbf37fc,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,winner,two_yes,T15M,4,NFL-V16-W-4eff4b7270,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-12-06T01:10:36+00:00,,,Separate model family,0
+kalshi,winner,two_yes,T15M,5,NFL215-4123b98f6ee6a88a,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,winner,two_yes,T10M,1,NFL215-6cdd318a50e3b10e,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,winner,two_yes,T10M,2,NFL215-8a15c4a3d47bfaef,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,winner,two_yes,T10M,3,NFL215-14095b6e2bbf37fc,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,winner,two_yes,T10M,4,NFL-V16-W-4eff4b7270,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-12-06T01:10:36+00:00,,,Separate model family,0
+kalshi,winner,two_yes,T10M,5,NFL215-4123b98f6ee6a88a,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,winner,two_yes,T5M,1,NFL-V16-W-4eff4b7270,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-12-06T01:10:36+00:00,,,Separate model family,0
+kalshi,winner,two_yes,T5M,2,NFL215-6cdd318a50e3b10e,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,winner,two_yes,T5M,3,NFL215-8a15c4a3d47bfaef,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,winner,two_yes,T5M,4,NFL215-14095b6e2bbf37fc,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+kalshi,winner,two_yes,T5M,5,NFL215-4123b98f6ee6a88a,JAX,2026-12-14T17:58:27.435Z,2026-12-14T17:59:51.163472Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,winner,main,T5D,1,NFL215-950242e29836909d,PIT,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,after cutoff,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+draftkings,winner,main,T5D,2,NFL215-73e5871a36e7aa0b,JAX,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,after cutoff,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+draftkings,winner,main,T5D,3,NFL215-3c14b47060a193d7,JAX,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,after cutoff,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+draftkings,winner,main,T5D,4,NFL215-1f6fa7d0014c8cfb,JAX,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,after cutoff,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+draftkings,winner,main,T5D,5,NFL215-4be115ec66a42e3f,JAX,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,after cutoff,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+draftkings,winner,main,T2D,1,NFL215-6cdd318a50e3b10e,JAX,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,after cutoff,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,winner,main,T2D,2,NFL215-8a15c4a3d47bfaef,JAX,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,after cutoff,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,winner,main,T2D,3,NFL215-14095b6e2bbf37fc,JAX,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,after cutoff,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,winner,main,T2D,4,NFL215-48072eface53cb29,PIT,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,after cutoff,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,winner,main,T2D,5,NFL215-4123b98f6ee6a88a,JAX,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,after cutoff,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,winner,main,T1D,1,NFL215-6cdd318a50e3b10e,JAX,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,after cutoff,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,winner,main,T1D,2,NFL215-a8315ee3b3758456,JAX,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,after cutoff,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,winner,main,T1D,3,NFL215-8a15c4a3d47bfaef,JAX,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,after cutoff,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,winner,main,T1D,4,NFL215-14095b6e2bbf37fc,JAX,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,after cutoff,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,winner,main,T1D,5,NFL215-951f2322bcab2e27,JAX,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,after cutoff,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,winner,main,T2H,1,NFL215-6cdd318a50e3b10e,JAX,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,winner,main,T2H,2,NFL215-8a15c4a3d47bfaef,JAX,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,winner,main,T2H,3,NFL215-14095b6e2bbf37fc,JAX,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,winner,main,T2H,4,NFL215-4123b98f6ee6a88a,JAX,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,winner,main,T2H,5,NFL215-a8315ee3b3758456,JAX,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,winner,main,T1H,1,NFL215-6cdd318a50e3b10e,JAX,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,winner,main,T1H,2,NFL215-8a15c4a3d47bfaef,JAX,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,winner,main,T1H,3,NFL215-14095b6e2bbf37fc,JAX,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,winner,main,T1H,4,NFL215-4123b98f6ee6a88a,JAX,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,winner,main,T1H,5,NFL215-a8315ee3b3758456,JAX,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,winner,main,T45M,1,NFL215-6cdd318a50e3b10e,JAX,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,winner,main,T45M,2,NFL215-8a15c4a3d47bfaef,JAX,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,winner,main,T45M,3,NFL215-14095b6e2bbf37fc,JAX,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,winner,main,T45M,4,NFL215-4123b98f6ee6a88a,JAX,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,winner,main,T45M,5,NFL215-a8315ee3b3758456,JAX,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,winner,main,T30M,1,NFL215-6cdd318a50e3b10e,JAX,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,winner,main,T30M,2,NFL215-8a15c4a3d47bfaef,JAX,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,winner,main,T30M,3,NFL215-14095b6e2bbf37fc,JAX,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,winner,main,T30M,4,NFL215-4123b98f6ee6a88a,JAX,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,winner,main,T30M,5,NFL215-a8315ee3b3758456,JAX,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,winner,main,T15M,1,NFL215-6cdd318a50e3b10e,JAX,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,winner,main,T15M,2,NFL215-8a15c4a3d47bfaef,JAX,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,winner,main,T15M,3,NFL215-14095b6e2bbf37fc,JAX,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,winner,main,T15M,4,NFL215-4123b98f6ee6a88a,JAX,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,winner,main,T15M,5,NFL215-a8315ee3b3758456,JAX,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,winner,main,T10M,1,NFL215-6cdd318a50e3b10e,JAX,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,winner,main,T10M,2,NFL215-8a15c4a3d47bfaef,JAX,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,winner,main,T10M,3,NFL215-14095b6e2bbf37fc,JAX,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,winner,main,T10M,4,NFL215-4123b98f6ee6a88a,JAX,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,winner,main,T10M,5,NFL215-a8315ee3b3758456,JAX,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,winner,main,T5M,1,NFL215-6cdd318a50e3b10e,JAX,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,winner,main,T5M,2,NFL215-8a15c4a3d47bfaef,JAX,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,winner,main,T5M,3,NFL215-14095b6e2bbf37fc,JAX,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,winner,main,T5M,4,NFL215-4123b98f6ee6a88a,JAX,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,winner,main,T5M,5,NFL215-a8315ee3b3758456,JAX,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,spread,main,T5D,1,NFL-V17-8238885ed6,JAX -6,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,after cutoff,2026-11-25T02:39:13Z,,,Separate model family,0
+draftkings,spread,main,T5D,2,NFL-V17-d23cdd5cd9,JAX -6,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,after cutoff,2026-11-25T02:39:13Z,,,Separate model family,0
+draftkings,spread,main,T5D,3,NFL-V17-d2fa6e4c99,JAX -6,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,after cutoff,2026-11-25T02:39:13Z,,,Separate model family,0
+draftkings,spread,main,T5D,4,NFL-V17-c2225bbff0,JAX -6,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,after cutoff,2026-11-25T02:39:13Z,,,Separate model family,0
+draftkings,spread,main,T5D,5,NFL215-98e2159e8882a32a,PIT +6,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,after cutoff,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+draftkings,spread,main,T2D,1,NFL215-3ac2f4e92784f621,,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,after cutoff,,1,1,Unavailable at this line,0
+draftkings,spread,main,T2D,2,NFL215-20411d2f0c97e752,,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,after cutoff,,1,1,Unavailable at this line,0
+draftkings,spread,main,T2D,3,NFL215-2ac7821d77cd0d69,,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,after cutoff,,1,1,Unavailable at this line,0
+draftkings,spread,main,T2D,4,NFL215-542ad086c02e127b,JAX -6,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,after cutoff,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+draftkings,spread,main,T2D,5,NFL-V17-8238885ed6,JAX -6,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,after cutoff,2026-11-25T02:39:13Z,,,Separate model family,0
+draftkings,spread,main,T1D,1,NFL215-3ac2f4e92784f621,,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,after cutoff,,1,1,Unavailable at this line,0
+draftkings,spread,main,T1D,2,NFL215-20411d2f0c97e752,,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,after cutoff,,1,1,Unavailable at this line,0
+draftkings,spread,main,T1D,3,NFL215-2ac7821d77cd0d69,,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,after cutoff,,1,1,Unavailable at this line,0
+draftkings,spread,main,T1D,4,NFL215-ef1a8fc317d21ed7,JAX -6,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,after cutoff,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+draftkings,spread,main,T1D,5,NFL215-6ba7d6efa8ec061d,,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,after cutoff,,1,1,Unavailable at this line,0
+draftkings,spread,main,T2H,1,NFL215-3ac2f4e92784f621,,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,,1,1,Unavailable at this line,0
+draftkings,spread,main,T2H,2,NFL215-20411d2f0c97e752,,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,,1,1,Unavailable at this line,0
+draftkings,spread,main,T2H,3,NFL215-6ba7d6efa8ec061d,,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,,1,1,Unavailable at this line,0
+draftkings,spread,main,T2H,4,NFL215-ef1a8fc317d21ed7,JAX -6,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+draftkings,spread,main,T2H,5,NFL215-2ac7821d77cd0d69,,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,,1,1,Unavailable at this line,0
+draftkings,spread,main,T1H,1,NFL215-3ac2f4e92784f621,,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,,1,1,Unavailable at this line,0
+draftkings,spread,main,T1H,2,NFL215-20411d2f0c97e752,,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,,1,1,Unavailable at this line,0
+draftkings,spread,main,T1H,3,NFL215-6ba7d6efa8ec061d,,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,,1,1,Unavailable at this line,0
+draftkings,spread,main,T1H,4,NFL215-ef1a8fc317d21ed7,JAX -6,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+draftkings,spread,main,T1H,5,NFL215-2ac7821d77cd0d69,,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,,1,1,Unavailable at this line,0
+draftkings,spread,main,T45M,1,NFL215-3ac2f4e92784f621,,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,,1,1,Unavailable at this line,0
+draftkings,spread,main,T45M,2,NFL215-20411d2f0c97e752,,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,,1,1,Unavailable at this line,0
+draftkings,spread,main,T45M,3,NFL215-6ba7d6efa8ec061d,,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,,1,1,Unavailable at this line,0
+draftkings,spread,main,T45M,4,NFL215-ef1a8fc317d21ed7,JAX -6,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+draftkings,spread,main,T45M,5,NFL215-2ac7821d77cd0d69,,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,,1,1,Unavailable at this line,0
+draftkings,spread,main,T30M,1,NFL215-3ac2f4e92784f621,,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,,1,1,Unavailable at this line,0
+draftkings,spread,main,T30M,2,NFL215-20411d2f0c97e752,,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,,1,1,Unavailable at this line,0
+draftkings,spread,main,T30M,3,NFL215-6ba7d6efa8ec061d,,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,,1,1,Unavailable at this line,0
+draftkings,spread,main,T30M,4,NFL215-ef1a8fc317d21ed7,JAX -6,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+draftkings,spread,main,T30M,5,NFL215-f019403f6356b676,,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,,1,1,Unavailable at this line,0
+draftkings,spread,main,T15M,1,NFL215-3ac2f4e92784f621,,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,,1,1,Unavailable at this line,0
+draftkings,spread,main,T15M,2,NFL215-20411d2f0c97e752,,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,,1,1,Unavailable at this line,0
+draftkings,spread,main,T15M,3,NFL215-6ba7d6efa8ec061d,,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,,1,1,Unavailable at this line,0
+draftkings,spread,main,T15M,4,NFL215-ef1a8fc317d21ed7,JAX -6,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+draftkings,spread,main,T15M,5,NFL215-f019403f6356b676,,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,,1,1,Unavailable at this line,0
+draftkings,spread,main,T10M,1,NFL215-3ac2f4e92784f621,,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,,1,1,Unavailable at this line,0
+draftkings,spread,main,T10M,2,NFL215-20411d2f0c97e752,,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,,1,1,Unavailable at this line,0
+draftkings,spread,main,T10M,3,NFL215-6ba7d6efa8ec061d,,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,,1,1,Unavailable at this line,0
+draftkings,spread,main,T10M,4,NFL215-ef1a8fc317d21ed7,JAX -6,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+draftkings,spread,main,T10M,5,NFL215-f019403f6356b676,,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,,1,1,Unavailable at this line,0
+draftkings,spread,main,T5M,1,NFL215-3ac2f4e92784f621,,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,,1,1,Unavailable at this line,0
+draftkings,spread,main,T5M,2,NFL215-20411d2f0c97e752,,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,,1,1,Unavailable at this line,0
+draftkings,spread,main,T5M,3,NFL215-6ba7d6efa8ec061d,,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,,1,1,Unavailable at this line,0
+draftkings,spread,main,T5M,4,NFL215-ef1a8fc317d21ed7,JAX -6,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+draftkings,spread,main,T5M,5,NFL215-f019403f6356b676,,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,,1,1,Unavailable at this line,0
+draftkings,total,main,T5D,1,NFL215-50d92cd4ac46b0a8-R,Under 37.5,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,after cutoff,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+draftkings,total,main,T5D,2,NFL215-7ee896a44f34f556-R,Under 37.5,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,after cutoff,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+draftkings,total,main,T5D,3,NFL215-cffa1f9333aa63ff-R,Under 37.5,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,after cutoff,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+draftkings,total,main,T5D,4,NFL215-e65f8d18df69a5ae,Over 37.5,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,after cutoff,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,total,main,T5D,5,NFL215-fe7fd097f7fd8801-R,Under 37.5,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,after cutoff,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+draftkings,total,main,T2D,1,NFL215-1c3fe098410386ba-R,Under 37.5,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,after cutoff,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,total,main,T2D,2,NFL215-4ebd563112e86994-R,Under 37.5,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,after cutoff,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,total,main,T2D,3,NFL215-50d92cd4ac46b0a8-R,Under 37.5,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,after cutoff,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+draftkings,total,main,T2D,4,NFL215-5f4b77655ea66600-R,Under 37.5,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,after cutoff,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+draftkings,total,main,T2D,5,NFL215-89efa62c9e424ab9-R,Under 37.5,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,after cutoff,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,total,main,T1D,1,NFL215-1c3fe098410386ba-R,Under 37.5,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,after cutoff,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,total,main,T1D,2,NFL215-4dc4d1a61f00981c-R,Under 37.5,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,after cutoff,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,total,main,T1D,3,NFL215-2b1de81ece8d493f-R,Under 37.5,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,after cutoff,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,total,main,T1D,4,NFL215-aaa386ca5c89b0ea-R,Under 37.5,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,after cutoff,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,total,main,T1D,5,NFL215-4c774759926fb2ae-R,Under 37.5,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,after cutoff,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+draftkings,total,main,T2H,1,NFL215-1c3fe098410386ba-R,Under 37.5,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,total,main,T2H,2,NFL215-3d754d2a6fc0bc6e-R,Under 37.5,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,total,main,T2H,3,NFL215-8b01d3b2e3ee8b03-R,Under 37.5,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+draftkings,total,main,T2H,4,NFL215-c3093110647028f1-R,Under 37.5,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,total,main,T2H,5,NFL215-f3a3387bbf1ec3a3-R,Under 37.5,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,total,main,T1H,1,NFL215-c3093110647028f1-R,Under 37.5,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,total,main,T1H,2,NFL215-f3a3387bbf1ec3a3-R,Under 37.5,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,total,main,T1H,3,NFL215-3d754d2a6fc0bc6e-R,Under 37.5,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,total,main,T1H,4,NFL215-4c774759926fb2ae-R,Under 37.5,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+draftkings,total,main,T1H,5,NFL215-52ad0a830a8b43f0-R,Under 37.5,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+draftkings,total,main,T45M,1,NFL215-c3093110647028f1-R,Under 37.5,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,total,main,T45M,2,NFL215-f3a3387bbf1ec3a3-R,Under 37.5,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,total,main,T45M,3,NFL215-a1c3be90cb109ad7-R,Under 37.5,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,total,main,T45M,4,NFL215-4c774759926fb2ae-R,Under 37.5,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+draftkings,total,main,T45M,5,NFL215-52ad0a830a8b43f0-R,Under 37.5,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+draftkings,total,main,T30M,1,NFL215-a1c3be90cb109ad7-R,Under 37.5,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,total,main,T30M,2,NFL215-c3093110647028f1-R,Under 37.5,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,total,main,T30M,3,NFL215-f3a3387bbf1ec3a3-R,Under 37.5,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,total,main,T30M,4,NFL215-ae83365f9513a25b-R,Under 37.5,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+draftkings,total,main,T30M,5,NFL215-15ea265e6a0e0ad8-R,Under 37.5,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+draftkings,total,main,T15M,1,NFL215-a1c3be90cb109ad7-R,Under 37.5,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,total,main,T15M,2,NFL215-c3093110647028f1-R,Under 37.5,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,total,main,T15M,3,NFL215-f3a3387bbf1ec3a3-R,Under 37.5,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,total,main,T15M,4,NFL215-3d754d2a6fc0bc6e-R,Under 37.5,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,total,main,T15M,5,NFL215-932f7b5a43505e4a-R,Under 37.5,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,total,main,T10M,1,NFL215-a1c3be90cb109ad7-R,Under 37.5,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,total,main,T10M,2,NFL215-c3093110647028f1-R,Under 37.5,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,total,main,T10M,3,NFL215-f3a3387bbf1ec3a3-R,Under 37.5,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,total,main,T10M,4,NFL215-3d754d2a6fc0bc6e-R,Under 37.5,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,total,main,T10M,5,NFL215-932f7b5a43505e4a-R,Under 37.5,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,total,main,T5M,1,NFL215-a1c3be90cb109ad7-R,Under 37.5,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,total,main,T5M,2,NFL215-c3093110647028f1-R,Under 37.5,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,total,main,T5M,3,NFL215-f3a3387bbf1ec3a3-R,Under 37.5,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+draftkings,total,main,T5M,4,NFL215-15ea265e6a0e0ad8-R,Under 37.5,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+draftkings,total,main,T5M,5,NFL215-3d754d2a6fc0bc6e-R,Under 37.5,2026-12-14T17:53:31Z,2026-12-14T17:59:51.163284Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,winner,main,T5D,1,NFL215-950242e29836909d,PIT,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,after cutoff,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+fanduel,winner,main,T5D,2,NFL215-73e5871a36e7aa0b,JAX,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,after cutoff,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+fanduel,winner,main,T5D,3,NFL215-3c14b47060a193d7,JAX,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,after cutoff,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+fanduel,winner,main,T5D,4,NFL215-1f6fa7d0014c8cfb,JAX,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,after cutoff,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+fanduel,winner,main,T5D,5,NFL215-4be115ec66a42e3f,JAX,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,after cutoff,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+fanduel,winner,main,T2D,1,NFL215-6cdd318a50e3b10e,JAX,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,after cutoff,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,winner,main,T2D,2,NFL215-8a15c4a3d47bfaef,JAX,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,after cutoff,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,winner,main,T2D,3,NFL215-14095b6e2bbf37fc,JAX,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,after cutoff,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,winner,main,T2D,4,NFL215-48072eface53cb29,PIT,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,after cutoff,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,winner,main,T2D,5,NFL215-4123b98f6ee6a88a,JAX,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,after cutoff,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,winner,main,T1D,1,NFL215-6cdd318a50e3b10e,JAX,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,after cutoff,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,winner,main,T1D,2,NFL215-a8315ee3b3758456,JAX,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,after cutoff,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,winner,main,T1D,3,NFL215-8a15c4a3d47bfaef,JAX,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,after cutoff,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,winner,main,T1D,4,NFL215-14095b6e2bbf37fc,JAX,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,after cutoff,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,winner,main,T1D,5,NFL215-951f2322bcab2e27,JAX,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,after cutoff,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,winner,main,T2H,1,NFL215-6cdd318a50e3b10e,JAX,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,winner,main,T2H,2,NFL215-8a15c4a3d47bfaef,JAX,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,winner,main,T2H,3,NFL215-14095b6e2bbf37fc,JAX,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,winner,main,T2H,4,NFL215-4123b98f6ee6a88a,JAX,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,winner,main,T2H,5,NFL215-a8315ee3b3758456,JAX,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,winner,main,T1H,1,NFL215-6cdd318a50e3b10e,JAX,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,winner,main,T1H,2,NFL215-8a15c4a3d47bfaef,JAX,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,winner,main,T1H,3,NFL215-14095b6e2bbf37fc,JAX,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,winner,main,T1H,4,NFL215-4123b98f6ee6a88a,JAX,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,winner,main,T1H,5,NFL215-a8315ee3b3758456,JAX,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,winner,main,T45M,1,NFL215-6cdd318a50e3b10e,JAX,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,winner,main,T45M,2,NFL215-8a15c4a3d47bfaef,JAX,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,winner,main,T45M,3,NFL215-14095b6e2bbf37fc,JAX,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,winner,main,T45M,4,NFL215-4123b98f6ee6a88a,JAX,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,winner,main,T45M,5,NFL215-a8315ee3b3758456,JAX,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,winner,main,T30M,1,NFL215-6cdd318a50e3b10e,JAX,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,winner,main,T30M,2,NFL215-8a15c4a3d47bfaef,JAX,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,winner,main,T30M,3,NFL215-14095b6e2bbf37fc,JAX,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,winner,main,T30M,4,NFL215-4123b98f6ee6a88a,JAX,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,winner,main,T30M,5,NFL215-a8315ee3b3758456,JAX,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,winner,main,T15M,1,NFL215-6cdd318a50e3b10e,JAX,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,winner,main,T15M,2,NFL215-8a15c4a3d47bfaef,JAX,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,winner,main,T15M,3,NFL215-14095b6e2bbf37fc,JAX,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,winner,main,T15M,4,NFL215-4123b98f6ee6a88a,JAX,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,winner,main,T15M,5,NFL215-a8315ee3b3758456,JAX,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,winner,main,T10M,1,NFL215-6cdd318a50e3b10e,JAX,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,winner,main,T10M,2,NFL215-8a15c4a3d47bfaef,JAX,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,winner,main,T10M,3,NFL215-14095b6e2bbf37fc,JAX,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,winner,main,T10M,4,NFL215-4123b98f6ee6a88a,JAX,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,winner,main,T10M,5,NFL215-a8315ee3b3758456,JAX,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,winner,main,T5M,1,NFL215-6cdd318a50e3b10e,JAX,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,winner,main,T5M,2,NFL215-8a15c4a3d47bfaef,JAX,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,winner,main,T5M,3,NFL215-14095b6e2bbf37fc,JAX,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,winner,main,T5M,4,NFL215-4123b98f6ee6a88a,JAX,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,winner,main,T5M,5,NFL215-a8315ee3b3758456,JAX,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,spread,main,T5D,1,NFL-V17-8238885ed6,JAX -6.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,after cutoff,2026-11-25T02:39:13Z,,,Separate model family,0
+fanduel,spread,main,T5D,2,NFL-V17-d23cdd5cd9,JAX -6.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,after cutoff,2026-11-25T02:39:13Z,,,Separate model family,0
+fanduel,spread,main,T5D,3,NFL215-98e2159e8882a32a,PIT +6.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,after cutoff,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+fanduel,spread,main,T5D,4,NFL-V17-d2fa6e4c99,JAX -6.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,after cutoff,2026-11-25T02:39:13Z,,,Separate model family,0
+fanduel,spread,main,T5D,5,NFL215-3a1a3d76115f8d82,PIT +6.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,after cutoff,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+fanduel,spread,main,T2D,1,NFL215-3ac2f4e92784f621,JAX -6.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,after cutoff,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,spread,main,T2D,2,NFL215-20411d2f0c97e752,JAX -6.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,after cutoff,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,spread,main,T2D,3,NFL215-2ac7821d77cd0d69,JAX -6.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,after cutoff,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,spread,main,T2D,4,NFL215-542ad086c02e127b,JAX -6.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,after cutoff,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+fanduel,spread,main,T2D,5,NFL215-6ba7d6efa8ec061d,JAX -6.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,after cutoff,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,spread,main,T1D,1,NFL215-3ac2f4e92784f621,JAX -6.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,after cutoff,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,spread,main,T1D,2,NFL215-20411d2f0c97e752,JAX -6.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,after cutoff,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,spread,main,T1D,3,NFL215-ef1a8fc317d21ed7,JAX -6.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,after cutoff,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+fanduel,spread,main,T1D,4,NFL215-877060979c4304a0,JAX -6.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,after cutoff,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+fanduel,spread,main,T1D,5,NFL215-2ac7821d77cd0d69,JAX -6.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,after cutoff,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,spread,main,T2H,1,NFL215-3ac2f4e92784f621,JAX -6.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,spread,main,T2H,2,NFL215-20411d2f0c97e752,JAX -6.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,spread,main,T2H,3,NFL215-ef1a8fc317d21ed7,JAX -6.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+fanduel,spread,main,T2H,4,NFL215-6ba7d6efa8ec061d,JAX -6.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,spread,main,T2H,5,NFL215-877060979c4304a0,JAX -6.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+fanduel,spread,main,T1H,1,NFL215-3ac2f4e92784f621,JAX -6.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,spread,main,T1H,2,NFL215-20411d2f0c97e752,JAX -6.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,spread,main,T1H,3,NFL215-ef1a8fc317d21ed7,JAX -6.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+fanduel,spread,main,T1H,4,NFL215-6ba7d6efa8ec061d,JAX -6.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,spread,main,T1H,5,NFL215-877060979c4304a0,JAX -6.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+fanduel,spread,main,T45M,1,NFL215-3ac2f4e92784f621,JAX -6.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,spread,main,T45M,2,NFL215-20411d2f0c97e752,JAX -6.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,spread,main,T45M,3,NFL215-ef1a8fc317d21ed7,JAX -6.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+fanduel,spread,main,T45M,4,NFL215-6ba7d6efa8ec061d,JAX -6.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,spread,main,T45M,5,NFL215-2ac7821d77cd0d69,JAX -6.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,spread,main,T30M,1,NFL215-3ac2f4e92784f621,JAX -6.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,spread,main,T30M,2,NFL215-20411d2f0c97e752,JAX -6.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,spread,main,T30M,3,NFL215-ef1a8fc317d21ed7,JAX -6.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+fanduel,spread,main,T30M,4,NFL215-6ba7d6efa8ec061d,JAX -6.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,spread,main,T30M,5,NFL215-2ac7821d77cd0d69,JAX -6.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,spread,main,T15M,1,NFL215-3ac2f4e92784f621,JAX -6.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,spread,main,T15M,2,NFL215-20411d2f0c97e752,JAX -6.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,spread,main,T15M,3,NFL215-ef1a8fc317d21ed7,JAX -6.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+fanduel,spread,main,T15M,4,NFL215-877060979c4304a0,JAX -6.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+fanduel,spread,main,T15M,5,NFL215-6ba7d6efa8ec061d,JAX -6.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,spread,main,T10M,1,NFL215-3ac2f4e92784f621,JAX -6.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,spread,main,T10M,2,NFL215-20411d2f0c97e752,JAX -6.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,spread,main,T10M,3,NFL215-ef1a8fc317d21ed7,JAX -6.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+fanduel,spread,main,T10M,4,NFL215-877060979c4304a0,JAX -6.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+fanduel,spread,main,T10M,5,NFL215-458b418b8f852c23,PIT +6.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,spread,main,T5M,1,NFL215-3ac2f4e92784f621,JAX -6.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,spread,main,T5M,2,NFL215-20411d2f0c97e752,JAX -6.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,spread,main,T5M,3,NFL215-ef1a8fc317d21ed7,JAX -6.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+fanduel,spread,main,T5M,4,NFL215-877060979c4304a0,JAX -6.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+fanduel,spread,main,T5M,5,NFL215-458b418b8f852c23,PIT +6.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,total,main,T5D,1,NFL215-50d92cd4ac46b0a8-R,Under 37.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,after cutoff,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+fanduel,total,main,T5D,2,NFL215-7ee896a44f34f556-R,Under 37.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,after cutoff,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+fanduel,total,main,T5D,3,NFL215-cffa1f9333aa63ff-R,Under 37.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,after cutoff,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+fanduel,total,main,T5D,4,NFL215-fe7fd097f7fd8801-R,Under 37.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,after cutoff,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+fanduel,total,main,T5D,5,NFL215-38c811a10991e6df-R,Under 37.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,after cutoff,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+fanduel,total,main,T2D,1,NFL215-4ebd563112e86994-R,Under 37.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,after cutoff,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,total,main,T2D,2,NFL215-aaa386ca5c89b0ea-R,Under 37.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,after cutoff,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,total,main,T2D,3,NFL215-95dda4be3973d5d1-R,Under 37.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,after cutoff,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,total,main,T2D,4,NFL215-ee8522f251f8b93b-R,Under 37.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,after cutoff,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,total,main,T2D,5,NFL215-5f4b77655ea66600-R,Under 37.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,after cutoff,2026-11-25T02:39:13Z,0,0,No weekly market group,0
+fanduel,total,main,T1D,1,NFL215-aaa386ca5c89b0ea-R,Under 37.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,after cutoff,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,total,main,T1D,2,NFL215-4ebd563112e86994-R,Under 37.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,after cutoff,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,total,main,T1D,3,NFL215-2b1de81ece8d493f-R,Under 37.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,after cutoff,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,total,main,T1D,4,NFL215-ec268e0cd73b1242-R,Under 37.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,after cutoff,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,total,main,T1D,5,NFL217-066ae7285502c55c-R,Under 37.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,after cutoff,2026-11-25T02:39:13Z,,,Separate model family,0
+fanduel,total,main,T2H,1,NFL215-4ebd563112e86994-R,Under 37.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,total,main,T2H,2,NFL215-aaa386ca5c89b0ea-R,Under 37.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,total,main,T2H,3,NFL215-a1c3be90cb109ad7-R,Under 37.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,total,main,T2H,4,NFL215-3be001fa7181e86d-R,Under 37.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,total,main,T2H,5,NFL215-3d754d2a6fc0bc6e-R,Under 37.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,total,main,T1H,1,NFL215-3d754d2a6fc0bc6e-R,Under 37.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,total,main,T1H,2,NFL215-c6d9ea256630ba91-R,Under 37.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,total,main,T1H,3,NFL215-4ebd563112e86994-R,Under 37.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,total,main,T1H,4,NFL215-932f7b5a43505e4a-R,Under 37.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,total,main,T1H,5,NFL215-adbc39762ec63557-R,Under 37.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,total,main,T45M,1,NFL215-3d754d2a6fc0bc6e-R,Under 37.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,total,main,T45M,2,NFL215-c6d9ea256630ba91-R,Under 37.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,total,main,T45M,3,NFL215-932f7b5a43505e4a-R,Under 37.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,total,main,T45M,4,NFL215-adbc39762ec63557-R,Under 37.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,total,main,T45M,5,NFL215-c3093110647028f1-R,Under 37.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,total,main,T30M,1,NFL215-3d754d2a6fc0bc6e-R,Under 37.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,total,main,T30M,2,NFL215-c6d9ea256630ba91-R,Under 37.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,total,main,T30M,3,NFL215-5e16e6253f858111-R,Under 37.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,total,main,T30M,4,NFL215-932f7b5a43505e4a-R,Under 37.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,total,main,T30M,5,NFL215-a1c3be90cb109ad7-R,Under 37.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,total,main,T15M,1,NFL215-3d754d2a6fc0bc6e-R,Under 37.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,total,main,T15M,2,NFL215-932f7b5a43505e4a-R,Under 37.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,total,main,T15M,3,NFL215-c6d9ea256630ba91-R,Under 37.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,total,main,T15M,4,NFL215-3be001fa7181e86d-R,Under 37.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,total,main,T15M,5,NFL215-4ebd563112e86994-R,Under 37.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,total,main,T10M,1,NFL215-3d754d2a6fc0bc6e-R,Under 37.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,total,main,T10M,2,NFL215-932f7b5a43505e4a-R,Under 37.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,total,main,T10M,3,NFL215-c6d9ea256630ba91-R,Under 37.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,total,main,T10M,4,NFL215-3be001fa7181e86d-R,Under 37.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,total,main,T10M,5,NFL215-4ebd563112e86994-R,Under 37.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,total,main,T5M,1,NFL215-3d754d2a6fc0bc6e-R,Under 37.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,total,main,T5M,2,NFL215-c6d9ea256630ba91-R,Under 37.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,total,main,T5M,3,NFL215-4ebd563112e86994-R,Under 37.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,total,main,T5M,4,NFL215-5e16e6253f858111-R,Under 37.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
+fanduel,total,main,T5M,5,NFL215-932f7b5a43505e4a-R,Under 37.5,2026-12-14T17:57:43Z,2026-12-14T17:59:51.163353Z,early preview,2026-11-25T02:39:13Z,1,1,Weekly market columns retained,0
