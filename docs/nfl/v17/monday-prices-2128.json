@@ -1,0 +1,552 @@
+{
+  "game": "2026_14_PIT_JAX",
+  "archive": "week 14",
+  "source_refresh": [
+    "draftkings",
+    "fanduel",
+    "kalshi"
+  ],
+  "provider_updated": true,
+  "direct_exchange_updated": true,
+  "clock": {
+    "kalshi": {
+      "t": "2026-12-14T05:23:10.888Z",
+      "captured": "2026-12-14T05:23:10.888Z",
+      "calc": "2026-12-14T05:28:58.640407+00:00",
+      "kick": "2026-12-15T01:15:00.000Z"
+    },
+    "draftkings": {
+      "t": "2026-12-14T05:23:51Z",
+      "captured": "2026-12-14T05:23:55.681972Z",
+      "calc": "2026-12-14T05:28:58.640407+00:00",
+      "kick": "2026-12-15T01:15:00.000Z"
+    },
+    "fanduel": {
+      "t": "2026-12-14T05:23:52Z",
+      "captured": "2026-12-14T05:23:55.681972Z",
+      "calc": "2026-12-14T05:28:58.640407+00:00",
+      "kick": "2026-12-15T01:15:00.000Z"
+    }
+  },
+  "provider": {
+    "draftkings": {
+      "spread": {
+        "labels": [
+          "JAX -6",
+          "PIT +6"
+        ],
+        "gross": [
+          "1.89",
+          "1.93"
+        ],
+        "asof": "2026-12-14T05:23:51Z",
+        "observed": "2026-12-14T05:23:55.681972Z"
+      },
+      "total": {
+        "labels": [
+          "Over 37.5",
+          "Under 37.5"
+        ],
+        "gross": [
+          "1.93",
+          "1.88"
+        ],
+        "asof": "2026-12-14T05:23:51Z",
+        "observed": "2026-12-14T05:23:55.681972Z"
+      },
+      "winner": {
+        "labels": [
+          "JAX",
+          "PIT"
+        ],
+        "gross": [
+          "1.37",
+          "3.24"
+        ],
+        "asof": "2026-12-14T05:23:51Z",
+        "observed": "2026-12-14T05:23:55.681972Z"
+      }
+    },
+    "fanduel": {
+      "spread": {
+        "labels": [
+          "JAX -6.5",
+          "PIT +6.5"
+        ],
+        "gross": [
+          "1.95",
+          "1.87"
+        ],
+        "asof": "2026-12-14T05:23:52Z",
+        "observed": "2026-12-14T05:23:55.681972Z"
+      },
+      "total": {
+        "labels": [
+          "Over 37.5",
+          "Under 37.5"
+        ],
+        "gross": [
+          "1.91",
+          "1.91"
+        ],
+        "asof": "2026-12-14T05:23:52Z",
+        "observed": "2026-12-14T05:23:55.681972Z"
+      },
+      "winner": {
+        "labels": [
+          "JAX",
+          "PIT"
+        ],
+        "gross": [
+          "1.36",
+          "3.3"
+        ],
+        "asof": "2026-12-14T05:23:52Z",
+        "observed": "2026-12-14T05:23:55.681972Z"
+      }
+    },
+    "kalshi": {
+      "spread": {
+        "labels": [
+          "JAX -6.5",
+          "PIT +6.5"
+        ],
+        "gross": [
+          "2.04",
+          "1.92"
+        ],
+        "asof": "2026-12-14T05:23:51Z",
+        "observed": "2026-12-14T05:23:55.681972Z"
+      },
+      "total": {
+        "labels": [
+          "Over 37.5",
+          "Under 37.5"
+        ],
+        "gross": [
+          "1.92",
+          "2.04"
+        ],
+        "asof": "2026-12-14T05:23:51Z",
+        "observed": "2026-12-14T05:23:55.681972Z"
+      },
+      "winner": {
+        "labels": [
+          "JAX",
+          "PIT"
+        ],
+        "gross": [
+          "1.39",
+          "3.45"
+        ],
+        "asof": "2026-12-14T05:23:51Z",
+        "observed": "2026-12-14T05:23:55.681972Z"
+      }
+    },
+    "polymarket_us": {
+      "spread": {
+        "labels": [
+          "JAX -6.5",
+          "PIT +6.5"
+        ],
+        "gross": [
+          "2.06",
+          "1.92"
+        ],
+        "asof": "2026-12-14T05:23:40Z",
+        "observed": "2026-12-14T05:23:55.681972Z"
+      },
+      "total": {
+        "labels": [
+          "Over 37.5",
+          "Under 37.5"
+        ],
+        "gross": [
+          "1.94",
+          "2.04"
+        ],
+        "asof": "2026-12-14T05:23:40Z",
+        "observed": "2026-12-14T05:23:55.681972Z"
+      },
+      "winner": {
+        "labels": [
+          "JAX",
+          "PIT"
+        ],
+        "gross": [
+          "1.39",
+          "3.45"
+        ],
+        "asof": "2026-12-14T05:23:42Z",
+        "observed": "2026-12-14T05:23:55.681972Z"
+      }
+    }
+  },
+  "provider_price_changes": 10,
+  "provider_line_changes": 1,
+  "coverage": 464,
+  "slots": 500,
+  "leaders": 91,
+  "matched_pick_changes": 0,
+  "signed": 0,
+  "graded": 0,
+  "above_first_deadline": "The earlier price and preview remain in the prior record. A later refresh never earns credit for an earlier deadline.",
+  "active_game_changed": false,
+  "weekly_locks_changed": 0,
+  "circa_changed": 0,
+  "missing": [
+    [
+      "2026_14_PIT_JAX",
+      "draftkings",
+      "spread",
+      "main",
+      "T2D",
+      1,
+      "NFL215-3ac2f4e92784f621"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "draftkings",
+      "spread",
+      "main",
+      "T2D",
+      2,
+      "NFL215-20411d2f0c97e752"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "draftkings",
+      "spread",
+      "main",
+      "T2D",
+      3,
+      "NFL215-2ac7821d77cd0d69"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "draftkings",
+      "spread",
+      "main",
+      "T1D",
+      1,
+      "NFL215-3ac2f4e92784f621"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "draftkings",
+      "spread",
+      "main",
+      "T1D",
+      2,
+      "NFL215-20411d2f0c97e752"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "draftkings",
+      "spread",
+      "main",
+      "T1D",
+      3,
+      "NFL215-2ac7821d77cd0d69"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "draftkings",
+      "spread",
+      "main",
+      "T1D",
+      5,
+      "NFL215-6ba7d6efa8ec061d"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "draftkings",
+      "spread",
+      "main",
+      "T2H",
+      1,
+      "NFL215-3ac2f4e92784f621"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "draftkings",
+      "spread",
+      "main",
+      "T2H",
+      2,
+      "NFL215-20411d2f0c97e752"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "draftkings",
+      "spread",
+      "main",
+      "T2H",
+      3,
+      "NFL215-6ba7d6efa8ec061d"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "draftkings",
+      "spread",
+      "main",
+      "T2H",
+      5,
+      "NFL215-2ac7821d77cd0d69"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "draftkings",
+      "spread",
+      "main",
+      "T1H",
+      1,
+      "NFL215-3ac2f4e92784f621"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "draftkings",
+      "spread",
+      "main",
+      "T1H",
+      2,
+      "NFL215-20411d2f0c97e752"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "draftkings",
+      "spread",
+      "main",
+      "T1H",
+      3,
+      "NFL215-6ba7d6efa8ec061d"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "draftkings",
+      "spread",
+      "main",
+      "T1H",
+      5,
+      "NFL215-2ac7821d77cd0d69"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "draftkings",
+      "spread",
+      "main",
+      "T45M",
+      1,
+      "NFL215-3ac2f4e92784f621"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "draftkings",
+      "spread",
+      "main",
+      "T45M",
+      2,
+      "NFL215-20411d2f0c97e752"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "draftkings",
+      "spread",
+      "main",
+      "T45M",
+      3,
+      "NFL215-6ba7d6efa8ec061d"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "draftkings",
+      "spread",
+      "main",
+      "T45M",
+      5,
+      "NFL215-2ac7821d77cd0d69"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "draftkings",
+      "spread",
+      "main",
+      "T30M",
+      1,
+      "NFL215-3ac2f4e92784f621"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "draftkings",
+      "spread",
+      "main",
+      "T30M",
+      2,
+      "NFL215-20411d2f0c97e752"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "draftkings",
+      "spread",
+      "main",
+      "T30M",
+      3,
+      "NFL215-6ba7d6efa8ec061d"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "draftkings",
+      "spread",
+      "main",
+      "T30M",
+      5,
+      "NFL215-f019403f6356b676"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "draftkings",
+      "spread",
+      "main",
+      "T15M",
+      1,
+      "NFL215-3ac2f4e92784f621"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "draftkings",
+      "spread",
+      "main",
+      "T15M",
+      2,
+      "NFL215-20411d2f0c97e752"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "draftkings",
+      "spread",
+      "main",
+      "T15M",
+      3,
+      "NFL215-6ba7d6efa8ec061d"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "draftkings",
+      "spread",
+      "main",
+      "T15M",
+      5,
+      "NFL215-f019403f6356b676"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "draftkings",
+      "spread",
+      "main",
+      "T10M",
+      1,
+      "NFL215-3ac2f4e92784f621"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "draftkings",
+      "spread",
+      "main",
+      "T10M",
+      2,
+      "NFL215-20411d2f0c97e752"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "draftkings",
+      "spread",
+      "main",
+      "T10M",
+      3,
+      "NFL215-6ba7d6efa8ec061d"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "draftkings",
+      "spread",
+      "main",
+      "T10M",
+      5,
+      "NFL215-f019403f6356b676"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "draftkings",
+      "spread",
+      "main",
+      "T5M",
+      1,
+      "NFL215-3ac2f4e92784f621"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "draftkings",
+      "spread",
+      "main",
+      "T5M",
+      2,
+      "NFL215-20411d2f0c97e752"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "draftkings",
+      "spread",
+      "main",
+      "T5M",
+      3,
+      "NFL215-6ba7d6efa8ec061d"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "draftkings",
+      "spread",
+      "main",
+      "T5M",
+      5,
+      "NFL215-f019403f6356b676"
+    ],
+    [
+      "2026_14_PIT_JAX",
+      "kalshi",
+      "winner",
+      "two_yes",
+      "T1D",
+      5,
+      "NFL-V16-W-a254448e2e"
+    ]
+  ],
+  "routes": {
+    "nfl215_verified_frozen_output": 109,
+    "nfl215_verified_cache": 20,
+    "v17_fixed_prediction": 8,
+    "v16_fixed": 9,
+    "r217_saved_distribution": 2,
+    "v16_replay": 2,
+    "v17_saved_law": 2,
+    "r215_bit_matched_replay": 18,
+    "v17_prior_verified": 1,
+    "v17_verified_new_strike": 4,
+    "registered_host_replay": 3
+  },
+  "draftkings_spread_check": {
+    "NFL215-3ac2f4e92784f621": "Archived market levels unavailable",
+    "NFL215-20411d2f0c97e752": "Archived market levels unavailable",
+    "NFL215-6ba7d6efa8ec061d": "Archived market levels unavailable",
+    "NFL215-ef1a8fc317d21ed7": "721/721 original forecast bytes verified \u00b7 prior preview same side, different score",
+    "NFL215-f019403f6356b676": "Archived market levels unavailable",
+    "NFL215-2ac7821d77cd0d69": "Archived market levels unavailable",
+    "NFL215-542ad086c02e127b": "721/721 original forecast bytes verified",
+    "NFL215-98e2159e8882a32a": "721/721 original forecast bytes verified",
+    "NFL-V17-c2225bbff0": "Verified fit and previous exact probability",
+    "NFL-V17-d2fa6e4c99": "Verified fit and previous exact probability",
+    "NFL-V17-d23cdd5cd9": "Verified fit and previous exact probability",
+    "NFL-V17-8238885ed6": "Verified fit and previous exact probability"
+  },
+  "changed_question_slots": 50,
+  "changed_question_covered": 15
+}
