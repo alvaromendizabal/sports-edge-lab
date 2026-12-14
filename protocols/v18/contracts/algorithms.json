@@ -1,0 +1,57 @@
+{
+  "version": 18,
+  "season_split": {"season_key": "official_start_year", "include_postseason": true, "train": [2020, 2021, 2022, 2023, 2024], "oof_origins": [2022, 2023, 2024], "validation": 2025, "test": 2026, "missing_clocked_inputs": "partial_only", "fit_on_validation": false, "fit_on_test": false, "lock_before_test": true},
+  "minimum_distinct": 25,
+  "scope": ["spread", "total"],
+  "held_season_start": {
+    "nfl": [2025],
+    "fbs": [2025],
+    "nba": [2025],
+    "ncaam": [2025],
+    "ncaaw": [2025]
+  },
+  "sklearn": {
+    "linear": {
+      "logistic": ["LogisticRegression", "LogisticRegressionCV"],
+      "ordinary_least_squares": ["LinearRegression"],
+      "ridge": ["Ridge", "RidgeCV", "RidgeClassifier", "RidgeClassifierCV"],
+      "elastic_net": ["ElasticNet", "ElasticNetCV", "MultiTaskElasticNet", "MultiTaskElasticNetCV"],
+      "orthogonal_matching_pursuit": ["OrthogonalMatchingPursuit", "OrthogonalMatchingPursuitCV"],
+      "ard": ["ARDRegression"],
+      "partial_least_squares": ["PLSRegression"]
+    },
+    "robust_and_distributional": {
+      "huber": ["HuberRegressor"],
+      "theil_sen": ["TheilSenRegressor"],
+      "ransac": ["RANSACRegressor"],
+      "quantile": ["QuantileRegressor"],
+      "poisson": ["PoissonRegressor"]
+    },
+    "tree": {
+      "decision_tree": ["DecisionTreeClassifier", "DecisionTreeRegressor"],
+      "random_forest": ["RandomForestClassifier", "RandomForestRegressor"],
+      "extra_trees": ["ExtraTreesClassifier", "ExtraTreesRegressor"],
+      "adaboost": ["AdaBoostClassifier", "AdaBoostRegressor"],
+      "gradient_boosting": ["GradientBoostingClassifier", "GradientBoostingRegressor"],
+      "histogram_gradient_boosting": ["HistGradientBoostingClassifier", "HistGradientBoostingRegressor"]
+    },
+    "kernel_and_distance": {
+      "svm": ["SVC", "NuSVC", "LinearSVC", "SVR", "NuSVR", "LinearSVR"],
+      "gaussian_process": ["GaussianProcessClassifier", "GaussianProcessRegressor"],
+      "knn": ["KNeighborsClassifier", "KNeighborsRegressor"],
+      "nearest_centroid": ["NearestCentroid"]
+    },
+    "probabilistic": {
+      "gaussian_nb": ["GaussianNB"],
+      "bernoulli_nb": ["BernoulliNB"],
+      "lda": ["LinearDiscriminantAnalysis"],
+      "qda": ["QuadraticDiscriminantAnalysis"]
+    },
+    "neural": {
+      "mlp": ["MLPClassifier", "MLPRegressor"],
+      "perceptron": ["Perceptron"]
+    }
+  },
+  "additional": ["XGBoost", "LightGBM", "CatBoost", "PyTorch", "TensorFlow"],
+  "comparators": ["blend", "stack", "weighted_vote", "caucus", "incumbent", "market", "ablation"]
+}

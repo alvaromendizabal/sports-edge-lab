@@ -1,14 +1,16 @@
-<!-- JANUS_FORECAST_V17 -->
-# Janus Forecast · V17
+<!-- JANUS_FORECAST_V18 -->
+# Janus Forecast · V18
 
-[Five owner guides](protocols/v17/README.md) · [Copy an execution prompt](protocols/v17/short-prompts.md) · [Model caucus](protocols/v17/caucus.md) · [Project exchange](protocols/v17/exchange.md) · [Current evidence](protocols/v17/status.md) · [Check the implementation](protocols/v17/reference/README.md)
+[Five owner guides](protocols/v18/README.md) · [Copy an execution prompt](protocols/v18/short-prompts.md) · [Model caucus](protocols/v18/caucus.md) · [Project exchange](protocols/v18/exchange.md) · [Current evidence](protocols/v18/status.md) · [Check the implementation](protocols/v18/reference/README.md)
 
 [**NFL**](https://nfl.janusforecast.com/) · [**College football**](https://cfb.janusforecast.com/) · [**NBA**](https://nba.janusforecast.com/) · [**College men**](https://ncaam.janusforecast.com/) · [**College women**](https://ncaaw.janusforecast.com/)
 
-V17 governs new work across five independent competitions. Keep every game visible at all ten decision times. Test shared methods on each competition’s own history. Compare individual picks and three caucuses on matched questions. Track spread and total accuracy separately toward 75%. The existing dashboards retain their actual edition labels until each project publishes new verified results. Earlier reports below preserve their original definitions.
+V18 governs new work across five independent competitions. Keep every game visible at all ten decision times. Test shared methods on each competition’s own history. Compare individual picks and three caucuses on matched questions. Track spread and total accuracy separately toward 75%. The existing dashboards retain their actual edition labels until each project publishes new verified results. Earlier reports below preserve their original definitions.
 
-[Injury impact](protocols/v17/injuries.md) · [Algorithm requirements](protocols/v17/algorithms.md) · [Stories](protocols/v17/stories.md)
-<!-- /JANUS_FORECAST_V17 -->
+[Injury impact](protocols/v18/injuries.md) · [Algorithm requirements](protocols/v18/algorithms.md) · [Stories](protocols/v18/stories.md)
+
+[Season boundaries](protocols/v18/seasons.md) · Fit on 2020–21 through 2024–25, validate on 2025–26 and test on 2026–27. Football uses the start year. Freeze before testing. [V17 archive](protocols/v17/README.md).
+<!-- /JANUS_FORECAST_V18 -->
 
 <!-- NCAA_V15_CURRENT -->
 ## NCAA Division I basketball · December 7 validation and picks
