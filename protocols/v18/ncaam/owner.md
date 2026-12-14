@@ -1,5 +1,7 @@
 # NCAA Division I men’s basketball · Janus Forecast V18
 
+**[Kalshi coverage first](../kalshi.md).** Before training or selection, recover winner, spread and total prices for every game at all ten cutoffs in 2025–26 validation and 2026–27 testing. Archive both ledgers and report gaps separately. Keep all four venues. Never select on test data.
+
 [V18 season split and test eligibility](../seasons.md)
 
 **Train on 2020–21 through 2024–25. Use 2025–26 for validation only and 2026–27 for testing only. Keep postseason with its starting season.**
@@ -40,7 +42,7 @@ Preserve approved Stories on the live site, GitHub and offline. Support team, ma
 
 Only men’s Division I basketball. Keep the established men’s membership and opponent scope, nonconference and neutral-site games, multi-team events, conference tournaments and national postseason. Preserve sparse opponents, late bracket matchups and original season IDs. Reconcile same-day rematches and aliases in both directions. Do not run or alter the women’s election, fitted states, grades or active pointer.
 
-Recover the men’s V16 preparation, signed historical capsules, V5 frozen manifest and newer validated partials. Start the coverage audit at five days and one hour. Resolve why a native winner is absent even where a separate team-YES comparison exists. Recheck the 19 paired-but-ungraded spread and total rows in each one-hour panel. Inspect the large fallback contribution on the fifteen-minute total. Keep score-only projections alive for games with no eligible quote.
+Recover the men’s V16 preparation, signed historical capsules, V5 frozen manifest and newer validated partials. Audit all ten cutoffs, including five days and one hour. Resolve why a native winner is absent even where a separate team-YES comparison exists. Recheck the 19 paired-but-ungraded spread and total rows in each one-hour panel. Inspect the large fallback contribution on the fifteen-minute total. Keep score-only projections alive for games with no eligible quote.
 
 Test possession pace versus points per possession, opponent-adjusted efficiency, shot quality, three-point volatility, turnovers, offensive glass, foul and free-throw rates, rotation and transfer continuity, rest, multi-day travel and neutral venues. Compare partial pooling across conferences, direct classifiers and joint score laws. Audit the timestamp of each roster update. Use local training folds to adapt NFL direction/weekly controls and NBA availability methods for the men’s competition.
 

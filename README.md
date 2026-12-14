@@ -1,6 +1,8 @@
 <!-- JANUS_FORECAST_V18 -->
 # Janus Forecast · V18
 
+**[Kalshi coverage first](protocols/v18/kalshi.md).** Before training or selection, recover winner, spread and total prices for every game at all ten cutoffs in 2025–26 validation and 2026–27 testing. Archive both ledgers and report gaps separately. Keep all four venues. Never select on test data.
+
 [Five owner guides](protocols/v18/README.md) · [Copy an execution prompt](protocols/v18/short-prompts.md) · [Model caucus](protocols/v18/caucus.md) · [Project exchange](protocols/v18/exchange.md) · [Current evidence](protocols/v18/status.md) · [Check the implementation](protocols/v18/reference/README.md)
 
 [**NFL**](https://nfl.janusforecast.com/) · [**College football**](https://cfb.janusforecast.com/) · [**NBA**](https://nba.janusforecast.com/) · [**College men**](https://ncaam.janusforecast.com/) · [**College women**](https://ncaaw.janusforecast.com/)

@@ -1,11 +1,15 @@
 # NCAA Division I men’s basketball · V18 supplemental prompt
 
+**[Kalshi coverage first](../kalshi.md).** Before training or selection, recover winner, spread and total prices for every game at all ten cutoffs in 2025–26 validation and 2026–27 testing. Archive both ledgers and report gaps separately. Keep all four venues. Never select on test data.
+
 [V18 season split and test eligibility](../seasons.md)
 
 Use with the [short prompt](run.md) and [owner directive](owner.md). The same additions are part of the owner directive, so the short prompt also works on its own.
 
 ```text
 For NCAA Division I men’s basketball only, apply these additions alongside my V18 execution prompt. Keep the entire scientific, recovery, access and owner-launch scope.
+
+Kalshi first. Before training or selection, recover and archive every game at all ten cutoffs for winner, spread and total in 2025–26 validation and 2026–27 testing. Use authorized The Odds API history, alternates and native bid/ask archives. Report exact, earlier, late, missing and pending rows by source. Never substitute another venue or select on test data.
 
 Train on 2020–21 through 2024–25. Use 2025–26 for validation only and 2026–27 for testing only. Keep postseason with its starting season. Fit only on training data. Use chronological out-of-fold predictions only within training. Select models, policies and delegates on validation alone. Freeze all choices before opening eligible test outcomes. Never refit after selection. Report previously seen test games as historical replay only.
 

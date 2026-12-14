@@ -1,5 +1,7 @@
 # Multicore execution, visible progress and delivery
 
+**[Kalshi coverage first](kalshi.md).** Before training or selection, recover winner, spread and total prices for every game at all ten cutoffs in 2025–26 validation and 2026–27 testing. Archive both ledgers and report gaps separately. Keep all four venues. Never select on test data.
+
 [Season rules](seasons.md) · Train on 2020–21 through 2024–25. Validate on 2025–26 only. Freeze before testing on 2026–27. Football uses the starting year. No refit on validation or test.
 
 [Injury impact](injuries.md) · [Algorithm requirements](algorithms.md) · [Stories](stories.md)
