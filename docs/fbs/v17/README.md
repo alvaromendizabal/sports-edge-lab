@@ -14,7 +14,7 @@ The [new offline presentation](offline/porcelain-20261214/README.md) retains the
 
 All 747 embedded resources, scientific arithmetic programs, source configuration and dated status records are preserved. Thirteen focused actual-theme-runtime tests cover all 63 icons, first paint, preference precedence, storage failure and reset. Seven actual-downloader tests cover full reconstruction, exact manifest identities and tamper/bounds failures using injected local streaming reads. Browser and public-host checks remain separate; these checks do not claim a real browser file-origin visual inspection or new scientific performance. See the [presentation change record](presentation/porcelain-20261214.json).
 
-Reproduce the presentation checks from the repository root with `node --test tests/fbs/test-porcelain-theme.cjs` and `node --test tests/fbs/test-porcelain-offline.cjs`. Both use actual public presentation code and invented local control inputs.
+Reproduce the theme checks from the repository root with `node --test tests/fbs/test-porcelain-theme.cjs`. The transport test uses the actual published archive bytes: first save the five base parts identified in the [offline manifest](offline/porcelain-20261214/manifest.json), retaining their `offline/cutback53-20261212/parts/` paths under a local directory. Set `JANUS_FBS_ARCHIVE_ROOT` to that directory and run `node --test tests/fbs/test-porcelain-offline.cjs`. The parts remain hosted separately rather than duplicated in this Git checkout. Tamper and bounds controls use local copies and make no network requests.
 
 ## Preserved offline edition · revision 2 · December 12, 2026
 

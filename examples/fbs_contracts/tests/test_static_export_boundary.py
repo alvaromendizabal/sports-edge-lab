@@ -110,6 +110,31 @@ class ReviewedV17BinaryBoundary(unittest.TestCase):
         self.assertNotIn('.zip', export.ALLOWED)
         self.assertNotIn('.py', export.ALLOWED)
 
+    def test_dated_presentation_delta_requires_its_exact_reviewed_identity(self):
+        name = 'docs/fbs/v17/offline/porcelain-20261214/patch-' + '4' * 64 + '.bin'
+        identity = {'git_blob_sha1': 'e' * 40, 'bytes': 300}
+        entries = {**self.entries, name: identity}
+        reviewed = {**self.reviewed, name: identity}
+        self.assertIn(name, export.select_public_names(entries, self.excluded, reviewed))
+        self.assertNotIn('.bin', export.ALLOWED)
+        with self.assertRaisesRegex(ValueError, 'unreviewed public file type'):
+            export.select_public_names(entries, self.excluded, self.reviewed)
+        with self.assertRaisesRegex(ValueError, 'reviewed V17 source identity changed'):
+            export.select_public_names({**entries, name: {'git_blob_sha1': 'f' * 40, 'bytes': 300}},
+                                       self.excluded, reviewed)
+        with self.assertRaisesRegex(ValueError, 'reviewed V17 source identity changed'):
+            export.select_public_names({**entries, name: {'git_blob_sha1': 'e' * 40, 'bytes': 301}},
+                                       self.excluded, reviewed)
+
+    def test_dated_presentation_exception_does_not_admit_other_dates_or_payloads(self):
+        identity = {'git_blob_sha1': 'e' * 40, 'bytes': 300}
+        for name in ('docs/fbs/v17/offline/porcelain-20261215/patch-' + '4' * 64 + '.bin',
+                     'docs/fbs/v17/offline/porcelain-20261214/arbitrary.bin',
+                     'docs/fbs/v17/offline/porcelain-20261214/patch-' + '4' * 64 + '.pyz'):
+            with self.subTest(name=name), self.assertRaisesRegex(ValueError, 'finite public scope'):
+                export.select_public_names({**self.entries, name: identity}, self.excluded,
+                                           {**self.reviewed, name: identity})
+
     def test_unknown_binary_inside_or_outside_v17_remains_rejected(self):
         for name in ('docs/fbs/v17/assets/fbs-part-' + '3' * 64 + '.bin',
                      'docs/fbs/v17/offline/unknown.zip', 'docs/fbs/unknown.zip',

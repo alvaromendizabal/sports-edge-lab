@@ -18,7 +18,10 @@ const context=vm.createContext({URL,URLSearchParams,Uint8Array,ArrayBuffer,DataV
   crypto:webcrypto,DOMException,console});
 vm.runInContext(apiProgram,context,{filename:'actual-offline-downloader.js'});
 const api=context.JanusVerifiedDelta;
-const base=new Uint8Array(Buffer.concat(manifest.base.parts.map(part=>fs.readFileSync(archiveRoot+new URL(part.url).pathname))));
+const basePaths=manifest.base.parts.map(part=>archiveRoot+new URL(part.url).pathname);
+assert.ok(basePaths.every(file=>fs.existsSync(file)),
+  'Supply the five hash-pinned public base parts under JANUS_FBS_ARCHIVE_ROOT; see docs/fbs/v17/README.md.');
+const base=new Uint8Array(Buffer.concat(basePaths.map(file=>fs.readFileSync(file))));
 const patch=new Uint8Array(fs.readFileSync(directory+'/'+path.basename(manifest.patch.url)));
 
 function changedRecipe(fn){
