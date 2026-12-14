@@ -1,0 +1,33 @@
+{
+  "slug": "detroit-game-script-example",
+  "title": "When did the scoring change?",
+  "summary": "Compare Detroit’s opening five games with the stretches on either side of Thanksgiving.",
+  "type": "team-analysis",
+  "season": 2026,
+  "week": 14,
+  "teams": ["DET"],
+  "edition_date_pt": "2026-12-14",
+  "sources": [
+    ["Detroit schedule", "https://www.detroitlions.com/schedule/2026/"]
+  ],
+  "editions": [
+    {
+      "id": "analysis",
+      "label": "Team analysis",
+      "note": "The bye was in Week 6. All scores include overtime.",
+      "cards": [
+        {
+          "position": 1,
+          "title": "Before the bye",
+          "alt": "The Lions scored 164 and conceded 148 over five games, a margin of 3.2 points per game."
+        },
+        {
+          "position": 2,
+          "title": "After the bye",
+          "alt": "The Lions averaged 23.25 points in Weeks 7–10 and 29.25 in Weeks 11–14.",
+          "context": "Their average points allowed rose from 12.75 to 24.00 in the same windows."
+        }
+      ]
+    }
+  ]
+}

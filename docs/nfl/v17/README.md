@@ -1,4 +1,12 @@
 # Janus Forecast · NFL 2026 · V17
+<!-- STORIES START -->
+## Stories
+
+[Read Stories](https://nfl.janusforecast.com/#tab=stories) · [Publishing guide](../../../tools/nfl/stories/PUBLISHING.md) · [Catalog](stories/catalog.json)
+
+4 stories, 4 editions and 28 graphics. This editorial edition was prepared on 2026-12-14. It made no changes to forecasts or grades. The original edition dates and market observations are separate from publication. Use Offline in the live header to download the full single-file collection with the original PNGs. The static companion includes compact copies for local reading.
+
+<!-- STORIES END -->
 
 ## Features, prices and R250 weekly validation
 
