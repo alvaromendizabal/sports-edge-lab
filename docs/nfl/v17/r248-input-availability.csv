@@ -1,0 +1,17 @@
+market,family,seats,needs_market,independent,points
+spread,CatBoost,100,100,0,1109
+spread,ExtraTrees,100,100,0,1269
+spread,LightGBM,100,100,0,1269
+spread,PyTorch,100,94,6,1314
+spread,RandomForest,100,100,0,1396
+spread,Ridge,100,95,5,1023
+spread,TensorFlow,100,99,1,1351
+spread,XGBoost,100,100,0,1269
+total,CatBoost,100,100,0,1111
+total,ExtraTrees,100,100,0,1270
+total,LightGBM,100,100,0,1230
+total,PyTorch,100,99,1,1468
+total,RandomForest,100,100,0,1349
+total,Ridge,100,100,0,953
+total,TensorFlow,100,100,0,1349
+total,XGBoost,100,100,0,1270
