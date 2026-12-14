@@ -29,11 +29,13 @@ class CatalogTest(unittest.TestCase):
         return p.check(book or self.book,registry or self.registry,lambda path:media.get(path,b""),online)
 
     def test_launch_cohort(self):
-        originals = {"detroit-injury-replacements": [12], "rams-at-49ers": [7],
+        originals = {"detroit-injury-replacements": [12], "rams-at-49ers": [6],
                      "vikings-at-patriots": [5], "giants-at-seahawks": [4]}
         stories = {s["slug"]:s for s in self.book["stories"]}
         self.assertEqual({key:[len(e["cards"]) for e in stories[key]["editions"]]
                           for key,lengths in originals.items()}, originals)
+        rams = stories["rams-at-49ers"]["editions"][0]["cards"]
+        self.assertEqual([c.get("share_id",c["position"]) for c in rams], [1,2,3,4,6,7])
         self.assertEqual(stories["rams-at-49ers"]["cover_graphic"],3)
         self.assertEqual(stories["detroit-injury-replacements"]["fixture"],None)
         self.assertEqual(stories["rams-at-49ers"]["editions"][0]["id"],"field-notes")

@@ -4,16 +4,16 @@ Stories explain a team, a matchup or a decision with graphics and accessible tex
 
 ## Approved editions
 
-Use the owner’s latest final selection. Verify the original archive against its manifest first. Remove superseded drafts and their thumbnails from every publication surface, including offline exports. Check new graphics separately. The Week 14 intake had 29 originals. Five were retired and four Giants graphics were added, giving 28 approved graphics. Do not reimport a draft to meet an earlier count.
+Use the owner’s latest final selection. Verify the original archive against its manifest first. Remove superseded drafts and their thumbnails from every publication surface, including offline exports. Check new graphics separately. The Week 14 intake had 29 originals. Six were retired and four Giants graphics were added, giving 27 approved graphics. Do not reimport a draft to meet an earlier count.
 
 | NFL 2026 Week 14 | Filing | Approved content | Timing |
 |---|---|---|---|
 | [How is Detroit still winning?](https://nfl.janusforecast.com/#tab=stories&season=2026&week=14&story=detroit-injury-replacements) | DET, team analysis, no fixture required | 12 graphics, all notes and sources. Keep prior-rate experiments labeled as reconstructions. | Dec 14, through Week 14 |
-| [Can four get to Purdy?](https://nfl.janusforecast.com/#tab=stories&season=2026&week=14&story=rams-at-49ers) | LA and SF, `2026_14_LA_SF` | Seven field notes, including both opening subjects. Open with the price of six. Use Purdy on the tile. Retain the disagreement between total models. | Dec 10 material for Dec 13 |
+| [Can four get to Purdy?](https://nfl.janusforecast.com/#tab=stories&season=2026&week=14&story=rams-at-49ers) | LA and SF, `2026_14_LA_SF` | Six field notes, including both opening subjects. Open with the price of six. Use Purdy on the tile. Retain the disagreement between total models. | Dec 10 material for Dec 13 |
 | [A game of first reads.](https://nfl.janusforecast.com/#tab=stories&season=2026&week=14&story=vikings-at-patriots) | MIN and NE, `2026_14_MIN_NE` | Five graphics ending with the missing starters. Both example scores illustrate settlement. | Dec 10 |
 | [Does flying west cost wins?](https://nfl.janusforecast.com/#tab=stories&season=2026&week=14&story=giants-at-seahawks) | NYG and SEA, `2026_14_NYG_SEA` | Four graphics in printed order covering travel, scoring, road halves and the rushing matchup. | Dec 13, team comparisons through Week 13 |
 
-Keep all three games labeled **Archived pregame preview**. Keep the Detroit feature separate, with a related link from Titans at Lions. The earlier four-card Rams board and the superseded Vikings model graphic stay excluded. A previously unapproved edition needs a new editorial approval. Retain every previously published, still-approved week at rollover.
+Keep all three games labeled **Archived pregame preview**. Keep the Detroit feature separate, with a related link from Titans at Lions. Keep the earlier four-card Rams board, the Rams workload graphic and the superseded Vikings model graphic excluded. The six remaining Rams field notes retain share IDs 1–4, 6 and 7. A previously unapproved edition needs a new editorial approval. Retain every previously published, still-approved week at rollover.
 
 Each sport owns its own catalog, identifiers, coverage periods and publication history. Reuse the design and validator after adapting schedule, clock, team and season conventions. Basketball may use a dated slate in place of a football week. Do not distribute these NFL graphics to the other competitions. Require verified artwork and local approval first.
 

@@ -301,15 +301,20 @@ def check(catalog, fixture_data, media, check_links=False):
             seen.add(ed)
             string(e["label"], "edition label")
             string(e["note"], "edition note", empty=True)
+            last_id = 0
             for pos,c in enumerate(array(e["cards"], "cards"),1):
                 tag = f"{key}/{ed}/{pos}"
                 ck = CARD | {"path","thumb","thumb_sha256","width","height"}
-                fields(c, ck, ck, tag)
+                fields(c, ck | {"share_id"}, ck, tag)
+                # Keep old links and file names stable after an editorial withdrawal.
+                share_id = c.get("share_id", pos)
+                require(type(share_id) is int and last_id < share_id <= 9999, f"{tag}: invalid graphic ID")
+                last_id = share_id
                 require(type(c["position"]) is int and c["position"] == pos, f"{tag}: invalid card order")
                 for field in ["title","alt","context"]:
                     string(c[field], f"{tag} {field}", empty=(field=="context"))
                 sources(c["sources"], urls)
-                p,t = paths(key,ed,pos)
+                p,t = paths(key,ed,share_id)
                 require((p,t)==(c["path"],c["thumb"]),f"{tag}: broken image or thumbnail path")
                 image = asset(p,c["sha256"])
                 require(c["sha256"] not in hashes, f"{tag}: duplicate PNG")

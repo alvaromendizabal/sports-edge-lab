@@ -15,7 +15,7 @@ function storyIndex(q={}){
 }
 function storyLink(t,e=t.editions[0],n=1){
  if(e===t.editions[0]&&n===1)return t.route;
- return t.route+'&edition='+encodeURIComponent(e.id)+'&card='+n;
+ return t.route+'&edition='+encodeURIComponent(e.id)+'&card='+(e.cards[n-1]?.share_id??n);
 }
 const storyChoices=()=>({
  season:[...new Set(tales.map(t=>String(t.season)))].sort((a,b)=>b-a),
@@ -43,7 +43,7 @@ function storyParse(q){
   return;
  }
  const e=t.editions.find(x=>x.id===q.edition)||t.editions[0];
- const n=e.cards.some(x=>String(x.position)===q.card)?Number(q.card):1;
+ const n=e.cards.find(x=>String(x.share_id??x.position)===q.card)?.position??1;
  storyState={t,e,n};
 }
 function storyUrl(){

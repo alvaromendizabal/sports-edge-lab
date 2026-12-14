@@ -3,8 +3,8 @@
   "season": 2026,
   "edition": "NFL-V17-R218",
   "data_sha256": "e923bfd041991143f8a8214b24b2dcb3cac091adfe9970d2f79826ecd7ff8550",
-  "generated_utc": "2026-12-14T22:18:28Z",
-  "generated_pacific": "2026-12-14T14:18:28-08:00",
+  "generated_utc": "2026-12-14T23:23:02Z",
+  "generated_pacific": "2026-12-14T15:23:02-08:00",
   "data_as_of_utc": "2026-12-14T21:36:47.887Z",
   "data_as_of_pacific": "2026-12-14T13:36:47.887000-08:00",
   "v16_as_of_utc": "2026-12-11T17:36:55.084029Z",
@@ -20,13 +20,13 @@
   "v17_graded_panels": 200,
   "v17_roles": 1000,
   "v17_full_top_five": 200,
-  "offline_sha256": "dde7e0b9e64907a6e7074b56eb19d9af67a2673e6f8b50eeda766bdac007ea2d",
+  "offline_sha256": "85c426cf9541370abb7f45e6b2867ced50b6fb6998f8341235348d8a1e8409a6",
   "files": {
     "nfl17-0.js": "c390c1ae03e3bbf69e9f07a78c6fb4073f0a714cca0a66a822e3ee8884f78d3a",
     "nfl17-1.js": "dffe7e85d9059556b42729e159a03c2e86a6a7cfa1c15ef78dc57043c99f1913",
     "nfl17-marks.js": "12ae015cab3035384bff942c2f603b1a2ffc95d63c843ceb275def56c06f6bfc",
-    "nfl17-offline.js": "3488d645654c39fca6dfc099eb2afd5eb9ff7578bb1c0cd0ada3804ee9606b6c",
-    "index.html": "6e7bff018ebc78c1c2434e09302f41fd65f135c4a29037f6ea061d446e6508e3"
+    "nfl17-offline.js": "1bac2a3fa5cbb3778dce566ffa00d0638f9f5f4b632a28a064d7aaeb45def374",
+    "index.html": "7e5ecfdc2d40f54c13900655877611312a8290e126ae6c7692682aba38fca580"
   },
   "protocol_revision": "1bd49bdf6fe328c93bda5e6df5c85d31bd963dcf",
   "destination": "https://nfl.janusforecast.com/",
@@ -1441,8 +1441,8 @@
     }
   },
   "supplements": {
-    "Janus-NFL-V17.html": "dde7e0b9e64907a6e7074b56eb19d9af67a2673e6f8b50eeda766bdac007ea2d",
-    "README.md": "d87f35868d936f27fb0e4f1e9d4baf7b7c8c7892b1a2e7b63fa18d3f857f4567",
+    "Janus-NFL-V17.html": "85c426cf9541370abb7f45e6b2867ced50b6fb6998f8341235348d8a1e8409a6",
+    "README.md": "6513cfea0bc73021c8f05653fdd5abb51a78c0d6bd557d5c02269193e56da3bc",
     "exceptions.csv.gz": "30b01e47eebe14ec5781bd85ffb5fe7335387419d524aa64fd3dafea7f363566",
     "forest-pairs.csv": "438a0c2d7a86fd174c25f4b4f962740c49d34159974b6d9fe42730ec9b39f0bb",
     "forest-study.md": "595e6ea29c77e028cef5cb757044c4c1a7ce5049ceb3e92642743c261ddf3418",
@@ -1850,7 +1850,7 @@
     "r249-full-panels.csv": "9d7785a234ec50f085bfb63b29fb1d966edc0dd0553ce0168083af2e74f794b3",
     "r249-feature-review.md": "b243a90d58f0a3c8c1186ceab16279ec9c091d7713dc559c9b886318bf9a5baf",
     "stories/OFL.txt": "2a0f78907496e217a9e185da5aa89a6e73bd1bf8476f0043ab79cadeed6b4ebf",
-    "stories/catalog.json": "e988737843b37f20a5b4650cb939718c7c168d498fbb885ed8a51cac2bce296e",
+    "stories/catalog.json": "e39d3b4f2df77667db2869a94ae9caf88c6cdd314b9c32d6298d2bf42293cf41",
     "stories/covers/detroit-injury-replacements.webp": "72a6eb5a6f6355c42518c21c1380134bcadfe0b6775c51ce5737263f774ce052",
     "stories/covers/giants-at-seahawks.webp": "a2f138f664efdfbc7db2d77d3d622647c533f9ff3b5c61aff3c93f645cb22ce7",
     "stories/covers/rams-at-49ers.webp": "1bcb71af40bbf3ebf6da2fb7e31da4bbf77a880678a36ed99cbe8cbbfa1c0f29",
@@ -1875,7 +1875,6 @@
     "stories/graphics/rams-at-49ers/field-notes/02.png": "e68f5c9022e8672f50ef786bea7f92be6138a9b53bb913c57550977475536e32",
     "stories/graphics/rams-at-49ers/field-notes/03.png": "a29dbe50069d718e677f814bd4072716054bd18a2155b5e2f1ed22aa03a63a4d",
     "stories/graphics/rams-at-49ers/field-notes/04.png": "7c26f365be38fc447cbe008014c866cba7cf2189069dda13d4aa423d326e7519",
-    "stories/graphics/rams-at-49ers/field-notes/05.png": "3b245e9d05712f905c8275dd7eb45d92162e8947c18882c9a0c2211c15d36e87",
     "stories/graphics/rams-at-49ers/field-notes/06.png": "6897e15fc002525b0b9b088a4a12e69c7bda38857e752095c9be6f3a15bb24c4",
     "stories/graphics/rams-at-49ers/field-notes/07.png": "6a8b7141848cc75cad178af86f63e63627aecd89d8ef616f5c7d20f473b7e8c7",
     "stories/graphics/vikings-at-patriots/pregame/01.png": "2dcfd154284ea9e5127ccbebe5aff4ce770737e22628710ad5ba3d3bf597a220",
@@ -1903,7 +1902,6 @@
     "stories/thumbs/rams-at-49ers/field-notes/02.webp": "17dac5751c0e9c3b75daaafaa471df6d963cb4a0d971c6065dd7cfb8d47575f1",
     "stories/thumbs/rams-at-49ers/field-notes/03.webp": "03580836996f505eba4a26eb440954f2bb1a869a5349927c44c825b90c4dd27d",
     "stories/thumbs/rams-at-49ers/field-notes/04.webp": "8d12cdf2383fcb18626ff1da6d2d0ed76be55d57e49090a05024483c9b015949",
-    "stories/thumbs/rams-at-49ers/field-notes/05.webp": "be74fe283f0d7544b8f800add04c523bd5b5c998428543ecbcf48588168a25c6",
     "stories/thumbs/rams-at-49ers/field-notes/06.webp": "21fcb8d0ddce4acf3eb432de679756b32cc50b7384d4dbd0294635674f5991ff",
     "stories/thumbs/rams-at-49ers/field-notes/07.webp": "10ad28abefe1fffc715d927b3cf66d15715c06a7b550288d16fbcd12884ef77d",
     "stories/thumbs/vikings-at-patriots/pregame/01.webp": "e0733cc4fdd36b8cfd47e6e0e6a421c48be9d9f060d8bf5d9ae9128a4e2d7fff",
@@ -2008,8 +2006,8 @@
     "nfl17-0.js": 442703,
     "nfl17-1.js": 442703,
     "nfl17-marks.js": 327332,
-    "nfl17-offline.js": 2024507,
-    "index.html": 8453419,
+    "nfl17-offline.js": 2024199,
+    "index.html": 8452410,
     "week14-model-accuracy.csv": 213113,
     "totals/index.html": 629,
     "against-the-spread/index.html": 634,
@@ -2051,7 +2049,7 @@
     "season-census.json": 6688,
     "season-census.md": 2793,
     "qualification236.md": 5312,
-    "Janus-NFL-V17.html": 12832520,
+    "Janus-NFL-V17.html": 12597574,
     "README.md": 80102,
     "week14-aggregate.json": 796,
     "monday-1811.csv": 115943,
@@ -2401,7 +2399,7 @@
     "r249-full-panels.csv": 8964,
     "r249-feature-review.md": 4382,
     "stories/OFL.txt": 4540,
-    "stories/catalog.json": 48090,
+    "stories/catalog.json": 47185,
     "stories/covers/detroit-injury-replacements.webp": 228142,
     "stories/covers/giants-at-seahawks.webp": 17878,
     "stories/covers/rams-at-49ers.webp": 201200,
@@ -2426,7 +2424,6 @@
     "stories/graphics/rams-at-49ers/field-notes/02.png": 118004,
     "stories/graphics/rams-at-49ers/field-notes/03.png": 1214684,
     "stories/graphics/rams-at-49ers/field-notes/04.png": 1061038,
-    "stories/graphics/rams-at-49ers/field-notes/05.png": 1257852,
     "stories/graphics/rams-at-49ers/field-notes/06.png": 121565,
     "stories/graphics/rams-at-49ers/field-notes/07.png": 645474,
     "stories/graphics/vikings-at-patriots/pregame/01.png": 307891,
@@ -2454,7 +2451,6 @@
     "stories/thumbs/rams-at-49ers/field-notes/02.webp": 73536,
     "stories/thumbs/rams-at-49ers/field-notes/03.webp": 64876,
     "stories/thumbs/rams-at-49ers/field-notes/04.webp": 52052,
-    "stories/thumbs/rams-at-49ers/field-notes/05.webp": 72498,
     "stories/thumbs/rams-at-49ers/field-notes/06.webp": 61934,
     "stories/thumbs/rams-at-49ers/field-notes/07.webp": 50890,
     "stories/thumbs/vikings-at-patriots/pregame/01.webp": 80388,
@@ -2464,7 +2460,7 @@
     "stories/thumbs/vikings-at-patriots/pregame/05.webp": 79468
   },
   "interface": "Janus Forecast · NFL · Model features and R250 weekly validation",
-  "ui_prepared_utc": "2026-12-14T22:18:28Z",
+  "ui_prepared_utc": "2026-12-14T23:23:02Z",
   "preview_update": {
     "game": "2026_14_PIT_JAX",
     "latest_source_utc": "2026-12-14T21:36:47.887Z",
@@ -2502,9 +2498,9 @@
     "calculated_week15": "2026-12-14T21:35:13.361536Z",
     "calculated_mon": "2026-12-14T21:37:34.467217Z"
   },
-  "ui_prepared_pacific": "2026-12-14T14:18:28-08:00",
-  "display_revision": "20261214-nfl-stories-221828",
-  "previous_display": "20261214-nfl-inputs-213911",
+  "ui_prepared_pacific": "2026-12-14T15:23:02-08:00",
+  "display_revision": "20261214-nfl-stories-232302",
+  "previous_display": "20261214-nfl-stories-221828",
   "leader_refresh": {
     "game": "2026_14_PIT_JAX",
     "built_utc": "2026-12-14T19:56:43.093190Z",
@@ -2846,10 +2842,10 @@
       "vikings-at-patriots": "2026-12-14",
       "giants-at-seahawks": "2026-12-14"
     },
-    "prepared_utc": "2026-12-14T22:18:28Z",
+    "prepared_utc": "2026-12-14T23:23:02Z",
     "stories": 4,
     "editions": 4,
-    "graphics": 28,
+    "graphics": 27,
     "clubs": [
       "DET",
       "LA",
@@ -2866,6 +2862,6 @@
     ],
     "new_forecasts": 0,
     "new_grades": 0,
-    "previous_git_revision": "b3840796af10f4a84be8bfd85abd2f545d40f003"
+    "previous_git_revision": "113d9984c346b9876190f2efae76534f9fdeb821"
   }
 }

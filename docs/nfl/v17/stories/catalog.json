@@ -547,19 +547,6 @@
             },
             {
               "position": 5,
-              "path": "graphics/rams-at-49ers/field-notes/05.png",
-              "title": "Who gets the carries?",
-              "alt": "Blake Corum took 68 carries and Kyren Williams took 28 in the three games without both starting receivers.",
-              "width": 1290,
-              "height": 2796,
-              "sha256": "3b245e9d05712f905c8275dd7eb45d92162e8947c18882c9a0c2211c15d36e87",
-              "thumb": "thumbs/rams-at-49ers/field-notes/05.webp",
-              "thumb_sha256": "be74fe283f0d7544b8f800add04c523bd5b5c998428543ecbcf48588168a25c6",
-              "context": "Against Arizona, Green Bay and Kansas City, the Rams ran by design on 59% of plays, compared with 39% in their other nine games. Corum recorded 391 rushing yards on 68 carries. Williams gained 83 on 28 and drew 12 targets to Corum’s nine. The run shares exclude quarterback scrambles.",
-              "sources": []
-            },
-            {
-              "position": 6,
               "path": "graphics/rams-at-49ers/field-notes/06.png",
               "title": "The side is San Francisco.",
               "alt": "Archived Thursday snapshot. San Francisco minus 5.5. The five-minute preview leaned Over 46.5 and the 15-minute preview leaned Under.",
@@ -569,10 +556,11 @@
               "thumb": "thumbs/rams-at-49ers/field-notes/06.webp",
               "thumb_sha256": "21fcb8d0ddce4acf3eb432de679756b32cc50b7384d4dbd0294635674f5991ff",
               "context": "The December 10 Kalshi quote was observed at 12:54 p.m. PT. All five 15-minute spread models favored San Francisco −5.5. The five-minute total model favored Over 46.5 but the 15-minute leader chose Under 46.5. The 114/193, 123/193 and 121/193 counts come from retrospective selection. The Sunday cutoffs shown were 1:10 and 1:20 p.m. PT.",
-              "sources": []
+              "sources": [],
+              "share_id": 6
             },
             {
-              "position": 7,
+              "position": 6,
               "path": "graphics/rams-at-49ers/field-notes/07.png",
               "title": "Who can play on Sunday?",
               "alt": "Availability report from December 10. Puka Nacua, Davante Adams, Deebo Samuel and Mike Evans appear with their reported status.",
@@ -582,7 +570,8 @@
               "thumb": "thumbs/rams-at-49ers/field-notes/07.webp",
               "thumb_sha256": "10ad28abefe1fffc715d927b3cf66d15715c06a7b550288d16fbcd12884ef77d",
               "context": "On December 10, Puka Nacua and Davante Adams were on injured reserve. Deebo Samuel Sr. returned to practice while Mike Evans missed a second session. Kyren Williams had missed Wednesday practice, Sean McVay expected Myles Garrett to play and Dominick Puni missed Thursday practice. Practice reports preceded the game-day inactive lists.",
-              "sources": []
+              "sources": [],
+              "share_id": 7
             }
           ],
           "label": "Field notes",
