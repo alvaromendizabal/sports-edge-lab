@@ -3,14 +3,14 @@
   "season": 2026,
   "edition": "NFL-V17-R218",
   "data_sha256": "e923bfd041991143f8a8214b24b2dcb3cac091adfe9970d2f79826ecd7ff8550",
-  "generated_utc": "2026-12-13T19:46:16.081558+00:00",
-  "generated_pacific": "2026-12-13T11:46:16-08:00",
-  "data_as_of_utc": "2026-12-12T07:39:00.024963Z",
-  "data_as_of_pacific": "2026-12-11T23:39:00-08:00",
+  "generated_utc": "2026-12-14T02:16:08Z",
+  "generated_pacific": "2026-12-13T18:16:08-08:00",
+  "data_as_of_utc": "2026-12-14T02:10:43.867Z",
+  "data_as_of_pacific": "2026-12-13T18:10:43.867000-08:00",
   "v16_as_of_utc": "2026-12-11T17:36:55.084029Z",
   "v16_site_source": "eb14c5ea0513b1ac695351c8d66de991c1fa04fc",
   "fixtures": 285,
-  "official_finals": 194,
+  "official_finals": 206,
   "source_cells": 34200,
   "v16_included_panels": 28,
   "v17_panels": 260,
@@ -20,13 +20,13 @@
   "v17_graded_panels": 200,
   "v17_roles": 1000,
   "v17_full_top_five": 200,
-  "offline_sha256": "a7f45a309df124c27522bae7c9ce4fa478b4850ce18411d2f1544a2689ba5384",
+  "offline_sha256": "517a2eefbc2a28a9cbd703a451e04a6ec2a596b10d665d0d50bddbf7042dadd1",
   "files": {
     "nfl17-0.js": "c390c1ae03e3bbf69e9f07a78c6fb4073f0a714cca0a66a822e3ee8884f78d3a",
     "nfl17-1.js": "dffe7e85d9059556b42729e159a03c2e86a6a7cfa1c15ef78dc57043c99f1913",
     "nfl17-marks.js": "12ae015cab3035384bff942c2f603b1a2ffc95d63c843ceb275def56c06f6bfc",
-    "nfl17-offline.js": "7f1f4897bbd286a7ad9d456d54b4ac4683e52d52aedc3a3084d97ec6fddec478",
-    "index.html": "ea59d12d8a98e03b6c84ca849b599e67d29b02d53b3f7d32df2cbcc3553b479a"
+    "nfl17-offline.js": "c667c884c1a268323eb32e6e7ee50ad8a758b668ae1910728cbd082098acdd47",
+    "index.html": "18761e0c2e567ea985df97427d1b0ee8627b39f883acfb520b70c28dd747b7cb"
   },
   "protocol_revision": "1bd49bdf6fe328c93bda5e6df5c85d31bd963dcf",
   "destination": "https://nfl.janusforecast.com/",
@@ -57,7 +57,7 @@
     "official_brand_certification": "partial",
     "theme_choices": 186,
     "japanese_inspired": 12,
-    "interface_checks": "Hosted and offline model switches, Cutback geometry, first paint, theme persistence, icon bindings and text contrast.",
+    "interface_checks": "Hosted and offline model switches, original koi, optional Cutback geometry, Black Gold first paint, theme persistence and icon bindings.",
     "new_fits": 0,
     "matched_replay_cpu_seconds": 287.875,
     "matched_replay_seconds": 6.444,
@@ -203,14 +203,15 @@
     },
     "cutback_sha256": "ffb8adef61b7465bfde5792cd8572f60edae55c8a09ec5cc3bb18f533d507e91",
     "cutback_display": {
-      "default": "porcelain",
-      "background": "#F2F6FE",
-      "accent": "#183FAD",
+      "default": "gold",
+      "background": "#111113",
+      "accent": "#F5C66D",
+      "emblem": "koi",
+      "alternative": "cutback",
       "palettes": 186,
-      "retained_palettes": 178,
-      "new_light": 4,
-      "new_dark": 4,
-      "min_new_text_contrast": 5.21,
+      "retained_palettes": 186,
+      "new_light": 0,
+      "new_dark": 0,
       "foreground": "vars.focus",
       "tile": "vars.bg",
       "favicon": "#janusIcon",
@@ -218,7 +219,8 @@
       "logo": "#janusMark",
       "modern": 32,
       "classic": 32,
-      "white": 32
+      "white": 32,
+      "min_logo_contrast": 4.6
     },
     "r218_first_batch": {
       "status": "Partial study, first closed batch only",
@@ -849,11 +851,67 @@
       "sets": 12,
       "historical_errors": 508,
       "cutoff_1d": false
+    },
+    "previous_porcelain_display": {
+      "default": "porcelain",
+      "background": "#F2F6FE",
+      "accent": "#183FAD",
+      "palettes": 186,
+      "retained_palettes": 178,
+      "new_light": 4,
+      "new_dark": 4,
+      "min_new_text_contrast": 5.21,
+      "foreground": "vars.focus",
+      "tile": "vars.bg",
+      "favicon": "#janusIcon",
+      "touch_icon": "#janusTouchIcon",
+      "logo": "#janusMark",
+      "modern": 32,
+      "classic": 32,
+      "white": 32
+    },
+    "koi_sha256": "486dbe2013296dd5a7b543064569437c4d2d0d4a8115bcc9f85a70dfbe8f60d6",
+    "r236": {
+      "matched_ranks": {
+        "all": {
+          "adjusted_differences": 0,
+          "first_place_ties": 47,
+          "full_coverage": 21,
+          "late_included": 852,
+          "matched_game_panels": 19658,
+          "panels": 100,
+          "slot_one_surpassed": 12
+        },
+        "leader_changed_by_timing": 14,
+        "strict": {
+          "adjusted_differences": 0,
+          "first_place_ties": 32,
+          "full_coverage": 0,
+          "late_included": 0,
+          "matched_game_panels": 18806,
+          "panels": 100,
+          "slot_one_surpassed": 4
+        }
+      },
+      "families": 18,
+      "seats_per_market": 1767,
+      "removal_comparisons": 3240,
+      "independent_issues": 0,
+      "primary_cells": 34200,
+      "primary_completed": 24720,
+      "primary_graded": 17837,
+      "primary_filtered": 16883,
+      "price_pairs_updated": 4,
+      "line_changes": 0,
+      "calls_changed": 0,
+      "weekly_locks_changed": 0,
+      "circa_changes": 0,
+      "qualification_only": true
     }
   },
   "supplements": {
-    "Janus-NFL-V17.html": "a7f45a309df124c27522bae7c9ce4fa478b4850ce18411d2f1544a2689ba5384",
-    "README.md": "e7dedb3bbf49772ae754668cf6798e85fc9e132f1c401b42cf16f1b0e62d26d1",
+    "Janus-NFL-V17.html": "517a2eefbc2a28a9cbd703a451e04a6ec2a596b10d665d0d50bddbf7042dadd1",
+    "README.md": "783113b088d911df50669e5b1f262ddcfefff17c5a923e2f9dbb6bbb4b0cf741",
     "exceptions.csv.gz": "30b01e47eebe14ec5781bd85ffb5fe7335387419d524aa64fd3dafea7f363566",
     "forest-pairs.csv": "438a0c2d7a86fd174c25f4b4f962740c49d34159974b6d9fe42730ec9b39f0bb",
     "forest-study.md": "595e6ea29c77e028cef5cb757044c4c1a7ce5049ceb3e92642743c261ddf3418",
@@ -898,7 +956,21 @@
     "research-panels.csv": "1f80d335fd2e650e530726f33d9ecbdbce83200756efbb81b5fdcd1827d32d8f",
     "deadline-audit.csv": "99ee7c4e01ed0bc012148b4e5846418c0cf33f65d901ba90798cb754dc9a8921",
     "monday-snapshot.json": "a791d5e015d26788422d4600994a0ce1902d055870c3467a0e0742679e1503ce",
-    "monday-errors.csv": "7080090ab9cac4865f783f9d82308ca9a966b739e8ff349d26a1b8b650b9298f"
+    "monday-errors.csv": "7080090ab9cac4865f783f9d82308ca9a966b739e8ff349d26a1b8b650b9298f",
+    "matched-ranks.csv": "a68e322d6917d4208bceb695a3076d10c6c3d51efbc1b0d5d1b281cad63d7674",
+    "matched-ranks.json": "3e485a9a10b02797a3c230d479a0101f512b8165136b7b40e7ebb726aca19abb",
+    "pregame-check.json": "6714e3a90f9b1b18c789e2ac380f6003685603ce57f6566f583e652a41aa6f07",
+    "pregame-prices.csv": "160ef72b778f63cc86d6296bcf4492e9833e5e246a4342a776217c0580fc0f9c",
+    "vote-panels.csv": "c8d44dcba435c87535211af8bea3e7e61e926522e5dba9918b82bf6fffe4ca63",
+    "vote-families.csv": "be76e672ab98e20c2b838f7fa4969fdcfffae3155c78fb14ac13ab992211edde",
+    "vote-ablations.csv": "e313939fa6cffc86302235c94c2dc689c76c9dcb007be3a985a88b5a3b59084a",
+    "vote-weeks.csv": "a8e405d135281dba89355c710b127f970ece3da11347f260d631855df90f87c6",
+    "vote-ledger.csv.gz": "ccf00a2e2faacac305afd6ba4266ee19e5f25e7637808f72bcf77ae6badac728",
+    "vote-methods.md": "7f7bc4b70d3a6a6ba2e9818e5a371023c25ba85411e67a6083678353e2ed6f85",
+    "season-census.csv.gz": "79ad9b52022f3d981c1c1894d7b18f11f9ae3b6dc880c0ae81c957f1b7a544d1",
+    "season-census.json": "bc20e89e27a91bb8a5c69ef1573bf1b779e4916bab37816281de902aad789dae",
+    "season-census.md": "4f53be1312bed2845066a53d14fb8ea95e6a2c90d4b3e588f29ec1aabeaa6d42",
+    "qualification236.md": "49088823a93b9e935b2deae526629916d19cee7eeabf67693464735c81f2c0a0"
   },
   "suite_panels": 200,
   "suite_estimators": [
@@ -996,8 +1068,8 @@
     "nfl17-0.js": 442703,
     "nfl17-1.js": 442703,
     "nfl17-marks.js": 327332,
-    "nfl17-offline.js": 1370999,
-    "index.html": 4640643,
+    "nfl17-offline.js": 1395619,
+    "index.html": 4723877,
     "week14-model-accuracy.csv": 213113,
     "totals/index.html": 629,
     "against-the-spread/index.html": 634,
@@ -1024,311 +1096,391 @@
     "research-panels.csv": 18726,
     "deadline-audit.csv": 47520,
     "monday-snapshot.json": 5388,
-    "monday-errors.csv": 52881
+    "monday-errors.csv": 52881,
+    "matched-ranks.csv": 201730,
+    "matched-ranks.json": 50019,
+    "pregame-check.json": 4814,
+    "pregame-prices.csv": 115943,
+    "vote-panels.csv": 11220,
+    "vote-families.csv": 3066,
+    "vote-ablations.csv": 287875,
+    "vote-weeks.csv": 122493,
+    "vote-ledger.csv.gz": 83055,
+    "vote-methods.md": 6360,
+    "season-census.csv.gz": 267093,
+    "season-census.json": 6688,
+    "season-census.md": 2793,
+    "qualification236.md": 4372
   },
-  "interface": "Janus Game Center · Week 14 · NFL research and timing audit",
-  "ui_prepared_utc": "2026-12-14T01:40:38Z",
+  "interface": "Janus Game Center · Week 14 · Matched rankings and family votes",
+  "ui_prepared_utc": "2026-12-14T02:16:08Z",
   "preview_update": {
-    "generated_utc": "2026-12-13T19:46:16.081558+00:00",
-    "observed_through": "2026-12-12T07:39:00.024963Z",
-    "preview_rows": 6618,
-    "calculated_late": 2142,
-    "v17_signed": 0,
-    "sunday_2026_12_13": 9,
-    "calculated_after_kickoff": 1800
-  },
-  "ui_prepared_pacific": "2026-12-13T17:40:38-08:00",
-  "display_revision": "20261214-nfl-research-014038",
-  "previous_display": {
-    "site_version": 234,
-    "index_sha256": "bf3c94c91cb2e3f572e34e5f2141347518857aa6ca8347edad0a406abdaf218b",
-    "data_sha256": "e923bfd041991143f8a8214b24b2dcb3cac091adfe9970d2f79826ecd7ff8550",
-    "source_commit": "f996ed0f2f989e8ab5e2d66a4816a68c46abc7bc"
-  },
-  "leader_refresh": {
-    "built_utc": "2026-12-14T01:03:35.035698+00:00",
-    "earliest_source_utc": "2026-12-13T17:31:00Z",
-    "latest_source_utc": "2026-12-14T01:02:25Z",
-    "nfl215_inputs_through_utc": "2026-11-25T02:39:13Z",
-    "latest_model_input_utc": "2026-12-11T01:15:00Z",
-    "early_snapshot_utc": "2026-12-13T17:59:51Z",
-    "previews_only": true,
-    "games_by_source": {
-      "kalshi": 14,
-      "draftkings": 14,
-      "fanduel": 14
-    },
-    "distinct_verified_methods": 118,
-    "slots": {
-      "kalshi total": {
-        "calls": 634,
-        "requested": 700,
-        "leaders": 134
+    "game": "2026_14_PIT_JAX",
+    "built_utc": "2026-12-14T02:11:27.195216+00:00",
+    "latest_source_utc": "2026-12-14T02:10:43.867Z",
+    "source_clocks": {
+      "kalshi": {
+        "t": "2026-12-14T02:10:43.867Z",
+        "captured": "2026-12-14T02:10:43.867Z",
+        "calc": "2026-12-14T02:11:27.195216+00:00",
+        "kick": "2026-12-15T01:15:00.000Z"
       },
-      "kalshi spread": {
-        "calls": 654,
-        "requested": 700,
-        "leaders": 129
+      "draftkings": {
+        "t": "2026-12-14T02:09:38Z",
+        "captured": "2026-12-14T02:10:14.939220Z",
+        "calc": "2026-12-14T02:11:27.195216+00:00",
+        "kick": "2026-12-15T01:15:00.000Z"
       },
-      "kalshi winner": {
-        "calls": 633,
-        "requested": 700,
-        "leaders": 129
-      },
-      "kalshi two": {
-        "calls": 652,
-        "requested": 700,
-        "leaders": 140
-      },
-      "draftkings total": {
-        "calls": 682,
-        "requested": 700,
-        "leaders": 140
-      },
-      "draftkings spread": {
-        "calls": 649,
-        "requested": 700,
-        "leaders": 131
-      },
-      "draftkings winner": {
-        "calls": 682,
-        "requested": 700,
-        "leaders": 140
-      },
-      "fanduel total": {
-        "calls": 673,
-        "requested": 700,
-        "leaders": 140
-      },
-      "fanduel spread": {
-        "calls": 667,
-        "requested": 700,
-        "leaders": 131
-      },
-      "fanduel winner": {
-        "calls": 682,
-        "requested": 700,
-        "leaders": 140
+      "fanduel": {
+        "t": "2026-12-14T02:09:40Z",
+        "captured": "2026-12-14T02:10:14.939220Z",
+        "calc": "2026-12-14T02:11:27.195216+00:00",
+        "kick": "2026-12-15T01:15:00.000Z"
       }
     },
-    "coverage": "Chiefs at Bengals uses the revised 10 AM Pacific kickoff. The original cutoff record retains the earlier schedule. Missing verified results are marked unavailable.",
-    "issues": 0,
-    "scope": "R217 ranked methods matched by exact ID to saved Week 14 pregame quotes. No independent issues or in-play updates.",
-    "supported_slots": 6608,
-    "unsupported_slots": 392,
-    "original_snapshot_calls": 6564,
-    "afternoon_update": {
-      "games": [
-        "2026_14_LAC_LV",
-        "2026_14_NYG_SEA",
-        "2026_14_LA_SF"
-      ],
-      "preserved_games": 11,
-      "previous_snapshot_utc": "2026-12-13T18:04:39Z",
-      "calculated_utc": "2026-12-13T20:36:22.453096+00:00",
-      "earliest_source_utc": "2026-12-13T20:29:04Z",
-      "latest_source_utc": "2026-12-13T20:34:05.766Z",
-      "views": 300,
-      "source_markets": 30,
-      "calls": 1491,
-      "missing": 9,
-      "requested": 1500,
-      "leader_calls": 299,
-      "independent_issues": 0,
-      "scope": "Pregame main-line repricing with frozen inputs. No signed decisions, trades or in-play prices."
+    "previews_only": true,
+    "slot_count": 500,
+    "slot_filled": 499,
+    "leaders": 100,
+    "model_input_dates": "Original individual model clocks on Game desk",
+    "signed": 0,
+    "earlier_preview": "Prior one-day evidence preserved separately",
+    "outcomes_added": 0
+  },
+  "ui_prepared_pacific": "2026-12-13T18:16:08-08:00",
+  "display_revision": "20261214-nfl-matched-021608",
+  "previous_display": "20261214-nfl-research-014038",
+  "leader_refresh": {
+    "game": "2026_14_PIT_JAX",
+    "built_utc": "2026-12-14T02:11:27.195216+00:00",
+    "latest_source_utc": "2026-12-14T02:10:43.867Z",
+    "source_clocks": {
+      "kalshi": {
+        "t": "2026-12-14T02:10:43.867Z",
+        "captured": "2026-12-14T02:10:43.867Z",
+        "calc": "2026-12-14T02:11:27.195216+00:00",
+        "kick": "2026-12-15T01:15:00.000Z"
+      },
+      "draftkings": {
+        "t": "2026-12-14T02:09:38Z",
+        "captured": "2026-12-14T02:10:14.939220Z",
+        "calc": "2026-12-14T02:11:27.195216+00:00",
+        "kick": "2026-12-15T01:15:00.000Z"
+      },
+      "fanduel": {
+        "t": "2026-12-14T02:09:40Z",
+        "captured": "2026-12-14T02:10:14.939220Z",
+        "calc": "2026-12-14T02:11:27.195216+00:00",
+        "kick": "2026-12-15T01:15:00.000Z"
+      }
     },
-    "night_update": {
-      "sealed_utc": "2026-12-14T01:03:35.035698+00:00",
+    "previews_only": true,
+    "slot_count": 500,
+    "slot_filled": 499,
+    "leaders": 100,
+    "model_input_dates": "Original individual model clocks on Game desk"
+  },
+  "base_snapshot": {
+    "edition": "NFL-V17-R218",
+    "official_finals": 194,
+    "generated_utc": "2026-12-13T19:46:16.081558+00:00",
+    "generated_pacific": "2026-12-13T11:46:16-08:00",
+    "data_as_of_utc": "2026-12-12T07:39:00.024963Z",
+    "data_as_of_pacific": "2026-12-11T23:39:00-08:00",
+    "preview_update": {
+      "generated_utc": "2026-12-13T19:46:16.081558+00:00",
+      "observed_through": "2026-12-12T07:39:00.024963Z",
+      "preview_rows": 6618,
+      "calculated_late": 2142,
+      "v17_signed": 0,
+      "sunday_2026_12_13": 9,
+      "calculated_after_kickoff": 1800
+    },
+    "leader_refresh": {
+      "built_utc": "2026-12-14T01:03:35.035698+00:00",
+      "earliest_source_utc": "2026-12-13T17:31:00Z",
+      "latest_source_utc": "2026-12-14T01:02:25Z",
+      "nfl215_inputs_through_utc": "2026-11-25T02:39:13Z",
+      "latest_model_input_utc": "2026-12-11T01:15:00Z",
+      "early_snapshot_utc": "2026-12-13T17:59:51Z",
+      "previews_only": true,
+      "games_by_source": {
+        "kalshi": 14,
+        "draftkings": 14,
+        "fanduel": 14
+      },
+      "distinct_verified_methods": 118,
       "slots": {
-        "requested": 1000,
-        "prior": 997,
-        "supported": 997,
-        "added": 0,
-        "lost": 0,
-        "changed": 0,
-        "leading": 199,
-        "leading_requested": 200,
-        "calculated_before_deadline": 549
-      },
-      "by_game": {
-        "2026_14_BUF_GB": {
-          "requested": 500,
-          "prior": 498,
-          "supported": 498,
-          "added": 0,
-          "lost": 0,
-          "changed": 0,
-          "leading": 99,
-          "leading_requested": 100,
-          "calculated_before_deadline": 150
+        "kalshi total": {
+          "calls": 634,
+          "requested": 700,
+          "leaders": 134
         },
-        "2026_14_PIT_JAX": {
-          "requested": 500,
-          "prior": 499,
-          "supported": 499,
-          "added": 0,
-          "lost": 0,
-          "changed": 0,
-          "leading": 100,
-          "leading_requested": 100,
-          "calculated_before_deadline": 399
+        "kalshi spread": {
+          "calls": 654,
+          "requested": 700,
+          "leaders": 129
+        },
+        "kalshi winner": {
+          "calls": 633,
+          "requested": 700,
+          "leaders": 129
+        },
+        "kalshi two": {
+          "calls": 652,
+          "requested": 700,
+          "leaders": 140
+        },
+        "draftkings total": {
+          "calls": 682,
+          "requested": 700,
+          "leaders": 140
+        },
+        "draftkings spread": {
+          "calls": 649,
+          "requested": 700,
+          "leaders": 131
+        },
+        "draftkings winner": {
+          "calls": 682,
+          "requested": 700,
+          "leaders": 140
+        },
+        "fanduel total": {
+          "calls": 673,
+          "requested": 700,
+          "leaders": 140
+        },
+        "fanduel spread": {
+          "calls": 667,
+          "requested": 700,
+          "leaders": 131
+        },
+        "fanduel winner": {
+          "calls": 682,
+          "requested": 700,
+          "leaders": 140
         }
       },
-      "by_market": {
-        "total": {
-          "requested": 300,
-          "prior": 300,
-          "supported": 300,
-          "added": 0,
-          "lost": 0,
-          "changed": 0,
-          "leading": 60,
-          "leading_requested": 60,
-          "calculated_before_deadline": 165
-        },
-        "spread": {
-          "requested": 300,
-          "prior": 300,
-          "supported": 300,
-          "added": 0,
-          "lost": 0,
-          "changed": 0,
-          "leading": 60,
-          "leading_requested": 60,
-          "calculated_before_deadline": 165
-        },
-        "winner": {
-          "requested": 400,
-          "prior": 397,
-          "supported": 397,
-          "added": 0,
-          "lost": 0,
-          "changed": 0,
-          "leading": 79,
-          "leading_requested": 80,
-          "calculated_before_deadline": 219
-        }
+      "coverage": "Chiefs at Bengals uses the revised 10 AM Pacific kickoff. The original cutoff record retains the earlier schedule. Missing verified results are marked unavailable.",
+      "issues": 0,
+      "scope": "R217 ranked methods matched by exact ID to saved Week 14 pregame quotes. No independent issues or in-play updates.",
+      "supported_slots": 6608,
+      "unsupported_slots": 392,
+      "original_snapshot_calls": 6564,
+      "afternoon_update": {
+        "games": [
+          "2026_14_LAC_LV",
+          "2026_14_NYG_SEA",
+          "2026_14_LA_SF"
+        ],
+        "preserved_games": 11,
+        "previous_snapshot_utc": "2026-12-13T18:04:39Z",
+        "calculated_utc": "2026-12-13T20:36:22.453096+00:00",
+        "earliest_source_utc": "2026-12-13T20:29:04Z",
+        "latest_source_utc": "2026-12-13T20:34:05.766Z",
+        "views": 300,
+        "source_markets": 30,
+        "calls": 1491,
+        "missing": 9,
+        "requested": 1500,
+        "leader_calls": 299,
+        "independent_issues": 0,
+        "scope": "Pregame main-line repricing with frozen inputs. No signed decisions, trades or in-play prices."
       },
-      "by_cutoff": {
-        "T5D": {
-          "requested": 100,
-          "prior": 99,
-          "supported": 99,
+      "night_update": {
+        "sealed_utc": "2026-12-14T01:03:35.035698+00:00",
+        "slots": {
+          "requested": 1000,
+          "prior": 997,
+          "supported": 997,
           "added": 0,
           "lost": 0,
           "changed": 0,
-          "leading": 19,
-          "leading_requested": 20,
-          "calculated_before_deadline": 0
+          "leading": 199,
+          "leading_requested": 200,
+          "calculated_before_deadline": 549
         },
-        "T2D": {
-          "requested": 100,
-          "prior": 100,
-          "supported": 100,
-          "added": 0,
-          "lost": 0,
-          "changed": 0,
-          "leading": 20,
-          "leading_requested": 20,
-          "calculated_before_deadline": 0
+        "by_game": {
+          "2026_14_BUF_GB": {
+            "requested": 500,
+            "prior": 498,
+            "supported": 498,
+            "added": 0,
+            "lost": 0,
+            "changed": 0,
+            "leading": 99,
+            "leading_requested": 100,
+            "calculated_before_deadline": 150
+          },
+          "2026_14_PIT_JAX": {
+            "requested": 500,
+            "prior": 499,
+            "supported": 499,
+            "added": 0,
+            "lost": 0,
+            "changed": 0,
+            "leading": 100,
+            "leading_requested": 100,
+            "calculated_before_deadline": 399
+          }
         },
-        "T1D": {
-          "requested": 100,
-          "prior": 98,
-          "supported": 98,
-          "added": 0,
-          "lost": 0,
-          "changed": 0,
-          "leading": 20,
-          "leading_requested": 20,
-          "calculated_before_deadline": 49
+        "by_market": {
+          "total": {
+            "requested": 300,
+            "prior": 300,
+            "supported": 300,
+            "added": 0,
+            "lost": 0,
+            "changed": 0,
+            "leading": 60,
+            "leading_requested": 60,
+            "calculated_before_deadline": 165
+          },
+          "spread": {
+            "requested": 300,
+            "prior": 300,
+            "supported": 300,
+            "added": 0,
+            "lost": 0,
+            "changed": 0,
+            "leading": 60,
+            "leading_requested": 60,
+            "calculated_before_deadline": 165
+          },
+          "winner": {
+            "requested": 400,
+            "prior": 397,
+            "supported": 397,
+            "added": 0,
+            "lost": 0,
+            "changed": 0,
+            "leading": 79,
+            "leading_requested": 80,
+            "calculated_before_deadline": 219
+          }
         },
-        "T2H": {
-          "requested": 100,
-          "prior": 100,
-          "supported": 100,
-          "added": 0,
-          "lost": 0,
-          "changed": 0,
-          "leading": 20,
-          "leading_requested": 20,
-          "calculated_before_deadline": 50
+        "by_cutoff": {
+          "T5D": {
+            "requested": 100,
+            "prior": 99,
+            "supported": 99,
+            "added": 0,
+            "lost": 0,
+            "changed": 0,
+            "leading": 19,
+            "leading_requested": 20,
+            "calculated_before_deadline": 0
+          },
+          "T2D": {
+            "requested": 100,
+            "prior": 100,
+            "supported": 100,
+            "added": 0,
+            "lost": 0,
+            "changed": 0,
+            "leading": 20,
+            "leading_requested": 20,
+            "calculated_before_deadline": 0
+          },
+          "T1D": {
+            "requested": 100,
+            "prior": 98,
+            "supported": 98,
+            "added": 0,
+            "lost": 0,
+            "changed": 0,
+            "leading": 20,
+            "leading_requested": 20,
+            "calculated_before_deadline": 49
+          },
+          "T2H": {
+            "requested": 100,
+            "prior": 100,
+            "supported": 100,
+            "added": 0,
+            "lost": 0,
+            "changed": 0,
+            "leading": 20,
+            "leading_requested": 20,
+            "calculated_before_deadline": 50
+          },
+          "T1H": {
+            "requested": 100,
+            "prior": 100,
+            "supported": 100,
+            "added": 0,
+            "lost": 0,
+            "changed": 0,
+            "leading": 20,
+            "leading_requested": 20,
+            "calculated_before_deadline": 50
+          },
+          "T45M": {
+            "requested": 100,
+            "prior": 100,
+            "supported": 100,
+            "added": 0,
+            "lost": 0,
+            "changed": 0,
+            "leading": 20,
+            "leading_requested": 20,
+            "calculated_before_deadline": 50
+          },
+          "T30M": {
+            "requested": 100,
+            "prior": 100,
+            "supported": 100,
+            "added": 0,
+            "lost": 0,
+            "changed": 0,
+            "leading": 20,
+            "leading_requested": 20,
+            "calculated_before_deadline": 50
+          },
+          "T15M": {
+            "requested": 100,
+            "prior": 100,
+            "supported": 100,
+            "added": 0,
+            "lost": 0,
+            "changed": 0,
+            "leading": 20,
+            "leading_requested": 20,
+            "calculated_before_deadline": 100
+          },
+          "T10M": {
+            "requested": 100,
+            "prior": 100,
+            "supported": 100,
+            "added": 0,
+            "lost": 0,
+            "changed": 0,
+            "leading": 20,
+            "leading_requested": 20,
+            "calculated_before_deadline": 100
+          },
+          "T5M": {
+            "requested": 100,
+            "prior": 100,
+            "supported": 100,
+            "added": 0,
+            "lost": 0,
+            "changed": 0,
+            "leading": 20,
+            "leading_requested": 20,
+            "calculated_before_deadline": 100
+          }
         },
-        "T1H": {
-          "requested": 100,
-          "prior": 100,
-          "supported": 100,
-          "added": 0,
-          "lost": 0,
-          "changed": 0,
-          "leading": 20,
-          "leading_requested": 20,
-          "calculated_before_deadline": 50
+        "gap_reason": {
+          "exact_half_no_pick": 1,
+          "confidence_gate": 2
         },
-        "T45M": {
-          "requested": 100,
-          "prior": 100,
-          "supported": 100,
-          "added": 0,
-          "lost": 0,
-          "changed": 0,
-          "leading": 20,
-          "leading_requested": 20,
-          "calculated_before_deadline": 50
-        },
-        "T30M": {
-          "requested": 100,
-          "prior": 100,
-          "supported": 100,
-          "added": 0,
-          "lost": 0,
-          "changed": 0,
-          "leading": 20,
-          "leading_requested": 20,
-          "calculated_before_deadline": 50
-        },
-        "T15M": {
-          "requested": 100,
-          "prior": 100,
-          "supported": 100,
-          "added": 0,
-          "lost": 0,
-          "changed": 0,
-          "leading": 20,
-          "leading_requested": 20,
-          "calculated_before_deadline": 100
-        },
-        "T10M": {
-          "requested": 100,
-          "prior": 100,
-          "supported": 100,
-          "added": 0,
-          "lost": 0,
-          "changed": 0,
-          "leading": 20,
-          "leading_requested": 20,
-          "calculated_before_deadline": 100
-        },
-        "T5M": {
-          "requested": 100,
-          "prior": 100,
-          "supported": 100,
-          "added": 0,
-          "lost": 0,
-          "changed": 0,
-          "leading": 20,
-          "leading_requested": 20,
-          "calculated_before_deadline": 100
-        }
-      },
-      "gap_reason": {
-        "exact_half_no_pick": 1,
-        "confidence_gate": 2
-      },
-      "new_training": 0,
-      "issued": 0,
-      "books.json_sha256": "516de0d36d349e60ae2d99bd9031dbc7a0aac28c4d50973446ee31f05197df0f",
-      "calls.json_sha256": "078b239e18392db2a575586c2b21ae7b0e680f9742b90a0f343a9b88757e10d8"
+        "new_training": 0,
+        "issued": 0,
+        "books.json_sha256": "516de0d36d349e60ae2d99bd9031dbc7a0aac28c4d50973446ee31f05197df0f",
+        "calls.json_sha256": "078b239e18392db2a575586c2b21ae7b0e680f9742b90a0f343a9b88757e10d8"
+      }
     }
   }
 }

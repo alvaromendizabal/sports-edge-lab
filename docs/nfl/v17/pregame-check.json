@@ -1,0 +1,219 @@
+{
+  "game": "2026_14_PIT_JAX",
+  "archive": "week 14",
+  "source_refresh": [
+    "draftkings",
+    "fanduel",
+    "kalshi"
+  ],
+  "provider_updated": true,
+  "direct_exchange_updated": true,
+  "clock": {
+    "kalshi": {
+      "t": "2026-12-14T02:10:43.867Z",
+      "captured": "2026-12-14T02:10:43.867Z",
+      "calc": "2026-12-14T02:11:27.195216+00:00",
+      "kick": "2026-12-15T01:15:00.000Z"
+    },
+    "draftkings": {
+      "t": "2026-12-14T02:09:38Z",
+      "captured": "2026-12-14T02:10:14.939220Z",
+      "calc": "2026-12-14T02:11:27.195216+00:00",
+      "kick": "2026-12-15T01:15:00.000Z"
+    },
+    "fanduel": {
+      "t": "2026-12-14T02:09:40Z",
+      "captured": "2026-12-14T02:10:14.939220Z",
+      "calc": "2026-12-14T02:11:27.195216+00:00",
+      "kick": "2026-12-15T01:15:00.000Z"
+    }
+  },
+  "provider": {
+    "draftkings": {
+      "spread": {
+        "labels": [
+          "JAX -6.5",
+          "PIT +6.5"
+        ],
+        "gross": [
+          "1.93",
+          "1.9"
+        ],
+        "asof": "2026-12-14T02:09:38Z",
+        "observed": "2026-12-14T02:10:14.939220Z"
+      },
+      "total": {
+        "labels": [
+          "Over 37.5",
+          "Under 37.5"
+        ],
+        "gross": [
+          "1.91",
+          "1.92"
+        ],
+        "asof": "2026-12-14T02:09:38Z",
+        "observed": "2026-12-14T02:10:14.939220Z"
+      },
+      "winner": {
+        "labels": [
+          "JAX",
+          "PIT"
+        ],
+        "gross": [
+          "1.35",
+          "3.31"
+        ],
+        "asof": "2026-12-14T02:09:38Z",
+        "observed": "2026-12-14T02:10:14.939220Z"
+      }
+    },
+    "fanduel": {
+      "spread": {
+        "labels": [
+          "JAX -6.5",
+          "PIT +6.5"
+        ],
+        "gross": [
+          "1.91",
+          "1.91"
+        ],
+        "asof": "2026-12-14T02:09:40Z",
+        "observed": "2026-12-14T02:10:14.939220Z"
+      },
+      "total": {
+        "labels": [
+          "Over 37.5",
+          "Under 37.5"
+        ],
+        "gross": [
+          "1.91",
+          "1.91"
+        ],
+        "asof": "2026-12-14T02:09:40Z",
+        "observed": "2026-12-14T02:10:14.939220Z"
+      },
+      "winner": {
+        "labels": [
+          "JAX",
+          "PIT"
+        ],
+        "gross": [
+          "1.33",
+          "3.45"
+        ],
+        "asof": "2026-12-14T02:09:40Z",
+        "observed": "2026-12-14T02:10:14.939220Z"
+      }
+    },
+    "kalshi": {
+      "spread": {
+        "labels": [
+          "JAX -6.5",
+          "PIT +6.5"
+        ],
+        "gross": [
+          "2.04",
+          "1.92"
+        ],
+        "asof": "2026-12-14T02:09:52Z",
+        "observed": "2026-12-14T02:10:14.939220Z"
+      },
+      "total": {
+        "labels": [
+          "Over 37.5",
+          "Under 37.5"
+        ],
+        "gross": [
+          "1.96",
+          "2.0"
+        ],
+        "asof": "2026-12-14T02:09:52Z",
+        "observed": "2026-12-14T02:10:14.939220Z"
+      },
+      "winner": {
+        "labels": [
+          "JAX",
+          "PIT"
+        ],
+        "gross": [
+          "1.37",
+          "3.57"
+        ],
+        "asof": "2026-12-14T02:09:52Z",
+        "observed": "2026-12-14T02:10:14.939220Z"
+      }
+    },
+    "polymarket_us": {
+      "spread": {
+        "labels": [
+          "JAX -6.5",
+          "PIT +6.5"
+        ],
+        "gross": [
+          "2.02",
+          "1.96"
+        ],
+        "asof": "2026-12-14T02:09:51Z",
+        "observed": "2026-12-14T02:10:14.939220Z"
+      },
+      "total": {
+        "labels": [
+          "Over 37.5",
+          "Under 37.5"
+        ],
+        "gross": [
+          "1.96",
+          "2.02"
+        ],
+        "asof": "2026-12-14T02:09:51Z",
+        "observed": "2026-12-14T02:10:14.939220Z"
+      },
+      "winner": {
+        "labels": [
+          "JAX",
+          "PIT"
+        ],
+        "gross": [
+          "1.38",
+          "3.6"
+        ],
+        "asof": "2026-12-14T02:10:04Z",
+        "observed": "2026-12-14T02:10:14.939220Z"
+      }
+    }
+  },
+  "provider_price_changes": 4,
+  "provider_line_changes": 0,
+  "coverage": 499,
+  "slots": 500,
+  "leaders": 100,
+  "matched_pick_changes": 0,
+  "signed": 0,
+  "graded": 0,
+  "above_first_deadline": "The earlier price and preview remain in the prior record. A later refresh never earns credit for an earlier deadline.",
+  "active_game_changed": false,
+  "weekly_locks_changed": 0,
+  "circa_changed": 0,
+  "missing": [
+    [
+      "2026_14_PIT_JAX",
+      "kalshi",
+      "winner",
+      "two_yes",
+      "T1D",
+      5,
+      "NFL-V16-W-a254448e2e"
+    ]
+  ],
+  "routes": {
+    "nfl215_verified_frozen_output": 115,
+    "nfl215_verified_cache": 22,
+    "v17_fixed_prediction": 12,
+    "v16_fixed": 9,
+    "r217_saved_distribution": 2,
+    "v16_replay": 2,
+    "v17_saved_law": 2,
+    "r215_bit_matched_replay": 18,
+    "v17_prior_verified": 1
+  }
+}
