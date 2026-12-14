@@ -2,39 +2,39 @@
 
 [Week 14](https://nfl.janusforecast.com/#tab=sunday) · [Game desk](https://nfl.janusforecast.com/#tab=desk) · [Porcelain](https://nfl.janusforecast.com/?theme=porcelain) · [Offline edition](Janus-NFL-V17.html)
 
-## Challenger tests and Sunday replay
+## Week 14 · Results and night games
 
-[Matched tests](https://nfl.janusforecast.com/#tab=records&track=tests&market=total&source=kalshi&cutoff=T5M&basis=causal&design=native) · [2026 CSV](challenger-tests.csv) · [2024–25 validation CSV](challenger-validation.csv) · [All games](all-games/)
+[Janus NFL](https://nfl.janusforecast.com/) · [Sunday results](https://nfl.janusforecast.com/#tab=sunday) · [Matched tests](https://nfl.janusforecast.com/#tab=records&track=tests&market=total&source=kalshi&cutoff=T5M&basis=causal&design=native)
 
-December 13, 2026. The third R218 return verified 50,633 of 65,480 jobs with no failures. The original five ranks held. Separately, 144 new origin fits cover XGBoost, CatBoost, LightGBM, TensorFlow, PyTorch, Ridge, Random Forest and Extra Trees. Another 786 fits cover 102 scikit-learn configurations including weekly policies and regressors. The test export has 17,600 model and panel comparisons. These reuse games across cutoffs and markets.
+The December 13 replay includes the nine morning and three afternoon finals, for 206 completed games this season. We regraded each saved pregame call at its original strike. The 500 model records include 5,611 of 6,000 Sunday calls, with 1,491 of 1,500 available in the afternoon. Late previews remain separate from deadline results. The archive preserves the original rankings, weekly locks and Circa decisions. Season replay includes results used in exploratory comparisons and carries no new forward credit.
 
-Seasons 2024 and 2025 receive equal weight for model selection. Model fitting uses earlier seasons. The 2026 results are retrospective tests. Matched accuracy compares the same graded games against a saved leader and market control. The strict columns require inputs and quotes by the deadline. They do not certify a forward issue. Morning previews came after the ranking deadlines. Weekly models can lack timely markets. A named fallback uses past scores where indicated. The control is omitted whenever the model is missing. Blends, stacking, ablations, reversed policies and calibration have their own rows. Lower Brier loss measures probability quality. It does not establish a higher hit rate.
+[Model records](week14-model-accuracy.csv) · [Team records](week14-team-records.csv.gz) · [Sunday calls](week14-replay-slots.csv.gz) · [17,600 challenger comparisons](challenger-tests.csv) · [Chronological validation](challenger-validation.csv)
 
-Sunday and Monday night previews were recomputed at 3:36 PM Pacific using observed Kalshi prices and the last available DraftKings and FanDuel prices reported by the linked aggregators. Aggregator update times may differ from exchange trades. The snapshot covers 955 of 1,000 ranking slots. Earlier pregame calls are unchanged. No additional signed forecasts or promotions are claimed.
+For Buffalo at Green Bay and Pittsburgh at Jacksonville, the desk compares main quotes from Kalshi, DraftKings, FanDuel and Polymarket US. The three established ladders have 997 of 1,000 model slots at ten cutoffs. All 300 spreads and 300 totals are available. Polymarket has no comparable historical Sunday ladder. Preview timestamps and the original deadline determine which calls can count as on time.
 
-## Model accuracy through the 10 AM games
+R218 completed 65,480 jobs across all 1,023 feature sets and five annual origins. We verified 327,400 fits with zero failures. The original leaderboard stayed intact. The separate 206-game review graded 4,255,680 policy and panel combinations. These comparisons reuse games across models, markets and cutoffs. The R219 and R220 benchmarks compare models, calibrated probabilities, blends and policies on matched games. Canonical selection weights 2024 and 2025 equally. The 2026 season is reserved for retrospective testing.
 
-[All 500 updated records](week14-model-accuracy.csv) · [Game desk](https://nfl.janusforecast.com/#tab=desk&week=REG-14&game=2026_14_PIT_JAX&source=kalshi&market=total&cutoff=T5M&basis=causal&design=native&record=0)
+The expanded review verified all 58,480 checkpoints. Across five annual origins we checked that compatible estimators received the same fold-specific feature values before label filtering. Each fold uses earlier training rows for imputation, clipping and standardization. Binary models exclude pushes and ties. Weekly and lagged methods retain their required inputs. We recovered 539 neural network batches by extending the solver budget to 15,000 iterations at the same tolerance. The longest of 6,300 verified solves took 4,819 iterations.
 
-The updated replay combines each selected model’s own previous record with its available pregame calls for nine newly finished games. Match by model ID, source, market, winner design and ranking time. Of 4,500 morning slots, 4,120 had a call. Each missing slot excludes the control as well. The 90 control sides were reconstructed from the same two-sided prices. The control takes the lower gross payout, breaking equal prices by Kalshi NO or by sportsbook home or Under. Morning results use final scores at the saved main lines.
+## Model caucus
 
-The calls were calculated at 9:59:51 AM Pacific, after every ranking deadline. The updated replay is descriptive and does not qualify as a by-deadline or independently verified result. The original ranks, signed-issue record, archive statistics, weekly elections and Circa are preserved. The Records tab separates the morning games, season replay and the original archive. The team history beside each matchup still uses only earlier results known at its forecast time.
+[Open the caucus](https://nfl.janusforecast.com/#tab=records&track=caucus&market=total&source=kalshi&cutoff=T5M&basis=causal&design=native) · [Delegates and weights](caucus-roster.csv) · [Matched comparisons](caucus-panels.csv)
 
-## Week 14 · Sunday morning finals and night games
+This research snapshot compares three voting methods alongside the ranked forecasts. The five official ranks, weekly locks and Circa decisions remain unchanged. No caucus row receives signed forward credit.
 
-Sunday, December 13 · 2:47 PM Pacific. The [Week 14 board](https://nfl.janusforecast.com/#tab=sunday) shows all nine 10 AM finals, Sunday night in Green Bay and Monday night in Jacksonville. Select a market to open its five Game desk calls. Switch the source and ranking time in All picks.
+| Market | Families | Delegates | Families with points | Common rows | Common by cutoff |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Spread | 18 | 1,767 | 18 | 4,984 | 4,718 |
+| Total | 18 | 1,767 | 18 | 5,980 | 5,693 |
+| Winner | 18 | 1,767 | 18 | 7,394 | 7,015 |
 
-The nine [final scores](https://www.cbssports.com/nfl/scoreboard/2026/regular/14/) grade only the saved previews. Those calls were computed at 9:59:51 AM Pacific, after their ranking cutoffs. The original 194-game archive, weekly locks, Circa and signed issues are unchanged.
+Each family can send up to 100 delegates per market. Selection ranks 2024 and 2025 accuracy with equal annual weight and uses lower Brier loss to break ties. A delegate needs a distinct feature combination and at least 5% disagreement with every previous delegate in its family on matched validation games. Families with fewer distinct candidates retain fewer seats. The 2026 outcomes play no part in selection or weighting.
 
-Night prices were checked on Kalshi at 2:46 PM Pacific. DraftKings and FanDuel use the last reported updates linked on each game. The fixed models cover 955 of 1,000 night selections across ten ranking times. All existing calls held and ten additional selections are available. Forty lack a saved forecast at the line, two lack verified inputs, two missed confidence requirements and one tied. Overall coverage is 6,566 of 7,000 across 14 games. Counts include repeated models. No in-game data entered pregame picks.
+The popular vote counts delegates directly. The equal vote gives every participating family one vote. The weighted vote uses the weaker of each family’s two annual median records after adding 50 wins and 50 losses to every delegate record. Only the margin above 50% earns weight. A family receives at most 2,000 of 10,000 points. Family ties and missing votes leave the associated points unused. The display divides by points cast, so a participating share can exceed 20%. A zero-weight family remains eligible in the equal vote. The selection years also determine weights, so validation may overstate performance. Agreement measures votes and carries no win probability.
 
-## Afternoon window · December 13, 2:38 PM Pacific
+The 19,876 historical rows repeat 206 finals across sources, markets and cutoffs. Each common comparison requires an available grade for all three votes, the fixed leader and the control on the same line. The by-cutoff column excludes late replays. Tied votes and missing inputs stay ungraded. The 260 night preview rows reuse the latest pregame lines across the ten ranking cutoffs. Polymarket US has preview rows only. The game desk shows the observation time and deadline separately.
 
-The in-game snapshot shows Kalshi prices and score displays for Chargers–Raiders, Giants–Seahawks and Rams–49ers. The game pages are linked on the cards. Prices can move after capture. Select a row for the five pregame models. In-game observations never enter the pregame record.
-
-The second close verified 34,210 jobs. All 1,000 top-five ranks held. The 2:31 PM Pacific recheck reproduced all 543 calls from the pregame snapshot. Totals covered 450/450 references, spreads 448/450 and winner designs 593/600. Of the 1,491 covered slots, 650 had been calculated by the selected cutoff. No new forward issues, results, fits or grades were added by this refresh.
-
-Porcelain is the default. Choose the palette icon for 186 options, including 96 team colorways with current club logos. Previous custom themes stay in place. The old Black Gold default migrates to Porcelain, and Black Gold remains selectable. Cutback #53 follows the accent on the header, favicon and home-screen icon.
+## Earlier release notes
 
 ## R218 first batch · December 13, 1:14 PM Pacific
 
