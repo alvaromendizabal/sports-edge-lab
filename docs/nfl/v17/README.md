@@ -1,5 +1,31 @@
 # Janus Forecast · NFL 2026 · V17
 
+## Week 14 · Sunday night update
+
+[Open the dashboard](https://nfl.janusforecast.com/#tab=sunday) · [Saved prices](pregame-prices.csv) · [Buffalo at Green Bay](sunday-final.md) · [New validation](suite242-validation.csv) · [Forecast history](q242-paired.md) · [Caucus comparison](caucus242.md) · [New delegates](q242-caucus.md)
+
+The first-ranked Kalshi replays remain **124 of 194 spreads at one hour** and **128 of 194 totals at five minutes**. All 1,200 comparisons kept the existing first rank. The new family representatives supplied 420 more direct calls. The studies use historical games and establish no independent improvement. Weekly elections and Circa remain frozen.
+
+The dashboard now includes Buffalo 40, Green Bay 37. All five featured spread models missed. All five totals models were correct. The spread was calculated after its one-hour cutoff. The switch from Green Bay to Buffalo in the family vote happened after kickoff. The [saved ledger](sunday-final.csv) keeps both ballot versions. The expanded game replay and the earlier 194- and 206-game studies have different populations.
+
+Monday’s Kalshi picks at the featured cutoffs are Jacksonville −6.5, Under 37.5 and Jacksonville to win. The family vote picked Over. DraftKings moved to Jacksonville −6. The [smaller comparison](q242-preview.csv) changes sides across the half point. Three of eight families had usable total inputs. The newest model inputs in this test date to November 25. All Monday calls are unsigned previews. See [previous prices](monday-2020.csv) for the earlier line.
+
+The two nonlinear sweeps now cover all 1,023 combinations at least once, with 10,824 of 130,944 settings completed before controls. The remaining settings are staged. The [design](q242-methods.md) explains the earlier-only fitting windows, exclusions and calibration. No 2026 outcome entered the selection. We did not promote a model or modify a prior pick on the strength of these results.
+
+## What the updated replay covers
+
+On 207 finals, the fixed Kalshi spread leader had **129/207 (62.32%)** at one hour and the fixed totals leader had **135/207 (65.22%)** at five minutes. Both include late observations. Of 13 new games, zero spreads and four totals met the featured deadline. The result of the game does not establish the time a model call was available.
+
+The separate [price audit](q242-coverage.csv) covers 45,600 potential questions across 285 schedule entries, two markets, four venues, ten cutoffs and two timing rules. It finds 13,622 pairs by the deadline and 13,660 closest pregame pairs, including 3,749 later quotes. Some pairings are still pending or refunded. The missing 18,318 include unsupported Polymarket US history, future games and unassigned times. The audit uses the dated price archive. Monday’s live sheet is separate.
+
+The new caucus filled 100 seats per family and market from 43,296 candidate rules per market. It excluded close duplicates within each family. It beat the original first rank in zero of 360 matched trials. Missing data still affects turnout. Only one delegate qualified for Cincinnati on the FOX card.
+
+[All 207 matched rankings](matched-207.csv) · [Cohorts and tests](matched-207.json) · [Night game comparisons](q242-extension.md) · [Earlier 206-game rankings](matched-ranks.csv)
+
+We checked all 100 five-model rankings twice. The deadline comparison covers 18,836 matched game questions, and the inclusive one covers 19,756. Including late previews changes which model ranks first in 40 panels. None of the 800 paired tests showed a difference after adjustment for multiple comparisons.
+
+## Previous review at 8:20 PM Pacific
+
 ## December 13 · Model suite and corrected Week 14 ballots
 
 [Week 14](https://nfl.janusforecast.com/#tab=sunday) · [Game desk](https://nfl.janusforecast.com/#tab=desk) · [Top five](https://nfl.janusforecast.com/#tab=records) · [Coverage](season-census.md) · [Offline edition](https://nfl.janusforecast.com/Janus-NFL-V17.html)

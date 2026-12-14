@@ -1,0 +1,17 @@
+market,family,candidates,seats,vacancies,duplicate_masks,identical,near_duplicates,after_cap,points,shared_ballots
+spread,CatBoost,5412,100,0,52,0,0,5260,680,0
+spread,ExtraTrees,5412,100,0,63,0,0,5249,1020,0
+spread,LightGBM,5412,100,0,39,0,0,5273,1156,0
+spread,PyTorch,5412,100,0,44,0,0,5268,1565,0
+spread,RandomForest,5412,100,0,74,0,0,5238,1429,0
+spread,Ridge,5412,100,0,35,0,0,5277,1429,0
+spread,TensorFlow,5412,100,0,54,0,0,5258,1701,0
+spread,XGBoost,5412,100,0,64,0,0,5248,1020,0
+total,CatBoost,5412,100,0,111,0,22,5179,772,0
+total,ExtraTrees,5412,100,0,60,0,0,5252,1287,0
+total,LightGBM,5412,100,0,37,0,0,5275,1030,0
+total,PyTorch,5412,100,0,24,0,0,5288,1416,0
+total,RandomForest,5412,100,0,40,0,0,5272,1352,0
+total,Ridge,5412,100,0,38,0,0,5274,1416,0
+total,TensorFlow,5412,100,0,18,0,0,5294,1440,0
+total,XGBoost,5412,100,0,53,0,0,5259,1287,0
