@@ -18,6 +18,16 @@ After cleanup and headroom checks, [refresh the feature catalog](storage.md#incr
 - One shared allocation serves concurrent NCAA processes. Namespace registries, tasks, costs and pointers by division. A combined service uses one budget and separate progress lines. Never let a stalled division delay the other board. Do not start a second overlapping owner.
 - Project incremental compute cost and remaining time before admission, with checkpoint and upload reserves. Report elapsed, estimate, budget remaining and provider credits separately. Obey the earliest applicable ceiling. Never start unapproved paid infrastructure or silently extend a quota. Check each actual write filesystem, forecast peak usage and preserve the applicable storage floor. Never delete scientific history for space.
 
+## NFL worker and launch rules
+
+This exception applies only to NFL. It supersedes the shared 42-worker limit and the default launch rule below for the circumstances described here. All other projects keep their existing rules.
+
+Prefer a 48-vCPU `ml.c7i.12xlarge`. Treat $2.57 per hour as a planning estimate. Verify the actual SageMaker price for the region and workload before admission and use it for the cost guard. Obtain approval before starting or resizing paid infrastructure.
+
+A runner must qualify for this exception explicitly. The initial R248 build retained its 42-worker limit. The requalified R248 build for `ml.c7i.12xlarge` uses the 47-worker exception. Keep all native locks and resource grants in force. When all 48 vCPUs are available to NFL and the resource coordinator confirms no competing work, reserve one vCPU for coordination and admit up to 47 workers. Keep them supplied from the rolling queue while useful work is ready. Count native threads against capacity. If contention appears, release the extra workers at the first safe task boundary and share the usual 42-worker ceiling across projects. Respect smaller grants, explicit limits, CPU quotas, memory, storage and I/O pressure. If the coordinator cannot grant the exception safely, stay within the shared limit and report the reason. Never interrupt another project to reach a target.
+
+The owner launches production by default. Only a current, explicit request to launch this NFL run delegates that step. Verify the release and check for a running or completed copy before using the guarded command once. Report the terminal and progress. Permission for one run does not carry over to the next.
+
 ## Progress visible in the launching terminal
 
 Start before authentication, imports and recovery. Flush startup, progress changes, failures and **10–15 second** heartbeats throughout idle fits, locks, quiet children, network waits, upload and readback. Use an independent parent, unbuffered children and live forwarding of both output streams. A terminal may redraw its bar. Pipes, files and notebooks must receive newline-delimited text. Keep tracebacks intact and color optional.
