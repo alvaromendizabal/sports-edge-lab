@@ -1,0 +1,11 @@
+card,position,game,card_pick,card_grade,away_score,home_score,popular,popular_grade,popular_home,popular_away,equal,equal_grade,equal_home,equal_away,weighted,weighted_grade,weighted_home,weighted_away,late,eligible,missing,family_ties,family_missing
+Janus,1,2026_14_IND_PHI,IND +3,W,27,0,PHI -3,L,199,131,PHI -3,L,7,1,PHI -3,L,8299,1701,0,330,470,0,0
+Janus,2,2026_14_LAC_LV,LV -3,L,41,18,LV -3,L,172,158,LV -3,L,6,2,LV -3,L,6870,3130,0,330,470,0,0
+Janus,3,2026_14_CHI_MIA,MIA +15.5,W,29,23,MIA +15.5,W,260,70,MIA +15.5,W,8,0,MIA +15.5,W,10000,0,0,330,470,0,0
+Janus,4,2026_14_DEN_NYJ,DEN -3,L,24,22,NYJ +3,W,185,145,NYJ +3,W,6,2,NYJ +3,W,6870,3130,0,330,470,0,0
+Janus,5,2026_14_NO_CAR,CAR -5.5,W,35,52,CAR -5.5,W,176,154,No call,NA,4,4,NO +5.5,L,4285,5715,0,330,470,0,0
+FOX,1,2026_14_KC_CIN,CIN +2.5,W,20,30,CIN +2.5,W,1,0,CIN +2.5,W,1,0,CIN +2.5,W,1565,0,0,1,799,0,7
+FOX,2,2026_14_DEN_NYJ,NYJ +2.5,W,24,22,NYJ +2.5,W,177,153,NYJ +2.5,W,5,3,NYJ +2.5,W,5441,4559,0,330,470,0,0
+FOX,3,2026_14_ATL_CLE,ATL +3.5,L,13,27,CLE -3.5,W,212,118,CLE -3.5,W,7,1,CLE -3.5,W,8571,1429,0,330,470,0,0
+FOX,4,2026_14_LA_SF,LA +6.5,L,12,27,LA +6.5,L,145,185,LA +6.5,L,1,7,LA +6.5,L,680,9320,0,330,470,0,0
+FOX,5,2026_14_LAC_LV,LV -3,L,41,18,LV -3,L,172,158,LV -3,L,6,2,LV -3,L,6870,3130,0,330,470,0,0
