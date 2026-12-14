@@ -1,11 +1,12 @@
 # NFL · V17 supplemental prompt
 
-Use with the [short prompt](run.md) and [owner directive](owner.md). The same additions are part of the owner directive, so the short prompt also works on its own.
+Use with the [short prompt](run.md), [owner directive](owner.md) and [NFL caucus rules](caucus.md). The same additions are part of the owner directive, so the short prompt also works on its own.
 
 ```text
 For NFL only, apply these additions alongside my V17 execution prompt. Keep the entire scientific, recovery, access and owner-launch scope. Read these current rules.
 
 https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v17/nfl/owner.md
+https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v17/nfl/caucus.md
 https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v17/storage.md
 https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v17/dashboard.md
 https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v17/acceptance.md
@@ -23,6 +24,8 @@ Keep every scientifically eligible candidate in scope through storage changes. R
 Use the supplied Janus Game Center assets and Porcelain desktop and phone layout on https://nfl.janusforecast.com/, docs/nfl/v17/ and the self-contained offline export. For NFL, this replaces the shared logo instruction. Use Janus-53-Cutback.svg as the only mark. Render it in Porcelain with #183FAD on #F2F6FE on first visit and reset. Never restore alternate artwork from a saved preference or link. Theme the Janus mark, favicon and exported artwork with each palette. Keep all original 50 themes and all later palettes at the top, including all 12 Japanese-inspired themes, remember the selection and preserve the matchup. Show both verified team logos with official colors on every matchup, past pick, history row and export. Never recolor team marks. Audit missing or incorrect assets.
 
 Add Team history to each supported model card for either team. Show Winner and Spread for and against, Total Over and Under, correct/graded, percentage, W–L, side frequency, direct and fallback counts, matched control, exclusions and a dated ledger of actual picks, signed lines, thresholds, scores and grades. Keep the exact model version, direction, market, source, product, cutoff and evidence track. Exclude the selected game and future information. Never join by rank or borrow another call. Separate held validation, season-selected replay, earlier locks and independently verified issues.
+
+Rebuild the NFL model caucus after each verified round. Rank candidates by equally weighted 2024 and 2025 accuracy, Brier loss and stable identity, excluding 2026 outcomes. Elect up to 100 per family and market with distinct feature sets and at least 5% pairwise disagreement. Keep popular, equal-family and validation-weighted votes separate. Show eligible delegates, tied or absent families, points cast, low turnout, abstentions and control fallbacks. Compare each vote with the published leader, previous election and matched control on the same games, lines and deadlines. Report spread and total accuracy separately against the 75% goal. Keep weak and failed results in the audit. Preserve the last verified roster if new evidence is incomplete. Keep the caucus exploratory until independently qualified.
 
 Keep the original weekly locks, flex-time versions, ties and postseason. Keep Circa’s five contest picks, actual contest lines, deadlines and push half-credit in their own ledger. Use “Before kickoff.” Keep the original V16 140/193 winner selectable under its original basis. Preserve the 648 historical elections and their matched controls.
 
