@@ -3,10 +3,10 @@
   "season": 2026,
   "edition": "NFL-V17-R218",
   "data_sha256": "e923bfd041991143f8a8214b24b2dcb3cac091adfe9970d2f79826ecd7ff8550",
-  "generated_utc": "2026-12-14T20:57:09Z",
-  "generated_pacific": "2026-12-14T12:57:09-08:00",
-  "data_as_of_utc": "2026-12-14T20:52:23.992Z",
-  "data_as_of_pacific": "2026-12-14T12:52:23.992000-08:00",
+  "generated_utc": "2026-12-14T21:39:11Z",
+  "generated_pacific": "2026-12-14T13:39:11-08:00",
+  "data_as_of_utc": "2026-12-14T21:36:47.887Z",
+  "data_as_of_pacific": "2026-12-14T13:36:47.887000-08:00",
   "v16_as_of_utc": "2026-12-11T17:36:55.084029Z",
   "v16_site_source": "eb14c5ea0513b1ac695351c8d66de991c1fa04fc",
   "fixtures": 285,
@@ -20,13 +20,13 @@
   "v17_graded_panels": 200,
   "v17_roles": 1000,
   "v17_full_top_five": 200,
-  "offline_sha256": "daeb914e4028d83dc0e02a6b066c82a8fbd9c40876e0c7b8b157987b02d673b5",
+  "offline_sha256": "da83f9701f557bb40799882a7f357472c228012db5f104cc8d29317aeaaae1e2",
   "files": {
     "nfl17-0.js": "c390c1ae03e3bbf69e9f07a78c6fb4073f0a714cca0a66a822e3ee8884f78d3a",
     "nfl17-1.js": "dffe7e85d9059556b42729e159a03c2e86a6a7cfa1c15ef78dc57043c99f1913",
     "nfl17-marks.js": "12ae015cab3035384bff942c2f603b1a2ffc95d63c843ceb275def56c06f6bfc",
-    "nfl17-offline.js": "134ec1694d9812e1ae41dc69a54598a0263036654f551862aa54c91f43457ce0",
-    "index.html": "2f802773944c1c40c63331c3b84fb7712aebcf88e278bede083b34403d9f0053"
+    "nfl17-offline.js": "686b3085b08e2aee650d45de85fff9e7db83fe3505a5406e79cfaea1ca39d585",
+    "index.html": "2bdb668d2858ec0f8d44b98881544a95cd1b588eebeebaa5fe734083acc9547f"
   },
   "protocol_revision": "1bd49bdf6fe328c93bda5e6df5c85d31bd963dcf",
   "destination": "https://nfl.janusforecast.com/",
@@ -1410,11 +1410,39 @@
       "preview_games": 16,
       "calculated_mon": "2026-12-14T20:53:46.498515Z",
       "calculated_week15": "2026-12-14T20:53:45.504486Z"
+    },
+    "feature_review": {
+      "archived_rank_positions": 500,
+      "model_summaries": {
+        "verified": 218,
+        "partial": 94,
+        "unknown": 1
+      },
+      "complete_spread_total_panels": 30,
+      "weekly_validation": {
+        "verifiedFits": 656000,
+        "selected": 24,
+        "blends": 352,
+        "transferRows": 64,
+        "comparisons": 15697920,
+        "groups": 131200,
+        "shuffled": 256,
+        "supplemental": 9364,
+        "signed": 0,
+        "validation": [
+          2024,
+          2025
+        ]
+      },
+      "weekly_locks": 648,
+      "independent": 0,
+      "locked_forecasts_changed": 0,
+      "price_refresh": true
     }
   },
   "supplements": {
-    "Janus-NFL-V17.html": "daeb914e4028d83dc0e02a6b066c82a8fbd9c40876e0c7b8b157987b02d673b5",
-    "README.md": "7fe45523f2fc89ae9a46e75b8477d62214ca6755c319b0ac0b65e7f444086144",
+    "Janus-NFL-V17.html": "da83f9701f557bb40799882a7f357472c228012db5f104cc8d29317aeaaae1e2",
+    "README.md": "b2efc6452d20db03d50945d0a96967a2afbd11d53189b8a5b38902dbae724d04",
     "exceptions.csv.gz": "30b01e47eebe14ec5781bd85ffb5fe7335387419d524aa64fd3dafea7f363566",
     "forest-pairs.csv": "438a0c2d7a86fd174c25f4b4f962740c49d34159974b6d9fe42730ec9b39f0bb",
     "forest-study.md": "595e6ea29c77e028cef5cb757044c4c1a7ce5049ceb3e92642743c261ddf3418",
@@ -1807,7 +1835,20 @@
     "r249-votes.json": "3720ae0499cda50d8f7250df8006db4cce5f172a8b5026543d14d48480be6c0e",
     "r249-week15-rollcall.csv": "f7149278d32d6cabbe657c57cf15dbcbe25674a8e3b1696a177ac4ba5d6048a7",
     "r249-week15-turnout.csv": "e34b85aca5c5952d3de0418ca918b3c707d30bccb8070c4e7f8a93761f687204",
-    "r249-week15-votes.md": "93fafa86367c9ece2d052182a16a6c2c454ac9c84405c214923f8c7389b72445"
+    "r249-week15-votes.md": "93fafa86367c9ece2d052182a16a6c2c454ac9c84405c214923f8c7389b72445",
+    "model-inputs.json": "4ce260a915e0f3c0e59b09d6c877012708c957266bd5bc632e3426de8e6fc95c",
+    "r250-weekly-blends.csv": "b3b2b92c9c01c7729128d3ba33a7772d3626beedf9349c7e1a0dc0ce61ca7819",
+    "r250-weekly-effects.csv": "46b5f9cb5477624c4831ada6b02e6a14c699fe0902e4070e8da567f7389df23a",
+    "r250-weekly-pairs.csv": "bee4dfbccec11bbbafdaefae7ce300724da3a8a0430c0b2d4f4685babaa91668",
+    "r250-weekly-transfer.csv": "8f143f9549d1649a7e6fc4d1eeda5d8568d0d9e5c023e6906fd0f51a38c0d59d",
+    "r250-weekly.json": "0884d7cf48dcc371d0168e44f6cf8c2f48bc3f9c5df98fe079dcdb8cf570bc11",
+    "r250-weekly.md": "4302e315195418ad6409514592d21319770a969f5028cb334b317c0b2670d834",
+    "r251-monday.json": "77e933c44e6af07a7fe0dc2b3d49a8b322ef516a4b57a0abcdc1b343a3b925ca",
+    "r251-votes.json": "6dd2c5d689573ac4acfa83f33e5b765e6ca393016cf535642ce4aeaee50dcf06",
+    "r251-week15.csv.gz": "ffda81487df42f8a4df7d993f37d579dea0fd414076f362b601fe7c69f072c68",
+    "r251-week15.json": "9fe380649f56660740fbdbf40bc3ec2a859439f901efb1171b1f8d892726c337",
+    "r249-full-panels.csv": "9d7785a234ec50f085bfb63b29fb1d966edc0dd0553ce0168083af2e74f794b3",
+    "r249-feature-review.md": "b243a90d58f0a3c8c1186ceab16279ec9c091d7713dc559c9b886318bf9a5baf"
   },
   "suite_panels": 200,
   "suite_estimators": [
@@ -1905,8 +1946,8 @@
     "nfl17-0.js": 442703,
     "nfl17-1.js": 442703,
     "nfl17-marks.js": 327332,
-    "nfl17-offline.js": 1827495,
-    "index.html": 8000652,
+    "nfl17-offline.js": 1870319,
+    "index.html": 8100008,
     "week14-model-accuracy.csv": 213113,
     "totals/index.html": 629,
     "against-the-spread/index.html": 634,
@@ -1948,8 +1989,8 @@
     "season-census.json": 6688,
     "season-census.md": 2793,
     "qualification236.md": 5312,
-    "Janus-NFL-V17.html": 6173140,
-    "README.md": 75096,
+    "Janus-NFL-V17.html": 6229672,
+    "README.md": 79508,
     "week14-aggregate.json": 796,
     "monday-1811.csv": 115943,
     "matched236.csv": 728204,
@@ -2283,34 +2324,47 @@
     "r249-votes.json": 417124,
     "r249-week15-rollcall.csv": 97258,
     "r249-week15-turnout.csv": 17495,
-    "r249-week15-votes.md": 1969
+    "r249-week15-votes.md": 1969,
+    "model-inputs.json": 211531,
+    "r250-weekly-blends.csv": 814,
+    "r250-weekly-effects.csv": 2504,
+    "r250-weekly-pairs.csv": 1831,
+    "r250-weekly-transfer.csv": 16448,
+    "r250-weekly.json": 17643,
+    "r250-weekly.md": 7138,
+    "r251-monday.json": 6659,
+    "r251-votes.json": 417128,
+    "r251-week15.csv.gz": 36787,
+    "r251-week15.json": 338459,
+    "r249-full-panels.csv": 8964,
+    "r249-feature-review.md": 4382
   },
-  "interface": "Janus Forecast · NFL · R249 replay and six new caucuses",
-  "ui_prepared_utc": "2026-12-14T20:57:09Z",
+  "interface": "Janus Forecast · NFL · Model features and R250 weekly validation",
+  "ui_prepared_utc": "2026-12-14T21:39:11Z",
   "preview_update": {
     "game": "2026_14_PIT_JAX",
-    "latest_source_utc": "2026-12-14T20:52:23.992Z",
-    "built_utc": "2026-12-14T20:53:46.498515Z",
+    "latest_source_utc": "2026-12-14T21:36:47.887Z",
+    "built_utc": "2026-12-14T21:37:34.467217Z",
     "source_clocks": {
       "draftkings": {
-        "t": "2026-12-14T20:51:31Z",
-        "observed": "2026-12-14T20:51:47.892455Z",
-        "calc": "2026-12-14T20:53:46.498515Z"
+        "t": "2026-12-14T21:33:25Z",
+        "observed": "2026-12-14T21:34:04.897414Z",
+        "calc": "2026-12-14T21:37:34.467217Z"
       },
       "fanduel": {
-        "t": "2026-12-14T20:51:25Z",
-        "observed": "2026-12-14T20:51:47.892455Z",
-        "calc": "2026-12-14T20:53:46.498515Z"
+        "t": "2026-12-14T21:33:57Z",
+        "observed": "2026-12-14T21:34:04.897414Z",
+        "calc": "2026-12-14T21:37:34.467217Z"
       },
       "kalshi": {
-        "t": "2026-12-14T20:52:23.992Z",
-        "observed": "2026-12-14T20:52:23.992Z",
-        "calc": "2026-12-14T20:53:46.498515Z"
+        "t": "2026-12-14T21:36:47.887Z",
+        "observed": "2026-12-14T21:36:47.887Z",
+        "calc": "2026-12-14T21:37:34.467217Z"
       }
     },
     "previews_only": true,
     "signed": 0,
-    "earlier_preview": "Preserved R248 leaderboard snapshots",
+    "earlier_preview": "R249 initial prices archived",
     "outcomes_added": 0,
     "r249_previews": 16,
     "market_independent_monday_slots": 600,
@@ -2319,11 +2373,14 @@
       "Repriced": 900,
       "No verified pair": 30,
       "Provider price only": 870
-    }
+    },
+    "ballots": 99,
+    "calculated_week15": "2026-12-14T21:35:13.361536Z",
+    "calculated_mon": "2026-12-14T21:37:34.467217Z"
   },
-  "ui_prepared_pacific": "2026-12-14T12:57:09-08:00",
-  "display_revision": "20261214-nfl-porcelain-205709",
-  "previous_display": "20261214-nfl-porcelain-200523",
+  "ui_prepared_pacific": "2026-12-14T13:39:11-08:00",
+  "display_revision": "20261214-nfl-inputs-213911",
+  "previous_display": "20261214-nfl-porcelain-205709",
   "leader_refresh": {
     "game": "2026_14_PIT_JAX",
     "built_utc": "2026-12-14T19:56:43.093190Z",

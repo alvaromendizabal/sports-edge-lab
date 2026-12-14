@@ -1,0 +1,13 @@
+market,arm,variant,fit_n,test_n,equal_hits,adaptive_hits,baseline_hits,both,neither,gained,lost
+spread,All groups,base,250,251,132,133,133,133,118,0,0
+spread,All groups,logistic,250,251,129,124,133,82,76,42,51
+spread,All groups,permuted,250,251,129,129,133,107,96,22,26
+spread,No market group,base,250,251,128,129,129,129,122,0,0
+spread,No market group,logistic,250,251,126,126,129,99,95,27,30
+spread,No market group,permuted,250,251,128,128,129,77,71,51,52
+total,All groups,base,248,254,139,141,141,141,113,0,0
+total,All groups,residual,248,254,130,130,141,62,45,68,79
+total,All groups,inverse,248,254,115,120,141,72,65,48,69
+total,No market group,base,248,254,134,136,136,136,118,0,0
+total,No market group,residual,248,254,127,131,136,109,96,22,27
+total,No market group,inverse,248,254,122,125,136,21,14,104,115
