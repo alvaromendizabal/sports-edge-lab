@@ -2,7 +2,7 @@
 
 ## December 13 · Monday preview and matched rankings
 
-[Monday Game desk](https://nfl.janusforecast.com/#tab=desk&week=REG-14&game=2026_14_PIT_JAX&source=kalshi&market=total&cutoff=T5M&basis=causal&design=native&record=0) · [Compare five models](https://nfl.janusforecast.com/#tab=records&track=matched&source=kalshi&market=spread&cutoff=T45M&basis=causal&design=native) · [Family votes](vote-methods.md) · [Season coverage](season-census.md) · [Black Gold](https://nfl.janusforecast.com/?theme=gold)
+[Monday Game desk](https://nfl.janusforecast.com/#tab=desk&week=REG-14&game=2026_14_PIT_JAX&source=kalshi&market=total&cutoff=T5M&basis=causal&design=native&record=0) · [Compare five models](https://nfl.janusforecast.com/#tab=records&track=matched&source=kalshi&market=spread&cutoff=T45M&basis=causal&design=native) · [Family votes](vote-methods.md) · [Season coverage](season-census.md) · [Porcelain](https://nfl.janusforecast.com/?theme=porcelain)
 
 At 6:45 PM Pacific on December 13 we rechecked Pittsburgh at Jacksonville with Kalshi, Polymarket US, DraftKings and FanDuel. Two of the twelve main price pairs changed from the [6:11 PM preview](monday-1811.csv). The lines and supported model picks held. The 6:46 PM calculation has 100 of 100 leaders and 499 of 500 model slots. The fifth opposing-team YES winner policy at T−1d has no eligible call. Of the 499 available slots, 350 are early previews and 149 were calculated after their cutoff. The earlier one-day snapshot and Sunday night pregame record are preserved. The latest quotes do not change the model input dates.
 
@@ -19,7 +19,7 @@ We compared equal, popular and validation-weighted votes with a fourth method th
 
 [Monday preview changes](pregame-prices.csv) · [Observation times](pregame-check.json) · [Matched grades](matched-ranks.csv) · [Calculation details](matched-ranks.json) · [All fixtures and cutoffs](season-census.csv.gz) · [Offline edition](Janus-NFL-V17.html)
 
-The NFL dashboard uses [Cutback #53](Janus-53-Cutback.svg) throughout. Black Gold is the default. All 186 palettes remain available, and team marks keep their official colors.
+The NFL dashboard uses [Cutback #53](Janus-53-Cutback.svg) throughout. Porcelain is the default. All 186 palettes remain available, and team marks keep their official colors.
 
 ## Earlier editions
 
@@ -135,7 +135,7 @@ Polymarket US lacks verified contract and settlement evidence. All 60 affected p
 
 [Team records](team-records.csv.gz) cover 32 clubs, 217 model IDs and 36,480 team records, including earlier comparisons. Thirty rows lack eligible grades. Each season record separates sides, direct decisions and fallbacks. Select a team or model to see individual games and exclusions.
 
-The palette icon opens all 186 themes. Reset restores the gold Cutback #53 mark on Black Gold. Current team logos identify modern, white and classic colors.
+The palette icon opens all 186 themes. Reset restores the blue Cutback #53 mark on Porcelain. Current team logos identify modern, white and classic colors.
 
 [Validation and coverage](validation.md) · [Panel register](study-register.jsonl) · [Prior edition](https://github.com/alvaromendizabal/sports-edge-lab/tree/3951a0baf1f4fbe8a775f73ecd7c870271f17ec5/docs/nfl/v17)
 
@@ -161,7 +161,7 @@ The original 194 Kalshi questions kept their signed lines, kickoff times, deadli
 
 The [team ledger](team-records.csv.gz) has 36,480 records for 32 teams, 215 model IDs, 1,140 ranked selections and 429,540 team observations. Thirty records have no eligible grades at the five-day Kalshi native winner setting. This includes Baltimore, Indianapolis and the Jets. The main interface shows the reason when a grade is unavailable.
 
-The palette icon opens all 186 themes. Reset restores the gold Cutback #53 mark on Black Gold. Current team logos identify modern, white and classic colors.
+The palette icon opens all 186 themes. Reset restores the blue Cutback #53 mark on Porcelain. Current team logos identify modern, white and classic colors.
 
 ---
 

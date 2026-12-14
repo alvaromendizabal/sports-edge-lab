@@ -26,7 +26,7 @@ Keep every feature generation immediately usable locally through the shared data
 
 Never exclude a candidate because of storage. Register systematic feature combinations, recombinations and ablations across compatible generations. Validate chronologically with leakage controls and report [attempted versus possible coverage and gaps](../frontier.md#feature-search-coverage).
 
-For NFL, use only [Janus Cutback #53](../../../docs/nfl/v17/Janus-53-Cutback.svg) on every palette. This NFL rule supersedes the shared mark instructions. Default and reset to gold #F5C66D on black #111113. Use the same mark on desktop, mobile, icons, theme previews, GitHub and offline exports. Discard obsolete emblem preferences and links. Preserve both official team marks and provide each selectable model’s version-specific Team history on the live site, GitHub and offline edition.
+For NFL, use only [Janus Cutback #53](../../../docs/nfl/v17/Janus-53-Cutback.svg) on every palette. This NFL rule supersedes the shared mark instructions. Default and reset to Porcelain with #183FAD on #F2F6FE. Use the same mark on desktop, mobile, icons, theme previews, GitHub and offline exports. Discard obsolete emblem preferences and links. Preserve both official team marks and provide each selectable model’s version-specific Team history on the live site, GitHub and offline edition.
 
 Keep the original weekly locks, flex-time versions, ties and postseason. Keep Circa’s five contest picks, actual contest lines, deadlines and push half-credit in their own ledger. Use “Before kickoff.” Keep the original V16 140/193 winner selectable under its original basis. Preserve the 648 historical elections and their matched controls.
 
