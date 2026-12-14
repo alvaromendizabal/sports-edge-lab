@@ -1,5 +1,13 @@
 # V17 acceptance checklist
 
+[Injury impact](injuries.md) · [Algorithm requirements](algorithms.md) · [Stories](stories.md)
+
+## Additional release checks
+
+- Verify availability clocks, replacement attribution, returns, conserved roles and missing data. Rebuild matched ablations separately for spreads and totals. Reject any use of later participation to reconstruct an earlier lineup.
+- Reconcile the 28-method register, at least 25 distinct eligible scikit-learn identities per sport, extra libraries, held cohorts, all cutoff comparisons and the full algorithm leaderboard. A gap keeps research partial. Never hide an unsuccessful trial.
+- Reconcile approved Stories, original digests, team and matchup links, publication dates, both phone and desktop navigation, and the disconnected export. Reject any retired artwork or change to a forecast or grade from a display-only edit. An editorial build can ship independently while research remains incomplete.
+
 Use this on each sport’s own release. Record **pass**, **failed**, **blocked** or **not applicable**, with the evidence hash and a reason for anything other than pass. A protocol test is not a substitute for an installed owner test.
 
 | Gate | Evidence required | What must fail |

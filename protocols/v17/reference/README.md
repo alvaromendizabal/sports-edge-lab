@@ -44,3 +44,7 @@ The renderer includes every **supplied** ballot. Create public exports with the 
 Run `python3 -B verify_forward.py originals.json settlements.json` against separately authenticated private exports. Each file is a mapping keyed by the same unambiguous row ID, including the policy. See [the invented receipt example](test_forward.py) and [read-only verifier](verify_forward.py). Use one active schedule revision per question and send separate original versions through separate audits.
 
 The verifier checks issue hashes, an independently supplied target and policy, schedule and input clocks, actual delivery, duplicate rows, settlement identity and role separation. It recomputes binary comparisons per panel and tracks pending and excluded rows. It cannot authenticate a signature by trusting a JSON flag. Before use, validate signatures and custody against independent immutable stores, reconstruct the native control and settlement, and reconcile expected fixture coverage separately. Compare the resulting digest and counts with the producer's export. Any discrepancy requires investigation.
+
+## Injury and algorithm validation
+
+See the [injury model](../injuries.md) and the [algorithm ledger](../algorithms.md) for worked checks. The [Stories release](../stories.md) has separate editorial and offline checks. Synthetic tests validate the procedure only. Use verified held-season results to report performance.

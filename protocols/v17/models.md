@@ -1,5 +1,11 @@
 # Select by accuracy and verify out of time
 
+[Injury impact](injuries.md) · [Algorithm requirements](algorithms.md) · [Stories](stories.md)
+
+## Count distinct algorithms
+
+Apply the [algorithm register](contracts/algorithms.json) and [comparison rules](algorithms.md). The eight-family study remains the incumbent comparison. Every sport must separately train, tune and evaluate at least 25 distinct scikit-learn algorithms. Different settings, seeds, inputs, target heads, classifiers and regressors within one algorithm share an identity. Count external libraries separately. A qualification smoke test cannot certify a held-season result. Keep missing and losing entries in the public leaderboard.
+
 Rank independently by **competition × venue × market × cutoff × contract design × evidence basis**. Winner, spread and total may have different leaders. Never select on training performance, expected profit, return, the size of winning wagers, selective confidence or a variable subset. Publish validation results only, with exposure labels and denominators. Keep the best ordinary policy, unrestricted leader and market control visible even when identical.
 
 ## Separate the records

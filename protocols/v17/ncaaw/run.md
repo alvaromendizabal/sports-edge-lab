@@ -1,17 +1,21 @@
 # NCAA Division I women’s basketball · V17 execution prompt
 
+[Injury impact](../injuries.md) · [Algorithm requirements](../algorithms.md) · [Stories](../stories.md)
+
 [Feature engineering](../features.md) · [Owner directive](owner.md) · [Full supplement](supplement.md) · [Election](../caucus.md) · [Shared research](../exchange.md) · [All prompts](../short-prompts.md)
 
 ```text
 Follow https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v17/ncaaw/owner.md
 
-Resume Division I women only. Keep separate team IDs, fits, locks and grades. Include small programs, neutral events, conference tournaments and national postseason. Recover verified work in ~/Janus/ncaaw/. Apply V57 verified private S3 archiving, oldest eligible closed work first, targeting 1 TB free. Refresh one current entry per feature before research. Keep fast exact local history and qualified lossless Parquet.
+Resume Division I women only. Keep separate team IDs, fits, locks and grades. Include small programs, neutral events, conference tournaments and national postseason. Recover verified work in ~/Janus/ncaaw/. Apply V57 verified private S3 archiving, oldest eligible closed work first, targeting 1 TB free. Refresh one entry per feature before research. Keep fast exact local history and qualified lossless Parquet.
 
-Include every official game at all ten cutoffs and four venues. Reprice supported lines. Show every gap, direct call and fallback. Separate on-time decisions, reconstructions and verified forward issues.
+Cover every official game, all ten cutoffs and four venues. Reprice supported lines. Show gaps, direct calls and fallbacks. Separate on-time calls, reconstructions and verified forward issues.
 
-Build new basketball features and interactions. Audit pace, shot quality, rotations, availability, markets, coaching, travel, rest and back-to-backs. Test schedule strength, common and unique opponents, matchup ratings and earlier mistakes. Compare sparse models and cross-family ensembles. Give each model a brief feature summary in plain language from verified inputs. Flag gaps and fallbacks.
+Build new basketball features and interactions, including shot quality, rotations, travel, rest and back-to-backs, markets, common and unique opponents and earlier errors. Estimate injury impact, lost and recovered production from cutoff-time replacements, workload, returns, continuity and matchups. Report chronological ablation gains separately for spreads and totals.
 
-Review all five projects. Refit promising models, calibrations, blends and policies locally. Test combinations, recombinations and ablations chronologically. Elect up to 100 diverse delegates per family and market on held seasons only. Compare popular, equal-family and validation-weighted votes against the incumbent and market on identical questions. Share turnout, disagreements, gains and failures. Target 75% separately for spreads and totals.
+Review all five projects. Refit locally. Test all 28 listed methods and tune at least 25 distinct scikit-learn algorithms, counting variants once. Test combinations, recombinations and out-of-fold cross-family ensembles. Publish the complete algorithm leaderboard, failures and contributions. Elect up to 100 diverse delegates per family and market on held seasons only. Compare popular, equal-family and validation-weighted votes with leaders and markets on identical questions at and across cutoffs. Report turnout and disagreements. Target 75% separately for spreads and totals.
 
-Publish switchable top-five winner, spread and total picks to ncaaw.janusforecast.com, GitHub and offline. Use only Cutback #53 on every palette and icon. Default and reset to Porcelain. Show multicore progress, up to 47 qualified workers solo or 42 or fewer shared. Verify $2.57/hour on ml.c7i.12xlarge. Show elapsed compute separately from the $200 guard. Qualify and upload. Return one guarded command. I launch the main. Only launch for me on explicit request for this run.
+Publish switchable top-five winner, spread and total picks to ncaaw.janusforecast.com, GitHub and offline. Give each model a brief feature summary in plain language. Preserve approved Stories by team, matchup, week or slate, season and category. Use Cutback #53 only. Default and reset to Porcelain.
+
+Show progress. Use up to 47 qualified workers solo or 42 or fewer shared. Verify $2.57/hour on ml.c7i.12xlarge. Separate elapsed compute from the $200 guard. Qualify and upload. Return one guarded command. I launch the main. Only launch on explicit request for this run.
 ```

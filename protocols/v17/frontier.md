@@ -1,5 +1,11 @@
 # Research plan for each return
 
+[Injury impact](injuries.md) · [Algorithm requirements](algorithms.md) · [Stories](stories.md)
+
+## Breadth before refinement
+
+Give each applicable method in the [28-method register](contracts/algorithms.json) a chance to compete. Prioritize untested feature combinations, including the injury study, before allocating the remaining budget by earlier held-season evidence. Retain at least 25 distinct scikit-learn algorithms per sport. Report each incomplete method or cutoff and preserve verified checkpoints. A large number of fits can come from one method.
+
 The first question for every challenger is whether it makes more correct decisions than the incumbent and the market on the same unseen games. Report changes on common rows independently from the benefit of recovering more games. Price and economic analysis follow accuracy.
 
 ## Review and register

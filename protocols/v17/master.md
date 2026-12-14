@@ -1,5 +1,11 @@
 # Janus Forecast · V17 master directive
 
+[Injury impact](injuries.md) · [Algorithm requirements](algorithms.md) · [Stories](stories.md)
+
+## Three standing requirements
+
+Estimate lost and recovered production using cutoff-safe replacement and lineup evidence. Test all 28 named scikit-learn candidates and qualify at least 25 distinct algorithms per sport. Publish their complete leaderboard with comparable counts, ensemble changes, excluded trials and reasons. Preserve approved Stories in every site and offline build. These rules extend the existing family study and caucus. Keep the five competitions independent.
+
 **Select for correct calls.** Give a reader the most accurate supported winner, spread side and total side for the game, market and time they choose. Measure each against a fixed control on the same opportunities. Read [Accuracy priorities](accuracy-priorities.md) before each run and update. Track spread and total accuracy independently at **66.9%, then 70%, then 75%**. Keep winner results available without milestone announcements. A shortfall, a loss to the market or an unavailable result belongs on the board.
 
 The owner starts each production main unless they explicitly delegate that particular run. A past authorization does not carry over to another sport or run. A project chat owns recovery, bounded development, qualification, deployment, verification and handoff. It must finish the supported work now and leave a runnable checkpoint. It may never start a production main under the name of a test.

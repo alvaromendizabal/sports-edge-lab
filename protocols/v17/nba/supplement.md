@@ -11,10 +11,21 @@ https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v17/exch
 https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v17/coverage.md
 https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v17/models.md
 https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v17/features.md
+https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v17/injuries.md
+https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v17/algorithms.md
+https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v17/stories.md
 https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v17/execution.md#workers-cost-and-launch
 https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v17/storage.md
 https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v17/dashboard.md
 https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v17/acceptance.md
+
+Estimate lost and recovered production at each cutoff using replacement talent, prior efficiency, assignment experience, redistributed workload, returning teammates, lineup continuity and opponent compatibility. For basketball, allocate minutes, usage, playmaking, rebounding and defensive assignments by rotation. Conserve player-minutes and account for fatigue and travel. Exclude later status changes and actual participation. Carry uncertainty, unknowns and the evidence clock. Run chronological additions and removals against identical questions. Report incremental spread and total accuracy separately.
+
+Train, tune and evaluate at least 25 genuinely distinct scikit-learn algorithms for this competition. Attempt all 28 named methods. Count seeds, settings, subsets and classifier/regressor variants once per algorithm. Count XGBoost, LightGBM, CatBoost, PyTorch and TensorFlow separately. Optimize preprocessing, missingness, scaling, selection, regularization, dimensionality reduction, calibration, nonlinear interactions and combinations on earlier rows only. Test direct classification, scores, margins, totals and distributions where applicable. Build blends, stacks and weighted votes using earlier out-of-fold predictions. Test complementary errors and family removals.
+
+Rank models and ensembles on identical games, lines, markets and times at each cutoff and across cutoffs. Publish the complete algorithm leaderboard, including attempted configurations, best eligible results, selected feature families, correct and graded counts, coverage, calibration, uncertainty, stability, disagreements, incremental contribution, failures and reasons for exclusion. Keep private recipes protected. Schedule unexplored combinations across qualified cores, reuse verified work, checkpoint progress and report incomplete coverage honestly. Target 75% separately for spreads and totals.
+
+Preserve approved Stories on the live site, GitHub and offline. Support team, matchup, week or slate, season and category filters with permanent links. Keep editorial graphics, publication clocks, research and verified decisions separate. Use local schedules and approved sport-specific graphics only.
 
 Reconcile the official schedule and keep every game and unresolved slot at all ten deadlines. Append new finals by stable ID. Preserve the original schedule versions. For N completed games, require N unique rows per panel, 120N base opportunities across three markets, four venues and ten cutoffs, then record additional designs separately. Show direct grades, fallback grades and exclusions summing to N. Retain gaps when prices, settlement, inputs or clocks cannot be verified. Recover earlier snapshots without backdating a forecast. Never count the same game as multiple independent observations.
 

@@ -1,5 +1,11 @@
 # Building new inputs and explaining each model
 
+[Injury impact](injuries.md) · [Algorithm requirements](algorithms.md) · [Stories](stories.md)
+
+## Production lost and recovered
+
+Apply the [injury study](injuries.md) at each information cutoff. Compare the baseline, simple availability, replacement quality, role experience, redistributed workload, returns, continuity, opponent fit and their interactions on the same questions. Carry uncertainty and missingness forward. Report the accuracy change in percentage points separately for spreads and totals. A description of an injury in a story is insufficient to establish pregame availability.
+
 Every project has two jobs. Develop measurements that could change a pick, then test which models can use them. A million fits on the same columns still describe one feature library. A short model with two useful signals may beat the full library. Judge both on the same games.
 
 [Research plan](frontier.md) · [Selection rules](models.md) · [Price clocks](markets.md) · [Dashboard](dashboard.md) · [Acceptance](acceptance.md)

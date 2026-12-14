@@ -1,5 +1,11 @@
 # Janus Forecast publishing standard
 
+[Injury impact](injuries.md) · [Algorithm requirements](algorithms.md) · [Stories](stories.md)
+
+## Stories and the algorithm leaderboard
+
+Keep [Stories](stories.md) beside Game desk with approved artwork, filters, edition clocks and durable links across the live site, repository and offline builds. Require an explicit editorial review before adding a graphic. In Records provide a complete algorithm leaderboard by sport, season, market, venue and cutoff, plus the registered comparison across cutoffs. Show counts, coverage, reliability, uncertainty, stability, input groups, injury ablations, ensemble contribution and every failure or exclusion. Keep actual verified results separate from planned work and private parameters. A display update may never alter a forecast timestamp.
+
 The product is a weekly, interactive game desk. Every invocation updates its assigned website **and** GitHub with the same edition and a verification receipt. Keep the last good dashboard available while generating a replacement. A public deployment, an authenticated data refresh and an actual forecast issue are three distinct events.
 
 ## Destinations

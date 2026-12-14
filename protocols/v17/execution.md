@@ -1,5 +1,11 @@
 # Multicore execution, visible progress and delivery
 
+[Injury impact](injuries.md) · [Algorithm requirements](algorithms.md) · [Stories](stories.md)
+
+## Research scheduling
+
+Reserve early work for distinct untested algorithms and the new injury inputs. Schedule bounded repeatable folds within the existing grant. Reuse only matching verified results. Commit each successful checkpoint before moving on, release idle resources and distinguish unfinished coverage from algorithm failure. Preserve editorial assets on every deployment. These requirements never enlarge a spending, access or launch authorization.
+
 Use the [shared live supervisor](../../runtime/execution/README.md) or a proven equivalent. The [activation guide](../../runtime/execution/ACTIVATION_AND_SCOPE.md) describes the existing outer process. The [V17 reference](reference/README.md) supplies a compact display and an offline concurrency check.
 
 ## Shared storage on every invocation

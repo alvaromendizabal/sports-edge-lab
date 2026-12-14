@@ -231,5 +231,21 @@
     "validation": "Fit on earlier origins only. Weight 2024 and 2025 equally on common support. Freeze before inspecting 2026 results.",
     "additional_sklearn": "Use every mask for generic estimators. Keep the input contract of lag and weekly estimators. Enumerate their valid subsets and report exclusions separately.",
     "reporting": "Separate scheduled work from new, reused, failed, and pending work. Show completed masks, settings, annual fits, controls and strategy comparisons by family. Separate counts for model fits and market outputs. Keep all round continuations within the same authorized cost cap."
+  },
+  "research_requirements": {
+    "distinct_sklearn_minimum_per_sport": 25,
+    "named_methods_to_attempt": 28,
+    "manifest": "protocols/v17/contracts/algorithms.json",
+    "exclude_variants": true,
+    "extras": [
+      "XGBoost",
+      "LightGBM",
+      "CatBoost",
+      "PyTorch",
+      "TensorFlow"
+    ],
+    "injury_impact": "protocols/v17/injuries.md",
+    "approved_stories": "protocols/v17/stories.md",
+    "algorithm_leaderboard_required": true
   }
 }

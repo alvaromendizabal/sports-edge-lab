@@ -1,5 +1,9 @@
 # Janus Forecast · V17
 
+[Injury impact](injuries.md) · [Algorithm requirements](algorithms.md) · [Stories](stories.md)
+
+Run the new studies independently for each competition. Account for all 28 requested scikit-learn methods and count at least 25 genuinely distinct qualifying algorithms. Publish the complete comparison, including blocked work. Preserve approved Stories during every site update.
+
 **Which model has made the most correct calls on the same games, at this decision time, against this market?** V17 answers that question separately for winners, spreads and totals. The owner starts production by default and may explicitly delegate a particular run.
 
 [Five prompts to copy](short-prompts.md) · [Master directive](master.md) · [Evidence and deployment status](status.md) · [Acceptance checks](acceptance.md)
