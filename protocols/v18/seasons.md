@@ -1,5 +1,7 @@
 # V18 season boundaries and re-evaluation
 
+**[Kalshi coverage first](kalshi.md).** Before training or selection, recover winner, spread and total prices for every game at all ten cutoffs in 2025–26 validation and 2026–27 testing. Archive both ledgers and report gaps separately. Keep all four venues. Never select on test data. NFL validation covers 285 games including 13 postseason games. Keep the 207 exposed test finals separate and append new finals.
+
 These windows replace all earlier training, weighting and selection rules for new Janus work. Retain all five independent project histories. A season belongs to the year it starts, even when the last game occurs in the next calendar year.
 
 | Competition | Train models and transformations | Validate and select | Test the frozen selection |

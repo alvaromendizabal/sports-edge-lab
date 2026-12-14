@@ -1,5 +1,7 @@
 # Five V18 execution prompts
 
+**[Kalshi coverage first](kalshi.md).** Before training or selection, recover winner, spread and total prices for every game at all ten cutoffs in 2025–26 validation and 2026–27 testing. Archive both ledgers and report gaps separately. Keep all four venues. Never select on test data.
+
 [Season split and test eligibility](seasons.md) · Train on 2020–21 through 2024–25. Use 2025–26 for validation only and 2026–27 for testing only. Football uses season start years, including the postseason.
 
 [Injury impact](injuries.md) · [Algorithm requirements](algorithms.md) · [Stories](stories.md)
@@ -18,6 +20,8 @@ You launch production by default. To delegate a specific run, replace the final 
 
 ```text
 Follow https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v18/nfl/owner.md
+
+Kalshi first. Before training or selection, recover and archive every game at all ten cutoffs for winner, spread and total in 2025–26 validation and 2026–27 testing. Use authorized The Odds API history, alternates and native bid/ask archives. Report exact, earlier, late, missing and pending rows by source. Never substitute another venue or select on test data. NFL validation covers 285 games including 13 postseason games. Keep the 207 exposed test finals separate and append new finals.
 
 Train on 2020–21 through 2024–25. Use 2025–26 for validation only and 2026–27 for testing only. Football uses start years 2020–2024 for training, 2025 for validation and 2026 for testing. Keep postseason with its starting season. Fit only on training data. Use chronological out-of-fold predictions only within training. Select models, policies and delegates on validation alone. Freeze all choices before opening eligible test outcomes. Never refit after selection. Report previously seen test games as historical replay only.
 
@@ -41,6 +45,8 @@ Show progress. Use up to 47 qualified workers solo or 42 or fewer shared. Verify
 ```text
 Follow https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v18/fbs/owner.md
 
+Kalshi first. Before training or selection, recover and archive every game at all ten cutoffs for winner, spread and total in 2025–26 validation and 2026–27 testing. Use authorized The Odds API history, alternates and native bid/ask archives. Report exact, earlier, late, missing and pending rows by source. Never substitute another venue or select on test data.
+
 Train on 2020–21 through 2024–25. Use 2025–26 for validation only and 2026–27 for testing only. Football uses start years 2020–2024 for training, 2025 for validation and 2026 for testing. Keep postseason with its starting season. Fit only on training data. Use chronological out-of-fold predictions only within training. Select models, policies and delegates on validation alone. Freeze all choices before opening eligible test outcomes. Never refit after selection. Report previously seen test games as historical replay only.
 
 Resume FBS only. Include FBS–FCS, conference titles, bowls and the CFP across New Year. Recover verified work in ~/Janus/fbs/. Apply V57 verified private S3 archiving, oldest eligible closed work first, targeting 1 TB free. Refresh one entry per feature before research. Keep fast exact local history and qualified lossless Parquet.
@@ -62,6 +68,8 @@ Show progress. Use up to 47 qualified workers solo or 42 or fewer shared. Verify
 
 ```text
 Follow https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v18/nba/owner.md
+
+Kalshi first. Before training or selection, recover and archive every game at all ten cutoffs for winner, spread and total in 2025–26 validation and 2026–27 testing. Use authorized The Odds API history, alternates and native bid/ask archives. Report exact, earlier, late, missing and pending rows by source. Never substitute another venue or select on test data.
 
 Train on 2020–21 through 2024–25. Use 2025–26 for validation only and 2026–27 for testing only. Keep postseason with its starting season. Fit only on training data. Use chronological out-of-fold predictions only within training. Select models, policies and delegates on validation alone. Freeze all choices before opening eligible test outcomes. Never refit after selection. Report previously seen test games as historical replay only.
 
@@ -85,6 +93,8 @@ Show progress. Use up to 47 qualified workers solo or 42 or fewer shared. Verify
 ```text
 Follow https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v18/ncaam/owner.md
 
+Kalshi first. Before training or selection, recover and archive every game at all ten cutoffs for winner, spread and total in 2025–26 validation and 2026–27 testing. Use authorized The Odds API history, alternates and native bid/ask archives. Report exact, earlier, late, missing and pending rows by source. Never substitute another venue or select on test data.
+
 Train on 2020–21 through 2024–25. Use 2025–26 for validation only and 2026–27 for testing only. Keep postseason with its starting season. Fit only on training data. Use chronological out-of-fold predictions only within training. Select models, policies and delegates on validation alone. Freeze all choices before opening eligible test outcomes. Never refit after selection. Report previously seen test games as historical replay only.
 
 Resume Division I men only. Keep separate team IDs, fits, locks and grades. Include neutral events, conference tournaments and national postseason. Recover verified work in ~/Janus/ncaam/. Apply V57 verified private S3 archiving, oldest eligible closed work first, targeting 1 TB free. Refresh one entry per feature before research. Keep fast exact local history and qualified lossless Parquet.
@@ -106,6 +116,8 @@ Show progress. Use up to 47 qualified workers solo or 42 or fewer shared. Verify
 
 ```text
 Follow https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v18/ncaaw/owner.md
+
+Kalshi first. Before training or selection, recover and archive every game at all ten cutoffs for winner, spread and total in 2025–26 validation and 2026–27 testing. Use authorized The Odds API history, alternates and native bid/ask archives. Report exact, earlier, late, missing and pending rows by source. Never substitute another venue or select on test data.
 
 Train on 2020–21 through 2024–25. Use 2025–26 for validation only and 2026–27 for testing only. Keep postseason with its starting season. Fit only on training data. Use chronological out-of-fold predictions only within training. Select models, policies and delegates on validation alone. Freeze all choices before opening eligible test outcomes. Never refit after selection. Report previously seen test games as historical replay only.
 

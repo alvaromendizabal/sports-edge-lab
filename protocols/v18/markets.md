@@ -1,5 +1,7 @@
 # Markets, line selection and decision time
 
+**[Kalshi coverage first](kalshi.md).** Before training or selection, recover winner, spread and total prices for every game at all ten cutoffs in 2025–26 validation and 2026–27 testing. Archive both ledgers and report gaps separately. Keep all four venues. Never select on test data.
+
 [Season rules](seasons.md) · Train on 2020–21 through 2024–25. Validate on 2025–26 only. Freeze before testing on 2026–27. Football uses the starting year. No refit on validation or test.
 
 Use the [machine-readable contract](contracts/policy.json) and [clock and pricing reference](reference/README.md) in every sport. The schedule is independent of the offers.

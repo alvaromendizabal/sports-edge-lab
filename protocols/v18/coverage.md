@@ -1,5 +1,7 @@
 # Full-season census and market recovery
 
+**[Kalshi coverage first](kalshi.md).** Before training or selection, recover winner, spread and total prices for every game at all ten cutoffs in 2025–26 validation and 2026–27 testing. Archive both ledgers and report gaps separately. Keep all four venues. Never select on test data. NFL validation covers 285 games including 13 postseason games. Keep the 207 exposed test finals separate and append new finals.
+
 [Season rules](seasons.md) · Train on 2020–21 through 2024–25. Validate on 2025–26 only. Freeze before testing on 2026–27. Football uses the starting year. No refit on validation or test.
 
 Apply the same full-season check separately to NFL, FBS, NBA, NCAA Division I men and NCAA Division I women. Start each edition with the official schedule and results known at a recorded UTC time. Pin their source revisions and reconcile additions, removals, changed starts and corrected results to the preceding edition. Preserve the original edition and its denominator. Never derive the game list from prices, grades, ballots or available features.
@@ -37,9 +39,9 @@ Take **F** from the distinct official fixture and unresolved slot IDs for that s
 
 Preserve canonical serialization, sort order and SHA-256 at every boundary. Use separate target and outcome seals. Rebuilding targets with outcomes permuted or removed must yield identical target hashes.
 
-## Close gaps, starting with one hour and five days
+## Recover gaps at all ten times
 
-1. Diff the **entire** final and future census against each source. At T−1h and T−5d export every unresolved fixture with two neighboring observations, signed offsets, pairing state, actual open and the last search attempted. Repeat at the other eight times. Investigate any repeated gap across venues before blaming a book.
+1. Diff the **entire** final and future census against each source. At all ten cutoffs, including T−1h and T−5d, export every unresolved fixture with two neighboring observations, signed offsets, pairing state, actual open and the last search attempted. Investigate any repeated gap across venues before blaming a book.
 2. Check UTC and Pacific conversions, season boundaries, neutral sites, changes of team names and abbreviations, ID splits, duplicate dates, swapped home sides, games crossing midnight and announcement dates. Recover the schedule revision first. Never move a deadline to gain a line.
 3. Scan indexed raw responses, prior season editions, signed offers, native menus and authorized historical archives. Search relevant sport/event catalogs and alternate IDs before issuing unique requests. Use returned snapshot links in both directions and all authorized main/alternate endpoints within quota. Source the regular sportsbooks exclusively from The Odds API. For exchanges verify native identity, sides, lifecycle and settlement. Keep provider-only evidence labeled. For each recovered snapshot, update every supported time, market and policy. Preserve native originals and recompute the full matched replay edition once.
 4. If only later pregame offers exist, surface the nearest with its positive offset and preserve any on-time gap. For an earlier quote, show its age even when the only available book is days old. Prove an unopened market using lifecycle evidence. An empty response, incomplete archive or `EVENT_NOT_FOUND` alone establishes only a search result.
