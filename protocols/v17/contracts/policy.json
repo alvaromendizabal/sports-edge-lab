@@ -233,5 +233,21 @@
     "reset": "Porcelain",
     "accent": "#183FAD",
     "background": "#F2F6FE"
+  },
+  "research_requirements": {
+    "distinct_sklearn_minimum_per_sport": 25,
+    "named_methods_to_attempt": 28,
+    "manifest": "protocols/v17/contracts/algorithms.json",
+    "exclude_variants": true,
+    "extras": [
+      "XGBoost",
+      "LightGBM",
+      "CatBoost",
+      "PyTorch",
+      "TensorFlow"
+    ],
+    "injury_impact": "protocols/v17/injuries.md",
+    "approved_stories": "protocols/v17/stories.md",
+    "algorithm_leaderboard_required": true
   }
 }

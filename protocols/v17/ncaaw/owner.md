@@ -16,6 +16,18 @@ Compare power ratings, strength of schedule, quality of wins and losses, common 
 
 Give each model a brief feature summary in plain language. Describe verified groups used by that version and identify any reserve, fallback or missing information. Refresh the summary with each game, model and cutoff on the live site, GitHub and offline. Keep exact recipes private.
 
+## Injury impact, model search and Stories
+
+[Injury impact](../injuries.md) · [Algorithm requirements](../algorithms.md) · [Stories](../stories.md)
+
+Estimate lost and recovered production at each cutoff using replacement talent, prior efficiency, assignment experience, redistributed workload, returning teammates, lineup continuity and opponent compatibility. For basketball, allocate minutes, usage, playmaking, rebounding and defensive assignments by rotation. Conserve player-minutes and account for fatigue and travel. Exclude later status changes and actual participation. Carry uncertainty, unknowns and the evidence clock. Run chronological additions and removals against identical questions. Report incremental spread and total accuracy separately.
+
+Train, tune and evaluate at least 25 genuinely distinct scikit-learn algorithms for this competition. Attempt all 28 named methods. Count seeds, settings, subsets and classifier/regressor variants once per algorithm. Count XGBoost, LightGBM, CatBoost, PyTorch and TensorFlow separately. Optimize preprocessing, missingness, scaling, selection, regularization, dimensionality reduction, calibration, nonlinear interactions and combinations on earlier rows only. Test direct classification, scores, margins, totals and distributions where applicable. Build blends, stacks and weighted votes using earlier out-of-fold predictions. Test complementary errors and family removals.
+
+Rank models and ensembles on identical games, lines, markets and times at each cutoff and across cutoffs. Publish the complete algorithm leaderboard, including attempted configurations, best eligible results, selected feature families, correct and graded counts, coverage, calibration, uncertainty, stability, disagreements, incremental contribution, failures and reasons for exclusion. Keep private recipes protected. Schedule unexplored combinations across qualified cores, reuse verified work, checkpoint progress and report incomplete coverage honestly. Target 75% separately for spreads and totals.
+
+Preserve approved Stories on the live site, GitHub and offline. Support team, matchup, week or slate, season and category filters with permanent links. Keep editorial graphics, publication clocks, research and verified decisions separate. Use local schedules and approved sport-specific graphics only.
+
 ## Assignment
 
 Only women’s Division I basketball. Preserve the established women’s membership and opponent scope, small programs, neutral venues, early events, conference tournaments and national postseason. Resolve team name collisions with official women’s IDs and date, venue and opponent checks. Do not run or change the men’s election, fitted states, grades or active pointer.
