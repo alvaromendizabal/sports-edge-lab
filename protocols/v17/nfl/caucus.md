@@ -1,6 +1,6 @@
 # NFL V17 · How the model caucus votes
 
-[Owner guide](owner.md) · [Execution prompt](run.md) · [Voting example](../../../docs/nfl/v17/r246-caucus.md) · [Game center](https://nfl.janusforecast.com/)
+[Owner guide](owner.md) · [Execution prompt](run.md) · [207-game comparison](../../../docs/nfl/v17/r247-207.md) · [Game center](https://nfl.janusforecast.com/)
 
 The caucus is a vote among models. Each **family** is a forecasting method. Each **delegate** is one trained model with a particular set of inputs and a fixed rule for choosing a side. Each **ballot** answers one exact question, such as whether the home team will cover a particular spread at a particular book. Elect separately for spread, total and winner. Report spread and total accuracy separately.
 
@@ -43,6 +43,14 @@ Display votes for each side, eligible delegates over occupied seats, vacancies, 
 Flag **low turnout** if fewer than 10% of occupied seats vote **or** fewer than five families have a majority with at least 10% of that family’s occupied seats voting. A family with no seats cannot qualify. This warning changes only the display. It never changes a vote, a grade, the denominator or an earlier issue. Test any alternative participation rule as a separate registered policy.
 
 For example, the [R246 Pittsburgh–Jacksonville preview](../../../docs/nfl/v17/r246-caucus.md) had two eligible total delegates out of 800. Both chose Over 37.5. Report **2–0 for Over, 2/800 eligible, low turnout**. The other 798 delegates supplied no evidence for either side.
+
+## The complete game ledger
+
+Freeze the 207 official finals through December 13, 2026. Keep their IDs and append each later final once. In every current-season comparison, start from the full ledger and attach each result by stable game ID. Require all game IDs exactly once within each venue, market, contract design, cutoff and timing view. Reject duplicate, missing or substituted IDs even if the counts agree. The 207-game snapshot spans 6,210 game, market and cutoff combinations, or 24,840 across the four venues before extra designs. These are repeated observations of 207 games.
+
+Compare the five selectable models, published leader, control, previous election and three voting rules on identical questions. Keep one row even if a participant abstained, the price was unavailable or a settlement was unresolved. Separate missing inputs from missing quotes. Preserve signed lines, offer and calculation times, turnout and the reason for every exclusion. A control fallback can cover a tie or empty election only on an eligible, verified question under the recorded replay rule. Record gaps for unsupported questions.
+
+Show the official count, graded count and each ungraded reason in every panel and export. The graded count plus all ungraded counts must equal the official count. Report accuracy as correct divided by graded decisions on the matched subset. Display direct decisions and fallback-inclusive results separately. Keep the on-time comparison, broader pregame replay and later reconstruction distinct. A recovered quote never backdates a calculation or creates a signed grade. Keep the first 194 finals available on the original basis alongside the expanded comparison. Retain weekly locks and the separate Circa card.
 
 ## 5. Score, audit and publish
 
