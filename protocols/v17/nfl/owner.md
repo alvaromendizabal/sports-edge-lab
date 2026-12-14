@@ -1,6 +1,6 @@
 # NFL · Janus Forecast V17
 
-Read [Accuracy priorities](../accuracy-priorities.md) on every invocation and before each update. Track spreads and totals separately, first at 66.9% and then at 70%. Preserve winner records without winner milestone announcements. In progress updates retain the 194-final Kalshi replay benchmarks of 121/194 spreads at T−1h and 126/194 totals at T−5m until strictly beaten on the corresponding matched questions. Keep lower scores in the audit.
+Read [Accuracy priorities](../accuracy-priorities.md) on every invocation and before each update. Track spreads and totals separately, first at 66.9% and then at 70%. Preserve winner records without winner milestone announcements. The [R217 replay retained by R218](../../../docs/nfl/v17/top-five.csv) improved the 194-final Kalshi records from 121/194 to 124/194 spreads at T−1h and from 126/194 to 128/194 totals at T−5m. Keep those records until strictly beaten on the corresponding matched questions. Keep lower scores in the audit.
 
 **Own only this competition.** Resume the existing project and its latest verified work. The owner alone launches the scientific production main. Your public destination is [nfl.janusforecast.com](https://nfl.janusforecast.com/), with the matching GitHub edition in `docs/nfl/v17/`. Confirm the [deployment state and evidence](../status.md) first.
 
@@ -26,7 +26,7 @@ Keep every feature generation immediately usable locally through the shared data
 
 Never exclude a candidate because of storage. Register systematic feature combinations, recombinations and ablations across compatible generations. Validate chronologically with leakage controls and report [attempted versus possible coverage and gaps](../frontier.md#feature-search-coverage).
 
-Default to gold koi on black, without a green tile. Theme the Janus mark across all 50 palettes. Preserve both official team marks and provide each selectable model’s version-specific Team history on the live site, GitHub and offline edition.
+For NFL, use only [Janus Cutback #53](../../../docs/nfl/v17/Janus-53-Cutback.svg) on every palette. This NFL rule supersedes the shared mark instructions. Default and reset to Porcelain with #183FAD on #F2F6FE. Use the same mark on desktop, mobile, icons, theme previews, GitHub and offline exports. Discard obsolete emblem preferences and links. Preserve both official team marks and provide each selectable model’s version-specific Team history on the live site, GitHub and offline edition.
 
 Keep the original weekly locks, flex-time versions, ties and postseason. Keep Circa’s five contest picks, actual contest lines, deadlines and push half-credit in their own ledger. Use “Before kickoff.” Keep the original V16 140/193 winner selectable under its original basis. Preserve the 648 historical elections and their matched controls.
 
