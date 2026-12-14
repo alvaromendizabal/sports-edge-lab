@@ -1,6 +1,26 @@
 # Janus Forecast · NFL 2026 · V17
 
-## December 13 · Monday preview and matched rankings
+## December 13 · Five spreads each and Monday update
+
+[Week 14 results](https://nfl.janusforecast.com/#tab=sunday) · [Card and caucus review](week14-cards.md) · [Frozen five-model votes](frozen-vote.csv) · [Repricing](cached-cutoffs.md) · [New model tests](nested-methods.md) · [Coverage](season-census.md)
+
+**Janus 3–2, J-Mac 2–3.** Two games overlapped. The retrospective family caucus went 3–2 on the Janus games. On the four FOX games with a qualifying ballot both J-Mac and the caucus went 1–3. Cincinnati, his other winner, had no qualifying vote. These rankings are separate from the earlier mixed nine and the five Circa projections. No private messages, transactions or unpublished data are included.
+
+### Monday night
+
+Prices for Pittsburgh at Jacksonville were observed at 7:58–7:59 PM Pacific and the preview was calculated at 8:00 PM. Two of twelve main price pairs changed since the [6:46 PM calculation](monday-1846.csv). No main lines or matched picks changed. All five leading Kalshi calls at the featured cutoffs still favor Jacksonville, Jacksonville −6.5 and Under 37.5. The earlier family vote disagrees on the total. Full [price and calculation times](pregame-prices.csv) cover 499 of 500 previews. The fifth opposing-team YES policy at T−1d has no eligible pick. The 149 late and 350 early previews remain unsigned.
+
+### Five models versus first rank
+
+The Kalshi spread majority at T−1h scored 128/194 against the first model’s 124/194. The T−5m total majority scored 132/194 against 128/194. Both comparisons used the same lines and retained 14 fallback games each. The updated timing check gives 128/194 for spread and 133/197 for total. Twelve additional spreads and nine totals missed the deadline. The rank-one models were selected after season results were known. Neither paired improvement establishes superior forward performance. We retained the published ranks, earlier weekly elections and original forecasts.
+
+### Research and limits
+
+The new election study trained 245,520 annual models plus 240 shuffled controls using four workers. The 1,023 nonempty input combinations per family were limited to three families in this round. On 60 matched panels the new primary policy never beat the first-ranked model. The full cross-family search remains incomplete. The standings use the original stored decisions where local refitting differed. No new signed grades were added.
+
+
+
+## Previous review at 6:46 PM Pacific
 
 [Monday Game desk](https://nfl.janusforecast.com/#tab=desk&week=REG-14&game=2026_14_PIT_JAX&source=kalshi&market=total&cutoff=T5M&basis=causal&design=native&record=0) · [Compare five models](https://nfl.janusforecast.com/#tab=records&track=matched&source=kalshi&market=spread&cutoff=T45M&basis=causal&design=native) · [Family votes](vote-methods.md) · [Season coverage](season-census.md) · [Porcelain](https://nfl.janusforecast.com/?theme=porcelain)
 
