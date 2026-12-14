@@ -19,7 +19,7 @@ const assetIdentity=files=>digest(new TextEncoder().encode(JSON.stringify(Object
 const same=(a,b)=>JSON.stringify(a,Object.keys(a||{}).sort())===JSON.stringify(b,Object.keys(b||{}).sort());
 function bindManifest(raw,descriptor,release){if(raw.length!==descriptor.manifest_bytes||digest(raw)!==descriptor.manifest_sha256)throw Error('The offline manifest does not match this verified edition.');const m=validateManifest(JSON.parse(new TextDecoder().decode(raw)));if(m.sha256!==descriptor.artifact_sha256||m.bytes!==descriptor.artifact_bytes||m.parts.length!==descriptor.parts||m.full_public_data_sha256!==release.full_public_data_sha256||m.package_sha256!==release.release.package_sha256||m.history_digest!==(release.history?.history_digest||null))throw Error('The offline copy belongs to another edition.');return m;}
 async function latestEdition(local,read){
- const [releaseRaw,editionRaw]=await Promise.all([read(REPOSITORY_ROOT+'current/release.json',64*1024,'no-store'),read(REPOSITORY_ROOT+'edition.json',512*1024,'no-store')]);
+ const [releaseRaw,editionRaw]=await Promise.all([read(REPOSITORY_ROOT+'current/release.json',64*1024,'no-store'),read(REPOSITORY_ROOT+'edition.json',1024*1024,'no-store')]);
  const d=JSON.parse(new TextDecoder().decode(releaseRaw)),e=JSON.parse(new TextDecoder().decode(editionRaw));
  if(d.schema!=='nba.v17.public_release.v2'||d.schema_version!==3||!Number.isFinite(Date.parse(d.generated_at_utc))||String(d.season).replace(/[–—]/g,'-')!==String(local.season).replace(/[–—]/g,'-'))throw Error('The latest edition is not compatible with this NBA view.');
  if(Date.parse(d.generated_at_utc)<=Date.parse(local.generated_at_utc))return null;

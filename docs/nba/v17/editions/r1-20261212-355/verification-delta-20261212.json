@@ -1,0 +1,67 @@
+{
+  "schema": "nba.v17.public-verification-delta.v1",
+  "date_pacific": "2026-12-12",
+  "verified_at_utc": "2026-12-12T23:48:33.062339+00:00",
+  "status": "Preparation checks complete; production remains owner-launched",
+  "scientific_edition": {
+    "data_as_of_utc": "2026-12-12T11:42:03.284976Z",
+    "full_public_data_sha256": "c92c468a3641ef8a3e0450c6031de16f59232cf4498525694e22137cb31f4624",
+    "history_digest": "0e4b7c55bedd18d382b776161294a9032659e06179918fbca0f6a499f10b2397",
+    "new_canonical_promotions": 0,
+    "new_independent_forward_grades": 0,
+    "data_replaced": false
+  },
+  "display": {
+    "palettes_checked": 50,
+    "japanese_choices": 12,
+    "default": "gold",
+    "foreground": "#F5C66D",
+    "background": "#111113",
+    "source_artwork_preserved": true,
+    "rendered_css_viewport_widths": [
+      320,
+      390,
+      768,
+      1440
+    ],
+    "application_horizontal_overflow": false,
+    "theme_panel_within_each_viewport": true,
+    "market_views_checked": [
+      "winner",
+      "spread",
+      "total"
+    ],
+    "cutoff_views_per_market": 10,
+    "own_policy_choices_per_checked_cutoff": 5,
+    "model_isolation_and_split_checked": true,
+    "model_choices_calls_and_team_marks_preserved_through_theme_changes": true,
+    "reset_and_saved_preference_checked": true,
+    "version_specific_history_and_genuine_losses_checked": true,
+    "independent_forward_gaps_remain_explicit": true
+  },
+  "local_qualification": {
+    "resource_and_storage_checks_passed": 27,
+    "resource_topologies_simulated": [
+      4,
+      8,
+      16,
+      32,
+      48
+    ],
+    "fit_calls_for_execution_and_reader_parity": 27,
+    "cold_integration_fits": 9,
+    "warm_integration_fits_reused": 9,
+    "cutoff_reader_checks": 10,
+    "new_accuracy_claim": false,
+    "scope": "Bounded software, storage fidelity and workflow qualification; this does not establish a complete feature-estate migration, fresh historical repricing or production research results."
+  },
+  "offline": {
+    "completed_browser_download": true,
+    "download_bytes": 54850628,
+    "download_sha256": "fde4bd8a7727a8fad78f50732c5bce1469d4a2ce26c6cd2e8da0ef2881a6d228",
+    "full_byte_readback_matched": true,
+    "downloaded_local_file_rendering": "unverified: browser security policy prohibits opening local files",
+    "restriction_bypassed": false
+  },
+  "main_launched": false
+}
