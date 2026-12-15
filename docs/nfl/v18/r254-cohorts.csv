@@ -1,0 +1,13 @@
+season,cohort,venue,expected,due,pending,unscheduled,paired,exact,earlier,source_gap,later_only,schedule_hold,replay_before_settlement,nearest_late,selected_native,native_only,provider_only,both_feeds,both_same_strike,winner_predicate_unverified,reciprocal_sum_below_one,signed_v18_issues
+2025,validation,kalshi,8550,8550,0,0,8465,6573,1892,0,85,12,8453,573,8019,4949,35,3481,2192,153,4,0
+2025,validation,polymarket_us,8550,8550,0,0,0,0,0,8550,0,0,0,0,0,0,0,0,0,0,0,0
+2025,validation,draftkings,8550,8550,0,0,0,0,0,8550,0,0,0,0,0,0,0,0,0,0,0,0
+2025,validation,fanduel,8550,8550,0,0,0,0,0,8550,0,0,0,0,0,0,0,0,0,0,0,0
+2026,exposed207,kalshi,6210,6210,0,0,6208,2857,3351,0,2,0,6208,760,3328,334,0,5874,3884,922,31,0
+2026,exposed207,polymarket_us,6210,6210,0,0,1709,0,1709,4402,99,0,1709,414,0,0,1709,0,0,0,27,0
+2026,exposed207,draftkings,6210,6210,0,0,6210,0,6210,0,0,0,6210,1323,0,0,6210,0,0,0,0,0
+2026,exposed207,fanduel,6210,6210,0,0,6210,0,6210,0,0,0,6210,1323,0,0,6210,0,0,0,0,0
+2026,pending,kalshi,2340,27,1353,960,24,0,24,3,0,0,24,3,12,0,12,12,12,4,0,0
+2026,pending,polymarket_us,2340,27,1353,960,19,0,19,0,8,0,19,9,0,0,19,0,0,0,0,0
+2026,pending,draftkings,2340,27,1353,960,27,0,27,0,0,0,27,3,0,0,27,0,0,0,0,0
+2026,pending,fanduel,2340,27,1353,960,27,0,27,0,0,0,27,3,0,0,27,0,0,0,0,0
