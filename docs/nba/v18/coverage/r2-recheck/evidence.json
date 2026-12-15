@@ -1,0 +1,23 @@
+{
+  "asof_utc": "2026-12-15T18:07:13Z",
+  "completed_utc": "2026-12-15T18:07:26Z",
+  "direct_grades": 0,
+  "verified_forward": 0,
+  "phase": "pre-selection-price",
+  "private_seal_sha256": "50830bb7e6245042b5e80e9f9bf0327277d0427822e980ae7f7b4366bb168662",
+  "timely_sha256": "be843a7438d68c165bf67214cf2f1671d669f6cd66f71195bc36cf869e1b7853",
+  "training_pairs_sha256": "42af0a39804755a7a5a73d9c3d5129e3e2825be832e2079a95b794321bc2ac91",
+  "prices_unchanged": true,
+  "provider_credits_new": 0,
+  "prior_provider_credits": 4950,
+  "rows": {
+    "training": 774480,
+    "validation": 158640,
+    "test": 147720
+  },
+  "reports": {
+    "2025-gap-report.csv": "7baad87ea5df006fb715d62e06f8cd171966507df3bf69cefd8d98b11839a6a5",
+    "2026-gap-report.csv": "b59a5fdc96e0d1898d5a9c41be7e63ab2287a1f1ec8f913e4b46db6f16b4e73e",
+    "training-gaps.csv": "a0f9057291eb9f89a248a266e25ba61eaa580ed8b869e9d9db8db727720eaea2"
+  }
+}
