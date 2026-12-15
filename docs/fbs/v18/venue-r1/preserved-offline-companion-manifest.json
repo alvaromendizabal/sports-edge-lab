@@ -1,0 +1,119 @@
+{
+  "schema": "janus.fbs.verified-offline-delta-transport.v1",
+  "archive": {
+    "bytes": 86438362,
+    "filename": "Janus-FBS-V193-Model-Inputs-20261214.zip",
+    "sha256": "193627f3e137140f7ef0c3b2d005c53c1f9436e8a2525550b3a20611939906e3"
+  },
+  "base": {
+    "actualBrowserFileOriginVerified": false,
+    "archive": {
+      "bytes": 86417783,
+      "filename": "Janus-FBS-V193-Cutback53-20261212.zip",
+      "sha256": "c13b340b67c08e5c243bcbd91cc0c30e2666cc020949ef1d4b91976e64a23fa2"
+    },
+    "defaultAccent": "#F5C66D",
+    "defaultBackground": "#111113",
+    "description": "Saved V193 games and histories with Cutback 53, 62 themes, actual own-call counters and bounded timeout retry. The scientific data and dated status records remain unchanged.",
+    "downloadPageUrl": "https://cfb.janusforecast.com/offline/cutback53-20261212/index.html",
+    "embeddedResourcesVerified": 747,
+    "fileTransportNetworkRequests": 0,
+    "markSha256": "ffb8adef61b7465bfde5792cd8572f60edae55c8a09ec5cc3bb18f533d507e91",
+    "newModernDarkThemes": 6,
+    "newModernLightThemes": 6,
+    "newPredictionEditionClaimed": false,
+    "offlineHtmlSha256": "eb1a908c8fb0735ae15ccd5d3d9c77848c04db7891f864cb457c488d0bec79cd",
+    "original50ThemesPreserved": true,
+    "parts": [
+      {
+        "bytes": 20971520,
+        "offset": 0,
+        "sha256": "ec51697259743d7c6b8050cc35295b19af5c75c191df30581f398d01f8603b15",
+        "url": "https://cfb.janusforecast.com/offline/cutback53-20261212/parts/part-01-ec51697259743d7c6b8050cc35295b19af5c75c191df30581f398d01f8603b15.bin"
+      },
+      {
+        "bytes": 20971520,
+        "offset": 20971520,
+        "sha256": "bbb87d923a0ab826eea6f8c789703c2aa1dc40f150698738c5b127c11c45caf7",
+        "url": "https://cfb.janusforecast.com/offline/cutback53-20261212/parts/part-02-bbb87d923a0ab826eea6f8c789703c2aa1dc40f150698738c5b127c11c45caf7.bin"
+      },
+      {
+        "bytes": 20971520,
+        "offset": 41943040,
+        "sha256": "ab1f93b8db5545d1f3530ed73e345d5ac06cf28106a9ffe656b79aab59bdd58b",
+        "url": "https://cfb.janusforecast.com/offline/cutback53-20261212/parts/part-03-ab1f93b8db5545d1f3530ed73e345d5ac06cf28106a9ffe656b79aab59bdd58b.bin"
+      },
+      {
+        "bytes": 20971520,
+        "offset": 62914560,
+        "sha256": "9ce89475d67bf40a87f542d2d9ff054a8f5954e17725ed3557f6982bc63c7c62",
+        "url": "https://cfb.janusforecast.com/offline/cutback53-20261212/parts/part-04-9ce89475d67bf40a87f542d2d9ff054a8f5954e17725ed3557f6982bc63c7c62.bin"
+      },
+      {
+        "bytes": 2531703,
+        "offset": 83886080,
+        "sha256": "f7725e4449f9c9eff4eaf24da8e495e5f8f7cc2b777aa470a105267516050935",
+        "url": "https://cfb.janusforecast.com/offline/cutback53-20261212/parts/part-05-f7725e4449f9c9eff4eaf24da8e495e5f8f7cc2b777aa470a105267516050935.bin"
+      }
+    ],
+    "predecessorArchiveSha256": "8d51d835033e25a3d2cd89572ec0711a0a164404b3c6e60e9a2c0c3eb60b27d2",
+    "predecessorDownloadPageUrl": "https://cfb.janusforecast.com/offline/status-20261211/index.html",
+    "presentationDatePacific": "2026-12-12",
+    "presentationProgramsUpdated": true,
+    "savedDataAndHistoryBytesUnchanged": true,
+    "schema": "janus.fbs.v193.verified-offline-transport.v1",
+    "scientificProgramsUnchanged": true,
+    "sourceEdition": "V193",
+    "sourcePublicDataSha256": "d4771e6e73e18017607ee51a750766e5757329b483fa8ec73f9ea3dc1250fc90",
+    "themeCount": 62
+  },
+  "patch": {
+    "bytes": 324409,
+    "sha256": "02bd8eff3ae15d21d6675fa76e4b2a3351ee2b06baccb8d2c12ffd7c913d0aa0",
+    "url": "https://cfb.janusforecast.com/offline/model-inputs-20261214/patch-02bd8eff3ae15d21d6675fa76e4b2a3351ee2b06baccb8d2c12ffd7c913d0aa0.bin"
+  },
+  "downloadPageUrl": "https://cfb.janusforecast.com/offline/model-inputs-20261214/index.html",
+  "offlineHtmlFilename": "Janus-FBS-V193-Model-Inputs-20261214.html",
+  "offlineHtmlSha256": "3cf681034dde5fc3ea01f2e5dd2f67eb9f2e3bf0e892279845d8b051f9caccf0",
+  "presentationDatePacific": "2026-12-14",
+  "presentationRevision": 4,
+  "sourceEdition": "V193",
+  "sourcePublicDataSha256": "d4771e6e73e18017607ee51a750766e5757329b483fa8ec73f9ea3dc1250fc90",
+  "newPredictionEditionClaimed": false,
+  "originalR1PartsUnchanged": true,
+  "predecessorPorcelainUnchanged": true,
+  "predecessorPorcelainArchiveSha256": "d2da741331d6fbae1fe8aa545d1eb356dd3d953ac6b0c9b9d3217c0ce95797ca",
+  "preservedDataAndHistory": true,
+  "themeCount": 63,
+  "defaultTheme": "porcelain",
+  "defaultAccent": "#183FAD",
+  "defaultBackground": "#F2F6FE",
+  "markSha256": "ffb8adef61b7465bfde5792cd8572f60edae55c8a09ec5cc3bb18f533d507e91",
+  "original50ThemesPreserved": true,
+  "modern12ThemesPreserved": true,
+  "embeddedResourcesVerified": 747,
+  "modelInputDetailsRevision": "model-inputs-20261214",
+  "verifiedGameSpecificInputBindings": 0,
+  "inputDetailsRuntimeTests": 9,
+  "datedSourceReview": {
+    "directory": "source-review/",
+    "publicUrl": "https://cfb.janusforecast.com/reviews/20261214-source-and-issues/index.html",
+    "nativeAdmission": "PENDING",
+    "savedModelCohortsUnchanged": true,
+    "files": {
+      "index.html": {
+        "bytes": 74370,
+        "sha256": "72e8908cb2eb7b189cd2de1b183d614d0135b11f9dd7ae82d9be8dc0cdd46e64"
+      },
+      "data.json": {
+        "bytes": 121771,
+        "sha256": "9093fc1c4a97bc0edfa481022af11b677bdd0c6b44cc980264befd71105fdaa4"
+      },
+      "panels.csv": {
+        "bytes": 20222,
+        "sha256": "4db009efbda198d44870edd130be8b753c2ec5a2f0725e433da47bd542921aa6"
+      }
+    }
+  },
+  "actualBrowserFileOriginVerified": false
+}
