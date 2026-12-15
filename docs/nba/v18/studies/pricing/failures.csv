@@ -1,0 +1,67 @@
+panel,method,variant,reason,failed
+draftkings-spread-T10M,TheilSenRegressor,matchup,Spatial median failed to converge,1
+draftkings-spread-T15M,TheilSenRegressor,minus_move,Spatial median failed to converge,1
+draftkings-spread-T1H,TheilSenRegressor,derived,Spatial median failed to converge,1
+draftkings-spread-T2H,NearestCentroid,market,Invalid numeric division,1
+draftkings-spread-T2H,TheilSenRegressor,matchup,Spatial median failed to converge,1
+draftkings-spread-T5M,TheilSenRegressor,lag_control,Spatial median failed to converge,1
+draftkings-spread-T5M,TheilSenRegressor,matchup,Spatial median failed to converge,1
+draftkings-spread-T5M,TheilSenRegressor,minus_move,Spatial median failed to converge,1
+draftkings-spread-T5M,TheilSenRegressor,movement,Spatial median failed to converge,1
+draftkings-total-T15M,TheilSenRegressor,derived,Spatial median failed to converge,1
+draftkings-total-T2H,NearestCentroid,market,Invalid numeric division,1
+draftkings-total-T2H,TheilSenRegressor,derived,Spatial median failed to converge,1
+draftkings-total-T2H,TheilSenRegressor,injury,Spatial median failed to converge,1
+draftkings-total-T2H,TheilSenRegressor,lag_control,Spatial median failed to converge,1
+draftkings-total-T30M,TheilSenRegressor,lag_control,Spatial median failed to converge,1
+draftkings-total-T30M,TheilSenRegressor,matchup,Spatial median failed to converge,1
+draftkings-total-T45M,TheilSenRegressor,lag_control,Spatial median failed to converge,1
+draftkings-total-T45M,TheilSenRegressor,matchup,Spatial median failed to converge,1
+draftkings-winner-T2H,NearestCentroid,market,Invalid numeric division,1
+kalshi-winner-T10M,HuberRegressor,injury,Optimizer failed to converge,2
+kalshi-winner-T10M,HuberRegressor,lag_control,Optimizer failed to converge,1
+kalshi-winner-T10M,HuberRegressor,matchup,Optimizer failed to converge,1
+kalshi-winner-T10M,HuberRegressor,minus_matchup,Optimizer failed to converge,1
+kalshi-winner-T10M,HuberRegressor,movement,Optimizer failed to converge,1
+kalshi-winner-T10M,QuadraticDiscriminantAnalysis,injury,Singular class covariance,2
+kalshi-winner-T10M,QuadraticDiscriminantAnalysis,lag_control,Singular class covariance,1
+kalshi-winner-T10M,QuadraticDiscriminantAnalysis,matchup,Singular class covariance,1
+kalshi-winner-T10M,QuadraticDiscriminantAnalysis,minus_matchup,Singular class covariance,1
+kalshi-winner-T10M,QuadraticDiscriminantAnalysis,minus_move,Singular class covariance,1
+kalshi-winner-T10M,QuadraticDiscriminantAnalysis,movement,Singular class covariance,1
+kalshi-winner-T15M,HuberRegressor,injury,Optimizer failed to converge,2
+kalshi-winner-T15M,HuberRegressor,lag_control,Optimizer failed to converge,1
+kalshi-winner-T15M,HuberRegressor,matchup,Optimizer failed to converge,1
+kalshi-winner-T15M,HuberRegressor,minus_matchup,Optimizer failed to converge,1
+kalshi-winner-T15M,HuberRegressor,minus_move,Optimizer failed to converge,1
+kalshi-winner-T15M,HuberRegressor,movement,Optimizer failed to converge,1
+kalshi-winner-T15M,QuadraticDiscriminantAnalysis,injury,Singular class covariance,2
+kalshi-winner-T15M,QuadraticDiscriminantAnalysis,lag_control,Singular class covariance,1
+kalshi-winner-T15M,QuadraticDiscriminantAnalysis,matchup,Singular class covariance,1
+kalshi-winner-T15M,QuadraticDiscriminantAnalysis,minus_matchup,Singular class covariance,1
+kalshi-winner-T15M,QuadraticDiscriminantAnalysis,minus_move,Singular class covariance,1
+kalshi-winner-T15M,QuadraticDiscriminantAnalysis,movement,Singular class covariance,1
+kalshi-winner-T30M,HuberRegressor,free,Optimizer failed to converge,1
+kalshi-winner-T30M,HuberRegressor,injury,Optimizer failed to converge,2
+kalshi-winner-T30M,HuberRegressor,lag_control,Optimizer failed to converge,1
+kalshi-winner-T30M,HuberRegressor,matchup,Optimizer failed to converge,1
+kalshi-winner-T30M,HuberRegressor,minus_matchup,Optimizer failed to converge,1
+kalshi-winner-T30M,HuberRegressor,minus_move,Optimizer failed to converge,1
+kalshi-winner-T30M,QuadraticDiscriminantAnalysis,injury,Singular class covariance,2
+kalshi-winner-T30M,QuadraticDiscriminantAnalysis,lag_control,Singular class covariance,1
+kalshi-winner-T30M,QuadraticDiscriminantAnalysis,matchup,Singular class covariance,1
+kalshi-winner-T30M,QuadraticDiscriminantAnalysis,minus_matchup,Singular class covariance,1
+kalshi-winner-T30M,QuadraticDiscriminantAnalysis,minus_move,Singular class covariance,1
+kalshi-winner-T30M,QuadraticDiscriminantAnalysis,movement,Singular class covariance,1
+kalshi-winner-T5M,HuberRegressor,derived,Optimizer failed to converge,1
+kalshi-winner-T5M,HuberRegressor,injury,Optimizer failed to converge,2
+kalshi-winner-T5M,HuberRegressor,lag_control,Optimizer failed to converge,1
+kalshi-winner-T5M,HuberRegressor,matchup,Optimizer failed to converge,1
+kalshi-winner-T5M,HuberRegressor,minus_matchup,Optimizer failed to converge,1
+kalshi-winner-T5M,HuberRegressor,minus_move,Optimizer failed to converge,1
+kalshi-winner-T5M,QuadraticDiscriminantAnalysis,injury,Singular class covariance,2
+kalshi-winner-T5M,QuadraticDiscriminantAnalysis,lag_control,Singular class covariance,1
+kalshi-winner-T5M,QuadraticDiscriminantAnalysis,matchup,Singular class covariance,1
+kalshi-winner-T5M,QuadraticDiscriminantAnalysis,minus_matchup,Singular class covariance,1
+kalshi-winner-T5M,QuadraticDiscriminantAnalysis,minus_move,Singular class covariance,1
+kalshi-winner-T5M,QuadraticDiscriminantAnalysis,movement,Singular class covariance,1

@@ -1,0 +1,11 @@
+{
+  "checked_utc": "2026-12-15T18:11:37.066369+00:00",
+  "eligible_seasons_checked": 6,
+  "mismatches": 0,
+  "missing_queries_preserved": 44420,
+  "model_refits": 0,
+  "queries_with_later_reports_replaced": 104375,
+  "real_snapshot_queries": 182212,
+  "same_or_later_usage_inserted": true,
+  "team_history_samples": 36
+}

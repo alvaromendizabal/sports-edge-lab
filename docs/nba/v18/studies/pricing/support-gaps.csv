@@ -1,0 +1,121 @@
+panel,training_2020_to_2023_pairs,training_2024_pairs,training_2024_price_gaps,validation_official,validation_with_training_support,outside_study,status
+kalshi-winner-T5D,0,0,1321,1322,0,1322,no training pairs
+kalshi-winner-T2D,0,0,1321,1322,0,1322,no training pairs
+kalshi-winner-T1D,0,0,1321,1322,0,1322,no training pairs
+kalshi-winner-T2H,0,0,1321,1322,0,1322,no training pairs
+kalshi-winner-T1H,0,0,1321,1322,0,1322,no training pairs
+kalshi-winner-T45M,0,0,1321,1322,0,1322,no training pairs
+kalshi-winner-T30M,0,72,1249,1322,1153,169,evaluated
+kalshi-winner-T15M,0,86,1235,1322,1155,167,evaluated
+kalshi-winner-T10M,0,86,1235,1322,1155,167,evaluated
+kalshi-winner-T5M,0,86,1235,1322,1155,167,evaluated
+kalshi-spread-T5D,0,0,1321,1322,0,1322,no training pairs
+kalshi-spread-T2D,0,0,1321,1322,0,1322,no training pairs
+kalshi-spread-T1D,0,0,1321,1322,0,1322,no training pairs
+kalshi-spread-T2H,0,0,1321,1322,0,1322,no training pairs
+kalshi-spread-T1H,0,0,1321,1322,0,1322,no training pairs
+kalshi-spread-T45M,0,0,1321,1322,0,1322,no training pairs
+kalshi-spread-T30M,0,0,1321,1322,0,1322,no training pairs
+kalshi-spread-T15M,0,0,1321,1322,0,1322,no training pairs
+kalshi-spread-T10M,0,0,1321,1322,0,1322,no training pairs
+kalshi-spread-T5M,0,0,1321,1322,0,1322,no training pairs
+kalshi-total-T5D,0,0,1321,1322,0,1322,no training pairs
+kalshi-total-T2D,0,0,1321,1322,0,1322,no training pairs
+kalshi-total-T1D,0,0,1321,1322,0,1322,no training pairs
+kalshi-total-T2H,0,0,1321,1322,0,1322,no training pairs
+kalshi-total-T1H,0,0,1321,1322,0,1322,no training pairs
+kalshi-total-T45M,0,0,1321,1322,0,1322,no training pairs
+kalshi-total-T30M,0,0,1321,1322,0,1322,no training pairs
+kalshi-total-T15M,0,0,1321,1322,0,1322,no training pairs
+kalshi-total-T10M,0,0,1321,1322,0,1322,no training pairs
+kalshi-total-T5M,0,0,1321,1322,0,1322,no training pairs
+draftkings-winner-T5D,0,0,1321,1322,0,1322,no training pairs
+draftkings-winner-T2D,0,0,1321,1322,0,1322,no training pairs
+draftkings-winner-T1D,0,0,1321,1322,0,1322,no training pairs
+draftkings-winner-T2H,0,572,749,1322,594,728,evaluated
+draftkings-winner-T1H,0,896,425,1322,964,358,evaluated
+draftkings-winner-T45M,0,896,425,1322,964,358,evaluated
+draftkings-winner-T30M,0,896,425,1322,964,358,evaluated
+draftkings-winner-T15M,0,916,405,1322,976,346,evaluated
+draftkings-winner-T10M,0,943,378,1322,976,346,evaluated
+draftkings-winner-T5M,0,1220,101,1322,1048,274,evaluated
+draftkings-spread-T5D,0,0,1321,1322,0,1322,no training pairs
+draftkings-spread-T2D,0,0,1321,1322,0,1322,no training pairs
+draftkings-spread-T1D,0,0,1321,1322,0,1322,no training pairs
+draftkings-spread-T2H,0,572,749,1322,594,728,evaluated
+draftkings-spread-T1H,0,896,425,1322,964,358,evaluated
+draftkings-spread-T45M,0,896,425,1322,964,358,evaluated
+draftkings-spread-T30M,0,896,425,1322,964,358,evaluated
+draftkings-spread-T15M,0,916,405,1322,976,346,evaluated
+draftkings-spread-T10M,0,943,378,1322,976,346,evaluated
+draftkings-spread-T5M,0,1220,101,1322,1048,274,evaluated
+draftkings-total-T5D,0,0,1321,1322,0,1322,no training pairs
+draftkings-total-T2D,0,0,1321,1322,0,1322,no training pairs
+draftkings-total-T1D,0,0,1321,1322,0,1322,no training pairs
+draftkings-total-T2H,0,572,749,1322,594,728,evaluated
+draftkings-total-T1H,0,896,425,1322,964,358,evaluated
+draftkings-total-T45M,0,896,425,1322,964,358,evaluated
+draftkings-total-T30M,0,896,425,1322,964,358,evaluated
+draftkings-total-T15M,0,916,405,1322,976,346,evaluated
+draftkings-total-T10M,0,943,378,1322,976,346,evaluated
+draftkings-total-T5M,0,1220,101,1322,1048,274,evaluated
+fanduel-winner-T5D,0,0,1321,1322,0,1322,no training pairs
+fanduel-winner-T2D,0,0,1321,1322,0,1322,no training pairs
+fanduel-winner-T1D,0,0,1321,1322,0,1322,no training pairs
+fanduel-winner-T2H,0,0,1321,1322,0,1322,no training pairs
+fanduel-winner-T1H,0,0,1321,1322,0,1322,no training pairs
+fanduel-winner-T45M,0,0,1321,1322,0,1322,no training pairs
+fanduel-winner-T30M,0,0,1321,1322,0,1322,no training pairs
+fanduel-winner-T15M,0,0,1321,1322,0,1322,no training pairs
+fanduel-winner-T10M,0,0,1321,1322,0,1322,no training pairs
+fanduel-winner-T5M,0,0,1321,1322,0,1322,no training pairs
+fanduel-spread-T5D,0,0,1321,1322,0,1322,no training pairs
+fanduel-spread-T2D,0,0,1321,1322,0,1322,no training pairs
+fanduel-spread-T1D,0,0,1321,1322,0,1322,no training pairs
+fanduel-spread-T2H,0,0,1321,1322,0,1322,no training pairs
+fanduel-spread-T1H,0,0,1321,1322,0,1322,no training pairs
+fanduel-spread-T45M,0,0,1321,1322,0,1322,no training pairs
+fanduel-spread-T30M,0,0,1321,1322,0,1322,no training pairs
+fanduel-spread-T15M,0,0,1321,1322,0,1322,no training pairs
+fanduel-spread-T10M,0,0,1321,1322,0,1322,no training pairs
+fanduel-spread-T5M,0,0,1321,1322,0,1322,no training pairs
+fanduel-total-T5D,0,0,1321,1322,0,1322,no training pairs
+fanduel-total-T2D,0,0,1321,1322,0,1322,no training pairs
+fanduel-total-T1D,0,0,1321,1322,0,1322,no training pairs
+fanduel-total-T2H,0,0,1321,1322,0,1322,no training pairs
+fanduel-total-T1H,0,0,1321,1322,0,1322,no training pairs
+fanduel-total-T45M,0,0,1321,1322,0,1322,no training pairs
+fanduel-total-T30M,0,0,1321,1322,0,1322,no training pairs
+fanduel-total-T15M,0,0,1321,1322,0,1322,no training pairs
+fanduel-total-T10M,0,0,1321,1322,0,1322,no training pairs
+fanduel-total-T5M,0,0,1321,1322,0,1322,no training pairs
+polymarket_us-winner-T5D,0,0,1321,1322,0,1322,no training pairs
+polymarket_us-winner-T2D,0,0,1321,1322,0,1322,no training pairs
+polymarket_us-winner-T1D,0,0,1321,1322,0,1322,no training pairs
+polymarket_us-winner-T2H,0,0,1321,1322,0,1322,no training pairs
+polymarket_us-winner-T1H,0,0,1321,1322,0,1322,no training pairs
+polymarket_us-winner-T45M,0,0,1321,1322,0,1322,no training pairs
+polymarket_us-winner-T30M,0,0,1321,1322,0,1322,no training pairs
+polymarket_us-winner-T15M,0,0,1321,1322,0,1322,no training pairs
+polymarket_us-winner-T10M,0,0,1321,1322,0,1322,no training pairs
+polymarket_us-winner-T5M,0,0,1321,1322,0,1322,no training pairs
+polymarket_us-spread-T5D,0,0,1321,1322,0,1322,no training pairs
+polymarket_us-spread-T2D,0,0,1321,1322,0,1322,no training pairs
+polymarket_us-spread-T1D,0,0,1321,1322,0,1322,no training pairs
+polymarket_us-spread-T2H,0,0,1321,1322,0,1322,no training pairs
+polymarket_us-spread-T1H,0,0,1321,1322,0,1322,no training pairs
+polymarket_us-spread-T45M,0,0,1321,1322,0,1322,no training pairs
+polymarket_us-spread-T30M,0,0,1321,1322,0,1322,no training pairs
+polymarket_us-spread-T15M,0,0,1321,1322,0,1322,no training pairs
+polymarket_us-spread-T10M,0,0,1321,1322,0,1322,no training pairs
+polymarket_us-spread-T5M,0,0,1321,1322,0,1322,no training pairs
+polymarket_us-total-T5D,0,0,1321,1322,0,1322,no training pairs
+polymarket_us-total-T2D,0,0,1321,1322,0,1322,no training pairs
+polymarket_us-total-T1D,0,0,1321,1322,0,1322,no training pairs
+polymarket_us-total-T2H,0,0,1321,1322,0,1322,no training pairs
+polymarket_us-total-T1H,0,0,1321,1322,0,1322,no training pairs
+polymarket_us-total-T45M,0,0,1321,1322,0,1322,no training pairs
+polymarket_us-total-T30M,0,0,1321,1322,0,1322,no training pairs
+polymarket_us-total-T15M,0,0,1321,1322,0,1322,no training pairs
+polymarket_us-total-T10M,0,0,1321,1322,0,1322,no training pairs
+polymarket_us-total-T5M,0,0,1321,1322,0,1322,no training pairs

@@ -20,3 +20,13 @@ The full grid covered 1,023 feature subsets, 28 scikit-learn algorithms and five
 The [election](production/turnout.csv) used validation alone. The original 370 exposed finals and 11 later historical finals stay separate. A total of 1,688 priced questions in those two replays had no eligible selection. There are **zero verified independent grades**. No live decision was issued or changed by this report.
 
 [Feature evidence](inputs/README.md) · [Owner guide](../../../protocols/v18/nba/owner.md) · [Prior release](../v17/)
+
+## Supplemental studies from December 15
+
+These studies leave all R1 ranks, forecasts, exposure labels and policies frozen. Repeated comparisons use many of the same games. The counts below describe different studies and cannot be added together as independent results.
+
+- [Paired training prices](studies/pricing/) and [source support](studies/pricing/price-support.md). Of 8,792 local configurations, 8,718 succeeded and 74 were excluded. Only 2024–25 supplied eligible paired observations for training. No eligible Kalshi spread or total training pair was available. The additional study cannot qualify a replacement under the three-fold rule.
+- [Same-model repricing](studies/reprice/). At five minutes on Kalshi the selected score forecasts gained five correct spreads and twelve correct totals when both quotes were included. These are retrospective comparisons on selected models.
+- [Availability and rotations](studies/rotations/). At five minutes, the matched estimates changed by +8 correct spreads on 1,129 grades and −1 correct total on 1,136 grades. Both intervals include zero.
+- [Numerical retries](studies/repair/). Nine of twelve excluded Theil–Sen procedures finished with a higher iteration limit. None improved the frozen leader.
+- [Historical replay supplement](studies/replay/). Later archive recovery revised eligible quote times, brought in 90 DraftKings questions and preserved the original 370 and 11 additional finals separately. The new audit has zero independent forward grades.

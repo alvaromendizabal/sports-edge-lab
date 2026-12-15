@@ -1,0 +1,15 @@
+{
+  "checked_utc": "2026-12-15T18:10:20.824131+00:00",
+  "decisions_checked": 1579074,
+  "descriptive_price_comparisons": 42,
+  "fitting_performed": false,
+  "matched_contrasts": 1942,
+  "mismatches": 0,
+  "policy_rows": 2014,
+  "production_algebra_team_rows": 127282,
+  "readable_clocks": 63641,
+  "sealed_procedures": 1350,
+  "source_publication_matches": 127282,
+  "stored_scenario_clocks": 91106,
+  "validation_only": true
+}

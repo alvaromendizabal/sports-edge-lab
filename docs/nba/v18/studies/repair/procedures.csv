@@ -1,0 +1,13 @@
+id,original_failed_origins,retry_successful_origins,status,reason,remaining_failed_origin
+TS-01,2,3,excluded,Spatial median did not converge at 30000 iterations,2024
+TS-02,2,4,scored,,
+TS-03,2,4,scored,,
+TS-04,1,4,scored,,
+TS-05,2,4,scored,,
+TS-06,1,3,excluded,Spatial median did not converge at 30000 iterations,2025
+TS-07,1,4,scored,,
+TS-08,1,4,scored,,
+TS-09,1,4,scored,,
+TS-10,1,3,excluded,Spatial median did not converge at 30000 iterations,2023
+TS-11,1,4,scored,,
+TS-12,1,4,scored,,
