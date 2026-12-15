@@ -2,6 +2,12 @@
 
 [Live Game Center](https://nfl.janusforecast.com/) · [Full comparison](https://nfl.janusforecast.com/r254-full.html) · [Standalone HTML](r254-full.html) · [Stories](https://nfl.janusforecast.com/#tab=stories) · [Owner guide](../../../protocols/v18/nfl/owner.md) · [Short prompt](../../../protocols/v18/nfl/run.md)
 
+## R257 playoff availability study · December 15, 2026
+
+[Compare all ten deadlines](https://nfl.janusforecast.com/r257.html) · [Study notes](r257/) · [Downloadable study and prior top five](r257/r257.html) · [Matched results](r257/playoff-comparisons.csv)
+
+At 15 minutes before kickoff, adding inactive-list information **cost one correct spread** (7/13 to 6/13) and **gained one correct total** (5/13 to 6/13). The quoted market got 8/13 spreads and 7/13 totals right on those games. This small 2025 playoff study leaves the current picks unchanged. There were no verified paired lists for the 272 regular-season games in this sample.
+
 ## R255 results and R256 solver checks · December 15, 2026
 
 [Compare the two editions](https://nfl.janusforecast.com/r256.html) · [Offline comparison](r256/r256.html) · [R255 results](r255-results/) · [R256 numerical audit](r256/)
