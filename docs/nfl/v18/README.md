@@ -2,6 +2,19 @@
 
 [Live Game Center](https://nfl.janusforecast.com/) · [Full comparison](https://nfl.janusforecast.com/r254-full.html) · [Standalone HTML](r254-full.html) · [Stories](https://nfl.janusforecast.com/#tab=stories) · [Owner guide](../../../protocols/v18/nfl/owner.md) · [Short prompt](../../../protocols/v18/nfl/run.md)
 
+## R255 results and R256 solver checks · December 15, 2026
+
+[Compare the two editions](https://nfl.janusforecast.com/r256.html) · [Offline comparison](r256/r256.html) · [R255 results](r255-results/) · [R256 numerical audit](r256/)
+
+**R254 remains the default.** Its leader beat R255 on identical 2025 questions at all ten spread and all ten total deadlines. The 133 R256 retries that passed the same-host comparison trailed R255 at every one of these deadlines. Neither market reached 75%. No new forward picks were issued.
+
+| 2025 Kalshi comparison | R254 | R255 | R256 check | Market |
+|---|---:|---:|---:|---:|
+| Spread, 15 minutes | 188/285 | 181/285 | 169/285 | 166/285 |
+| Total, 5 minutes | 178/285 | 167/285 | 156/285 | 152/285 |
+
+The [five selections per deadline](r255-results/leaders.csv) were frozen on 2025. The [historical replay](r256/replay.json) uses 207 previously examined finals. No test result chose a model or a deadline. Eligible historical training prices were missing. The researchers trained score models and used the supported line and available paired prices when repricing. Annual validation remains distinct from historical replay.
+
 ## Completed R254 search and R255 qualification · December 14, 2026
 
 **Neither market reached 75% at any deadline.** Among cutoffs with all 285 validation games graded, the best spread record was 188/285 at 45, 15 and 5 minutes. The best total was 178/285 at 5 minutes. The one-day spread record was 188/284. At least 214 correct calls are required on a 285-game schedule.
@@ -73,4 +86,3 @@ For example, at 15 minutes before kickoff the top spread selection went from 176
 These are retrospective results. They establish no independent forward record or live promotion. The study excluded player availability, injury replacements and weather. See the [Kalshi coverage rules](../../../protocols/v18/kalshi.md) and [line and price inputs](../../../protocols/v18/line-inputs.md).
 
 Download the HTML and open it locally with JavaScript enabled to use the controls offline.
-

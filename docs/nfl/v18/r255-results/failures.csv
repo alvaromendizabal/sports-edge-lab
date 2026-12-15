@@ -1,0 +1,136 @@
+procedure_id,algorithm,failed_origins,origin_years,reason
+F-33457a6bf432412f,TheilSenRegressor,2,2023 2024,The spatial median reached 750 iterations without convergence.
+F-4f0f9297d6446a1d,TheilSenRegressor,1,2023,The spatial median reached 750 iterations without convergence.
+F-66bb1d1757439580,TheilSenRegressor,3,2023 2024 2025,The spatial median reached 750 iterations without convergence.
+F-89226f9b2522b481,TheilSenRegressor,1,2023,The spatial median reached 750 iterations without convergence.
+F-8849d54214f24b1e,ARDRegression,1,2022,"The ARD solver reached its 2,100-iteration limit."
+F-c09c8a5af96e5eeb,TheilSenRegressor,1,2023,The spatial median reached 750 iterations without convergence.
+F-e7276ee990978745,TheilSenRegressor,1,2023,The spatial median reached 750 iterations without convergence.
+F-dfdef76ca7905894,TheilSenRegressor,1,2025,The spatial median reached 750 iterations without convergence.
+F-fefebc22d38db075,TheilSenRegressor,1,2025,The spatial median reached 750 iterations without convergence.
+F-2e6dae105c2e4ce7,TheilSenRegressor,1,2025,The spatial median reached 750 iterations without convergence.
+F-42ddc6d796477884,TheilSenRegressor,2,2023 2025,The spatial median reached 750 iterations without convergence.
+F-e4d99a72ebc94cd5,TheilSenRegressor,1,2022,The spatial median reached 750 iterations without convergence.
+F-693ae14303daf200,TheilSenRegressor,1,2023,The spatial median reached 750 iterations without convergence.
+F-c8a225d0edb72a72,TheilSenRegressor,1,2025,The spatial median reached 750 iterations without convergence.
+F-525760a869842de5,TheilSenRegressor,1,2023,The spatial median reached 750 iterations without convergence.
+F-75ef073e707273e9,TheilSenRegressor,1,2025,The spatial median reached 750 iterations without convergence.
+F-50d4aae7b3e4e9ba,TheilSenRegressor,1,2023,The spatial median reached 750 iterations without convergence.
+F-41148a21824079a0,TheilSenRegressor,2,2023 2024,The spatial median reached 750 iterations without convergence.
+F-9f5fd10327b508fa,TheilSenRegressor,2,2024 2025,The spatial median reached 750 iterations without convergence.
+F-8f34c5054606eb7c,TheilSenRegressor,1,2024,The spatial median reached 750 iterations without convergence.
+F-4401df8ccff21171,TheilSenRegressor,1,2023,The spatial median reached 750 iterations without convergence.
+F-255adfe7eb5627d1,TheilSenRegressor,1,2023,The spatial median reached 750 iterations without convergence.
+F-80d0b9543c0efddb,TheilSenRegressor,1,2023,The spatial median reached 750 iterations without convergence.
+F-c896d2483212b889,TheilSenRegressor,1,2023,The spatial median reached 750 iterations without convergence.
+F-d5fa0fed49d172c4,TheilSenRegressor,1,2022,The spatial median reached 750 iterations without convergence.
+F-33ed6b61f49a2b71,TheilSenRegressor,1,2022,The spatial median reached 750 iterations without convergence.
+F-19f924d59f272a3d,TheilSenRegressor,2,2022 2023,The spatial median reached 750 iterations without convergence.
+F-9844b67ed60af97c,ARDRegression,1,2022,"The ARD solver reached its 2,100-iteration limit."
+F-55f671ce3f2a085a,TheilSenRegressor,1,2023,The spatial median reached 750 iterations without convergence.
+F-59e7bf9c9d580e41,TheilSenRegressor,1,2022,The spatial median reached 750 iterations without convergence.
+F-c9030f5533eea174,TheilSenRegressor,1,2023,The spatial median reached 750 iterations without convergence.
+F-68f64637f9b58be0,TheilSenRegressor,1,2025,The spatial median reached 750 iterations without convergence.
+F-396e86e4204ef94f,TheilSenRegressor,1,2025,The spatial median reached 750 iterations without convergence.
+F-795cacb7b078bc5f,TheilSenRegressor,1,2023,The spatial median reached 750 iterations without convergence.
+F-d518691cdb1f95f6,TheilSenRegressor,1,2023,The spatial median reached 750 iterations without convergence.
+F-e23d1249ee5c15dc,TheilSenRegressor,1,2025,The spatial median reached 750 iterations without convergence.
+F-cd38b8456aad811d,TheilSenRegressor,1,2023,The spatial median reached 750 iterations without convergence.
+F-c4ad8e7888f80fe3,TheilSenRegressor,1,2025,The spatial median reached 750 iterations without convergence.
+F-d849f9139d0dd035,TheilSenRegressor,1,2023,The spatial median reached 750 iterations without convergence.
+F-d9180f63bc05972b,TheilSenRegressor,1,2024,The spatial median reached 750 iterations without convergence.
+F-84315d3adfd89f2d,TheilSenRegressor,1,2024,The spatial median reached 750 iterations without convergence.
+F-84b72f384006e81d,TheilSenRegressor,1,2023,The spatial median reached 750 iterations without convergence.
+F-13afcd65c52d15ac,TheilSenRegressor,1,2023,The spatial median reached 750 iterations without convergence.
+F-a59f1bb11a96a80f,TheilSenRegressor,1,2023,The spatial median reached 750 iterations without convergence.
+F-9e2280f4d4ef1792,TheilSenRegressor,1,2023,The spatial median reached 750 iterations without convergence.
+F-29f19f228aaa0186,TheilSenRegressor,1,2023,The spatial median reached 750 iterations without convergence.
+F-70af4205e4f7e34f,TheilSenRegressor,1,2023,The spatial median reached 750 iterations without convergence.
+F-ebcc282a46236366,TheilSenRegressor,1,2023,The spatial median reached 750 iterations without convergence.
+F-9df2aeaad1c3277e,TheilSenRegressor,1,2023,The spatial median reached 750 iterations without convergence.
+F-f58a2b916abece49,TheilSenRegressor,1,2025,The spatial median reached 750 iterations without convergence.
+F-8fa8176bd62b4f88,TheilSenRegressor,1,2025,The spatial median reached 750 iterations without convergence.
+F-4ca90ad82f90e186,TheilSenRegressor,1,2023,The spatial median reached 750 iterations without convergence.
+F-3378ec607b04dd6c,TheilSenRegressor,1,2023,The spatial median reached 750 iterations without convergence.
+F-dfde28dec9c0f736,TheilSenRegressor,1,2023,The spatial median reached 750 iterations without convergence.
+F-23716c82e14b4d8e,TheilSenRegressor,1,2023,The spatial median reached 750 iterations without convergence.
+F-fe4dac0f133dd514,TheilSenRegressor,1,2023,The spatial median reached 750 iterations without convergence.
+F-4eb6784853e58a82,TheilSenRegressor,1,2023,The spatial median reached 750 iterations without convergence.
+F-0db8fb5b5295c412,TheilSenRegressor,1,2025,The spatial median reached 750 iterations without convergence.
+F-d582cd668562c7f2,TheilSenRegressor,1,2025,The spatial median reached 750 iterations without convergence.
+F-6e96b9439e322e77,TheilSenRegressor,1,2024,The spatial median reached 750 iterations without convergence.
+F-87f939ab203ec028,TheilSenRegressor,1,2023,The spatial median reached 750 iterations without convergence.
+F-93bce3a95bc4bc32,TheilSenRegressor,1,2024,The spatial median reached 750 iterations without convergence.
+F-a55b95ba25c7e32e,TheilSenRegressor,1,2024,The spatial median reached 750 iterations without convergence.
+F-3040357203d2a91b,TheilSenRegressor,1,2024,The spatial median reached 750 iterations without convergence.
+F-ed356b9398667c92,TheilSenRegressor,1,2024,The spatial median reached 750 iterations without convergence.
+F-8f8ecc00250b9a84,TheilSenRegressor,1,2024,The spatial median reached 750 iterations without convergence.
+F-6d4ff965ea39ed00,TheilSenRegressor,1,2024,The spatial median reached 750 iterations without convergence.
+F-613d72e94cee5397,TheilSenRegressor,1,2022,The spatial median reached 750 iterations without convergence.
+F-342d935f28aaed62,TheilSenRegressor,2,2023 2025,The spatial median reached 750 iterations without convergence.
+F-e8cb4eb2d011126f,TheilSenRegressor,4,2022 2023 2024 2025,The spatial median reached 750 iterations without convergence.
+F-6951ead7a88a579b,TheilSenRegressor,4,2022 2023 2024 2025,The spatial median reached 750 iterations without convergence.
+F-9ba7899596d2ce36,TheilSenRegressor,1,2025,The spatial median reached 750 iterations without convergence.
+F-78c30063d02c4754,TheilSenRegressor,1,2023,The spatial median reached 750 iterations without convergence.
+F-9ecb7115b4e44c47,TheilSenRegressor,1,2025,The spatial median reached 750 iterations without convergence.
+F-41603dbddf0bc2f2,TheilSenRegressor,1,2023,The spatial median reached 750 iterations without convergence.
+F-dbd11e31932e31f6,TheilSenRegressor,1,2025,The spatial median reached 750 iterations without convergence.
+F-e4a8b101e2c12f0a,TheilSenRegressor,1,2023,The spatial median reached 750 iterations without convergence.
+F-99a49b7444da5f57,TheilSenRegressor,1,2022,The spatial median reached 750 iterations without convergence.
+F-eb43855dd4b0d9eb,TheilSenRegressor,1,2025,The spatial median reached 750 iterations without convergence.
+F-40dd7cdaa6fad833,TheilSenRegressor,2,2023 2025,The spatial median reached 750 iterations without convergence.
+F-945c2676bb5d7707,TheilSenRegressor,1,2023,The spatial median reached 750 iterations without convergence.
+F-d6801cd7ebc6b820,TheilSenRegressor,1,2023,The spatial median reached 750 iterations without convergence.
+F-92caa1d3e3042602,TheilSenRegressor,1,2024,The spatial median reached 750 iterations without convergence.
+F-72ab4f47284c3deb,TheilSenRegressor,1,2025,The spatial median reached 750 iterations without convergence.
+F-84a06b363c11e78e,TheilSenRegressor,2,2024 2025,The spatial median reached 750 iterations without convergence.
+F-a12e91a9231951ed,TheilSenRegressor,1,2023,The spatial median reached 750 iterations without convergence.
+F-a537a82fbaad0b92,TheilSenRegressor,1,2023,The spatial median reached 750 iterations without convergence.
+F-2cb7910d99a6e3c8,TheilSenRegressor,2,2022 2023,The spatial median reached 750 iterations without convergence.
+F-ea1d4b0b74136b23,TheilSenRegressor,2,2022 2025,The spatial median reached 750 iterations without convergence.
+F-6fbd8237dd77dc70,TheilSenRegressor,2,2022 2023,The spatial median reached 750 iterations without convergence.
+F-3ea4f1ff611db009,TheilSenRegressor,1,2025,The spatial median reached 750 iterations without convergence.
+F-cafb383298aa13b4,TheilSenRegressor,1,2023,The spatial median reached 750 iterations without convergence.
+F-b37f09c0f4a54e38,TheilSenRegressor,1,2025,The spatial median reached 750 iterations without convergence.
+F-45805f3afc13fc23,TheilSenRegressor,1,2023,The spatial median reached 750 iterations without convergence.
+F-2112cf3b6f6c942e,TheilSenRegressor,1,2025,The spatial median reached 750 iterations without convergence.
+F-08c420a6173da24b,TheilSenRegressor,1,2025,The spatial median reached 750 iterations without convergence.
+F-4fd749cef7b476cf,TheilSenRegressor,2,2023 2025,The spatial median reached 750 iterations without convergence.
+F-d802f6dc58c29914,TheilSenRegressor,1,2025,The spatial median reached 750 iterations without convergence.
+F-fedde3f933638abf,TheilSenRegressor,2,2023 2025,The spatial median reached 750 iterations without convergence.
+F-ad4519bf06c670ee,TheilSenRegressor,1,2023,The spatial median reached 750 iterations without convergence.
+F-c325a9b83c4179aa,TheilSenRegressor,1,2023,The spatial median reached 750 iterations without convergence.
+F-0acffac179b940b6,TheilSenRegressor,1,2025,The spatial median reached 750 iterations without convergence.
+F-50a3324b2dfdba30,TheilSenRegressor,2,2024 2025,The spatial median reached 750 iterations without convergence.
+F-ce8871f053608e90,TheilSenRegressor,1,2025,The spatial median reached 750 iterations without convergence.
+F-c19edcceb575392f,TheilSenRegressor,2,2024 2025,The spatial median reached 750 iterations without convergence.
+F-5bbe10f2723619ac,TheilSenRegressor,1,2023,The spatial median reached 750 iterations without convergence.
+F-9a9445b51c77856a,TheilSenRegressor,1,2023,The spatial median reached 750 iterations without convergence.
+F-bd8a98c70f24da9c,TheilSenRegressor,1,2023,The spatial median reached 750 iterations without convergence.
+F-2fc5f0e4b248cb35,TheilSenRegressor,2,2023 2025,The spatial median reached 750 iterations without convergence.
+F-3558127d835db7f1,TheilSenRegressor,1,2023,The spatial median reached 750 iterations without convergence.
+F-bcad56a81badf709,TheilSenRegressor,2,2023 2025,The spatial median reached 750 iterations without convergence.
+F-5aaf01eadce29ef3,TheilSenRegressor,1,2023,The spatial median reached 750 iterations without convergence.
+F-cd83363c3753dbfb,TheilSenRegressor,1,2025,The spatial median reached 750 iterations without convergence.
+F-bc73cc182003049f,TheilSenRegressor,1,2023,The spatial median reached 750 iterations without convergence.
+F-ce1ce3e1febecf76,TheilSenRegressor,1,2025,The spatial median reached 750 iterations without convergence.
+F-d9dee7fdd6c2702e,TheilSenRegressor,1,2025,The spatial median reached 750 iterations without convergence.
+F-eb32438da45fd3ed,TheilSenRegressor,1,2025,The spatial median reached 750 iterations without convergence.
+F-f07f624614ac3598,TheilSenRegressor,1,2023,The spatial median reached 750 iterations without convergence.
+F-68b3401b1b1f2926,TheilSenRegressor,2,2023 2025,The spatial median reached 750 iterations without convergence.
+F-9cead71fba029183,TheilSenRegressor,1,2023,The spatial median reached 750 iterations without convergence.
+F-b58e4a2882152ee2,TheilSenRegressor,2,2023 2025,The spatial median reached 750 iterations without convergence.
+F-854be1152cb95bed,TheilSenRegressor,1,2023,The spatial median reached 750 iterations without convergence.
+F-50bea2078cc8f0fe,TheilSenRegressor,1,2025,The spatial median reached 750 iterations without convergence.
+F-d9b980c45e1528b2,TheilSenRegressor,1,2023,The spatial median reached 750 iterations without convergence.
+F-759b594df7fa1f21,TheilSenRegressor,1,2025,The spatial median reached 750 iterations without convergence.
+F-672807787ea37eb1,TheilSenRegressor,1,2025,The spatial median reached 750 iterations without convergence.
+F-8231e01f1f0e4dac,TheilSenRegressor,1,2025,The spatial median reached 750 iterations without convergence.
+F-2fe09fa8200a344e,TheilSenRegressor,1,2024,The spatial median reached 750 iterations without convergence.
+F-e296db1878e0a5c2,TheilSenRegressor,1,2024,The spatial median reached 750 iterations without convergence.
+F-28a68d08742e592d,TheilSenRegressor,1,2024,The spatial median reached 750 iterations without convergence.
+F-1071bd875e6b658c,TheilSenRegressor,1,2024,The spatial median reached 750 iterations without convergence.
+F-0f0a36fd892a1ee1,TheilSenRegressor,1,2024,The spatial median reached 750 iterations without convergence.
+F-7c996cf02084fc5e,TheilSenRegressor,1,2024,The spatial median reached 750 iterations without convergence.
+F-b352cc71e7d25224,TheilSenRegressor,1,2024,The spatial median reached 750 iterations without convergence.
+F-2b7825b246f87123,TheilSenRegressor,1,2024,The spatial median reached 750 iterations without convergence.
