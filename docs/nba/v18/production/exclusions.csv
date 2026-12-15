@@ -1,0 +1,13 @@
+configuration_id,family,failed_origins,successful_origins,reason,action
+C-2c48c651b859c85cd4,TheilSenRegressor,"[2022,2024]",2,Spatial median reached the iteration limit before convergence.,Excluded from every ranking. Retest convergence on training folds in a separate registered revision.
+C-d9f91624ac2ce0575b,TheilSenRegressor,"[2023,2024]",2,Spatial median reached the iteration limit before convergence.,Excluded from every ranking. Retest convergence on training folds in a separate registered revision.
+C-c7707629d50c49373c,TheilSenRegressor,"[2023,2024]",2,Spatial median reached the iteration limit before convergence.,Excluded from every ranking. Retest convergence on training folds in a separate registered revision.
+C-ede0583d66439cc477,TheilSenRegressor,[2022],3,Spatial median reached the iteration limit before convergence.,Excluded from every ranking. Retest convergence on training folds in a separate registered revision.
+C-b222a123bf5f5e68dd,TheilSenRegressor,"[2022,2025]",2,Spatial median reached the iteration limit before convergence.,Excluded from every ranking. Retest convergence on training folds in a separate registered revision.
+C-742e9030b2179eddc3,TheilSenRegressor,[2022],3,Spatial median reached the iteration limit before convergence.,Excluded from every ranking. Retest convergence on training folds in a separate registered revision.
+C-03e1e0f6bb857e9953,TheilSenRegressor,[2025],3,Spatial median reached the iteration limit before convergence.,Excluded from every ranking. Retest convergence on training folds in a separate registered revision.
+C-5f7610a205c6cba4c7,TheilSenRegressor,[2025],3,Spatial median reached the iteration limit before convergence.,Excluded from every ranking. Retest convergence on training folds in a separate registered revision.
+C-0bfd206f4008ee0fda,TheilSenRegressor,[2022],3,Spatial median reached the iteration limit before convergence.,Excluded from every ranking. Retest convergence on training folds in a separate registered revision.
+C-d0db572b105d5cb1f8,TheilSenRegressor,[2022],3,Spatial median reached the iteration limit before convergence.,Excluded from every ranking. Retest convergence on training folds in a separate registered revision.
+C-8046575c7ccaeb3274,TheilSenRegressor,[2023],3,Spatial median reached the iteration limit before convergence.,Excluded from every ranking. Retest convergence on training folds in a separate registered revision.
+C-94d2c93815c9f289ac,TheilSenRegressor,[2024],3,Spatial median reached the iteration limit before convergence.,Excluded from every ranking. Retest convergence on training folds in a separate registered revision.

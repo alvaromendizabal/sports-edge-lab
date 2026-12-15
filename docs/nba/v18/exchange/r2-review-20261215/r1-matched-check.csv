@@ -1,0 +1,3 @@
+edition,season,venue,market,cutoff,model,family,official,graded,ungraded,direct,fallback,model_correct,control_correct,both_right,model_only,control_only,both_wrong,change_pp,lower95_pp,upper95_pp,permutation_p,shortfall_75
+R1 screen,2025-26,kalshi,spread,T5M,B-9136f05be46ba1eefd,TheilSenRegressor,1322,1230,92,1230,0,632,620,371,261,249,349,0.97561,-2.6019811159117503,4.790775038339034,0.69,291
+R1 screen,2025-26,kalshi,total,T5M,B-a1ef83b1fc1191e5c7,RANSACRegressor,1322,1241,81,1241,0,660,659,406,254,253,328,0.08058,-3.268049929431603,3.5475045049513123,0.28,271

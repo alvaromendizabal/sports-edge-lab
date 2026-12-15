@@ -1,0 +1,34 @@
+{
+  "reviewed_utc": "2026-12-15T18:05:12Z",
+  "revision": "7b316713ab2dd85c4d2268b57dbb25e417a8ae2e",
+  "previous_review_revision": "beef196233f237575984fc024fea199c2594f652",
+  "public_source_count": 43,
+  "public_readback": "Every file matched its pinned Git blob. Both available exchange indexes matched each referenced event file by SHA-256.",
+  "legacy_rows": 266,
+  "legacy_new_rows": 0,
+  "catalog_rows": 10,
+  "new_catalog_rows": 0,
+  "available_indices": 2,
+  "verified_events": 12,
+  "nba_indexed_events": 4,
+  "nfl_indexed_events": 8,
+  "changed_indices_since_r1": [
+    "nba"
+  ],
+  "missing_indices": [
+    "fbs",
+    "ncaam",
+    "ncaaw"
+  ],
+  "prior_event_state_advanced": false,
+  "production_promotions": 0,
+  "new_model_fits": 0,
+  "scope": "Training, validation and coverage only. Excludes all test and replay results from design. Recommendations require local studies and a separate verification of private receipts.",
+  "previous_screen_data_sha256": "6370c37712097cb5dc7cbff12e2346631e391bc6c04df0e14b63ea3e7f09fd8b",
+  "full_search_validation_frozen": "2026-12-15T11:30:46.533133+00:00",
+  "validation_questions_hashes_matched": 120,
+  "supported_validation_panels": 43,
+  "prior_selection_exposed": true,
+  "bootstrap_draws": 4999,
+  "independent_issues_added": 0
+}

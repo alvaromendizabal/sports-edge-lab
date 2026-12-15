@@ -1,0 +1,121 @@
+{
+  "sport": "NBA",
+  "version": "V18 R1",
+  "phase": "verified production archive",
+  "training_start_years": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "validation_start_year": 2025,
+  "frozen_utc": "2026-12-15T11:30:46.533133+00:00",
+  "forward_grades": 0,
+  "fit": {
+    "total": 540144,
+    "new": 540132,
+    "reused": 0,
+    "done": 540132,
+    "failed": 12,
+    "reused_failed": 0,
+    "deferred": 0,
+    "origin_ok": 2160560,
+    "origin_failed": 16,
+    "workers": 42
+  },
+  "ensembles": {
+    "members": 33,
+    "new": 136,
+    "new_meta_fits": 816,
+    "removals": 132,
+    "reused": 0,
+    "rules": 4,
+    "total": 136
+  },
+  "procedures": 540268,
+  "validation_policy_rows": 78338860,
+  "validation_individual_evaluations": 66443779444,
+  "ablations": 784740,
+  "training_price_counts": {
+    "expected": 774480,
+    "timely": 19347,
+    "late_only": 21143,
+    "exact": 280,
+    "earlier": 19067,
+    "missing": 733990
+  },
+  "cohorts": {
+    "validation": {
+      "official_games_x_120": 158640,
+      "priced": 36702,
+      "ranked_panels": 43,
+      "priced_panels": 43,
+      "model_graded": 36702,
+      "priced_no_model": 0,
+      "late_only": 39218,
+      "missing": 82720,
+      "exact": 13595,
+      "earlier": 23107
+    },
+    "replay_370": {
+      "official_games_x_120": 44400,
+      "priced": 8527,
+      "ranked_panels": 22,
+      "priced_panels": 30,
+      "model_graded": 6851,
+      "priced_no_model": 1676,
+      "earlier": 4658,
+      "exact": 3869,
+      "late_only": 2141,
+      "hold": 204,
+      "missing": 33528
+    },
+    "added_11": {
+      "official_games_x_120": 1320,
+      "priced": 174,
+      "ranked_panels": 18,
+      "priced_panels": 24,
+      "model_graded": 162,
+      "priced_no_model": 12,
+      "missing": 1080,
+      "earlier": 174,
+      "late_only": 66
+    }
+  },
+  "training_fold_targets": [
+    2022,
+    2023,
+    2024
+  ],
+  "rows": {
+    "source-coverage": 1200,
+    "training-prices": 600,
+    "ungraded": 614,
+    "exclusions": 12,
+    "algorithm-counts": 33,
+    "panels": 360,
+    "delegate-seats": 136362,
+    "family-seats": 1419,
+    "algorithm-leaders": 1591,
+    "price-variants": 145,
+    "shuffle-check": 43,
+    "ensemble-omissions": 19140,
+    "feature-removals": 47850,
+    "turnout": 83,
+    "ballot-counts": 43715,
+    "vote-contribution": 8217,
+    "top-five": 415,
+    "reliability": 2426,
+    "votes": 249,
+    "paired-comparisons": 1245,
+    "disagreements": 5561,
+    "by-month": 414,
+    "by-phase": 225,
+    "available-clocks": 30,
+    "cutoff-support": 36,
+    "family-stability": 222,
+    "intersections": 250,
+    "fixed-five-shuffle": 43
+  }
+}

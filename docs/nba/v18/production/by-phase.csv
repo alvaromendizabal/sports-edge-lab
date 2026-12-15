@@ -1,0 +1,226 @@
+cohort,venue,market,cutoff,official,segment,n,control_correct,model_1_correct,model_2_correct,model_3_correct,model_4_correct,model_5_correct,family_correct,family_fallback,popular_correct,popular_fallback,weighted_correct,weighted_fallback,prior_model_1_correct,prior_model_2_correct,prior_model_3_correct,prior_model_4_correct,prior_model_5_correct,prior_family_correct,prior_popular_correct,prior_weighted_correct
+validation,kalshi,winner,T30M,1322,Play-In,4,3,3,3,3,2,1,2,0,2,0,2,0,3,3,3,2,3,2,2,2
+validation,kalshi,winner,T30M,1322,Playoffs,41,25,27,27,25,28,26,26,0,25,0,26,0,25,24,27,24,24,25,23,25
+validation,kalshi,winner,T30M,1322,Regular season,1108,757,780,779,779,776,778,756,1,760,0,756,0,767,761,755,757,756,751,747,751
+validation,kalshi,winner,T15M,1322,Play-In,4,3,3,3,3,1,3,2,0,2,0,2,0,3,3,3,3,2,2,2,2
+validation,kalshi,winner,T15M,1322,Playoffs,41,25,26,26,26,26,26,25,0,24,0,25,0,24,24,27,24,25,24,24,24
+validation,kalshi,winner,T15M,1322,Regular season,1110,760,781,780,780,782,780,761,1,764,0,763,0,770,764,760,763,761,754,752,755
+validation,kalshi,winner,T10M,1322,Play-In,4,3,3,3,3,3,3,2,0,2,0,2,0,3,3,3,3,2,2,2,2
+validation,kalshi,winner,T10M,1322,Playoffs,41,25,26,26,26,26,26,24,0,24,0,24,0,24,24,24,24,25,24,24,24
+validation,kalshi,winner,T10M,1322,Regular season,1110,764,783,782,782,781,781,763,2,766,0,763,0,770,769,765,763,762,755,756,756
+validation,kalshi,winner,T5M,1322,Play-In,4,3,3,3,2,2,2,2,0,2,0,2,0,3,3,3,3,3,2,2,2
+validation,kalshi,winner,T5M,1322,Playoffs,41,25,26,26,26,26,26,24,0,24,0,25,0,24,24,24,24,27,25,24,25
+validation,kalshi,winner,T5M,1322,Regular season,1110,763,781,781,782,782,781,760,1,766,0,764,0,767,766,765,765,756,755,752,756
+validation,kalshi,spread,T2D,1322,Playoffs,2,0,2,2,1,2,1,1,0,1,0,0,2,2,1,1,2,1,1,1,2
+validation,kalshi,spread,T2D,1322,Regular season,2,1,2,1,2,1,2,1,0,1,0,1,2,1,2,1,0,1,1,1,1
+validation,kalshi,spread,T1D,1322,Playoffs,26,6,15,16,15,16,15,12,0,11,0,14,0,13,12,11,11,12,9,8,10
+validation,kalshi,spread,T1D,1322,Regular season,17,10,14,13,14,13,14,11,0,11,0,11,0,12,13,13,13,12,11,11,11
+validation,kalshi,spread,T2H,1322,Playoffs,42,10,20,19,23,20,23,17,0,18,0,19,0,21,20,21,18,21,16,16,21
+validation,kalshi,spread,T2H,1322,Regular season,312,165,174,174,167,170,166,153,1,153,0,164,0,157,155,153,156,152,150,150,157
+validation,kalshi,spread,T1H,1322,Playoffs,46,12,21,20,27,27,25,18,0,18,0,19,0,21,20,21,21,19,16,17,12
+validation,kalshi,spread,T1H,1322,Regular season,410,214,230,230,219,219,221,196,0,196,0,203,5,202,202,200,200,201,191,197,214
+validation,kalshi,spread,T45M,1322,Playoffs,46,13,21,20,27,27,25,20,0,19,0,20,0,21,21,21,19,19,16,16,13
+validation,kalshi,spread,T45M,1322,Regular season,438,228,242,242,232,232,234,224,1,224,0,221,0,220,218,218,220,220,212,214,228
+validation,kalshi,spread,T30M,1322,NBA Cup final · separate standings,1,1,1,0,1,1,1,1,0,1,0,1,0,1,1,0,1,0,1,1,1
+validation,kalshi,spread,T30M,1322,Play-In,3,2,2,2,1,2,2,1,0,1,0,1,0,1,2,1,2,2,1,1,1
+validation,kalshi,spread,T30M,1322,Playoffs,67,28,37,35,35,36,37,33,0,33,0,33,0,38,31,34,35,34,33,33,31
+validation,kalshi,spread,T30M,1322,Regular season,1142,580,610,612,612,610,608,581,4,582,1,579,0,588,593,587,583,585,578,580,575
+validation,kalshi,spread,T15M,1322,NBA Cup final · separate standings,1,1,1,0,1,1,0,1,0,1,0,1,0,0,1,1,1,1,1,1,1
+validation,kalshi,spread,T15M,1322,Play-In,3,3,3,3,3,3,3,2,0,2,0,2,0,3,3,3,3,3,1,1,3
+validation,kalshi,spread,T15M,1322,Playoffs,68,27,37,37,39,40,37,34,0,34,0,34,0,35,35,36,36,36,34,34,34
+validation,kalshi,spread,T15M,1322,Regular season,1153,600,622,622,619,617,620,591,0,592,0,596,0,600,595,593,593,593,582,580,588
+validation,kalshi,spread,T10M,1322,NBA Cup final · separate standings,1,1,0,1,1,0,1,1,0,1,0,1,0,0,1,1,1,1,1,1,1
+validation,kalshi,spread,T10M,1322,Play-In,3,3,3,3,2,3,2,2,1,2,0,2,0,3,2,2,3,3,1,1,3
+validation,kalshi,spread,T10M,1322,Playoffs,68,24,35,30,31,35,38,33,0,33,0,33,0,34,37,37,35,32,32,32,34
+validation,kalshi,spread,T10M,1322,Regular season,1154,581,613,616,616,612,608,579,2,577,1,579,0,587,583,582,582,584,571,568,579
+validation,kalshi,spread,T5M,1322,NBA Cup final · separate standings,1,0,0,0,0,0,0,1,0,1,0,1,0,1,1,0,1,1,1,1,1
+validation,kalshi,spread,T5M,1322,Play-In,3,3,2,2,3,3,3,2,0,2,0,2,0,3,3,3,2,2,1,1,3
+validation,kalshi,spread,T5M,1322,Playoffs,68,22,37,37,35,36,36,32,0,32,0,31,0,34,34,34,36,36,31,31,32
+validation,kalshi,spread,T5M,1322,Regular season,1158,595,614,614,615,613,612,580,0,585,0,589,0,594,593,589,584,582,572,572,592
+validation,kalshi,total,T2D,1322,Playoffs,5,2,5,4,4,4,5,4,0,4,0,4,0,3,3,3,2,2,3,3,3
+validation,kalshi,total,T2D,1322,Regular season,2,2,1,2,2,2,1,2,0,2,0,2,0,2,1,1,1,1,1,1,1
+validation,kalshi,total,T1D,1322,Playoffs,30,15,23,22,22,22,23,20,0,20,0,20,0,18,22,19,21,21,18,18,18
+validation,kalshi,total,T1D,1322,Regular season,23,14,14,15,15,15,14,13,0,13,0,13,0,14,10,12,10,10,10,11,10
+validation,kalshi,total,T2H,1322,Playoffs,46,24,30,32,27,30,29,28,0,28,0,28,0,28,28,28,28,28,27,27,27
+validation,kalshi,total,T2H,1322,Regular season,338,192,191,187,192,189,190,182,1,183,0,183,0,184,183,183,182,182,181,179,179
+validation,kalshi,total,T1H,1322,Playoffs,50,26,35,35,31,29,33,29,0,29,0,29,0,29,29,29,26,29,28,29,28
+validation,kalshi,total,T1H,1322,Regular season,445,241,242,242,246,248,244,235,0,237,0,235,0,236,235,235,238,235,235,236,234
+validation,kalshi,total,T45M,1322,Playoffs,50,25,30,28,35,35,30,29,0,29,0,29,0,26,29,29,29,29,27,28,28
+validation,kalshi,total,T45M,1322,Regular season,475,255,264,265,258,257,262,256,2,254,0,258,0,254,251,250,250,250,252,248,251
+validation,kalshi,total,T30M,1322,NBA Cup final · separate standings,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+validation,kalshi,total,T30M,1322,Play-In,3,2,0,0,0,0,1,1,0,1,0,1,0,1,1,1,1,2,1,1,1
+validation,kalshi,total,T30M,1322,Playoffs,69,36,40,40,40,40,41,41,0,41,0,40,0,41,42,43,43,43,39,39,39
+validation,kalshi,total,T30M,1322,Regular season,1143,613,638,636,633,632,629,622,2,621,0,623,0,618,617,616,615,614,606,604,606
+validation,kalshi,total,T15M,1322,NBA Cup final · separate standings,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+validation,kalshi,total,T15M,1322,Play-In,3,1,1,2,2,2,1,1,0,1,0,1,0,1,1,1,1,1,1,1,1
+validation,kalshi,total,T15M,1322,Playoffs,70,38,43,41,43,43,47,40,0,41,0,40,0,42,42,41,42,41,39,39,40
+validation,kalshi,total,T15M,1322,Regular season,1160,637,639,640,638,637,633,632,1,627,0,631,0,625,624,624,622,623,622,622,622
+validation,kalshi,total,T10M,1322,NBA Cup final · separate standings,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+validation,kalshi,total,T10M,1322,Play-In,3,1,1,1,1,1,1,1,0,1,0,1,0,1,1,1,1,1,1,1,1
+validation,kalshi,total,T10M,1322,Playoffs,70,40,39,43,42,45,44,41,0,41,0,40,0,44,44,41,41,42,41,40,41
+validation,kalshi,total,T10M,1322,Regular season,1162,629,640,634,635,632,633,625,0,625,0,626,0,617,617,618,618,616,609,615,610
+validation,kalshi,total,T5M,1322,NBA Cup final · separate standings,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+validation,kalshi,total,T5M,1322,Play-In,3,1,1,2,2,1,1,1,0,1,0,1,0,1,1,1,1,1,1,1,1
+validation,kalshi,total,T5M,1322,Playoffs,70,39,43,45,45,41,40,40,0,41,0,40,0,43,43,43,41,43,41,40,41
+validation,kalshi,total,T5M,1322,Regular season,1167,618,633,629,628,633,634,617,3,622,0,619,0,616,614,613,614,612,598,600,600
+validation,draftkings,winner,T2H,1322,Play-In,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+validation,draftkings,winner,T2H,1322,Playoffs,24,16,16,16,17,17,17,17,0,17,0,17,0,17,16,16,17,18,16,16,16
+validation,draftkings,winner,T2H,1322,Regular season,569,383,402,401,398,398,397,384,0,385,0,385,0,387,387,383,381,380,380,381,381
+validation,draftkings,winner,T1H,1322,NBA Cup final · separate standings,1,1,1,1,1,1,1,1,0,1,0,1,0,1,1,1,1,1,1,1,1
+validation,draftkings,winner,T1H,1322,Play-In,5,2,3,3,3,3,3,2,0,2,0,2,0,2,2,4,3,2,2,2,2
+validation,draftkings,winner,T1H,1322,Playoffs,33,20,20,19,20,19,19,20,1,20,0,19,0,19,19,20,22,20,18,18,18
+validation,draftkings,winner,T1H,1322,Regular season,925,641,666,663,662,662,661,641,0,641,0,641,0,646,645,639,638,640,631,632,632
+validation,draftkings,winner,T45M,1322,NBA Cup final · separate standings,1,1,1,1,1,1,1,1,0,1,0,1,0,1,1,1,1,1,1,1,1
+validation,draftkings,winner,T45M,1322,Play-In,5,2,3,3,3,2,3,2,0,2,0,2,0,2,4,2,3,3,2,2,2
+validation,draftkings,winner,T45M,1322,Playoffs,33,20,20,19,19,19,20,19,0,20,0,19,0,19,20,20,19,22,18,18,18
+validation,draftkings,winner,T45M,1322,Regular season,925,641,662,661,661,661,658,641,1,641,0,641,0,646,639,639,639,636,631,631,631
+validation,draftkings,winner,T30M,1322,NBA Cup final · separate standings,1,1,1,1,1,1,1,1,0,1,0,1,0,1,1,1,1,1,1,1,1
+validation,draftkings,winner,T30M,1322,Play-In,5,2,3,3,3,2,3,2,0,2,0,2,0,2,4,2,3,3,2,2,2
+validation,draftkings,winner,T30M,1322,Playoffs,33,20,20,19,19,19,20,19,0,20,0,19,0,19,20,20,19,22,18,18,18
+validation,draftkings,winner,T30M,1322,Regular season,925,641,662,661,661,661,658,641,1,641,0,641,0,646,639,639,639,636,631,631,631
+validation,draftkings,winner,T15M,1322,NBA Cup final · separate standings,1,1,1,1,1,1,0,1,0,1,0,1,0,1,1,1,1,1,1,1,1
+validation,draftkings,winner,T15M,1322,Play-In,5,2,3,3,3,2,3,2,0,2,0,2,0,2,2,3,4,3,2,2,2
+validation,draftkings,winner,T15M,1322,Playoffs,34,21,21,20,20,20,22,20,0,20,0,20,0,20,21,20,21,23,19,19,19
+validation,draftkings,winner,T15M,1322,Regular season,936,649,670,668,668,668,666,648,1,649,0,648,0,651,647,647,644,643,639,639,639
+validation,draftkings,winner,T10M,1322,NBA Cup final · separate standings,1,1,1,1,1,1,0,1,0,1,0,1,0,1,1,1,1,1,1,1,1
+validation,draftkings,winner,T10M,1322,Play-In,5,2,3,3,3,2,3,2,0,2,0,2,0,2,2,3,4,3,2,2,2
+validation,draftkings,winner,T10M,1322,Playoffs,34,21,21,20,20,20,22,20,0,20,0,20,0,20,21,20,21,23,19,19,19
+validation,draftkings,winner,T10M,1322,Regular season,936,649,670,668,668,668,666,647,1,649,0,647,0,651,647,647,644,643,639,639,639
+validation,draftkings,winner,T5M,1322,NBA Cup final · separate standings,1,1,1,1,1,1,1,1,0,1,0,1,0,1,1,1,1,1,1,1,1
+validation,draftkings,winner,T5M,1322,Play-In,5,2,3,3,3,3,3,2,0,2,0,2,0,2,3,3,2,2,2,2,2
+validation,draftkings,winner,T5M,1322,Playoffs,70,42,44,44,43,43,41,43,0,43,0,43,0,42,42,41,41,41,40,40,40
+validation,draftkings,winner,T5M,1322,Regular season,972,677,694,694,694,694,696,676,1,676,0,676,0,675,673,674,675,674,668,665,668
+validation,draftkings,spread,T2H,1322,Play-In,1,1,1,1,1,1,1,1,0,1,0,1,0,1,1,1,1,1,1,1,1
+validation,draftkings,spread,T2H,1322,Playoffs,24,18,12,11,13,12,14,13,0,13,0,13,0,13,11,13,12,12,11,11,13
+validation,draftkings,spread,T2H,1322,Regular season,569,304,316,316,311,312,308,292,1,295,0,294,0,295,295,292,292,292,275,271,291
+validation,draftkings,spread,T1H,1322,NBA Cup final · separate standings,1,1,0,1,1,1,1,1,0,1,0,1,0,1,1,1,1,1,1,1,1
+validation,draftkings,spread,T1H,1322,Play-In,5,4,2,4,3,1,3,2,0,2,0,2,0,3,3,3,3,3,2,2,4
+validation,draftkings,spread,T1H,1322,Playoffs,33,20,18,19,18,19,22,18,0,18,0,19,0,21,21,21,21,21,18,18,18
+validation,draftkings,spread,T1H,1322,Regular season,925,483,492,487,488,488,483,468,1,462,0,461,0,464,463,462,462,461,444,448,468
+validation,draftkings,spread,T45M,1322,NBA Cup final · separate standings,1,1,0,1,1,1,1,1,0,1,0,1,0,1,1,1,0,0,1,1,1
+validation,draftkings,spread,T45M,1322,Play-In,5,4,2,4,3,2,5,2,0,2,0,3,0,3,3,3,4,2,2,2,4
+validation,draftkings,spread,T45M,1322,Playoffs,33,20,18,19,18,19,18,18,0,18,0,19,0,21,21,21,18,19,18,18,18
+validation,draftkings,spread,T45M,1322,Regular season,925,483,492,487,488,487,484,466,1,462,0,463,0,464,463,462,464,465,443,448,468
+validation,draftkings,spread,T30M,1322,NBA Cup final · separate standings,1,1,0,1,1,1,1,1,0,1,0,1,0,1,1,1,0,0,1,1,1
+validation,draftkings,spread,T30M,1322,Play-In,5,4,2,4,3,2,5,2,0,2,0,3,0,3,3,3,4,2,2,2,4
+validation,draftkings,spread,T30M,1322,Playoffs,33,20,18,19,18,19,18,18,0,18,0,19,0,21,21,21,18,19,18,18,18
+validation,draftkings,spread,T30M,1322,Regular season,925,483,492,487,488,487,484,466,1,462,0,463,0,464,463,462,464,465,443,448,468
+validation,draftkings,spread,T15M,1322,NBA Cup final · separate standings,1,1,1,0,1,1,1,1,0,1,0,1,0,1,1,1,1,1,1,1,1
+validation,draftkings,spread,T15M,1322,Play-In,5,4,4,2,3,4,4,2,0,2,0,3,0,5,3,3,3,3,2,2,4
+validation,draftkings,spread,T15M,1322,Playoffs,34,21,20,19,19,19,23,19,0,19,0,20,0,19,22,22,22,22,19,19,19
+validation,draftkings,spread,T15M,1322,Regular season,936,488,496,498,495,492,487,469,2,465,0,471,0,470,468,468,468,467,449,451,471
+validation,draftkings,spread,T10M,1322,NBA Cup final · separate standings,1,1,1,0,1,1,1,1,0,1,0,1,0,1,1,1,1,1,1,1,1
+validation,draftkings,spread,T10M,1322,Play-In,5,4,4,2,3,4,4,2,0,2,0,3,0,5,3,3,3,4,2,2,4
+validation,draftkings,spread,T10M,1322,Playoffs,34,21,20,19,19,19,22,19,0,19,0,20,0,19,22,22,22,18,19,19,19
+validation,draftkings,spread,T10M,1322,Regular season,936,487,496,498,495,492,488,466,1,462,1,473,0,470,468,468,468,468,449,452,471
+validation,draftkings,spread,T5M,1322,NBA Cup final · separate standings,1,1,1,0,1,1,1,1,0,1,0,1,0,0,0,0,1,1,1,1,1
+validation,draftkings,spread,T5M,1322,Play-In,5,4,4,2,4,3,3,2,0,2,0,3,0,2,4,4,2,2,2,2,3
+validation,draftkings,spread,T5M,1322,Playoffs,70,37,33,31,38,33,36,37,0,37,0,35,0,39,32,32,36,36,36,37,39
+validation,draftkings,spread,T5M,1322,Regular season,972,494,515,518,507,513,509,483,0,486,1,484,0,491,494,493,490,489,468,472,491
+validation,draftkings,total,T2H,1322,Play-In,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,1,0
+validation,draftkings,total,T2H,1322,Playoffs,24,14,12,12,13,12,12,13,0,13,0,13,0,12,13,12,11,11,13,11,13
+validation,draftkings,total,T2H,1322,Regular season,569,303,317,317,315,316,316,313,1,314,0,315,1,307,305,302,300,300,343,345,325
+validation,draftkings,total,T1H,1322,NBA Cup final · separate standings,1,0,1,1,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+validation,draftkings,total,T1H,1322,Play-In,5,3,3,3,3,2,4,3,0,3,0,3,0,3,2,3,3,2,3,3,3
+validation,draftkings,total,T1H,1322,Playoffs,33,21,18,19,19,19,18,17,0,16,0,17,0,18,16,18,14,16,16,16,16
+validation,draftkings,total,T1H,1322,Regular season,925,474,499,498,498,499,497,491,4,493,0,492,0,487,490,486,490,489,483,480,484
+validation,draftkings,total,T45M,1322,NBA Cup final · separate standings,1,0,1,1,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+validation,draftkings,total,T45M,1322,Play-In,5,3,3,3,3,2,4,3,0,3,0,3,0,3,2,3,2,3,3,3,3
+validation,draftkings,total,T45M,1322,Playoffs,33,21,18,19,19,19,18,17,0,16,0,17,0,18,16,14,16,18,16,16,16
+validation,draftkings,total,T45M,1322,Regular season,925,474,499,498,498,499,497,492,1,495,1,493,0,487,490,490,489,485,483,480,483
+validation,draftkings,total,T30M,1322,NBA Cup final · separate standings,1,0,1,1,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+validation,draftkings,total,T30M,1322,Play-In,5,3,3,3,3,2,4,3,0,3,0,3,0,3,2,3,2,3,3,3,3
+validation,draftkings,total,T30M,1322,Playoffs,33,21,18,19,19,19,18,17,0,16,0,17,0,18,16,14,16,18,16,16,16
+validation,draftkings,total,T30M,1322,Regular season,925,474,499,498,498,499,497,492,1,495,1,493,0,487,490,490,489,485,483,480,483
+validation,draftkings,total,T15M,1322,NBA Cup final · separate standings,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+validation,draftkings,total,T15M,1322,Play-In,5,3,2,4,3,1,3,3,0,3,0,3,0,2,3,3,3,2,3,3,3
+validation,draftkings,total,T15M,1322,Playoffs,34,21,20,19,20,15,24,17,0,17,0,17,0,17,19,19,15,17,17,17,17
+validation,draftkings,total,T15M,1322,Regular season,936,472,508,505,506,511,499,504,3,494,0,504,0,499,495,494,498,497,487,492,489
+validation,draftkings,total,T10M,1322,NBA Cup final · separate standings,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+validation,draftkings,total,T10M,1322,Play-In,5,3,2,4,3,1,3,3,0,3,0,3,0,2,3,3,2,3,3,3,3
+validation,draftkings,total,T10M,1322,Playoffs,34,21,20,19,20,15,24,17,0,17,0,17,0,17,19,15,17,19,17,17,17
+validation,draftkings,total,T10M,1322,Regular season,936,471,508,505,506,511,499,503,2,495,0,503,0,499,494,498,497,494,486,491,490
+validation,draftkings,total,T5M,1322,NBA Cup final · separate standings,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+validation,draftkings,total,T5M,1322,Play-In,5,2,4,3,4,1,1,3,0,3,0,3,0,2,2,2,3,2,3,3,3
+validation,draftkings,total,T5M,1322,Playoffs,70,30,47,45,46,42,42,43,0,43,0,43,0,43,43,43,42,43,43,43,44
+validation,draftkings,total,T5M,1322,Regular season,972,483,523,525,523,530,530,513,1,512,0,513,0,518,517,516,516,516,509,507,510
+replay_370,kalshi,winner,T30M,370,Emirates NBA Cup,66,41,43,43,46,42,44,44,0,44,0,44,0,45,41,43,44,45,44,44,44
+replay_370,kalshi,winner,T30M,370,NBA Mexico City Game,1,1,1,1,1,1,1,1,0,1,0,1,0,1,1,1,1,1,1,1,1
+replay_370,kalshi,winner,T30M,370,Regular season,294,196,193,193,199,198,190,197,0,196,0,197,0,196,196,203,192,194,186,187,186
+replay_370,kalshi,winner,T15M,370,Emirates NBA Cup,66,40,43,41,41,44,40,44,0,44,0,44,0,44,42,42,42,46,43,44,43
+replay_370,kalshi,winner,T15M,370,NBA Mexico City Game,1,1,1,1,1,1,1,1,0,1,0,1,0,1,1,1,1,1,1,1,1
+replay_370,kalshi,winner,T15M,370,Regular season,294,197,194,195,194,190,197,195,0,195,0,196,0,196,194,204,193,189,186,186,186
+replay_370,kalshi,winner,T10M,370,Emirates NBA Cup,66,40,40,40,43,43,43,44,0,44,0,44,0,44,44,42,42,46,43,43,43
+replay_370,kalshi,winner,T10M,370,NBA Mexico City Game,1,1,1,1,1,1,1,1,0,1,0,1,0,1,1,1,1,1,1,1,1
+replay_370,kalshi,winner,T10M,370,Regular season,294,197,197,197,193,193,193,196,0,194,0,197,0,196,196,194,194,189,187,187,188
+replay_370,kalshi,winner,T5M,370,Emirates NBA Cup,66,41,41,41,42,42,42,44,0,44,0,44,0,44,44,44,43,42,44,44,44
+replay_370,kalshi,winner,T5M,370,NBA Mexico City Game,1,1,1,1,1,1,1,1,0,1,0,1,0,1,1,1,1,1,1,1,1
+replay_370,kalshi,winner,T5M,370,Regular season,294,197,196,197,206,205,193,196,0,195,0,197,0,195,196,197,195,204,187,188,188
+replay_370,kalshi,spread,T2D,370,Emirates NBA Cup,4,3,2,4,4,3,2,4,1,4,0,3,4,4,3,3,3,3,2,2,3
+replay_370,kalshi,spread,T2D,370,Regular season,17,10,6,8,5,6,6,7,0,7,0,10,17,5,7,7,6,8,8,8,6
+replay_370,kalshi,spread,T1D,370,Emirates NBA Cup,59,29,27,31,27,25,31,25,0,27,0,25,0,30,24,29,22,28,27,26,30
+replay_370,kalshi,spread,T1D,370,Regular season,141,81,77,76,76,72,74,73,0,71,0,72,0,74,72,73,74,73,78,75,77
+replay_370,kalshi,spread,T2H,370,Emirates NBA Cup,66,31,34,34,36,24,35,29,0,30,0,28,0,27,27,28,30,27,29,29,27
+replay_370,kalshi,spread,T2H,370,NBA Mexico City Game,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+replay_370,kalshi,spread,T2H,370,Regular season,285,163,125,129,131,157,126,160,1,158,0,156,0,147,145,160,153,146,155,157,147
+replay_370,kalshi,spread,T1H,370,Emirates NBA Cup,66,29,33,34,32,31,31,32,0,31,0,30,0,29,29,29,32,30,29,30,29
+replay_370,kalshi,spread,T1H,370,NBA Mexico City Game,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+replay_370,kalshi,spread,T1H,370,Regular season,288,154,129,132,129,125,127,159,1,158,0,152,5,154,152,153,152,157,150,152,154
+replay_370,kalshi,spread,T45M,370,Emirates NBA Cup,66,34,31,32,30,30,30,30,0,30,0,28,0,32,29,33,29,28,30,29,34
+replay_370,kalshi,spread,T45M,370,NBA Mexico City Game,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+replay_370,kalshi,spread,T45M,370,Regular season,288,151,131,131,137,133,135,160,0,156,0,149,0,156,156,158,152,159,160,160,151
+replay_370,kalshi,spread,T30M,370,Emirates NBA Cup,66,35,27,27,27,27,28,25,0,26,0,26,0,28,34,28,31,28,26,27,28
+replay_370,kalshi,spread,T30M,370,NBA Mexico City Game,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+replay_370,kalshi,spread,T30M,370,Regular season,288,148,151,155,150,158,144,156,2,155,0,155,0,155,147,159,147,146,159,158,159
+replay_370,kalshi,spread,T15M,370,Emirates NBA Cup,66,33,30,27,26,27,27,27,0,27,0,26,0,29,36,30,30,33,28,29,30
+replay_370,kalshi,spread,T15M,370,NBA Mexico City Game,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+replay_370,kalshi,spread,T15M,370,Regular season,288,155,141,153,147,147,153,154,4,151,0,150,0,145,143,153,153,146,160,160,149
+replay_370,kalshi,spread,T10M,370,Emirates NBA Cup,66,33,30,29,30,30,34,27,0,27,0,28,0,29,28,28,26,30,28,28,26
+replay_370,kalshi,spread,T10M,370,NBA Mexico City Game,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+replay_370,kalshi,spread,T10M,370,Regular season,288,156,149,153,142,151,147,154,3,151,0,153,0,145,147,147,154,153,159,158,154
+replay_370,kalshi,spread,T5M,370,Emirates NBA Cup,66,32,25,25,29,26,26,27,0,26,0,27,0,33,33,27,28,29,27,27,28
+replay_370,kalshi,spread,T5M,370,NBA Mexico City Game,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+replay_370,kalshi,spread,T5M,370,Regular season,288,141,146,147,148,143,144,154,0,150,0,152,0,140,140,142,150,151,158,154,144
+replay_370,kalshi,total,T2D,370,Emirates NBA Cup,4,1,1,2,2,2,2,2,0,3,0,1,0,2,2,2,2,2,2,2,2
+replay_370,kalshi,total,T2D,370,Regular season,16,8,6,11,7,11,11,9,0,8,0,7,0,7,7,9,6,12,10,10,10
+replay_370,kalshi,total,T1D,370,Emirates NBA Cup,59,33,27,29,28,34,27,33,0,32,0,33,0,27,30,32,34,32,34,34,35
+replay_370,kalshi,total,T1D,370,Regular season,143,77,80,72,73,77,77,77,0,77,0,76,0,79,78,85,72,77,75,75,74
+replay_370,kalshi,total,T2H,370,Emirates NBA Cup,66,39,30,36,36,31,33,40,0,41,0,39,0,37,38,36,38,38,36,37,37
+replay_370,kalshi,total,T2H,370,NBA Mexico City Game,1,0,1,1,0,1,1,1,0,1,0,1,0,1,0,0,0,0,1,1,1
+replay_370,kalshi,total,T2H,370,Regular season,285,161,156,167,155,158,163,160,0,161,1,160,0,149,153,155,155,154,155,153,157
+replay_370,kalshi,total,T1H,370,Emirates NBA Cup,66,40,31,38,38,34,35,38,0,39,0,37,0,39,36,36,44,35,35,37,35
+replay_370,kalshi,total,T1H,370,NBA Mexico City Game,1,0,0,1,1,1,1,1,0,1,0,1,0,1,0,0,1,0,1,1,1
+replay_370,kalshi,total,T1H,370,Regular season,288,165,163,157,157,157,153,160,0,160,0,160,0,152,153,154,141,157,156,156,156
+replay_370,kalshi,total,T45M,370,Emirates NBA Cup,66,32,26,30,30,30,35,29,0,29,0,29,0,42,34,31,31,33,32,33,33
+replay_370,kalshi,total,T45M,370,NBA Mexico City Game,1,0,1,0,0,0,1,1,0,1,0,1,0,1,1,0,0,0,1,1,1
+replay_370,kalshi,total,T45M,370,Regular season,288,167,157,156,155,153,152,148,2,147,0,148,0,142,144,150,148,148,148,148,147
+replay_370,kalshi,total,T30M,370,Emirates NBA Cup,66,33,35,35,35,35,32,31,0,32,0,31,0,34,33,31,32,33,33,33,33
+replay_370,kalshi,total,T30M,370,NBA Mexico City Game,1,0,1,1,1,1,0,1,0,1,0,1,0,0,1,1,1,1,1,1,1
+replay_370,kalshi,total,T30M,370,Regular season,288,169,153,153,154,154,145,147,1,145,0,147,0,144,150,149,142,148,147,151,145
+replay_370,kalshi,total,T15M,370,Emirates NBA Cup,66,36,36,37,37,36,31,32,0,32,0,32,0,33,34,31,33,31,33,33,33
+replay_370,kalshi,total,T15M,370,NBA Mexico City Game,1,0,1,1,1,1,0,1,0,1,0,1,0,1,1,1,0,1,1,1,1
+replay_370,kalshi,total,T15M,370,Regular season,288,171,154,150,156,156,150,150,0,150,0,150,0,157,156,148,149,149,153,153,148
+replay_370,kalshi,total,T10M,370,Emirates NBA Cup,66,36,28,30,30,28,28,31,0,31,0,31,0,33,33,33,33,32,32,31,32
+replay_370,kalshi,total,T10M,370,NBA Mexico City Game,1,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,1,1,1,1
+replay_370,kalshi,total,T10M,370,Regular season,288,171,147,155,152,155,154,154,0,153,0,153,0,157,157,150,150,153,152,148,149
+replay_370,kalshi,total,T5M,370,Emirates NBA Cup,66,34,32,28,28,30,30,32,0,32,0,32,0,32,33,32,34,32,32,32,32
+replay_370,kalshi,total,T5M,370,NBA Mexico City Game,1,1,1,0,0,0,0,1,0,1,0,1,0,1,1,1,0,1,1,1,1
+replay_370,kalshi,total,T5M,370,Regular season,288,161,146,133,134,139,142,143,2,141,0,141,0,148,149,151,149,153,145,144,142
+added_11,kalshi,winner,T30M,11,Regular season,2,2,2,2,2,2,2,2,0,2,0,2,0,2,2,2,2,2,2,2,2
+added_11,kalshi,winner,T15M,11,Regular season,2,2,2,2,2,2,2,2,0,2,0,2,0,2,2,2,2,2,2,2,2
+added_11,kalshi,winner,T10M,11,Regular season,2,2,2,2,2,2,2,2,0,2,0,2,0,2,2,2,2,2,2,2,2
+added_11,kalshi,winner,T5M,11,Regular season,2,2,2,2,2,2,2,2,0,2,0,2,0,2,2,2,2,2,2,2,2
+added_11,kalshi,spread,T2H,11,Regular season,11,5,7,7,9,5,9,6,0,6,0,5,0,4,4,5,4,4,6,6,4
+added_11,kalshi,spread,T1H,11,Regular season,11,5,7,7,9,9,9,6,0,6,0,10,0,4,4,4,5,4,6,6,5
+added_11,kalshi,spread,T45M,11,Regular season,11,5,7,7,9,9,9,6,0,6,0,6,0,5,4,4,4,4,6,6,5
+added_11,kalshi,spread,T30M,11,Regular season,11,5,6,7,4,5,8,6,0,5,0,5,0,4,5,6,6,6,6,6,4
+added_11,kalshi,spread,T15M,11,Regular season,11,5,6,7,6,6,7,6,0,5,0,6,0,6,5,6,6,6,6,6,4
+added_11,kalshi,spread,T10M,11,Regular season,11,5,5,6,9,5,5,6,0,6,0,5,0,6,4,4,7,6,6,6,5
+added_11,kalshi,spread,T5M,11,Regular season,11,5,6,6,5,6,6,5,1,5,0,5,0,5,5,6,4,4,6,6,6
+added_11,kalshi,total,T2H,11,Regular season,11,3,9,8,7,8,7,9,0,9,0,9,0,8,8,7,8,8,8,8,8
+added_11,kalshi,total,T1H,11,Regular season,11,3,7,7,6,8,7,9,0,8,0,9,0,8,7,7,3,8,8,8,8
+added_11,kalshi,total,T45M,11,Regular season,11,3,8,8,7,7,6,8,0,8,0,8,0,3,8,7,7,8,8,8,8
+added_11,kalshi,total,T30M,11,Regular season,11,3,9,9,9,9,9,9,0,9,0,9,0,9,9,9,9,7,8,9,8
+added_11,kalshi,total,T15M,11,Regular season,11,3,7,9,8,8,8,8,0,8,0,8,0,6,6,7,9,7,8,8,8
+added_11,kalshi,total,T10M,11,Regular season,11,3,7,7,7,7,7,7,0,7,0,7,0,6,6,9,9,9,8,9,8
+added_11,kalshi,total,T5M,11,Regular season,11,3,7,8,8,8,8,7,0,7,0,7,0,9,9,9,9,9,8,9,8

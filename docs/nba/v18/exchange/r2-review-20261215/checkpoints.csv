@@ -1,0 +1,6 @@
+sport,source_index,status,event_count,last_indexed_event,index_sha256
+nba,docs/nba/v18/exchange/index.csv,verified,4,X18-NBA-02-R1-TRAINING-HOLD,0646093c54780da0ab9bd2e7a3e17eed489f43f9f59b381a5dad40d9298289d1
+nfl,docs/nfl/v18/exchange/index.csv,verified,8,X18-NFL-02-R254-REVIEW-POINT,0046dce658eb6a7e44f8be6443504222687e0aa5fea2d6a8b02758e9e9798da9
+fbs,docs/fbs/v18/exchange/index.csv,HTTP 404 at pinned revision,,,
+ncaam,docs/ncaam/v18/exchange/index.csv,HTTP 404 at pinned revision,,,
+ncaaw,docs/ncaaw/v18/exchange/index.csv,HTTP 404 at pinned revision,,,
