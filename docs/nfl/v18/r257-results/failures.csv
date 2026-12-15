@@ -1,0 +1,6 @@
+method,held_season,failure,excluded_configurations
+ARDRegression,2022,ARD iteration ceiling reached,1
+TheilSenRegressor,2022,Theil-Sen spatial median reached 4000 iterations,1
+TheilSenRegressor,2022,Theil-Sen spatial median reached 4000 iterations,1
+TheilSenRegressor,2022,Theil-Sen spatial median reached 4000 iterations,1
+TheilSenRegressor,2023,Theil-Sen spatial median reached 4000 iterations,1

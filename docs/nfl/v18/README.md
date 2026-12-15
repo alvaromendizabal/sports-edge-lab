@@ -2,6 +2,20 @@
 
 [Live Game Center](https://nfl.janusforecast.com/) · [Full comparison](https://nfl.janusforecast.com/r254-full.html) · [Standalone HTML](r254-full.html) · [Stories](https://nfl.janusforecast.com/#tab=stories) · [Owner guide](../../../protocols/v18/nfl/owner.md) · [Short prompt](../../../protocols/v18/nfl/run.md)
 
+## R257 final comparisons and R258 training change · December 15, 2026
+
+[Switch among the top five](https://nfl.janusforecast.com/r257-full.html) · [Results and coverage](r257-results/) · [Standalone comparison](r257-results/r257-full.html) · [Algorithm leaderboard](r257-results/panel-best.csv) · [Voting results](r257-results/votes.csv)
+
+**R254 remains the default.** The R257 leader trailed it at every 2025 spread and total deadline. R257 gained one winner at the one-day deadline. No market reached 75%. These are results on the season used for selection.
+
+| Strongest R257 deadline on 2025 validation | R257 | R254 | Market | More correct for 75% |
+|---|---:|---:|---:|---:|
+| Winner, 1 day | 161/221 (72.85%) | 160/221 | 148/221 | 5 |
+| Spread, 1 day | 186/284 (65.49%) | 188/284 | 171/284 | 27 |
+| Total, 45 minutes | 169/285 (59.30%) | 174/285 | 149/285 | 45 |
+
+The 2026 replay covers 207 exposed finals. Game 208 is separate and ungraded. R258 introduces DraftKings pairs for 2020–24 training and reserves Kalshi pairs for 2025 validation and 2026 testing. The scores here predate that change.
+
 ## R257 playoff availability study · December 15, 2026
 
 [Compare all ten deadlines](https://nfl.janusforecast.com/r257.html) · [Study notes](r257/) · [Downloadable study and prior top five](r257/r257.html) · [Matched results](r257/playoff-comparisons.csv)
