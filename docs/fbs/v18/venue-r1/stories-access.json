@@ -1,0 +1,33 @@
+{
+  "approved_fbs_stories_verified": 0,
+  "cross_sport_stories_imported": false,
+  "existing_gamecenter_mutated": false,
+  "existing_offline_companion_mutated": false,
+  "gamecenter": {
+    "source_html_sha256": "aa9bed2d4360a04c2e0010585957994578eac6042c5cc205a80b047965807d0c",
+    "url": "https://cfb.janusforecast.com/"
+  },
+  "graphics_embedded": false,
+  "limitations": [
+    "No independently pinned approved FBS Stories graphics or Stories manifest is available in this task.",
+    "The saved Game Center and its offline companion remain separate, unchanged resources.",
+    "This small V18 bundle includes their access and transport manifests, not the companion graphics or its full data."
+  ],
+  "new_stories_created": 0,
+  "offline_companion": {
+    "archive": {
+      "bytes": 86438362,
+      "filename": "Janus-FBS-V193-Model-Inputs-20261214.zip",
+      "sha256": "193627f3e137140f7ef0c3b2d005c53c1f9436e8a2525550b3a20611939906e3"
+    },
+    "download_page": "https://cfb.janusforecast.com/offline/model-inputs-20261214/index.html",
+    "html_filename": "Janus-FBS-V193-Model-Inputs-20261214.html",
+    "manifest_bytes": 5568,
+    "manifest_filename": "preserved-offline-companion-manifest.json",
+    "manifest_sha256": "9cc6d5c73071af1d434de32b6b6959cf8155421a653a1ad24cd300a36126496d"
+  },
+  "schema": "janus.fbs.v18.preserved-access.v1",
+  "source_commit": "622e5172655a1cadab54da84558456bd0a0178c9",
+  "source_scope": "pinned FBS site",
+  "standalone_offline_stories": false
+}
