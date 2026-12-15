@@ -1,6 +1,8 @@
 # NFL V18 · How the model caucus votes
 
-[V18 season split and test eligibility](../seasons.md)
+[V18 season split and test eligibility](../seasons.md) · [NFL quote and clock rules](owner.md#nfl-quote-and-clock-rules)
+
+Use regular DraftKings Sportsbook pairs for 2020–2024 training. Use only matched Kalshi questions for 2025 validation and selection, then 2026 testing. Require an exact or closest earlier eligible pair by the deadline. Never use a late pair or another venue to fill a gap. Keep control fallbacks and unmet eligibility separate.
 
 **Train on 2020–21 through 2024–25. Use 2025–26 for validation only and 2026–27 for testing only. Football uses start years 2020–2024 for training, 2025 for validation and 2026 for testing. Keep postseason with its starting season.**
 
@@ -56,7 +58,7 @@ For example, the [R246 Pittsburgh–Jacksonville preview](../../../docs/nfl/v17/
 
 ## The complete game ledger
 
-Freeze the 207 official finals through December 13, 2026 as an exposed historical ledger. Keep their IDs and append each later final once. In every current-season comparison, start from the full ledger and attach each result by stable game ID. Require all game IDs exactly once within each venue, market, contract design, cutoff and timing view. Reject duplicate, missing or substituted IDs even if the counts agree. The 207-game snapshot spans 6,210 game, market and cutoff combinations, or 24,840 across the four venues before extra designs. These are repeated observations of 207 games.
+Freeze the 208 official finals through December 14, 2026 as exposed history. Preserve the December 13 snapshot of 207 and the separately appended Pittsburgh at Jacksonville final. The 208 games contribute 6,240 questions per venue and 24,960 across all four venues before additional designs. Keep their IDs and append each later final once. In every current-season comparison, start from the full ledger and attach each result by stable game ID. Require all game IDs exactly once within each venue, market, contract design, cutoff and timing view. Reject duplicate, missing or substituted IDs even if the counts agree. The 207-game snapshot spans 6,210 game, market and cutoff combinations, or 24,840 across the four venues before extra designs. These are repeated observations of 207 games.
 
 Compare the five selectable models, published leader, control, previous election and three voting rules on identical questions. Keep one row even if a participant abstained, the price was unavailable or a settlement was unresolved. Separate missing inputs from missing quotes. Preserve signed lines, offer and calculation times, turnout and the reason for every exclusion. A control fallback can cover a tie or empty election only on an eligible, verified question under the recorded replay rule. Record gaps for unsupported questions.
 
@@ -74,4 +76,4 @@ Use [the turnout audit](../../../docs/nfl/v17/r248-turnout.csv) to separate miss
 - Report correct/graded, unrounded rates for comparisons, displayed percentages, direct and fallback records, ties, empty votes, exclusions and pending outcomes. Include how often only one side of each comparison was right. Reconcile direct + tied + empty with the graded matched count. Do not count one game at ten cutoffs as ten independent games.
 - Follow [paired evaluation](../models.md). Include week-level uncertainty, adjustment for multiple comparisons, shuffled controls and the results after omitting each family in turn. Keep public summaries free of private model data. Preserve identities, input versions, points, question hashes and original signed receipts privately so another reader can reproduce the tally.
 - Keep validation, season-selected replay, earlier weekly locks and independently signed future decisions separate. A preview, a retrospective recalculation and an unsigned call earn zero independent grades. Before testing, require independent qualification and strict matched validation improvement over the eligible incumbent. A tie keeps that incumbent. Test scores are for reporting only. Preserve adverse results and incomplete searches in the audit.
-- Track [accuracy milestones](../accuracy-priorities.md) separately for spreads and totals at 66.9%, 70% and then the NFL goal of 75%. Report missing evidence and the gap to each goal. Winner accuracy plays no part in those milestones.
+- Track [accuracy milestones](../accuracy-priorities.md) separately for spreads and totals at 66.9%, 70% and then the NFL goal of 75%. Report missing evidence and the gap to each goal. Track 75% for winner separately. Winner accuracy plays no part in the spread and total milestones.
