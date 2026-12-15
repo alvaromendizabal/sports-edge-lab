@@ -38,9 +38,7 @@ Across all graded outright outcomes the highest record was 704/901.
 
 The preseason winner rule scored 616/816, the weekly rule scored 618/816, and Kalshi scored 620/816.
 
-**Picks · 2026-12-14 through 2026-12-21, Pacific**
-
-No FBS-involved game is scheduled for 2026-12-14.
+**Picks · 2026-12-15 through 2026-12-22, Pacific**
 
 | Game | T−15 Pacific | Winner | Spread | Total | Issue |
 |---|---|---|---|---|---|
@@ -55,6 +53,9 @@ No FBS-involved game is scheduled for 2026-12-14.
 | Texas Tech vs Miami | Dec 19, 04:15 PM PST | Miami 51.1% · quoted Dec 08 09:33:15 PST · issued Dec 08 09:33:51 PST | Texas Tech +6.5 56.8% · quoted Dec 08 09:33:15 PST · issued Dec 08 09:33:51 PST | no reported live pair; no two-sided Kalshi price with a frozen issue is available | The Odds API / Kalshi |
 | App State vs Middle Tennessee | Dec 21, 07:45 AM PST | Middle Tennessee 55.8% · quoted Dec 08 09:33:15 PST · issued Dec 08 09:33:51 PST | no reported live pair; no two-sided Kalshi price with a frozen issue is available | no reported live pair; no two-sided Kalshi price with a frozen issue is available | The Odds API / Kalshi |
 | Western Michigan vs Texas State | Dec 21, 11:15 AM PST | Western Michigan 53.7% · quoted Dec 08 09:33:15 PST · issued Dec 08 09:33:51 PST | no reported live pair; no two-sided Kalshi price with a frozen issue is available | no reported live pair; no two-sided Kalshi price with a frozen issue is available | The Odds API / Kalshi |
+| Delaware vs Miami (OH) | Dec 22, 10:15 AM PST | Miami (OH) 60.6% · quoted Dec 08 09:33:15 PST · issued Dec 08 09:33:51 PST | no reported live pair; no two-sided Kalshi price with a frozen issue is available | no reported live pair; no two-sided Kalshi price with a frozen issue is available | The Odds API / Kalshi |
+| Toledo vs Georgia Southern | Dec 22, 01:45 PM PST | Georgia Southern 51.1% · quoted Dec 08 09:33:15 PST · issued Dec 08 09:33:51 PST | no reported live pair; no two-sided Kalshi price with a frozen issue is available | no reported live pair; no two-sided Kalshi price with a frozen issue is available | The Odds API / Kalshi |
+| Arizona State vs Washington | Dec 22, 05:15 PM PST | Washington 55.8% · quoted Dec 08 09:33:15 PST · issued Dec 08 09:33:51 PST | no reported live pair; no two-sided Kalshi price with a frozen issue is available | no reported live pair; no two-sided Kalshi price with a frozen issue is available | The Odds API / Kalshi |
 
 **Six registered V160 challenger methods** · Best of six registered challengers on held-out games. The choice among the six uses 2026 validation outcomes.
 
