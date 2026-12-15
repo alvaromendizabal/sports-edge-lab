@@ -2,6 +2,24 @@
 
 [Live Game Center](https://nfl.janusforecast.com/) · [Full comparison](https://nfl.janusforecast.com/r254-full.html) · [Standalone HTML](r254-full.html) · [Stories](https://nfl.janusforecast.com/#tab=stories) · [Owner guide](../../../protocols/v18/nfl/owner.md) · [Short prompt](../../../protocols/v18/nfl/run.md)
 
+## NFL R258 results · December 15, 2026
+
+[Compare picks and models](https://nfl.janusforecast.com/r258-full.html) · [Release files](r258-results/) · [All 493 games](r258-results/official-games.csv) · [V18 source rules](../../../protocols/v18/venue-models.md)
+
+The 2025 NFL season includes 272 regular-season games and 13 postseason games. R258 trained on 2020–24 with DraftKings pairs and selected its models on Kalshi in 2025. We compare the first-ranked individual model at each deadline and show the highest 2025 accuracy for each market. The final column follows **that same model and deadline** into historical replay. No 2026 result chose a model or a deadline.
+
+| Market | Time to kickoff | 2025 Kalshi selection | Market on those questions | Additional correct for 75% | 2026 exposed replay |
+| --- | --- | --- | --- | --- | --- |
+| Winner | 45 minutes | 200/281 (71.17%) | 183/281 | 11 | 133/207 (64.25%) |
+| Spread | 2 hours | 181/284 (63.73%) | 171/284 | 32 | 105/208 (50.48%) |
+| Total | 30 minutes | 180/285 (63.16%) | 149/285 | 34 | 114/208 (54.81%) |
+
+All 208 exposed games are accounted for, including the original 207 and the Pittsburgh–Jacksonville addition. **Zero new forward grades**. 2025 selection scores come from searching many candidates. Both years are historical. Existing weekly locks, revisions, Circa and historical leaders stay separate.
+
+R258 attempted 295,151 configurations. 295,086 completed and 65 failed. Of 1,180,604 planned origin fits, 1,180,440 completed new, 0 were reused, 65 failed and 99 were blocked downstream. 0 remain pending. Each fit can produce multiple predictions.
+
+R259 separates target venues. Kalshi, DraftKings and FanDuel use their own 2025 validation pairs. **Polymarket US uses FanDuel’s 2025 election** and receives only Polymarket US prices for its 2026 test. R258 comparisons on the other venues still use the original Kalshi choices.
+
 ## R257 final comparisons and R258 training change · December 15, 2026
 
 [Switch among the top five](https://nfl.janusforecast.com/r257-full.html) · [Results and coverage](r257-results/) · [Standalone comparison](r257-results/r257-full.html) · [Algorithm leaderboard](r257-results/panel-best.csv) · [Voting results](r257-results/votes.csv)

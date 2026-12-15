@@ -1,0 +1,423 @@
+{
+  "total": 295151,
+  "done": 295086,
+  "failed": 65,
+  "planned_fits": 1180604,
+  "new_fits": 1180440,
+  "reused_fits": 0,
+  "origin_ok": 1180440,
+  "origin_failed": 65,
+  "pending_fits": 0,
+  "blocked": 99,
+  "new": 295086,
+  "reused": 0,
+  "by_market_family": {
+    "spread": {
+      "ARDRegression": [
+        3077,
+        0
+      ],
+      "AdaBoostRegressor": [
+        3078,
+        0
+      ],
+      "BernoulliNB": [
+        3109,
+        0
+      ],
+      "CatBoost": [
+        3109,
+        0
+      ],
+      "DecisionTreeRegressor": [
+        3109,
+        0
+      ],
+      "ElasticNet": [
+        3078,
+        0
+      ],
+      "ExtraTreesRegressor": [
+        3078,
+        0
+      ],
+      "GaussianNB": [
+        3109,
+        0
+      ],
+      "GaussianProcessRegressor": [
+        3109,
+        0
+      ],
+      "GradientBoostingRegressor": [
+        3078,
+        0
+      ],
+      "HistGradientBoostingRegressor": [
+        3078,
+        0
+      ],
+      "HuberRegressor": [
+        3058,
+        0
+      ],
+      "KNeighborsRegressor": [
+        3109,
+        0
+      ],
+      "LightGBM": [
+        3109,
+        0
+      ],
+      "LinearDiscriminantAnalysis": [
+        3109,
+        0
+      ],
+      "LinearRegression": [
+        3109,
+        0
+      ],
+      "LogisticRegression": [
+        3109,
+        0
+      ],
+      "MLPRegressor": [
+        3078,
+        0
+      ],
+      "NearestCentroid": [
+        3109,
+        0
+      ],
+      "OrthogonalMatchingPursuit": [
+        3078,
+        0
+      ],
+      "PLSRegression": [
+        3077,
+        0
+      ],
+      "Perceptron": [
+        3078,
+        0
+      ],
+      "PoissonRegressor": [
+        3108,
+        0
+      ],
+      "PyTorch": [
+        3109,
+        0
+      ],
+      "QuadraticDiscriminantAnalysis": [
+        3078,
+        0
+      ],
+      "QuantileRegressor": [
+        3108,
+        0
+      ],
+      "RANSACRegressor": [
+        3108,
+        0
+      ],
+      "RandomForestRegressor": [
+        3109,
+        0
+      ],
+      "Ridge": [
+        3109,
+        0
+      ],
+      "SVR": [
+        3109,
+        0
+      ],
+      "TensorFlow": [
+        3109,
+        0
+      ],
+      "TheilSenRegressor": [
+        3075,
+        33
+      ],
+      "XGBoost": [
+        3078,
+        0
+      ]
+    },
+    "total": {
+      "ARDRegression": [
+        3078,
+        0
+      ],
+      "AdaBoostRegressor": [
+        3077,
+        0
+      ],
+      "BernoulliNB": [
+        3109,
+        0
+      ],
+      "CatBoost": [
+        3109,
+        0
+      ],
+      "DecisionTreeRegressor": [
+        3108,
+        0
+      ],
+      "ElasticNet": [
+        3109,
+        0
+      ],
+      "ExtraTreesRegressor": [
+        3058,
+        0
+      ],
+      "GaussianNB": [
+        3109,
+        0
+      ],
+      "GaussianProcessRegressor": [
+        3109,
+        0
+      ],
+      "GradientBoostingRegressor": [
+        3077,
+        0
+      ],
+      "HistGradientBoostingRegressor": [
+        3078,
+        0
+      ],
+      "HuberRegressor": [
+        3078,
+        0
+      ],
+      "KNeighborsRegressor": [
+        3109,
+        0
+      ],
+      "LightGBM": [
+        3078,
+        0
+      ],
+      "LinearDiscriminantAnalysis": [
+        3109,
+        0
+      ],
+      "LinearRegression": [
+        3109,
+        0
+      ],
+      "LogisticRegression": [
+        3109,
+        0
+      ],
+      "MLPRegressor": [
+        3078,
+        0
+      ],
+      "NearestCentroid": [
+        3109,
+        0
+      ],
+      "OrthogonalMatchingPursuit": [
+        3078,
+        0
+      ],
+      "PLSRegression": [
+        3078,
+        0
+      ],
+      "Perceptron": [
+        3078,
+        0
+      ],
+      "PoissonRegressor": [
+        3108,
+        0
+      ],
+      "PyTorch": [
+        3109,
+        0
+      ],
+      "QuadraticDiscriminantAnalysis": [
+        3109,
+        0
+      ],
+      "QuantileRegressor": [
+        3108,
+        0
+      ],
+      "RANSACRegressor": [
+        3109,
+        0
+      ],
+      "RandomForestRegressor": [
+        3108,
+        0
+      ],
+      "Ridge": [
+        3109,
+        0
+      ],
+      "SVR": [
+        3078,
+        0
+      ],
+      "TensorFlow": [
+        3109,
+        0
+      ],
+      "TheilSenRegressor": [
+        3109,
+        0
+      ],
+      "XGBoost": [
+        3078,
+        0
+      ]
+    },
+    "winner": {
+      "ARDRegression": [
+        2758,
+        0
+      ],
+      "AdaBoostRegressor": [
+        2759,
+        0
+      ],
+      "BernoulliNB": [
+        2759,
+        0
+      ],
+      "CatBoost": [
+        2759,
+        0
+      ],
+      "DecisionTreeRegressor": [
+        2759,
+        0
+      ],
+      "ElasticNet": [
+        2758,
+        0
+      ],
+      "ExtraTreesRegressor": [
+        2759,
+        0
+      ],
+      "GaussianNB": [
+        2728,
+        0
+      ],
+      "GaussianProcessRegressor": [
+        2759,
+        0
+      ],
+      "GradientBoostingRegressor": [
+        2759,
+        0
+      ],
+      "HistGradientBoostingRegressor": [
+        2759,
+        0
+      ],
+      "HuberRegressor": [
+        2759,
+        0
+      ],
+      "KNeighborsRegressor": [
+        2759,
+        0
+      ],
+      "LightGBM": [
+        2759,
+        0
+      ],
+      "LinearDiscriminantAnalysis": [
+        2728,
+        0
+      ],
+      "LinearRegression": [
+        2758,
+        0
+      ],
+      "LogisticRegression": [
+        2688,
+        0
+      ],
+      "MLPRegressor": [
+        2759,
+        0
+      ],
+      "NearestCentroid": [
+        2759,
+        0
+      ],
+      "OrthogonalMatchingPursuit": [
+        2758,
+        0
+      ],
+      "PLSRegression": [
+        2758,
+        0
+      ],
+      "Perceptron": [
+        2759,
+        0
+      ],
+      "PoissonRegressor": [
+        2728,
+        0
+      ],
+      "PyTorch": [
+        2759,
+        0
+      ],
+      "QuadraticDiscriminantAnalysis": [
+        2759,
+        0
+      ],
+      "QuantileRegressor": [
+        2759,
+        0
+      ],
+      "RANSACRegressor": [
+        2759,
+        0
+      ],
+      "RandomForestRegressor": [
+        2728,
+        0
+      ],
+      "Ridge": [
+        2727,
+        0
+      ],
+      "SVR": [
+        2759,
+        0
+      ],
+      "TensorFlow": [
+        2759,
+        0
+      ],
+      "TheilSenRegressor": [
+        2727,
+        32
+      ],
+      "XGBoost": [
+        2759,
+        0
+      ]
+    }
+  },
+  "training": "NFL 2020\u201324",
+  "validation": "NFL 2025",
+  "replay": "NFL 2026. Previously exposed.",
+  "selection": "d620fc5de3a7a645acce8fcee79e55509fe0c488af43d152aa6b7af5bd2e511d",
+  "forward": 0
+}

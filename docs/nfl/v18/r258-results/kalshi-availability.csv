@@ -1,0 +1,125 @@
+season,game,venue,market,cutoff,reason
+2025,2025_19_LAC_NE,kalshi,winner,T5D,schedule_hold
+2025,2025_21_LA_SEA,kalshi,winner,T5D,opened after deadline
+2025,2025_21_NE_DEN,kalshi,winner,T5D,no verified menu
+2025,2025_22_SEA_NE,kalshi,winner,T5D,winner_predicate_hold
+2025,2025_19_LAC_NE,kalshi,winner,T2D,schedule_hold
+2025,2025_21_LA_SEA,kalshi,winner,T2D,"active, no prior pair"
+2025,2025_21_NE_DEN,kalshi,winner,T2D,no verified menu
+2025,2025_22_SEA_NE,kalshi,winner,T2D,winner_predicate_hold
+2025,2025_19_LAC_NE,kalshi,winner,T1D,schedule_hold
+2025,2025_21_LA_SEA,kalshi,winner,T1D,winner_predicate_hold
+2025,2025_21_NE_DEN,kalshi,winner,T1D,winner_predicate_hold
+2025,2025_22_SEA_NE,kalshi,winner,T1D,winner_predicate_hold
+2025,2025_19_LAC_NE,kalshi,winner,T2H,schedule_hold
+2025,2025_21_LA_SEA,kalshi,winner,T2H,winner_predicate_hold
+2025,2025_21_NE_DEN,kalshi,winner,T2H,winner_predicate_hold
+2025,2025_22_SEA_NE,kalshi,winner,T2H,winner_predicate_hold
+2025,2025_21_LA_SEA,kalshi,winner,T1H,winner_predicate_hold
+2025,2025_21_NE_DEN,kalshi,winner,T1H,winner_predicate_hold
+2025,2025_22_SEA_NE,kalshi,winner,T1H,winner_predicate_hold
+2025,2025_21_LA_SEA,kalshi,winner,T45M,winner_predicate_hold
+2025,2025_21_NE_DEN,kalshi,winner,T45M,winner_predicate_hold
+2025,2025_22_SEA_NE,kalshi,winner,T45M,winner_predicate_hold
+2025,2025_21_LA_SEA,kalshi,winner,T30M,winner_predicate_hold
+2025,2025_21_NE_DEN,kalshi,winner,T30M,winner_predicate_hold
+2025,2025_22_SEA_NE,kalshi,winner,T30M,winner_predicate_hold
+2025,2025_21_LA_SEA,kalshi,winner,T15M,winner_predicate_hold
+2025,2025_21_NE_DEN,kalshi,winner,T15M,winner_predicate_hold
+2025,2025_22_SEA_NE,kalshi,winner,T15M,winner_predicate_hold
+2025,2025_21_LA_SEA,kalshi,winner,T10M,winner_predicate_hold
+2025,2025_21_NE_DEN,kalshi,winner,T10M,winner_predicate_hold
+2025,2025_22_SEA_NE,kalshi,winner,T10M,winner_predicate_hold
+2025,2025_21_LA_SEA,kalshi,winner,T5M,winner_predicate_hold
+2025,2025_21_NE_DEN,kalshi,winner,T5M,winner_predicate_hold
+2025,2025_22_SEA_NE,kalshi,winner,T5M,winner_predicate_hold
+2025,2025_02_WAS_GB,kalshi,spread,T5D,opened after deadline
+2025,2025_03_MIA_BUF,kalshi,spread,T5D,"active, no prior pair"
+2025,2025_05_DAL_NYJ,kalshi,spread,T5D,opened after deadline
+2025,2025_05_DEN_PHI,kalshi,spread,T5D,opened after deadline
+2025,2025_05_DET_CIN,kalshi,spread,T5D,opened after deadline
+2025,2025_05_HOU_BAL,kalshi,spread,T5D,opened after deadline
+2025,2025_05_LV_IND,kalshi,spread,T5D,opened after deadline
+2025,2025_05_MIA_CAR,kalshi,spread,T5D,opened after deadline
+2025,2025_05_MIN_CLE,kalshi,spread,T5D,opened after deadline
+2025,2025_05_NE_BUF,kalshi,spread,T5D,"active, no prior pair"
+2025,2025_05_NYG_NO,kalshi,spread,T5D,opened after deadline
+2025,2025_05_SF_LA,kalshi,spread,T5D,opened after deadline
+2025,2025_05_TB_SEA,kalshi,spread,T5D,opened after deadline
+2025,2025_05_TEN_ARI,kalshi,spread,T5D,opened after deadline
+2025,2025_05_WAS_LAC,kalshi,spread,T5D,opened after deadline
+2025,2025_06_ARI_IND,kalshi,spread,T5D,opened after deadline
+2025,2025_06_CIN_GB,kalshi,spread,T5D,opened after deadline
+2025,2025_06_CLE_PIT,kalshi,spread,T5D,opened after deadline
+2025,2025_06_DAL_CAR,kalshi,spread,T5D,opened after deadline
+2025,2025_06_DEN_NYJ,kalshi,spread,T5D,opened after deadline
+2025,2025_06_DET_KC,kalshi,spread,T5D,opened after deadline
+2025,2025_06_LAC_MIA,kalshi,spread,T5D,opened after deadline
+2025,2025_06_LA_BAL,kalshi,spread,T5D,opened after deadline
+2025,2025_06_NE_NO,kalshi,spread,T5D,opened after deadline
+2025,2025_06_PHI_NYG,kalshi,spread,T5D,opened after deadline
+2025,2025_06_SEA_JAX,kalshi,spread,T5D,opened after deadline
+2025,2025_06_SF_TB,kalshi,spread,T5D,opened after deadline
+2025,2025_06_TEN_LV,kalshi,spread,T5D,opened after deadline
+2025,2025_07_PIT_CIN,kalshi,spread,T5D,opened after deadline
+2025,2025_08_BUF_CAR,kalshi,spread,T5D,opened after deadline
+2025,2025_08_CHI_BAL,kalshi,spread,T5D,opened after deadline
+2025,2025_08_CLE_NE,kalshi,spread,T5D,opened after deadline
+2025,2025_08_MIA_ATL,kalshi,spread,T5D,opened after deadline
+2025,2025_08_MIN_LAC,kalshi,spread,T5D,opened after deadline
+2025,2025_08_NYG_PHI,kalshi,spread,T5D,opened after deadline
+2025,2025_08_NYJ_CIN,kalshi,spread,T5D,opened after deadline
+2025,2025_08_SF_HOU,kalshi,spread,T5D,opened after deadline
+2025,2025_18_SEA_SF,kalshi,spread,T5D,opened after deadline
+2025,2025_19_LAC_NE,kalshi,spread,T5D,schedule_hold
+2025,2025_06_PHI_NYG,kalshi,spread,T2D,opened after deadline
+2025,2025_19_LAC_NE,kalshi,spread,T2D,schedule_hold
+2025,2025_19_LAC_NE,kalshi,spread,T1D,schedule_hold
+2025,2025_19_LAC_NE,kalshi,spread,T2H,schedule_hold
+2025,2025_02_WAS_GB,kalshi,total,T5D,opened after deadline
+2025,2025_05_DAL_NYJ,kalshi,total,T5D,opened after deadline
+2025,2025_05_DEN_PHI,kalshi,total,T5D,opened after deadline
+2025,2025_05_DET_CIN,kalshi,total,T5D,opened after deadline
+2025,2025_05_HOU_BAL,kalshi,total,T5D,opened after deadline
+2025,2025_05_LV_IND,kalshi,total,T5D,opened after deadline
+2025,2025_05_MIA_CAR,kalshi,total,T5D,opened after deadline
+2025,2025_05_MIN_CLE,kalshi,total,T5D,opened after deadline
+2025,2025_05_NYG_NO,kalshi,total,T5D,opened after deadline
+2025,2025_05_SF_LA,kalshi,total,T5D,opened after deadline
+2025,2025_05_TB_SEA,kalshi,total,T5D,opened after deadline
+2025,2025_05_TEN_ARI,kalshi,total,T5D,opened after deadline
+2025,2025_05_WAS_LAC,kalshi,total,T5D,opened after deadline
+2025,2025_06_ARI_IND,kalshi,total,T5D,opened after deadline
+2025,2025_06_CIN_GB,kalshi,total,T5D,opened after deadline
+2025,2025_06_CLE_PIT,kalshi,total,T5D,opened after deadline
+2025,2025_06_DAL_CAR,kalshi,total,T5D,opened after deadline
+2025,2025_06_DEN_NYJ,kalshi,total,T5D,opened after deadline
+2025,2025_06_DET_KC,kalshi,total,T5D,opened after deadline
+2025,2025_06_LAC_MIA,kalshi,total,T5D,opened after deadline
+2025,2025_06_LA_BAL,kalshi,total,T5D,opened after deadline
+2025,2025_06_NE_NO,kalshi,total,T5D,opened after deadline
+2025,2025_06_PHI_NYG,kalshi,total,T5D,opened after deadline
+2025,2025_06_SEA_JAX,kalshi,total,T5D,opened after deadline
+2025,2025_06_SF_TB,kalshi,total,T5D,opened after deadline
+2025,2025_06_TEN_LV,kalshi,total,T5D,opened after deadline
+2025,2025_07_PIT_CIN,kalshi,total,T5D,opened after deadline
+2025,2025_08_BUF_CAR,kalshi,total,T5D,opened after deadline
+2025,2025_08_CHI_BAL,kalshi,total,T5D,opened after deadline
+2025,2025_08_CLE_NE,kalshi,total,T5D,opened after deadline
+2025,2025_08_MIA_ATL,kalshi,total,T5D,opened after deadline
+2025,2025_08_MIN_LAC,kalshi,total,T5D,opened after deadline
+2025,2025_08_NYG_PHI,kalshi,total,T5D,opened after deadline
+2025,2025_08_NYJ_CIN,kalshi,total,T5D,opened after deadline
+2025,2025_08_SF_HOU,kalshi,total,T5D,opened after deadline
+2025,2025_18_DAL_NYG,kalshi,total,T5D,opened after deadline
+2025,2025_18_GB_MIN,kalshi,total,T5D,opened after deadline
+2025,2025_18_IND_HOU,kalshi,total,T5D,opened after deadline
+2025,2025_18_SEA_SF,kalshi,total,T5D,opened after deadline
+2025,2025_18_TEN_JAX,kalshi,total,T5D,opened after deadline
+2025,2025_19_LAC_NE,kalshi,total,T5D,schedule_hold
+2025,2025_06_PHI_NYG,kalshi,total,T2D,opened after deadline
+2025,2025_19_LAC_NE,kalshi,total,T2D,schedule_hold
+2025,2025_19_LAC_NE,kalshi,total,T1D,schedule_hold
+2025,2025_19_LAC_NE,kalshi,total,T2H,schedule_hold
+2026,2026_05_CHI_GB,kalshi,spread,T5D,opened after deadline
+2026,2026_05_CHI_GB,kalshi,total,T5D,opened after deadline
