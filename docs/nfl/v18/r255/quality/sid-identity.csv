@@ -1,0 +1,7 @@
+season,market,total,no_match,unconfirmed,conflict,same_sid,distinct_team_contracts,different_sids,proof_match,body_match,direct_body_match
+2025,spread,161,160,0,0,1,0,0,1,1,1
+2025,total,132,132,0,0,0,0,0,0,0,0
+2025,winner,153,144,0,0,0,3,6,5,9,5
+2026,spread,981,611,0,0,370,0,0,0,183,0
+2026,total,977,608,0,0,369,0,0,0,173,0
+2026,winner,922,574,0,0,0,348,0,0,190,0

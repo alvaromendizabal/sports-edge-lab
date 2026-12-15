@@ -1,5 +1,24 @@
 # NFL · Janus Forecast V18
 
+[Live Game Center](https://nfl.janusforecast.com/) · [Full comparison](https://nfl.janusforecast.com/r254-full.html) · [Standalone HTML](r254-full.html) · [Stories](https://nfl.janusforecast.com/#tab=stories) · [Owner guide](../../../protocols/v18/nfl/owner.md) · [Short prompt](../../../protocols/v18/nfl/run.md)
+
+## Completed R254 search and R255 qualification · December 14, 2026
+
+**Neither market reached 75% at any deadline.** Among cutoffs with all 285 validation games graded, the best spread record was 188/285 at 45, 15 and 5 minutes. The best total was 178/285 at 5 minutes. The one-day spread record was 188/284. At least 214 correct calls are required on a 285-game schedule.
+
+| 2025 selection | Validation | Market | 2026 historical replay | Market in replay |
+| --- | ---: | ---: | ---: | ---: |
+| Spread at 15 minutes | 188/285 | 166/285 | 109/207 | 103/207 |
+| Total at 5 minutes | 178/285 | 152/285 | 90/207 | 101/207 |
+
+The 207 replay games had already been reviewed. There are zero verified independent grades. The displayed leaders were selected on 2025. A separate [uncertainty analysis](r255/stability/README.md) checks all five selections and all three votes. Current forecasts, weekly decisions, flex versions, Circa and the approved Stories catalog remain under their existing labels.
+
+[Full research report and coverage](r255/README.md) · [Top five at every cutoff](production-picks.csv) · [33 algorithms](r255/full-algorithms.csv) · [Weekly lines](r255/lines/README.md) · [Inactive players](r255/injuries/README.md) · [Historical quote search](r255/prices/README.md)
+
+## Earlier studies
+
+The material below preserves prior results, including the smaller R254 screen. The completed search above supersedes that screen.
+
 [Open R254](https://nfl.janusforecast.com/r254.html) · [Standalone results](r254.html) · [Live Game Center](https://nfl.janusforecast.com/) · [Stories](https://nfl.janusforecast.com/#tab=stories) · [Owner guide](../../../protocols/v18/nfl/owner.md) · [Execution prompt](../../../protocols/v18/nfl/run.md)
 
 ## R254 · December 14
@@ -54,3 +73,4 @@ For example, at 15 minutes before kickoff the top spread selection went from 176
 These are retrospective results. They establish no independent forward record or live promotion. The study excluded player availability, injury replacements and weather. See the [Kalshi coverage rules](../../../protocols/v18/kalshi.md) and [line and price inputs](../../../protocols/v18/line-inputs.md).
 
 Download the HTML and open it locally with JavaScript enabled to use the controls offline.
+

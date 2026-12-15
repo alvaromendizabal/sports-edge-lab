@@ -1,0 +1,13 @@
+season,cohort,venue,market,cutoff,expected,preexisting_pairs,new_held_pairs,exact,earlier,later_only,source_gap,pending,unscheduled,paired_schedule_holds,original_eligible_before_settlement,selection_changed,verified_forward
+2025,validation,kalshi,all,all,8550,8465,0,6573,1892,85,0,0,0,12,8453,0,0
+2025,validation,polymarket_us,all,all,8550,0,0,0,0,0,8550,0,0,0,0,0,0
+2025,validation,draftkings,all,all,8550,0,0,0,0,0,8550,0,0,0,0,0,0
+2025,validation,fanduel,all,all,8550,0,0,0,0,0,8550,0,0,0,0,0,0
+2026,exposed207,kalshi,all,all,6210,6208,0,2857,3351,2,0,0,0,0,6208,0,0
+2026,exposed207,polymarket_us,all,all,6210,1709,0,0,1709,99,4402,0,0,0,1709,0,0
+2026,exposed207,draftkings,all,all,6210,6210,0,0,6210,0,0,0,0,0,6210,0,0
+2026,exposed207,fanduel,all,all,6210,6210,0,0,6210,0,0,0,0,0,6210,0,0
+2026,pending,kalshi,all,all,2340,36,0,0,36,0,3,1341,960,0,36,0,0
+2026,pending,polymarket_us,all,all,2340,31,0,0,31,8,0,1341,960,0,31,0,0
+2026,pending,draftkings,all,all,2340,39,0,0,39,0,0,1341,960,0,39,0,0
+2026,pending,fanduel,all,all,2340,39,0,0,39,0,0,1341,960,0,39,0,0

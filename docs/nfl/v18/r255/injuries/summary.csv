@@ -1,0 +1,241 @@
+market,basis,quote_weight,cutoff,official,graded,missing,score,counts,history,composition,quote,reason
+spread,expanded,0,T5D,13,0,13,,,,,,No on-time composition panel
+spread,expanded,0,T2D,13,0,13,,,,,,No on-time composition panel
+spread,expanded,0,T1D,13,0,13,,,,,,No on-time composition panel
+spread,expanded,0,T2H,13,0,13,,,,,,No on-time composition panel
+spread,expanded,0,T1H,13,13,0,8,8,8,7,9,
+spread,expanded,0,T45M,13,13,0,8,8,8,7,9,
+spread,expanded,0,T30M,13,13,0,8,8,8,7,9,
+spread,expanded,0,T15M,13,13,0,8,8,8,7,8,
+spread,expanded,0,T10M,13,13,0,8,8,8,7,9,
+spread,expanded,0,T5M,13,13,0,8,8,8,7,10,
+spread,expanded,0.5,T5D,13,0,13,,,,,,No on-time composition panel
+spread,expanded,0.5,T2D,13,0,13,,,,,,No on-time composition panel
+spread,expanded,0.5,T1D,13,0,13,,,,,,No on-time composition panel
+spread,expanded,0.5,T2H,13,0,13,,,,,,No on-time composition panel
+spread,expanded,0.5,T1H,13,13,0,7,7,7,7,9,
+spread,expanded,0.5,T45M,13,13,0,7,7,7,7,9,
+spread,expanded,0.5,T30M,13,13,0,7,7,7,7,9,
+spread,expanded,0.5,T15M,13,13,0,7,7,7,7,8,
+spread,expanded,0.5,T10M,13,13,0,7,7,7,7,9,
+spread,expanded,0.5,T5M,13,13,0,7,7,7,7,10,
+spread,club_only,0,T5D,13,0,13,,,,,,No on-time composition panel
+spread,club_only,0,T2D,13,0,13,,,,,,No on-time composition panel
+spread,club_only,0,T1D,13,0,13,,,,,,No on-time composition panel
+spread,club_only,0,T2H,13,0,13,,,,,,No on-time composition panel
+spread,club_only,0,T1H,13,12,1,8,8,8,7,8,
+spread,club_only,0,T45M,13,12,1,8,8,8,7,8,
+spread,club_only,0,T30M,13,12,1,8,8,8,7,8,
+spread,club_only,0,T15M,13,12,1,8,8,8,7,8,
+spread,club_only,0,T10M,13,12,1,8,8,8,7,8,
+spread,club_only,0,T5M,13,12,1,8,8,8,7,9,
+spread,club_only,0.5,T5D,13,0,13,,,,,,No on-time composition panel
+spread,club_only,0.5,T2D,13,0,13,,,,,,No on-time composition panel
+spread,club_only,0.5,T1D,13,0,13,,,,,,No on-time composition panel
+spread,club_only,0.5,T2H,13,0,13,,,,,,No on-time composition panel
+spread,club_only,0.5,T1H,13,12,1,7,7,7,7,8,
+spread,club_only,0.5,T45M,13,12,1,7,7,7,7,8,
+spread,club_only,0.5,T30M,13,12,1,7,7,7,7,8,
+spread,club_only,0.5,T15M,13,12,1,7,7,7,7,8,
+spread,club_only,0.5,T10M,13,12,1,7,7,7,7,8,
+spread,club_only,0.5,T5M,13,12,1,7,7,7,7,9,
+spread,dual_history,0,T5D,13,0,13,,,,,,No on-time composition panel
+spread,dual_history,0,T2D,13,0,13,,,,,,No on-time composition panel
+spread,dual_history,0,T1D,13,0,13,,,,,,No on-time composition panel
+spread,dual_history,0,T2H,13,0,13,,,,,,No on-time composition panel
+spread,dual_history,0,T1H,13,5,8,2,1,1,1,4,
+spread,dual_history,0,T45M,13,5,8,2,1,1,1,4,
+spread,dual_history,0,T30M,13,5,8,2,1,1,1,4,
+spread,dual_history,0,T15M,13,5,8,2,1,1,1,4,
+spread,dual_history,0,T10M,13,5,8,2,1,1,1,4,
+spread,dual_history,0,T5M,13,5,8,2,1,1,1,5,
+spread,dual_history,0.5,T5D,13,0,13,,,,,,No on-time composition panel
+spread,dual_history,0.5,T2D,13,0,13,,,,,,No on-time composition panel
+spread,dual_history,0.5,T1D,13,0,13,,,,,,No on-time composition panel
+spread,dual_history,0.5,T2H,13,0,13,,,,,,No on-time composition panel
+spread,dual_history,0.5,T1H,13,5,8,3,2,2,2,4,
+spread,dual_history,0.5,T45M,13,5,8,3,2,2,2,4,
+spread,dual_history,0.5,T30M,13,5,8,3,2,2,2,4,
+spread,dual_history,0.5,T15M,13,5,8,3,2,2,2,4,
+spread,dual_history,0.5,T10M,13,5,8,3,2,2,2,4,
+spread,dual_history,0.5,T5M,13,5,8,3,2,2,2,5,
+spread,delay15,0,T5D,13,0,13,,,,,,No on-time composition panel
+spread,delay15,0,T2D,13,0,13,,,,,,No on-time composition panel
+spread,delay15,0,T1D,13,0,13,,,,,,No on-time composition panel
+spread,delay15,0,T2H,13,0,13,,,,,,No on-time composition panel
+spread,delay15,0,T1H,13,13,0,8,8,8,7,9,
+spread,delay15,0,T45M,13,13,0,8,8,8,7,9,
+spread,delay15,0,T30M,13,13,0,8,8,8,7,9,
+spread,delay15,0,T15M,13,13,0,8,8,8,7,8,
+spread,delay15,0,T10M,13,13,0,8,8,8,7,9,
+spread,delay15,0,T5M,13,13,0,8,8,8,7,10,
+spread,delay15,0.5,T5D,13,0,13,,,,,,No on-time composition panel
+spread,delay15,0.5,T2D,13,0,13,,,,,,No on-time composition panel
+spread,delay15,0.5,T1D,13,0,13,,,,,,No on-time composition panel
+spread,delay15,0.5,T2H,13,0,13,,,,,,No on-time composition panel
+spread,delay15,0.5,T1H,13,13,0,8,7,7,7,9,
+spread,delay15,0.5,T45M,13,13,0,7,7,7,7,9,
+spread,delay15,0.5,T30M,13,13,0,7,7,7,7,9,
+spread,delay15,0.5,T15M,13,13,0,7,7,7,7,8,
+spread,delay15,0.5,T10M,13,13,0,7,7,7,7,9,
+spread,delay15,0.5,T5M,13,13,0,7,7,7,7,10,
+spread,team_swap,0,T5D,13,0,13,,,,,,No on-time composition panel
+spread,team_swap,0,T2D,13,0,13,,,,,,No on-time composition panel
+spread,team_swap,0,T1D,13,0,13,,,,,,No on-time composition panel
+spread,team_swap,0,T2H,13,0,13,,,,,,No on-time composition panel
+spread,team_swap,0,T1H,13,13,0,8,8,8,8,9,
+spread,team_swap,0,T45M,13,13,0,8,8,8,8,9,
+spread,team_swap,0,T30M,13,13,0,8,8,8,8,9,
+spread,team_swap,0,T15M,13,13,0,8,8,8,7,8,
+spread,team_swap,0,T10M,13,13,0,8,8,8,8,9,
+spread,team_swap,0,T5M,13,13,0,8,8,8,8,10,
+spread,team_swap,0.5,T5D,13,0,13,,,,,,No on-time composition panel
+spread,team_swap,0.5,T2D,13,0,13,,,,,,No on-time composition panel
+spread,team_swap,0.5,T1D,13,0,13,,,,,,No on-time composition panel
+spread,team_swap,0.5,T2H,13,0,13,,,,,,No on-time composition panel
+spread,team_swap,0.5,T1H,13,13,0,7,7,8,9,9,
+spread,team_swap,0.5,T45M,13,13,0,7,7,8,9,9,
+spread,team_swap,0.5,T30M,13,13,0,7,7,8,9,9,
+spread,team_swap,0.5,T15M,13,13,0,7,7,7,8,8,
+spread,team_swap,0.5,T10M,13,13,0,7,7,8,9,9,
+spread,team_swap,0.5,T5M,13,13,0,7,7,8,9,10,
+spread,prior_shuffle,0,T5D,13,0,13,,,,,,No on-time composition panel
+spread,prior_shuffle,0,T2D,13,0,13,,,,,,No on-time composition panel
+spread,prior_shuffle,0,T1D,13,0,13,,,,,,No on-time composition panel
+spread,prior_shuffle,0,T2H,13,0,13,,,,,,No on-time composition panel
+spread,prior_shuffle,0,T1H,13,13,0,8,8,8,7,9,
+spread,prior_shuffle,0,T45M,13,13,0,8,8,8,7,9,
+spread,prior_shuffle,0,T30M,13,13,0,8,8,8,7,9,
+spread,prior_shuffle,0,T15M,13,13,0,8,8,8,7,8,
+spread,prior_shuffle,0,T10M,13,13,0,8,8,8,7,9,
+spread,prior_shuffle,0,T5M,13,13,0,8,8,8,7,10,
+spread,prior_shuffle,0.5,T5D,13,0,13,,,,,,No on-time composition panel
+spread,prior_shuffle,0.5,T2D,13,0,13,,,,,,No on-time composition panel
+spread,prior_shuffle,0.5,T1D,13,0,13,,,,,,No on-time composition panel
+spread,prior_shuffle,0.5,T2H,13,0,13,,,,,,No on-time composition panel
+spread,prior_shuffle,0.5,T1H,13,13,0,7,7,7,7,9,
+spread,prior_shuffle,0.5,T45M,13,13,0,7,7,7,7,9,
+spread,prior_shuffle,0.5,T30M,13,13,0,7,7,7,7,9,
+spread,prior_shuffle,0.5,T15M,13,13,0,7,7,7,7,8,
+spread,prior_shuffle,0.5,T10M,13,13,0,7,7,7,7,9,
+spread,prior_shuffle,0.5,T5M,13,13,0,7,7,7,7,10,
+total,expanded,0,T5D,13,0,13,,,,,,No on-time composition panel
+total,expanded,0,T2D,13,0,13,,,,,,No on-time composition panel
+total,expanded,0,T1D,13,0,13,,,,,,No on-time composition panel
+total,expanded,0,T2H,13,0,13,,,,,,No on-time composition panel
+total,expanded,0,T1H,13,13,0,4,4,3,6,5,
+total,expanded,0,T45M,13,13,0,4,4,3,6,5,
+total,expanded,0,T30M,13,13,0,4,4,3,6,5,
+total,expanded,0,T15M,13,13,0,5,5,5,7,7,
+total,expanded,0,T10M,13,13,0,4,4,3,6,5,
+total,expanded,0,T5M,13,13,0,4,4,3,6,5,
+total,expanded,0.5,T5D,13,0,13,,,,,,No on-time composition panel
+total,expanded,0.5,T2D,13,0,13,,,,,,No on-time composition panel
+total,expanded,0.5,T1D,13,0,13,,,,,,No on-time composition panel
+total,expanded,0.5,T2H,13,0,13,,,,,,No on-time composition panel
+total,expanded,0.5,T1H,13,13,0,4,4,4,5,5,
+total,expanded,0.5,T45M,13,13,0,4,4,4,5,5,
+total,expanded,0.5,T30M,13,13,0,4,4,4,5,5,
+total,expanded,0.5,T15M,13,13,0,5,5,5,7,7,
+total,expanded,0.5,T10M,13,13,0,4,4,4,5,5,
+total,expanded,0.5,T5M,13,13,0,4,4,4,5,5,
+total,club_only,0,T5D,13,0,13,,,,,,No on-time composition panel
+total,club_only,0,T2D,13,0,13,,,,,,No on-time composition panel
+total,club_only,0,T1D,13,0,13,,,,,,No on-time composition panel
+total,club_only,0,T2H,13,0,13,,,,,,No on-time composition panel
+total,club_only,0,T1H,13,12,1,4,4,3,5,5,
+total,club_only,0,T45M,13,12,1,4,4,3,5,5,
+total,club_only,0,T30M,13,12,1,4,4,3,5,5,
+total,club_only,0,T15M,13,12,1,4,4,4,6,6,
+total,club_only,0,T10M,13,12,1,4,4,3,5,5,
+total,club_only,0,T5M,13,12,1,4,4,3,5,5,
+total,club_only,0.5,T5D,13,0,13,,,,,,No on-time composition panel
+total,club_only,0.5,T2D,13,0,13,,,,,,No on-time composition panel
+total,club_only,0.5,T1D,13,0,13,,,,,,No on-time composition panel
+total,club_only,0.5,T2H,13,0,13,,,,,,No on-time composition panel
+total,club_only,0.5,T1H,13,12,1,4,4,4,5,5,
+total,club_only,0.5,T45M,13,12,1,4,4,4,5,5,
+total,club_only,0.5,T30M,13,12,1,4,4,4,5,5,
+total,club_only,0.5,T15M,13,12,1,4,4,4,6,6,
+total,club_only,0.5,T10M,13,12,1,4,4,4,5,5,
+total,club_only,0.5,T5M,13,12,1,4,4,4,5,5,
+total,dual_history,0,T5D,13,0,13,,,,,,No on-time composition panel
+total,dual_history,0,T2D,13,0,13,,,,,,No on-time composition panel
+total,dual_history,0,T1D,13,0,13,,,,,,No on-time composition panel
+total,dual_history,0,T2H,13,0,13,,,,,,No on-time composition panel
+total,dual_history,0,T1H,13,5,8,5,5,5,5,2,
+total,dual_history,0,T45M,13,5,8,5,5,5,5,2,
+total,dual_history,0,T30M,13,5,8,5,5,5,5,2,
+total,dual_history,0,T15M,13,5,8,5,5,5,5,2,
+total,dual_history,0,T10M,13,5,8,5,5,5,5,2,
+total,dual_history,0,T5M,13,5,8,5,5,5,5,2,
+total,dual_history,0.5,T5D,13,0,13,,,,,,No on-time composition panel
+total,dual_history,0.5,T2D,13,0,13,,,,,,No on-time composition panel
+total,dual_history,0.5,T1D,13,0,13,,,,,,No on-time composition panel
+total,dual_history,0.5,T2H,13,0,13,,,,,,No on-time composition panel
+total,dual_history,0.5,T1H,13,5,8,3,3,3,3,2,
+total,dual_history,0.5,T45M,13,5,8,3,3,3,3,2,
+total,dual_history,0.5,T30M,13,5,8,3,3,3,3,2,
+total,dual_history,0.5,T15M,13,5,8,3,3,3,3,2,
+total,dual_history,0.5,T10M,13,5,8,3,3,3,3,2,
+total,dual_history,0.5,T5M,13,5,8,3,3,3,3,2,
+total,delay15,0,T5D,13,0,13,,,,,,No on-time composition panel
+total,delay15,0,T2D,13,0,13,,,,,,No on-time composition panel
+total,delay15,0,T1D,13,0,13,,,,,,No on-time composition panel
+total,delay15,0,T2H,13,0,13,,,,,,No on-time composition panel
+total,delay15,0,T1H,13,13,0,4,4,4,5,5,
+total,delay15,0,T45M,13,13,0,4,4,3,6,5,
+total,delay15,0,T30M,13,13,0,4,4,3,6,5,
+total,delay15,0,T15M,13,13,0,5,5,5,7,7,
+total,delay15,0,T10M,13,13,0,4,4,3,6,5,
+total,delay15,0,T5M,13,13,0,4,4,3,6,5,
+total,delay15,0.5,T5D,13,0,13,,,,,,No on-time composition panel
+total,delay15,0.5,T2D,13,0,13,,,,,,No on-time composition panel
+total,delay15,0.5,T1D,13,0,13,,,,,,No on-time composition panel
+total,delay15,0.5,T2H,13,0,13,,,,,,No on-time composition panel
+total,delay15,0.5,T1H,13,13,0,3,5,4,6,5,
+total,delay15,0.5,T45M,13,13,0,4,4,4,5,5,
+total,delay15,0.5,T30M,13,13,0,4,4,4,5,5,
+total,delay15,0.5,T15M,13,13,0,5,5,5,7,7,
+total,delay15,0.5,T10M,13,13,0,4,4,4,5,5,
+total,delay15,0.5,T5M,13,13,0,4,4,4,5,5,
+total,team_swap,0,T5D,13,0,13,,,,,,No on-time composition panel
+total,team_swap,0,T2D,13,0,13,,,,,,No on-time composition panel
+total,team_swap,0,T1D,13,0,13,,,,,,No on-time composition panel
+total,team_swap,0,T2H,13,0,13,,,,,,No on-time composition panel
+total,team_swap,0,T1H,13,13,0,4,4,5,3,5,
+total,team_swap,0,T45M,13,13,0,4,4,5,3,5,
+total,team_swap,0,T30M,13,13,0,4,4,5,3,5,
+total,team_swap,0,T15M,13,13,0,5,5,6,4,7,
+total,team_swap,0,T10M,13,13,0,4,4,5,3,5,
+total,team_swap,0,T5M,13,13,0,4,4,5,3,5,
+total,team_swap,0.5,T5D,13,0,13,,,,,,No on-time composition panel
+total,team_swap,0.5,T2D,13,0,13,,,,,,No on-time composition panel
+total,team_swap,0.5,T1D,13,0,13,,,,,,No on-time composition panel
+total,team_swap,0.5,T2H,13,0,13,,,,,,No on-time composition panel
+total,team_swap,0.5,T1H,13,13,0,4,4,5,4,5,
+total,team_swap,0.5,T45M,13,13,0,4,4,5,4,5,
+total,team_swap,0.5,T30M,13,13,0,4,4,5,4,5,
+total,team_swap,0.5,T15M,13,13,0,5,5,5,5,7,
+total,team_swap,0.5,T10M,13,13,0,4,4,5,4,5,
+total,team_swap,0.5,T5M,13,13,0,4,4,5,4,5,
+total,prior_shuffle,0,T5D,13,0,13,,,,,,No on-time composition panel
+total,prior_shuffle,0,T2D,13,0,13,,,,,,No on-time composition panel
+total,prior_shuffle,0,T1D,13,0,13,,,,,,No on-time composition panel
+total,prior_shuffle,0,T2H,13,0,13,,,,,,No on-time composition panel
+total,prior_shuffle,0,T1H,13,13,0,4,4,3,3,5,
+total,prior_shuffle,0,T45M,13,13,0,4,4,3,3,5,
+total,prior_shuffle,0,T30M,13,13,0,4,4,3,3,5,
+total,prior_shuffle,0,T15M,13,13,0,5,5,5,4,7,
+total,prior_shuffle,0,T10M,13,13,0,4,4,3,3,5,
+total,prior_shuffle,0,T5M,13,13,0,4,4,3,3,5,
+total,prior_shuffle,0.5,T5D,13,0,13,,,,,,No on-time composition panel
+total,prior_shuffle,0.5,T2D,13,0,13,,,,,,No on-time composition panel
+total,prior_shuffle,0.5,T1D,13,0,13,,,,,,No on-time composition panel
+total,prior_shuffle,0.5,T2H,13,0,13,,,,,,No on-time composition panel
+total,prior_shuffle,0.5,T1H,13,13,0,4,4,4,4,5,
+total,prior_shuffle,0.5,T45M,13,13,0,4,4,4,4,5,
+total,prior_shuffle,0.5,T30M,13,13,0,4,4,4,4,5,
+total,prior_shuffle,0.5,T15M,13,13,0,5,5,5,5,7,
+total,prior_shuffle,0.5,T10M,13,13,0,4,4,4,4,5,
+total,prior_shuffle,0.5,T5M,13,13,0,4,4,4,4,5,

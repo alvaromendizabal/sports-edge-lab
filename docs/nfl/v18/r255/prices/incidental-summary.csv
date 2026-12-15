@@ -1,0 +1,10 @@
+season,cohort,market,new,fresher,different_line,conflicting,same_time,same_time_differs,nearer_later,changed
+2025,validation,spread,0,0,0,0,4,0,12,0
+2025,validation,total,0,0,0,0,2,0,7,0
+2025,validation,winner,0,0,0,0,0,0,8,0
+2026,exposed207,spread,0,0,0,0,0,0,18,0
+2026,exposed207,total,0,0,0,0,1,0,13,0
+2026,exposed207,winner,0,0,0,0,0,0,20,0
+2026,pending,spread,0,2,0,0,0,0,1,0
+2026,pending,total,0,2,2,0,0,0,1,0
+2026,pending,winner,0,2,0,0,0,0,1,0

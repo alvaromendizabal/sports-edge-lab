@@ -1,0 +1,4 @@
+season,cohort,market,cutoff,targeted,main_requested,matching_event,searched_alternate,previous_source_gap,previous_later_only,exact,earlier,later_only,source_gap,improved_later,same_sid_candidate,alternate_candidate,provider_winner_needs_review,changed_elections,verified_issues
+2025,validation,all,all,85,85,70,32,0,85,0,0,85,0,0,0,0,0,0,0
+2026,exposed207,all,all,2,2,2,2,0,2,0,0,2,0,0,0,0,0,0,0
+2026,pending,all,all,3,3,3,3,3,0,0,0,0,3,0,0,0,0,0,0

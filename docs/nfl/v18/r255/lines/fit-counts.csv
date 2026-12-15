@@ -1,0 +1,67 @@
+market,method,procedures,origin_attempts,origin_ok,failed,reused,pending,preprocessing,status,detail
+spread,LogisticRegression,8,32,32,0,0,0,Standard scaling and a separate reduced-dimensionality variant,eligible,Weekly market threshold and team history. Both quoted payouts only at inference.
+spread,LinearRegression,10,40,40,0,0,0,Standard scaling and a separate reduced-dimensionality variant,eligible,Weekly market threshold and team history. Both quoted payouts only at inference.
+spread,Ridge,10,40,40,0,0,0,Standard scaling and a separate reduced-dimensionality variant,eligible,Weekly market threshold and team history. Both quoted payouts only at inference.
+spread,ElasticNet,10,40,40,0,0,0,Standard scaling and a separate reduced-dimensionality variant,eligible,Weekly market threshold and team history. Both quoted payouts only at inference.
+spread,OrthogonalMatchingPursuit,10,40,40,0,0,0,Standard scaling and a separate reduced-dimensionality variant,eligible,Weekly market threshold and team history. Both quoted payouts only at inference.
+spread,ARDRegression,10,40,40,0,0,0,Standard scaling and a separate reduced-dimensionality variant,eligible,Weekly market threshold and team history. Both quoted payouts only at inference.
+spread,PLSRegression,10,40,40,0,0,0,Standard scaling and a separate reduced-dimensionality variant,eligible,Weekly market threshold and team history. Both quoted payouts only at inference.
+spread,HuberRegressor,10,40,40,0,0,0,Standard scaling and a separate reduced-dimensionality variant,eligible,Weekly market threshold and team history. Both quoted payouts only at inference.
+spread,TheilSenRegressor,10,40,40,0,0,0,Standard scaling and a separate reduced-dimensionality variant,eligible,Weekly market threshold and team history. Both quoted payouts only at inference.
+spread,RANSACRegressor,10,40,40,0,0,0,Standard scaling and a separate reduced-dimensionality variant,eligible,Weekly market threshold and team history. Both quoted payouts only at inference.
+spread,QuantileRegressor,10,40,40,0,0,0,Standard scaling and a separate reduced-dimensionality variant,eligible,Weekly market threshold and team history. Both quoted payouts only at inference.
+spread,PoissonRegressor,10,40,40,0,0,0,Standard scaling and a separate reduced-dimensionality variant,eligible,Weekly market threshold and team history. Both quoted payouts only at inference.
+spread,DecisionTreeRegressor,10,40,40,0,0,0,Standard scaling and a separate reduced-dimensionality variant,eligible,Weekly market threshold and team history. Both quoted payouts only at inference.
+spread,RandomForestRegressor,10,40,40,0,0,0,Standard scaling and a separate reduced-dimensionality variant,eligible,Weekly market threshold and team history. Both quoted payouts only at inference.
+spread,ExtraTreesRegressor,10,40,40,0,0,0,Standard scaling and a separate reduced-dimensionality variant,eligible,Weekly market threshold and team history. Both quoted payouts only at inference.
+spread,AdaBoostRegressor,10,40,40,0,0,0,Standard scaling and a separate reduced-dimensionality variant,eligible,Weekly market threshold and team history. Both quoted payouts only at inference.
+spread,GradientBoostingRegressor,10,40,40,0,0,0,Standard scaling and a separate reduced-dimensionality variant,eligible,Weekly market threshold and team history. Both quoted payouts only at inference.
+spread,HistGradientBoostingRegressor,10,40,40,0,0,0,Standard scaling and a separate reduced-dimensionality variant,eligible,Weekly market threshold and team history. Both quoted payouts only at inference.
+spread,SVR,10,40,40,0,0,0,Standard scaling and a separate reduced-dimensionality variant,eligible,Weekly market threshold and team history. Both quoted payouts only at inference.
+spread,GaussianProcessRegressor,10,40,40,0,0,0,Standard scaling and a separate reduced-dimensionality variant,eligible,Weekly market threshold and team history. Both quoted payouts only at inference.
+spread,KNeighborsRegressor,10,40,40,0,0,0,Standard scaling and a separate reduced-dimensionality variant,eligible,Weekly market threshold and team history. Both quoted payouts only at inference.
+spread,NearestCentroid,8,32,32,0,0,0,Standard scaling and a separate reduced-dimensionality variant,eligible,Weekly market threshold and team history. Both quoted payouts only at inference.
+spread,GaussianNB,8,32,32,0,0,0,Standard scaling and a separate reduced-dimensionality variant,eligible,Weekly market threshold and team history. Both quoted payouts only at inference.
+spread,BernoulliNB,8,32,32,0,0,0,Standard scaling and a separate reduced-dimensionality variant,eligible,Weekly market threshold and team history. Both quoted payouts only at inference.
+spread,LinearDiscriminantAnalysis,8,32,32,0,0,0,Standard scaling and a separate reduced-dimensionality variant,eligible,Weekly market threshold and team history. Both quoted payouts only at inference.
+spread,QuadraticDiscriminantAnalysis,8,32,32,0,0,0,Standard scaling and a separate reduced-dimensionality variant,eligible,Weekly market threshold and team history. Both quoted payouts only at inference.
+spread,MLPRegressor,10,40,40,0,0,0,Standard scaling and a separate reduced-dimensionality variant,eligible,Weekly market threshold and team history. Both quoted payouts only at inference.
+spread,Perceptron,8,32,32,0,0,0,Standard scaling and a separate reduced-dimensionality variant,eligible,Weekly market threshold and team history. Both quoted payouts only at inference.
+spread,XGBoost,0,0,0,0,0,,,deferred,Package unavailable in the offline runtime. R254 owner study evaluated this family separately.
+spread,LightGBM,0,0,0,0,0,,,deferred,Package unavailable in the offline runtime. R254 owner study evaluated this family separately.
+spread,CatBoost,0,0,0,0,0,,,deferred,Package unavailable in the offline runtime. R254 owner study evaluated this family separately.
+spread,PyTorch,0,0,0,0,0,,,deferred,Package unavailable in the offline runtime. R254 owner study evaluated this family separately.
+spread,TensorFlow,0,0,0,0,0,,,deferred,Package unavailable in the offline runtime. R254 owner study evaluated this family separately.
+total,LogisticRegression,8,32,32,0,0,0,Standard scaling and a separate reduced-dimensionality variant,eligible,Weekly market threshold and team history. Both quoted payouts only at inference.
+total,LinearRegression,10,40,40,0,0,0,Standard scaling and a separate reduced-dimensionality variant,eligible,Weekly market threshold and team history. Both quoted payouts only at inference.
+total,Ridge,10,40,40,0,0,0,Standard scaling and a separate reduced-dimensionality variant,eligible,Weekly market threshold and team history. Both quoted payouts only at inference.
+total,ElasticNet,10,40,40,0,0,0,Standard scaling and a separate reduced-dimensionality variant,eligible,Weekly market threshold and team history. Both quoted payouts only at inference.
+total,OrthogonalMatchingPursuit,10,40,40,0,0,0,Standard scaling and a separate reduced-dimensionality variant,eligible,Weekly market threshold and team history. Both quoted payouts only at inference.
+total,ARDRegression,10,40,40,0,0,0,Standard scaling and a separate reduced-dimensionality variant,eligible,Weekly market threshold and team history. Both quoted payouts only at inference.
+total,PLSRegression,10,40,40,0,0,0,Standard scaling and a separate reduced-dimensionality variant,eligible,Weekly market threshold and team history. Both quoted payouts only at inference.
+total,HuberRegressor,10,40,40,0,0,0,Standard scaling and a separate reduced-dimensionality variant,eligible,Weekly market threshold and team history. Both quoted payouts only at inference.
+total,TheilSenRegressor,10,40,40,0,0,0,Standard scaling and a separate reduced-dimensionality variant,eligible,Weekly market threshold and team history. Both quoted payouts only at inference.
+total,RANSACRegressor,10,40,40,0,0,0,Standard scaling and a separate reduced-dimensionality variant,eligible,Weekly market threshold and team history. Both quoted payouts only at inference.
+total,QuantileRegressor,10,40,40,0,0,0,Standard scaling and a separate reduced-dimensionality variant,eligible,Weekly market threshold and team history. Both quoted payouts only at inference.
+total,PoissonRegressor,10,40,40,0,0,0,Standard scaling and a separate reduced-dimensionality variant,eligible,Weekly market threshold and team history. Both quoted payouts only at inference.
+total,DecisionTreeRegressor,10,40,40,0,0,0,Standard scaling and a separate reduced-dimensionality variant,eligible,Weekly market threshold and team history. Both quoted payouts only at inference.
+total,RandomForestRegressor,10,40,40,0,0,0,Standard scaling and a separate reduced-dimensionality variant,eligible,Weekly market threshold and team history. Both quoted payouts only at inference.
+total,ExtraTreesRegressor,10,40,40,0,0,0,Standard scaling and a separate reduced-dimensionality variant,eligible,Weekly market threshold and team history. Both quoted payouts only at inference.
+total,AdaBoostRegressor,10,40,40,0,0,0,Standard scaling and a separate reduced-dimensionality variant,eligible,Weekly market threshold and team history. Both quoted payouts only at inference.
+total,GradientBoostingRegressor,10,40,40,0,0,0,Standard scaling and a separate reduced-dimensionality variant,eligible,Weekly market threshold and team history. Both quoted payouts only at inference.
+total,HistGradientBoostingRegressor,10,40,40,0,0,0,Standard scaling and a separate reduced-dimensionality variant,eligible,Weekly market threshold and team history. Both quoted payouts only at inference.
+total,SVR,10,40,40,0,0,0,Standard scaling and a separate reduced-dimensionality variant,eligible,Weekly market threshold and team history. Both quoted payouts only at inference.
+total,GaussianProcessRegressor,10,40,40,0,0,0,Standard scaling and a separate reduced-dimensionality variant,eligible,Weekly market threshold and team history. Both quoted payouts only at inference.
+total,KNeighborsRegressor,10,40,40,0,0,0,Standard scaling and a separate reduced-dimensionality variant,eligible,Weekly market threshold and team history. Both quoted payouts only at inference.
+total,NearestCentroid,8,32,32,0,0,0,Standard scaling and a separate reduced-dimensionality variant,eligible,Weekly market threshold and team history. Both quoted payouts only at inference.
+total,GaussianNB,8,32,32,0,0,0,Standard scaling and a separate reduced-dimensionality variant,eligible,Weekly market threshold and team history. Both quoted payouts only at inference.
+total,BernoulliNB,8,32,32,0,0,0,Standard scaling and a separate reduced-dimensionality variant,eligible,Weekly market threshold and team history. Both quoted payouts only at inference.
+total,LinearDiscriminantAnalysis,8,32,32,0,0,0,Standard scaling and a separate reduced-dimensionality variant,eligible,Weekly market threshold and team history. Both quoted payouts only at inference.
+total,QuadraticDiscriminantAnalysis,8,32,32,0,0,0,Standard scaling and a separate reduced-dimensionality variant,eligible,Weekly market threshold and team history. Both quoted payouts only at inference.
+total,MLPRegressor,10,40,40,0,0,0,Standard scaling and a separate reduced-dimensionality variant,eligible,Weekly market threshold and team history. Both quoted payouts only at inference.
+total,Perceptron,8,32,32,0,0,0,Standard scaling and a separate reduced-dimensionality variant,eligible,Weekly market threshold and team history. Both quoted payouts only at inference.
+total,XGBoost,0,0,0,0,0,,,deferred,Package unavailable in the offline runtime. R254 owner study evaluated this family separately.
+total,LightGBM,0,0,0,0,0,,,deferred,Package unavailable in the offline runtime. R254 owner study evaluated this family separately.
+total,CatBoost,0,0,0,0,0,,,deferred,Package unavailable in the offline runtime. R254 owner study evaluated this family separately.
+total,PyTorch,0,0,0,0,0,,,deferred,Package unavailable in the offline runtime. R254 owner study evaluated this family separately.
+total,TensorFlow,0,0,0,0,0,,,deferred,Package unavailable in the offline runtime. R254 owner study evaluated this family separately.

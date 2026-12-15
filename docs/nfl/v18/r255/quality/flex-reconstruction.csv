@@ -1,0 +1,13 @@
+season,market,cutoff,observed_same_instant,state,age_seconds,standalone_reconstruction,changed_primary,verified_forward
+2025,winner,T5D,1,exact,0,1,0,0
+2025,spread,T5D,1,exact,0,1,0,0
+2025,total,T5D,1,exact,0,1,0,0
+2025,winner,T2D,1,exact,0,1,0,0
+2025,spread,T2D,1,exact,0,1,0,0
+2025,total,T2D,1,exact,0,1,0,0
+2025,winner,T1D,1,exact,0,1,0,0
+2025,spread,T1D,1,exact,0,1,0,0
+2025,total,T1D,1,exact,0,1,0,0
+2025,winner,T2H,1,earlier,79200,1,0,0
+2025,spread,T2H,4,exact,0,1,0,0
+2025,total,T2H,2,exact,0,1,0,0
