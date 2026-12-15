@@ -28,6 +28,10 @@ The price-free models learn from football data. Repricing uses the actual strike
 
 The separate full search has passed its two qualification checks across 33 families. Those checks are excluded from these results. The frozen schedule, historical locks, flex revisions, Circa, the [approved Stories catalog](../v17/stories/catalog.json) and prior releases remain available.
 
+## How much of the advantage survives the search?
+
+[Market controls and cross-project tests](r254/controls/README.md) · [20 search controls](r254/controls/placebo.csv) · [180 local comparisons](r254/controls/validation.csv). Neither market showed a reliable advantage after repeating the search with weekly differences randomly reversed. The two transfer ideas fell short on common games. These diagnostics leave the validation selections and live picks unchanged.
+
 ## Additional football test
 
 [Archived team profiles and assumptions](r254/profiles/README.md) · [320 chronological comparisons](r254/profiles/profile-ablation.csv). This test used 2020 and 2021 releases for seven groups including passing, pressure and coaching. It leaves the primary leaderboard frozen.
