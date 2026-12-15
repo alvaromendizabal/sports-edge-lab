@@ -1,0 +1,22 @@
+{
+  "broken_local_references": [],
+  "dated_page_bodies_unchanged_after_navigation_banner_removal": 4,
+  "duplicate_html_ids": [],
+  "forecast_payloads_modified": false,
+  "graphics_payloads_modified": false,
+  "local_browser_qa": "UNAVAILABLE_CUA_REPL_NOT_EXPOSED",
+  "local_references_checked": 194,
+  "main_owner_campaign_launched_by_publication": false,
+  "market_payloads_modified": false,
+  "registered_stages": 12,
+  "registered_substages": 62,
+  "remote_browser_gate": "GITHUB_PR_533_EXACT_HEAD_CI_REQUIRED_BEFORE_DEPLOYMENT",
+  "retained_payloads_hash_verified": [
+    "current-r13/projection.json",
+    "current-r13/projection_validation.json",
+    "r14/frontier.json"
+  ],
+  "reviewed_html_pages": 6,
+  "schema": "NBA_R15_HOSTED_SOURCE_VALIDATION_V1",
+  "status": "PASS_STATIC_SOURCE_AND_PRESERVATION"
+}

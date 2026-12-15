@@ -1,0 +1,197 @@
+{
+  "schema": "NBA_PUBLICATION_PROVENANCE_V1",
+  "owner": "NBA",
+  "github_repository": "https://github.com/alvaromendizabal/sports-edge-lab",
+  "github_source_commit": "2815537fef4a1aedeac7c41ea4de47f4da3bae11",
+  "github_source_commit_url": "https://github.com/alvaromendizabal/sports-edge-lab/commit/2815537fef4a1aedeac7c41ea4de47f4da3bae11",
+  "github_pull_request": "https://github.com/alvaromendizabal/sports-edge-lab/pull/527",
+  "published_paths": [
+    {
+      "host_path": "index.html",
+      "github_path": "docs/nba/frontier/index.html",
+      "bytes": 1153941,
+      "sha256": "03f1cdce1bf6a49ab894153942d7b5cb81f53e75533db9929ebd98bb53487fcf"
+    },
+    {
+      "host_path": "frontier.json",
+      "github_path": "docs/nba/frontier/frontier.json",
+      "bytes": 1116578,
+      "sha256": "3e76e136ee6abd468c796861bad0fcc29e0c4b2ef045a9ccbd9bdebe1c267245"
+    },
+    {
+      "host_path": "preparation_status.json",
+      "github_path": "docs/nba/frontier/preparation_status.json",
+      "bytes": 17146,
+      "sha256": "216df34588d3b9fd7e4b697362e0f681bb4d62e772943272033d5fd11f313ddf"
+    },
+    {
+      "host_path": "projection_validation.json",
+      "github_path": "docs/nba/frontier/projection_validation.json",
+      "bytes": 1157,
+      "sha256": "a9dad18cdbc71bbb6b5f69041542611d9364f100ba36f678e2356c53cdbb03a5"
+    },
+    {
+      "host_path": "graphics_validation.json",
+      "github_path": "docs/nba/frontier/graphics_validation.json",
+      "bytes": 1314,
+      "sha256": "6a4723218337df6f56b9296c185490871a83e0a15e36e994eb716246cc9f2f55"
+    },
+    {
+      "host_path": "graphics/r13/index.html",
+      "github_path": "docs/nba/frontier/graphics/r13/index.html",
+      "bytes": 18506,
+      "sha256": "184e152a1560e958ad11869a61be3f7e219c8bcdd2fc1756d0cbf6c46cc3e42b"
+    },
+    {
+      "host_path": "graphics/r13/manifest.json",
+      "github_path": "docs/nba/frontier/graphics/r13/manifest.json",
+      "bytes": 16366,
+      "sha256": "ff61ea58ab4392c03b38343c99fb8c95d48760c4a6746a4c53196e2647c9cc32"
+    },
+    {
+      "host_path": "graphics/r13/share-cards-nba-dec2-7.zip",
+      "github_path": "docs/nba/frontier/graphics/r13/share-cards-nba-dec2-7.zip",
+      "bytes": 5172097,
+      "sha256": "5d7ac258cb081faaaa76b62e2cd3ce03d6edbcc6a35bbe25327f865e45ed1163"
+    },
+    {
+      "host_path": "current-r13/index.html",
+      "github_path": "docs/nba/current-r13/index.html",
+      "bytes": 3108502,
+      "sha256": "2edc444a8361503721ed630c10934dbde72b78a0916a8eafa2a6c51d92bb2df4"
+    },
+    {
+      "host_path": "current-r13/share-cards/REVIEW.json",
+      "github_path": "docs/nba/current-r13/share-cards/REVIEW.json",
+      "bytes": 5227,
+      "sha256": "31bce3f19c7fdbd0030c2172e2684456c7a9b533f9375b5af4a08a118b2808f3"
+    },
+    {
+      "host_path": "current-r13/share-cards/assets/share-cards-nba-r13-01-2026-12-03.png",
+      "github_path": "docs/nba/current-r13/share-cards/assets/share-cards-nba-r13-01-2026-12-03.png",
+      "bytes": 230815,
+      "sha256": "ff04dc0c7f1fe5cf7701f7f4b1e03090cc483afc27d84c4d781417bba72dd1ea"
+    },
+    {
+      "host_path": "current-r13/share-cards/assets/share-cards-nba-r13-02-2026-12-04.png",
+      "github_path": "docs/nba/current-r13/share-cards/assets/share-cards-nba-r13-02-2026-12-04.png",
+      "bytes": 258740,
+      "sha256": "10b09d34f15b4c15dbcabc952de24a3102bd6bd2bb333b58f4194fd01d416d94"
+    },
+    {
+      "host_path": "current-r13/share-cards/assets/share-cards-nba-r13-03-2026-12-04.png",
+      "github_path": "docs/nba/current-r13/share-cards/assets/share-cards-nba-r13-03-2026-12-04.png",
+      "bytes": 263493,
+      "sha256": "4e9dd9dc7c6a1e75b4a31ba7bea184fe372f0970fbe0a6bf74a604432aa3871d"
+    },
+    {
+      "host_path": "current-r13/share-cards/assets/share-cards-nba-r13-04-2026-12-05.png",
+      "github_path": "docs/nba/current-r13/share-cards/assets/share-cards-nba-r13-04-2026-12-05.png",
+      "bytes": 255560,
+      "sha256": "25dcaf084feccfdc8915450c8b502e384908803c631be271d9c386ce4d5e91cb"
+    },
+    {
+      "host_path": "current-r13/share-cards/assets/share-cards-nba-r13-05-2026-12-05.png",
+      "github_path": "docs/nba/current-r13/share-cards/assets/share-cards-nba-r13-05-2026-12-05.png",
+      "bytes": 260399,
+      "sha256": "4543da9439432c975668e887e53e113108f9878a91bc4cd5a7ae01ef1351e308"
+    },
+    {
+      "host_path": "current-r13/share-cards/assets/share-cards-nba-r13-06-2026-12-06.png",
+      "github_path": "docs/nba/current-r13/share-cards/assets/share-cards-nba-r13-06-2026-12-06.png",
+      "bytes": 228619,
+      "sha256": "6a2d96c847bd78ea7a7ddc5a0c7fa35dc12f9414a4d8808ab265bd825ff57378"
+    },
+    {
+      "host_path": "current-r13/share-cards/assets/share-cards-nba-r13-07-2026-12-06.png",
+      "github_path": "docs/nba/current-r13/share-cards/assets/share-cards-nba-r13-07-2026-12-06.png",
+      "bytes": 193132,
+      "sha256": "375f732eb755718510b37237d7aa6d053d80c9710a4496e8ee08403ad1cf640e"
+    },
+    {
+      "host_path": "current-r13/share-cards/assets/share-cards-nba-r13-08-2026-12-06.png",
+      "github_path": "docs/nba/current-r13/share-cards/assets/share-cards-nba-r13-08-2026-12-06.png",
+      "bytes": 188842,
+      "sha256": "a11b26630030321ea365d4cbe497c05b5d87f83064fd6f9740a72017d09d1d4f"
+    },
+    {
+      "host_path": "current-r13/share-cards/assets/share-cards-nba-r13-09-2026-12-07.png",
+      "github_path": "docs/nba/current-r13/share-cards/assets/share-cards-nba-r13-09-2026-12-07.png",
+      "bytes": 176960,
+      "sha256": "95d8a06dbc4706cdbb2d08c445cfc18d08513a436a45e9452d671e369d0e08ac"
+    },
+    {
+      "host_path": "current-r13/share-cards/assets/share-cards-nba-r13-10-2026-12-07.png",
+      "github_path": "docs/nba/current-r13/share-cards/assets/share-cards-nba-r13-10-2026-12-07.png",
+      "bytes": 184127,
+      "sha256": "b23653a15554ab894eff7ef2312df7342c55647d522b43110ae5426093e13d41"
+    },
+    {
+      "host_path": "current-r13/share-cards/index.html",
+      "github_path": "docs/nba/current-r13/share-cards/index.html",
+      "bytes": 18872,
+      "sha256": "1c03c44d0000bf1aaa85de345d0a88bf06ea50c9f1c88bff9e32210a7ddf0da3"
+    },
+    {
+      "host_path": "current-r13/share-cards/manifest.json",
+      "github_path": "docs/nba/current-r13/share-cards/manifest.json",
+      "bytes": 5873,
+      "sha256": "e67a5b393a13891d266a4378c5df60f37d43eae4cfa655699bc8409b9e932a39"
+    },
+    {
+      "host_path": "current-r13/projection.json",
+      "github_path": "docs/nba/current-r13/projection.json",
+      "bytes": 3080449,
+      "sha256": "8a4e6426f3ddf06d1c4c3c39db12892887803c81cb2ad61b5e8399fa0b5f136c"
+    },
+    {
+      "host_path": "current-r13/projection_validation.json",
+      "github_path": "docs/nba/current-r13/projection_validation.json",
+      "bytes": 4559,
+      "sha256": "2a7957e384c0e46be608d25a855d08bc7f07e9cf85ac2435a39451179f918d97"
+    },
+    {
+      "host_path": "frontier/index.html",
+      "github_path": "docs/nba/frontier/index.html",
+      "bytes": 1153941,
+      "sha256": "03f1cdce1bf6a49ab894153942d7b5cb81f53e75533db9929ebd98bb53487fcf"
+    },
+    {
+      "host_path": "frontier/frontier.json",
+      "github_path": "docs/nba/frontier/frontier.json",
+      "bytes": 1116578,
+      "sha256": "3e76e136ee6abd468c796861bad0fcc29e0c4b2ef045a9ccbd9bdebe1c267245"
+    },
+    {
+      "host_path": "frontier/preparation_status.json",
+      "github_path": "docs/nba/frontier/preparation_status.json",
+      "bytes": 17146,
+      "sha256": "216df34588d3b9fd7e4b697362e0f681bb4d62e772943272033d5fd11f313ddf"
+    },
+    {
+      "host_path": "frontier/projection_validation.json",
+      "github_path": "docs/nba/frontier/projection_validation.json",
+      "bytes": 1157,
+      "sha256": "a9dad18cdbc71bbb6b5f69041542611d9364f100ba36f678e2356c53cdbb03a5"
+    }
+  ],
+  "retained_historical_page": {
+    "path": "history_r11_20261202.html",
+    "sha256": "a74fead45871565415d5514c59e59e86180bc68f1ee3e9fa07687c51d608ab97"
+  },
+  "scientific_boundary": "The recovered R13 board joins saved frozen-model reconstructions to verified final scores. Prior test exposure, absent original issue clocks and original cached settlement states are preserved. Separate score-derived contract grades do not claim a fresh venue settlement observation. R14 preparation has not launched new owner science, selected new champions, or refreshed provider feeds.",
+  "preparation": "R14 prepared and qualified; main research launch reserved for the owner. Latest actual R13 execution is a verified partial resumable return.",
+  "assembled_at_utc": "2026-12-03T21:01:09.460106+00:00",
+  "deployment_time_authority": "The Sites deployment receipt records actual deployment time; this source manifest records assembly only.",
+  "current_board": {
+    "host_path": "current-r13/index.html",
+    "completed_games": 321,
+    "resolved_upcoming_games": 18,
+    "unresolved_upcoming_known_fixtures": 2,
+    "retained_manifest_games": 1226,
+    "source_projection_sha256": "ca5b7788c7c97d62e68ae27df92a1e6eb20ad87bd314846194ef197e11785a83",
+    "share-cards_cards": 10
+  },
+  "source_template_fix": "The source-only template uses .html.in; generated public assets are unchanged.",
+  "public_download_scope": "Rounded selected outputs and graphics. Exact Shareable rendering input and generator are retained in the private reproduction evidence."
+}

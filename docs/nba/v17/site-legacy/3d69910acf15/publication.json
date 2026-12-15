@@ -1,0 +1,18 @@
+{
+  "assembled_at_utc": "2026-12-04T02:55:56Z",
+  "deployment_time_authority": "The native deployment receipt records actual publication time.",
+  "forecast_payloads_modified": false,
+  "github_pull_request": "https://github.com/alvaromendizabal/sports-edge-lab/pull/533",
+  "github_repository": "https://github.com/alvaromendizabal/sports-edge-lab",
+  "github_source_commit": "98ae0e4dbb046c99474160989166058936098cd0",
+  "graphics_payloads_modified": false,
+  "market_payloads_modified": false,
+  "new_forecasts_issued": 0,
+  "new_scientific_champions_claimed": 0,
+  "owner": "NBA",
+  "publication_scope": "R15 prepared-release snapshot and dated R13 game forecasts; not a live owner-process monitor.",
+  "relative_navigation_adapted_for_host": true,
+  "reviewed_status_html_sha256": "db25b3cb1031d5ec2b930f50aa986cdda99a4cd7f08d42efd5ce858a1be11fe0",
+  "reviewed_status_json_sha256": "7837d9f5344b52a7820fb8fa3ce3387920c0e75e1ef52ce80a8aee4623955ca8",
+  "schema": "NBA_R15_HOSTED_PUBLICATION_PROVENANCE_V1"
+}
