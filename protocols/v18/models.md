@@ -1,6 +1,6 @@
 # Select by accuracy and verify out of time
 
-Apply the [four-venue model and market-error protocol](venue-models.md) to new studies. Select and grade each venue on its own quotes. Compare sport-only, market and error-corrected models. Preserve historical, validation and verified forward boards separately.
+Apply the [four-venue model and market-error protocol](venue-models.md) to new studies. For Polymarket US only, validate and select on FanDuel’s 2025–26 quotes alone. Freeze the choices and test on 2026–27 Polymarket US contracts alone. Use each other venue’s own quotes in both phases. Compare sport-only, market and error-corrected models. Preserve historical, validation and verified forward boards separately.
 
 **[Kalshi coverage first](kalshi.md).** Before training or selection, recover winner, spread and total prices for every game at all ten cutoffs in 2025–26 validation and 2026–27 testing. Archive both ledgers and report gaps separately. Keep all four venues. Never select on test data.
 

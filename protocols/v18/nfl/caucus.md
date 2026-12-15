@@ -2,7 +2,7 @@
 
 [V18 season split and test eligibility](../seasons.md) · [NFL quote and clock rules](owner.md#nfl-quote-and-clock-rules)
 
-Use the [four-venue source matrix](../venue-models.md) for 2020–2024 training. Elect on matched 2025 questions at each target venue and use its own 2026 quotes for testing. Require an exact or closest earlier eligible pair by the deadline. Never use a late pair or another venue to fill a gap. Keep control fallbacks and unmet eligibility separate.
+Use the [four-venue source matrix](../venue-models.md) for 2020–2024 training. For Polymarket US only, validate and select on FanDuel’s 2025–26 quotes alone. Freeze the choices and test on 2026–27 Polymarket US contracts alone. Use each other venue’s own quotes in both phases. For the Polymarket US election, calculate delegates, validation weights and tie breaks from FanDuel controls and grades. Require an exact or closest earlier eligible pair by the deadline. Never use a late pair or another venue to fill a gap. Keep control fallbacks and unmet eligibility separate.
 
 **Train on 2020–21 through 2024–25. Use 2025–26 for validation only and 2026–27 for testing only. Football uses start years 2020–2024 for training, 2025 for validation and 2026 for testing. Keep postseason with its starting season.**
 

@@ -6,18 +6,22 @@ The objective is to **beat the corresponding venue on winner, spread and total a
 
 ## Training sources and selection
 
-Use the [season rules](seasons.md) by season start. Fit on 2020–24 only. Keep postseason with its starting season. Use the following starting assignments, then let **2025 validation on the target venue alone** decide among eligible candidates. Score the frozen choice on the same venue in 2026. For basketball these three periods are 2020–21 through 2024–25, 2025–26 and 2026–27.
+Use the [season rules](seasons.md) by season start. Fit on 2020–24 only. Keep postseason with its starting season. Use the following starting assignments, then let **2025 validation on the assigned source alone** decide among eligible candidates. Score the frozen choice on the target venue in 2026. For basketball these three periods are 2020–21 through 2024–25, 2025–26 and 2026–27.
 
-| Target | Starting training recipe | Required 2025 validation and 2026 test quotes |
-| --- | --- | --- |
-| Kalshi | Regular DraftKings plus every eligible native Kalshi training pair. Keep DraftKings alone as the sparse-history baseline. | Kalshi |
-| DraftKings | Regular DraftKings Sportsbook | DraftKings |
-| Polymarket US | Regular FanDuel plus every eligible native Polymarket US training pair. Keep FanDuel alone as the sparse-history baseline. | Polymarket US |
-| FanDuel | Regular FanDuel Sportsbook | FanDuel |
+| Target | Starting training recipe | 2025–26 validation and selection | 2026–27 test |
+| --- | --- | --- | --- |
+| Kalshi | Regular DraftKings plus every eligible native Kalshi training pair. Keep DraftKings alone as the sparse-history baseline. | Kalshi | Kalshi |
+| DraftKings | Regular DraftKings Sportsbook | DraftKings | DraftKings |
+| Polymarket US | Regular FanDuel plus every eligible native Polymarket US training pair. Keep FanDuel alone as the sparse-history baseline. | **FanDuel only** | **Polymarket US only** |
+| FanDuel | Regular FanDuel Sportsbook | FanDuel | FanDuel |
 
 For **each** target and each market register a price-free sports model, DraftKings only, FanDuel only, both books, available native prediction-market history by exchange, compatible combined sportsbook and exchange history, and direct market-error models. Include same-source controls, the assigned recipe and source removal tests. Keep the exchange identities distinct in any pooling. Distinguish source-only, target-only and transferred fits. Use each training example’s true source and settlement. Include source indicators, missingness and regime interactions when estimable. Never pretend to have learned a target-specific effect from a source with no target observations. Record unsupported trials with cause and counts.
 
-A source book supplies **training examples only** for a different venue. It cannot supply that venue’s missing evaluation prices, eligibility, settlement, accuracy, delegates or rank. If target validation is absent or fails preregistered support requirements, publish a gap. A predeclared transfer may be displayed separately as an unelected research forecast on a real target quote. It earns no native validation result. Freeze minimum support and fallback rules before opening validation grades. Do not use 2026 coverage to choose them.
+**Polymarket US transfer rule for all five sports.** Use only FanDuel’s actual 2025–26 questions, lines, payouts, settlement, controls and eligible grades to select the Polymarket US lineup. Keep its candidate registry and election separate from FanDuel’s own contest. Choose models, source recipes, policies, thresholds, cutoffs, ranks, top five, fallbacks, delegates and vote weights from that FanDuel panel alone. Archive any 2025–26 Polymarket US quotes separately for coverage audit. Exclude them from election inputs, eligibility, intersection filters, tie breaks and selection even if complete. Do not count FanDuel rows twice as independent evidence.
+
+Freeze the choices before testing. Apply those exact fitted states to **2026–27 Polymarket US only**, repricing the actual eligible US contracts, predicates and both quoted sides at each cutoff. Compare with the native US control on matched terms. No sportsbook or international quotes may supply a missing US question. Never refit, recalibrate, tune, re-elect or change the cutoff after transfer. A policy that cannot reprice the US terms has a gap. Label scores by their actual venue. FanDuel validation can establish a FanDuel result only. Polymarket US performance requires real Polymarket US grades, with exposed replays and forward evidence separate.
+
+Outside the specified FanDuel validation assignment, cross-venue input supplies training examples or aligned features only. If the **assigned validation source** is absent or fails preregistered support requirements, publish a gap. A predeclared transfer may be displayed separately as an unelected research forecast on a real target quote. It earns no native validation result. Freeze minimum support and fallback rules before opening validation grades. Do not use 2026 coverage to choose them.
 
 ## Reconstruct the question first
 
@@ -42,7 +46,7 @@ A source book supplies **training examples only** for a different venue. It cann
 
 ## Reuse, folds and publication
 
-Use expanding folds ending before 2022, 2023 and 2024 respectively. Predict each of those seasons once per design. Keep all snapshots, sides and venues of one fixture in the same fold. Avoid counting duplicate or multi-venue rows as independent games. Compare common-game weighting with pooled training and disclose its effective sample. Fit preprocessing, hyperparameters, residual models, calibration and learned ensemble weights with earlier training data only. Rebuild final candidates on 2020–24 before opening validation. Select the source recipe, complete policy, fallback, cutoff, top five and delegates separately on matched 2025 target questions. Freeze all choices before testing. Never refit after selection.
+Use expanding folds ending before 2022, 2023 and 2024 respectively. Predict each of those seasons once per design. Keep all snapshots, sides and venues of one fixture in the same fold. Avoid counting duplicate or multi-venue rows as independent games. Compare common-game weighting with pooled training and disclose its effective sample. Fit preprocessing, hyperparameters, residual models, calibration and learned ensemble weights with earlier training data only. Rebuild final candidates on 2020–24 before opening validation. Select the source recipe, complete policy, fallback, cutoff, top five and delegates separately on matched 2025 questions at the assigned validation venue. Freeze all choices before testing. Never refit after selection.
 
 Preserve prior score and price-free models, including NFL R257. Verify release, labels, cohorts, clocks, inputs, terms, fit state and prediction identity before reuse. Reprice compatible distributions. Refit direct coverage and total heads, price-aware variants and dependent calibrations, out-of-fold predictions and ensembles whenever their inputs or labels change. Start with promising training-fold designs and unexplored families, then complete the full compatible search under the [algorithm register](algorithms.md) and [feature grid](frontier.md). Keep configurations, origin fits, new, reused, failed, blocked, pending and output rows separate. Never claim one fit per repricing.
 
@@ -50,6 +54,6 @@ Use [matched scoring](models.md) within each venue. Show pairwise and four-way c
 
 ## Acceptance checks
 
-- Change a line, payout, predicate or observation time. Verify the affected key, eligibility and repricing. A post-deadline price must fail. Removing the target’s validation ledger must leave its election unavailable even if another venue has every quote.
+- Change a line, payout, predicate or observation time. Verify the affected key, eligibility and repricing. A post-deadline price must fail. Removing the assigned validation ledger must leave its election unavailable. Remove or change every 2025–26 Polymarket US quote and verify that its FanDuel-based selection digest stays fixed. Remove FanDuel validation and verify the Polymarket US election is unavailable. Removing a Polymarket US test quote must leave its test question ungraded even if every sportsbook has a pair.
 - Change a held outcome and confirm all fitted parameters remain identical. Changing 2026 outcomes or test availability must also leave selection and its digest unchanged. Check predictions on unchanged inputs. Remove the current game from all error histories and prove every earlier label had settled.
 - Check each target, source recipe, sport, cutoff and market against the registered matrix. Report every gap and the next authorized recovery action. Verify frozen historical leaders, current validation choices and independently issued records on identical rows. Never infer a live issue from a replay.

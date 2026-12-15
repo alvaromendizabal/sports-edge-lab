@@ -1,6 +1,6 @@
 # V18 acceptance checklist
 
-Apply the [four-venue model and market-error protocol](venue-models.md) to new studies. Select and grade each venue on its own quotes. Compare sport-only, market and error-corrected models. Preserve historical, validation and verified forward boards separately.
+Apply the [four-venue model and market-error protocol](venue-models.md) to new studies. For Polymarket US only, validate and select on FanDuel’s 2025–26 quotes alone. Freeze the choices and test on 2026–27 Polymarket US contracts alone. Use each other venue’s own quotes in both phases. Compare sport-only, market and error-corrected models. Preserve historical, validation and verified forward boards separately.
 
 **[Kalshi coverage first](kalshi.md).** Before training or selection, recover winner, spread and total prices for every game at all ten cutoffs in 2025–26 validation and 2026–27 testing. Archive both ledgers and report gaps separately. Keep all four venues. Never select on test data.
 
@@ -20,7 +20,7 @@ Use this on each sport’s own release. Record **pass**, **failed**, **blocked**
 
 | Gate | Evidence required | What must fail |
 | --- | --- | --- |
-| [Venue models](venue-models.md) | Four source-specific elections per sport where supported, training-source and age ablations, direct market-error checks, three distinct leaderboards and signed freeze | Other-venue selection, stale quote hidden, future error feature, absent target validation presented as a win, replay driving forward policy |
+| [Venue models](venue-models.md) | Four source-specific elections per sport where supported, training-source and age ablations, direct market-error checks, three distinct leaderboards and signed freeze | Selection outside the source matrix, hidden staleness, future error feature, FanDuel validation presented as Polymarket US accuracy, replay driving forward policy |
 | [Accuracy priorities](accuracy-priorities.md) | Report spread and total progress independently at 66.9%, 70% and 75%, plus the independent 75% winner objective per venue, with denominators, matched controls, selection status and unrounded evidence | Tied or lower score billed as an improvement, winner credit toward a spread or total milestone, pooled markets, threshold crossed only by rounding, missing grades counted as correct, or an incomplete search presented as final |
 | Custody | Latest signed production, later partials, qualified package, current public edition and failure journal identified separately | An older handoff overwriting a newer return or a qualification advancing production |
 | Population | Official unique game ledger, all future slots, postseason, ten times, three questions, four sources, 120 source rows per fixture | Lost games, one duplicate counted as two, guessed start time or unmatched source silently dropped |

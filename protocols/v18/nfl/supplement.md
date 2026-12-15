@@ -1,6 +1,6 @@
 # NFL · V18 supplemental prompt
 
-**[Kalshi coverage first](../kalshi.md).** Freeze the 2025 validation and 2026 test quote ledgers before fitting. Validate, select and test each venue independently using its own quotes and [registered training sources](../venue-models.md). Recover every winner, spread and total pair at all ten cutoffs. Use the closest eligible earlier pair when the exact observation is missing. Refresh the dated gap reports before selection. Retain all four venues separately.
+**[Kalshi coverage first](../kalshi.md).** Freeze the 2025 validation and 2026 test quote ledgers before fitting. Follow the [source matrix](../venue-models.md#training-sources-and-selection) for all target elections and tests. Recover every winner, spread and total pair at all ten cutoffs. Use the closest eligible earlier pair when the exact observation is missing. Refresh the dated gap reports before selection. Retain all four venues separately.
 
 NFL validation covers 285 games including 13 postseason games. Preserve the 207-game snapshot and game 208 as separate parts of the 208 exposed test finals. Append subsequent finals once by stable ID. Exposed results remain historical replay only.
 
@@ -13,9 +13,9 @@ Use with the [short prompt](run.md), [owner directive](owner.md) and [NFL caucus
 ```text
 For NFL only, apply these additions alongside my V18 execution prompt. Keep the entire scientific, recovery, access and owner-launch scope.
 
-Apply https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v18/venue-models.md in full. Fit and elect separately for all four target venues. Compare sport-only, market and market-error predictions, both sportsbook sources, native exchange history and blends. Test transfer and stale prices. Use only each target’s own validation and test quotes. Preserve historical champions, validation selections and forward records separately.
+Apply https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v18/venue-models.md in full. Fit and elect separately for all four target venues. Compare sport-only, market and market-error predictions, both sportsbook sources, native exchange history and blends. Test transfer and stale prices. For Polymarket US only, validate and select on FanDuel’s 2025–26 quotes alone. Freeze the choices and test on 2026–27 Polymarket US contracts alone. Use each other venue’s own quotes in both phases. Preserve historical champions, validation selections and forward records separately.
 
-Kalshi first. Archive every game at all ten cutoffs for winner, spread and total. Use each venue’s own prices for 2025–26 validation and selection (285 games including 13 playoffs) and 2026–27 testing (208 exposed finals, then append). Train with registered 2020–2024 pairs, exact or closest earlier at each cutoff. Never substitute another venue. Use authorized The Odds API history, alternates and native Kalshi bid/ask archives. Freeze source gaps before fitting and refresh before selection. Show exact, earlier, late, missing and pending rows. Keep all four venues separate.
+Kalshi first. Archive every game at all ten cutoffs for winner, spread and total. Apply the assigned sources for 2025–26 selection (285 games including 13 playoffs) and 2026–27 testing (208 exposed finals, then append). Train with registered 2020–2024 pairs, exact or closest earlier at each cutoff. Never substitute another venue. Use authorized The Odds API history, alternates and native Kalshi bid/ask archives. Freeze source gaps before fitting and refresh before selection. Show exact, earlier, late, missing and pending rows. Keep all four venues separate.
 
 Train and predict with the actual signed spread or total and both quoted payouts. For winners use the exact predicate and quoted sides. Reprice each cutoff. Compare price-free, line-only, paired-price, movement and interaction variants chronologically. Show missing training prices.
 

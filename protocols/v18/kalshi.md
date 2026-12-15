@@ -1,6 +1,6 @@
 # Kalshi coverage comes first
 
-Apply the [four-venue model and market-error protocol](venue-models.md) to new studies. Select and grade each venue on its own quotes. Compare sport-only, market and error-corrected models. Preserve historical, validation and verified forward boards separately.
+Apply the [four-venue model and market-error protocol](venue-models.md) to new studies. For Polymarket US only, validate and select on FanDuel’s 2025–26 quotes alone. Freeze the choices and test on 2026–27 Polymarket US contracts alone. Use each other venue’s own quotes in both phases. Compare sport-only, market and error-corrected models. Preserve historical, validation and verified forward boards separately.
 
 Before training or selection, build both season ledgers, recover missing prices and issue a dated gap report. Work separately for NFL, FBS, NBA, Division I men and Division I women. Apply [the season boundaries](seasons.md) to every project.
 

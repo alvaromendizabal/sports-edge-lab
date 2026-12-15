@@ -11,7 +11,7 @@ Use with the [short prompt](run.md) and [owner directive](owner.md). The same ad
 ```text
 For NBA only, apply these additions alongside my V18 execution prompt. Keep the entire scientific, recovery, access and owner-launch scope.
 
-Apply https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v18/venue-models.md in full. Fit and elect separately for all four target venues. Compare sport-only, market and market-error predictions, both sportsbook sources, native exchange history and blends. Test transfer and stale prices. Use only each target’s own validation and test quotes. Preserve historical champions, validation selections and forward records separately.
+Apply https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v18/venue-models.md in full. Fit and elect separately for all four target venues. Compare sport-only, market and market-error predictions, both sportsbook sources, native exchange history and blends. Test transfer and stale prices. For Polymarket US only, validate and select on FanDuel’s 2025–26 quotes alone. Freeze the choices and test on 2026–27 Polymarket US contracts alone. Use each other venue’s own quotes in both phases. Preserve historical champions, validation selections and forward records separately.
 
 Kalshi first. Before training or selection, recover and archive every game at all ten cutoffs for winner, spread and total in 2025–26 validation and 2026–27 testing. Use authorized The Odds API history, alternates and native bid/ask archives. Report exact, earlier, late, missing and pending rows by source. Never substitute another venue or select on test data.
 

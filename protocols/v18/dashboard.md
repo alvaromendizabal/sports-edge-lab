@@ -1,6 +1,6 @@
 # Janus Forecast publishing standard
 
-Apply the [four-venue model and market-error protocol](venue-models.md) to new studies. Select and grade each venue on its own quotes. Compare sport-only, market and error-corrected models. Preserve historical, validation and verified forward boards separately.
+Apply the [four-venue model and market-error protocol](venue-models.md) to new studies. For Polymarket US only, validate and select on FanDuel’s 2025–26 quotes alone. Freeze the choices and test on 2026–27 Polymarket US contracts alone. Use each other venue’s own quotes in both phases. Compare sport-only, market and error-corrected models. Preserve historical, validation and verified forward boards separately.
 
 [Use the actual line and both quoted payouts as model inputs](line-inputs.md) in training and at inference. Reprice every supported target at its cutoff. Test price-free, line-only, paired-price, movement and interaction variants chronologically. Report gaps in historical training prices separately.
 
@@ -43,7 +43,7 @@ Place a [brief feature summary](features.md#what-this-model-uses) next to each m
 
 Keep **2026–27 historical champions** as the featured public records for each supported sport, venue, market and cutoff. Label them as exposed replay and show how they were chosen. Keep the original edition and question set. Only report a challenger’s historical lead after a strict improvement on matched rows. Retain the incumbent on ties and keep the original record accessible. A replay result never changes a forward policy.
 
-Show **2025–26 validation champions** beside the historical leaders. Display the frozen ranking, training sources, market control and coverage on the target’s own quotes. Use those frozen validation choices for eligible new calls. Show **verified forward champions** only for genuine pregame issues following the freeze. With no independently settled calls, show zero grades and no champion. Keep weekly locks and contest grades separate. Show these distinctions on live, repository and offline editions.
+Show **2025–26 validation champions** beside the historical leaders. Display the frozen ranking, training sources, validation venue, control and coverage. Label the Polymarket US row **FanDuel validation · Polymarket US transfer**. Show FanDuel controls for validation and Polymarket US controls for testing. Never claim native Polymarket US validation. Use those frozen validation choices for eligible new calls. Show **verified forward champions** only for genuine pregame issues following the freeze. With no independently settled calls, show zero grades and no champion. Keep weekly locks and contest grades separate. Show these distinctions on live, repository and offline editions.
 
 ## Compare the leader, five models and caucus
 

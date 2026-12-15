@@ -1,6 +1,6 @@
 # Use the quoted line and both payouts in the model
 
-Apply the [four-venue model and market-error protocol](venue-models.md) to new studies. Select and grade each venue on its own quotes. Compare sport-only, market and error-corrected models. Preserve historical, validation and verified forward boards separately.
+Apply the [four-venue model and market-error protocol](venue-models.md) to new studies. For Polymarket US only, validate and select on FanDuel’s 2025–26 quotes alone. Freeze the choices and test on 2026–27 Polymarket US contracts alone. Use each other venue’s own quotes in both phases. Compare sport-only, market and error-corrected models. Preserve historical, validation and verified forward boards separately.
 
 Start with the [Kalshi coverage audit](kalshi.md). For each sport, venue, game, market and cutoff, predict the question a reader can actually take. Pass the sealed target into inference every time. Require a study that uses the actual line where applicable **and both quoted payouts as predictors** during fitting and inference. Keep an independent comparison that learns without market inputs. Merely grading a score forecast against a line gives no evidence that the model learned from prices.
 

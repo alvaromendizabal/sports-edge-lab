@@ -17,7 +17,7 @@ Reprice exact predicates, signed lines and both payouts. Test movement, freshnes
 
 Preserve verified work. Attempt 28 methods, tune 25+ distinct sklearn algorithms per spread and total plus five external families. Resume all compatible subsets, stacking and three votes.
 
-Select each venue and market only on its own 2025–26 quotes. Hold unsupported panels. Freeze before 2026–27 testing. Never refit. Keep historical leaders, validation challengers and verified forward records separate. Beat each venue and target 75% independently for winners, spreads and totals.
+For Polymarket US, validate and select exclusively on FanDuel 2025–26. Freeze its models, policies, delegates and cutoffs. Reprice and test only on Polymarket US 2026–27. Label the FanDuel selection basis. Use each other venue’s own quotes for selection and testing. Hold unsupported questions. Freeze before testing. Never refit. Keep historical leaders, validation challengers and verified forward records separate. Beat each venue and target 75% independently for winners, spreads and totals.
 
 Verify switchable top five, results and failures on ncaaw.janusforecast.com, GitHub and offline. Preserve approved Stories, Cutback #53 and Porcelain default/reset. Report every 10–15s. Verify worker and cost limits. Qualify, upload and return one SHA-256-guarded command. I launch unless explicitly delegated for this run.
 ```
