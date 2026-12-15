@@ -1,5 +1,35 @@
 # NFL · Janus Forecast V18
 
+[Open R254](https://nfl.janusforecast.com/r254.html) · [Standalone results](r254.html) · [Live Game Center](https://nfl.janusforecast.com/) · [Stories](https://nfl.janusforecast.com/#tab=stories) · [Owner guide](../../../protocols/v18/nfl/owner.md) · [Execution prompt](../../../protocols/v18/nfl/run.md)
+
+## R254 · December 14
+
+Neither spread nor total reached 75% at any cutoff. The table shows the validation leader among the new candidates at T−15 minutes. Each comparison uses the same grades and lines. The market chooses the side with higher probability after normalizing the two reciprocal gross payouts. The market is available as a separate comparison in every panel.
+
+| Market | 2025 validation | R253 | Market | 2026 exposed replay | Market in replay |
+|---|---:|---:|---:|---:|---:|
+| Spread | 180/285 | 176/285 | 166/285 | 102/207 | 103/207 |
+| Total | 166/285 | 164/285 | 153/285 | 104/207 | 109/207 |
+
+All 285 games, including 13 postseason games, enter the validation schedule. The 2026 replay uses 207 previously reviewed finals. No result here qualifies as an independent forward issue. The new leads beat R253 at seven of ten spread cutoffs and three of ten total cutoffs on validation. A selection advantage can disappear on replay. The highest prior full-panel single-model validation spread count remains 181/285 at T−5m. The best full-panel total count remains 166/285. Votes and individual ranks have separate evidence.
+
+## Downloads
+
+- The [validation leaderboard directory](r254/leaderboards/) contains all 30 per-cutoff CSV files and three across-cutoff CSV files compressed with gzip. There are 22,284 evaluated entries in each panel, including 336 diagnostic removals without a rank. The same games recur across deadlines. The across files use the equal mean of ten results for each fixed method. The audit retains equivalent decisions. The viewer identifies duplicates.
+- [Leading methods and feature summaries](r254/methods.csv) · [Scikit-learn fit counts and failures](r254/family-status.csv) · [Paired comparisons and week-block intervals](r254/comparisons.csv) · [Incremental ensemble contributions](r254/contribution-across-2025.csv). The comparison intervals resample entire weeks 5,000 times. They are descriptive after model selection. A vote share is not a calibrated probability.
+- [Four-venue coverage](r254-coverage.csv) · [Coverage by cohort](r254-cohorts.csv) · [Kalshi pre-fit audit](r254-kalshi-finals.csv) · [Quote age](r254/age.csv) · [Line overlap](r254/overlap.csv) · [Other venues, fixed median replay](r254/fixed-replay.csv). The latter uses one fixed ensemble with no 2026 selection. There are no authenticated 2025 prices for the other three venues in this intake.
+- [Postseason inactive-count ablations](r254/ablation.csv) · [Forecast weather clocks](r254/clock-audit.csv). T−15m had usable official inactive counts for 12 of 13 validation playoff games. Adding counts left spreads and totals unchanged. No complete role-allocation packet qualified. This does not measure the effect of a replacement player.
+
+## What was fitted
+
+The training window covers 2020–24. Each expanding fold predicts one of 2022, 2023 and 2024 using earlier training seasons. A fast screen evaluated 262,112 feature and estimator specifications across 13 groups. Three of the four methods reuse fitted per-feature statistics when evaluating subsets. The screen advanced 4,127 paired forecasts. Separately 28 scikit-learn algorithms attempted 1,344 configurations and completed all four fits for 1,327. The remaining 17 had 25 failed neural-network fits. All 117 ensemble variants include 84 removal controls. The dashboard uses five distinct side vectors per panel. Rankings and voters were frozen using 2025 alone.
+
+The price-free models learn from football data. Repricing uses the actual strike for spreads and totals. The raw rule uses the football score distribution. The half and heavy rules put 50% and 75% weight on the market respectively. The movement rule uses the equal blend with an adjustment for earlier observations of the same question and source. With no comparable history, the adjustment is zero. No paired Kalshi training prices were authenticated. No subsequent price fills a by-deadline gap. The winner comparison preserves archived predicates and ungraded ties. Source depth and complete alternate menus remain unverified.
+
+The separate full search has passed its two qualification checks across 33 families. Those checks are excluded from these results. The frozen schedule, historical locks, flex revisions, Circa, the [approved Stories catalog](../v17/stories/catalog.json) and prior releases remain available.
+
+## Prior R253 release
+
 [Live R253 scorecard](https://nfl.janusforecast.com/r253.html) · [Offline HTML](r253.html) · [NFL owner guide](../../../protocols/v18/nfl/owner.md) · [Season rules](../../../protocols/v18/seasons.md) · [V17 archive](../v17/README.md)
 
 R253 completed 2,222 football model fits across 28 scikit-learn algorithms. Six additional fits failed. The models learned from 1,408 games in the 2020–24 seasons. The evaluation used the actual line where applicable and both offered payouts at prediction time. The football models were trained without paired historical payout data.
@@ -16,3 +46,4 @@ For example, at 15 minutes before kickoff the top spread selection went from 176
 These are retrospective results. They establish no independent forward record or live promotion. The study excluded player availability, injury replacements and weather. See the [Kalshi coverage rules](../../../protocols/v18/kalshi.md) and [line and price inputs](../../../protocols/v18/line-inputs.md).
 
 Download the HTML and open it locally with JavaScript enabled to use the controls offline.
+

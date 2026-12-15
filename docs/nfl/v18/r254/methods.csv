@@ -1,0 +1,871 @@
+market,cutoff,family,id,k,n,brier,attempts,uses
+spread,T5D,TheilSenRegressor,N7e9e0766ca,149,246,0.2421391,192,Archived recent team form. More weight on both-payout market odds.
+spread,T5D,HuberRegressor,N7c53af9e5e,149,246,0.2426469,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+spread,T5D,Ridge,N2869d5d6cf,149,246,0.2436482,4436,"Opponent quality, football interactions, matchups, power ratings, changes in form, rest and schedule. More weight on both-payout market odds."
+spread,T5D,NearestCentroid,N85fd23c917,148,246,0.2416058,4468,"Recent form, matchups, changes in form, rest and schedule, score variability. Equal weight on both-payout market odds and the model."
+spread,T5D,BernoulliNB,N09ff6eedc4,148,246,0.2421395,4392,"Changes in form, rest and schedule. More weight on both-payout market odds."
+spread,T5D,ARDRegression,N8beb579986,148,246,0.2424054,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+spread,T5D,RANSACRegressor,N4ca2e22d74,148,246,0.2433718,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+spread,T5D,LinearDiscriminantAnalysis,N2bf6d81b4c,147,246,0.2394474,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+spread,T5D,QuadraticDiscriminantAnalysis,N7dc3ea89b0,147,246,0.2403127,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+spread,T5D,GaussianProcessRegressor,N4e4aa5f31d,147,246,0.2429858,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+spread,T5D,Ensemble,N321f731fe5,147,246,0.2437299,132,Earlier-fold Stack ensemble using recent and prior team form. More weight on both-payout market odds.
+spread,T5D,KNeighborsRegressor,N50e9d36dc3,147,246,0.246149,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+spread,T5D,LinearRegression,Nede9c0e94c,146,246,0.2418029,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+spread,T5D,Perceptron,N02eb9488a2,146,246,0.2418184,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+spread,T5D,MLPRegressor,N7f284826ec,146,246,0.2423064,124,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+spread,T5D,GaussianNB,N42da5601f9,146,246,0.2432287,3980,Archived recent team form. Equal weight on both-payout market odds and the model.
+spread,T5D,PoissonRegressor,Na6747882fb,146,246,0.2433174,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+spread,T5D,SVR,Ndde50b5853,145,246,0.2416576,192,Archived recent team form. More weight on both-payout market odds.
+spread,T5D,OrthogonalMatchingPursuit,Ndf6d2e6c66,145,246,0.2471347,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+spread,T5D,RandomForestRegressor,Nf0839ca8fa,144,246,0.2445595,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+spread,T5D,DecisionTreeRegressor,N3a12a58b3b,143,246,0.2412373,192,Archived recent team form. More weight on both-payout market odds.
+spread,T5D,GradientBoostingRegressor,Nf75b34a402,143,246,0.24298,192,Archived recent team form. More weight on both-payout market odds.
+spread,T5D,AdaBoostRegressor,N285d58e7dc,143,246,0.2431454,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+spread,T5D,ElasticNet,N6ade6c9170,143,246,0.2432062,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+spread,T5D,HistGradientBoostingRegressor,Na81ea9a4f7,143,246,0.2435072,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+spread,T5D,ExtraTreesRegressor,N47f1e9593b,142,246,0.2419275,192,Archived recent team form. More weight on both-payout market odds.
+spread,T5D,QuantileRegressor,N2ed3751d0d,142,246,0.2460545,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+spread,T5D,LogisticRegression,Nfc4482872a,141,246,0.243726,192,Archived recent team form. More weight on both-payout market odds.
+spread,T5D,PLSRegression,N2bbb388bc3,141,246,0.2477296,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+spread,T2D,BernoulliNB,Nc39ed6e622,178,283,0.2350996,4392,Archived recent team form. More weight on both-payout market odds.
+spread,T2D,Perceptron,Nf532d199fd,177,283,0.2355345,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+spread,T2D,TheilSenRegressor,N04e878c5c8,176,283,0.2340679,192,"Prior-season ratings, matchups, rest and recent form. Paired odds, earlier comparable movement and model disagreement."
+spread,T2D,NearestCentroid,N2140a5cd23,176,283,0.2368116,4468,"Prior errors, football interactions, longer form, recent form, shared opponents, rest and schedule, scoring, trends, score variability. More weight on both-payout market odds."
+spread,T2D,OrthogonalMatchingPursuit,Ne8d1e762a0,176,283,0.2384933,192,"Prior-season ratings, matchups, rest and recent form. Equal weight on both-payout market odds and the model."
+spread,T2D,GradientBoostingRegressor,N39cbf6b670,175,283,0.2349613,192,Archived recent team form. More weight on both-payout market odds.
+spread,T2D,SVR,N659a334dbf,175,283,0.2351238,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+spread,T2D,QuadraticDiscriminantAnalysis,Nc864c50ea5,173,283,0.2376303,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+spread,T2D,GaussianNB,N3c5283da48,173,283,0.2382977,3980,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+spread,T2D,KNeighborsRegressor,N3ecf04a9e0,172,283,0.234439,192,Archived recent team form. More weight on both-payout market odds.
+spread,T2D,LinearDiscriminantAnalysis,N0745be7c86,172,283,0.2351708,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+spread,T2D,Ridge,Ndd2c8694b8,172,283,0.2370186,4436,"Opponent quality, football interactions, longer form, recent form, scoring. More weight on both-payout market odds."
+spread,T2D,AdaBoostRegressor,N5e4d0598f9,171,283,0.2339873,192,Archived recent team form. More weight on both-payout market odds.
+spread,T2D,MLPRegressor,Nd2fcfa5ba1,171,283,0.2344983,124,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+spread,T2D,QuantileRegressor,Nb2b3e0f50b,171,283,0.235175,192,Archived recent team form. More weight on both-payout market odds.
+spread,T2D,GaussianProcessRegressor,N1ca52c08b3,171,283,0.2361563,192,Archived recent team form. More weight on both-payout market odds.
+spread,T2D,HuberRegressor,N7c53af9e5e,171,283,0.2365902,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+spread,T2D,ARDRegression,N3fee5b398c,170,283,0.2365107,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+spread,T2D,Ensemble,N1bb1afc008,170,283,0.2373086,132,Earlier-fold RobustStack ensemble using recent and prior team form. More weight on both-payout market odds.
+spread,T2D,PLSRegression,Ned967aa762,169,283,0.235043,192,Archived recent team form. More weight on both-payout market odds.
+spread,T2D,RANSACRegressor,N7db19431fd,169,283,0.2362598,192,Archived recent team form. More weight on both-payout market odds.
+spread,T2D,DecisionTreeRegressor,Nc41dcb5408,169,283,0.2369796,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+spread,T2D,RandomForestRegressor,N0a0d7d101b,169,283,0.2371839,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+spread,T2D,HistGradientBoostingRegressor,Neba27b9d7c,169,283,0.2384509,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+spread,T2D,LinearRegression,Nede9c0e94c,168,283,0.2355083,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+spread,T2D,PoissonRegressor,N569ce74f7d,168,283,0.2362451,192,Archived recent team form. More weight on both-payout market odds.
+spread,T2D,ElasticNet,N353bec0de7,167,283,0.2368711,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+spread,T2D,ExtraTreesRegressor,N47f1e9593b,166,283,0.2354911,192,Archived recent team form. More weight on both-payout market odds.
+spread,T2D,LogisticRegression,Nf9ab82d20b,166,283,0.2368862,192,Archived recent team form. More weight on both-payout market odds.
+spread,T1D,NearestCentroid,N759bb2dd73,179,284,0.236585,4468,"Recent form, shared opponents, changes in form, rest and schedule, score variability. Paired odds, earlier comparable movement and model disagreement."
+spread,T1D,QuantileRegressor,Ne2da288ccf,178,284,0.2343392,192,Archived recent team form. More weight on both-payout market odds.
+spread,T1D,BernoulliNB,Nc39ed6e622,178,284,0.2348367,4392,Archived recent team form. More weight on both-payout market odds.
+spread,T1D,MLPRegressor,Nd2fcfa5ba1,177,284,0.2342389,124,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+spread,T1D,QuadraticDiscriminantAnalysis,N493c53dd23,177,284,0.2350617,192,Archived recent team form. More weight on both-payout market odds.
+spread,T1D,SVR,Nb1f7c53857,177,284,0.2350946,192,Archived recent team form. More weight on both-payout market odds.
+spread,T1D,GaussianProcessRegressor,N1ca52c08b3,177,284,0.235693,192,Archived recent team form. More weight on both-payout market odds.
+spread,T1D,TheilSenRegressor,N72ec736ee6,176,284,0.2335088,192,Archived recent team form. More weight on both-payout market odds.
+spread,T1D,OrthogonalMatchingPursuit,Ne8d1e762a0,176,284,0.2388244,192,"Prior-season ratings, matchups, rest and recent form. Equal weight on both-payout market odds and the model."
+spread,T1D,Perceptron,N8b9fbec529,175,284,0.2329474,192,Archived recent team form. More weight on both-payout market odds.
+spread,T1D,GaussianNB,N6e909d796a,175,284,0.2365977,3980,"Opponent quality, longer form, recent form, matchups, trends. More weight on both-payout market odds."
+spread,T1D,LinearDiscriminantAnalysis,N2d6fb19fc4,174,284,0.2341498,192,Archived recent team form. More weight on both-payout market odds.
+spread,T1D,RANSACRegressor,N542492047c,173,284,0.2357482,192,Archived recent team form. More weight on both-payout market odds.
+spread,T1D,HuberRegressor,N7c53af9e5e,173,284,0.2364007,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+spread,T1D,Ridge,Nbed9c18b99,173,284,0.2367474,4436,"Opponent quality, football interactions, longer form, recent form, changes in form, scoring, trends. More weight on both-payout market odds."
+spread,T1D,KNeighborsRegressor,N7c756dbf8b,172,284,0.233721,192,Archived recent team form. More weight on both-payout market odds.
+spread,T1D,GradientBoostingRegressor,N39cbf6b670,172,284,0.2346373,192,Archived recent team form. More weight on both-payout market odds.
+spread,T1D,ElasticNet,Nbf4f05501d,172,284,0.2360064,192,Archived recent team form. More weight on both-payout market odds.
+spread,T1D,AdaBoostRegressor,N5e4d0598f9,171,284,0.2339534,192,Archived recent team form. More weight on both-payout market odds.
+spread,T1D,RandomForestRegressor,N703c2c2dc8,171,284,0.2353816,192,Archived recent team form. More weight on both-payout market odds.
+spread,T1D,ARDRegression,N44303e35bf,171,284,0.235624,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+spread,T1D,HistGradientBoostingRegressor,N1128c192ef,171,284,0.2356842,192,Archived recent team form. More weight on both-payout market odds.
+spread,T1D,LinearRegression,Ne407b207fe,171,284,0.2357587,192,Archived recent team form. More weight on both-payout market odds.
+spread,T1D,Ensemble,N27594e1a6e,171,284,0.2367823,132,Earlier-fold Trimmed ensemble using recent and prior team form. More weight on both-payout market odds.
+spread,T1D,PLSRegression,N0902b27366,170,284,0.2345445,192,Archived recent team form. More weight on both-payout market odds.
+spread,T1D,PoissonRegressor,Nfc06a16c11,170,284,0.2358885,192,Archived recent team form. More weight on both-payout market odds.
+spread,T1D,LogisticRegression,Na7fe4d0aab,170,284,0.2367095,192,Archived recent team form. More weight on both-payout market odds.
+spread,T1D,DecisionTreeRegressor,Nb8eabd6699,169,284,0.2365888,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+spread,T1D,ExtraTreesRegressor,N47f1e9593b,168,284,0.2352075,192,Archived recent team form. More weight on both-payout market odds.
+spread,T2H,BernoulliNB,N7367b751e8,179,284,0.2326744,4392,"Longer form, recent form, shared opponents, trends. Equal weight on both-payout market odds and the model."
+spread,T2H,NearestCentroid,N3f05eb9e90,179,284,0.2356216,4468,"Opponent quality, longer form, recent form, scoring, trends, score variability. More weight on both-payout market odds."
+spread,T2H,QuadraticDiscriminantAnalysis,Nc864c50ea5,178,284,0.2359736,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+spread,T2H,TheilSenRegressor,N14fbd8ca25,178,284,0.2376345,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+spread,T2H,Perceptron,Nd05f55e41b,177,284,0.2311944,192,Archived recent team form. More weight on both-payout market odds.
+spread,T2H,HistGradientBoostingRegressor,N1377af0b26,177,284,0.2342338,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+spread,T2H,GaussianNB,N1fad0d83b4,177,284,0.2350716,3980,"Opponent quality, football interactions, longer form, recent form, trends. More weight on both-payout market odds."
+spread,T2H,MLPRegressor,Nd2fcfa5ba1,176,284,0.2334855,124,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+spread,T2H,GaussianProcessRegressor,N1ca52c08b3,176,284,0.2346181,192,Archived recent team form. More weight on both-payout market odds.
+spread,T2H,KNeighborsRegressor,Nfc83edecfa,176,284,0.2374001,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+spread,T2H,OrthogonalMatchingPursuit,Na3cd3a8651,176,284,0.2383573,192,"Prior-season ratings, matchups, rest and recent form. Paired odds, earlier comparable movement and model disagreement."
+spread,T2H,SVR,N9ab01824bc,175,284,0.2333022,192,Archived recent team form. More weight on both-payout market odds.
+spread,T2H,GradientBoostingRegressor,Nf75b34a402,175,284,0.2353226,192,Archived recent team form. More weight on both-payout market odds.
+spread,T2H,LinearDiscriminantAnalysis,N4b6b348560,175,284,0.2358928,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+spread,T2H,LinearRegression,N8831c28ffb,175,284,0.242983,192,"Prior-season ratings, schedule and matchups. Paired odds, earlier comparable movement and model disagreement."
+spread,T2H,ARDRegression,N4d69e7f5bd,174,284,0.2350582,192,Archived recent team form. More weight on both-payout market odds.
+spread,T2H,RandomForestRegressor,N00ea911bfa,174,284,0.2375048,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+spread,T2H,ExtraTreesRegressor,N04b36ee6e3,174,284,0.2383355,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+spread,T2H,AdaBoostRegressor,Nff3693f8e4,173,284,0.2352395,192,Archived recent team form. More weight on both-payout market odds.
+spread,T2H,Ridge,Nf63c25a66e,173,284,0.2352685,4436,"Opponent quality, football interactions, longer form, recent form, changes in form, rest and schedule, scoring, score variability. More weight on both-payout market odds."
+spread,T2H,PLSRegression,Ned967aa762,172,284,0.233685,192,Archived recent team form. More weight on both-payout market odds.
+spread,T2H,ElasticNet,Nc05b716077,172,284,0.2353528,192,Archived recent team form. More weight on both-payout market odds.
+spread,T2H,HuberRegressor,Ncb8b40c1e4,172,284,0.2356939,192,Archived recent team form. More weight on both-payout market odds.
+spread,T2H,RANSACRegressor,N80cdd0bb0f,172,284,0.2359493,192,Archived recent team form. More weight on both-payout market odds.
+spread,T2H,DecisionTreeRegressor,N9490cf0079,172,284,0.2388699,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+spread,T2H,Ensemble,N65f0554b52,171,284,0.2345368,132,Earlier-fold Mean ensemble using recent team form. More weight on both-payout market odds.
+spread,T2H,PoissonRegressor,Ndd55afb097,171,284,0.2351078,192,Archived recent team form. More weight on both-payout market odds.
+spread,T2H,QuantileRegressor,N46a9d909d4,171,284,0.2373607,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+spread,T2H,LogisticRegression,Nc88f2d558f,170,284,0.2386573,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+spread,T1H,NearestCentroid,N01ddd3b107,179,285,0.2374071,4468,"Prior errors, longer form, recent form, shared opponents, rest and schedule, scoring, trends. More weight on both-payout market odds."
+spread,T1H,BernoulliNB,N25dc7dc0b5,178,285,0.2388806,4392,"Opponent quality, prior errors, recent form. Paired odds, earlier comparable movement and model disagreement."
+spread,T1H,TheilSenRegressor,N72ec736ee6,177,285,0.2347705,192,Archived recent team form. More weight on both-payout market odds.
+spread,T1H,Perceptron,Nd05f55e41b,176,285,0.2337312,192,Archived recent team form. More weight on both-payout market odds.
+spread,T1H,OrthogonalMatchingPursuit,Nf4d2f1617d,176,285,0.2365745,192,Archived recent team form. More weight on both-payout market odds.
+spread,T1H,QuadraticDiscriminantAnalysis,Nc864c50ea5,176,285,0.2385556,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+spread,T1H,MLPRegressor,Nd2fcfa5ba1,175,285,0.2356831,124,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+spread,T1H,GaussianNB,N1c44a81be1,175,285,0.2370913,3980,"Longer form, recent form, shared opponents. More weight on both-payout market odds."
+spread,T1H,GaussianProcessRegressor,N1ca52c08b3,175,285,0.2371761,192,Archived recent team form. More weight on both-payout market odds.
+spread,T1H,LinearDiscriminantAnalysis,Nbf890e7225,175,285,0.2383498,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+spread,T1H,ARDRegression,Na53062d786,174,285,0.237693,192,Archived recent team form. More weight on both-payout market odds.
+spread,T1H,DecisionTreeRegressor,N4986ea2f19,174,285,0.2395089,192,Archived recent team form. More weight on both-payout market odds.
+spread,T1H,SVR,N9ab01824bc,173,285,0.2355726,192,Archived recent team form. More weight on both-payout market odds.
+spread,T1H,HistGradientBoostingRegressor,N1377af0b26,173,285,0.236562,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+spread,T1H,Ridge,Nc1477061a8,173,285,0.2375457,4436,Archived recent team form. More weight on both-payout market odds.
+spread,T1H,PoissonRegressor,N5aaccbbeed,173,285,0.2376125,192,Archived recent team form. More weight on both-payout market odds.
+spread,T1H,LinearRegression,N344b7c76f0,173,285,0.2382012,192,Archived recent team form. More weight on both-payout market odds.
+spread,T1H,HuberRegressor,N7faf5279a1,173,285,0.238458,192,Archived recent team form. More weight on both-payout market odds.
+spread,T1H,AdaBoostRegressor,N6dc277a9d4,173,285,0.2420732,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+spread,T1H,RANSACRegressor,N542492047c,172,285,0.2370553,192,Archived recent team form. More weight on both-payout market odds.
+spread,T1H,PLSRegression,N95e00dbb42,172,285,0.2374525,192,Archived recent team form. More weight on both-payout market odds.
+spread,T1H,ElasticNet,Nc6f550a30f,172,285,0.2375186,192,Archived recent team form. More weight on both-payout market odds.
+spread,T1H,GradientBoostingRegressor,N62e6d91f21,172,285,0.2375958,192,Archived recent team form. More weight on both-payout market odds.
+spread,T1H,KNeighborsRegressor,N0ba72e99fa,172,285,0.2419151,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+spread,T1H,QuantileRegressor,Ne2da288ccf,171,285,0.2355864,192,Archived recent team form. More weight on both-payout market odds.
+spread,T1H,RandomForestRegressor,N703c2c2dc8,171,285,0.2364951,192,Archived recent team form. More weight on both-payout market odds.
+spread,T1H,LogisticRegression,N63ccb3809d,170,285,0.2381312,192,Archived recent team form. More weight on both-payout market odds.
+spread,T1H,Ensemble,N63233247fc,170,285,0.238425,132,Earlier-fold Diverse ensemble using recent team form. Equal weight on both-payout market odds and the model.
+spread,T1H,ExtraTreesRegressor,Nef8a8132c9,168,285,0.2367877,192,Archived recent team form. More weight on both-payout market odds.
+spread,T45M,BernoulliNB,N6a0334d661,180,285,0.2342227,4392,"Prior errors, longer form, matchups. More weight on both-payout market odds."
+spread,T45M,TheilSenRegressor,N14fbd8ca25,180,285,0.2379884,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+spread,T45M,NearestCentroid,N8580d743ca,179,285,0.2347895,4468,"Longer form, recent form, power ratings, rest and schedule, trends. More weight on both-payout market odds."
+spread,T45M,OrthogonalMatchingPursuit,Nf4d2f1617d,178,285,0.2345168,192,Archived recent team form. More weight on both-payout market odds.
+spread,T45M,GaussianProcessRegressor,N1ca52c08b3,178,285,0.2350087,192,Archived recent team form. More weight on both-payout market odds.
+spread,T45M,QuadraticDiscriminantAnalysis,N2d20dfe99c,177,285,0.232596,192,Archived recent team form. More weight on both-payout market odds.
+spread,T45M,ARDRegression,Nf12835db98,177,285,0.235156,192,Archived recent team form. More weight on both-payout market odds.
+spread,T45M,Perceptron,Nd05f55e41b,176,285,0.2311502,192,Archived recent team form. More weight on both-payout market odds.
+spread,T45M,LinearDiscriminantAnalysis,Na43c242458,176,285,0.2329194,192,Archived recent team form. More weight on both-payout market odds.
+spread,T45M,SVR,N9ab01824bc,176,285,0.2336556,192,Archived recent team form. More weight on both-payout market odds.
+spread,T45M,MLPRegressor,Nd2fcfa5ba1,176,285,0.2340893,124,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+spread,T45M,GaussianNB,N2d3dee307b,176,285,0.2352805,3980,"Longer form, recent form, matchups, trends, score variability. More weight on both-payout market odds."
+spread,T45M,PoissonRegressor,Nc4af9c4644,176,285,0.2358175,192,Archived recent team form. More weight on both-payout market odds.
+spread,T45M,QuantileRegressor,Ne2da288ccf,175,285,0.2335443,192,Archived recent team form. More weight on both-payout market odds.
+spread,T45M,PLSRegression,N54516ab3b4,175,285,0.233991,192,Archived recent team form. More weight on both-payout market odds.
+spread,T45M,HistGradientBoostingRegressor,N1377af0b26,175,285,0.2348032,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+spread,T45M,HuberRegressor,Nbee6d87191,175,285,0.2354179,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+spread,T45M,Ridge,N203ec6243c,175,285,0.2354374,4436,Archived recent team form. More weight on both-payout market odds.
+spread,T45M,ElasticNet,Nc6f550a30f,175,285,0.2355792,192,Archived recent team form. More weight on both-payout market odds.
+spread,T45M,LinearRegression,N344b7c76f0,175,285,0.2361835,192,Archived recent team form. More weight on both-payout market odds.
+spread,T45M,DecisionTreeRegressor,N4986ea2f19,174,285,0.237762,192,Archived recent team form. More weight on both-payout market odds.
+spread,T45M,KNeighborsRegressor,N3ecf04a9e0,173,285,0.2333912,192,Archived recent team form. More weight on both-payout market odds.
+spread,T45M,AdaBoostRegressor,N2f48c5768d,173,285,0.2334671,192,Archived recent team form. More weight on both-payout market odds.
+spread,T45M,GradientBoostingRegressor,N39cbf6b670,173,285,0.2336768,192,Archived recent team form. More weight on both-payout market odds.
+spread,T45M,Ensemble,N923b33b48b,173,285,0.2339492,132,Earlier-fold Diverse ensemble using recent team form. More weight on both-payout market odds.
+spread,T45M,RandomForestRegressor,N703c2c2dc8,173,285,0.2345897,192,Archived recent team form. More weight on both-payout market odds.
+spread,T45M,RANSACRegressor,N542492047c,173,285,0.2349649,192,Archived recent team form. More weight on both-payout market odds.
+spread,T45M,ExtraTreesRegressor,N5cc42ff0b2,171,285,0.2388107,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+spread,T45M,LogisticRegression,N34d4c09b96,170,285,0.2361468,192,Archived recent team form. More weight on both-payout market odds.
+spread,T30M,BernoulliNB,N6a0334d661,179,285,0.2367775,4392,"Prior errors, longer form, matchups. More weight on both-payout market odds."
+spread,T30M,TheilSenRegressor,N14fbd8ca25,179,285,0.2405256,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+spread,T30M,NearestCentroid,Nb19b3f72a6,178,285,0.2363435,4468,"Football interactions, longer form, recent form, matchups, rest and schedule. More weight on both-payout market odds."
+spread,T30M,GaussianProcessRegressor,Ndf2c8bc280,177,285,0.2377552,192,Archived recent team form. More weight on both-payout market odds.
+spread,T30M,MLPRegressor,Nd2fcfa5ba1,176,285,0.2366009,124,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+spread,T30M,Perceptron,Nd05f55e41b,175,285,0.2340864,192,Archived recent team form. More weight on both-payout market odds.
+spread,T30M,SVR,N9ab01824bc,175,285,0.2362251,192,Archived recent team form. More weight on both-payout market odds.
+spread,T30M,GaussianNB,N1c44a81be1,175,285,0.2378841,3980,"Longer form, recent form, shared opponents. More weight on both-payout market odds."
+spread,T30M,ARDRegression,Nf12835db98,175,285,0.2379318,192,Archived recent team form. More weight on both-payout market odds.
+spread,T30M,PoissonRegressor,N4acaba8560,175,285,0.2381396,192,Archived recent team form. More weight on both-payout market odds.
+spread,T30M,QuadraticDiscriminantAnalysis,N2d20dfe99c,174,285,0.235076,192,Archived recent team form. More weight on both-payout market odds.
+spread,T30M,QuantileRegressor,Ne2da288ccf,174,285,0.2362434,192,Archived recent team form. More weight on both-payout market odds.
+spread,T30M,PLSRegression,N54516ab3b4,174,285,0.2367397,192,Archived recent team form. More weight on both-payout market odds.
+spread,T30M,OrthogonalMatchingPursuit,Nf4d2f1617d,174,285,0.237243,192,Archived recent team form. More weight on both-payout market odds.
+spread,T30M,HistGradientBoostingRegressor,N1377af0b26,174,285,0.237373,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+spread,T30M,Ridge,N6111b6b11b,174,285,0.2381696,4436,Archived recent team form. More weight on both-payout market odds.
+spread,T30M,ElasticNet,Nc6f550a30f,174,285,0.2382971,192,Archived recent team form. More weight on both-payout market odds.
+spread,T30M,RANSACRegressor,N8c12faacd8,174,285,0.2391865,192,Archived recent team form. More weight on both-payout market odds.
+spread,T30M,LinearDiscriminantAnalysis,Na43c242458,173,285,0.2355572,192,Archived recent team form. More weight on both-payout market odds.
+spread,T30M,GradientBoostingRegressor,N39cbf6b670,173,285,0.2365962,192,Archived recent team form. More weight on both-payout market odds.
+spread,T30M,Ensemble,N923b33b48b,173,285,0.2366514,132,Earlier-fold Diverse ensemble using recent team form. More weight on both-payout market odds.
+spread,T30M,HuberRegressor,Ncb8b40c1e4,173,285,0.2388165,192,Archived recent team form. More weight on both-payout market odds.
+spread,T30M,KNeighborsRegressor,N3ecf04a9e0,172,285,0.2362241,192,Archived recent team form. More weight on both-payout market odds.
+spread,T30M,RandomForestRegressor,N703c2c2dc8,172,285,0.2371499,192,Archived recent team form. More weight on both-payout market odds.
+spread,T30M,LinearRegression,N7540a472ac,172,285,0.2390904,192,Archived recent team form. More weight on both-payout market odds.
+spread,T30M,AdaBoostRegressor,N5e4d0598f9,171,285,0.2357126,192,Archived recent team form. More weight on both-payout market odds.
+spread,T30M,DecisionTreeRegressor,Nb8eabd6699,171,285,0.2381433,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+spread,T30M,LogisticRegression,N63ccb3809d,170,285,0.2389129,192,Archived recent team form. More weight on both-payout market odds.
+spread,T30M,ExtraTreesRegressor,Nf2c6a0c7bd,170,285,0.2405607,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+spread,T15M,TheilSenRegressor,N7e9e0766ca,180,285,0.2404112,192,Archived recent team form. More weight on both-payout market odds.
+spread,T15M,AdaBoostRegressor,N2f48c5768d,177,285,0.2380561,192,Archived recent team form. More weight on both-payout market odds.
+spread,T15M,KNeighborsRegressor,N3ecf04a9e0,176,285,0.2378949,192,Archived recent team form. More weight on both-payout market odds.
+spread,T15M,GaussianProcessRegressor,Ndf2c8bc280,176,285,0.2386573,192,Archived recent team form. More weight on both-payout market odds.
+spread,T15M,SVR,N9ab01824bc,175,285,0.2379952,192,Archived recent team form. More weight on both-payout market odds.
+spread,T15M,GradientBoostingRegressor,N39cbf6b670,175,285,0.2381795,192,Archived recent team form. More weight on both-payout market odds.
+spread,T15M,BernoulliNB,N529c7948ee,175,285,0.2390729,4392,"Recent form, matchups, changes in form, trends. Paired odds, earlier comparable movement and model disagreement."
+spread,T15M,ARDRegression,Nf12835db98,175,285,0.2393825,192,Archived recent team form. More weight on both-payout market odds.
+spread,T15M,MLPRegressor,Nd2fcfa5ba1,174,285,0.2376758,124,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+spread,T15M,Ensemble,N923b33b48b,174,285,0.2381898,132,Earlier-fold Diverse ensemble using recent team form. More weight on both-payout market odds.
+spread,T15M,PLSRegression,N54516ab3b4,174,285,0.2383649,192,Archived recent team form. More weight on both-payout market odds.
+spread,T15M,GaussianNB,N4ab3af8d61,174,285,0.2390311,3980,"Longer form, recent form. More weight on both-payout market odds."
+spread,T15M,LinearDiscriminantAnalysis,Ne2fb754405,174,285,0.2395341,192,Archived recent team form. More weight on both-payout market odds.
+spread,T15M,HuberRegressor,N334203244a,174,285,0.2411454,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+spread,T15M,NearestCentroid,N0ed96e0333,173,285,0.2386894,4468,"Prior errors, recent form. More weight on both-payout market odds."
+spread,T15M,OrthogonalMatchingPursuit,Nf4d2f1617d,173,285,0.2386941,192,Archived recent team form. More weight on both-payout market odds.
+spread,T15M,HistGradientBoostingRegressor,Nfb34a828e5,173,285,0.2387057,192,Archived recent team form. More weight on both-payout market odds.
+spread,T15M,PoissonRegressor,N569ce74f7d,173,285,0.2394423,192,Archived recent team form. More weight on both-payout market odds.
+spread,T15M,Ridge,N203ec6243c,173,285,0.2395725,4436,Archived recent team form. More weight on both-payout market odds.
+spread,T15M,Perceptron,Na4866f701e,173,285,0.2424074,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+spread,T15M,QuadraticDiscriminantAnalysis,N272739ccc4,172,285,0.2385617,192,Archived recent team form. More weight on both-payout market odds.
+spread,T15M,QuantileRegressor,N1e8924565d,172,285,0.2385928,192,Archived recent team form. More weight on both-payout market odds.
+spread,T15M,ElasticNet,Nc6f550a30f,172,285,0.2397089,192,Archived recent team form. More weight on both-payout market odds.
+spread,T15M,RANSACRegressor,N8524201c54,172,285,0.2415559,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+spread,T15M,DecisionTreeRegressor,N4a49551276,172,285,0.2422248,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+spread,T15M,LinearRegression,Nca664bc158,171,285,0.2403817,192,Archived recent team form. More weight on both-payout market odds.
+spread,T15M,RandomForestRegressor,N995d5d076d,171,285,0.2409387,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+spread,T15M,LogisticRegression,N34d4c09b96,170,285,0.2402993,192,Archived recent team form. More weight on both-payout market odds.
+spread,T15M,ExtraTreesRegressor,N435bedf925,169,285,0.2413537,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+spread,T10M,TheilSenRegressor,N72ec736ee6,177,285,0.2344235,192,Archived recent team form. More weight on both-payout market odds.
+spread,T10M,BernoulliNB,Nad8164a257,177,285,0.2353757,4392,"Prior errors, longer form, recent form, power ratings. Paired odds, earlier comparable movement and model disagreement."
+spread,T10M,Perceptron,Nd05f55e41b,176,285,0.2330427,192,Archived recent team form. More weight on both-payout market odds.
+spread,T10M,NearestCentroid,N2302466dad,175,285,0.2355086,4468,"Football interactions, longer form, recent form, matchups, rest and schedule, trends. More weight on both-payout market odds."
+spread,T10M,MLPRegressor,Nd2fcfa5ba1,175,285,0.2356921,124,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+spread,T10M,GaussianProcessRegressor,N1ca52c08b3,175,285,0.2367931,192,Archived recent team form. More weight on both-payout market odds.
+spread,T10M,QuadraticDiscriminantAnalysis,N77520c31d5,175,285,0.2380098,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+spread,T10M,SVR,N9ab01824bc,174,285,0.2352762,192,Archived recent team form. More weight on both-payout market odds.
+spread,T10M,OrthogonalMatchingPursuit,Nf4d2f1617d,174,285,0.2362989,192,Archived recent team form. More weight on both-payout market odds.
+spread,T10M,ARDRegression,Nf12835db98,174,285,0.2369919,192,Archived recent team form. More weight on both-payout market odds.
+spread,T10M,PoissonRegressor,N4acaba8560,174,285,0.2371548,192,Archived recent team form. More weight on both-payout market odds.
+spread,T10M,LinearDiscriminantAnalysis,N46fe64039f,173,285,0.2365657,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+spread,T10M,GaussianNB,Ne67f9e82fe,173,285,0.2367032,3980,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+spread,T10M,Ridge,N6111b6b11b,173,285,0.2371926,4436,Archived recent team form. More weight on both-payout market odds.
+spread,T10M,ElasticNet,Nc6f550a30f,173,285,0.2373233,192,Archived recent team form. More weight on both-payout market odds.
+spread,T10M,QuantileRegressor,Ne2da288ccf,172,285,0.2352989,192,Archived recent team form. More weight on both-payout market odds.
+spread,T10M,PLSRegression,N22e6e4c782,172,285,0.235701,192,Archived recent team form. More weight on both-payout market odds.
+spread,T10M,HuberRegressor,Na072aeb70c,172,285,0.2392781,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+spread,T10M,KNeighborsRegressor,N3ecf04a9e0,171,285,0.2351984,192,Archived recent team form. More weight on both-payout market odds.
+spread,T10M,GradientBoostingRegressor,N39cbf6b670,171,285,0.2356035,192,Archived recent team form. More weight on both-payout market odds.
+spread,T10M,LinearRegression,N466fbd9945,171,285,0.2381174,192,Archived recent team form. More weight on both-payout market odds.
+spread,T10M,RANSACRegressor,N8524201c54,171,285,0.2397515,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+spread,T10M,DecisionTreeRegressor,Nd9dcc04843,171,285,0.2419987,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+spread,T10M,AdaBoostRegressor,N2f48c5768d,170,285,0.2354013,192,Archived recent team form. More weight on both-payout market odds.
+spread,T10M,RandomForestRegressor,N3c651b8558,170,285,0.2402631,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+spread,T10M,Ensemble,N923b33b48b,169,285,0.2356741,132,Earlier-fold Diverse ensemble using recent team form. More weight on both-payout market odds.
+spread,T10M,HistGradientBoostingRegressor,Nfb34a828e5,169,285,0.2360148,192,Archived recent team form. More weight on both-payout market odds.
+spread,T10M,ExtraTreesRegressor,Nf2770ccb3e,168,285,0.2399964,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+spread,T10M,LogisticRegression,N793d692048,168,285,0.240388,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+spread,T5M,TheilSenRegressor,Nf0fa701924,180,285,0.2341066,192,Archived recent team form. More weight on both-payout market odds.
+spread,T5M,BernoulliNB,N6a0334d661,180,285,0.2348903,4392,"Prior errors, longer form, matchups. More weight on both-payout market odds."
+spread,T5M,Perceptron,Nda5952039b,179,285,0.2328351,192,Archived recent team form. More weight on both-payout market odds.
+spread,T5M,NearestCentroid,Nb3ce2ddd67,178,285,0.2342591,4468,"Prior errors, longer form, recent form, matchups, rest and schedule. More weight on both-payout market odds."
+spread,T5M,GaussianProcessRegressor,Ndf2c8bc280,178,285,0.2357202,192,Archived recent team form. More weight on both-payout market odds.
+spread,T5M,MLPRegressor,N81d0e3dd78,177,285,0.2355064,124,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+spread,T5M,PoissonRegressor,N4acaba8560,177,285,0.2361004,192,Archived recent team form. More weight on both-payout market odds.
+spread,T5M,Ridge,N203ec6243c,177,285,0.2361431,4436,Archived recent team form. More weight on both-payout market odds.
+spread,T5M,ElasticNet,Nc6f550a30f,177,285,0.236268,192,Archived recent team form. More weight on both-payout market odds.
+spread,T5M,QuadraticDiscriminantAnalysis,N2d20dfe99c,176,285,0.2330314,192,Archived recent team form. More weight on both-payout market odds.
+spread,T5M,GaussianNB,Ne67f9e82fe,176,285,0.2356824,3980,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+spread,T5M,PLSRegression,N95e00dbb42,176,285,0.2361279,192,Archived recent team form. More weight on both-payout market odds.
+spread,T5M,LinearDiscriminantAnalysis,Na43c242458,175,285,0.2335139,192,Archived recent team form. More weight on both-payout market odds.
+spread,T5M,SVR,N9ab01824bc,175,285,0.2342092,192,Archived recent team form. More weight on both-payout market odds.
+spread,T5M,GradientBoostingRegressor,N39cbf6b670,175,285,0.2345695,192,Archived recent team form. More weight on both-payout market odds.
+spread,T5M,KNeighborsRegressor,N70240a97b8,175,285,0.2357974,192,Archived recent team form. More weight on both-payout market odds.
+spread,T5M,ARDRegression,Nf12835db98,175,285,0.2359296,192,Archived recent team form. More weight on both-payout market odds.
+spread,T5M,HistGradientBoostingRegressor,Nfb34a828e5,174,285,0.2349631,192,Archived recent team form. More weight on both-payout market odds.
+spread,T5M,OrthogonalMatchingPursuit,Nf4d2f1617d,174,285,0.2352471,192,Archived recent team form. More weight on both-payout market odds.
+spread,T5M,HuberRegressor,N7faf5279a1,174,285,0.2371629,192,Archived recent team form. More weight on both-payout market odds.
+spread,T5M,RANSACRegressor,N8524201c54,174,285,0.2387154,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+spread,T5M,AdaBoostRegressor,N5e4d0598f9,173,285,0.2337126,192,Archived recent team form. More weight on both-payout market odds.
+spread,T5M,QuantileRegressor,Ne2da288ccf,173,285,0.2342463,192,Archived recent team form. More weight on both-payout market odds.
+spread,T5M,Ensemble,N65f0554b52,173,285,0.2355472,132,Earlier-fold Mean ensemble using recent team form. More weight on both-payout market odds.
+spread,T5M,LinearRegression,N466fbd9945,173,285,0.2370542,192,Archived recent team form. More weight on both-payout market odds.
+spread,T5M,RandomForestRegressor,N3cc23c1465,173,285,0.2384708,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+spread,T5M,DecisionTreeRegressor,Nd9dcc04843,173,285,0.2409592,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+spread,T5M,ExtraTreesRegressor,Ne11699a2bb,172,285,0.2366759,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+spread,T5M,LogisticRegression,N93ba7457bd,170,285,0.2395565,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+total,T5D,BernoulliNB,Ne0a95f65fc,139,244,0.2516877,4392,"Football interactions, changes in form, rest and schedule, trends, score variability. Equal weight on both-payout market odds and the model."
+total,T5D,Perceptron,N8ef6102518,137,244,0.249766,192,Archived recent team form. More weight on both-payout market odds.
+total,T5D,MLPRegressor,Nf1afca3df5,137,244,0.2520456,124,"Prior-season ratings, matchups, rest and recent form. Repriced without payout weighting."
+total,T5D,TheilSenRegressor,N2abdfec6b1,137,244,0.2526701,192,"Prior-season ratings, schedule and matchups. Equal weight on both-payout market odds and the model."
+total,T5D,LinearRegression,Ne2128fad88,136,244,0.2504945,192,"Prior-season ratings, matchups, rest and recent form. Repriced without payout weighting."
+total,T5D,AdaBoostRegressor,N72602108b4,136,244,0.2540218,192,Archived recent team form. More weight on both-payout market odds.
+total,T5D,OrthogonalMatchingPursuit,N46af7a379f,134,244,0.2538071,192,Archived recent team form. More weight on both-payout market odds.
+total,T5D,GaussianNB,N4cebe6f7b3,134,244,0.2818169,3980,"Prior-season ratings, matchups, rest and recent form. Repriced without payout weighting."
+total,T5D,LogisticRegression,Nde78a7dde2,133,244,0.2576852,192,"Prior-season ratings, matchups, rest and recent form. Repriced without payout weighting."
+total,T5D,QuadraticDiscriminantAnalysis,N5f2d572702,133,244,0.2645972,192,"Prior-season ratings, matchups, rest and recent form. Repriced without payout weighting."
+total,T5D,NearestCentroid,N900ffe56e3,133,244,0.286645,4468,"Prior-season ratings, schedule and matchups. Repriced without payout weighting."
+total,T5D,LinearDiscriminantAnalysis,N6adae0f61f,132,244,0.2527024,192,"Prior-season ratings, matchups, rest and recent form. Repriced without payout weighting."
+total,T5D,RANSACRegressor,Na29977f3e3,132,244,0.253462,192,Archived recent team form. More weight on both-payout market odds.
+total,T5D,Ridge,N49ff161606,132,244,0.2545518,4436,Longer form. More weight on both-payout market odds.
+total,T5D,ARDRegression,N0227fc2dae,131,244,0.2536875,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+total,T5D,PoissonRegressor,Neaad987d01,131,244,0.2543405,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+total,T5D,HuberRegressor,N2b0b09c778,131,244,0.259789,192,Archived recent team form. Repriced without payout weighting.
+total,T5D,PLSRegression,N72cc902a24,130,244,0.2553591,192,"Prior-season ratings, matchups, rest and recent form. Equal weight on both-payout market odds and the model."
+total,T5D,HistGradientBoostingRegressor,N7dade31318,129,244,0.2550601,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+total,T5D,ElasticNet,Nac989a5922,129,244,0.2610216,192,Archived recent team form. Repriced without payout weighting.
+total,T5D,GaussianProcessRegressor,N1253b990da,128,244,0.2545299,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+total,T5D,Ensemble,Nb4072e558d,128,244,0.2545564,132,Earlier-fold Disagreement ensemble using recent team form. More weight on both-payout market odds.
+total,T5D,GradientBoostingRegressor,Nd3dad0d9bc,127,244,0.2548582,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+total,T5D,KNeighborsRegressor,N82cf9e7a11,126,244,0.2573356,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+total,T5D,SVR,N9ab01824bc,125,244,0.2549614,192,Archived recent team form. More weight on both-payout market odds.
+total,T5D,QuantileRegressor,Nb2b3e0f50b,124,244,0.2547544,192,Archived recent team form. More weight on both-payout market odds.
+total,T5D,RandomForestRegressor,Ndcd5e620e6,124,244,0.2551183,192,Archived recent team form. More weight on both-payout market odds.
+total,T5D,DecisionTreeRegressor,Ne29b32bf44,123,244,0.2556636,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+total,T5D,ExtraTreesRegressor,Nf2770ccb3e,122,244,0.2555838,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+total,T2D,TheilSenRegressor,Ncbd3a60090,161,283,0.2596291,192,"Prior-season ratings, schedule and matchups. Repriced without payout weighting."
+total,T2D,Perceptron,N6392b21bd9,160,283,0.2747951,192,Archived recent team form. Repriced without payout weighting.
+total,T2D,BernoulliNB,N3d1617457d,158,283,0.2527546,4392,"Power ratings, changes in form, rest and schedule, trends. Paired odds, earlier comparable movement and model disagreement."
+total,T2D,LinearRegression,Ne2128fad88,156,283,0.2511084,192,"Prior-season ratings, matchups, rest and recent form. Repriced without payout weighting."
+total,T2D,MLPRegressor,Nf1afca3df5,156,283,0.2523482,124,"Prior-season ratings, matchups, rest and recent form. Repriced without payout weighting."
+total,T2D,Ridge,N84e60041f7,155,283,0.2595199,4436,"Prior-season ratings, matchups, rest and recent form. Repriced without payout weighting."
+total,T2D,ElasticNet,Nac989a5922,155,283,0.2608777,192,Archived recent team form. Repriced without payout weighting.
+total,T2D,NearestCentroid,N900ffe56e3,155,283,0.2834233,4468,"Prior-season ratings, schedule and matchups. Repriced without payout weighting."
+total,T2D,OrthogonalMatchingPursuit,N364408ae5e,154,283,0.2546572,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+total,T2D,HuberRegressor,N6ca5450fbd,154,283,0.2553852,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+total,T2D,LogisticRegression,Nde78a7dde2,154,283,0.2579677,192,"Prior-season ratings, matchups, rest and recent form. Repriced without payout weighting."
+total,T2D,AdaBoostRegressor,N5d512461ac,154,283,0.2581159,192,"Prior-season ratings, matchups, rest and recent form. Repriced without payout weighting."
+total,T2D,GaussianNB,N4cebe6f7b3,154,283,0.2794791,3980,"Prior-season ratings, matchups, rest and recent form. Repriced without payout weighting."
+total,T2D,RANSACRegressor,N6a9ae21800,153,283,0.2518243,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+total,T2D,QuadraticDiscriminantAnalysis,Nee0315ae62,153,283,0.259282,192,"Prior-season ratings, schedule and matchups. Repriced without payout weighting."
+total,T2D,ARDRegression,N0227fc2dae,152,283,0.2541966,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+total,T2D,LinearDiscriminantAnalysis,N26c33255e3,152,283,0.2582816,192,"Prior-season ratings, matchups, rest and recent form. Repriced without payout weighting."
+total,T2D,PoissonRegressor,Na190b571f1,151,283,0.2548696,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+total,T2D,PLSRegression,N32ce104f26,151,283,0.2598065,192,"Prior-season ratings, schedule and matchups. Repriced without payout weighting."
+total,T2D,HistGradientBoostingRegressor,Nc2605edb21,149,283,0.2553242,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+total,T2D,Ensemble,Ne5605f4e87,147,283,0.2572996,132,Earlier-fold Trimmed ensemble using recent team form. Equal weight on both-payout market odds and the model.
+total,T2D,GaussianProcessRegressor,N261ec35011,147,283,0.2590372,192,"Prior-season ratings, matchups, rest and recent form. Repriced without payout weighting."
+total,T2D,SVR,N1f213335c1,147,283,0.2659114,192,"Prior-season ratings, schedule and matchups. Repriced without payout weighting."
+total,T2D,DecisionTreeRegressor,N2acd74eae5,147,283,0.2669735,192,"Prior-season ratings, matchups, rest and recent form. Repriced without payout weighting."
+total,T2D,ExtraTreesRegressor,N6d246989a0,146,283,0.2560844,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+total,T2D,KNeighborsRegressor,N619b4003da,145,283,0.2569799,192,Archived recent team form. More weight on both-payout market odds.
+total,T2D,GradientBoostingRegressor,Ncd7aa1b371,144,283,0.255933,192,"Prior-season ratings, schedule and matchups. Equal weight on both-payout market odds and the model."
+total,T2D,QuantileRegressor,N97916c275f,143,283,0.2568484,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+total,T2D,RandomForestRegressor,N8ac9a921e1,143,283,0.2656849,192,"Prior-season ratings, schedule and matchups. Repriced without payout weighting."
+total,T1D,TheilSenRegressor,Ncbd3a60090,162,284,0.2605023,192,"Prior-season ratings, schedule and matchups. Repriced without payout weighting."
+total,T1D,BernoulliNB,Ndb18d8e7a8,161,284,0.2498874,4392,"Power ratings, changes in form, rest and schedule, trends, score variability. Paired odds, earlier comparable movement and model disagreement."
+total,T1D,Perceptron,Nf532d199fd,161,284,0.2517498,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+total,T1D,LinearRegression,Ne2128fad88,158,284,0.2502551,192,"Prior-season ratings, matchups, rest and recent form. Repriced without payout weighting."
+total,T1D,ElasticNet,Nac989a5922,158,284,0.2593974,192,Archived recent team form. Repriced without payout weighting.
+total,T1D,MLPRegressor,Nf1afca3df5,157,284,0.2522492,124,"Prior-season ratings, matchups, rest and recent form. Repriced without payout weighting."
+total,T1D,HuberRegressor,N2b0b09c778,157,284,0.2573769,192,Archived recent team form. Repriced without payout weighting.
+total,T1D,AdaBoostRegressor,N5d512461ac,156,284,0.2570842,192,"Prior-season ratings, matchups, rest and recent form. Repriced without payout weighting."
+total,T1D,Ridge,N2d1727127f,156,284,0.2580468,4436,Archived recent team form. Repriced without payout weighting.
+total,T1D,OrthogonalMatchingPursuit,N1c71813f2f,156,284,0.2607255,192,Archived recent team form. Repriced without payout weighting.
+total,T1D,GaussianNB,N4cebe6f7b3,156,284,0.2785479,3980,"Prior-season ratings, matchups, rest and recent form. Repriced without payout weighting."
+total,T1D,PoissonRegressor,Na5d5538611,155,284,0.2587581,192,Archived recent team form. Repriced without payout weighting.
+total,T1D,QuadraticDiscriminantAnalysis,Nee0315ae62,155,284,0.2587984,192,"Prior-season ratings, schedule and matchups. Repriced without payout weighting."
+total,T1D,LogisticRegression,Nde78a7dde2,154,284,0.2574484,192,"Prior-season ratings, matchups, rest and recent form. Repriced without payout weighting."
+total,T1D,PLSRegression,N32ce104f26,154,284,0.2592725,192,"Prior-season ratings, schedule and matchups. Repriced without payout weighting."
+total,T1D,NearestCentroid,N900ffe56e3,154,284,0.284973,4468,"Prior-season ratings, schedule and matchups. Repriced without payout weighting."
+total,T1D,ARDRegression,N0227fc2dae,153,284,0.2527285,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+total,T1D,GradientBoostingRegressor,N95b6687d46,153,284,0.2552384,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+total,T1D,RANSACRegressor,Nc0d4147d14,153,284,0.2556552,192,Archived recent team form. Repriced without payout weighting.
+total,T1D,LinearDiscriminantAnalysis,N3fa9bc5a11,152,284,0.2536903,192,"Prior-season ratings, matchups, rest and recent form. Repriced without payout weighting."
+total,T1D,Ensemble,Ne5605f4e87,151,284,0.2558197,132,Earlier-fold Trimmed ensemble using recent team form. Equal weight on both-payout market odds and the model.
+total,T1D,HistGradientBoostingRegressor,Ne7fc5b3691,151,284,0.2618924,192,"Prior-season ratings, schedule and matchups. Repriced without payout weighting."
+total,T1D,GaussianProcessRegressor,Nc4db3e469e,150,284,0.2541431,192,"Prior-season ratings, schedule and matchups. Paired odds, earlier comparable movement and model disagreement."
+total,T1D,DecisionTreeRegressor,Nd9dcc04843,148,284,0.2553791,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+total,T1D,SVR,N1f213335c1,148,284,0.2660634,192,"Prior-season ratings, schedule and matchups. Repriced without payout weighting."
+total,T1D,QuantileRegressor,N1b16e35d51,147,284,0.2561732,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+total,T1D,KNeighborsRegressor,Na83ce43e4a,147,284,0.260279,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+total,T1D,ExtraTreesRegressor,N04b36ee6e3,144,284,0.2553154,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+total,T1D,RandomForestRegressor,Na9657d2c17,144,284,0.266249,192,"Prior-season ratings, schedule and matchups. Repriced without payout weighting."
+total,T2H,BernoulliNB,Na39b6175d2,162,284,0.2517316,4392,"Prior errors, matchups, changes in form. Equal weight on both-payout market odds and the model."
+total,T2H,MLPRegressor,Nf1afca3df5,161,284,0.2493493,124,"Prior-season ratings, matchups, rest and recent form. Repriced without payout weighting."
+total,T2H,Perceptron,N8ef6102518,161,284,0.2498084,192,Archived recent team form. More weight on both-payout market odds.
+total,T2H,OrthogonalMatchingPursuit,N1ad2a3ab27,161,284,0.2519164,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+total,T2H,AdaBoostRegressor,N716a7c7cb5,160,284,0.2526213,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+total,T2H,TheilSenRegressor,Ncbd3a60090,160,284,0.2595957,192,"Prior-season ratings, schedule and matchups. Repriced without payout weighting."
+total,T2H,LinearRegression,Ne2128fad88,159,284,0.2492553,192,"Prior-season ratings, matchups, rest and recent form. Repriced without payout weighting."
+total,T2H,Ridge,N193a874e9c,159,284,0.2518373,4436,"Opponent quality, matchups, power ratings, changes in form, rest and schedule, scoring, score variability. Equal weight on both-payout market odds and the model."
+total,T2H,GaussianNB,N48bae86bf8,159,284,0.2523104,3980,Longer form. Equal weight on both-payout market odds and the model.
+total,T2H,PoissonRegressor,N270057993d,159,284,0.252534,192,Archived recent team form. More weight on both-payout market odds.
+total,T2H,ElasticNet,N5ea86abfcb,159,284,0.2531572,192,Archived recent team form. More weight on both-payout market odds.
+total,T2H,HuberRegressor,N2b0b09c778,159,284,0.2553482,192,Archived recent team form. Repriced without payout weighting.
+total,T2H,ARDRegression,N0227fc2dae,158,284,0.2513338,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+total,T2H,RANSACRegressor,Na29977f3e3,158,284,0.2521317,192,Archived recent team form. More weight on both-payout market odds.
+total,T2H,QuadraticDiscriminantAnalysis,N5336afe704,157,284,0.2543296,192,Archived recent team form. More weight on both-payout market odds.
+total,T2H,LogisticRegression,N41d9b77111,157,284,0.2565484,192,"Prior-season ratings, matchups, rest and recent form. Repriced without payout weighting."
+total,T2H,LinearDiscriminantAnalysis,Nfac643b9de,156,284,0.2525472,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+total,T2H,PLSRegression,N8bef5f4c17,155,284,0.2534943,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+total,T2H,GaussianProcessRegressor,Nc4db3e469e,155,284,0.2535335,192,"Prior-season ratings, schedule and matchups. Paired odds, earlier comparable movement and model disagreement."
+total,T2H,DecisionTreeRegressor,Nd9dcc04843,155,284,0.2544422,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+total,T2H,HistGradientBoostingRegressor,N3c5c26a9f2,154,284,0.253458,192,Archived recent team form. More weight on both-payout market odds.
+total,T2H,Ensemble,N80be80a5d6,154,284,0.2536873,132,"Earlier-fold Stack ensemble using recent team form. Paired odds, earlier comparable movement and model disagreement."
+total,T2H,NearestCentroid,N900ffe56e3,154,284,0.2852287,4468,"Prior-season ratings, schedule and matchups. Repriced without payout weighting."
+total,T2H,GradientBoostingRegressor,N4d47bdcaf2,152,284,0.2533668,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+total,T2H,RandomForestRegressor,N9d1dff11a7,151,284,0.2550786,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+total,T2H,KNeighborsRegressor,N6333d14a31,151,284,0.2587795,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+total,T2H,QuantileRegressor,N0b75dea0ef,150,284,0.2538205,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+total,T2H,ExtraTreesRegressor,Nebafd4d6bd,149,284,0.2550541,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+total,T2H,SVR,Ncec29f029f,149,284,0.2553859,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+total,T1H,BernoulliNB,Na39b6175d2,165,285,0.2510362,4392,"Prior errors, matchups, changes in form. Equal weight on both-payout market odds and the model."
+total,T1H,Perceptron,N8ef6102518,162,285,0.2490211,192,Archived recent team form. More weight on both-payout market odds.
+total,T1H,MLPRegressor,Na17346a888,161,285,0.248385,124,"Prior-season ratings, matchups, rest and recent form. Paired odds, earlier comparable movement and model disagreement."
+total,T1H,TheilSenRegressor,N04e878c5c8,161,285,0.2497416,192,"Prior-season ratings, matchups, rest and recent form. Paired odds, earlier comparable movement and model disagreement."
+total,T1H,LinearRegression,N2e8060fa8d,161,285,0.2515955,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+total,T1H,ARDRegression,N80bd55e9c1,160,285,0.2505112,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+total,T1H,OrthogonalMatchingPursuit,N1ad2a3ab27,160,285,0.2509383,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+total,T1H,RANSACRegressor,Na29977f3e3,160,285,0.2510799,192,Archived recent team form. More weight on both-payout market odds.
+total,T1H,HuberRegressor,N2b0b09c778,160,285,0.2554114,192,Archived recent team form. Repriced without payout weighting.
+total,T1H,PoissonRegressor,Nffc2f96f90,159,285,0.2505041,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+total,T1H,Ridge,N338e95a716,159,285,0.2508476,4436,"Opponent quality, matchups, power ratings, changes in form, rest and schedule, scoring. Equal weight on both-payout market odds and the model."
+total,T1H,AdaBoostRegressor,N716a7c7cb5,159,285,0.251575,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+total,T1H,HistGradientBoostingRegressor,N3c5c26a9f2,159,285,0.2524444,192,Archived recent team form. More weight on both-payout market odds.
+total,T1H,LogisticRegression,Nf4589cc366,159,285,0.2526233,192,Archived recent team form. More weight on both-payout market odds.
+total,T1H,GaussianNB,N9c887528ac,158,285,0.2516056,3980,"Longer form, power ratings, changes in form, rest and schedule, trends, score variability. Paired odds, earlier comparable movement and model disagreement."
+total,T1H,LinearDiscriminantAnalysis,N28945bd35b,158,285,0.2516297,192,Archived recent team form. More weight on both-payout market odds.
+total,T1H,ElasticNet,N2b978dcd6e,158,285,0.2517498,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+total,T1H,GaussianProcessRegressor,N9a400d4ef7,158,285,0.2524065,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+total,T1H,QuadraticDiscriminantAnalysis,Nba486a9e51,157,285,0.2519311,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+total,T1H,PLSRegression,N11323c1597,157,285,0.2526553,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+total,T1H,DecisionTreeRegressor,Nd9dcc04843,157,285,0.2532136,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+total,T1H,GradientBoostingRegressor,N16b8c67b6c,156,285,0.2527366,192,Archived recent team form. More weight on both-payout market odds.
+total,T1H,NearestCentroid,N9f92c3e7d5,155,285,0.2524595,4468,Longer form. More weight on both-payout market odds.
+total,T1H,Ensemble,N80be80a5d6,154,285,0.2527173,132,"Earlier-fold Stack ensemble using recent team form. Paired odds, earlier comparable movement and model disagreement."
+total,T1H,QuantileRegressor,Ne2da288ccf,154,285,0.253191,192,Archived recent team form. More weight on both-payout market odds.
+total,T1H,ExtraTreesRegressor,Ndc96c7e1a2,154,285,0.2534896,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+total,T1H,SVR,Na3773ec902,153,285,0.2529099,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+total,T1H,KNeighborsRegressor,N619b4003da,152,285,0.2537137,192,Archived recent team form. More weight on both-payout market odds.
+total,T1H,RandomForestRegressor,Nf613d77969,151,285,0.253271,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+total,T45M,BernoulliNB,N48d1774d80,166,285,0.2468482,4392,"Football interactions, matchups, changes in form, rest and schedule, trends, score variability. Paired odds, earlier comparable movement and model disagreement."
+total,T45M,MLPRegressor,N3c2e1f7ac5,163,285,0.2476676,124,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+total,T45M,ARDRegression,N80bd55e9c1,163,285,0.2490695,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+total,T45M,OrthogonalMatchingPursuit,N1ad2a3ab27,163,285,0.2494432,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+total,T45M,LinearRegression,Ncac68aca04,163,285,0.2503517,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+total,T45M,Perceptron,Ne614174f2e,162,285,0.2469565,192,Archived recent team form. More weight on both-payout market odds.
+total,T45M,TheilSenRegressor,N04e878c5c8,162,285,0.248318,192,"Prior-season ratings, matchups, rest and recent form. Paired odds, earlier comparable movement and model disagreement."
+total,T45M,RANSACRegressor,N7db19431fd,162,285,0.2492266,192,Archived recent team form. More weight on both-payout market odds.
+total,T45M,PoissonRegressor,N9ad5b6c8cf,162,285,0.2492526,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+total,T45M,GaussianNB,Ned41fbec8f,162,285,0.2498724,3980,"Longer form. Paired odds, earlier comparable movement and model disagreement."
+total,T45M,ElasticNet,N18d513f9b5,162,285,0.2501452,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+total,T45M,Ridge,Ne1b4b232e9,162,285,0.2503563,4436,"Longer form. Paired odds, earlier comparable movement and model disagreement."
+total,T45M,AdaBoostRegressor,N94238727f6,161,285,0.2503444,192,Archived recent team form. More weight on both-payout market odds.
+total,T45M,HuberRegressor,N2b0b09c778,161,285,0.2546774,192,Archived recent team form. Repriced without payout weighting.
+total,T45M,LogisticRegression,Nb3ac5f90dd,160,285,0.2503757,192,"Prior-season ratings, matchups, rest and recent form. Paired odds, earlier comparable movement and model disagreement."
+total,T45M,LinearDiscriminantAnalysis,N28945bd35b,159,285,0.2498644,192,Archived recent team form. More weight on both-payout market odds.
+total,T45M,GaussianProcessRegressor,Nc41e3801c7,159,285,0.2505207,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+total,T45M,NearestCentroid,Nd29e4edbc7,159,285,0.2506891,4468,"Longer form. Paired odds, earlier comparable movement and model disagreement."
+total,T45M,GradientBoostingRegressor,N16b8c67b6c,159,285,0.2509551,192,Archived recent team form. More weight on both-payout market odds.
+total,T45M,HistGradientBoostingRegressor,Nc2605edb21,159,285,0.2510949,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+total,T45M,PLSRegression,N0902b27366,159,285,0.2513006,192,Archived recent team form. More weight on both-payout market odds.
+total,T45M,QuadraticDiscriminantAnalysis,N8c320bd6ca,158,285,0.250196,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+total,T45M,Ensemble,N80be80a5d6,158,285,0.2511595,132,"Earlier-fold Stack ensemble using recent team form. Paired odds, earlier comparable movement and model disagreement."
+total,T45M,DecisionTreeRegressor,N3893043a26,158,285,0.2514313,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+total,T45M,QuantileRegressor,Ne2da288ccf,157,285,0.2514206,192,Archived recent team form. More weight on both-payout market odds.
+total,T45M,SVR,Neffb5c5ba0,156,285,0.2513475,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+total,T45M,ExtraTreesRegressor,Ndc96c7e1a2,156,285,0.2517658,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+total,T45M,RandomForestRegressor,N3cc23c1465,154,285,0.2514908,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+total,T45M,KNeighborsRegressor,N079f2b0982,153,285,0.2565809,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+total,T30M,BernoulliNB,Nec2391d4ba,164,285,0.2489139,4392,"Longer form, shared opponents, rest and schedule. Equal weight on both-payout market odds and the model."
+total,T30M,MLPRegressor,Na17346a888,163,285,0.2479668,124,"Prior-season ratings, matchups, rest and recent form. Paired odds, earlier comparable movement and model disagreement."
+total,T30M,OrthogonalMatchingPursuit,N1ad2a3ab27,163,285,0.2504929,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+total,T30M,Perceptron,N8ef6102518,162,285,0.2480908,192,Archived recent team form. More weight on both-payout market odds.
+total,T30M,RANSACRegressor,N34f938065f,161,285,0.2490011,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+total,T30M,TheilSenRegressor,N2f099b8cdb,161,285,0.2492122,192,"Prior-season ratings, matchups, rest and recent form. Equal weight on both-payout market odds and the model."
+total,T30M,ARDRegression,N80bd55e9c1,161,285,0.2500578,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+total,T30M,AdaBoostRegressor,N72602108b4,161,285,0.2510412,192,Archived recent team form. More weight on both-payout market odds.
+total,T30M,LinearRegression,Ne2128fad88,160,285,0.2489121,192,"Prior-season ratings, matchups, rest and recent form. Repriced without payout weighting."
+total,T30M,ElasticNet,N2b978dcd6e,160,285,0.2511265,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+total,T30M,Ridge,N8f3181d668,160,285,0.2514009,4436,Longer form. Equal weight on both-payout market odds and the model.
+total,T30M,HuberRegressor,N2b0b09c778,160,285,0.2554114,192,Archived recent team form. Repriced without payout weighting.
+total,T30M,PoissonRegressor,N270057993d,159,285,0.2506082,192,Archived recent team form. More weight on both-payout market odds.
+total,T30M,LinearDiscriminantAnalysis,N28945bd35b,159,285,0.2507013,192,Archived recent team form. More weight on both-payout market odds.
+total,T30M,GaussianNB,Ned41fbec8f,159,285,0.2509056,3980,"Longer form. Paired odds, earlier comparable movement and model disagreement."
+total,T30M,NearestCentroid,N9f92c3e7d5,159,285,0.251544,4468,Longer form. More weight on both-payout market odds.
+total,T30M,GradientBoostingRegressor,Na73c9d0b0f,159,285,0.2518325,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+total,T30M,DecisionTreeRegressor,Nd9dcc04843,158,285,0.2523249,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+total,T30M,HistGradientBoostingRegressor,N30eb4aca9f,157,285,0.252035,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+total,T30M,LogisticRegression,N77b9607d86,157,285,0.2521558,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+total,T30M,Ensemble,N80be80a5d6,157,285,0.2522609,132,"Earlier-fold Stack ensemble using recent team form. Paired odds, earlier comparable movement and model disagreement."
+total,T30M,QuadraticDiscriminantAnalysis,N1fe374422b,156,285,0.2491495,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+total,T30M,GaussianProcessRegressor,N94528323fd,155,285,0.251421,192,Archived recent team form. More weight on both-payout market odds.
+total,T30M,PLSRegression,N7a74af4222,155,285,0.2520039,192,Archived recent team form. More weight on both-payout market odds.
+total,T30M,RandomForestRegressor,Ndcd5e620e6,155,285,0.2523433,192,Archived recent team form. More weight on both-payout market odds.
+total,T30M,SVR,N9ab01824bc,153,285,0.2522591,192,Archived recent team form. More weight on both-payout market odds.
+total,T30M,ExtraTreesRegressor,N4d8a72b632,153,285,0.2531125,192,Archived recent team form. More weight on both-payout market odds.
+total,T30M,QuantileRegressor,Ne2da288ccf,152,285,0.2522783,192,Archived recent team form. More weight on both-payout market odds.
+total,T30M,KNeighborsRegressor,N2c87c556e1,152,285,0.252977,192,Archived recent team form. More weight on both-payout market odds.
+total,T15M,BernoulliNB,N083944f2bf,166,285,0.249829,4392,"Longer form, shared opponents. Equal weight on both-payout market odds and the model."
+total,T15M,OrthogonalMatchingPursuit,N364408ae5e,164,285,0.2507051,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+total,T15M,AdaBoostRegressor,N72602108b4,163,285,0.2514563,192,Archived recent team form. More weight on both-payout market odds.
+total,T15M,TheilSenRegressor,Ncbd3a60090,163,285,0.2577046,192,"Prior-season ratings, schedule and matchups. Repriced without payout weighting."
+total,T15M,Perceptron,N8ef6102518,162,285,0.2487293,192,Archived recent team form. More weight on both-payout market odds.
+total,T15M,RANSACRegressor,N6a9ae21800,162,285,0.2488826,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+total,T15M,MLPRegressor,Nf1afca3df5,162,285,0.249169,124,"Prior-season ratings, matchups, rest and recent form. Repriced without payout weighting."
+total,T15M,Ridge,N541106aea9,162,285,0.2511829,4436,"Longer form, matchups, shared opponents, power ratings, changes in form, rest and schedule, scoring. More weight on both-payout market odds."
+total,T15M,ARDRegression,N80bd55e9c1,161,285,0.2503594,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+total,T15M,LinearDiscriminantAnalysis,N28945bd35b,161,285,0.2510269,192,Archived recent team form. More weight on both-payout market odds.
+total,T15M,GaussianNB,N48bae86bf8,161,285,0.2510993,3980,Longer form. Equal weight on both-payout market odds and the model.
+total,T15M,LinearRegression,Ncac68aca04,161,285,0.2513024,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+total,T15M,ElasticNet,N18d513f9b5,161,285,0.2513883,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+total,T15M,NearestCentroid,N9f92c3e7d5,161,285,0.2518898,4468,Longer form. More weight on both-payout market odds.
+total,T15M,HuberRegressor,N2b0b09c778,161,285,0.2552569,192,Archived recent team form. Repriced without payout weighting.
+total,T15M,QuadraticDiscriminantAnalysis,N8c320bd6ca,160,285,0.2516563,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+total,T15M,GradientBoostingRegressor,Na73c9d0b0f,160,285,0.2522775,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+total,T15M,LogisticRegression,Nd3862cedb1,159,285,0.250559,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+total,T15M,HistGradientBoostingRegressor,Nc2605edb21,159,285,0.2521201,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+total,T15M,PoissonRegressor,N9ad5b6c8cf,158,285,0.2502007,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+total,T15M,PLSRegression,N7a74af4222,158,285,0.2523953,192,Archived recent team form. More weight on both-payout market odds.
+total,T15M,Ensemble,N7c924c67d1,158,285,0.2523966,132,Earlier-fold Stack ensemble using recent team form. Equal weight on both-payout market odds and the model.
+total,T15M,DecisionTreeRegressor,Naf458f5f01,158,285,0.2533421,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+total,T15M,GaussianProcessRegressor,Nc9e40e5dbf,156,285,0.2520624,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+total,T15M,RandomForestRegressor,Ndcd5e620e6,156,285,0.2528095,192,Archived recent team form. More weight on both-payout market odds.
+total,T15M,QuantileRegressor,N74dfbb07b2,156,285,0.2531008,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+total,T15M,SVR,Nd8e0e93962,156,285,0.2535877,192,Archived recent team form. More weight on both-payout market odds.
+total,T15M,KNeighborsRegressor,N3ecf04a9e0,155,285,0.2528491,192,Archived recent team form. More weight on both-payout market odds.
+total,T15M,ExtraTreesRegressor,N4d8a72b632,155,285,0.253518,192,Archived recent team form. More weight on both-payout market odds.
+total,T10M,MLPRegressor,Na17346a888,164,285,0.2482514,124,"Prior-season ratings, matchups, rest and recent form. Paired odds, earlier comparable movement and model disagreement."
+total,T10M,BernoulliNB,Nde84d18a0b,163,285,0.249173,4392,"Longer form, shared opponents, rest and schedule. Paired odds, earlier comparable movement and model disagreement."
+total,T10M,OrthogonalMatchingPursuit,N1ad2a3ab27,163,285,0.2507725,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+total,T10M,TheilSenRegressor,N6a26be180a,161,285,0.251829,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+total,T10M,Perceptron,N8ef6102518,160,285,0.2485398,192,Archived recent team form. More weight on both-payout market odds.
+total,T10M,LinearRegression,Ne2128fad88,160,285,0.2489545,192,"Prior-season ratings, matchups, rest and recent form. Repriced without payout weighting."
+total,T10M,Ridge,N193a874e9c,160,285,0.2505973,4436,"Opponent quality, matchups, power ratings, changes in form, rest and schedule, scoring, score variability. Equal weight on both-payout market odds and the model."
+total,T10M,HuberRegressor,N2b0b09c778,160,285,0.2554753,192,Archived recent team form. Repriced without payout weighting.
+total,T10M,PoissonRegressor,Nffc2f96f90,159,285,0.2503163,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+total,T10M,GaussianNB,Ned41fbec8f,159,285,0.2511828,3980,"Longer form. Paired odds, earlier comparable movement and model disagreement."
+total,T10M,AdaBoostRegressor,N72602108b4,159,285,0.2514516,192,Archived recent team form. More weight on both-payout market odds.
+total,T10M,RANSACRegressor,N8be8cd628c,159,285,0.2568383,192,"Prior-season ratings, schedule and matchups. Repriced without payout weighting."
+total,T10M,ElasticNet,N2b978dcd6e,158,285,0.2514132,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+total,T10M,LinearDiscriminantAnalysis,N6ea54c80f2,157,285,0.2502143,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+total,T10M,ARDRegression,N87559695bb,157,285,0.2514509,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+total,T10M,QuadraticDiscriminantAnalysis,Nba486a9e51,157,285,0.2515206,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+total,T10M,LogisticRegression,N2cc76e17d4,157,285,0.2524939,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+total,T10M,GradientBoostingRegressor,N95b6687d46,157,285,0.2526066,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+total,T10M,DecisionTreeRegressor,N1df2eb0367,157,285,0.2536041,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+total,T10M,NearestCentroid,Nd29e4edbc7,156,285,0.2519799,4468,"Longer form. Paired odds, earlier comparable movement and model disagreement."
+total,T10M,HistGradientBoostingRegressor,N30eb4aca9f,156,285,0.2523181,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+total,T10M,PLSRegression,N11323c1597,156,285,0.252486,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+total,T10M,RandomForestRegressor,N3cc23c1465,156,285,0.2527915,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+total,T10M,GaussianProcessRegressor,N598c483136,155,285,0.2522752,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+total,T10M,SVR,Neffb5c5ba0,155,285,0.2524642,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+total,T10M,Ensemble,N7c924c67d1,155,285,0.2525775,132,Earlier-fold Stack ensemble using recent team form. Equal weight on both-payout market odds and the model.
+total,T10M,ExtraTreesRegressor,Ndc96c7e1a2,153,285,0.2530325,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+total,T10M,QuantileRegressor,N74dfbb07b2,152,285,0.2530628,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+total,T10M,KNeighborsRegressor,Nc61a4f9d6b,151,285,0.2530255,192,Archived recent team form. More weight on both-payout market odds.
+total,T5M,Perceptron,N8ef6102518,164,285,0.2481092,192,Archived recent team form. More weight on both-payout market odds.
+total,T5M,MLPRegressor,N5d6a24eb78,164,285,0.2485771,124,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+total,T5M,OrthogonalMatchingPursuit,N1ad2a3ab27,164,285,0.2504088,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+total,T5M,BernoulliNB,Nde84d18a0b,162,285,0.2488485,4392,"Longer form, shared opponents, rest and schedule. Paired odds, earlier comparable movement and model disagreement."
+total,T5M,TheilSenRegressor,Nfa303ef5fb,162,285,0.2507368,192,"Prior-season ratings, matchups, rest and recent form. Paired odds, earlier comparable movement and model disagreement."
+total,T5M,LinearRegression,Ne2128fad88,160,285,0.2489121,192,"Prior-season ratings, matchups, rest and recent form. Repriced without payout weighting."
+total,T5M,Ridge,N7124b0f335,160,285,0.2496904,4436,"Matchups, shared opponents, changes in form, rest and schedule. More weight on both-payout market odds."
+total,T5M,HuberRegressor,N2b0b09c778,160,285,0.2554114,192,Archived recent team form. Repriced without payout weighting.
+total,T5M,RANSACRegressor,N6a9ae21800,159,285,0.2484657,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+total,T5M,LinearDiscriminantAnalysis,N28945bd35b,159,285,0.2506601,192,Archived recent team form. More weight on both-payout market odds.
+total,T5M,GaussianNB,Ned41fbec8f,159,285,0.2508431,3980,"Longer form. Paired odds, earlier comparable movement and model disagreement."
+total,T5M,ElasticNet,N18d513f9b5,159,285,0.2510324,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+total,T5M,AdaBoostRegressor,N2f48c5768d,159,285,0.2537511,192,Archived recent team form. More weight on both-payout market odds.
+total,T5M,QuadraticDiscriminantAnalysis,Nd0ad54a314,158,285,0.2491119,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+total,T5M,ARDRegression,Ne51041a2c4,158,285,0.2510657,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+total,T5M,GradientBoostingRegressor,Na73c9d0b0f,158,285,0.2517778,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+total,T5M,DecisionTreeRegressor,N3315c83631,158,285,0.2531361,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+total,T5M,PoissonRegressor,Nffc2f96f90,157,285,0.2499695,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+total,T5M,GaussianProcessRegressor,Nad54c263fb,157,285,0.250736,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+total,T5M,NearestCentroid,N9f92c3e7d5,157,285,0.2515162,4468,Longer form. More weight on both-payout market odds.
+total,T5M,HistGradientBoostingRegressor,N30eb4aca9f,157,285,0.2519402,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+total,T5M,RandomForestRegressor,Nf613d77969,157,285,0.252338,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+total,T5M,LogisticRegression,Nde78a7dde2,157,285,0.2548564,192,"Prior-season ratings, matchups, rest and recent form. Repriced without payout weighting."
+total,T5M,SVR,N913d066259,155,285,0.2518279,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+total,T5M,PLSRegression,N11323c1597,155,285,0.2521326,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+total,T5M,ExtraTreesRegressor,Ndc96c7e1a2,155,285,0.2525687,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+total,T5M,Ensemble,Nb4072e558d,154,285,0.2516086,132,Earlier-fold Disagreement ensemble using recent team form. More weight on both-payout market odds.
+total,T5M,KNeighborsRegressor,N7c756dbf8b,153,285,0.2521374,192,Archived recent team form. More weight on both-payout market odds.
+total,T5M,QuantileRegressor,N74dfbb07b2,152,285,0.2526108,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+winner,T5D,BernoulliNB,N8920b3fa6f,193,280,0.2126971,4392,"Recent form, matchups, rest and schedule. Equal weight on both-payout market odds and the model."
+winner,T5D,NearestCentroid,N5f60475e9c,190,280,0.2149118,4468,"Football interactions, recent form, shared opponents, changes in form. More weight on both-payout market odds."
+winner,T5D,GaussianNB,Nf5d3db220a,190,280,0.2226135,3980,"Longer form, matchups, rest and schedule, scoring, trends, score variability. Equal weight on both-payout market odds and the model."
+winner,T5D,TheilSenRegressor,Nf1581c8d20,190,280,0.2247546,192,"Prior-season ratings, matchups, rest and recent form. Equal weight on both-payout market odds and the model."
+winner,T5D,RANSACRegressor,Nf774022f53,189,280,0.2179638,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+winner,T5D,DecisionTreeRegressor,N8986cb635f,188,280,0.2170832,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+winner,T5D,LinearRegression,Ncac68aca04,188,280,0.217918,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+winner,T5D,AdaBoostRegressor,N7902cca568,187,280,0.2155665,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+winner,T5D,GradientBoostingRegressor,N0bf0dadf89,187,280,0.2167606,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+winner,T5D,KNeighborsRegressor,Nfc83edecfa,187,280,0.2177103,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+winner,T5D,SVR,N1af08af656,187,280,0.2181085,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+winner,T5D,HuberRegressor,N1d6c5dba59,187,280,0.2183169,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+winner,T5D,MLPRegressor,N5678489b4c,187,280,0.2184681,124,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+winner,T5D,OrthogonalMatchingPursuit,Nf7eaab9373,187,280,0.2197577,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+winner,T5D,Perceptron,N2c87ef32dd,187,280,0.2209608,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+winner,T5D,ElasticNet,Nc05b716077,186,280,0.2155102,192,Archived recent team form. More weight on both-payout market odds.
+winner,T5D,LogisticRegression,N63ccb3809d,186,280,0.2157103,192,Archived recent team form. More weight on both-payout market odds.
+winner,T5D,RandomForestRegressor,N98f633d5e2,186,280,0.2161351,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+winner,T5D,PLSRegression,N82e58a1b20,186,280,0.2174657,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+winner,T5D,QuantileRegressor,N6e6a67d0ae,186,280,0.2177802,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+winner,T5D,QuadraticDiscriminantAnalysis,N8be260ac98,186,280,0.2181824,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+winner,T5D,LinearDiscriminantAnalysis,Nf74da53dbe,186,280,0.2183973,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+winner,T5D,Ridge,N061e9f744a,186,280,0.2200427,4436,"Opponent quality, prior errors, longer form, recent form, shared opponents, power ratings, scoring, trends. Equal weight on both-payout market odds and the model."
+winner,T5D,HistGradientBoostingRegressor,N3170e145e7,185,280,0.2154519,192,Archived recent team form. More weight on both-payout market odds.
+winner,T5D,GaussianProcessRegressor,Ne1643a365e,185,280,0.216801,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+winner,T5D,ARDRegression,N0a7e99a2ae,185,280,0.216959,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+winner,T5D,PoissonRegressor,Nf10df0a001,185,280,0.2170604,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+winner,T5D,ExtraTreesRegressor,Nf1f2237697,185,280,0.2171112,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+winner,T5D,Ensemble,N209f01abc3,185,280,0.2189231,132,Earlier-fold Diverse ensemble using prior-season statistics. More weight on both-payout market odds.
+winner,T2D,BernoulliNB,Ne60e00f56e,193,281,0.2118991,4392,"Opponent quality, recent form, matchups. More weight on both-payout market odds."
+winner,T2D,RANSACRegressor,Nf774022f53,193,281,0.2163468,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+winner,T2D,NearestCentroid,N30033e0975,192,281,0.2135958,4468,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+winner,T2D,LinearRegression,Ncac68aca04,191,281,0.2162365,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+winner,T2D,TheilSenRegressor,N2efe16c9b1,191,281,0.2166213,192,"Prior-season ratings, matchups, rest and recent form. Paired odds, earlier comparable movement and model disagreement."
+winner,T2D,HuberRegressor,N1d6c5dba59,191,281,0.2166255,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+winner,T2D,DecisionTreeRegressor,Nb96c447b1b,191,281,0.2186221,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+winner,T2D,AdaBoostRegressor,N5e4d0598f9,190,281,0.2109056,192,Archived recent team form. More weight on both-payout market odds.
+winner,T2D,Perceptron,Nda5952039b,190,281,0.2113622,192,Archived recent team form. More weight on both-payout market odds.
+winner,T2D,QuantileRegressor,N755a48e68c,190,281,0.2115259,192,Archived recent team form. More weight on both-payout market odds.
+winner,T2D,GaussianNB,N060fd7404f,190,281,0.2125169,3980,Recent form. More weight on both-payout market odds.
+winner,T2D,GaussianProcessRegressor,N598c483136,190,281,0.2155092,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+winner,T2D,HistGradientBoostingRegressor,Nd39fc98271,190,281,0.2159537,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+winner,T2D,GradientBoostingRegressor,Nfca56ac808,190,281,0.2165985,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+winner,T2D,SVR,Nddb0e97ca7,190,281,0.2174115,192,"Prior-season ratings, matchups, rest and recent form. Equal weight on both-payout market odds and the model."
+winner,T2D,QuadraticDiscriminantAnalysis,N0c64307e78,189,281,0.2114176,192,Archived recent team form. More weight on both-payout market odds.
+winner,T2D,LinearDiscriminantAnalysis,Na43c242458,189,281,0.2118516,192,Archived recent team form. More weight on both-payout market odds.
+winner,T2D,Ridge,Nbf84f7ef29,189,281,0.2123905,4436,Archived recent team form. More weight on both-payout market odds.
+winner,T2D,ExtraTreesRegressor,N7632513564,189,281,0.2126111,192,Archived recent team form. More weight on both-payout market odds.
+winner,T2D,PoissonRegressor,N3428027f0c,189,281,0.2128726,192,Archived recent team form. More weight on both-payout market odds.
+winner,T2D,RandomForestRegressor,N319757c4af,189,281,0.2132883,192,Archived recent team form. More weight on both-payout market odds.
+winner,T2D,PLSRegression,Nf0a5c734de,189,281,0.2134381,192,Archived recent team form. More weight on both-payout market odds.
+winner,T2D,LogisticRegression,N4b81c65a69,189,281,0.2161458,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+winner,T2D,OrthogonalMatchingPursuit,N1218bc9002,188,281,0.2126981,192,Archived recent team form. More weight on both-payout market odds.
+winner,T2D,KNeighborsRegressor,N3371fb39c3,188,281,0.2137129,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+winner,T2D,MLPRegressor,Ne258768bce,188,281,0.2139515,124,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+winner,T2D,ElasticNet,N2ef0398046,188,281,0.2150792,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+winner,T2D,Ensemble,Nc5b2d5588a,188,281,0.2158663,132,Earlier-fold Calibrated ensemble using recent team form. Equal weight on both-payout market odds and the model.
+winner,T2D,ARDRegression,Nb5df30dcf6,188,281,0.2170126,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+winner,T1D,BernoulliNB,N8920b3fa6f,195,283,0.2107276,4392,"Recent form, matchups, rest and schedule. Equal weight on both-payout market odds and the model."
+winner,T1D,GradientBoostingRegressor,N0bf0dadf89,194,283,0.2146428,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+winner,T1D,RANSACRegressor,Nf774022f53,194,283,0.2161136,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+winner,T1D,NearestCentroid,Ne74aad144b,193,283,0.2107504,4468,Recent form. More weight on both-payout market odds.
+winner,T1D,GaussianProcessRegressor,N598c483136,193,283,0.2152375,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+winner,T1D,HuberRegressor,N1d6c5dba59,193,283,0.2163298,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+winner,T1D,GaussianNB,N5ab2e49bdf,193,283,0.2165605,3980,"Recent form, trends, score variability. Paired odds, earlier comparable movement and model disagreement."
+winner,T1D,TheilSenRegressor,Nbb4ef53e12,193,283,0.2175557,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+winner,T1D,AdaBoostRegressor,Nbfaf35b328,192,283,0.2130331,192,Archived recent team form. More weight on both-payout market odds.
+winner,T1D,QuantileRegressor,N46a9d909d4,192,283,0.2149604,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+winner,T1D,KNeighborsRegressor,Nfc83edecfa,192,283,0.2154923,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+winner,T1D,LinearRegression,Ncac68aca04,192,283,0.2159416,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+winner,T1D,HistGradientBoostingRegressor,N9dc3e12523,192,283,0.2159874,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+winner,T1D,PLSRegression,Ncac5788c75,192,283,0.2168541,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+winner,T1D,QuadraticDiscriminantAnalysis,N33ad1938a0,191,283,0.2109818,192,Archived recent team form. More weight on both-payout market odds.
+winner,T1D,LinearDiscriminantAnalysis,Na43c242458,191,283,0.2114742,192,Archived recent team form. More weight on both-payout market odds.
+winner,T1D,Ridge,Ne2c0096904,191,283,0.213254,4436,"Football interactions, longer form, recent form, changes in form, rest and schedule, scoring, trends. More weight on both-payout market odds."
+winner,T1D,MLPRegressor,N7f284826ec,191,283,0.2135334,124,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+winner,T1D,Ensemble,N95ae24920b,191,283,0.2143959,132,Earlier-fold Diverse ensemble using recent and prior team form. More weight on both-payout market odds.
+winner,T1D,RandomForestRegressor,Nf395ab8c20,191,283,0.2153332,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+winner,T1D,LogisticRegression,N587fb2083c,191,283,0.2161495,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+winner,T1D,OrthogonalMatchingPursuit,N04cb2c6558,191,283,0.2163023,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+winner,T1D,Perceptron,N20425a43c1,191,283,0.2168387,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+winner,T1D,SVR,N6ee2299c54,191,283,0.2168557,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+winner,T1D,PoissonRegressor,Ne06eb58593,190,283,0.212165,192,Archived recent team form. More weight on both-payout market odds.
+winner,T1D,DecisionTreeRegressor,N088365ff33,190,283,0.2122755,192,Archived recent team form. More weight on both-payout market odds.
+winner,T1D,ExtraTreesRegressor,N7632513564,190,283,0.2123176,192,Archived recent team form. More weight on both-payout market odds.
+winner,T1D,ARDRegression,N4d69e7f5bd,190,283,0.2128126,192,Archived recent team form. More weight on both-payout market odds.
+winner,T1D,ElasticNet,Nab1f371fe9,190,283,0.2155453,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+winner,T2H,BernoulliNB,N4e40eddf85,195,283,0.2124864,4392,"Prior errors, football interactions, recent form, matchups, rest and schedule. Paired odds, earlier comparable movement and model disagreement."
+winner,T2H,GaussianNB,Nad7968b917,192,283,0.2130632,3980,"Recent form, changes in form, rest and schedule. More weight on both-payout market odds."
+winner,T2H,GaussianProcessRegressor,N16c5054d59,192,283,0.2137324,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+winner,T2H,NearestCentroid,N43675d495d,192,283,0.2138136,4468,Archived recent team form. Equal weight on both-payout market odds and the model.
+winner,T2H,HuberRegressor,N65b2a5d501,192,283,0.2140245,192,Archived recent team form. More weight on both-payout market odds.
+winner,T2H,TheilSenRegressor,N40c4762e34,192,283,0.2190422,192,"Prior-season ratings, matchups, rest and recent form. Equal weight on both-payout market odds and the model."
+winner,T2H,LinearRegression,Ndd42107b2d,191,283,0.2137001,192,Archived recent team form. More weight on both-payout market odds.
+winner,T2H,Ridge,Ne4e73f3e80,191,283,0.2138708,4436,"Football interactions, matchups, changes in form, rest and schedule, score variability. More weight on both-payout market odds."
+winner,T2H,PoissonRegressor,Na8def39dd3,191,283,0.215184,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+winner,T2H,ExtraTreesRegressor,Nf1f2237697,191,283,0.2152969,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+winner,T2H,AdaBoostRegressor,N7f6cdea1b0,191,283,0.2157695,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+winner,T2H,RANSACRegressor,N5c47534707,191,283,0.2169123,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+winner,T2H,ARDRegression,N0f9ebb7099,191,283,0.2175557,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+winner,T2H,Perceptron,N2a0daa9768,191,283,0.2186094,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+winner,T2H,PLSRegression,N896d18b49a,190,283,0.2119244,192,Archived recent team form. More weight on both-payout market odds.
+winner,T2H,SVR,Nd8e0e93962,190,283,0.2126813,192,Archived recent team form. More weight on both-payout market odds.
+winner,T2H,Ensemble,Na57c2d373c,190,283,0.2133087,132,Earlier-fold Trimmed ensemble using recent team form. More weight on both-payout market odds.
+winner,T2H,MLPRegressor,N7f284826ec,190,283,0.214167,124,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+winner,T2H,GradientBoostingRegressor,Nea0f1c120b,190,283,0.2144228,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+winner,T2H,QuantileRegressor,N46a9d909d4,190,283,0.2155218,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+winner,T2H,LogisticRegression,N411b73f3f0,190,283,0.2181195,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+winner,T2H,QuadraticDiscriminantAnalysis,Nf055234ab5,190,283,0.221239,192,"Prior-season ratings, schedule and matchups. Paired odds, earlier comparable movement and model disagreement."
+winner,T2H,LinearDiscriminantAnalysis,N0eb5a89862,189,283,0.2123177,192,Archived recent team form. More weight on both-payout market odds.
+winner,T2H,KNeighborsRegressor,N469dd57124,189,283,0.2127998,192,Archived recent team form. More weight on both-payout market odds.
+winner,T2H,HistGradientBoostingRegressor,N1128c192ef,189,283,0.2130511,192,Archived recent team form. More weight on both-payout market odds.
+winner,T2H,OrthogonalMatchingPursuit,N1218bc9002,189,283,0.2130603,192,Archived recent team form. More weight on both-payout market odds.
+winner,T2H,ElasticNet,Ndd18ce8412,189,283,0.2142437,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+winner,T2H,DecisionTreeRegressor,N8986cb635f,189,283,0.2156393,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+winner,T2H,RandomForestRegressor,Nbc004e93df,189,283,0.2168739,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+winner,T1H,BernoulliNB,N01ee9d88f1,194,284,0.2126814,4392,"Prior errors, football interactions, recent form, matchups, rest and schedule. Equal weight on both-payout market odds and the model."
+winner,T1H,TheilSenRegressor,N7e9e0766ca,194,284,0.2134512,192,Archived recent team form. More weight on both-payout market odds.
+winner,T1H,GaussianNB,Ned6418527a,193,284,0.2131797,3980,"Longer form, recent form, changes in form, trends, score variability. More weight on both-payout market odds."
+winner,T1H,NearestCentroid,Nf9a58f8a2b,193,284,0.2139098,4468,"Recent form, matchups. Paired odds, earlier comparable movement and model disagreement."
+winner,T1H,GradientBoostingRegressor,N0bf0dadf89,193,284,0.2147205,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+winner,T1H,RANSACRegressor,N5c47534707,193,284,0.2166636,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+winner,T1H,Perceptron,N83b9d5a375,193,284,0.2206054,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+winner,T1H,Ridge,Ne4e73f3e80,192,284,0.213617,4436,"Football interactions, matchups, changes in form, rest and schedule, score variability. More weight on both-payout market odds."
+winner,T1H,PoissonRegressor,N85716a684f,192,284,0.2147522,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+winner,T1H,QuantileRegressor,Nef417cff26,192,284,0.2150854,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+winner,T1H,ElasticNet,Na2d70a50ae,192,284,0.2151697,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+winner,T1H,KNeighborsRegressor,N1bf0d5f0f2,192,284,0.2174847,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+winner,T1H,PLSRegression,N896d18b49a,191,284,0.2116464,192,Archived recent team form. More weight on both-payout market odds.
+winner,T1H,AdaBoostRegressor,Nd66b27f1b3,191,284,0.2127476,192,Archived recent team form. More weight on both-payout market odds.
+winner,T1H,SVR,N9ab01824bc,191,284,0.2129606,192,Archived recent team form. More weight on both-payout market odds.
+winner,T1H,HuberRegressor,Nc5e0a4b46d,191,284,0.2147041,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+winner,T1H,MLPRegressor,Nbcc0577e5d,191,284,0.2168479,124,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+winner,T1H,ARDRegression,N0f9ebb7099,191,284,0.2174408,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+winner,T1H,QuadraticDiscriminantAnalysis,N739a0389c1,190,284,0.2119476,192,Archived recent team form. More weight on both-payout market odds.
+winner,T1H,OrthogonalMatchingPursuit,N1218bc9002,190,284,0.212842,192,Archived recent team form. More weight on both-payout market odds.
+winner,T1H,ExtraTreesRegressor,N17e43bf20b,190,284,0.2128928,192,Archived recent team form. More weight on both-payout market odds.
+winner,T1H,Ensemble,Na57c2d373c,190,284,0.2130254,132,Earlier-fold Trimmed ensemble using recent team form. More weight on both-payout market odds.
+winner,T1H,GaussianProcessRegressor,N39aa02ad74,190,284,0.2131405,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+winner,T1H,LinearRegression,Ne5dd6ef073,190,284,0.2143944,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+winner,T1H,HistGradientBoostingRegressor,Na81ea9a4f7,190,284,0.2145186,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+winner,T1H,LogisticRegression,N6c30e4222b,190,284,0.2159795,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+winner,T1H,LinearDiscriminantAnalysis,N5927c8a208,189,284,0.2121424,192,Archived recent team form. More weight on both-payout market odds.
+winner,T1H,RandomForestRegressor,N8a0ea46671,189,284,0.2122491,192,Archived recent team form. More weight on both-payout market odds.
+winner,T1H,DecisionTreeRegressor,N863a68fb1f,189,284,0.2130497,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+winner,T45M,BernoulliNB,N90a1d80ae2,194,284,0.2147778,4392,"Prior errors, football interactions, recent form, power ratings. Paired odds, earlier comparable movement and model disagreement."
+winner,T45M,TheilSenRegressor,N7e9e0766ca,193,284,0.2134177,192,Archived recent team form. More weight on both-payout market odds.
+winner,T45M,Perceptron,N83b9d5a375,193,284,0.2205546,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+winner,T45M,GaussianNB,Nad7968b917,192,284,0.2127879,3980,"Recent form, changes in form, rest and schedule. More weight on both-payout market odds."
+winner,T45M,NearestCentroid,N43675d495d,192,284,0.2132528,4468,Archived recent team form. Equal weight on both-payout market odds and the model.
+winner,T45M,PoissonRegressor,N85716a684f,192,284,0.2147168,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+winner,T45M,Ridge,Nc87602dce7,192,284,0.2163399,4436,Matchups. More weight on both-payout market odds.
+winner,T45M,RANSACRegressor,N51b1106834,192,284,0.2166449,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+winner,T45M,KNeighborsRegressor,Nf567fb8d14,192,284,0.2174735,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+winner,T45M,MLPRegressor,Nfd007d8562,191,284,0.2145379,124,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+winner,T45M,HuberRegressor,Nc5e0a4b46d,191,284,0.2146802,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+winner,T45M,GradientBoostingRegressor,N0bf0dadf89,191,284,0.2147257,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+winner,T45M,SVR,N6623823857,191,284,0.2153636,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+winner,T45M,ElasticNet,N18d513f9b5,191,284,0.2164515,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+winner,T45M,PLSRegression,N896d18b49a,190,284,0.211647,192,Archived recent team form. More weight on both-payout market odds.
+winner,T45M,QuadraticDiscriminantAnalysis,N739a0389c1,190,284,0.2119338,192,Archived recent team form. More weight on both-payout market odds.
+winner,T45M,AdaBoostRegressor,Nd66b27f1b3,190,284,0.2127497,192,Archived recent team form. More weight on both-payout market odds.
+winner,T45M,OrthogonalMatchingPursuit,N1218bc9002,190,284,0.2128379,192,Archived recent team form. More weight on both-payout market odds.
+winner,T45M,GaussianProcessRegressor,N39aa02ad74,190,284,0.2131206,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+winner,T45M,HistGradientBoostingRegressor,Na81ea9a4f7,190,284,0.2145091,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+winner,T45M,QuantileRegressor,N32a1074964,190,284,0.2148107,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+winner,T45M,LinearDiscriminantAnalysis,N845046e68b,190,284,0.2151122,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+winner,T45M,ExtraTreesRegressor,Nf1f2237697,190,284,0.2151479,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+winner,T45M,LinearRegression,N2e8060fa8d,190,284,0.2160316,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+winner,T45M,LogisticRegression,N4bac1ee9db,190,284,0.216168,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+winner,T45M,RandomForestRegressor,Na5d6d2da39,190,284,0.2167669,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+winner,T45M,ARDRegression,N0f9ebb7099,190,284,0.2174163,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+winner,T45M,Ensemble,Na57c2d373c,189,284,0.2130159,132,Earlier-fold Trimmed ensemble using recent team form. More weight on both-payout market odds.
+winner,T45M,DecisionTreeRegressor,N5cebba728d,189,284,0.2130288,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+winner,T30M,BernoulliNB,N056e184536,194,284,0.2119079,4392,"Opponent quality, recent form, matchups, rest and schedule. More weight on both-payout market odds."
+winner,T30M,GaussianNB,Ned6418527a,193,284,0.2128867,3980,"Longer form, recent form, changes in form, trends, score variability. More weight on both-payout market odds."
+winner,T30M,NearestCentroid,Ndc2ccaec99,193,284,0.2138842,4468,"Recent form, matchups, rest and schedule, trends. Paired odds, earlier comparable movement and model disagreement."
+winner,T30M,Ridge,Nc87602dce7,193,284,0.2160735,4436,Matchups. More weight on both-payout market odds.
+winner,T30M,RANSACRegressor,N51b1106834,193,284,0.2164214,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+winner,T30M,TheilSenRegressor,N7e9e0766ca,192,284,0.2131361,192,Archived recent team form. More weight on both-payout market odds.
+winner,T30M,PoissonRegressor,N85716a684f,192,284,0.2144466,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+winner,T30M,QuantileRegressor,Nef417cff26,192,284,0.2148327,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+winner,T30M,PLSRegression,N896d18b49a,191,284,0.2113585,192,Archived recent team form. More weight on both-payout market odds.
+winner,T30M,GradientBoostingRegressor,N56d8623af3,191,284,0.2144875,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+winner,T30M,AdaBoostRegressor,N7f6cdea1b0,191,284,0.2152571,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+winner,T30M,ElasticNet,N662018d4ed,191,284,0.2153596,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+winner,T30M,HistGradientBoostingRegressor,N4a6e5db5dd,191,284,0.2162087,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+winner,T30M,SVR,N8760f0b008,191,284,0.2162768,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+winner,T30M,Perceptron,N2a0daa9768,191,284,0.2180823,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+winner,T30M,QuadraticDiscriminantAnalysis,N739a0389c1,190,284,0.2116278,192,Archived recent team form. More weight on both-payout market odds.
+winner,T30M,HuberRegressor,Nf29ddabaf8,190,284,0.2137231,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+winner,T30M,OrthogonalMatchingPursuit,Nf3709d06f1,190,284,0.2138699,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+winner,T30M,MLPRegressor,Nfd007d8562,190,284,0.2142981,124,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+winner,T30M,Ensemble,N95ae24920b,190,284,0.2144352,132,Earlier-fold Diverse ensemble using recent and prior team form. More weight on both-payout market odds.
+winner,T30M,KNeighborsRegressor,Nbbe071bef3,190,284,0.2147387,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+winner,T30M,ExtraTreesRegressor,Nf1f2237697,190,284,0.2148891,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+winner,T30M,GaussianProcessRegressor,N9a400d4ef7,190,284,0.2150721,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+winner,T30M,DecisionTreeRegressor,N38c075e10d,190,284,0.2155555,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+winner,T30M,LinearRegression,N2e8060fa8d,190,284,0.215806,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+winner,T30M,ARDRegression,N0f9ebb7099,190,284,0.2171726,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+winner,T30M,RandomForestRegressor,Na96a9abd65,189,284,0.21179,192,Archived recent team form. More weight on both-payout market odds.
+winner,T30M,LinearDiscriminantAnalysis,N5927c8a208,189,284,0.2118341,192,Archived recent team form. More weight on both-payout market odds.
+winner,T30M,LogisticRegression,N479d16024b,189,284,0.2144778,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+winner,T15M,BernoulliNB,N0d10f547d5,194,284,0.2139923,4392,"Football interactions, rest and schedule, score variability. More weight on both-payout market odds."
+winner,T15M,TheilSenRegressor,N7e9e0766ca,193,284,0.2128476,192,Archived recent team form. More weight on both-payout market odds.
+winner,T15M,NearestCentroid,Ndc2ccaec99,193,284,0.2136724,4468,"Recent form, matchups, rest and schedule, trends. Paired odds, earlier comparable movement and model disagreement."
+winner,T15M,GaussianNB,Nfad85947be,193,284,0.215417,3980,"Matchups, power ratings, score variability. More weight on both-payout market odds."
+winner,T15M,Ridge,Nc87602dce7,193,284,0.2157905,4436,Matchups. More weight on both-payout market odds.
+winner,T15M,RANSACRegressor,N51b1106834,193,284,0.2162079,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+winner,T15M,PoissonRegressor,N85716a684f,192,284,0.2141221,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+winner,T15M,QuantileRegressor,Nef417cff26,192,284,0.2145508,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+winner,T15M,ElasticNet,N662018d4ed,192,284,0.2150766,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+winner,T15M,SVR,N9ab01824bc,191,284,0.2123652,192,Archived recent team form. More weight on both-payout market odds.
+winner,T15M,MLPRegressor,Nfd007d8562,191,284,0.2139707,124,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+winner,T15M,AdaBoostRegressor,N7d1b2ec532,191,284,0.2151441,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+winner,T15M,HistGradientBoostingRegressor,N4a6e5db5dd,191,284,0.2159107,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+winner,T15M,Perceptron,N2a0daa9768,191,284,0.2177829,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+winner,T15M,GradientBoostingRegressor,Na2c988cf77,191,284,0.2227031,192,"Prior-season ratings, schedule and matchups. Paired odds, earlier comparable movement and model disagreement."
+winner,T15M,PLSRegression,N896d18b49a,190,284,0.2110544,192,Archived recent team form. More weight on both-payout market odds.
+winner,T15M,QuadraticDiscriminantAnalysis,N272739ccc4,190,284,0.2119267,192,Archived recent team form. More weight on both-payout market odds.
+winner,T15M,OrthogonalMatchingPursuit,N1218bc9002,190,284,0.2122675,192,Archived recent team form. More weight on both-payout market odds.
+winner,T15M,GaussianProcessRegressor,N39aa02ad74,190,284,0.2125438,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+winner,T15M,LinearRegression,N4a06f58951,190,284,0.2128859,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+winner,T15M,HuberRegressor,N533294cf2b,190,284,0.2131562,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+winner,T15M,Ensemble,N95ae24920b,190,284,0.2141393,132,Earlier-fold Diverse ensemble using recent and prior team form. More weight on both-payout market odds.
+winner,T15M,LogisticRegression,N479d16024b,190,284,0.2141636,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+winner,T15M,RandomForestRegressor,N7cf95877d4,190,284,0.2141962,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+winner,T15M,KNeighborsRegressor,Nbbe071bef3,190,284,0.2144441,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+winner,T15M,ExtraTreesRegressor,Nf1f2237697,190,284,0.214614,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+winner,T15M,DecisionTreeRegressor,Ne29b32bf44,190,284,0.2147927,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+winner,T15M,LinearDiscriminantAnalysis,N5927c8a208,189,284,0.2115241,192,Archived recent team form. More weight on both-payout market odds.
+winner,T15M,ARDRegression,N4d69e7f5bd,189,284,0.2125748,192,Archived recent team form. More weight on both-payout market odds.
+winner,T10M,BernoulliNB,N6941fbb70f,193,284,0.2127239,4392,"Opponent quality, recent form, power ratings, trends. More weight on both-payout market odds."
+winner,T10M,TheilSenRegressor,N7e9e0766ca,193,284,0.2127816,192,Archived recent team form. More weight on both-payout market odds.
+winner,T10M,GaussianNB,N7a25b0480d,193,284,0.2152003,3980,"Matchups, scoring, trends. More weight on both-payout market odds."
+winner,T10M,RANSACRegressor,N51b1106834,193,284,0.2162542,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+winner,T10M,NearestCentroid,N43675d495d,192,284,0.2127826,4468,Archived recent team form. Equal weight on both-payout market odds and the model.
+winner,T10M,MLPRegressor,Nfd007d8562,192,284,0.2139153,124,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+winner,T10M,QuantileRegressor,N46a9d909d4,192,284,0.21479,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+winner,T10M,ElasticNet,N662018d4ed,192,284,0.2150166,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+winner,T10M,AdaBoostRegressor,Nd66b27f1b3,191,284,0.2121013,192,Archived recent team form. More weight on both-payout market odds.
+winner,T10M,SVR,N9ab01824bc,191,284,0.2123041,192,Archived recent team form. More weight on both-payout market odds.
+winner,T10M,PoissonRegressor,N85716a684f,191,284,0.2140593,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+winner,T10M,LogisticRegression,N479d16024b,191,284,0.2140946,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+winner,T10M,Ridge,Nc87602dce7,191,284,0.2157248,4436,Matchups. More weight on both-payout market odds.
+winner,T10M,OrthogonalMatchingPursuit,N603cd0d52f,191,284,0.2165705,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+winner,T10M,Perceptron,N2a0daa9768,191,284,0.2177306,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+winner,T10M,PLSRegression,N896d18b49a,190,284,0.2109957,192,Archived recent team form. More weight on both-payout market odds.
+winner,T10M,QuadraticDiscriminantAnalysis,N272739ccc4,190,284,0.2118638,192,Archived recent team form. More weight on both-payout market odds.
+winner,T10M,GaussianProcessRegressor,N39aa02ad74,190,284,0.212485,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+winner,T10M,HuberRegressor,Nbee6d87191,190,284,0.2134259,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+winner,T10M,RandomForestRegressor,N297cc55a15,190,284,0.213794,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+winner,T10M,GradientBoostingRegressor,N56d8623af3,190,284,0.2143184,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+winner,T10M,ExtraTreesRegressor,Nf1f2237697,190,284,0.2145493,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+winner,T10M,KNeighborsRegressor,N330e041987,190,284,0.2151405,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+winner,T10M,LinearRegression,Ncac68aca04,190,284,0.2156649,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+winner,T10M,DecisionTreeRegressor,N8f68a1db9c,190,284,0.2156898,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+winner,T10M,HistGradientBoostingRegressor,N4a6e5db5dd,190,284,0.21584,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+winner,T10M,ARDRegression,N0f9ebb7099,190,284,0.2167888,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+winner,T10M,LinearDiscriminantAnalysis,N0745be7c86,189,284,0.213442,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+winner,T10M,Ensemble,N95ae24920b,189,284,0.2140783,132,Earlier-fold Diverse ensemble using recent and prior team form. More weight on both-payout market odds.
+winner,T5M,BernoulliNB,Neb7edbd97e,194,284,0.2146487,4392,"Football interactions, recent form, power ratings, trends. Paired odds, earlier comparable movement and model disagreement."
+winner,T5M,TheilSenRegressor,N40c4762e34,193,284,0.2184982,192,"Prior-season ratings, matchups, rest and recent form. Equal weight on both-payout market odds and the model."
+winner,T5M,NearestCentroid,Nf22b718c2b,192,284,0.2139011,4468,"Recent form, matchups, rest and schedule, trends. Equal weight on both-payout market odds and the model."
+winner,T5M,RANSACRegressor,N5c47534707,192,284,0.2164592,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+winner,T5M,Perceptron,N83b9d5a375,192,284,0.220132,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+winner,T5M,GaussianNB,Nad7968b917,191,284,0.2124176,3980,"Recent form, changes in form, rest and schedule. More weight on both-payout market odds."
+winner,T5M,QuantileRegressor,Nfc0a0971a2,191,284,0.2128296,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+winner,T5M,RandomForestRegressor,N297cc55a15,191,284,0.2140884,192,"Archived recent team form. Paired odds, earlier comparable movement and model disagreement."
+winner,T5M,GradientBoostingRegressor,N0bf0dadf89,191,284,0.2145433,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+winner,T5M,DecisionTreeRegressor,N8986cb635f,191,284,0.2151782,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+winner,T5M,SVR,N3b1b0bb860,191,284,0.2159009,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+winner,T5M,ElasticNet,N2b978dcd6e,191,284,0.2162792,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+winner,T5M,Ridge,N1fee1bac82,191,284,0.2170535,4436,"Football interactions, longer form, recent form, matchups, changes in form, rest and schedule, scoring, trends. Equal weight on both-payout market odds and the model."
+winner,T5M,AdaBoostRegressor,Nd66b27f1b3,190,284,0.212398,192,Archived recent team form. More weight on both-payout market odds.
+winner,T5M,GaussianProcessRegressor,N16c5054d59,190,284,0.2130134,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+winner,T5M,HuberRegressor,Nf618111bed,190,284,0.2138352,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+winner,T5M,PoissonRegressor,N835ba338e2,190,284,0.2139892,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+winner,T5M,ARDRegression,N44303e35bf,190,284,0.2140315,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+winner,T5M,LinearRegression,Ncac68aca04,190,284,0.2158748,192,Archived recent team form. Equal weight on both-payout market odds and the model.
+winner,T5M,QuadraticDiscriminantAnalysis,N739a0389c1,189,284,0.2115206,192,Archived recent team form. More weight on both-payout market odds.
+winner,T5M,ExtraTreesRegressor,N8a53aabc2a,189,284,0.2122045,192,Archived recent team form. More weight on both-payout market odds.
+winner,T5M,OrthogonalMatchingPursuit,N1218bc9002,189,284,0.2125151,192,Archived recent team form. More weight on both-payout market odds.
+winner,T5M,MLPRegressor,N1c4273a0d0,189,284,0.2128645,124,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+winner,T5M,LogisticRegression,N479d16024b,189,284,0.2143696,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+winner,T5M,Ensemble,N95ae24920b,189,284,0.214378,132,Earlier-fold Diverse ensemble using recent and prior team form. More weight on both-payout market odds.
+winner,T5M,KNeighborsRegressor,Nbbe071bef3,189,284,0.2146955,192,"Prior-season ratings, matchups, rest and recent form. More weight on both-payout market odds."
+winner,T5M,HistGradientBoostingRegressor,N9dc3e12523,189,284,0.2160386,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+winner,T5M,PLSRegression,Nee2c7c42ab,189,284,0.2168026,192,"Prior-season ratings, schedule and matchups. More weight on both-payout market odds."
+winner,T5M,LinearDiscriminantAnalysis,N0eb5a89862,188,284,0.2114974,192,Archived recent team form. More weight on both-payout market odds.

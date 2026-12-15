@@ -1,0 +1,121 @@
+cutoff,arm,market,quote_weight,official_postseason,matched,direct,fallback,ungraded,baseline_correct,status_correct,quote_correct,gains,losses,delta_pp,lo_pp,hi_pp,brier_before,brier_after,reason
+T5D,standard,spread,0,13,0,0,0,13,,,,,,,,,,,No eligible training origin or no matched rows
+T5D,standard,spread,0.5,13,0,0,0,13,,,,,,,,,,,No eligible training origin or no matched rows
+T5D,standard,total,0,13,0,0,0,13,,,,,,,,,,,No eligible training origin or no matched rows
+T5D,standard,total,0.5,13,0,0,0,13,,,,,,,,,,,No eligible training origin or no matched rows
+T5D,delay_15m,spread,0,13,0,0,0,13,,,,,,,,,,,No eligible training origin or no matched rows
+T5D,delay_15m,spread,0.5,13,0,0,0,13,,,,,,,,,,,No eligible training origin or no matched rows
+T5D,delay_15m,total,0,13,0,0,0,13,,,,,,,,,,,No eligible training origin or no matched rows
+T5D,delay_15m,total,0.5,13,0,0,0,13,,,,,,,,,,,No eligible training origin or no matched rows
+T5D,swap_sides,spread,0,13,0,0,0,13,,,,,,,,,,,No eligible training origin or no matched rows
+T5D,swap_sides,spread,0.5,13,0,0,0,13,,,,,,,,,,,No eligible training origin or no matched rows
+T5D,swap_sides,total,0,13,0,0,0,13,,,,,,,,,,,No eligible training origin or no matched rows
+T5D,swap_sides,total,0.5,13,0,0,0,13,,,,,,,,,,,No eligible training origin or no matched rows
+T2D,standard,spread,0,13,0,0,0,13,,,,,,,,,,,No eligible training origin or no matched rows
+T2D,standard,spread,0.5,13,0,0,0,13,,,,,,,,,,,No eligible training origin or no matched rows
+T2D,standard,total,0,13,0,0,0,13,,,,,,,,,,,No eligible training origin or no matched rows
+T2D,standard,total,0.5,13,0,0,0,13,,,,,,,,,,,No eligible training origin or no matched rows
+T2D,delay_15m,spread,0,13,0,0,0,13,,,,,,,,,,,No eligible training origin or no matched rows
+T2D,delay_15m,spread,0.5,13,0,0,0,13,,,,,,,,,,,No eligible training origin or no matched rows
+T2D,delay_15m,total,0,13,0,0,0,13,,,,,,,,,,,No eligible training origin or no matched rows
+T2D,delay_15m,total,0.5,13,0,0,0,13,,,,,,,,,,,No eligible training origin or no matched rows
+T2D,swap_sides,spread,0,13,0,0,0,13,,,,,,,,,,,No eligible training origin or no matched rows
+T2D,swap_sides,spread,0.5,13,0,0,0,13,,,,,,,,,,,No eligible training origin or no matched rows
+T2D,swap_sides,total,0,13,0,0,0,13,,,,,,,,,,,No eligible training origin or no matched rows
+T2D,swap_sides,total,0.5,13,0,0,0,13,,,,,,,,,,,No eligible training origin or no matched rows
+T1D,standard,spread,0,13,0,0,0,13,,,,,,,,,,,No eligible training origin or no matched rows
+T1D,standard,spread,0.5,13,0,0,0,13,,,,,,,,,,,No eligible training origin or no matched rows
+T1D,standard,total,0,13,0,0,0,13,,,,,,,,,,,No eligible training origin or no matched rows
+T1D,standard,total,0.5,13,0,0,0,13,,,,,,,,,,,No eligible training origin or no matched rows
+T1D,delay_15m,spread,0,13,0,0,0,13,,,,,,,,,,,No eligible training origin or no matched rows
+T1D,delay_15m,spread,0.5,13,0,0,0,13,,,,,,,,,,,No eligible training origin or no matched rows
+T1D,delay_15m,total,0,13,0,0,0,13,,,,,,,,,,,No eligible training origin or no matched rows
+T1D,delay_15m,total,0.5,13,0,0,0,13,,,,,,,,,,,No eligible training origin or no matched rows
+T1D,swap_sides,spread,0,13,0,0,0,13,,,,,,,,,,,No eligible training origin or no matched rows
+T1D,swap_sides,spread,0.5,13,0,0,0,13,,,,,,,,,,,No eligible training origin or no matched rows
+T1D,swap_sides,total,0,13,0,0,0,13,,,,,,,,,,,No eligible training origin or no matched rows
+T1D,swap_sides,total,0.5,13,0,0,0,13,,,,,,,,,,,No eligible training origin or no matched rows
+T2H,standard,spread,0,13,0,0,0,13,,,,,,,,,,,No eligible training origin or no matched rows
+T2H,standard,spread,0.5,13,0,0,0,13,,,,,,,,,,,No eligible training origin or no matched rows
+T2H,standard,total,0,13,0,0,0,13,,,,,,,,,,,No eligible training origin or no matched rows
+T2H,standard,total,0.5,13,0,0,0,13,,,,,,,,,,,No eligible training origin or no matched rows
+T2H,delay_15m,spread,0,13,0,0,0,13,,,,,,,,,,,No eligible training origin or no matched rows
+T2H,delay_15m,spread,0.5,13,0,0,0,13,,,,,,,,,,,No eligible training origin or no matched rows
+T2H,delay_15m,total,0,13,0,0,0,13,,,,,,,,,,,No eligible training origin or no matched rows
+T2H,delay_15m,total,0.5,13,0,0,0,13,,,,,,,,,,,No eligible training origin or no matched rows
+T2H,swap_sides,spread,0,13,0,0,0,13,,,,,,,,,,,No eligible training origin or no matched rows
+T2H,swap_sides,spread,0.5,13,0,0,0,13,,,,,,,,,,,No eligible training origin or no matched rows
+T2H,swap_sides,total,0,13,0,0,0,13,,,,,,,,,,,No eligible training origin or no matched rows
+T2H,swap_sides,total,0.5,13,0,0,0,13,,,,,,,,,,,No eligible training origin or no matched rows
+T1H,standard,spread,0,13,12,12,0,1,8,8,8,0,0,0.0,0.0,0.0,0.253821,0.247907,
+T1H,standard,spread,0.5,13,12,12,0,1,7,7,8,0,0,0.0,0.0,0.0,0.223011,0.222026,
+T1H,standard,total,0,13,12,12,0,1,4,3,5,0,1,-8.3333,-25.0,0.0,0.319181,0.340293,
+T1H,standard,total,0.5,13,12,12,0,1,4,4,5,1,1,0.0,-25.0,25.0,0.280379,0.290217,
+T1H,delay_15m,spread,0,13,12,12,0,1,8,8,8,0,0,0.0,0.0,0.0,0.259125,0.25771,
+T1H,delay_15m,spread,0.5,13,12,12,0,1,8,7,8,0,1,-8.3333,-25.0,0.0,0.225563,0.226036,
+T1H,delay_15m,total,0,13,12,12,0,1,3,5,5,2,0,16.6667,0.0,41.6667,0.348887,0.370189,
+T1H,delay_15m,total,0.5,13,12,12,0,1,3,5,5,3,1,16.6667,-16.6667,50.0,0.293434,0.302069,
+T1H,swap_sides,spread,0,13,12,12,0,1,8,9,8,1,0,8.3333,0.0,25.0,0.253821,0.24156,
+T1H,swap_sides,spread,0.5,13,12,12,0,1,7,8,8,1,0,8.3333,0.0,25.0,0.223011,0.219549,
+T1H,swap_sides,total,0,13,12,12,0,1,4,3,5,1,2,-8.3333,-33.3333,16.6667,0.319181,0.362166,
+T1H,swap_sides,total,0.5,13,12,12,0,1,4,3,5,1,2,-8.3333,-33.3333,16.6667,0.280379,0.298929,
+T45M,standard,spread,0,13,12,12,0,1,8,8,8,0,0,0.0,0.0,0.0,0.253821,0.247907,
+T45M,standard,spread,0.5,13,12,12,0,1,7,7,8,0,0,0.0,0.0,0.0,0.222463,0.221488,
+T45M,standard,total,0,13,12,12,0,1,4,3,5,0,1,-8.3333,-25.0,0.0,0.319181,0.340293,
+T45M,standard,total,0.5,13,12,12,0,1,4,4,5,1,1,0.0,-25.0,25.0,0.28023,0.290026,
+T45M,delay_15m,spread,0,13,12,12,0,1,8,8,8,0,0,0.0,0.0,0.0,0.253821,0.247907,
+T45M,delay_15m,spread,0.5,13,12,12,0,1,7,7,8,0,0,0.0,0.0,0.0,0.222463,0.221488,
+T45M,delay_15m,total,0,13,12,12,0,1,4,3,5,0,1,-8.3333,-25.0,0.0,0.319181,0.340293,
+T45M,delay_15m,total,0.5,13,12,12,0,1,4,4,5,1,1,0.0,-25.0,25.0,0.28023,0.290026,
+T45M,swap_sides,spread,0,13,12,12,0,1,8,9,8,1,0,8.3333,0.0,25.0,0.253821,0.24156,
+T45M,swap_sides,spread,0.5,13,12,12,0,1,7,8,8,1,0,8.3333,0.0,25.0,0.222463,0.219015,
+T45M,swap_sides,total,0,13,12,12,0,1,4,3,5,1,2,-8.3333,-33.3333,16.6667,0.319181,0.362166,
+T45M,swap_sides,total,0.5,13,12,12,0,1,4,3,5,1,2,-8.3333,-33.3333,16.6667,0.28023,0.298793,
+T30M,standard,spread,0,13,12,12,0,1,8,8,8,0,0,0.0,0.0,0.0,0.253821,0.247907,
+T30M,standard,spread,0.5,13,12,12,0,1,7,7,8,0,0,0.0,0.0,0.0,0.222663,0.221657,
+T30M,standard,total,0,13,12,12,0,1,4,3,5,0,1,-8.3333,-25.0,0.0,0.319181,0.340293,
+T30M,standard,total,0.5,13,12,12,0,1,4,4,5,1,1,0.0,-25.0,25.0,0.28109,0.290839,
+T30M,delay_15m,spread,0,13,12,12,0,1,8,8,8,0,0,0.0,0.0,0.0,0.253821,0.247907,
+T30M,delay_15m,spread,0.5,13,12,12,0,1,7,7,8,0,0,0.0,0.0,0.0,0.222663,0.221657,
+T30M,delay_15m,total,0,13,12,12,0,1,4,3,5,0,1,-8.3333,-25.0,0.0,0.319181,0.340293,
+T30M,delay_15m,total,0.5,13,12,12,0,1,4,4,5,1,1,0.0,-25.0,25.0,0.28109,0.290839,
+T30M,swap_sides,spread,0,13,12,12,0,1,8,9,8,1,0,8.3333,0.0,25.0,0.253821,0.24156,
+T30M,swap_sides,spread,0.5,13,12,12,0,1,7,8,8,1,0,8.3333,0.0,25.0,0.222663,0.219211,
+T30M,swap_sides,total,0,13,12,12,0,1,4,3,5,1,2,-8.3333,-33.3333,16.6667,0.319181,0.362166,
+T30M,swap_sides,total,0.5,13,12,12,0,1,4,3,5,1,2,-8.3333,-33.3333,16.6667,0.28109,0.299648,
+T15M,standard,spread,0,13,12,12,0,1,8,8,8,0,0,0.0,0.0,0.0,0.255401,0.249141,
+T15M,standard,spread,0.5,13,12,12,0,1,7,7,8,0,0,0.0,0.0,0.0,0.2251,0.223986,
+T15M,standard,total,0,13,12,12,0,1,4,4,6,0,0,0.0,0.0,0.0,0.316715,0.336363,
+T15M,standard,total,0.5,13,12,12,0,1,4,4,6,0,0,0.0,0.0,0.0,0.277654,0.28655,
+T15M,delay_15m,spread,0,13,12,12,0,1,8,8,8,0,0,0.0,0.0,0.0,0.255401,0.249141,
+T15M,delay_15m,spread,0.5,13,12,12,0,1,7,7,8,0,0,0.0,0.0,0.0,0.2251,0.223986,
+T15M,delay_15m,total,0,13,12,12,0,1,4,4,6,0,0,0.0,0.0,0.0,0.316715,0.336363,
+T15M,delay_15m,total,0.5,13,12,12,0,1,4,4,6,0,0,0.0,0.0,0.0,0.277654,0.28655,
+T15M,swap_sides,spread,0,13,12,12,0,1,8,9,8,1,0,8.3333,0.0,25.0,0.255401,0.242961,
+T15M,swap_sides,spread,0.5,13,12,12,0,1,7,8,8,1,0,8.3333,0.0,25.0,0.2251,0.221578,
+T15M,swap_sides,total,0,13,12,12,0,1,4,4,6,1,1,0.0,-25.0,25.0,0.316715,0.358147,
+T15M,swap_sides,total,0.5,13,12,12,0,1,4,4,6,1,1,0.0,-25.0,25.0,0.277654,0.295347,
+T10M,standard,spread,0,13,12,12,0,1,8,8,8,0,0,0.0,0.0,0.0,0.253821,0.247907,
+T10M,standard,spread,0.5,13,12,12,0,1,7,7,8,0,0,0.0,0.0,0.0,0.221996,0.220966,
+T10M,standard,total,0,13,12,12,0,1,4,3,5,0,1,-8.3333,-25.0,0.0,0.319181,0.340293,
+T10M,standard,total,0.5,13,12,12,0,1,4,4,5,1,1,0.0,-25.0,25.0,0.281644,0.291388,
+T10M,delay_15m,spread,0,13,12,12,0,1,8,8,8,0,0,0.0,0.0,0.0,0.253821,0.247907,
+T10M,delay_15m,spread,0.5,13,12,12,0,1,7,7,8,0,0,0.0,0.0,0.0,0.221996,0.220966,
+T10M,delay_15m,total,0,13,12,12,0,1,4,3,5,0,1,-8.3333,-25.0,0.0,0.319181,0.340293,
+T10M,delay_15m,total,0.5,13,12,12,0,1,4,4,5,1,1,0.0,-25.0,25.0,0.281644,0.291388,
+T10M,swap_sides,spread,0,13,12,12,0,1,8,9,8,1,0,8.3333,0.0,25.0,0.253821,0.24156,
+T10M,swap_sides,spread,0.5,13,12,12,0,1,7,8,8,1,0,8.3333,0.0,25.0,0.221996,0.218522,
+T10M,swap_sides,total,0,13,12,12,0,1,4,3,5,1,2,-8.3333,-33.3333,16.6667,0.319181,0.362166,
+T10M,swap_sides,total,0.5,13,12,12,0,1,4,3,5,1,2,-8.3333,-33.3333,16.6667,0.281644,0.300156,
+T5M,standard,spread,0,13,12,12,0,1,8,8,9,0,0,0.0,0.0,0.0,0.253821,0.247907,
+T5M,standard,spread,0.5,13,12,12,0,1,7,7,9,0,0,0.0,0.0,0.0,0.219984,0.218944,
+T5M,standard,total,0,13,12,12,0,1,4,3,5,0,1,-8.3333,-25.0,0.0,0.319181,0.340293,
+T5M,standard,total,0.5,13,12,12,0,1,4,4,5,1,1,0.0,-25.0,25.0,0.281248,0.290987,
+T5M,delay_15m,spread,0,13,12,12,0,1,8,8,9,0,0,0.0,0.0,0.0,0.253821,0.247907,
+T5M,delay_15m,spread,0.5,13,12,12,0,1,7,7,9,0,0,0.0,0.0,0.0,0.219984,0.218944,
+T5M,delay_15m,total,0,13,12,12,0,1,4,3,5,0,1,-8.3333,-25.0,0.0,0.319181,0.340293,
+T5M,delay_15m,total,0.5,13,12,12,0,1,4,4,5,1,1,0.0,-25.0,25.0,0.281248,0.290987,
+T5M,swap_sides,spread,0,13,12,12,0,1,8,9,9,1,0,8.3333,0.0,25.0,0.253821,0.24156,
+T5M,swap_sides,spread,0.5,13,12,12,0,1,7,8,9,1,0,8.3333,0.0,25.0,0.219984,0.216527,
+T5M,swap_sides,total,0,13,12,12,0,1,4,3,5,1,2,-8.3333,-33.3333,16.6667,0.319181,0.362166,
+T5M,swap_sides,total,0.5,13,12,12,0,1,4,3,5,1,2,-8.3333,-33.3333,16.6667,0.281248,0.299699,
