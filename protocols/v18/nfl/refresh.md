@@ -10,3 +10,13 @@ Apply this checklist on receipt of each official final, corrected settlement or 
 6. The game desk checks for an accepted edition when a visitor opens or returns to the tab. This is a delivery check. The final or run intake still needs to supply an approved release. Do not turn a client refresh into an automated permission to run models.
 
 [View the published example](../../../docs/nfl/v18/game-desk/README.md)
+
+## Rebuild the legacy five-slot comparisons
+
+Use [rebuild_records.py](../../../docs/nfl/v18/game-desk/rebuild_records.py) at the grade export stage, after confirming each verified final or run receipt. Run once for each frozen registry. The release input is the authenticated NFL game ledger with one row for every final, panel and original slot. The finals CSV must contain only confirmed 2026 finals for this season and any other seasons listed separately. The reference files are the [role manifest](../../../docs/nfl/v18/game-desk/roles.csv) and [208-final result](../../../docs/nfl/v18/game-desk/replay-208.csv).
+
+```sh
+python3 rebuild_records.py official-games.csv roles.csv desk-208.csv.gz replay-208.csv
+```
+
+For each subsequent edition substitute its final census, frozen role list, graded calls and new destination. Keep the old ledger. Preserve missing calls as rows with a reason and empty results. The checker rejects duplicate or dropped game slots and inconsistent lines. It writes matched control and model results for strict and inclusive panels. Compare these totals to every rendered card before release. This script does not infer grades, issue picks, make network calls or publish an unreviewed package.
