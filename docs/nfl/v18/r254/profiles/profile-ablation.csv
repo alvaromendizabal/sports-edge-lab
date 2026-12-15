@@ -1,0 +1,321 @@
+market,cutoff,arm,correct,graded,accuracy,brier,reference,reference_correct,wins,losses,change_pp
+spread,T5D,base,120,246,0.487805,0.256984,base,120,0,0,0.0
+spread,T5D,all,129,246,0.52439,0.252375,base,120,28,19,3.6585
+spread,T5D,add coaching,116,246,0.471545,0.25789,base,120,6,10,-1.626
+spread,T5D,add drive,126,246,0.512195,0.25713,base,120,15,9,2.439
+spread,T5D,add passing,124,246,0.504065,0.258272,base,120,16,12,1.626
+spread,T5D,add penalties,122,246,0.495935,0.256581,base,120,7,5,0.813
+spread,T5D,add pressure,126,246,0.512195,0.253393,base,120,11,5,2.439
+spread,T5D,add rushing,126,246,0.512195,0.255462,base,120,12,6,2.439
+spread,T5D,add turnovers,127,246,0.51626,0.255535,base,120,11,4,2.8455
+spread,T5D,omit coaching,128,246,0.520325,0.253794,all,129,6,7,-0.4065
+spread,T5D,omit drive,127,246,0.51626,0.252367,all,129,2,4,-0.813
+spread,T5D,omit passing,137,246,0.556911,0.250101,all,129,10,2,3.252
+spread,T5D,omit penalties,124,246,0.504065,0.253274,all,129,3,8,-2.0325
+spread,T5D,omit pressure,130,246,0.528455,0.254515,all,129,6,5,0.4065
+spread,T5D,omit rushing,130,246,0.528455,0.252762,all,129,6,5,0.4065
+spread,T5D,omit turnovers,131,246,0.53252,0.25271,all,129,11,9,0.813
+spread,T2D,base,142,283,0.501767,0.254761,base,142,0,0,0.0
+spread,T2D,all,152,283,0.537102,0.250843,base,142,29,19,3.5336
+spread,T2D,add coaching,139,283,0.491166,0.254232,base,142,7,10,-1.0601
+spread,T2D,add drive,144,283,0.508834,0.255191,base,142,15,13,0.7067
+spread,T2D,add passing,145,283,0.512367,0.255956,base,142,15,12,1.0601
+spread,T2D,add penalties,142,283,0.501767,0.254829,base,142,5,5,0.0
+spread,T2D,add pressure,147,283,0.519435,0.250873,base,142,11,6,1.7668
+spread,T2D,add rushing,149,283,0.526502,0.252391,base,142,13,6,2.4735
+spread,T2D,add turnovers,149,283,0.526502,0.254074,base,142,11,4,2.4735
+spread,T2D,omit coaching,151,283,0.533569,0.252473,all,152,7,8,-0.3534
+spread,T2D,omit drive,150,283,0.530035,0.250658,all,152,2,4,-0.7067
+spread,T2D,omit passing,159,283,0.561837,0.248154,all,152,9,2,2.4735
+spread,T2D,omit penalties,145,283,0.512367,0.25109,all,152,2,9,-2.4735
+spread,T2D,omit pressure,152,283,0.537102,0.252768,all,152,6,6,0.0
+spread,T2D,omit rushing,151,283,0.533569,0.251381,all,152,6,7,-0.3534
+spread,T2D,omit turnovers,153,283,0.540636,0.250449,all,152,12,11,0.3534
+spread,T1D,base,141,284,0.496479,0.256262,base,141,0,0,0.0
+spread,T1D,all,151,284,0.53169,0.251757,base,141,30,20,3.5211
+spread,T1D,add coaching,137,284,0.482394,0.255432,base,141,6,10,-1.4085
+spread,T1D,add drive,144,284,0.507042,0.256493,base,141,16,13,1.0563
+spread,T1D,add passing,144,284,0.507042,0.257024,base,141,16,13,1.0563
+spread,T1D,add penalties,141,284,0.496479,0.256075,base,141,5,5,0.0
+spread,T1D,add pressure,144,284,0.507042,0.252034,base,141,10,7,1.0563
+spread,T1D,add rushing,148,284,0.521127,0.254096,base,141,13,6,2.4648
+spread,T1D,add turnovers,147,284,0.517606,0.255389,base,141,11,5,2.1127
+spread,T1D,omit coaching,151,284,0.53169,0.253343,all,151,8,8,0.0
+spread,T1D,omit drive,149,284,0.524648,0.251671,all,151,2,4,-0.7042
+spread,T1D,omit passing,157,284,0.552817,0.249238,all,151,9,3,2.1127
+spread,T1D,omit penalties,144,284,0.507042,0.252012,all,151,2,9,-2.4648
+spread,T1D,omit pressure,151,284,0.53169,0.253692,all,151,6,6,0.0
+spread,T1D,omit rushing,150,284,0.528169,0.25197,all,151,6,7,-0.3521
+spread,T1D,omit turnovers,152,284,0.535211,0.251485,all,151,11,10,0.3521
+spread,T2H,base,138,284,0.485915,0.258404,base,138,0,0,0.0
+spread,T2H,all,147,284,0.517606,0.254266,base,138,28,19,3.169
+spread,T2H,add coaching,139,284,0.489437,0.258078,base,138,8,7,0.3521
+spread,T2H,add drive,143,284,0.503521,0.258607,base,138,17,12,1.7606
+spread,T2H,add passing,141,284,0.496479,0.258977,base,138,15,12,1.0563
+spread,T2H,add penalties,140,284,0.492958,0.258066,base,138,6,4,0.7042
+spread,T2H,add pressure,143,284,0.503521,0.254421,base,138,11,6,1.7606
+spread,T2H,add rushing,145,284,0.510563,0.256317,base,138,12,5,2.4648
+spread,T2H,add turnovers,145,284,0.510563,0.256972,base,138,11,4,2.4648
+spread,T2H,omit coaching,147,284,0.517606,0.255372,all,147,8,8,0.0
+spread,T2H,omit drive,145,284,0.510563,0.254264,all,147,2,4,-0.7042
+spread,T2H,omit passing,154,284,0.542254,0.251816,all,147,10,3,2.4648
+spread,T2H,omit penalties,142,284,0.5,0.254445,all,147,3,8,-1.7606
+spread,T2H,omit pressure,147,284,0.517606,0.256074,all,147,6,6,0.0
+spread,T2H,omit rushing,147,284,0.517606,0.254293,all,147,7,7,0.0
+spread,T2H,omit turnovers,150,284,0.528169,0.254187,all,147,11,8,1.0563
+spread,T1H,base,139,285,0.487719,0.258625,base,139,0,0,0.0
+spread,T1H,all,149,285,0.522807,0.253972,base,139,28,18,3.5088
+spread,T1H,add coaching,139,285,0.487719,0.258026,base,139,8,8,0.0
+spread,T1H,add drive,145,285,0.508772,0.25886,base,139,18,12,2.1053
+spread,T1H,add passing,143,285,0.501754,0.259408,base,139,16,12,1.4035
+spread,T1H,add penalties,141,285,0.494737,0.258151,base,139,6,4,0.7018
+spread,T1H,add pressure,144,285,0.505263,0.254942,base,139,11,6,1.7544
+spread,T1H,add rushing,147,285,0.515789,0.25657,base,139,13,5,2.807
+spread,T1H,add turnovers,146,285,0.512281,0.257162,base,139,11,4,2.4561
+spread,T1H,omit coaching,148,285,0.519298,0.255478,all,149,7,8,-0.3509
+spread,T1H,omit drive,147,285,0.515789,0.253875,all,149,2,4,-0.7018
+spread,T1H,omit passing,157,285,0.550877,0.251451,all,149,10,2,2.807
+spread,T1H,omit penalties,144,285,0.505263,0.254199,all,149,3,8,-1.7544
+spread,T1H,omit pressure,149,285,0.522807,0.255881,all,149,6,6,0.0
+spread,T1H,omit rushing,150,285,0.526316,0.254148,all,149,7,6,0.3509
+spread,T1H,omit turnovers,151,285,0.529825,0.254151,all,149,11,9,0.7018
+spread,T45M,base,139,285,0.487719,0.258737,base,139,0,0,0.0
+spread,T45M,all,148,285,0.519298,0.254463,base,139,27,18,3.1579
+spread,T45M,add coaching,140,285,0.491228,0.258219,base,139,8,7,0.3509
+spread,T45M,add drive,144,285,0.505263,0.25911,base,139,17,12,1.7544
+spread,T45M,add passing,142,285,0.498246,0.259075,base,139,15,12,1.0526
+spread,T45M,add penalties,141,285,0.494737,0.258342,base,139,6,4,0.7018
+spread,T45M,add pressure,144,285,0.505263,0.254688,base,139,11,6,1.7544
+spread,T45M,add rushing,146,285,0.512281,0.25682,base,139,12,5,2.4561
+spread,T45M,add turnovers,146,285,0.512281,0.257334,base,139,11,4,2.4561
+spread,T45M,omit coaching,147,285,0.515789,0.25573,all,148,7,8,-0.3509
+spread,T45M,omit drive,146,285,0.512281,0.254354,all,148,2,4,-0.7018
+spread,T45M,omit passing,156,285,0.547368,0.252198,all,148,10,2,2.807
+spread,T45M,omit penalties,143,285,0.501754,0.254633,all,148,3,8,-1.7544
+spread,T45M,omit pressure,148,285,0.519298,0.2562,all,148,6,6,0.0
+spread,T45M,omit rushing,149,285,0.522807,0.254448,all,148,7,6,0.3509
+spread,T45M,omit turnovers,150,285,0.526316,0.25444,all,148,11,9,0.7018
+spread,T30M,base,137,285,0.480702,0.259858,base,137,0,0,0.0
+spread,T30M,all,147,285,0.515789,0.255607,base,137,28,18,3.5088
+spread,T30M,add coaching,139,285,0.487719,0.259391,base,137,9,7,0.7018
+spread,T30M,add drive,143,285,0.501754,0.260047,base,137,18,12,2.1053
+spread,T30M,add passing,140,285,0.491228,0.260477,base,137,15,12,1.0526
+spread,T30M,add penalties,139,285,0.487719,0.259475,base,137,6,4,0.7018
+spread,T30M,add pressure,142,285,0.498246,0.256021,base,137,11,6,1.7544
+spread,T30M,add rushing,145,285,0.508772,0.257919,base,137,13,5,2.807
+spread,T30M,add turnovers,144,285,0.505263,0.258349,base,137,11,4,2.4561
+spread,T30M,omit coaching,147,285,0.515789,0.256818,all,147,7,7,0.0
+spread,T30M,omit drive,145,285,0.508772,0.255601,all,147,2,4,-0.7018
+spread,T30M,omit passing,155,285,0.54386,0.253202,all,147,10,2,2.807
+spread,T30M,omit penalties,144,285,0.505263,0.255762,all,147,3,6,-1.0526
+spread,T30M,omit pressure,147,285,0.515789,0.257387,all,147,5,5,0.0
+spread,T30M,omit rushing,149,285,0.522807,0.255652,all,147,7,5,0.7018
+spread,T30M,omit turnovers,151,285,0.529825,0.25559,all,147,11,7,1.4035
+spread,T15M,base,138,285,0.484211,0.258846,base,138,0,0,0.0
+spread,T15M,all,146,285,0.512281,0.255168,base,138,24,16,2.807
+spread,T15M,add coaching,139,285,0.487719,0.258341,base,138,9,8,0.3509
+spread,T15M,add drive,145,285,0.508772,0.259125,base,138,16,9,2.4561
+spread,T15M,add passing,140,285,0.491228,0.25933,base,138,12,10,0.7018
+spread,T15M,add penalties,141,285,0.494737,0.258446,base,138,6,3,1.0526
+spread,T15M,add pressure,142,285,0.498246,0.255379,base,138,11,7,1.4035
+spread,T15M,add rushing,144,285,0.505263,0.257431,base,138,11,5,2.1053
+spread,T15M,add turnovers,141,285,0.494737,0.258156,base,138,8,5,1.0526
+spread,T15M,omit coaching,145,285,0.508772,0.256388,all,146,7,8,-0.3509
+spread,T15M,omit drive,144,285,0.505263,0.25528,all,146,2,4,-0.7018
+spread,T15M,omit passing,154,285,0.540351,0.253006,all,146,9,1,2.807
+spread,T15M,omit penalties,142,285,0.498246,0.255264,all,146,3,7,-1.4035
+spread,T15M,omit pressure,145,285,0.508772,0.256786,all,146,5,6,-0.3509
+spread,T15M,omit rushing,147,285,0.515789,0.25518,all,146,6,5,0.3509
+spread,T15M,omit turnovers,150,285,0.526316,0.255078,all,146,12,8,1.4035
+spread,T10M,base,137,285,0.480702,0.260578,base,137,0,0,0.0
+spread,T10M,all,146,285,0.512281,0.256171,base,137,27,18,3.1579
+spread,T10M,add coaching,138,285,0.484211,0.260078,base,137,8,7,0.3509
+spread,T10M,add drive,142,285,0.498246,0.260724,base,137,17,12,1.7544
+spread,T10M,add passing,140,285,0.491228,0.261169,base,137,15,12,1.0526
+spread,T10M,add penalties,139,285,0.487719,0.260184,base,137,6,4,0.7018
+spread,T10M,add pressure,142,285,0.498246,0.256706,base,137,11,6,1.7544
+spread,T10M,add rushing,144,285,0.505263,0.258617,base,137,12,5,2.4561
+spread,T10M,add turnovers,144,285,0.505263,0.25904,base,137,11,4,2.4561
+spread,T10M,omit coaching,145,285,0.508772,0.257401,all,146,7,8,-0.3509
+spread,T10M,omit drive,144,285,0.505263,0.25617,all,146,2,4,-0.7018
+spread,T10M,omit passing,154,285,0.540351,0.25376,all,146,10,2,2.807
+spread,T10M,omit penalties,142,285,0.498246,0.256347,all,146,3,7,-1.4035
+spread,T10M,omit pressure,146,285,0.512281,0.257974,all,146,6,6,0.0
+spread,T10M,omit rushing,147,285,0.515789,0.25622,all,146,7,6,0.3509
+spread,T10M,omit turnovers,149,285,0.522807,0.256177,all,146,11,8,1.0526
+spread,T5M,base,137,285,0.480702,0.260026,base,137,0,0,0.0
+spread,T5M,all,146,285,0.512281,0.255763,base,137,27,18,3.1579
+spread,T5M,add coaching,138,285,0.484211,0.259551,base,137,8,7,0.3509
+spread,T5M,add drive,143,285,0.501754,0.260216,base,137,18,12,2.1053
+spread,T5M,add passing,140,285,0.491228,0.260649,base,137,15,12,1.0526
+spread,T5M,add penalties,139,285,0.487719,0.259634,base,137,6,4,0.7018
+spread,T5M,add pressure,142,285,0.498246,0.256177,base,137,11,6,1.7544
+spread,T5M,add rushing,144,285,0.505263,0.25808,base,137,12,5,2.4561
+spread,T5M,add turnovers,144,285,0.505263,0.258508,base,137,11,4,2.4561
+spread,T5M,omit coaching,146,285,0.512281,0.256973,all,146,7,7,0.0
+spread,T5M,omit drive,144,285,0.505263,0.255759,all,146,2,4,-0.7018
+spread,T5M,omit passing,154,285,0.540351,0.253349,all,146,10,2,2.807
+spread,T5M,omit penalties,143,285,0.501754,0.25592,all,146,3,6,-1.0526
+spread,T5M,omit pressure,147,285,0.515789,0.257542,all,146,6,5,0.3509
+spread,T5M,omit rushing,148,285,0.519298,0.255805,all,146,7,5,0.7018
+spread,T5M,omit turnovers,150,285,0.526316,0.255748,all,146,11,7,1.4035
+total,T5D,base,123,244,0.504098,0.255924,base,123,0,0,0.0
+total,T5D,all,125,244,0.512295,0.259221,base,123,21,19,0.8197
+total,T5D,add coaching,123,244,0.504098,0.256909,base,123,9,9,0.0
+total,T5D,add drive,125,244,0.512295,0.258259,base,123,9,7,0.8197
+total,T5D,add passing,121,244,0.495902,0.256114,base,123,7,9,-0.8197
+total,T5D,add penalties,122,244,0.5,0.25602,base,123,2,3,-0.4098
+total,T5D,add pressure,125,244,0.512295,0.252292,base,123,6,4,0.8197
+total,T5D,add rushing,126,244,0.516393,0.256915,base,123,8,5,1.2295
+total,T5D,add turnovers,125,244,0.512295,0.258105,base,123,7,5,0.8197
+total,T5D,omit coaching,125,244,0.512295,0.258425,all,125,3,3,0.0
+total,T5D,omit drive,124,244,0.508197,0.257912,all,125,6,7,-0.4098
+total,T5D,omit passing,125,244,0.512295,0.259369,all,125,4,4,0.0
+total,T5D,omit penalties,124,244,0.508197,0.2589,all,125,0,1,-0.4098
+total,T5D,omit pressure,126,244,0.516393,0.259532,all,125,8,7,0.4098
+total,T5D,omit rushing,123,244,0.504098,0.258234,all,125,1,3,-0.8197
+total,T5D,omit turnovers,125,244,0.512295,0.258389,all,125,4,4,0.0
+total,T2D,base,143,283,0.5053,0.254475,base,143,0,0,0.0
+total,T2D,all,149,283,0.526502,0.257988,base,143,24,18,2.1201
+total,T2D,add coaching,147,283,0.519435,0.255076,base,143,13,9,1.4134
+total,T2D,add drive,148,283,0.522968,0.25678,base,143,12,7,1.7668
+total,T2D,add passing,144,283,0.508834,0.256009,base,143,9,8,0.3534
+total,T2D,add penalties,145,283,0.512367,0.25425,base,143,5,3,0.7067
+total,T2D,add pressure,148,283,0.522968,0.251628,base,143,9,4,1.7668
+total,T2D,add rushing,148,283,0.522968,0.256143,base,143,10,5,1.7668
+total,T2D,add turnovers,151,283,0.533569,0.256566,base,143,10,2,2.8269
+total,T2D,omit coaching,144,283,0.508834,0.258229,all,149,3,8,-1.7668
+total,T2D,omit drive,150,283,0.530035,0.256842,all,149,7,6,0.3534
+total,T2D,omit passing,150,283,0.530035,0.257825,all,149,4,3,0.3534
+total,T2D,omit penalties,148,283,0.522968,0.257839,all,149,0,1,-0.3534
+total,T2D,omit pressure,150,283,0.530035,0.257894,all,149,7,6,0.3534
+total,T2D,omit rushing,145,283,0.512367,0.256924,all,149,1,5,-1.4134
+total,T2D,omit turnovers,144,283,0.508834,0.257084,all,149,1,6,-1.7668
+total,T1D,base,144,284,0.507042,0.254075,base,144,0,0,0.0
+total,T1D,all,150,284,0.528169,0.257324,base,144,24,18,2.1127
+total,T1D,add coaching,148,284,0.521127,0.254633,base,144,13,9,1.4085
+total,T1D,add drive,148,284,0.521127,0.256479,base,144,11,7,1.4085
+total,T1D,add passing,145,284,0.510563,0.255503,base,144,9,8,0.3521
+total,T1D,add penalties,146,284,0.514085,0.253812,base,144,5,3,0.7042
+total,T1D,add pressure,149,284,0.524648,0.251274,base,144,9,4,1.7606
+total,T1D,add rushing,149,284,0.524648,0.25556,base,144,10,5,1.7606
+total,T1D,add turnovers,151,284,0.53169,0.256229,base,144,9,2,2.4648
+total,T1D,omit coaching,145,284,0.510563,0.2577,all,150,3,8,-1.7606
+total,T1D,omit drive,151,284,0.53169,0.256275,all,150,7,6,0.3521
+total,T1D,omit passing,151,284,0.53169,0.257216,all,150,4,3,0.3521
+total,T1D,omit penalties,149,284,0.524648,0.257187,all,150,0,1,-0.3521
+total,T1D,omit pressure,152,284,0.535211,0.257174,all,150,8,6,0.7042
+total,T1D,omit rushing,145,284,0.510563,0.256366,all,150,0,5,-1.7606
+total,T1D,omit turnovers,145,284,0.510563,0.25631,all,150,1,6,-1.7606
+total,T2H,base,146,284,0.514085,0.252113,base,146,0,0,0.0
+total,T2H,all,151,284,0.53169,0.256263,base,146,25,20,1.7606
+total,T2H,add coaching,147,284,0.517606,0.253397,base,146,11,10,0.3521
+total,T2H,add drive,151,284,0.53169,0.254467,base,146,12,7,1.7606
+total,T2H,add passing,142,284,0.5,0.253651,base,146,8,12,-1.4085
+total,T2H,add penalties,147,284,0.517606,0.251933,base,146,4,3,0.3521
+total,T2H,add pressure,149,284,0.524648,0.249648,base,146,8,5,1.0563
+total,T2H,add rushing,148,284,0.521127,0.253719,base,146,11,9,0.7042
+total,T2H,add turnovers,151,284,0.53169,0.254139,base,146,10,5,1.7606
+total,T2H,omit coaching,148,284,0.521127,0.256227,all,151,3,6,-1.0563
+total,T2H,omit drive,149,284,0.524648,0.255155,all,151,7,9,-0.7042
+total,T2H,omit passing,151,284,0.53169,0.256136,all,151,4,4,0.0
+total,T2H,omit penalties,150,284,0.528169,0.256128,all,151,0,1,-0.3521
+total,T2H,omit pressure,152,284,0.535211,0.256026,all,151,9,8,0.3521
+total,T2H,omit rushing,147,284,0.517606,0.255071,all,151,2,6,-1.4085
+total,T2H,omit turnovers,149,284,0.524648,0.25543,all,151,4,6,-0.7042
+total,T1H,base,147,285,0.515789,0.25145,base,147,0,0,0.0
+total,T1H,all,152,285,0.533333,0.255554,base,147,25,20,1.7544
+total,T1H,add coaching,148,285,0.519298,0.252666,base,147,11,10,0.3509
+total,T1H,add drive,152,285,0.533333,0.253725,base,147,12,7,1.7544
+total,T1H,add passing,143,285,0.501754,0.253035,base,147,8,12,-1.4035
+total,T1H,add penalties,148,285,0.519298,0.251273,base,147,4,3,0.3509
+total,T1H,add pressure,150,285,0.526316,0.248953,base,147,8,5,1.0526
+total,T1H,add rushing,149,285,0.522807,0.253114,base,147,11,9,0.7018
+total,T1H,add turnovers,152,285,0.533333,0.253506,base,147,10,5,1.7544
+total,T1H,omit coaching,149,285,0.522807,0.255504,all,152,3,6,-1.0526
+total,T1H,omit drive,150,285,0.526316,0.254541,all,152,7,9,-0.7018
+total,T1H,omit passing,152,285,0.533333,0.255391,all,152,4,4,0.0
+total,T1H,omit penalties,151,285,0.529825,0.255402,all,152,0,1,-0.3509
+total,T1H,omit pressure,154,285,0.540351,0.255367,all,152,10,8,0.7018
+total,T1H,omit rushing,148,285,0.519298,0.254349,all,152,2,6,-1.4035
+total,T1H,omit turnovers,151,285,0.529825,0.254723,all,152,5,6,-0.3509
+total,T45M,base,147,285,0.515789,0.25111,base,147,0,0,0.0
+total,T45M,all,152,285,0.533333,0.255193,base,147,25,20,1.7544
+total,T45M,add coaching,148,285,0.519298,0.252292,base,147,11,10,0.3509
+total,T45M,add drive,152,285,0.533333,0.253395,base,147,12,7,1.7544
+total,T45M,add passing,143,285,0.501754,0.25258,base,147,8,12,-1.4035
+total,T45M,add penalties,148,285,0.519298,0.250931,base,147,4,3,0.3509
+total,T45M,add pressure,150,285,0.526316,0.248557,base,147,8,5,1.0526
+total,T45M,add rushing,149,285,0.522807,0.252739,base,147,11,9,0.7018
+total,T45M,add turnovers,152,285,0.533333,0.253191,base,147,10,5,1.7544
+total,T45M,omit coaching,149,285,0.522807,0.255119,all,152,3,6,-1.0526
+total,T45M,omit drive,150,285,0.526316,0.254179,all,152,7,9,-0.7018
+total,T45M,omit passing,152,285,0.533333,0.25507,all,152,4,4,0.0
+total,T45M,omit penalties,151,285,0.529825,0.25504,all,152,0,1,-0.3509
+total,T45M,omit pressure,154,285,0.540351,0.254985,all,152,10,8,0.7018
+total,T45M,omit rushing,148,285,0.519298,0.253972,all,152,2,6,-1.4035
+total,T45M,omit turnovers,151,285,0.529825,0.25432,all,152,5,6,-0.3509
+total,T30M,base,147,285,0.515789,0.25145,base,147,0,0,0.0
+total,T30M,all,152,285,0.533333,0.255554,base,147,25,20,1.7544
+total,T30M,add coaching,148,285,0.519298,0.252666,base,147,11,10,0.3509
+total,T30M,add drive,152,285,0.533333,0.253725,base,147,12,7,1.7544
+total,T30M,add passing,143,285,0.501754,0.253035,base,147,8,12,-1.4035
+total,T30M,add penalties,148,285,0.519298,0.251273,base,147,4,3,0.3509
+total,T30M,add pressure,150,285,0.526316,0.248953,base,147,8,5,1.0526
+total,T30M,add rushing,149,285,0.522807,0.253114,base,147,11,9,0.7018
+total,T30M,add turnovers,152,285,0.533333,0.253506,base,147,10,5,1.7544
+total,T30M,omit coaching,149,285,0.522807,0.255504,all,152,3,6,-1.0526
+total,T30M,omit drive,150,285,0.526316,0.254541,all,152,7,9,-0.7018
+total,T30M,omit passing,152,285,0.533333,0.255391,all,152,4,4,0.0
+total,T30M,omit penalties,151,285,0.529825,0.255402,all,152,0,1,-0.3509
+total,T30M,omit pressure,154,285,0.540351,0.255367,all,152,10,8,0.7018
+total,T30M,omit rushing,148,285,0.519298,0.254349,all,152,2,6,-1.4035
+total,T30M,omit turnovers,151,285,0.529825,0.254723,all,152,5,6,-0.3509
+total,T15M,base,144,285,0.505263,0.251198,base,144,0,0,0.0
+total,T15M,all,153,285,0.536842,0.255316,base,144,29,20,3.1579
+total,T15M,add coaching,146,285,0.512281,0.25242,base,144,12,10,0.7018
+total,T15M,add drive,150,285,0.526316,0.25349,base,144,13,7,2.1053
+total,T15M,add passing,140,285,0.491228,0.252788,base,144,8,12,-1.4035
+total,T15M,add penalties,145,285,0.508772,0.251093,base,144,4,3,0.3509
+total,T15M,add pressure,149,285,0.522807,0.248839,base,144,10,5,1.7544
+total,T15M,add rushing,146,285,0.512281,0.252785,base,144,11,9,0.7018
+total,T15M,add turnovers,149,285,0.522807,0.25314,base,144,10,5,1.7544
+total,T15M,omit coaching,149,285,0.522807,0.255241,all,153,4,8,-1.4035
+total,T15M,omit drive,149,285,0.522807,0.254348,all,153,7,11,-1.4035
+total,T15M,omit passing,152,285,0.533333,0.255166,all,153,4,5,-0.3509
+total,T15M,omit penalties,152,285,0.533333,0.255115,all,153,0,1,-0.3509
+total,T15M,omit pressure,154,285,0.540351,0.255217,all,153,10,9,0.3509
+total,T15M,omit rushing,150,285,0.526316,0.253968,all,153,4,7,-1.0526
+total,T15M,omit turnovers,153,285,0.536842,0.25445,all,153,6,6,0.0
+total,T10M,base,147,285,0.515789,0.251479,base,147,0,0,0.0
+total,T10M,all,152,285,0.533333,0.255572,base,147,25,20,1.7544
+total,T10M,add coaching,148,285,0.519298,0.252691,base,147,11,10,0.3509
+total,T10M,add drive,152,285,0.533333,0.253754,base,147,12,7,1.7544
+total,T10M,add passing,143,285,0.501754,0.253056,base,147,8,12,-1.4035
+total,T10M,add penalties,148,285,0.519298,0.251303,base,147,4,3,0.3509
+total,T10M,add pressure,150,285,0.526316,0.24899,base,147,8,5,1.0526
+total,T10M,add rushing,149,285,0.522807,0.253141,base,147,11,9,0.7018
+total,T10M,add turnovers,152,285,0.533333,0.253531,base,147,10,5,1.7544
+total,T10M,omit coaching,149,285,0.522807,0.255525,all,152,3,6,-1.0526
+total,T10M,omit drive,150,285,0.526316,0.254557,all,152,7,9,-0.7018
+total,T10M,omit passing,152,285,0.533333,0.255413,all,152,4,4,0.0
+total,T10M,omit penalties,151,285,0.529825,0.25542,all,152,0,1,-0.3509
+total,T10M,omit pressure,154,285,0.540351,0.255385,all,152,10,8,0.7018
+total,T10M,omit rushing,148,285,0.519298,0.254368,all,152,2,6,-1.4035
+total,T10M,omit turnovers,151,285,0.529825,0.254742,all,152,5,6,-0.3509
+total,T5M,base,147,285,0.515789,0.25145,base,147,0,0,0.0
+total,T5M,all,152,285,0.533333,0.255554,base,147,25,20,1.7544
+total,T5M,add coaching,148,285,0.519298,0.252666,base,147,11,10,0.3509
+total,T5M,add drive,152,285,0.533333,0.253725,base,147,12,7,1.7544
+total,T5M,add passing,143,285,0.501754,0.253035,base,147,8,12,-1.4035
+total,T5M,add penalties,148,285,0.519298,0.251273,base,147,4,3,0.3509
+total,T5M,add pressure,150,285,0.526316,0.248953,base,147,8,5,1.0526
+total,T5M,add rushing,149,285,0.522807,0.253114,base,147,11,9,0.7018
+total,T5M,add turnovers,152,285,0.533333,0.253506,base,147,10,5,1.7544
+total,T5M,omit coaching,149,285,0.522807,0.255504,all,152,3,6,-1.0526
+total,T5M,omit drive,150,285,0.526316,0.254541,all,152,7,9,-0.7018
+total,T5M,omit passing,152,285,0.533333,0.255391,all,152,4,4,0.0
+total,T5M,omit penalties,151,285,0.529825,0.255402,all,152,0,1,-0.3509
+total,T5M,omit pressure,154,285,0.540351,0.255367,all,152,10,8,0.7018
+total,T5M,omit rushing,148,285,0.519298,0.254349,all,152,2,6,-1.4035
+total,T5M,omit turnovers,151,285,0.529825,0.254723,all,152,5,6,-0.3509

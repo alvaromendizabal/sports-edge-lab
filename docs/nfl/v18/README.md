@@ -28,6 +28,10 @@ The price-free models learn from football data. Repricing uses the actual strike
 
 The separate full search has passed its two qualification checks across 33 families. Those checks are excluded from these results. The frozen schedule, historical locks, flex revisions, Circa, the [approved Stories catalog](../v17/stories/catalog.json) and prior releases remain available.
 
+## Additional football test
+
+[Archived team profiles and assumptions](r254/profiles/README.md) · [320 chronological comparisons](r254/profiles/profile-ablation.csv). This test used 2020 and 2021 releases for seven groups including passing, pressure and coaching. It leaves the primary leaderboard frozen.
+
 ## Prior R253 release
 
 [Live R253 scorecard](https://nfl.janusforecast.com/r253.html) · [Offline HTML](r253.html) · [NFL owner guide](../../../protocols/v18/nfl/owner.md) · [Season rules](../../../protocols/v18/seasons.md) · [V17 archive](../v17/README.md)
@@ -46,4 +50,3 @@ For example, at 15 minutes before kickoff the top spread selection went from 176
 These are retrospective results. They establish no independent forward record or live promotion. The study excluded player availability, injury replacements and weather. See the [Kalshi coverage rules](../../../protocols/v18/kalshi.md) and [line and price inputs](../../../protocols/v18/line-inputs.md).
 
 Download the HTML and open it locally with JavaScript enabled to use the controls offline.
-
