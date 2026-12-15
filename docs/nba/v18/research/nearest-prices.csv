@@ -1,0 +1,241 @@
+season,venue,market,cutoff,official,eligible,later,market_correct,issued,selection_gap,model,later_correct,matched,original_correct_on_matched,nearest_correct_on_matched,changed_sides,changed_labels,rank_1_correct,rank_2_correct,rank_3_correct,rank_4_correct,rank_5_correct
+2025,kalshi,winner,T5D,1322,1155,1155,785,0,no by-deadline validation model,,,,,,,,,,,,
+2025,kalshi,winner,T2D,1322,1155,1155,785,0,no by-deadline validation model,,,,,,,,,,,,
+2025,kalshi,winner,T1D,1322,1155,1155,785,0,no by-deadline validation model,,,,,,,,,,,,
+2025,kalshi,winner,T2H,1322,1155,1155,785,0,no by-deadline validation model,,,,,,,,,,,,
+2025,kalshi,winner,T1H,1322,1155,1155,785,0,no by-deadline validation model,,,,,,,,,,,,
+2025,kalshi,winner,T45M,1322,1155,1155,785,0,no by-deadline validation model,,,,,,,,,,,,
+2025,kalshi,winner,T30M,1322,1155,2,786,0,,B-25318a8aba917bfd5c,1,1153,795,795,0,0,796,789,786,785,784
+2025,kalshi,winner,T15M,1322,1155,1,788,0,,B-fac0f4628fca548cc9,1,1155,797,797,0,0,797,791,790,790,788
+2025,kalshi,winner,T10M,1322,1155,0,792,0,,B-fac0f4628fca548cc9,0,1155,797,797,0,0,797,796,792,790,789
+2025,kalshi,winner,T5M,1322,1155,1,791,0,,B-9905ca85f30ee08f77,1,1155,794,794,0,0,794,793,792,792,786
+2025,kalshi,spread,T5D,1322,1230,1230,649,0,no by-deadline validation model,,,,,,,,,,,,
+2025,kalshi,spread,T2D,1322,1230,1226,649,0,,B-e116fd2feaf4e9d279,611,4,3,3,0,0,614,623,604,624,623
+2025,kalshi,spread,T1D,1322,1230,1192,649,0,,B-4f358774da64e5879c,585,43,25,24,0,1,608,636,622,629,612
+2025,kalshi,spread,T2H,1322,1230,1059,652,0,,B-be7f7b21b0906cbc27,555,354,178,178,14,8,626,621,622,614,624
+2025,kalshi,spread,T1H,1322,1230,1109,641,0,,B-be7f7b21b0906cbc27,580,456,223,224,24,9,627,619,624,622,611
+2025,kalshi,spread,T45M,1322,1230,1140,637,0,,B-66873050a6d10e8617,575,484,241,240,13,10,619,622,613,615,610
+2025,kalshi,spread,T30M,1322,1230,19,617,0,,B-a412b27ef53928eb1b,10,1213,628,628,0,0,638,636,629,630,630
+2025,kalshi,spread,T15M,1322,1230,10,632,0,,B-890c9850b58e6a0396,6,1225,638,638,0,0,641,638,637,637,636
+2025,kalshi,spread,T10M,1322,1230,11,609,0,,B-890c9850b58e6a0396,8,1226,624,624,1,1,627,626,625,624,623
+2025,kalshi,spread,T5M,1322,1230,6,620,0,,B-9136f05be46ba1eefd,4,1230,632,633,3,2,633,632,626,624,622
+2025,kalshi,total,T5D,1322,1241,1241,668,0,no by-deadline validation model,,,,,,,,,,,,
+2025,kalshi,total,T2D,1322,1241,1235,669,0,,B-0d1758bc487426379d,610,7,5,5,0,0,614,624,638,621,642
+2025,kalshi,total,T1D,1322,1241,1194,670,0,,B-1a309ff0bedceff58e,603,53,32,32,0,0,631,638,617,647,642
+2025,kalshi,total,T2H,1322,1241,1056,651,0,,B-2a665aef369767adc2,536,384,212,216,16,6,648,652,647,649,649
+2025,kalshi,total,T1H,1322,1241,1106,650,0,,B-2a665aef369767adc2,571,495,265,264,27,10,643,648,643,621,636
+2025,kalshi,total,T45M,1322,1241,1141,652,0,,B-58ba023f3e09ee4157,574,525,280,271,26,13,621,640,647,643,633
+2025,kalshi,total,T30M,1322,1241,26,664,0,,B-dd1e7ffc5a4b63a781,14,1216,660,660,0,0,673,673,672,673,670
+2025,kalshi,total,T15M,1322,1241,18,680,0,,B-f478770519f69e495c,6,1234,668,668,1,1,671,670,667,668,666
+2025,kalshi,total,T10M,1322,1241,18,675,0,,B-d0fba4298981fa7939,10,1236,662,661,2,1,663,663,662,662,660
+2025,kalshi,total,T5M,1322,1241,4,656,0,,B-a1ef83b1fc1191e5c7,2,1241,660,660,0,0,660,658,657,655,656
+2025,polymarket_us,winner,T5D,1322,0,0,,0,,,,,,,,,,,,,
+2025,polymarket_us,winner,T2D,1322,0,0,,0,,,,,,,,,,,,,
+2025,polymarket_us,winner,T1D,1322,0,0,,0,,,,,,,,,,,,,
+2025,polymarket_us,winner,T2H,1322,0,0,,0,,,,,,,,,,,,,
+2025,polymarket_us,winner,T1H,1322,0,0,,0,,,,,,,,,,,,,
+2025,polymarket_us,winner,T45M,1322,0,0,,0,,,,,,,,,,,,,
+2025,polymarket_us,winner,T30M,1322,0,0,,0,,,,,,,,,,,,,
+2025,polymarket_us,winner,T15M,1322,0,0,,0,,,,,,,,,,,,,
+2025,polymarket_us,winner,T10M,1322,0,0,,0,,,,,,,,,,,,,
+2025,polymarket_us,winner,T5M,1322,0,0,,0,,,,,,,,,,,,,
+2025,polymarket_us,spread,T5D,1322,0,0,,0,,,,,,,,,,,,,
+2025,polymarket_us,spread,T2D,1322,0,0,,0,,,,,,,,,,,,,
+2025,polymarket_us,spread,T1D,1322,0,0,,0,,,,,,,,,,,,,
+2025,polymarket_us,spread,T2H,1322,0,0,,0,,,,,,,,,,,,,
+2025,polymarket_us,spread,T1H,1322,0,0,,0,,,,,,,,,,,,,
+2025,polymarket_us,spread,T45M,1322,0,0,,0,,,,,,,,,,,,,
+2025,polymarket_us,spread,T30M,1322,0,0,,0,,,,,,,,,,,,,
+2025,polymarket_us,spread,T15M,1322,0,0,,0,,,,,,,,,,,,,
+2025,polymarket_us,spread,T10M,1322,0,0,,0,,,,,,,,,,,,,
+2025,polymarket_us,spread,T5M,1322,0,0,,0,,,,,,,,,,,,,
+2025,polymarket_us,total,T5D,1322,0,0,,0,,,,,,,,,,,,,
+2025,polymarket_us,total,T2D,1322,0,0,,0,,,,,,,,,,,,,
+2025,polymarket_us,total,T1D,1322,0,0,,0,,,,,,,,,,,,,
+2025,polymarket_us,total,T2H,1322,0,0,,0,,,,,,,,,,,,,
+2025,polymarket_us,total,T1H,1322,0,0,,0,,,,,,,,,,,,,
+2025,polymarket_us,total,T45M,1322,0,0,,0,,,,,,,,,,,,,
+2025,polymarket_us,total,T30M,1322,0,0,,0,,,,,,,,,,,,,
+2025,polymarket_us,total,T15M,1322,0,0,,0,,,,,,,,,,,,,
+2025,polymarket_us,total,T10M,1322,0,0,,0,,,,,,,,,,,,,
+2025,polymarket_us,total,T5M,1322,0,0,,0,,,,,,,,,,,,,
+2025,draftkings,winner,T5D,1322,1322,1322,904,0,no by-deadline validation model,,,,,,,,,,,,
+2025,draftkings,winner,T2D,1322,1322,1322,904,0,no by-deadline validation model,,,,,,,,,,,,
+2025,draftkings,winner,T1D,1322,1322,1322,904,0,no by-deadline validation model,,,,,,,,,,,,
+2025,draftkings,winner,T2H,1322,1322,728,904,0,,B-25318a8aba917bfd5c,510,594,404,404,0,0,914,908,904,902,905
+2025,draftkings,winner,T1H,1322,1322,578,906,0,,B-299d1a69d1d2b372df,387,964,668,667,5,0,907,907,902,904,911
+2025,draftkings,winner,T45M,1322,1322,618,908,0,,B-299d1a69d1d2b372df,410,964,668,667,7,0,907,902,909,910,901
+2025,draftkings,winner,T30M,1322,1322,1322,909,0,,B-299d1a69d1d2b372df,908,964,668,668,14,0,908,899,914,914,900
+2025,draftkings,winner,T15M,1322,1322,1274,909,0,,B-299d1a69d1d2b372df,879,976,674,675,13,0,908,914,914,899,900
+2025,draftkings,winner,T10M,1322,1322,1273,909,0,,B-299d1a69d1d2b372df,878,976,674,675,13,0,908,914,914,899,900
+2025,draftkings,winner,T5M,1322,1322,1034,909,0,,B-fac0f4628fca548cc9,716,1048,720,722,12,0,914,914,914,908,914
+2025,draftkings,spread,T5D,1322,1322,1322,691,0,no by-deadline validation model,,,,,,,,,,,,
+2025,draftkings,spread,T2D,1322,1322,1322,691,0,no by-deadline validation model,,,,,,,,,,,,
+2025,draftkings,spread,T1D,1322,1322,1322,691,0,no by-deadline validation model,,,,,,,,,,,,
+2025,draftkings,spread,T2H,1322,1322,728,691,0,,B-25318a8aba917bfd5c,350,594,309,309,0,0,659,663,661,650,653
+2025,draftkings,spread,T1H,1322,1322,578,669,0,,B-6aa87c2824a3565865,286,964,489,487,7,3,660,658,657,655,654
+2025,draftkings,spread,T45M,1322,1322,618,665,0,,B-6aa87c2824a3565865,306,964,489,486,8,3,659,657,655,653,667
+2025,draftkings,spread,T30M,1322,1322,1322,654,0,,B-6aa87c2824a3565865,658,964,489,485,23,7,658,658,654,656,666
+2025,draftkings,spread,T15M,1322,1322,1274,654,0,,B-61a92f5aec881edef1,637,976,495,491,25,7,665,658,654,658,654
+2025,draftkings,spread,T10M,1322,1322,1273,654,0,,B-61a92f5aec881edef1,636,976,495,491,25,7,665,658,654,658,659
+2025,draftkings,spread,T5M,1322,1322,1034,654,0,,B-17ee0e3eb2fc5e1314,525,1048,532,531,25,6,666,656,656,662,662
+2025,draftkings,total,T5D,1322,1322,1322,694,0,no by-deadline validation model,,,,,,,,,,,,
+2025,draftkings,total,T2D,1322,1322,1322,694,0,no by-deadline validation model,,,,,,,,,,,,
+2025,draftkings,total,T1D,1322,1322,1322,694,0,no by-deadline validation model,,,,,,,,,,,,
+2025,draftkings,total,T2H,1322,1322,728,694,0,,B-8e8f7cc0e63bed0b89,358,594,319,319,0,0,677,670,660,684,684
+2025,draftkings,total,T1H,1322,1322,578,669,0,,B-fa98048fe35f1537d6,305,964,508,508,10,4,697,695,695,690,696
+2025,draftkings,total,T45M,1322,1322,618,660,0,,B-fa98048fe35f1537d6,323,964,508,507,13,4,696,694,690,695,694
+2025,draftkings,total,T30M,1322,1322,1322,640,0,,B-fa98048fe35f1537d6,696,964,508,507,26,15,696,693,690,694,695
+2025,draftkings,total,T15M,1322,1322,1274,640,0,,B-2a665aef369767adc2,662,976,518,515,28,15,693,696,695,690,694
+2025,draftkings,total,T10M,1322,1322,1273,640,0,,B-2a665aef369767adc2,661,976,518,515,28,15,693,695,690,694,696
+2025,draftkings,total,T5M,1322,1322,1034,640,0,,B-2a665aef369767adc2,533,1048,563,561,23,11,693,686,686,690,694
+2025,fanduel,winner,T5D,1322,0,0,,0,,,,,,,,,,,,,
+2025,fanduel,winner,T2D,1322,0,0,,0,,,,,,,,,,,,,
+2025,fanduel,winner,T1D,1322,0,0,,0,,,,,,,,,,,,,
+2025,fanduel,winner,T2H,1322,0,0,,0,,,,,,,,,,,,,
+2025,fanduel,winner,T1H,1322,0,0,,0,,,,,,,,,,,,,
+2025,fanduel,winner,T45M,1322,0,0,,0,,,,,,,,,,,,,
+2025,fanduel,winner,T30M,1322,0,0,,0,,,,,,,,,,,,,
+2025,fanduel,winner,T15M,1322,0,0,,0,,,,,,,,,,,,,
+2025,fanduel,winner,T10M,1322,0,0,,0,,,,,,,,,,,,,
+2025,fanduel,winner,T5M,1322,0,0,,0,,,,,,,,,,,,,
+2025,fanduel,spread,T5D,1322,0,0,,0,,,,,,,,,,,,,
+2025,fanduel,spread,T2D,1322,0,0,,0,,,,,,,,,,,,,
+2025,fanduel,spread,T1D,1322,0,0,,0,,,,,,,,,,,,,
+2025,fanduel,spread,T2H,1322,0,0,,0,,,,,,,,,,,,,
+2025,fanduel,spread,T1H,1322,0,0,,0,,,,,,,,,,,,,
+2025,fanduel,spread,T45M,1322,0,0,,0,,,,,,,,,,,,,
+2025,fanduel,spread,T30M,1322,0,0,,0,,,,,,,,,,,,,
+2025,fanduel,spread,T15M,1322,0,0,,0,,,,,,,,,,,,,
+2025,fanduel,spread,T10M,1322,0,0,,0,,,,,,,,,,,,,
+2025,fanduel,spread,T5M,1322,0,0,,0,,,,,,,,,,,,,
+2025,fanduel,total,T5D,1322,0,0,,0,,,,,,,,,,,,,
+2025,fanduel,total,T2D,1322,0,0,,0,,,,,,,,,,,,,
+2025,fanduel,total,T1D,1322,0,0,,0,,,,,,,,,,,,,
+2025,fanduel,total,T2H,1322,0,0,,0,,,,,,,,,,,,,
+2025,fanduel,total,T1H,1322,0,0,,0,,,,,,,,,,,,,
+2025,fanduel,total,T45M,1322,0,0,,0,,,,,,,,,,,,,
+2025,fanduel,total,T30M,1322,0,0,,0,,,,,,,,,,,,,
+2025,fanduel,total,T15M,1322,0,0,,0,,,,,,,,,,,,,
+2025,fanduel,total,T10M,1322,0,0,,0,,,,,,,,,,,,,
+2025,fanduel,total,T5M,1322,0,0,,0,,,,,,,,,,,,,
+2026,kalshi,winner,T5D,370,348,247,230,0,no by-deadline validation model,,,,,,,,,,,,
+2026,kalshi,winner,T2D,370,360,354,244,0,no by-deadline validation model,,,,,,,,,,,,
+2026,kalshi,winner,T1D,370,361,0,244,0,no by-deadline validation model,,,,,,,,,,,,
+2026,kalshi,winner,T2H,370,361,30,241,0,no by-deadline validation model,,,,,,,,,,,,
+2026,kalshi,winner,T1H,370,361,0,240,0,no by-deadline validation model,,,,,,,,,,,,
+2026,kalshi,winner,T45M,370,361,0,238,0,no by-deadline validation model,,,,,,,,,,,,
+2026,kalshi,winner,T30M,370,361,0,238,0,,B-25318a8aba917bfd5c,0,361,242,242,0,0,242,238,247,237,240
+2026,kalshi,winner,T15M,370,361,0,238,0,,B-fac0f4628fca548cc9,0,361,241,241,0,0,241,237,247,236,236
+2026,kalshi,winner,T10M,370,361,0,238,0,,B-fac0f4628fca548cc9,0,361,241,241,0,0,241,241,237,237,236
+2026,kalshi,winner,T5M,370,361,1,239,0,,B-9905ca85f30ee08f77,0,361,240,240,0,0,240,241,242,239,247
+2026,kalshi,spread,T5D,370,342,327,183,0,no by-deadline validation model,,,,,,,,,,,,
+2026,kalshi,spread,T2D,370,354,349,190,0,,B-e116fd2feaf4e9d279,183,21,9,9,0,0,186,172,179,179,179
+2026,kalshi,spread,T1D,370,355,155,186,0,,B-4f358774da64e5879c,81,200,104,104,0,0,185,169,183,168,180
+2026,kalshi,spread,T2H,370,355,26,193,0,,B-be7f7b21b0906cbc27,11,352,174,174,1,1,175,173,188,182,174
+2026,kalshi,spread,T1H,370,355,0,184,0,,B-be7f7b21b0906cbc27,0,355,183,183,0,0,183,181,182,184,187
+2026,kalshi,spread,T45M,370,355,7,187,0,,B-66873050a6d10e8617,1,355,188,188,0,0,188,185,191,181,187
+2026,kalshi,spread,T30M,370,355,4,184,0,,B-a412b27ef53928eb1b,2,355,183,183,0,0,183,181,187,178,174
+2026,kalshi,spread,T15M,370,355,0,189,0,,B-890c9850b58e6a0396,0,355,174,174,0,0,174,179,183,183,179
+2026,kalshi,spread,T10M,370,355,355,174,0,,B-890c9850b58e6a0396,169,355,174,169,4,1,169,180,178,181,176
+2026,kalshi,spread,T5M,370,355,325,191,0,,B-9136f05be46ba1eefd,173,355,173,189,52,18,189,185,174,184,186
+2026,kalshi,total,T5D,370,342,327,189,0,no by-deadline validation model,,,,,,,,,,,,
+2026,kalshi,total,T2D,370,354,349,199,0,,B-0d1758bc487426379d,160,20,9,9,0,0,162,161,200,161,201
+2026,kalshi,total,T1D,370,355,153,196,0,,B-1a309ff0bedceff58e,88,202,106,106,0,0,194,200,211,196,201
+2026,kalshi,total,T2H,370,355,31,202,0,,B-2a665aef369767adc2,13,352,187,187,2,0,187,190,191,192,191
+2026,kalshi,total,T1H,370,355,2,204,0,,B-2a665aef369767adc2,1,355,192,192,0,0,192,188,189,186,192
+2026,kalshi,total,T45M,370,355,7,200,0,,B-58ba023f3e09ee4157,5,355,185,185,0,0,185,179,182,182,181
+2026,kalshi,total,T30M,370,355,4,202,0,,B-dd1e7ffc5a4b63a781,1,355,178,178,0,0,178,184,181,176,182
+2026,kalshi,total,T15M,370,355,0,207,0,,B-f478770519f69e495c,0,355,191,191,0,0,191,191,180,182,181
+2026,kalshi,total,T10M,370,355,355,195,0,,B-d0fba4298981fa7939,182,355,191,182,16,3,182,182,182,182,186
+2026,kalshi,total,T5M,370,355,323,218,0,,B-a1ef83b1fc1191e5c7,189,355,181,207,75,17,207,207,195,193,193
+2026,polymarket_us,winner,T5D,370,0,0,,0,,,,,,,,,,,,,
+2026,polymarket_us,winner,T2D,370,0,0,,0,,,,,,,,,,,,,
+2026,polymarket_us,winner,T1D,370,0,0,,0,,,,,,,,,,,,,
+2026,polymarket_us,winner,T2H,370,0,0,,0,,,,,,,,,,,,,
+2026,polymarket_us,winner,T1H,370,0,0,,0,,,,,,,,,,,,,
+2026,polymarket_us,winner,T45M,370,0,0,,0,,,,,,,,,,,,,
+2026,polymarket_us,winner,T30M,370,0,0,,0,,,,,,,,,,,,,
+2026,polymarket_us,winner,T15M,370,0,0,,0,,,,,,,,,,,,,
+2026,polymarket_us,winner,T10M,370,0,0,,0,,,,,,,,,,,,,
+2026,polymarket_us,winner,T5M,370,0,0,,0,,,,,,,,,,,,,
+2026,polymarket_us,spread,T5D,370,0,0,,0,,,,,,,,,,,,,
+2026,polymarket_us,spread,T2D,370,0,0,,0,,,,,,,,,,,,,
+2026,polymarket_us,spread,T1D,370,0,0,,0,,,,,,,,,,,,,
+2026,polymarket_us,spread,T2H,370,0,0,,0,,,,,,,,,,,,,
+2026,polymarket_us,spread,T1H,370,0,0,,0,,,,,,,,,,,,,
+2026,polymarket_us,spread,T45M,370,0,0,,0,,,,,,,,,,,,,
+2026,polymarket_us,spread,T30M,370,0,0,,0,,,,,,,,,,,,,
+2026,polymarket_us,spread,T15M,370,0,0,,0,,,,,,,,,,,,,
+2026,polymarket_us,spread,T10M,370,0,0,,0,,,,,,,,,,,,,
+2026,polymarket_us,spread,T5M,370,0,0,,0,,,,,,,,,,,,,
+2026,polymarket_us,total,T5D,370,0,0,,0,,,,,,,,,,,,,
+2026,polymarket_us,total,T2D,370,0,0,,0,,,,,,,,,,,,,
+2026,polymarket_us,total,T1D,370,0,0,,0,,,,,,,,,,,,,
+2026,polymarket_us,total,T2H,370,0,0,,0,,,,,,,,,,,,,
+2026,polymarket_us,total,T1H,370,0,0,,0,,,,,,,,,,,,,
+2026,polymarket_us,total,T45M,370,0,0,,0,,,,,,,,,,,,,
+2026,polymarket_us,total,T30M,370,0,0,,0,,,,,,,,,,,,,
+2026,polymarket_us,total,T15M,370,0,0,,0,,,,,,,,,,,,,
+2026,polymarket_us,total,T10M,370,0,0,,0,,,,,,,,,,,,,
+2026,polymarket_us,total,T5M,370,0,0,,0,,,,,,,,,,,,,
+2026,draftkings,winner,T5D,370,0,0,,0,,,,,,,,,,,,,
+2026,draftkings,winner,T2D,370,0,0,,0,,,,,,,,,,,,,
+2026,draftkings,winner,T1D,370,0,0,,0,,,,,,,,,,,,,
+2026,draftkings,winner,T2H,370,0,0,,0,,,,,,,,,,,,,
+2026,draftkings,winner,T1H,370,0,0,,0,,,,,,,,,,,,,
+2026,draftkings,winner,T45M,370,0,0,,0,,,,,,,,,,,,,
+2026,draftkings,winner,T30M,370,0,0,,0,,,,,,,,,,,,,
+2026,draftkings,winner,T15M,370,0,0,,0,,,,,,,,,,,,,
+2026,draftkings,winner,T10M,370,0,0,,0,,,,,,,,,,,,,
+2026,draftkings,winner,T5M,370,0,0,,0,,,,,,,,,,,,,
+2026,draftkings,spread,T5D,370,0,0,,0,,,,,,,,,,,,,
+2026,draftkings,spread,T2D,370,0,0,,0,,,,,,,,,,,,,
+2026,draftkings,spread,T1D,370,0,0,,0,,,,,,,,,,,,,
+2026,draftkings,spread,T2H,370,0,0,,0,,,,,,,,,,,,,
+2026,draftkings,spread,T1H,370,0,0,,0,,,,,,,,,,,,,
+2026,draftkings,spread,T45M,370,0,0,,0,,,,,,,,,,,,,
+2026,draftkings,spread,T30M,370,0,0,,0,,,,,,,,,,,,,
+2026,draftkings,spread,T15M,370,0,0,,0,,,,,,,,,,,,,
+2026,draftkings,spread,T10M,370,0,0,,0,,,,,,,,,,,,,
+2026,draftkings,spread,T5M,370,0,0,,0,,,,,,,,,,,,,
+2026,draftkings,total,T5D,370,0,0,,0,,,,,,,,,,,,,
+2026,draftkings,total,T2D,370,0,0,,0,,,,,,,,,,,,,
+2026,draftkings,total,T1D,370,0,0,,0,,,,,,,,,,,,,
+2026,draftkings,total,T2H,370,0,0,,0,,,,,,,,,,,,,
+2026,draftkings,total,T1H,370,0,0,,0,,,,,,,,,,,,,
+2026,draftkings,total,T45M,370,0,0,,0,,,,,,,,,,,,,
+2026,draftkings,total,T30M,370,0,0,,0,,,,,,,,,,,,,
+2026,draftkings,total,T15M,370,0,0,,0,,,,,,,,,,,,,
+2026,draftkings,total,T10M,370,0,0,,0,,,,,,,,,,,,,
+2026,draftkings,total,T5M,370,0,0,,0,,,,,,,,,,,,,
+2026,fanduel,winner,T5D,370,0,0,,0,,,,,,,,,,,,,
+2026,fanduel,winner,T2D,370,0,0,,0,,,,,,,,,,,,,
+2026,fanduel,winner,T1D,370,0,0,,0,,,,,,,,,,,,,
+2026,fanduel,winner,T2H,370,0,0,,0,,,,,,,,,,,,,
+2026,fanduel,winner,T1H,370,0,0,,0,,,,,,,,,,,,,
+2026,fanduel,winner,T45M,370,0,0,,0,,,,,,,,,,,,,
+2026,fanduel,winner,T30M,370,0,0,,0,,,,,,,,,,,,,
+2026,fanduel,winner,T15M,370,0,0,,0,,,,,,,,,,,,,
+2026,fanduel,winner,T10M,370,0,0,,0,,,,,,,,,,,,,
+2026,fanduel,winner,T5M,370,0,0,,0,,,,,,,,,,,,,
+2026,fanduel,spread,T5D,370,0,0,,0,,,,,,,,,,,,,
+2026,fanduel,spread,T2D,370,0,0,,0,,,,,,,,,,,,,
+2026,fanduel,spread,T1D,370,0,0,,0,,,,,,,,,,,,,
+2026,fanduel,spread,T2H,370,0,0,,0,,,,,,,,,,,,,
+2026,fanduel,spread,T1H,370,0,0,,0,,,,,,,,,,,,,
+2026,fanduel,spread,T45M,370,0,0,,0,,,,,,,,,,,,,
+2026,fanduel,spread,T30M,370,0,0,,0,,,,,,,,,,,,,
+2026,fanduel,spread,T15M,370,0,0,,0,,,,,,,,,,,,,
+2026,fanduel,spread,T10M,370,0,0,,0,,,,,,,,,,,,,
+2026,fanduel,spread,T5M,370,0,0,,0,,,,,,,,,,,,,
+2026,fanduel,total,T5D,370,0,0,,0,,,,,,,,,,,,,
+2026,fanduel,total,T2D,370,0,0,,0,,,,,,,,,,,,,
+2026,fanduel,total,T1D,370,0,0,,0,,,,,,,,,,,,,
+2026,fanduel,total,T2H,370,0,0,,0,,,,,,,,,,,,,
+2026,fanduel,total,T1H,370,0,0,,0,,,,,,,,,,,,,
+2026,fanduel,total,T45M,370,0,0,,0,,,,,,,,,,,,,
+2026,fanduel,total,T30M,370,0,0,,0,,,,,,,,,,,,,
+2026,fanduel,total,T15M,370,0,0,,0,,,,,,,,,,,,,
+2026,fanduel,total,T10M,370,0,0,,0,,,,,,,,,,,,,
+2026,fanduel,total,T5M,370,0,0,,0,,,,,,,,,,,,,

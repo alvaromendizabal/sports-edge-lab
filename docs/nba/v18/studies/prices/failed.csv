@@ -1,0 +1,11 @@
+panel,algorithm,arm,setting,reason
+kalshi-winner-T15M,QuadraticDiscriminantAnalysis,movement,0,Class 0 sample covariance was rank-deficient for the available observations and features.
+kalshi-winner-T15M,QuadraticDiscriminantAnalysis,interaction,0,Class 0 sample covariance was rank-deficient for the available observations and features.
+kalshi-winner-T10M,QuadraticDiscriminantAnalysis,movement,0,Class 0 sample covariance was rank-deficient for the available observations and features.
+kalshi-winner-T10M,QuadraticDiscriminantAnalysis,interaction,0,Class 0 sample covariance was rank-deficient for the available observations and features.
+kalshi-winner-T5M,QuadraticDiscriminantAnalysis,movement,0,Class 0 sample covariance was rank-deficient for the available observations and features.
+kalshi-winner-T5M,QuadraticDiscriminantAnalysis,interaction,0,Class 0 sample covariance was rank-deficient for the available observations and features.
+draftkings-spread-T1H,TheilSenRegressor,interaction,0,Spatial median iteration limit reached before convergence.
+draftkings-spread-T15M,TheilSenRegressor,implied,0,Spatial median iteration limit reached before convergence.
+draftkings-spread-T15M,TheilSenRegressor,interaction,0,Spatial median iteration limit reached before convergence.
+draftkings-spread-T10M,TheilSenRegressor,interaction,0,Spatial median iteration limit reached before convergence.

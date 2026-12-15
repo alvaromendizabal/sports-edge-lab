@@ -1,0 +1,121 @@
+season,venue,market,cutoff,official,n,market_correct,selection_gap,cohort,id,correct,direct,fallback,independent
+2026,kalshi,winner,T5D,11,2,2,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,kalshi,winner,T2D,11,2,2,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,kalshi,winner,T1D,11,2,2,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,kalshi,winner,T2H,11,2,2,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,kalshi,winner,T1H,11,2,2,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,kalshi,winner,T45M,11,2,2,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,kalshi,winner,T30M,11,2,2,,"new finals, reconstructed",B-25318a8aba917bfd5c,2,2,0,0
+2026,kalshi,winner,T15M,11,2,2,,"new finals, reconstructed",B-fac0f4628fca548cc9,2,2,0,0
+2026,kalshi,winner,T10M,11,2,2,,"new finals, reconstructed",B-fac0f4628fca548cc9,2,2,0,0
+2026,kalshi,winner,T5M,11,2,2,,"new finals, reconstructed",B-9905ca85f30ee08f77,2,2,0,0
+2026,kalshi,spread,T5D,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,kalshi,spread,T2D,11,0,0,,"new finals, reconstructed",,,,,0
+2026,kalshi,spread,T1D,11,0,0,,"new finals, reconstructed",,,,,0
+2026,kalshi,spread,T2H,11,11,5,,"new finals, reconstructed",B-be7f7b21b0906cbc27,4,11,0,0
+2026,kalshi,spread,T1H,11,11,5,,"new finals, reconstructed",B-be7f7b21b0906cbc27,4,11,0,0
+2026,kalshi,spread,T45M,11,11,5,,"new finals, reconstructed",B-66873050a6d10e8617,5,11,0,0
+2026,kalshi,spread,T30M,11,11,5,,"new finals, reconstructed",B-a412b27ef53928eb1b,4,11,0,0
+2026,kalshi,spread,T15M,11,11,5,,"new finals, reconstructed",B-890c9850b58e6a0396,6,11,0,0
+2026,kalshi,spread,T10M,11,11,5,,"new finals, reconstructed",B-890c9850b58e6a0396,6,11,0,0
+2026,kalshi,spread,T5M,11,11,5,,"new finals, reconstructed",B-9136f05be46ba1eefd,5,11,0,0
+2026,kalshi,total,T5D,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,kalshi,total,T2D,11,0,0,,"new finals, reconstructed",,,,,0
+2026,kalshi,total,T1D,11,0,0,,"new finals, reconstructed",,,,,0
+2026,kalshi,total,T2H,11,11,3,,"new finals, reconstructed",B-2a665aef369767adc2,8,11,0,0
+2026,kalshi,total,T1H,11,11,3,,"new finals, reconstructed",B-2a665aef369767adc2,8,11,0,0
+2026,kalshi,total,T45M,11,11,3,,"new finals, reconstructed",B-58ba023f3e09ee4157,3,11,0,0
+2026,kalshi,total,T30M,11,11,3,,"new finals, reconstructed",B-dd1e7ffc5a4b63a781,9,11,0,0
+2026,kalshi,total,T15M,11,11,3,,"new finals, reconstructed",B-f478770519f69e495c,6,11,0,0
+2026,kalshi,total,T10M,11,11,3,,"new finals, reconstructed",B-d0fba4298981fa7939,6,11,0,0
+2026,kalshi,total,T5M,11,11,3,,"new finals, reconstructed",B-a1ef83b1fc1191e5c7,9,11,0,0
+2026,polymarket_us,winner,T5D,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,polymarket_us,winner,T2D,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,polymarket_us,winner,T1D,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,polymarket_us,winner,T2H,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,polymarket_us,winner,T1H,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,polymarket_us,winner,T45M,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,polymarket_us,winner,T30M,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,polymarket_us,winner,T15M,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,polymarket_us,winner,T10M,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,polymarket_us,winner,T5M,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,polymarket_us,spread,T5D,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,polymarket_us,spread,T2D,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,polymarket_us,spread,T1D,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,polymarket_us,spread,T2H,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,polymarket_us,spread,T1H,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,polymarket_us,spread,T45M,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,polymarket_us,spread,T30M,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,polymarket_us,spread,T15M,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,polymarket_us,spread,T10M,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,polymarket_us,spread,T5M,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,polymarket_us,total,T5D,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,polymarket_us,total,T2D,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,polymarket_us,total,T1D,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,polymarket_us,total,T2H,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,polymarket_us,total,T1H,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,polymarket_us,total,T45M,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,polymarket_us,total,T30M,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,polymarket_us,total,T15M,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,polymarket_us,total,T10M,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,polymarket_us,total,T5M,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,draftkings,winner,T5D,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,draftkings,winner,T2D,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,draftkings,winner,T1D,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,draftkings,winner,T2H,11,0,0,,"new finals, reconstructed",,,,,0
+2026,draftkings,winner,T1H,11,0,0,,"new finals, reconstructed",,,,,0
+2026,draftkings,winner,T45M,11,0,0,,"new finals, reconstructed",,,,,0
+2026,draftkings,winner,T30M,11,0,0,,"new finals, reconstructed",,,,,0
+2026,draftkings,winner,T15M,11,0,0,,"new finals, reconstructed",,,,,0
+2026,draftkings,winner,T10M,11,0,0,,"new finals, reconstructed",,,,,0
+2026,draftkings,winner,T5M,11,0,0,,"new finals, reconstructed",,,,,0
+2026,draftkings,spread,T5D,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,draftkings,spread,T2D,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,draftkings,spread,T1D,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,draftkings,spread,T2H,11,0,0,,"new finals, reconstructed",,,,,0
+2026,draftkings,spread,T1H,11,0,0,,"new finals, reconstructed",,,,,0
+2026,draftkings,spread,T45M,11,0,0,,"new finals, reconstructed",,,,,0
+2026,draftkings,spread,T30M,11,0,0,,"new finals, reconstructed",,,,,0
+2026,draftkings,spread,T15M,11,0,0,,"new finals, reconstructed",,,,,0
+2026,draftkings,spread,T10M,11,0,0,,"new finals, reconstructed",,,,,0
+2026,draftkings,spread,T5M,11,0,0,,"new finals, reconstructed",,,,,0
+2026,draftkings,total,T5D,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,draftkings,total,T2D,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,draftkings,total,T1D,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,draftkings,total,T2H,11,0,0,,"new finals, reconstructed",,,,,0
+2026,draftkings,total,T1H,11,0,0,,"new finals, reconstructed",,,,,0
+2026,draftkings,total,T45M,11,0,0,,"new finals, reconstructed",,,,,0
+2026,draftkings,total,T30M,11,0,0,,"new finals, reconstructed",,,,,0
+2026,draftkings,total,T15M,11,0,0,,"new finals, reconstructed",,,,,0
+2026,draftkings,total,T10M,11,0,0,,"new finals, reconstructed",,,,,0
+2026,draftkings,total,T5M,11,0,0,,"new finals, reconstructed",,,,,0
+2026,fanduel,winner,T5D,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,fanduel,winner,T2D,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,fanduel,winner,T1D,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,fanduel,winner,T2H,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,fanduel,winner,T1H,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,fanduel,winner,T45M,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,fanduel,winner,T30M,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,fanduel,winner,T15M,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,fanduel,winner,T10M,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,fanduel,winner,T5M,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,fanduel,spread,T5D,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,fanduel,spread,T2D,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,fanduel,spread,T1D,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,fanduel,spread,T2H,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,fanduel,spread,T1H,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,fanduel,spread,T45M,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,fanduel,spread,T30M,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,fanduel,spread,T15M,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,fanduel,spread,T10M,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,fanduel,spread,T5M,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,fanduel,total,T5D,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,fanduel,total,T2D,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,fanduel,total,T1D,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,fanduel,total,T2H,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,fanduel,total,T1H,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,fanduel,total,T45M,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,fanduel,total,T30M,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,fanduel,total,T15M,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,fanduel,total,T10M,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0
+2026,fanduel,total,T5M,11,0,0,no eligible validation panel,"new finals, reconstructed",,,,,0

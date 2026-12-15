@@ -1,0 +1,34 @@
+family,source,successful,failed_or_unavailable,next_action,evaluated_winner_panels,evaluated_spread_panels,evaluated_total_panels,excluded_origins_by_reason
+ARDRegression,sklearn,4,0,Full production grid pending,11,16,16,{}
+AdaBoostRegressor,sklearn,4,0,Full production grid pending,11,16,16,{}
+BernoulliNB,sklearn,4,0,Full production grid pending,11,16,16,{}
+CatBoost,additional,0,4,Check external package on the qualified host,0,0,0,"{""dependency missing"":16}"
+DecisionTreeRegressor,sklearn,4,0,Full production grid pending,11,16,16,{}
+ElasticNet,sklearn,4,0,Full production grid pending,11,16,16,{}
+ExtraTreesRegressor,sklearn,4,0,Full production grid pending,11,16,16,{}
+GaussianNB,sklearn,4,0,Full production grid pending,11,16,16,{}
+GaussianProcessRegressor,sklearn,4,0,Full production grid pending,11,16,16,{}
+GradientBoostingRegressor,sklearn,4,0,Full production grid pending,11,16,16,{}
+HistGradientBoostingRegressor,sklearn,4,0,Full production grid pending,11,16,16,{}
+HuberRegressor,sklearn,4,0,Full production grid pending,11,16,16,{}
+KNeighborsRegressor,sklearn,4,0,Full production grid pending,11,16,16,{}
+LightGBM,additional,0,4,Check external package on the qualified host,0,0,0,"{""dependency missing"":16}"
+LinearDiscriminantAnalysis,sklearn,4,0,Full production grid pending,11,16,16,{}
+LinearRegression,sklearn,4,0,Full production grid pending,11,16,16,{}
+LogisticRegression,sklearn,4,0,Full production grid pending,11,16,16,{}
+MLPRegressor,sklearn,4,0,Full production grid pending,11,16,16,{}
+NearestCentroid,sklearn,4,0,Full production grid pending,11,16,16,{}
+OrthogonalMatchingPursuit,sklearn,4,0,Full production grid pending,11,16,16,{}
+PLSRegression,sklearn,4,0,Full production grid pending,11,16,16,{}
+Perceptron,sklearn,4,0,Full production grid pending,11,16,16,{}
+PoissonRegressor,sklearn,4,0,Full production grid pending,11,16,16,{}
+PyTorch,additional,0,4,Check external package on the qualified host,0,0,0,"{""dependency missing"":16}"
+QuadraticDiscriminantAnalysis,sklearn,4,0,Full production grid pending,11,16,16,{}
+QuantileRegressor,sklearn,4,0,Full production grid pending,11,16,16,{}
+RANSACRegressor,sklearn,4,0,Full production grid pending,11,16,16,{}
+RandomForestRegressor,sklearn,4,0,Full production grid pending,11,16,16,{}
+Ridge,sklearn,24,0,Full production grid pending,11,16,16,{}
+SVR,sklearn,4,0,Full production grid pending,11,16,16,{}
+TensorFlow,additional,0,4,Check external package on the qualified host,0,0,0,"{""dependency missing"":16}"
+TheilSenRegressor,sklearn,4,0,Full production grid pending,11,16,16,{}
+XGBoost,additional,0,4,Check external package on the qualified host,0,0,0,"{""dependency missing"":16}"

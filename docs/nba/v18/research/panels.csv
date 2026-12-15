@@ -1,0 +1,241 @@
+season,venue,market,cutoff,official,n,market_correct,mode,graded_share,selected_slots,unpriced_by_deadline,id,family,correct,accuracy,direct,fallback,brier,market_only,model_only,delta_pp,paired_slate_95_pp,holm_p_displayed,shortfall,earlier,exact,additional_669,additional_700,additional_750,gap
+2025,kalshi,winner,T5D,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,kalshi,winner,T2D,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,kalshi,winner,T1D,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,kalshi,winner,T2H,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,kalshi,winner,T1H,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,kalshi,winner,T45M,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,kalshi,winner,T30M,1322,1153,785,reconstruction,0.8721633888048411,5,169,B-25318a8aba917bfd5c,GaussianProcessRegressor,795,0.6895056374674762,1153,0,0.20981061567396184,26,36,0.8673026886383348,"[-0.4465182392657942,2.1416182332714593]",1.0,,5,1148,,,,
+2025,kalshi,winner,T15M,1322,1155,788,reconstruction,0.8736762481089259,5,167,B-fac0f4628fca548cc9,GaussianProcessRegressor,797,0.69004329004329,1155,0,0.20954864319219269,29,38,0.7792207792207793,"[-0.614480851447409,2.0961614804409563]",1.0,,4,1151,,,,
+2025,kalshi,winner,T10M,1322,1155,792,reconstruction,0.8736762481089259,5,167,B-fac0f4628fca548cc9,GaussianProcessRegressor,797,0.69004329004329,1155,0,0.2096127523635834,33,38,0.4329004329004329,"[-0.9581650162356741,1.8457852821627754]",1.0,,3,1152,,,,
+2025,kalshi,winner,T5M,1322,1155,791,reconstruction,0.8736762481089259,5,167,B-9905ca85f30ee08f77,Ridge,794,0.6874458874458874,1155,0,0.2111066114162563,54,57,0.2597402597402597,"[-1.4546724107722593,1.9862560026494436]",1.0,,1,1154,,,,
+2025,kalshi,spread,T5D,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,kalshi,spread,T2D,1322,4,1,reconstruction,0.0030257186081694403,5,1318,B-e116fd2feaf4e9d279,TheilSenRegressor,3,0.75,4,0,0.1928083009664626,1,3,50.0,"[0.0,100.0]",1.0,"[0,0,0]",4,,0,0,0,
+2025,kalshi,spread,T1D,1322,43,16,reconstruction,0.03252647503782148,5,1279,B-4f358774da64e5879c,QuadraticDiscriminantAnalysis,25,0.5813953488372093,43,0,0.263178820445072,5,14,20.930232558139537,"[2.159090909090916,37.84594594594594]",1.0,"[4,6,8]",43,,4,6,8,
+2025,kalshi,spread,T2H,1322,354,175,reconstruction,0.26777609682299547,5,968,B-be7f7b21b0906cbc27,NearestCentroid,178,0.5028248587570622,354,0,0.262772534202342,65,68,0.847457627118644,"[-5.003164556962025,6.88852105016632]",1.0,"[59,70,88]",354,,59,70,88,
+2025,kalshi,spread,T1H,1322,456,226,reconstruction,0.34493192133131617,5,866,B-be7f7b21b0906cbc27,NearestCentroid,223,0.48903508771929827,456,0,0.26333621058628925,88,85,-0.6578947368421053,"[-6.3166130649790775,4.411991638576366]",1.0,"[83,97,119]",456,,83,97,119,
+2025,kalshi,spread,T45M,1322,484,241,reconstruction,0.3661119515885023,5,838,B-66873050a6d10e8617,ElasticNet,241,0.49793388429752067,484,0,0.29796297755614354,109,109,0.0,"[-5.870204603580563,5.323558740788182]",1.0,"[83,98,122]",484,,83,98,122,
+2025,kalshi,spread,T30M,1322,1213,611,reconstruction,0.9175491679273827,5,109,B-a412b27ef53928eb1b,DecisionTreeRegressor,628,0.517724649629019,1213,0,0.25753787511922704,227,244,1.4014839241549877,"[-1.9847158876332684,4.6307367680675195]",1.0,"[184,222,282]",102,1111,184,222,282,
+2025,kalshi,spread,T15M,1322,1225,631,reconstruction,0.926626323751891,5,97,B-890c9850b58e6a0396,Ridge,638,0.5208163265306123,1225,0,0.27895062812112503,276,283,0.5714285714285714,"[-2.906396737971397,4.004923693721374]",1.0,"[182,220,281]",99,1126,182,220,281,
+2025,kalshi,spread,T10M,1322,1226,609,reconstruction,0.9273827534039334,5,96,B-890c9850b58e6a0396,Ridge,624,0.5089722675367048,1226,0,0.2815669061312699,277,292,1.2234910277324633,"[-2.4441314206197724,4.9135997315503515]",1.0,"[197,235,296]",97,1129,197,235,296,
+2025,kalshi,spread,T5M,1322,1230,620,reconstruction,0.9304084720121029,5,92,B-9136f05be46ba1eefd,TheilSenRegressor,632,0.5138211382113821,1230,0,0.25652144628087803,249,261,0.975609756097561,"[-2.6019811159117503,4.790775038339034]",1.0,"[191,229,291]",96,1134,191,229,291,
+2025,kalshi,total,T5D,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,kalshi,total,T2D,1322,7,4,reconstruction,0.00529500756429652,5,1315,B-0d1758bc487426379d,TheilSenRegressor,5,0.7142857142857143,7,0,0.23762589237952625,1,2,14.285714285714286,"[-33.33333333333333,66.66666666666666]",1.0,"[0,0,1]",7,,0,0,1,
+2025,kalshi,total,T1D,1322,53,29,reconstruction,0.040090771558245086,5,1269,B-1a309ff0bedceff58e,KNeighborsRegressor,32,0.6037735849056604,53,0,0.2496904857169688,8,11,5.660377358490566,"[-12.5,23.434042553191464]",1.0,"[4,6,8]",53,,4,6,8,
+2025,kalshi,total,T2H,1322,384,216,reconstruction,0.29046898638426627,5,938,B-2a665aef369767adc2,RandomForestRegressor,212,0.5520833333333334,384,0,0.2758554760231492,87,83,-1.0416666666666667,"[-7.365719120135363,5.868343464204691]",1.0,"[45,57,76]",384,,45,57,76,
+2025,kalshi,total,T1H,1322,495,267,reconstruction,0.3744326777609682,5,827,B-2a665aef369767adc2,RandomForestRegressor,265,0.5353535353535354,495,0,0.27713370382690894,111,109,-0.40404040404040403,"[-5.497995807579573,4.901041095367768]",1.0,"[67,82,107]",495,,67,82,107,
+2025,kalshi,total,T45M,1322,525,280,reconstruction,0.397125567322239,5,797,B-58ba023f3e09ee4157,TheilSenRegressor,280,0.5333333333333333,525,0,0.2754880853932026,131,131,0.0,"[-5.681109058653546,5.570866587209385]",1.0,"[72,88,114]",525,,72,88,114,
+2025,kalshi,total,T30M,1322,1216,652,reconstruction,0.9198184568835098,5,106,B-dd1e7ffc5a4b63a781,LinearRegression,660,0.5427631578947368,1216,0,0.2502179053643068,226,234,0.6578947368421053,"[-2.6347190146266355,4.150392720147456]",1.0,"[154,192,252]",106,1110,154,192,252,
+2025,kalshi,total,T15M,1322,1234,677,reconstruction,0.9334341906202723,5,88,B-f478770519f69e495c,OrthogonalMatchingPursuit,668,0.5413290113452188,1234,0,0.25421493832649056,262,253,-0.7293354943273906,"[-3.6980147987494303,2.834286892085516]",1.0,"[158,196,258]",113,1121,158,196,258,
+2025,kalshi,total,T10M,1322,1236,671,reconstruction,0.9349470499243571,5,86,B-d0fba4298981fa7939,OrthogonalMatchingPursuit,662,0.5355987055016181,1236,0,0.25606810922137374,270,261,-0.7281553398058253,"[-3.9457719276789174,2.6358979795558763]",1.0,"[165,204,265]",111,1125,165,204,265,
+2025,kalshi,total,T5M,1322,1241,659,reconstruction,0.9387291981845688,5,81,B-a1ef83b1fc1191e5c7,RANSACRegressor,660,0.5318291700241741,1241,0,0.2539823804223416,253,254,0.08058017727639001,"[-3.268049929431603,3.5475045049513123]",1.0,"[171,209,271]",107,1134,171,209,271,
+2025,polymarket_us,winner,T5D,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,polymarket_us,winner,T2D,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,polymarket_us,winner,T1D,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,polymarket_us,winner,T2H,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,polymarket_us,winner,T1H,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,polymarket_us,winner,T45M,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,polymarket_us,winner,T30M,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,polymarket_us,winner,T15M,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,polymarket_us,winner,T10M,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,polymarket_us,winner,T5M,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,polymarket_us,spread,T5D,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,polymarket_us,spread,T2D,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,polymarket_us,spread,T1D,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,polymarket_us,spread,T2H,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,polymarket_us,spread,T1H,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,polymarket_us,spread,T45M,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,polymarket_us,spread,T30M,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,polymarket_us,spread,T15M,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,polymarket_us,spread,T10M,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,polymarket_us,spread,T5M,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,polymarket_us,total,T5D,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,polymarket_us,total,T2D,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,polymarket_us,total,T1D,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,polymarket_us,total,T2H,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,polymarket_us,total,T1H,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,polymarket_us,total,T45M,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,polymarket_us,total,T30M,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,polymarket_us,total,T15M,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,polymarket_us,total,T10M,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,polymarket_us,total,T5M,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,draftkings,winner,T5D,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,draftkings,winner,T2D,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,draftkings,winner,T1D,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,draftkings,winner,T2H,1322,594,399,reconstruction,0.4493192133131619,5,728,B-25318a8aba917bfd5c,GaussianProcessRegressor,404,0.6801346801346801,594,0,0.21229617901639536,10,15,0.8417508417508418,"[-0.6997338944241599,2.366247208086762]",1.0,,594,,,,,
+2025,draftkings,winner,T1H,1322,964,664,reconstruction,0.7291981845688351,5,358,B-299d1a69d1d2b372df,Ridge,668,0.6929460580912863,964,0,0.2108032927169471,35,39,0.4149377593360996,"[-1.2251209762255417,1.9981921979067556]",1.0,,964,,,,,
+2025,draftkings,winner,T45M,1322,964,664,reconstruction,0.7291981845688351,5,358,B-299d1a69d1d2b372df,Ridge,668,0.6929460580912863,964,0,0.2108032927169471,35,39,0.4149377593360996,"[-1.2251209762255417,1.9981921979067556]",1.0,,964,,,,,
+2025,draftkings,winner,T30M,1322,964,664,reconstruction,0.7291981845688351,5,358,B-299d1a69d1d2b372df,Ridge,668,0.6929460580912863,964,0,0.2108032927169471,35,39,0.4149377593360996,"[-1.2251209762255417,1.9981921979067556]",1.0,,964,,,,,
+2025,draftkings,winner,T15M,1322,976,673,reconstruction,0.7382753403933434,5,346,B-299d1a69d1d2b372df,Ridge,674,0.6905737704918032,976,0,0.21101043535323283,40,41,0.10245901639344263,"[-1.553448362593692,1.8600382765549277]",1.0,,976,,,,,
+2025,draftkings,winner,T10M,1322,976,673,reconstruction,0.7382753403933434,5,346,B-299d1a69d1d2b372df,Ridge,674,0.6905737704918032,976,0,0.21101043535323283,40,41,0.10245901639344263,"[-1.553448362593692,1.8600382765549277]",1.0,,976,,,,,
+2025,draftkings,winner,T5M,1322,1048,722,reconstruction,0.7927382753403933,5,274,B-fac0f4628fca548cc9,GaussianProcessRegressor,720,0.6870229007633588,1048,0,0.20944775486490644,29,27,-0.19083969465648856,"[-1.5457605858256998,1.2302469963732336]",1.0,,1048,,,,,
+2025,draftkings,spread,T5D,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,draftkings,spread,T2D,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,draftkings,spread,T1D,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,draftkings,spread,T2H,1322,594,323,reconstruction,0.4493192133131619,5,728,B-25318a8aba917bfd5c,GaussianProcessRegressor,309,0.5202020202020202,594,0,0.2569813672625393,150,136,-2.356902356902357,"[-8.02349432895508,3.0999754879172334]",1.0,"[89,107,137]",594,,89,107,137,
+2025,draftkings,spread,T1H,1322,964,508,reconstruction,0.7291981845688351,5,358,B-6aa87c2824a3565865,DecisionTreeRegressor,489,0.5072614107883817,964,0,0.28076765926429803,245,226,-1.9709543568464731,"[-6.004900351314968,1.9116400530844642]",1.0,"[156,186,234]",964,,156,186,234,
+2025,draftkings,spread,T45M,1322,964,508,reconstruction,0.7291981845688351,5,358,B-6aa87c2824a3565865,DecisionTreeRegressor,489,0.5072614107883817,964,0,0.28076765926429803,245,226,-1.9709543568464731,"[-6.004900351314968,1.9116400530844642]",1.0,"[156,186,234]",964,,156,186,234,
+2025,draftkings,spread,T30M,1322,964,508,reconstruction,0.7291981845688351,5,358,B-6aa87c2824a3565865,DecisionTreeRegressor,489,0.5072614107883817,964,0,0.28076765926429803,245,226,-1.9709543568464731,"[-6.004900351314968,1.9116400530844642]",1.0,"[156,186,234]",964,,156,186,234,
+2025,draftkings,spread,T15M,1322,976,514,reconstruction,0.7382753403933434,5,346,B-61a92f5aec881edef1,SVR,495,0.507172131147541,976,0,0.2844487455839044,237,218,-1.9467213114754098,"[-5.718449298825082,2.1223731171393045]",1.0,"[158,189,237]",976,,158,189,237,
+2025,draftkings,spread,T10M,1322,976,513,reconstruction,0.7382753403933434,5,346,B-61a92f5aec881edef1,SVR,495,0.507172131147541,976,0,0.28447560731790483,237,219,-1.8442622950819672,"[-5.683590058590059,2.1933668482055553]",1.0,"[158,189,237]",976,,158,189,237,
+2025,draftkings,spread,T5M,1322,1048,536,reconstruction,0.7927382753403933,5,274,B-17ee0e3eb2fc5e1314,Ridge,532,0.5076335877862596,1048,0,0.2847499291102682,253,249,-0.3816793893129771,"[-4.178600831040403,3.6421274211161556]",1.0,"[170,202,254]",1048,,170,202,254,
+2025,draftkings,total,T5D,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,draftkings,total,T2D,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,draftkings,total,T1D,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,draftkings,total,T2H,1322,594,317,reconstruction,0.4493192133131619,5,728,B-8e8f7cc0e63bed0b89,KNeighborsRegressor,319,0.5370370370370371,594,0,0.2763263742776607,178,180,0.3367003367003367,"[-5.966645488294438,6.544594939203208]",1.0,"[79,97,127]",594,,79,97,127,
+2025,draftkings,total,T1H,1322,964,498,reconstruction,0.7291981845688351,5,358,B-fa98048fe35f1537d6,GaussianNB,508,0.5269709543568465,964,0,0.2568977868807536,184,194,1.037344398340249,"[-3.220129675932237,4.600574597294461]",1.0,"[137,167,215]",964,,137,167,215,
+2025,draftkings,total,T45M,1322,964,498,reconstruction,0.7291981845688351,5,358,B-fa98048fe35f1537d6,GaussianNB,508,0.5269709543568465,964,0,0.2568977868807536,184,194,1.037344398340249,"[-3.220129675932237,4.600574597294461]",1.0,"[137,167,215]",964,,137,167,215,
+2025,draftkings,total,T30M,1322,964,498,reconstruction,0.7291981845688351,5,358,B-fa98048fe35f1537d6,GaussianNB,508,0.5269709543568465,964,0,0.2568977868807536,184,194,1.037344398340249,"[-3.220129675932237,4.600574597294461]",1.0,"[137,167,215]",964,,137,167,215,
+2025,draftkings,total,T15M,1322,976,496,reconstruction,0.7382753403933434,5,346,B-2a665aef369767adc2,RandomForestRegressor,518,0.5307377049180327,976,0,0.2759986255342848,193,215,2.2540983606557377,"[-2.4546182510608516,6.424607329842928]",1.0,"[135,166,214]",976,,135,166,214,
+2025,draftkings,total,T10M,1322,976,495,reconstruction,0.7382753403933434,5,346,B-2a665aef369767adc2,RandomForestRegressor,518,0.5307377049180327,976,0,0.27601748603366894,193,216,2.3565573770491803,"[-2.3230347536876077,6.52984293193717]",1.0,"[135,166,214]",976,,135,166,214,
+2025,draftkings,total,T5M,1322,1048,515,reconstruction,0.7927382753403933,5,274,B-2a665aef369767adc2,RandomForestRegressor,563,0.5372137404580153,1048,0,0.27379030827848366,192,240,4.580152671755725,"[0.6716418582939986,8.168405376566948]",1.0,"[139,171,223]",1048,,139,171,223,
+2025,fanduel,winner,T5D,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,fanduel,winner,T2D,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,fanduel,winner,T1D,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,fanduel,winner,T2H,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,fanduel,winner,T1H,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,fanduel,winner,T45M,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,fanduel,winner,T30M,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,fanduel,winner,T15M,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,fanduel,winner,T10M,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,fanduel,winner,T5M,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,fanduel,spread,T5D,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,fanduel,spread,T2D,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,fanduel,spread,T1D,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,fanduel,spread,T2H,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,fanduel,spread,T1H,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,fanduel,spread,T45M,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,fanduel,spread,T30M,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,fanduel,spread,T15M,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,fanduel,spread,T10M,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,fanduel,spread,T5M,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,fanduel,total,T5D,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,fanduel,total,T2D,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,fanduel,total,T1D,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,fanduel,total,T2H,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,fanduel,total,T1H,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,fanduel,total,T45M,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,fanduel,total,T30M,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,fanduel,total,T15M,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,fanduel,total,T10M,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2025,fanduel,total,T5M,1322,0,0,reconstruction,0.0,0,1322,,,,,,,,,,,,,,,,,,,
+2026,kalshi,winner,T5D,370,101,60,exposed replay,0.27297297297297296,0,269,,,,,,,,,,,,,,70,31,,,,no eligible validation panel
+2026,kalshi,winner,T2D,370,101,60,exposed replay,0.27297297297297296,0,269,,,,,,,,,,,,,,101,,,,,no eligible validation panel
+2026,kalshi,winner,T1D,370,361,244,exposed replay,0.9756756756756757,0,9,,,,,,,,,,,,,,154,207,,,,no eligible validation panel
+2026,kalshi,winner,T2H,370,361,242,exposed replay,0.9756756756756757,0,9,,,,,,,,,,,,,,46,315,,,,no eligible validation panel
+2026,kalshi,winner,T1H,370,361,240,exposed replay,0.9756756756756757,0,9,,,,,,,,,,,,,,6,355,,,,no eligible validation panel
+2026,kalshi,winner,T45M,370,361,238,exposed replay,0.9756756756756757,0,9,,,,,,,,,,,,,,7,354,,,,no eligible validation panel
+2026,kalshi,winner,T30M,370,361,238,exposed replay,0.9756756756756757,5,9,B-25318a8aba917bfd5c,GaussianProcessRegressor,242,0.6703601108033241,361,0,0.21791648825453985,6,10,1.10803324099723,"[-1.1083418853540536,3.3900517767845284]",1.0,,8,353,,,,
+2026,kalshi,winner,T15M,370,361,238,exposed replay,0.9756756756756757,5,9,B-fac0f4628fca548cc9,GaussianProcessRegressor,241,0.667590027700831,361,0,0.21806962152487586,7,10,0.8310249307479224,"[-1.4138540191146063,3.1337340098855435]",1.0,,6,355,,,,
+2026,kalshi,winner,T10M,370,361,238,exposed replay,0.9756756756756757,5,9,B-fac0f4628fca548cc9,GaussianProcessRegressor,241,0.667590027700831,361,0,0.2180069095474542,7,10,0.8310249307479224,"[-1.4138540191146063,3.1337340098855435]",1.0,,361,,,,,
+2026,kalshi,winner,T5M,370,361,239,exposed replay,0.9756756756756757,5,9,B-9905ca85f30ee08f77,Ridge,240,0.6648199445983379,361,0,0.221110145193305,17,18,0.2770083102493075,"[-3.099029203469404,3.7149068322981362]",1.0,,7,354,,,,
+2026,kalshi,spread,T5D,370,15,8,exposed replay,0.04054054054054054,0,355,,,,,,,,,,,,,,15,,,,,no eligible validation panel
+2026,kalshi,spread,T2D,370,21,13,exposed replay,0.05675675675675676,5,349,B-e116fd2feaf4e9d279,TheilSenRegressor,9,0.42857142857142855,21,0,0.383084031510826,6,2,-19.047619047619047,"[-41.17647058823529,8.333333333333332]",1.0,"[6,6,7]",21,,6,6,7,
+2026,kalshi,spread,T1D,370,200,110,exposed replay,0.5405405405405406,5,170,B-4f358774da64e5879c,QuadraticDiscriminantAnalysis,104,0.52,200,0,0.2583359448415677,44,38,-3.0,"[-11.591543332242729,6.4241255369509895]",1.0,"[30,36,46]",196,4,30,36,46,
+2026,kalshi,spread,T2H,370,352,195,exposed replay,0.9513513513513514,5,18,B-be7f7b21b0906cbc27,NearestCentroid,174,0.4943181818181818,352,0,0.2525725061200289,80,59,-5.965909090909091,"[-12.197306152166,0.0]",1.0,"[62,73,90]",135,217,62,73,90,
+2026,kalshi,spread,T1H,370,355,184,exposed replay,0.9594594594594594,5,15,B-be7f7b21b0906cbc27,NearestCentroid,183,0.5154929577464789,355,0,0.25214767303387076,73,72,-0.28169014084507044,"[-6.7649321266968325,5.349755682719055]",1.0,"[55,66,84]",106,249,55,66,84,
+2026,kalshi,spread,T45M,370,355,186,exposed replay,0.9594594594594594,5,15,B-66873050a6d10e8617,ElasticNet,188,0.5295774647887324,355,0,0.27490018203920946,90,92,0.5633802816901409,"[-6.335088443802051,7.713794326241134]",1.0,"[50,61,79]",355,,50,61,79,
+2026,kalshi,spread,T30M,370,355,184,exposed replay,0.9594594594594594,5,15,B-a412b27ef53928eb1b,DecisionTreeRegressor,183,0.5154929577464789,355,0,0.2529603265272098,82,81,-0.28169014084507044,"[-6.907159022831658,6.710205733446753]",1.0,"[55,66,84]",355,,55,66,84,
+2026,kalshi,spread,T15M,370,355,189,exposed replay,0.9594594594594594,5,15,B-890c9850b58e6a0396,Ridge,174,0.49014084507042255,355,0,0.27746376960301955,98,83,-4.225352112676056,"[-10.917572223694672,2.5489440768603226]",1.0,"[64,75,93]",,355,64,75,93,
+2026,kalshi,spread,T10M,370,355,190,exposed replay,0.9594594594594594,5,15,B-890c9850b58e6a0396,Ridge,174,0.49014084507042255,355,0,0.27742865930407,98,82,-4.507042253521127,"[-11.400444115470021,2.261835184102862]",1.0,"[64,75,93]",355,,64,75,93,
+2026,kalshi,spread,T5M,370,355,174,exposed replay,0.9594594594594594,5,15,B-9136f05be46ba1eefd,TheilSenRegressor,173,0.48732394366197185,355,0,0.2541333659321942,80,79,-0.28169014084507044,"[-6.58682634730539,5.724967539330252]",1.0,"[65,76,94]",355,,65,76,94,
+2026,kalshi,total,T5D,370,15,6,exposed replay,0.04054054054054054,0,355,,,,,,,,,,,,,,15,,,,,no eligible validation panel
+2026,kalshi,total,T2D,370,20,9,exposed replay,0.05405405405405406,5,350,B-0d1758bc487426379d,TheilSenRegressor,9,0.45,20,0,0.308774575775165,6,6,0.0,"[-25.046296296296294,33.33333333333333]",1.0,"[5,5,6]",20,,5,5,6,
+2026,kalshi,total,T1D,370,202,110,exposed replay,0.5459459459459459,5,168,B-1a309ff0bedceff58e,KNeighborsRegressor,106,0.5247524752475248,202,0,0.252933957132802,47,43,-1.9801980198019802,"[-9.678242264647794,5.3629175550817285]",1.0,"[30,36,46]",197,5,30,36,46,
+2026,kalshi,total,T2H,370,352,200,exposed replay,0.9513513513513514,5,18,B-2a665aef369767adc2,RandomForestRegressor,187,0.53125,352,0,0.26200950289911423,84,71,-3.6931818181818183,"[-10.847871485943775,3.4899065675509773]",1.0,"[49,60,77]",200,152,49,60,77,
+2026,kalshi,total,T1H,370,355,205,exposed replay,0.9594594594594594,5,15,B-2a665aef369767adc2,RandomForestRegressor,192,0.5408450704225352,355,0,0.2646816555442354,86,73,-3.6619718309859155,"[-10.302010634762379,2.134065234685759]",1.0,"[46,57,75]",148,207,46,57,75,
+2026,kalshi,total,T45M,370,355,199,exposed replay,0.9594594594594594,5,15,B-58ba023f3e09ee4157,TheilSenRegressor,185,0.5211267605633803,355,0,0.2686519255513936,111,97,-3.943661971830986,"[-11.20804905034114,3.9748877028782412]",1.0,"[53,64,82]",355,,53,64,82,
+2026,kalshi,total,T30M,370,355,202,exposed replay,0.9594594594594594,5,15,B-dd1e7ffc5a4b63a781,LinearRegression,178,0.5014084507042254,355,0,0.25505202869543464,88,64,-6.76056338028169,"[-13.726894769369066,-0.2807428214731587]",1.0,"[60,71,89]",355,,60,71,89,
+2026,kalshi,total,T15M,370,355,207,exposed replay,0.9594594594594594,5,15,B-f478770519f69e495c,OrthogonalMatchingPursuit,191,0.5380281690140845,355,0,0.24939369915708984,82,66,-4.507042253521127,"[-10.22785448340056,0.82749684829808]",1.0,"[47,58,76]",,355,47,58,76,
+2026,kalshi,total,T10M,370,355,207,exposed replay,0.9594594594594594,5,15,B-d0fba4298981fa7939,OrthogonalMatchingPursuit,191,0.5380281690140845,355,0,0.24949973115035007,82,66,-4.507042253521127,"[-10.22785448340056,0.82749684829808]",1.0,"[47,58,76]",355,,47,58,76,
+2026,kalshi,total,T5M,370,355,196,exposed replay,0.9594594594594594,5,15,B-a1ef83b1fc1191e5c7,RANSACRegressor,181,0.5098591549295775,355,0,0.2538676257173861,88,73,-4.225352112676056,"[-10.667397269583981,1.8958888465930686]",1.0,"[57,68,86]",354,1,57,68,86,
+2026,polymarket_us,winner,T5D,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel
+2026,polymarket_us,winner,T2D,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel
+2026,polymarket_us,winner,T1D,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel
+2026,polymarket_us,winner,T2H,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel
+2026,polymarket_us,winner,T1H,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel
+2026,polymarket_us,winner,T45M,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel
+2026,polymarket_us,winner,T30M,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel
+2026,polymarket_us,winner,T15M,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel
+2026,polymarket_us,winner,T10M,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel
+2026,polymarket_us,winner,T5M,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel
+2026,polymarket_us,spread,T5D,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel
+2026,polymarket_us,spread,T2D,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel
+2026,polymarket_us,spread,T1D,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel
+2026,polymarket_us,spread,T2H,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel
+2026,polymarket_us,spread,T1H,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel
+2026,polymarket_us,spread,T45M,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel
+2026,polymarket_us,spread,T30M,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel
+2026,polymarket_us,spread,T15M,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel
+2026,polymarket_us,spread,T10M,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel
+2026,polymarket_us,spread,T5M,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel
+2026,polymarket_us,total,T5D,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel
+2026,polymarket_us,total,T2D,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel
+2026,polymarket_us,total,T1D,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel
+2026,polymarket_us,total,T2H,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel
+2026,polymarket_us,total,T1H,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel
+2026,polymarket_us,total,T45M,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel
+2026,polymarket_us,total,T30M,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel
+2026,polymarket_us,total,T15M,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel
+2026,polymarket_us,total,T10M,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel
+2026,polymarket_us,total,T5M,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel
+2026,draftkings,winner,T5D,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel
+2026,draftkings,winner,T2D,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel
+2026,draftkings,winner,T1D,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel
+2026,draftkings,winner,T2H,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,
+2026,draftkings,winner,T1H,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,
+2026,draftkings,winner,T45M,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,
+2026,draftkings,winner,T30M,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,
+2026,draftkings,winner,T15M,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,
+2026,draftkings,winner,T10M,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,
+2026,draftkings,winner,T5M,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,
+2026,draftkings,spread,T5D,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel
+2026,draftkings,spread,T2D,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel
+2026,draftkings,spread,T1D,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel
+2026,draftkings,spread,T2H,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,
+2026,draftkings,spread,T1H,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,
+2026,draftkings,spread,T45M,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,
+2026,draftkings,spread,T30M,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,
+2026,draftkings,spread,T15M,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,
+2026,draftkings,spread,T10M,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,
+2026,draftkings,spread,T5M,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,
+2026,draftkings,total,T5D,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel
+2026,draftkings,total,T2D,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel
+2026,draftkings,total,T1D,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel
+2026,draftkings,total,T2H,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,
+2026,draftkings,total,T1H,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,
+2026,draftkings,total,T45M,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,
+2026,draftkings,total,T30M,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,
+2026,draftkings,total,T15M,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,
+2026,draftkings,total,T10M,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,
+2026,draftkings,total,T5M,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,
+2026,fanduel,winner,T5D,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel
+2026,fanduel,winner,T2D,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel
+2026,fanduel,winner,T1D,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel
+2026,fanduel,winner,T2H,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel
+2026,fanduel,winner,T1H,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel
+2026,fanduel,winner,T45M,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel
+2026,fanduel,winner,T30M,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel
+2026,fanduel,winner,T15M,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel
+2026,fanduel,winner,T10M,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel
+2026,fanduel,winner,T5M,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel
+2026,fanduel,spread,T5D,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel
+2026,fanduel,spread,T2D,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel
+2026,fanduel,spread,T1D,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel
+2026,fanduel,spread,T2H,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel
+2026,fanduel,spread,T1H,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel
+2026,fanduel,spread,T45M,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel
+2026,fanduel,spread,T30M,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel
+2026,fanduel,spread,T15M,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel
+2026,fanduel,spread,T10M,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel
+2026,fanduel,spread,T5M,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel
+2026,fanduel,total,T5D,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel
+2026,fanduel,total,T2D,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel
+2026,fanduel,total,T1D,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel
+2026,fanduel,total,T2H,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel
+2026,fanduel,total,T1H,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel
+2026,fanduel,total,T45M,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel
+2026,fanduel,total,T30M,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel
+2026,fanduel,total,T15M,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel
+2026,fanduel,total,T10M,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel
+2026,fanduel,total,T5M,370,0,0,exposed replay,0.0,0,370,,,,,,,,,,,,,,,,,,,no eligible validation panel

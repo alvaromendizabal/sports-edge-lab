@@ -1,0 +1,264 @@
+{
+  "reviewed_utc": "2026-12-15T05:52:17.831244+00:00",
+  "revision": "beef196233f237575984fc024fea199c2594f652",
+  "repository": "alvaromendizabal/sports-edge-lab",
+  "source_files": {
+    "docs/nfl/v18/exchange/r254-review-20261214/events.csv": {
+      "blob_sha1": "8ffa792d2d16ac25067e3a9b15d808d935d02e82",
+      "bytes": 10475,
+      "sha256": "63bec078dea75bd9dad8a1bf3e1b18d3feb6f587b5620358fb7c2129565a2cb2"
+    },
+    "docs/nfl/v18/r255/lines/README.md": {
+      "blob_sha1": "aaa1f90f2d09f954dd7067538923b6a5bdc58a03",
+      "bytes": 5289,
+      "sha256": "c2e1dd71f58c05190a56a13920e8254a08f7202637f545b7aa4d2eeb2f3e00c7"
+    },
+    "docs/fbs/v17/status/v194-recovery-20261212.json": {
+      "blob_sha1": "b7b64b79a9a0df8e0f59561602e89cb89b5bddbb",
+      "bytes": 7323,
+      "sha256": "a38c86c5f790935c056c233a4f8a2e71c1185ca7e9f18df84c4fd6db98d18cdf"
+    },
+    "docs/fbs/v16/research/2026-12-11-v193-review-3798a92322f6/README.md": {
+      "blob_sha1": "ab3ab44e85f6a316a02c0540b38acd920447912a",
+      "bytes": 6659,
+      "sha256": "fdff3c5a2b517c6e4672f24bad745588b7fd011da08902f492b4d2e498e307f5"
+    },
+    "docs/nba/v17/current/release.json": {
+      "blob_sha1": "fb82c32b0bbe1922eca1255843e079d4b4fd6575",
+      "bytes": 1703,
+      "sha256": "099daab3ca3206ee6cad0164c07cd1d81fb8d621eb62cdbc99db5c3feb251157"
+    },
+    "docs/ncaaw/v17/manifest.json": {
+      "blob_sha1": "5d646896cc9f09c98a1d0d2abd60d6f796e0afcb",
+      "bytes": 5086910,
+      "sha256": "31ecc957f549007d40dd0a62239c8f6ce0de15d53bba33bbebf7da4f1ce973cc"
+    },
+    "docs/ncaa/v15/research/2026-12-08-reviewed-225-transfer/README.md": {
+      "blob_sha1": "f61b7b0e33467e601ee266f6b9674e05db3c8576",
+      "bytes": 6430,
+      "sha256": "ba07d31f23ede2ddd077ee35711b43c113963af3b5f5ac1ff263cbf5b70dde1c"
+    },
+    "docs/ncaa/v16/dashboard/edition.json": {
+      "blob_sha1": "a192dc1965b0e62a6162c4588990ad34b8816bf8",
+      "bytes": 742,
+      "sha256": "dccb0cab13b93f872fc79743341c8a1989e268ee3592567c253172cec70ff63c"
+    },
+    "protocols/v18/contracts/exchange.csv": {
+      "blob_sha1": "a116889cc4f32985ba6ebe69c49115c8e382145a",
+      "bytes": 10395,
+      "sha256": "0b70e2896fa44e8df29a16712a75004977b6aa719839f58ba15c59eebb8127d3"
+    },
+    "docs/nba/v16/current/release.json": {
+      "blob_sha1": "65045f4e805b83be0367817ae22c619b3c2655d6",
+      "bytes": 537,
+      "sha256": "2b368f36cb56913e3abe58d3dcf64cb4fc6f5981e4df53a0a91e80f5b961ef3d"
+    },
+    "docs/nfl/v18/exchange/index.csv": {
+      "blob_sha1": "e79f363527a691d4a8979e65ecad5df0f91b0cdd",
+      "bytes": 1498,
+      "sha256": "0046dce658eb6a7e44f8be6443504222687e0aa5fea2d6a8b02758e9e9798da9"
+    },
+    "protocols/v15/transfer-ledger.jsonl": {
+      "blob_sha1": "1f7c4dc6b2c99ab07c69bca34af0b04c4eaa6234",
+      "bytes": 721448,
+      "sha256": "c915247a06dbb2d6aff8aefd7273a1cdbfb7cd0c34c8c787c8da825685785869"
+    },
+    "docs/nfl/v17/round-248.md": {
+      "blob_sha1": "009e129cc23461959f21f46d08edc4b8147a4216",
+      "bytes": 5773,
+      "sha256": "7d53029e303b233d471bb0dfd48327880491c7df020d4a83e1532e216352df1e"
+    },
+    "docs/nfl/v17/r248-repriced.md": {
+      "blob_sha1": "2d6ff2e2b5d356611f53ce19067569f97db7f720",
+      "bytes": 4312,
+      "sha256": "454ad1606f0ad45ce3b56193993bda772225e955a54b87373c16207670735f45"
+    }
+  },
+  "projects": {
+    "nfl": {
+      "index": "docs/nfl/v18/exchange/index.csv",
+      "state": "indexed events verified",
+      "last_reviewed_event": "X18-NFL-02-R254-REVIEW-POINT",
+      "files": {
+        "docs/nfl/v18/exchange/r254-review-20261214/events.csv": {
+          "blob_sha1": "8ffa792d2d16ac25067e3a9b15d808d935d02e82",
+          "bytes": 10475,
+          "sha256": "63bec078dea75bd9dad8a1bf3e1b18d3feb6f587b5620358fb7c2129565a2cb2"
+        },
+        "docs/nfl/v18/r255/lines/README.md": {
+          "blob_sha1": "aaa1f90f2d09f954dd7067538923b6a5bdc58a03",
+          "bytes": 5289,
+          "sha256": "c2e1dd71f58c05190a56a13920e8254a08f7202637f545b7aa4d2eeb2f3e00c7"
+        },
+        "docs/nfl/v18/exchange/index.csv": {
+          "blob_sha1": "e79f363527a691d4a8979e65ecad5df0f91b0cdd",
+          "bytes": 1498,
+          "sha256": "0046dce658eb6a7e44f8be6443504222687e0aa5fea2d6a8b02758e9e9798da9"
+        },
+        "docs/nfl/v17/round-248.md": {
+          "blob_sha1": "009e129cc23461959f21f46d08edc4b8147a4216",
+          "bytes": 5773,
+          "sha256": "7d53029e303b233d471bb0dfd48327880491c7df020d4a83e1532e216352df1e"
+        },
+        "docs/nfl/v17/r248-repriced.md": {
+          "blob_sha1": "2d6ff2e2b5d356611f53ce19067569f97db7f720",
+          "bytes": 4312,
+          "sha256": "454ad1606f0ad45ce3b56193993bda772225e955a54b87373c16207670735f45"
+        }
+      },
+      "events": [
+        "X18-NFL-01-R254-REVIEW-R253",
+        "X18-NFL-01-R254-REVIEW-MARKET",
+        "X18-NFL-01-R254-REVIEW-R254",
+        "X18-NFL-01-R254-REVIEW-POINT",
+        "X18-NFL-02-R254-REVIEW-R253",
+        "X18-NFL-02-R254-REVIEW-MARKET",
+        "X18-NFL-02-R254-REVIEW-R254",
+        "X18-NFL-02-R254-REVIEW-POINT"
+      ],
+      "receipt_sha256": "d7e200c1d0a9583c2d6120b11e237572356941e87b9648e95295024f7c1cafd1"
+    },
+    "fbs": {
+      "index": "docs/fbs/v18/exchange/index.csv",
+      "state": "index pending",
+      "last_reviewed_event": null,
+      "files": {
+        "docs/fbs/v17/status/v194-recovery-20261212.json": {
+          "blob_sha1": "b7b64b79a9a0df8e0f59561602e89cb89b5bddbb",
+          "bytes": 7323,
+          "sha256": "a38c86c5f790935c056c233a4f8a2e71c1185ca7e9f18df84c4fd6db98d18cdf"
+        },
+        "docs/fbs/v16/research/2026-12-11-v193-review-3798a92322f6/README.md": {
+          "blob_sha1": "ab3ab44e85f6a316a02c0540b38acd920447912a",
+          "bytes": 6659,
+          "sha256": "fdff3c5a2b517c6e4672f24bad745588b7fd011da08902f492b4d2e498e307f5"
+        }
+      },
+      "receipt_sha256": "0afadba95faab729b761480a545b08d8ff22b9bb9a459e4fe3fb72ffc6f28751"
+    },
+    "nba": {
+      "index": "docs/nba/v18/exchange/index.csv",
+      "state": "index pending",
+      "last_reviewed_event": null,
+      "files": {
+        "docs/nba/v17/current/release.json": {
+          "blob_sha1": "fb82c32b0bbe1922eca1255843e079d4b4fd6575",
+          "bytes": 1703,
+          "sha256": "099daab3ca3206ee6cad0164c07cd1d81fb8d621eb62cdbc99db5c3feb251157"
+        },
+        "docs/nba/v16/current/release.json": {
+          "blob_sha1": "65045f4e805b83be0367817ae22c619b3c2655d6",
+          "bytes": 537,
+          "sha256": "2b368f36cb56913e3abe58d3dcf64cb4fc6f5981e4df53a0a91e80f5b961ef3d"
+        }
+      },
+      "receipt_sha256": "0d907492c71a4547d771bc3759fcb1a11c6cbc1268b7179f7d4317d36c74c2bc"
+    },
+    "ncaam": {
+      "index": "docs/ncaam/v18/exchange/index.csv",
+      "state": "index pending",
+      "last_reviewed_event": null,
+      "files": {
+        "docs/ncaa/v15/research/2026-12-08-reviewed-225-transfer/README.md": {
+          "blob_sha1": "f61b7b0e33467e601ee266f6b9674e05db3c8576",
+          "bytes": 6430,
+          "sha256": "ba07d31f23ede2ddd077ee35711b43c113963af3b5f5ac1ff263cbf5b70dde1c"
+        },
+        "docs/ncaa/v16/dashboard/edition.json": {
+          "blob_sha1": "a192dc1965b0e62a6162c4588990ad34b8816bf8",
+          "bytes": 742,
+          "sha256": "dccb0cab13b93f872fc79743341c8a1989e268ee3592567c253172cec70ff63c"
+        }
+      },
+      "receipt_sha256": "03ce909775b2b6e01a0afc0f899570adcfecc7f6bf6d2e13c312e2c41047c3a5"
+    },
+    "ncaaw": {
+      "index": "docs/ncaaw/v18/exchange/index.csv",
+      "state": "index pending",
+      "last_reviewed_event": null,
+      "files": {
+        "docs/ncaaw/v17/manifest.json": {
+          "blob_sha1": "5d646896cc9f09c98a1d0d2abd60d6f796e0afcb",
+          "bytes": 5086910,
+          "sha256": "31ecc957f549007d40dd0a62239c8f6ce0de15d53bba33bbebf7da4f1ce973cc"
+        }
+      },
+      "receipt_sha256": "6fa7472487bb434d82b0c828516dcc97233631f170c7979cd07bc5fcea12700a"
+    }
+  },
+  "ledger_rows": 266,
+  "legacy_nba_references": [
+    "V15_TARGET_TRANSFER_NBA_RERANK_7",
+    "V15_NCAAM_NBA_LINEUP_TIMING_R1",
+    "V15_NBA_RECEIVER_20261206_TOTAL_DIRECTION_001",
+    "V15_NBA_RECEIVER_20261206_NATIVE_PAIR_COVERAGE_001",
+    "NBA_V15_NCAAW_TWO_POINT_R1_EVAL_20261207",
+    "NBA_V15_NCAAW_FBS_TWO_POINT_GATE_20261207_R1",
+    "NBA_V15_NFL_DIRECTION_336_20261207",
+    "NBA_V15_NFL_QUOTE_COVERAGE_336_20261207",
+    "NBA_V15_FBS_PAST_BRIER_POOL_R1_VALIDATION_336",
+    "NBA_V15_WEEKLY_MARKET_OFFSET_LOGIT_R1_VALIDATION_336",
+    "NBA_V15_NCAA_EARLIER_SETTLED_WEEKLY_R1_VALIDATION_336",
+    "NBA_V15_FBS_HELD_WEEK_SCORE_TRANSPORT_R1_VALIDATION_336",
+    "NBA_V15_SAVED_PAIRS_AND_NFL_AGREEMENT_R1_VALIDATION_336",
+    "NBA_V15_NFL_FBS_NATIVE_NEIGHBORS_R1_VALIDATION_336",
+    "NBA_V15_NCAAM_STRICT_EMPIRICAL_TOTAL_TAIL_8_R1_VALIDATION_336",
+    "NBA_V15_FBS_FOUR_WAY_R1_VALIDATION_336",
+    "NBA_V15_NCAAW_EARLIER_SCORE_SHRINK_R1_VALIDATION_336",
+    "NBA_V15_NFL_TEAM_EMPIRICAL_TAIL_8_S5_R1_VALIDATION_336",
+    "NBA_V15_FBS_DIRECT_FAMILY_VOTE_B101_R1_VALIDATION_336",
+    "FBS_V166_NBA_NCAAM_SEPARATE_TEAM_TOTAL_TAIL_R1",
+    "NBA_V15_FBS_CHRONOLOGICAL_TEAM_POINTS_AND_POOLS_R1_VALIDATION_336",
+    "NBA_V15_FBS_V157_SIGNED_MARGIN_GRID_R1_VALIDATION_336",
+    "NBA_V15_NFL_EARLIER_WEEK_GRID_R1_VALIDATION_336",
+    "NBA_V15_FBS_V164_ARCHIVE_POOL_R1_VALIDATION_336",
+    "NBA_V15_FULL_EARLIER_SEASON_SINGLE_CHOICE_R1_VALIDATION_336",
+    "NBA_V15_FBS_V166_EARLIER_DISAGREEMENT_ROUTING_R1_VALIDATION_336",
+    "FBS_V168_NBA_FULL_EARLIER_SEASON_SINGLE_CHOICE_OBSERVED_KALSHI_R1",
+    "NFL_V15_FBS_NBA_ARCHIVE_REPRESENTATIVES_R1",
+    "NFL_V15_NBA_PAIRED_SCORE_RESIDUALS_R1",
+    "NBA_V15_REGISTERED_RECEIVER_STUDIES_337_R1",
+    "NBA_V15_ALTERNATE_MENU_AND_EARLIER_QUOTE_VALIDATION_340_R1",
+    "NBA_V15_NFL_WEEKLY_EXPERT_OFFSET_FBS_PAIRED_PLAYOFF_RECEIVING_R1",
+    "NFL_V15_NBA_PAIRED_POSTSEASON_2_4_RECEIVER_R1",
+    "NBA_V15_NFL_TEAM_RESIDUAL_CONFIDENCE_PAIRED_SCORE_RECEIVING_340_R1",
+    "NFL_V15_NCAA_NBA_NATIVE_WINNER_MONDAY_20261208_R1",
+    "NBA_V15_FBS_NCAA_148_165_HELD_340_R1",
+    "NCAA_V15_NBA168_MANDATORY_WEEKLY_R1_NCAAM",
+    "NCAA_V15_NBA168_MANDATORY_WEEKLY_R1_NCAAW",
+    "NFL_V15_NBA168_NCAA175_MANDATORY_WEEKLY_ARCHIVE_R1",
+    "NBA_V15_PRIOR_SEASON_NFL_PORTFOLIO_20261208_R1",
+    "NCAA_V15_NFL_NBA183_FAMILY_NATIVE_PRIOR_R1_NCAAM",
+    "NCAA_V15_NFL_NBA183_FAMILY_NATIVE_PRIOR_R1_NCAAW",
+    "FBS_V176_NBA183_NCAA184_185_RECEIVING_VALIDATION_R1",
+    "NFL_V15_NBA183_PRESEASON_PORTFOLIO_STACK_NCAA185_BRACKETS_R1",
+    "NBA_V15_NCAA185_WEEKLY_FAMILY_COMMITTEE_R1",
+    "NBA_V15_NATIVE_FIRST_FULL_SLATE_NCAA190_R1",
+    "FBS_V177_NFL187_NBA188_NCAA189_190_RECEIVING_VALIDATION_R1",
+    "NCAA_V15_CLOSEST_SEASON_AND_NBA191_R1_NCAAM",
+    "NCAA_V15_CLOSEST_SEASON_AND_NBA191_R1_NCAAW",
+    "NBA_V15_FBS192_ARCHIVED_FORECAST_NCAA194_BALLOT_R1",
+    "NCAA_V15_NBA195_EARLIER_FORECAST_CALIBRATION_AND_PAIRED_FEATURES_R1_NCAAM",
+    "NCAA_V15_NBA195_EARLIER_FORECAST_CALIBRATION_AND_PAIRED_FEATURES_R1_NCAAW",
+    "FBS_V178_NCAA193_194_NBA195_RESTRICTED_PRIOR_AND_FEATURES_R1",
+    "NBA_V15_CONTINUOUS_120_PRIOR_RECEIVER_V1",
+    "NBA_V15_WEEKLY_ARCHIVED_FAMILY_ELECTION_R1",
+    "NCAA_V15_POST200_NBA204_PRIOR_NOMINATED_THREE_FAMILIES_R1_NCAAM",
+    "NCAA_V15_POST200_NBA204_PRIOR_NOMINATED_THREE_FAMILIES_R1_NCAAW",
+    "FBS_V179_NBA204_PRIOR_NOMINATED_WEEKLY_FAMILIES_R1",
+    "FBS_V179_NBA203_COMPLETE_CONTINUOUS_MEDIAN_COVERAGE_R1",
+    "NBA_V15_FROZEN_208_SPORT_ONLY_AND_WEEKLY_PROBABILITY_RECEIVER_R1",
+    "NBA_V15_FBS_209_212_REGISTERED_RETURN_R1",
+    "FBS_V180_NBA213_NFL208_WEEKLY_PROBABILITY_R1",
+    "FBS_V180_NCAA206_207_NBA213_THREE_PRIOR_DESIGN_ELECTION_R1",
+    "NBA_V15_REVIEWED_T225_MODEL_RANK_SOURCE_POINTS_AND_PRIOR_ONLY_WEEKLY_ELECTION_R1",
+    "NBA_V15_FIVE_CUTOFFS_T232_REPRICE_PRIOR_WEEK_EXTRATREES_R1"
+  ],
+  "catalog": 10,
+  "receiving_trials": 2,
+  "incoming_sha256": "8df231d9676befde6bdfe565aa17bca4c73e233a6f6aa354bef8d4d5ede2e8dc",
+  "writeback": false,
+  "adoption": false,
+  "checkpoint_advanced": false,
+  "review_scope": "Public exchange and pinned method evidence. Historical results preserve their original exposure. No new model outcomes read here."
+}
