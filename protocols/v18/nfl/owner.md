@@ -24,9 +24,13 @@ Read [Accuracy priorities](../accuracy-priorities.md) on every invocation and be
 
 Read and apply the [master directive](../master.md), [markets](../markets.md), [full coverage](../coverage.md), [model selection](../models.md), [frontier studies](../frontier.md), [dashboard](../dashboard.md), [execution](../execution.md) and [acceptance checks](../acceptance.md). Keep the [V16 owner](../../v16/nfl/owner.md) as dated provenance. Authenticate current production and newer checkpoints before choosing a release.
 
-## Next NFL study
+## NFL results and publication
 
-Leave R258 running under its own registration. Prepare the next release separately, preserving the existing 208-game manifest and current public leaders. Verify predecessor closure and input compatibility before production admission. Retain the R257 archive and compare eligible frozen score laws, then prioritize refits whose training targets, market features or calibrations changed. Keep the earlier counts separate from new work. Require a fresh run-specific launch decision.
+R258 finished with its own registration. R259 was explicitly launched once. Verify the latest actual job and release before any action. Keep completed releases, checkpoints, source receipts and locks immutable. New launches still require new authorization. Retain eligible price-free work, compare compatible frozen score distributions and refit changed training targets or market inputs only in a new training phase.
+
+After **every newly verified game final or correction** and **every run return**, rebuild and publish the NFL game desk, including live, GitHub and offline views. Apply the [NFL update checklist](refresh.md). A grade update does not require another fit. Make corrections auditable. Update all model and control counts, linked ledgers and caucuses on their own support. Preserve fixed historical snapshots with their original sample sizes. A current screen must distinguish total finals, graded questions and ungraded games and give the reasons. Do not silently charge an ungraded question as a loss.
+
+Place the individual top five immediately under the matchup. Put caucuses below them. Default to replay accuracy for historical comparison and allow fixed order, compact comparison, individual card details and pinning by immutable ID. Do not use this display order to pick a challenger, an issued forecast, a cutoff, a policy or a delegate. Preserve earlier elections and weekly locks.
 
 ## NFL quote and clock rules
 

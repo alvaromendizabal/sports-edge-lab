@@ -1,6 +1,12 @@
 # NFL · Janus Forecast V18
 
-[Live Game Center](https://nfl.janusforecast.com/) · [Full comparison](https://nfl.janusforecast.com/r254-full.html) · [Standalone HTML](r254-full.html) · [Stories](https://nfl.janusforecast.com/#tab=stories) · [Owner guide](../../../protocols/v18/nfl/owner.md) · [Short prompt](../../../protocols/v18/nfl/run.md)
+[Live Game Center](https://nfl.janusforecast.com/) · [Full comparison](https://nfl.janusforecast.com/r258-full.html) · [Standalone HTML](game-desk/r258-full.html) · [Stories](https://nfl.janusforecast.com/#tab=stories) · [Owner guide](../../../protocols/v18/nfl/owner.md) · [Short prompt](../../../protocols/v18/nfl/run.md)
+
+## Game desk · 208 exposed finals
+
+[View the updated matchup](https://nfl.janusforecast.com/#tab=desk&week=REG-15&game=2026_15_SF_LAC&source=kalshi&market=spread&cutoff=T1D&basis=causal&design=native) · [Game desk and audit](game-desk/) · [Postgame publication](../../../protocols/v18/nfl/refresh.md)
+
+All 208 finals are represented. The one-day Kalshi spread replay leader moved from 132/206 to 133/207. Jacksonville covered −6.5. The archived Chargers–Buccaneers pick was at a different line from its eligible quote, leaving one ungraded game. The comparison against Kalshi is 133 to 118 on the same 207 grades. Fixed rank preserves the original order. R259 launched after two qualification passes. Its production results remain separate.
 
 ## NFL R258 results · December 15, 2026
 

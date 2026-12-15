@@ -1,0 +1,20 @@
+{
+  "sequence": 2,
+  "sport": "NFL",
+  "release": "nfl-r258-208-v2",
+  "ready": true,
+  "finals": 208,
+  "previous": 207,
+  "appended": [
+    "2026_14_PIT_JAX"
+  ],
+  "last_closed": "R258",
+  "launched": "R259",
+  "week14_graphics": 27,
+  "validation": 285,
+  "cohort": "replay",
+  "forward": 0,
+  "sha256": "f3266aeeb074d563ee7ba3d2799ea1bd6f47bffff7c976b2fe40bbd51602e47d",
+  "offline_sha256": "347ede799350453e1849303e708d142559b0aea790c8fef9b8a062950c5d58f1",
+  "records_sha256": "f1ebc0a8a5cc574f94d4bcee390fda16130cc5ff4223e51ce03f4726124d8d7a"
+}
