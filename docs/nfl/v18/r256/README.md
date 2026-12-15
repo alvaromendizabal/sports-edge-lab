@@ -4,6 +4,10 @@
 
 The R256 launcher stopped during its numerical comparison after persisting all 135 procedures. A separate review read those checkpoints, isolated two unstable procedures and verified all 30 R255 leaders. This is a post-run sensitivity analysis. No forecasts, weekly locks, flex versions or Circa selections changed.
 
+## NFL final added after the 207-game snapshot
+
+[Jacksonville 27, Pittsburgh 9](https://www.steelers.com/news/steelers-fall-to-jaguars-27-9) on December 14 is final number 208. The [NFL recap](https://fantasy-www.nfl.com/news/steelers-jaguars-on-monday-night-football-what-we-learned-from-jacksonville-s-27-9-win-over-pittsburgh) confirms the result. The [120 venue and deadline rows](game-208.csv) retain the existing price archive. Kalshi, DraftKings and FanDuel each had 30 earlier quotes. Polymarket US had 24 earlier and six late-only observations. None had a verified V18 issue for the added game. The final is separate from the 207-game replay and has zero grades.
+
 ## What ran
 
 R255 had excluded 133 Theil–Sen configurations after the spatial median exhausted its iterations and two ARD configurations after iteration limits. R256 checked both original and extended settings for those 135 procedures. The 540 attempts per setting include expanding predictions for 2022, 2023 and 2024 and one through-2024 final fit per procedure. The two sets of attempts are separate from 540,009 successful R255 configurations.

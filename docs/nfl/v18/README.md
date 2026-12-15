@@ -15,6 +15,10 @@
 
 The [five selections per deadline](r255-results/leaders.csv) were frozen on 2025. The [historical replay](r256/replay.json) uses 207 previously examined finals. No test result chose a model or a deadline. Eligible historical training prices were missing. The researchers trained score models and used the supported line and available paired prices when repricing. Annual validation remains distinct from historical replay.
 
+## NFL final added after the 207-game snapshot
+
+[Jacksonville 27, Pittsburgh 9](https://www.steelers.com/news/steelers-fall-to-jaguars-27-9) on December 14 is final number 208. The [NFL recap](https://fantasy-www.nfl.com/news/steelers-jaguars-on-monday-night-football-what-we-learned-from-jacksonville-s-27-9-win-over-pittsburgh) confirms the result. The [120 venue and deadline rows](r256/game-208.csv) retain the existing price archive. Kalshi, DraftKings and FanDuel each had 30 earlier quotes. Polymarket US had 24 earlier and six late-only observations. None had a verified V18 issue for the added game. The final is separate from the 207-game replay and has zero grades.
+
 ## Completed R254 search and R255 qualification · December 14, 2026
 
 **Neither market reached 75% at any deadline.** Among cutoffs with all 285 validation games graded, the best spread record was 188/285 at 45, 15 and 5 minutes. The best total was 178/285 at 5 minutes. The one-day spread record was 188/284. At least 214 correct calls are required on a 285-game schedule.
