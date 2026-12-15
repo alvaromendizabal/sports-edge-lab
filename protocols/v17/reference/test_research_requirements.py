@@ -33,8 +33,27 @@ class ResearchRequirements(unittest.TestCase):
     def test_editorial_boundary(self):
         guide = (ROOT / "stories.md").read_text()
         for name in ("detroit-injury-replacements", "rams-at-49ers", "vikings-at-patriots",
-                     "giants-at-seahawks", "28 approved graphics", "Archived pregame preview",
+                     "giants-at-seahawks", "27 approved graphics", "Archived pregame preview",
                      "reconstructions", "320, 390 and 430", "Latest", "earlier four-card"):
             self.assertIn(name, guide)
         self.assertNotIn("file_id=", guide)
         self.assertNotIn("chatgpt.com/library", guide)
+
+    def test_week14_approved_catalog(self):
+        source = ROOT.parents[1] / "docs/nfl/v17/stories/catalog.json"
+        stories = json.loads(source.read_text())["stories"]
+        approved = {
+            "detroit-injury-replacements": 12,
+            "rams-at-49ers": 6,
+            "vikings-at-patriots": 5,
+            "giants-at-seahawks": 4,
+        }
+        selected = [s for s in stories if s["season"] == 2026 and s["week"] == 14
+                    and s["slug"] in approved]
+        self.assertEqual(len(selected), len(approved))
+        cards = {s["slug"]: [c for edition in s["editions"] for c in edition["cards"]]
+                 for s in selected}
+        self.assertEqual({k: len(v) for k, v in cards.items()}, approved)
+        self.assertEqual(len({c["sha256"] for group in cards.values() for c in group}), 27)
+        self.assertEqual([c.get("share_id", c["position"]) for c in cards["rams-at-49ers"]],
+                         [1, 2, 3, 4, 6, 7])
