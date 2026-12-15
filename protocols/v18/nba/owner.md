@@ -1,5 +1,9 @@
 # NBA · Janus Forecast V18
 
+Apply [venue-specific models and market-error intelligence](../venue-models.md) in full. Recover Kalshi first, then complete each venue’s ledger. For training, start with DraftKings and eligible native Kalshi history for Kalshi, FanDuel and eligible native Polymarket US history for Polymarket US, and each regular sportsbook’s own history for that book. Compare all registered alternatives. Validate, elect and test on each target’s own questions. Report gaps without proxy grades.
+
+Compare the sport forecast, the fixed market control and a direct model of earlier market errors. Test source and freshness ablations, preserve compatible price-free work and refit changed targets and dependent ensembles. Keep existing 2026–27 historical champions visible as replay leaders alongside separate 2025–26 validation choices and verified forward results. Aim to beat each venue and reach 75% independently for winner, spread and total.
+
 **[Kalshi coverage first](../kalshi.md).** Before training or selection, recover winner, spread and total prices for every game at all ten cutoffs in 2025–26 validation and 2026–27 testing. Archive both ledgers and report gaps separately. Keep all four venues. Never select on test data.
 
 [Use the actual line and both quoted payouts as model inputs](../line-inputs.md) in training and at inference. Reprice every supported target at its cutoff. Test price-free, line-only, paired-price, movement and interaction variants chronologically. Report gaps in historical training prices separately.
@@ -12,7 +16,7 @@ Use three expanding training folds predicting seasons starting in 2022, 2023 and
 
 Keep prior editions, signed decisions, locks, cohorts and scores under their original labels. Recheck every reused result against V18 input clocks and training boundaries. A prior winner has no automatic V18 eligibility. Isolate exposed results from selection and report them only as historical evidence. Register exposure and freeze times. Only genuinely unseen outcomes can support an independent test. If none qualify, show zero and wait for future eligible games.
 
-Read [Accuracy priorities](../accuracy-priorities.md) on every invocation and before each update. Track spreads and totals separately, at 66.9%, 70% and then 75%. Preserve winner records without winner milestone announcements.
+Read [Accuracy priorities](../accuracy-priorities.md) on every invocation and before each update. Track spreads and totals separately, at 66.9%, 70% and then 75%. Track 75% independently for winners at each venue.
 
 **Own only this competition.** Resume the existing project and its latest verified work. The owner launches the scientific production main by default. Only an explicit request for this competition and this run delegates that launch. Your public destination is [nba.janusforecast.com](https://nba.janusforecast.com/), with the next qualified GitHub edition in `docs/nba/v18/`. Keep `docs/nba/v17/` read-only as the predecessor. Confirm the [deployment state and evidence](../status.md) first.
 
@@ -36,7 +40,7 @@ Estimate lost and recovered production at each cutoff using replacement talent, 
 
 Train, tune and evaluate at least 25 genuinely distinct scikit-learn algorithms for this competition. Attempt all 28 named methods. Count seeds, settings, subsets and classifier/regressor variants once per algorithm. Count XGBoost, LightGBM, CatBoost, PyTorch and TensorFlow separately. Optimize preprocessing, missingness, scaling, selection, regularization, dimensionality reduction, calibration, nonlinear interactions and combinations on earlier training rows only. Test direct classification, scores, margins, totals and distributions where applicable. Build blends, stacks and weighted votes using earlier out-of-fold predictions within training. Test complementary errors and family removals.
 
-Rank models and ensembles on validation only, comparing identical games, lines, markets and times at each cutoff and across cutoffs. Publish the complete algorithm leaderboard, including attempted configurations, best eligible results, selected feature families, correct and graded counts, coverage, calibration, uncertainty, stability, disagreements, incremental contribution, failures and reasons for exclusion. Keep private recipes protected. Schedule unexplored combinations across qualified cores, reuse verified work, checkpoint progress and report incomplete coverage honestly. Target 75% separately for spreads and totals.
+Rank models and ensembles on validation only, comparing identical games, lines, markets and times at each cutoff and across cutoffs. Publish the complete algorithm leaderboard, including attempted configurations, best eligible results, selected feature families, correct and graded counts, coverage, calibration, uncertainty, stability, disagreements, incremental contribution, failures and reasons for exclusion. Keep private recipes protected. Schedule unexplored combinations across qualified cores, reuse verified work, checkpoint progress and report incomplete coverage honestly. Target 75% separately for winner, spread and total at each venue.
 
 Preserve approved Stories on the live site, GitHub and offline. Support team, matchup, week or slate, season and category filters with permanent links. Keep editorial graphics, publication clocks, research and verified decisions separate. Use local schedules and approved sport-specific graphics only.
 

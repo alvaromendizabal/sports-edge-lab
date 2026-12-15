@@ -1,5 +1,7 @@
 # Janus Forecast accuracy priorities
 
+Apply the [four-venue model and market-error protocol](venue-models.md) to new studies. Select and grade each venue on its own quotes. Compare sport-only, market and error-corrected models. Preserve historical, validation and verified forward boards separately.
+
 **[Kalshi coverage first](kalshi.md).** Before training or selection, recover winner, spread and total prices for every game at all ten cutoffs in 2025–26 validation and 2026–27 testing. Archive both ledgers and report gaps separately. Keep all four venues. Never select on test data.
 
 [Use the actual line and both quoted payouts as model inputs](line-inputs.md) in training and at inference. Reprice every supported target at its cutoff. Test price-free, line-only, paired-price, movement and interaction variants chronologically. Report gaps in historical training prices separately.
@@ -8,20 +10,21 @@
 
 Read this document before starting or resuming a project and before every progress update, release or handoff. It applies to NFL, FBS, NBA, NCAA Division I men and NCAA Division I women. Carry it forward when creating a new project or protocol edition.
 
-## Two separate goals
+## Three independent goals per venue
 
 | Market | First checkpoint | Second checkpoint | Goal |
 | --- | ---: | ---: | ---: |
+| Winner | Separate objective | Separate objective | 75% |
 | Spread side | 66.9% | 70% | 75% |
 | Total side | 66.9% | 70% | 75% |
 
-Track each market independently. Report which market reached which level. A combined claim requires both to qualify separately on the stated evidence basis. Never average the two markets, substitute a winner result or pool games from different sports to reach a threshold.
+Track each venue and market independently. A claim covering all three markets requires each to qualify separately on the stated evidence. Never pool sports, venues or markets, or let one result count toward another target.
 
-Keep winner predictions, ranks, model histories and frozen records available. Never describe winner accuracy as a milestone, breakthrough or progress toward these goals. Discuss winner performance when requested or when reconciling a record. Give the version, cutoff, denominator, grading rule and reasons for any difference. Preserve the earlier record under its original definition.
+Preserve winner predictions, ranks, histories and frozen records. Report winner accuracy against the matching venue and its own 75% objective. Give the version, cutoff, denominator, grading rule and explanation of differences. Keep earlier records under their original definitions.
 
 ## Report the incumbent until a challenger beats it
 
-Lead with the best verified spread and total records for the project. Name a challenger in a progress update only when it strictly beats the incumbent on the same eligible games, market, lines, settlement rules, timing and evidence basis. A tie retains the incumbent. If there is no improvement, say so and leave lower scores in the detailed audit. Keep negative findings and controls available for review. Distinguish a new record from reaching a milestone.
+Lead with the best verified winner, spread and total records by venue for the project. Name a challenger in a progress update only when it strictly beats the incumbent on the same eligible games, market, lines, settlement rules, timing and evidence basis. A tie retains the incumbent. If there is no improvement, say so and leave lower scores in the detailed audit. Keep negative findings and controls available for review. Distinguish a new record from reaching a milestone.
 
 As a dated baseline for the first 194 NFL finals, retain these original Kalshi records from the [published comparison](https://github.com/alvaromendizabal/sports-edge-lab/blob/80ea54669f13a0c5d6dda78b1565f2077955c0b4/docs/nfl/v17/top-five.csv).
 
@@ -41,7 +44,7 @@ For a binary panel with N graded calls, the 75% threshold is `ceil(3 × N / 4)`.
 ## How to answer a progress question
 
 1. Give the latest verified time, phase, completed and remaining jobs, and what the count covers. Distinguish the current phase estimate from time to verified publication. If the remaining work cannot be timed yet, say so.
-2. Lead with spread and total correct counts and denominators. Give the matched gain only for an improvement. Keep lower-scoring challengers out of the summary. Flag any evidence problem that could invalidate a claimed gain.
+2. Lead with winner, spread and total correct counts by venue and denominators. Give the matched gain only for an improvement. Keep lower-scoring challengers out of the summary. Flag any evidence problem that could invalidate a claimed gain.
 3. State the season, venue or weekly line, cutoff where applicable, sample size, correct calls, missing coverage and selection method. Separate chronological validation, season-selected replay, original weekly locks, independent forward grades and Circa.
 4. For an incomplete search, report how much was searched. Label a comparable new leader provisional and check it against shuffled-label controls. Never present a selected maximum as an independently verified gain.
 

@@ -1,5 +1,7 @@
 # Markets, line selection and decision time
 
+Apply the [four-venue model and market-error protocol](venue-models.md) to new studies. Select and grade each venue on its own quotes. Compare sport-only, market and error-corrected models. Preserve historical, validation and verified forward boards separately.
+
 **[Kalshi coverage first](kalshi.md).** Before training or selection, recover winner, spread and total prices for every game at all ten cutoffs in 2025–26 validation and 2026–27 testing. Archive both ledgers and report gaps separately. Keep all four venues. Never select on test data.
 
 [Use the actual line and both quoted payouts as model inputs](line-inputs.md) in training and at inference. Reprice every supported target at its cutoff. Test price-free, line-only, paired-price, movement and interaction variants chronologically. Report gaps in historical training prices separately.
@@ -50,7 +52,7 @@ Use the existing The Odds API subscription, within its authorized quota. Resolve
 | `draftkings` | DraftKings Sportsbook | Regular US moneyline, handicap and total |
 | `fanduel` | FanDuel Sportsbook | Regular US moneyline, handicap and total |
 
-Exclude global Polymarket, both sportsbook brands’ prediction products, proxies, and inferred synthetic exchange books. No substitution when a listed key lacks a sport or question. Use authorized native exchange records to verify contract identity, lifecycle, bid/ask precision, depth, rules and settlement. Keep the two books sourced exclusively from The Odds API. Preserve coverage discovery per sport, date, product and market. A key appearing in a catalog does not establish a quoted game.
+Exclude global Polymarket from US counts and all primary fits. Inventory it separately for historical feasibility only. Exclude both sportsbook brands’ prediction products, proxy grading and inferred synthetic exchange books. The [source matrix](venue-models.md) permits labeled cross-venue transfer for training only. No substitution when a listed key lacks a sport or question. Use authorized native exchange records to verify contract identity, lifecycle, bid/ask precision, depth, rules and settlement. Keep the two books sourced exclusively from The Odds API. Preserve coverage discovery per sport, date, product and market. A key appearing in a catalog does not establish a quoted game.
 
 ### Acquisition
 

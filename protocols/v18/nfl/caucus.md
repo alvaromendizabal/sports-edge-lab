@@ -2,7 +2,7 @@
 
 [V18 season split and test eligibility](../seasons.md) · [NFL quote and clock rules](owner.md#nfl-quote-and-clock-rules)
 
-Use regular DraftKings Sportsbook pairs for 2020–2024 training. Use only matched Kalshi questions for 2025 validation and selection, then 2026 testing. Require an exact or closest earlier eligible pair by the deadline. Never use a late pair or another venue to fill a gap. Keep control fallbacks and unmet eligibility separate.
+Use the [four-venue source matrix](../venue-models.md) for 2020–2024 training. Elect on matched 2025 questions at each target venue and use its own 2026 quotes for testing. Require an exact or closest earlier eligible pair by the deadline. Never use a late pair or another venue to fill a gap. Keep control fallbacks and unmet eligibility separate.
 
 **Train on 2020–21 through 2024–25. Use 2025–26 for validation only and 2026–27 for testing only. Football uses start years 2020–2024 for training, 2025 for validation and 2026 for testing. Keep postseason with its starting season.**
 

@@ -1,5 +1,7 @@
 # Janus Forecast · V18
 
+Apply the [four-venue model and market-error protocol](venue-models.md) to new studies. Select and grade each venue on its own quotes. Compare sport-only, market and error-corrected models. Preserve historical, validation and verified forward boards separately.
+
 **[Kalshi coverage first](kalshi.md).** Before training or selection, recover winner, spread and total prices for every game at all ten cutoffs in 2025–26 validation and 2026–27 testing. Archive both ledgers and report gaps separately. Keep all four venues. Never select on test data.
 
 [Use the actual line and both quoted payouts as model inputs](line-inputs.md) in training and at inference. Reprice every supported target at its cutoff. Test price-free, line-only, paired-price, movement and interaction variants chronologically. Report gaps in historical training prices separately.
@@ -49,7 +51,7 @@ Use [V57 storage and recall](storage.md) with the [Game Center correction](dashb
 - **Ten distinct times** cover T−5d, T−2d, T−1d, T−2h, T−1h, T−45m, T−30m, T−15m, T−10m and T−5m. One selector per time. The closest historical pregame observation carries its real timestamp. Only information available by the deadline can support an on-time claim.
 - **Four venues** cover Kalshi, Polymarket US, DraftKings Sportsbook and FanDuel Sportsbook. Use The Odds API for the regular sportsbooks. Keep native contracts, controls, terms and denominators distinct.
 - **Five selectable policies** make their own supported picks. Every game, including future games, remains visible at every time. A preview retains its label until verification. A missed cutoff stays visible.
-- **[Accuracy priorities](accuracy-priorities.md)** apply before every update. For each of spreads and totals, track 66.9%, then 70%, then 75%. Keep winner scores separate from milestones. Preserve common-row validation, selection exposure, earlier-only weekly decisions and independent forward results. Separate price analysis from model selection.
+- **[Accuracy priorities](accuracy-priorities.md)** apply before every update. For each of spreads and totals, track 66.9%, then 70%, then 75%. Track the 75% winner target independently for each venue. Preserve common-row validation, selection exposure, earlier-only weekly decisions and independent forward results. Separate price analysis from model selection.
 - **Every invocation** delivers visual multicore progress, new or resumed research and a verified GitHub and website update. Preserve the last good edition if publication is partial.
 
 ## Read by task

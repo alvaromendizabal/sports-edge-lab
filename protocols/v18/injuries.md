@@ -1,5 +1,7 @@
 # What changes when a player is unavailable?
 
+Apply the [four-venue model and market-error protocol](venue-models.md) to new studies. Select and grade each venue on its own quotes. Compare sport-only, market and error-corrected models. Preserve historical, validation and verified forward boards separately.
+
 [Season rules](seasons.md) · Train on 2020–21 through 2024–25. Validate on 2025–26 only. Freeze before testing on 2026–27. Football uses the starting year. No refit on validation or test.
 
 For every sport, estimate how much production a team could lose, how much its replacements and returning teammates could recover, and what remains uncertain. Test whether those estimates improve spread and total decisions separately. An injury count alone cannot answer that question.
@@ -35,7 +37,7 @@ Register the hypothesis, data availability, expected populations, tuning budget 
 - Compare the incumbent without injury inputs, status counts only, lost workload alone and the full replacement model. Add each input group separately, then remove each group from the full model and refit. Remove downstream combinations and learned features derived from an omitted group. Test returners separately from continuity, and opponent compatibility separately from general opponent strength.
 - Run the same comparisons with and without market inputs. Test earlier news vintages, swapped opponents and shuffled assignments within comparable prior roles. Quarantine any feature that passes only with later news. Verify that changing future reports and postgame player use cannot alter earlier snapshots.
 - Within each sport, held season, venue, design, cutoff and timing basis, compare identical games, signed strikes, targets and settlement rules. Preserve the full official manifest. Show paired correct counts, matched denominator, gains, losses, percentage-point change, game-clustered uncertainty, calibration and stability. Report **spread and total accuracy separately**, including nulls and declines. Break out direct decisions, registered fallbacks and excluded rows with reasons. Report both matched coverage and the full-policy result. Across cutoffs use the registered aggregate and retain game clustering.
-- Keep raw reports and fitted parameters private. Give the public model card a short explanation of the verified groups actually used. A synthetic example, a team story or an observed change in production cannot count toward either 75% accuracy target.
+- Keep raw reports and fitted parameters private. Give the public model card a short explanation of the verified groups actually used. A synthetic example, a team story or an observed change in production cannot count toward any 75% accuracy target.
 
 ## Run the fictional example
 

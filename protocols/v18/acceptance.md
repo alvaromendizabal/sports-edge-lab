@@ -1,5 +1,7 @@
 # V18 acceptance checklist
 
+Apply the [four-venue model and market-error protocol](venue-models.md) to new studies. Select and grade each venue on its own quotes. Compare sport-only, market and error-corrected models. Preserve historical, validation and verified forward boards separately.
+
 **[Kalshi coverage first](kalshi.md).** Before training or selection, recover winner, spread and total prices for every game at all ten cutoffs in 2025–26 validation and 2026–27 testing. Archive both ledgers and report gaps separately. Keep all four venues. Never select on test data.
 
 [Use the actual line and both quoted payouts as model inputs](line-inputs.md) in training and at inference. Reprice every supported target at its cutoff. Test price-free, line-only, paired-price, movement and interaction variants chronologically. Report gaps in historical training prices separately.
@@ -18,7 +20,8 @@ Use this on each sport’s own release. Record **pass**, **failed**, **blocked**
 
 | Gate | Evidence required | What must fail |
 | --- | --- | --- |
-| [Accuracy priorities](accuracy-priorities.md) | Report spread and total progress independently at 66.9%, 70% and 75%, with denominators, matched controls, selection status and unrounded evidence | Tied or lower score billed as an improvement, winner milestone, pooled markets, threshold crossed only by rounding, missing grades counted as correct, or an incomplete search presented as final |
+| [Venue models](venue-models.md) | Four source-specific elections per sport where supported, training-source and age ablations, direct market-error checks, three distinct leaderboards and signed freeze | Other-venue selection, stale quote hidden, future error feature, absent target validation presented as a win, replay driving forward policy |
+| [Accuracy priorities](accuracy-priorities.md) | Report spread and total progress independently at 66.9%, 70% and 75%, plus the independent 75% winner objective per venue, with denominators, matched controls, selection status and unrounded evidence | Tied or lower score billed as an improvement, winner credit toward a spread or total milestone, pooled markets, threshold crossed only by rounding, missing grades counted as correct, or an incomplete search presented as final |
 | Custody | Latest signed production, later partials, qualified package, current public edition and failure journal identified separately | An older handoff overwriting a newer return or a qualification advancing production |
 | Population | Official unique game ledger, all future slots, postseason, ten times, three questions, four sources, 120 source rows per fixture | Lost games, one duplicate counted as two, guessed start time or unmatched source silently dropped |
 | Timing | For each time test exact, earlier, later-nearer, equidistant, missing, old, withdrawn, early start, changed schedule and DST | A positive offset receiving earlier credit, two fifteen-minute tabs or hindsight assigned to a pending time |

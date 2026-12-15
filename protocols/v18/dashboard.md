@@ -1,5 +1,7 @@
 # Janus Forecast publishing standard
 
+Apply the [four-venue model and market-error protocol](venue-models.md) to new studies. Select and grade each venue on its own quotes. Compare sport-only, market and error-corrected models. Preserve historical, validation and verified forward boards separately.
+
 [Use the actual line and both quoted payouts as model inputs](line-inputs.md) in training and at inference. Reprice every supported target at its cutoff. Test price-free, line-only, paired-price, movement and interaction variants chronologically. Report gaps in historical training prices separately.
 
 [Season rules](seasons.md) · Train on 2020–21 through 2024–25. Validate on 2025–26 only. Freeze before testing on 2026–27. Football uses the starting year. No refit on validation or test.
@@ -37,6 +39,12 @@ Use the [activation register](status.md) before announcing a live URL. Preserve 
 
 Place a [brief feature summary](features.md#what-this-model-uses) next to each model and selected pick. Give one or two plain-language sentences grounded in verified fitted inputs for that version. Update the summary with every rank, market, cutoff and game switch. Name the reserve or market fallback when it supplied the decision. Distinguish features, pricing lines and missing evidence. Describe participating models in a blend or vote without implying every voter uses every group. Keep exact transformations, weights and licensed inputs private. Verify all three editions, the card, team history and comparisons against the same evidence.
 
+## Three leaderboards for each venue
+
+Keep **2026–27 historical champions** as the featured public records for each supported sport, venue, market and cutoff. Label them as exposed replay and show how they were chosen. Keep the original edition and question set. Only report a challenger’s historical lead after a strict improvement on matched rows. Retain the incumbent on ties and keep the original record accessible. A replay result never changes a forward policy.
+
+Show **2025–26 validation champions** beside the historical leaders. Display the frozen ranking, training sources, market control and coverage on the target’s own quotes. Use those frozen validation choices for eligible new calls. Show **verified forward champions** only for genuine pregame issues following the freeze. With no independently settled calls, show zero grades and no champion. Keep weekly locks and contest grades separate. Show these distinctions on live, repository and offline editions.
+
 ## Compare the leader, five models and caucus
 
 On each host compare the published leader, up to five distinct selectable models, market control, previous election and all [three caucus rules](caucus.md) on the same question. Keep the leader’s status visible when it also occupies a rank. Identify each method by stable public alias and version. Switching between the popular vote, equal families and weighted validation points must preserve the game, market, contract, cutoff and evidence basis. Show the locked weekly selection separately. Preserve NFL Circa picks and contest grading in their own view.
@@ -48,7 +56,7 @@ On each host compare the published leader, up to five distinct selectable models
 | Who did better? | Give correct/graded and graded/official, side by side on identical eligible questions. Show both right, each alone right, both wrong, uncertainty and the underlying game list. Separate direct-only from fallback-inclusive results. Distinguish common fixtures with different strikes from the identical-question comparison. |
 | What changed since the last edition? | Show retained, newly supported, changed and lost questions. Separate newly trained and reused work from repricing, reranking and coverage recovery. Preserve prior cohorts and show the matched change on shared support before interpreting a shift in the headline rate. |
 
-Follow [accuracy priorities](accuracy-priorities.md) in summaries. Lead with separate verified spread and total records and their evidence basis. Keep winner results selectable. Keep the incumbent on ties and show weaker results in the audit. A new replay, a rounded percentage or a high-turnout vote cannot establish an independent gain.
+Follow [accuracy priorities](accuracy-priorities.md) in summaries. Lead with separate verified spread and total records and their evidence basis. Show the separate 75% winner target and matched market control. Keep the incumbent on ties and show weaker results in the audit. A new replay, a rounded percentage or a high-turnout vote cannot establish an independent gain.
 
 ## What a reader sees as game time approaches
 

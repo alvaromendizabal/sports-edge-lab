@@ -1,10 +1,12 @@
 # Algorithm search and reporting
 
+Apply the [four-venue model and market-error protocol](venue-models.md) to new studies. Select and grade each venue on its own quotes. Compare sport-only, market and error-corrected models. Preserve historical, validation and verified forward boards separately.
+
 [Use the actual line and both quoted payouts as model inputs](line-inputs.md) in training and at inference. Reprice every supported target at its cutoff. Test price-free, line-only, paired-price, movement and interaction variants chronologically. Report gaps in historical training prices separately.
 
 [Season rules](seasons.md) · Train on 2020–21 through 2024–25. Validate on 2025–26 only. Freeze before testing on 2026–27. Football uses the starting year. No refit on validation or test.
 
-Train, tune and evaluate at least **25 distinct scikit-learn algorithms per sport**. Run this search independently for NFL, FBS, NBA, Division I men and Division I women. Report the count separately for spreads and totals. Both markets must reach the minimum. Target **75% accuracy independently for spreads and totals**. Preserve the actual result, denominator, uncertainty and shortfall when a target remains unmet. Winner results never satisfy either target.
+Train, tune and evaluate at least **25 distinct scikit-learn algorithms per sport**. Run this search independently for NFL, FBS, NBA, Division I men and Division I women. Report the count separately for spreads and totals. Both markets must reach the minimum. Target **75% accuracy independently for winner, spread and total at each venue**. Preserve the actual result, denominator, uncertainty and shortfall when a target remains unmet. Winner results cannot satisfy a spread or total target.
 
 ## Register all 28 candidates
 

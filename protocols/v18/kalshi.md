@@ -1,10 +1,12 @@
 # Kalshi coverage comes first
 
+Apply the [four-venue model and market-error protocol](venue-models.md) to new studies. Select and grade each venue on its own quotes. Compare sport-only, market and error-corrected models. Preserve historical, validation and verified forward boards separately.
+
 Before training or selection, build both season ledgers, recover missing prices and issue a dated gap report. Work separately for NFL, FBS, NBA, Division I men and Division I women. Apply [the season boundaries](seasons.md) to every project.
 
 | Competition | Validation only | Testing only |
 | --- | --- | --- |
-| NFL | 2025 season, 272 regular games and 13 postseason games | 2026 season, 207 exposed finals frozen separately, then new finals |
+| NFL | 2025 season, 272 regular games and 13 postseason games | 2026 season, 208 exposed finals, keeping the first 207 and the 208th distinct, then append new finals |
 | FBS | 2025 season, including FBS–FCS, bowls and playoffs | 2026 season, same scope |
 | NBA | 2025–26, including the Cup final, play-in and playoffs | 2026–27, same scope |
 | Division I men | 2025–26, including neutral sites and postseason | 2026–27, same scope |
@@ -16,7 +18,7 @@ Start with the [official schedule](coverage.md), including unresolved slots. Pre
 
 For each game create **winner, spread and total** rows at **T−5d, T−2d, T−1d, T−2h, T−1h, T−45m, T−30m, T−15m, T−10m and T−5m**. Use the start known at each deadline in UTC. Mark future deadlines as pending and unknown times as unscheduled. A missing quote never removes a row.
 
-NFL validation requires 285 games and 8,550 Kalshi questions. The original 207 exposed test finals require 6,210 questions. Add 30 per additional game and reconcile IDs before counting. These are expected questions. Report how many actually have quotes. Preserve weekly locks, flex revisions and Circa independently. Never fill a Kalshi gap with their lines.
+NFL validation requires 285 games and 8,550 Kalshi questions. The original 207 exposed test finals require 6,210 questions. Pittsburgh at Jacksonville adds 30 for 6,240 across 208 finals. Add 30 per additional game and reconcile IDs before counting. These are expected questions. Report how many actually have quotes. Preserve weekly locks, flex revisions and Circa independently. Never fill a Kalshi gap with their lines.
 
 ## Recover the missing windows now
 

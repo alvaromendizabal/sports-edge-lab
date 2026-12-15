@@ -1,6 +1,8 @@
 # Janus Forecast · V18 master directive
 
-**[Kalshi coverage first](kalshi.md).** Before training or selection, recover winner, spread and total prices for every game at all ten cutoffs in 2025–26 validation and 2026–27 testing. Archive both ledgers and report gaps separately. Keep all four venues. Never select on test data. NFL validation covers 285 games including 13 postseason games. Keep the 207 exposed test finals separate and append new finals.
+Apply the [four-venue model and market-error protocol](venue-models.md) to new studies. Select and grade each venue on its own quotes. Compare sport-only, market and error-corrected models. Preserve historical, validation and verified forward boards separately.
+
+**[Kalshi coverage first](kalshi.md).** Before training or selection, recover winner, spread and total prices for every game at all ten cutoffs in 2025–26 validation and 2026–27 testing. Archive both ledgers and report gaps separately. Keep all four venues. Never select on test data. NFL validation covers 285 games including 13 postseason games. Preserve 207 NFL finals plus the distinct 208th final as historical replay, then append by game ID.
 
 [Use the actual line and both quoted payouts as model inputs](line-inputs.md) in training and at inference. Reprice every supported target at its cutoff. Test price-free, line-only, paired-price, movement and interaction variants chronologically. Report gaps in historical training prices separately.
 
@@ -12,7 +14,7 @@
 
 Estimate lost and recovered production using cutoff-safe replacement and lineup evidence. Test all 28 named scikit-learn candidates and qualify at least 25 distinct algorithms per sport. Publish their complete leaderboard with comparable counts, ensemble changes, excluded trials and reasons. Preserve approved Stories in every site and offline build. These rules extend the existing family study and caucus. Keep the five competitions independent.
 
-**Select for correct calls.** Give a reader the most accurate supported winner, spread side and total side for the game, market and time they choose. Measure each against a fixed control on the same opportunities. Read [Accuracy priorities](accuracy-priorities.md) before each run and update. Track spread and total accuracy independently at **66.9%, then 70%, then 75%**. Keep winner results available without milestone announcements. A shortfall, a loss to the market or an unavailable result belongs on the board.
+**Select for correct calls.** Give a reader the most accurate supported winner, spread side and total side for the game, market and time they choose. Measure each against a fixed control on the same opportunities. Read [Accuracy priorities](accuracy-priorities.md) before each run and update. Track spread and total accuracy independently at **66.9%, then 70%, then 75%**. Track 75% for winners separately on each venue. A shortfall, a loss to the market or an unavailable result belongs on the board.
 
 The owner starts each production main unless they explicitly delegate that particular run. A past authorization does not carry over to another sport or run. A project chat owns recovery, bounded development, qualification, deployment, verification and handoff. It must finish the supported work now and leave a runnable checkpoint. It may never start a production main under the name of a test.
 
@@ -51,6 +53,6 @@ Use one [worker allocation and cost meter](execution.md#workers-cost-and-launch)
 
 ## What the owner receives
 
-For status questions, lead with time remaining and the strongest evidence for spreads and totals. For releases, give the official dashboard and the matching GitHub revision. Give edition and data times in Pacific and UTC. State actual finals and upcoming counts, each denominator and coverage, reviewed leaders and strongest ordinary alternatives, matching control, uncertainty, exposure, post-freeze results and distance to each active spread and total goal. Link the full tables instead of mixing populations. Report direct versus fallback, missed games by cause, new and reused work, elapsed time and costs, installation status and the separately authenticated production identity.
+For status questions, lead with time remaining and the strongest evidence for winner, spread and total by venue. For releases, give the official dashboard and the matching GitHub revision. Give edition and data times in Pacific and UTC. State actual finals and upcoming counts, each denominator and coverage, reviewed leaders and strongest ordinary alternatives, matching control, uncertainty, exposure, post-freeze results and distance to each independent accuracy goal. Link the full tables instead of mixing populations. Report direct versus fallback, missed games by cause, new and reused work, elapsed time and costs, installation status and the separately authenticated production identity.
 
 For any change show old and new manifests, counts on the common rows, gains and losses from changed decisions, changed targets and new coverage separately. Name the most useful failed experiment and the next registered test. Give no performance estimate from training accuracy. Keep stakes and trading execution outside this research workflow.

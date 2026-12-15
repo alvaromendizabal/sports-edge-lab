@@ -1,6 +1,8 @@
 # Full-season census and market recovery
 
-**[Kalshi coverage first](kalshi.md).** Before training or selection, recover winner, spread and total prices for every game at all ten cutoffs in 2025–26 validation and 2026–27 testing. Archive both ledgers and report gaps separately. Keep all four venues. Never select on test data. NFL validation covers 285 games including 13 postseason games. Keep the 207 exposed test finals separate and append new finals.
+Apply the [four-venue model and market-error protocol](venue-models.md) to new studies. Select and grade each venue on its own quotes. Compare sport-only, market and error-corrected models. Preserve historical, validation and verified forward boards separately.
+
+**[Kalshi coverage first](kalshi.md).** Before training or selection, recover winner, spread and total prices for every game at all ten cutoffs in 2025–26 validation and 2026–27 testing. Archive both ledgers and report gaps separately. Keep all four venues. Never select on test data. NFL validation covers 285 games including 13 postseason games. Preserve 207 NFL finals plus the distinct 208th final as historical replay, then append by game ID.
 
 [Use the actual line and both quoted payouts as model inputs](line-inputs.md) in training and at inference. Reprice every supported target at its cutoff. Test price-free, line-only, paired-price, movement and interaction variants chronologically. Report gaps in historical training prices separately.
 
@@ -22,7 +24,7 @@ Keep the two college basketball divisions independent through identity resolutio
 
 ## Required ledger
 
-Take **F** from the distinct official fixture and unresolved slot IDs for that sport, season and edition. Take **N** from its official finals. Save both ordered ID manifests, counts and hashes. Recompute them at each refresh. For example, the NFL December 14, 2026 snapshot of 207 finals yields 6,210 game, market and cutoff rows and 24,840 source rows before extra designs. Other dates and competitions use their own counts.
+Take **F** from the distinct official fixture and unresolved slot IDs for that sport, season and edition. Take **N** from its official finals. Save both ordered ID manifests, counts and hashes. Recompute them at each refresh. For NFL, the original 207 finals yield 6,210 game, market and cutoff rows. The 208th final adds 30, bringing the historical replay to 6,240 per venue and 24,960 across four venues before extra designs. Other dates and competitions use their own counts.
 
 1. Materialize or deterministically stream the full product before left-joining evidence. Winner, spread and total at **T−5d, T−2d, T−1d, T−2h, T−1h, T−45m, T−30m, T−15m, T−10m and T−5m** give **30F** core rows. Cross with Kalshi, Polymarket US, regular DraftKings Sportsbook and regular FanDuel Sportsbook for **120F** source rows. Follow the [four-source allowlist and pricing rules](markets.md). An unsupported product keeps an explicit gap.
 2. Expand each applicable design and timing view separately. Keep same-contract YES/NO, opposing-team YES, sportsbook main and separately registered alternate studies distinct. Keep the score-only winner on its own population. Retain closest pregame, available by deadline and original as issued separately. Preserve any broader pregame replay or reconstruction under its actual clocks. A null start yields a null deadline and a schedule state.

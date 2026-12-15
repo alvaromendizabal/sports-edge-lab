@@ -1,5 +1,7 @@
 # Select by accuracy and verify out of time
 
+Apply the [four-venue model and market-error protocol](venue-models.md) to new studies. Select and grade each venue on its own quotes. Compare sport-only, market and error-corrected models. Preserve historical, validation and verified forward boards separately.
+
 **[Kalshi coverage first](kalshi.md).** Before training or selection, recover winner, spread and total prices for every game at all ten cutoffs in 2025–26 validation and 2026–27 testing. Archive both ledgers and report gaps separately. Keep all four venues. Never select on test data.
 
 [Use the actual line and both quoted payouts as model inputs](line-inputs.md) in training and at inference. Reprice every supported target at its cutoff. Test price-free, line-only, paired-price, movement and interaction variants chronologically. Report gaps in historical training prices separately.
@@ -12,7 +14,7 @@
 
 Apply the [algorithm register](contracts/algorithms.json) and [comparison rules](algorithms.md). The eight-family study remains the incumbent comparison. Every sport must separately train, tune and evaluate at least 25 distinct scikit-learn algorithms. Different settings, seeds, inputs, target heads, classifiers and regressors within one algorithm share an identity. Count external libraries separately. A qualification smoke test cannot certify a held-season result. Keep missing and losing entries in the public leaderboard.
 
-Rank independently by **competition × venue × market × cutoff × contract design × evidence basis**. Winner, spread and total may have different leaders. Never select on training performance, expected profit, return, the size of winning wagers, selective confidence or a variable subset. Publish validation results only, with exposure labels and denominators. Keep the best ordinary policy, unrestricted leader and market control visible even when identical.
+Rank independently by **competition × venue × market × cutoff × contract design × evidence basis**. Winner, spread and total may have different leaders. Never select on training performance, expected profit, return, the size of winning wagers, selective confidence or a variable subset. Use only validation results for this ranking. Publish historical and verified forward results in [separate boards](dashboard.md#three-leaderboards-for-each-venue), with exposure labels and denominators. Keep the best ordinary policy, unrestricted leader and market control visible even when identical.
 
 ## Separate the records
 
@@ -52,7 +54,7 @@ Apply the [feature search checks](frontier.md#feature-search-coverage) before el
 
 For each panel show official finals, eligible, paired, menu-certified, issued, graded, ungraded by reason, direct, fallback, model and control correct/graded, percentage and paired percentage-point change. Include counts for both right, model only, control only and both wrong. Report a 95% Wilson interval, Brier and log loss for supported probabilities, calibration by reliability band, paired week/slate-block bootstrap intervals and sensitivity to dependence and repeated search. Use a registered family-wise procedure such as Holm for declared comparisons. Disclose when there are too few independent blocks. A point lead alone does not prove an edge.
 
-Apply [Accuracy priorities](accuracy-priorities.md) separately to spreads and totals. Compare unrounded accuracy with 66.9%, then 70%, then 75%. Exclude winners from milestone reporting. For a fixed binary cohort with G graded and C correct, the additional correct calls needed at threshold t are **max(0, ceil(t × G) − C)**. Use t = 669/1000, 7/10 or 3/4. Show shortfalls separately in validation and testing. With U unresolved but known binary outcomes in N, show bounds C/N to (C+U)/N. Unknown eligibility stays separate. Zero graded is unavailable. A partial cohort cannot establish season-wide performance.
+Apply [Accuracy priorities](accuracy-priorities.md) separately to spreads and totals. Compare unrounded accuracy with 66.9%, then 70%, then 75%. Report the separate 75% winner objective at each venue. For a fixed binary cohort with G graded and C correct, the additional correct calls needed at threshold t are **max(0, ceil(t × G) − C)**. Use t = 669/1000, 7/10 or 3/4. Show shortfalls separately in validation and testing. With U unresolved but known binary outcomes in N, show bounds C/N to (C+U)/N. Unknown eligibility stays separate. Zero graded is unavailable. A partial cohort cannot establish season-wide performance.
 
 **Best observed** means leading the described scored cohort. **Proven best within a registry** requires the finite rival list, identical rows and rules, and no missing ballots or ties that could reverse the claim. **Forward evidence** requires a frozen record and uncertainty against the named independent control. Menu certification is a different assertion. Publish negative and null results.
 

@@ -1,5 +1,7 @@
 # How the model caucus votes
 
+Apply the [four-venue model and market-error protocol](venue-models.md) to new studies. Select and grade each venue on its own quotes. Compare sport-only, market and error-corrected models. Preserve historical, validation and verified forward boards separately.
+
 **[Kalshi coverage first](kalshi.md).** Before training or selection, recover winner, spread and total prices for every game at all ten cutoffs in 2025–26 validation and 2026–27 testing. Archive both ledgers and report gaps separately. Keep all four venues. Never select on test data.
 
 [Use the actual line and both quoted payouts as model inputs](line-inputs.md) in training and at inference. Reprice every supported target at its cutoff. Test price-free, line-only, paired-price, movement and interaction variants chronologically. Report gaps in historical training prices separately.
@@ -59,6 +61,6 @@ Preregister each repair and its rejection criterion. Mirror the same tests in ea
 
 Compare all three rules with the previous election, five selectable policies, published and validation leaders and fixed control. Show original and expanded cohorts separately. Reconcile official finals to graded plus exclusions by reason. In complete binary replays, direct + tied + empty must equal graded. Report correct/graded, percentages, direct and fallback records, ties, empty tallies, pending outcomes and all four paired correctness cells. Separate recovered coverage from flips on common rows.
 
-Apply [paired uncertainty and multiplicity checks](models.md) with week or slate blocks, shuffled controls and family removals. Repeated cutoffs share games. Investigate any winning negative control. Publish gaps, failed tests and null results. Track [spread and total milestones](accuracy-priorities.md) separately at 66.9% and 70%, then 75% for NFL. Exclude winners.
+Apply [paired uncertainty and multiplicity checks](models.md) with week or slate blocks, shuffled controls and family removals. Repeated cutoffs share games. Investigate any winning negative control. Publish gaps, failed tests and null results. Track [spread and total milestones](accuracy-priorities.md) separately at 66.9% and 70%, then 75% for each sport. Track 75% for winners independently.
 
 Keep the caucus exploratory. Report validation, current evaluation and independent forward results separately. Reject a repair that fails its registered test or gains only by dropping rows. Preserve weekly locks, season-selected replays and original receipts separately. Require independent verification of immutable inputs, points, ballots, timing and settlements, then a strict matched improvement at the preregistered forward review before promotion. Ties retain the incumbent. Unsigned previews and reconstructions earn zero independent grades. Publish sanitized results. Keep private identities, versioned inputs, hashes and receipts available for audit.

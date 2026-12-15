@@ -1,143 +1,113 @@
 # Five V18 execution prompts
 
-**[Kalshi coverage first](kalshi.md).** Before training or selection, recover winner, spread and total prices for every game at all ten cutoffs in 2025–26 validation and 2026–27 testing. Archive both ledgers and report gaps separately. Keep all four venues. Never select on test data.
-
-[Use the actual line and both quoted payouts as model inputs](line-inputs.md) in training and at inference. Reprice every supported target at its cutoff. Test price-free, line-only, paired-price, movement and interaction variants chronologically. Report gaps in historical training prices separately.
-
-[Season split and test eligibility](seasons.md) · Train on 2020–21 through 2024–25. Use 2025–26 for validation only and 2026–27 for testing only. Football uses season start years, including the postseason.
-
-[Injury impact](injuries.md) · [Algorithm requirements](algorithms.md) · [Stories](stories.md)
-
-Every prompt invokes the injury study, the 25-algorithm minimum and the approved Stories workflow. Keep results separate for each sport and market.
-
-Choose **one** project and paste its block into the matching chat. The short prompt invokes the full owner guide. Each competition owns its data and results. Each also contributes tested ideas, failed trials and coverage repairs to the [shared exchange](exchange.md).
-
-[Feature engineering](features.md) · [Owner guides](README.md) · [Voting rules](caucus.md) · [Full coverage](coverage.md) · [Training and cost](execution.md#workers-cost-and-launch)
-
-You launch production by default. To delegate a specific run, replace the final ownership instruction with “You launch this run and give me the live terminal.” An infrastructure start or resize still requires authorization.
+Choose one competition. Copy its block into the matching chat. The [four-venue directive](venue-models.md) applies to all five sports alongside their own rules. Each competition retains separate fits, clocks, locks and grades. Only the owner or an explicitly authorized operator launches a main run.
 
 ## NFL
 
-[Owner guide](nfl/owner.md) · [Full supplement](nfl/supplement.md) · [Project prompt](nfl/run.md)
+[Owner guide](nfl/owner.md) · [Execution prompt](nfl/run.md)
 
 ```text
-Follow https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v18/nfl/owner.md in full.
+Follow https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v18/nfl/owner.md and https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v18/venue-models.md in full.
 
-NFL only. Resume verified work in ~/Janus/nfl/. Check active jobs first. Leave the Space on. Preserve weekly locks, flex revisions, postseason and Circa. Apply V57 oldest eligible first, aim for 1 TB free, refresh unique features, retain fast exact history and verify lossless Parquet.
+Resume NFL only in ~/Janus/nfl/. Keep weekly locks, flex revisions, Circa and postseason. Reconcile 285 validation games (13 postseason) and all 208 exposed finals (207 + PIT–JAX), then append. Preserve R258, its checkpoints and the running Space. Check active jobs. Apply V57 and refresh features.
 
-Kalshi first. Archive every game at all ten cutoffs for winner, spread and total. Use Kalshi for 2025–26 validation and selection (285 games including 13 playoffs) and 2026–27 testing (208 exposed finals, then append). Use regular DraftKings Sportsbook pairs for 2020–2024 training, exact or closest earlier at each cutoff. Never substitute another venue. Use authorized The Odds API history, alternates and native Kalshi bid/ask archives. Freeze source gaps before fitting and refresh before selection. Show exact, earlier, late, missing and pending rows. Keep all four venues separate.
+Kalshi first. Archive all four venues, every game, ten cutoffs and three markets. Freeze gaps before fitting and refresh before selection. Require exact or latest earlier eligible pairs.
 
-Train and reprice on signed lines or exact winner predicates and both payouts. Compare price-free, line-only, paired, movement and interaction models. Use expanding folds predicting 2022–2024. Fit transforms, calibration and ensembles within training only. Select all choices including cutoffs and delegates on 2025 alone. Freeze before testing. Never refit. Label exposed games as replay.
+Train 2020–2024 with expanding 2022–24 folds. Train each sportsbook on itself. Add eligible native history to DraftKings for Kalshi and FanDuel for Polymarket US. Audit global Polymarket separately. Compare both books individually and together, native-only, pooled and price-free models.
 
-Test football interactions, pregame observations and projected game weather, opponent strength, common and unique opponents, earlier errors and injury-related lost and recovered production. Report matched spread and total ablations separately.
+Reprice exact predicates, signed lines and both payouts. Test movement, freshness, interactions and out-of-fold market errors. Include pregame conditions, projected weather, pressure, passing, rushing, penalties and coaching, opponent comparisons and injury ablations.
 
-Review five projects. Fit locally. Attempt 28 methods, tune and evaluate 25+ distinct sklearn algorithms each for spreads and totals plus five external families. Resume 1,023 subsets and out-of-fold ensembles. Compare three votes with leaders and markets, up to 100 diverse delegates per family and market. Target 75% each for winner, spread and total.
+Preserve verified work. Attempt 28 methods, tune 25+ distinct sklearn algorithms per spread and total plus five external families. Resume the 1,023 subsets, stacking and three votes.
 
-Publish the leaderboard, contributions, failures, gaps, fallbacks and switchable top-five picks with plain-language features. Verify nfl.janusforecast.com, GitHub and offline. Preserve 27 Week 14 graphics and later approved Stories. Cutback #53 only. Default and reset to Porcelain.
+Select each venue and market only on its own 2025–26 quotes. Hold unsupported panels. Freeze before 2026–27 testing. Never refit. Keep historical leaders, validation challengers and verified forward records separate. Beat each venue and target 75% independently for winners, spreads and totals.
 
-Show progress every 10–15 seconds. Separate planned, new, reused, failed and pending fits from outputs. Use up to 48 qualified workers solo or 42 or fewer shared. Verify $2.57/hour on ml.c7i.12xlarge. Separate elapsed compute from the $200 guard. Qualify, upload and return one SHA-256-guarded command. I launch unless I explicitly delegate this run.
+Verify switchable top five, results and failures on nfl.janusforecast.com, GitHub and offline. Preserve 27 Week 14 graphics and later approved Stories, Cutback #53 and Porcelain default/reset. Report every 10–15s. Verify worker and cost limits. Qualify, upload and return one SHA-256-guarded command. I launch unless explicitly delegated for this run.
 ```
 
-## FBS college football
+## FBS
 
-[Owner guide](fbs/owner.md) · [Full supplement](fbs/supplement.md) · [Project prompt](fbs/run.md)
+[Owner guide](fbs/owner.md) · [Execution prompt](fbs/run.md)
 
 ```text
-Follow https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v18/fbs/owner.md
+Follow https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v18/fbs/owner.md and https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v18/venue-models.md in full.
 
-Kalshi first. Before training or selection, recover and archive every game at all ten cutoffs for winner, spread and total in 2025–26 validation and 2026–27 testing. Use authorized The Odds API history, alternates and native bid/ask archives. Report exact, earlier, late, missing and pending rows by source. Never substitute another venue or select on test data.
+Resume FBS only in ~/Janus/fbs/. Include FBS–FCS games, conference championships, bowls and the CFP across New Year. Keep season-specific membership and kickoff revisions. Check active jobs. Apply V57 and refresh features.
 
-Train and predict with the actual signed spread or total and both quoted payouts. For winners use the exact predicate and quoted sides. Reprice each cutoff. Compare price-free, line-only, paired-price, movement and interaction variants chronologically. Show missing training prices.
+Kalshi first. Archive all four venues, every game, ten cutoffs and three markets. Freeze gaps before fitting and refresh before selection. Require exact or latest earlier eligible pairs.
 
-Train on 2020–21 through 2024–25. Use 2025–26 for validation only and 2026–27 for testing only. Football uses start years 2020–2024 for training, 2025 for validation and 2026 for testing. Keep postseason with its starting season. Fit only on training data. Use chronological out-of-fold predictions only within training. Select models, policies and delegates on validation alone. Freeze all choices before opening eligible test outcomes. Never refit after selection. Report previously seen test games as historical replay only.
+Train 2020–2024 with expanding 2022–24 folds. Train each sportsbook on itself. Add eligible native history to DraftKings for Kalshi and FanDuel for Polymarket US. Audit global Polymarket separately. Compare both books individually and together, native-only, pooled and price-free models.
 
-Resume FBS only. Include FBS–FCS, conference titles, bowls and the CFP across New Year. Recover verified work in ~/Janus/fbs/. Apply V57 verified private S3 archiving, oldest eligible closed work first, targeting 1 TB free. Refresh one entry per feature before research. Keep fast exact local history and qualified lossless Parquet.
+Reprice exact predicates, signed lines and both payouts. Test movement, freshness, interactions and out-of-fold market errors. Include weather, quarterback changes, passing, rushing, pressure, coaching and conference strength, opponent comparisons and injury ablations.
 
-Cover every official game, all ten cutoffs and four venues. Reprice supported lines. Show gaps, direct calls and fallbacks. Separate on-time calls, reconstructions and verified forward issues.
+Preserve verified work. Attempt 28 methods, tune 25+ distinct sklearn algorithms per spread and total plus five external families. Resume all compatible subsets, stacking and three votes.
 
-Build new football features and interactions, including weather, passing, pressure, rushing, turnovers and coaching, markets, common and unique opponents and training-only errors. Estimate injury impact, lost and recovered production from cutoff-time replacements, workload, returns, continuity and matchups. Report chronological ablation gains separately for spreads and totals.
+Select each venue and market only on its own 2025–26 quotes. Hold unsupported panels. Freeze before 2026–27 testing. Never refit. Keep historical leaders, validation challengers and verified forward records separate. Beat each venue and target 75% independently for winners, spreads and totals.
 
-Review all five projects. Fit locally within training only. Test all 28 listed methods and tune at least 25 distinct scikit-learn algorithms, counting variants once. Test combinations, recombinations and out-of-fold cross-family ensembles. Publish the complete algorithm leaderboard, failures and contributions. Elect up to 100 diverse delegates per family and market on 2025 validation only. Compare popular, equal-family and validation-weighted votes with leaders and markets on identical questions at and across cutoffs. Report turnout and disagreements. Target 75% separately for spreads and totals.
-
-Publish switchable top-five winner, spread and total picks to cfb.janusforecast.com, GitHub and offline. Give each model a brief feature summary in plain language. Preserve approved Stories by team, matchup, week or slate, season and category. Use Cutback #53 only. Default and reset to Porcelain.
-
-Show progress. Use up to 47 qualified workers solo or 42 or fewer shared. Verify $2.57/hour on ml.c7i.12xlarge. Separate elapsed compute from the $200 guard. Qualify and upload. Return one guarded command. I launch the main. Only launch on explicit request for this run.
+Verify switchable top five, results and failures on cfb.janusforecast.com, GitHub and offline. Preserve approved Stories, Cutback #53 and Porcelain default/reset. Report every 10–15s. Verify worker and cost limits. Qualify, upload and return one SHA-256-guarded command. I launch unless explicitly delegated for this run.
 ```
 
 ## NBA
 
-[Owner guide](nba/owner.md) · [Full supplement](nba/supplement.md) · [Project prompt](nba/run.md)
+[Owner guide](nba/owner.md) · [Execution prompt](nba/run.md)
 
 ```text
-Follow https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v18/nba/owner.md
+Follow https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v18/nba/owner.md and https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v18/venue-models.md in full.
 
-Kalshi first. Before training or selection, recover and archive every game at all ten cutoffs for winner, spread and total in 2025–26 validation and 2026–27 testing. Use authorized The Odds API history, alternates and native bid/ask archives. Report exact, earlier, late, missing and pending rows by source. Never substitute another venue or select on test data.
+Resume NBA only in ~/Janus/nba/. Preserve lineup announcement clocks, postponements, NBA Cup games and separate Cup final, play-in and playoffs. Check active jobs. Apply V57 and refresh features.
 
-Train and predict with the actual signed spread or total and both quoted payouts. For winners use the exact predicate and quoted sides. Reprice each cutoff. Compare price-free, line-only, paired-price, movement and interaction variants chronologically. Show missing training prices.
+Kalshi first. Archive all four venues, every game, ten cutoffs and three markets. Freeze gaps before fitting and refresh before selection. Require exact or latest earlier eligible pairs.
 
-Train on 2020–21 through 2024–25. Use 2025–26 for validation only and 2026–27 for testing only. Keep postseason with its starting season. Fit only on training data. Use chronological out-of-fold predictions only within training. Select models, policies and delegates on validation alone. Freeze all choices before opening eligible test outcomes. Never refit after selection. Report previously seen test games as historical replay only.
+Train 2020–21 through 2024–25 with expanding 2022–24 folds. Train each sportsbook on itself. Add eligible native history to DraftKings for Kalshi and FanDuel for Polymarket US. Audit global Polymarket separately. Compare both books individually and together, native-only, pooled and price-free models.
 
-Resume NBA only. Preserve lineup clocks, the Cup and its separate final, play-in and playoffs. Recover verified work in ~/Janus/nba/. Apply V57 verified private S3 archiving, oldest eligible closed work first, targeting 1 TB free. Refresh one entry per feature before research. Keep fast exact local history and qualified lossless Parquet.
+Reprice exact predicates, signed lines and both payouts. Test movement, freshness, interactions and out-of-fold market errors. Include shot quality, rotations, projected minutes, rest, travel and back-to-backs, opponent comparisons and injury ablations.
 
-Cover every official game, all ten cutoffs and four venues. Reprice supported lines. Show gaps, direct calls and fallbacks. Separate on-time calls, reconstructions and verified forward issues.
+Preserve verified work. Attempt 28 methods, tune 25+ distinct sklearn algorithms per spread and total plus five external families. Resume all compatible subsets, stacking and three votes.
 
-Build new basketball features and interactions, including shot quality, rotations, travel, rest and back-to-backs, markets, common and unique opponents and training-only errors. Estimate injury impact, lost and recovered production from cutoff-time replacements, workload, returns, continuity and matchups. Report chronological ablation gains separately for spreads and totals.
+Select each venue and market only on its own 2025–26 quotes. Hold unsupported panels. Freeze before 2026–27 testing. Never refit. Keep historical leaders, validation challengers and verified forward records separate. Beat each venue and target 75% independently for winners, spreads and totals.
 
-Review all five projects. Fit locally within training only. Test all 28 listed methods and tune at least 25 distinct scikit-learn algorithms, counting variants once. Test combinations, recombinations and out-of-fold cross-family ensembles. Publish the complete algorithm leaderboard, failures and contributions. Elect up to 100 diverse delegates per family and market on 2025–26 validation only. Compare popular, equal-family and validation-weighted votes with leaders and markets on identical questions at and across cutoffs. Report turnout and disagreements. Target 75% separately for spreads and totals.
-
-Publish switchable top-five winner, spread and total picks to nba.janusforecast.com, GitHub and offline. Give each model a brief feature summary in plain language. Preserve approved Stories by team, matchup, week or slate, season and category. Use Cutback #53 only. Default and reset to Porcelain.
-
-Show progress. Use up to 47 qualified workers solo or 42 or fewer shared. Verify $2.57/hour on ml.c7i.12xlarge. Separate elapsed compute from the $200 guard. Qualify and upload. Return one guarded command. I launch the main. Only launch on explicit request for this run.
+Verify switchable top five, results and failures on nba.janusforecast.com, GitHub and offline. Preserve approved Stories, Cutback #53 and Porcelain default/reset. Report every 10–15s. Verify worker and cost limits. Qualify, upload and return one SHA-256-guarded command. I launch unless explicitly delegated for this run.
 ```
 
-## NCAA Division I men’s basketball
+## Division I men’s basketball
 
-[Owner guide](ncaam/owner.md) · [Full supplement](ncaam/supplement.md) · [Project prompt](ncaam/run.md)
+[Owner guide](ncaam/owner.md) · [Execution prompt](ncaam/run.md)
 
 ```text
-Follow https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v18/ncaam/owner.md
+Follow https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v18/ncaam/owner.md and https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v18/venue-models.md in full.
 
-Kalshi first. Before training or selection, recover and archive every game at all ten cutoffs for winner, spread and total in 2025–26 validation and 2026–27 testing. Use authorized The Odds API history, alternates and native bid/ask archives. Report exact, earlier, late, missing and pending rows by source. Never substitute another venue or select on test data.
+Resume Division I men’s basketball only in ~/Janus/ncaam/. Keep separate IDs, fits, locks and grades. Include neutral sites, conference tournaments and national postseason. Check active jobs. Apply V57 and refresh features.
 
-Train and predict with the actual signed spread or total and both quoted payouts. For winners use the exact predicate and quoted sides. Reprice each cutoff. Compare price-free, line-only, paired-price, movement and interaction variants chronologically. Show missing training prices.
+Kalshi first. Archive all four venues, every game, ten cutoffs and three markets. Freeze gaps before fitting and refresh before selection. Require exact or latest earlier eligible pairs.
 
-Train on 2020–21 through 2024–25. Use 2025–26 for validation only and 2026–27 for testing only. Keep postseason with its starting season. Fit only on training data. Use chronological out-of-fold predictions only within training. Select models, policies and delegates on validation alone. Freeze all choices before opening eligible test outcomes. Never refit after selection. Report previously seen test games as historical replay only.
+Train 2020–21 through 2024–25 with expanding 2022–24 folds. Train each sportsbook on itself. Add eligible native history to DraftKings for Kalshi and FanDuel for Polymarket US. Audit global Polymarket separately. Compare both books individually and together, native-only, pooled and price-free models.
 
-Resume Division I men only. Keep separate team IDs, fits, locks and grades. Include neutral events, conference tournaments and national postseason. Recover verified work in ~/Janus/ncaam/. Apply V57 verified private S3 archiving, oldest eligible closed work first, targeting 1 TB free. Refresh one entry per feature before research. Keep fast exact local history and qualified lossless Parquet.
+Reprice exact predicates, signed lines and both payouts. Test movement, freshness, interactions and out-of-fold market errors. Include pace, opponent-adjusted efficiency, rotations, travel, rest and venue effects, opponent comparisons and injury ablations.
 
-Cover every official game, all ten cutoffs and four venues. Reprice supported lines. Show gaps, direct calls and fallbacks. Separate on-time calls, reconstructions and verified forward issues.
+Preserve verified work. Attempt 28 methods, tune 25+ distinct sklearn algorithms per spread and total plus five external families. Resume all compatible subsets, stacking and three votes.
 
-Build new basketball features and interactions, including shot quality, rotations, travel, rest and back-to-backs, markets, common and unique opponents and training-only errors. Estimate injury impact, lost and recovered production from cutoff-time replacements, workload, returns, continuity and matchups. Report chronological ablation gains separately for spreads and totals.
+Select each venue and market only on its own 2025–26 quotes. Hold unsupported panels. Freeze before 2026–27 testing. Never refit. Keep historical leaders, validation challengers and verified forward records separate. Beat each venue and target 75% independently for winners, spreads and totals.
 
-Review all five projects. Fit locally within training only. Test all 28 listed methods and tune at least 25 distinct scikit-learn algorithms, counting variants once. Test combinations, recombinations and out-of-fold cross-family ensembles. Publish the complete algorithm leaderboard, failures and contributions. Elect up to 100 diverse delegates per family and market on 2025–26 validation only. Compare popular, equal-family and validation-weighted votes with leaders and markets on identical questions at and across cutoffs. Report turnout and disagreements. Target 75% separately for spreads and totals.
-
-Publish switchable top-five winner, spread and total picks to ncaam.janusforecast.com, GitHub and offline. Give each model a brief feature summary in plain language. Preserve approved Stories by team, matchup, week or slate, season and category. Use Cutback #53 only. Default and reset to Porcelain.
-
-Show progress. Use up to 47 qualified workers solo or 42 or fewer shared. Verify $2.57/hour on ml.c7i.12xlarge. Separate elapsed compute from the $200 guard. Qualify and upload. Return one guarded command. I launch the main. Only launch on explicit request for this run.
+Verify switchable top five, results and failures on ncaam.janusforecast.com, GitHub and offline. Preserve approved Stories, Cutback #53 and Porcelain default/reset. Report every 10–15s. Verify worker and cost limits. Qualify, upload and return one SHA-256-guarded command. I launch unless explicitly delegated for this run.
 ```
 
-## NCAA Division I women’s basketball
+## Division I women’s basketball
 
-[Owner guide](ncaaw/owner.md) · [Full supplement](ncaaw/supplement.md) · [Project prompt](ncaaw/run.md)
+[Owner guide](ncaaw/owner.md) · [Execution prompt](ncaaw/run.md)
 
 ```text
-Follow https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v18/ncaaw/owner.md
+Follow https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v18/ncaaw/owner.md and https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v18/venue-models.md in full.
 
-Kalshi first. Before training or selection, recover and archive every game at all ten cutoffs for winner, spread and total in 2025–26 validation and 2026–27 testing. Use authorized The Odds API history, alternates and native bid/ask archives. Report exact, earlier, late, missing and pending rows by source. Never substitute another venue or select on test data.
+Resume Division I women’s basketball only in ~/Janus/ncaaw/. Keep separate IDs, fits, locks and grades. Include small programs, neutral sites, conference tournaments and national postseason. Check active jobs. Apply V57 and refresh features.
 
-Train and predict with the actual signed spread or total and both quoted payouts. For winners use the exact predicate and quoted sides. Reprice each cutoff. Compare price-free, line-only, paired-price, movement and interaction variants chronologically. Show missing training prices.
+Kalshi first. Archive all four venues, every game, ten cutoffs and three markets. Freeze gaps before fitting and refresh before selection. Require exact or latest earlier eligible pairs.
 
-Train on 2020–21 through 2024–25. Use 2025–26 for validation only and 2026–27 for testing only. Keep postseason with its starting season. Fit only on training data. Use chronological out-of-fold predictions only within training. Select models, policies and delegates on validation alone. Freeze all choices before opening eligible test outcomes. Never refit after selection. Report previously seen test games as historical replay only.
+Train 2020–21 through 2024–25 with expanding 2022–24 folds. Train each sportsbook on itself. Add eligible native history to DraftKings for Kalshi and FanDuel for Polymarket US. Audit global Polymarket separately. Compare both books individually and together, native-only, pooled and price-free models.
 
-Resume Division I women only. Keep separate team IDs, fits, locks and grades. Include small programs, neutral events, conference tournaments and national postseason. Recover verified work in ~/Janus/ncaaw/. Apply V57 verified private S3 archiving, oldest eligible closed work first, targeting 1 TB free. Refresh one entry per feature before research. Keep fast exact local history and qualified lossless Parquet.
+Reprice exact predicates, signed lines and both payouts. Test movement, freshness, interactions and out-of-fold market errors. Include pace, opponent-adjusted efficiency, rotations, travel, rest, sparse coverage and venue effects, opponent comparisons and injury ablations.
 
-Cover every official game, all ten cutoffs and four venues. Reprice supported lines. Show gaps, direct calls and fallbacks. Separate on-time calls, reconstructions and verified forward issues.
+Preserve verified work. Attempt 28 methods, tune 25+ distinct sklearn algorithms per spread and total plus five external families. Resume all compatible subsets, stacking and three votes.
 
-Build new basketball features and interactions, including shot quality, rotations, travel, rest and back-to-backs, markets, common and unique opponents and training-only errors. Estimate injury impact, lost and recovered production from cutoff-time replacements, workload, returns, continuity and matchups. Report chronological ablation gains separately for spreads and totals.
+Select each venue and market only on its own 2025–26 quotes. Hold unsupported panels. Freeze before 2026–27 testing. Never refit. Keep historical leaders, validation challengers and verified forward records separate. Beat each venue and target 75% independently for winners, spreads and totals.
 
-Review all five projects. Fit locally within training only. Test all 28 listed methods and tune at least 25 distinct scikit-learn algorithms, counting variants once. Test combinations, recombinations and out-of-fold cross-family ensembles. Publish the complete algorithm leaderboard, failures and contributions. Elect up to 100 diverse delegates per family and market on 2025–26 validation only. Compare popular, equal-family and validation-weighted votes with leaders and markets on identical questions at and across cutoffs. Report turnout and disagreements. Target 75% separately for spreads and totals.
-
-Publish switchable top-five winner, spread and total picks to ncaaw.janusforecast.com, GitHub and offline. Give each model a brief feature summary in plain language. Preserve approved Stories by team, matchup, week or slate, season and category. Use Cutback #53 only. Default and reset to Porcelain.
-
-Show progress. Use up to 47 qualified workers solo or 42 or fewer shared. Verify $2.57/hour on ml.c7i.12xlarge. Separate elapsed compute from the $200 guard. Qualify and upload. Return one guarded command. I launch the main. Only launch on explicit request for this run.
+Verify switchable top five, results and failures on ncaaw.janusforecast.com, GitHub and offline. Preserve approved Stories, Cutback #53 and Porcelain default/reset. Report every 10–15s. Verify worker and cost limits. Qualify, upload and return one SHA-256-guarded command. I launch unless explicitly delegated for this run.
 ```
