@@ -61,6 +61,12 @@ jobs:
           node tests/fbs_v079_logic.test.cjs
           node tests/fbs_v090_logic.test.cjs
           node tests/fbs_v054_public_view.test.cjs
+          python tests/fbs/test-offline-prerequisites.py
+          python tests/fbs/cache-offline-prerequisites.py --output "${RUNNER_TEMP}/fbs-offline-prerequisites"
+          FBS_TEST_RESOURCE_ROOT="${RUNNER_TEMP}/fbs-offline-prerequisites" node --test tests/fbs/test-model-input-details.cjs tests/fbs/test-source-review.cjs tests/fbs/test-model-inputs-offline.cjs tests/fbs/test-porcelain-theme.cjs
+          node tests/fbs/test-model-mode-isolation.cjs
+          node tests/fbs/test-own-call-counts.cjs
+          node tests/fbs/test-public-timeout-retry.cjs
       - name: Execute twice and verify deterministic evidence page
         run: |
           python -m examples.fbs_contracts --output "${RUNNER_TEMP}/fbs-review"

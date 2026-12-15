@@ -1,0 +1,162 @@
+{
+  "publicDataDigest": "d4771e6e73e18017607ee51a750766e5757329b483fa8ec73f9ea3dc1250fc90",
+  "sourceEdition": "V193",
+  "scope": {
+    "source": "kalshi",
+    "market": "total",
+    "contractDesign": "single_native_binary",
+    "cutoff": "T1H",
+    "track": "season_selected_replay",
+    "basis": "legacy_v16_definition",
+    "sourceEdition": "V193",
+    "publicDataDigest": "d4771e6e73e18017607ee51a750766e5757329b483fa8ec73f9ea3dc1250fc90",
+    "season": 2026
+  },
+  "fixture": {
+    "id": "401874403",
+    "season": 2026,
+    "kickoffUtc": "2026-12-15T22:30:00+00:00"
+  },
+  "models": [
+    {
+      "model": {
+        "publicId": "policy-2eedc4cab7c8",
+        "policyVersion": "policy-version-228d52a586dbd85eae40d39ab65a46e188f3a1be196fd4bf43412f65bdc84a40",
+        "headVersion": "head-version-d5a6afe6a33e131682b6a7dabd60d3d1c5db0177654b28f498ac6f89f52f0dc8",
+        "direction": "ordinary",
+        "market": "total",
+        "source": "kalshi",
+        "contractDesign": "single_native_binary",
+        "cutoff": "T1H",
+        "track": "season_selected_replay",
+        "basis": "legacy_v16_definition"
+      },
+      "call": {
+        "fixtureId": "401874403",
+        "modelId": "policy-2eedc4cab7c8",
+        "market": "total",
+        "track": "preview",
+        "basis": "legacy_v16_definition",
+        "display_state": "preview",
+        "display_label": "Preview · awaiting cutoff",
+        "state": "Preview · awaiting cutoff",
+        "pick": "Under 53.5",
+        "direct": false,
+        "fallback": true,
+        "targetId": "target-cc86d072ffff"
+      }
+    },
+    {
+      "model": {
+        "publicId": "policy-1ca02c70471d",
+        "policyVersion": "policy-version-e83cac34ca60003f2d8a4e72e0bce4a021c108e4ec4b354373f490bcfedef470",
+        "headVersion": "head-version-82f4f27842b7bb7349686fad6adca2527f699d98288e23c8c0b6788343b4a8d9",
+        "direction": "ordinary",
+        "market": "total",
+        "source": "kalshi",
+        "contractDesign": "single_native_binary",
+        "cutoff": "T1H",
+        "track": "season_selected_replay",
+        "basis": "legacy_v16_definition"
+      },
+      "call": {
+        "fixtureId": "401874403",
+        "modelId": "policy-1ca02c70471d",
+        "market": "total",
+        "track": "preview",
+        "basis": "legacy_v16_definition",
+        "display_state": "preview",
+        "display_label": "Preview · awaiting cutoff",
+        "state": "Preview · awaiting cutoff",
+        "pick": "Under 53.5",
+        "direct": false,
+        "fallback": true,
+        "targetId": "target-cc86d072ffff"
+      }
+    },
+    {
+      "model": {
+        "publicId": "policy-9f4ae84d2679",
+        "policyVersion": "policy-version-416571ba0c9101bb0a595ddae35275992412d90e2aedd63f5e6529e60a45644e",
+        "headVersion": "head-version-10d0f677def0099f8d56f5ccbc97305e24791159255e86ae6a2de3fd2d972a03",
+        "direction": "ordinary",
+        "market": "total",
+        "source": "kalshi",
+        "contractDesign": "single_native_binary",
+        "cutoff": "T1H",
+        "track": "season_selected_replay",
+        "basis": "legacy_v16_definition"
+      },
+      "call": {
+        "fixtureId": "401874403",
+        "modelId": "policy-9f4ae84d2679",
+        "market": "total",
+        "track": "preview",
+        "basis": "legacy_v16_definition",
+        "display_state": "preview",
+        "display_label": "Preview · awaiting cutoff",
+        "state": "Preview · awaiting cutoff",
+        "pick": "Under 53.5",
+        "direct": false,
+        "fallback": true,
+        "targetId": "target-cc86d072ffff"
+      }
+    },
+    {
+      "model": {
+        "publicId": "policy-80008b593442",
+        "policyVersion": "policy-version-074bfa0cc0ec9c5e04964cb3216d8fa0a11a118784efbe0c8e988059ba4dd577",
+        "headVersion": "head-version-e539bc63cf9b8311e71227ddc3463bdbe9cab5668add93b09ee1a136156231f4",
+        "direction": "ordinary",
+        "market": "total",
+        "source": "kalshi",
+        "contractDesign": "single_native_binary",
+        "cutoff": "T1H",
+        "track": "season_selected_replay",
+        "basis": "legacy_v16_definition"
+      },
+      "call": {
+        "fixtureId": "401874403",
+        "modelId": "policy-80008b593442",
+        "market": "total",
+        "track": "preview",
+        "basis": "legacy_v16_definition",
+        "display_state": "preview",
+        "display_label": "Preview · awaiting cutoff",
+        "state": "Preview · awaiting cutoff",
+        "pick": "Under 53.5",
+        "direct": true,
+        "fallback": false,
+        "targetId": "target-cc86d072ffff"
+      }
+    },
+    {
+      "model": {
+        "publicId": "policy-8837cca5cf83",
+        "policyVersion": "policy-version-6b4d62e697f510d60ba3ffd4a43cc0fd730167b16bb499faacad33720f924af0",
+        "headVersion": "head-version-3b704e6f3b9a1a3cd5af5337d0b8989985a42d841d2bf72a509229b336715cf1",
+        "direction": "reversed",
+        "market": "total",
+        "source": "kalshi",
+        "contractDesign": "single_native_binary",
+        "cutoff": "T1H",
+        "track": "season_selected_replay",
+        "basis": "legacy_v16_definition"
+      },
+      "call": {
+        "fixtureId": "401874403",
+        "modelId": "policy-8837cca5cf83",
+        "market": "total",
+        "track": "preview",
+        "basis": "legacy_v16_definition",
+        "display_state": "preview",
+        "display_label": "Preview · awaiting cutoff",
+        "state": "Preview · awaiting cutoff",
+        "pick": "Over 53.5",
+        "direct": true,
+        "fallback": false,
+        "targetId": "target-cc86d072ffff"
+      }
+    }
+  ]
+}

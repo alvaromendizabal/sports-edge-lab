@@ -21,6 +21,7 @@ function environment(source) {
     if (!elements.has(id)) elements.set(id, {hidden: false, innerHTML: '', textContent: '', dataset: {}});
     return elements.get(id);
   };
+  get('janus-model-input-details-registry').textContent = source.match(/<script[^>]+id="janus-model-input-details-registry"[^>]*>([\s\S]*?)<\/script>/)[1];
   const buttons = ['five', 'pinned', 'split'].map(mode => ({dataset: {mode}, setAttribute(key, value) { this[key] = value; }}));
   const models = Array.from({length: 5}, (_, index) => Object.freeze({
     publicId: 'example-policy-' + (index + 1), alias: 'Example policy ' + (index + 1),
@@ -44,9 +45,12 @@ function environment(source) {
     CSS: {escape: String}, historyState: {open: true, pin: null}, historyEpoch: 0, historyReturnFocus: null
   };
   vm.createContext(context);
+  const inputDetailsProgram = source.match(/<script data-janus-presentation="model-input-details">([\s\S]*?)<\/script>/)[1];
+  vm.runInContext(inputDetailsProgram, context);
+  context.root.JanusModelInputDetails = context.JanusModelInputDetails;
   const immutable = source.match(/^\s*const immutableKey=q=>[^\n]+/m);
   assert(immutable, 'Expected actual immutable policy key');
-  const functions = ['baseScope', 'currentModels', 'ownCallCounts', 'chosenModel', 'cardPin', 'cardHTML', 'renderModels', 'closeHistory'].map(name => extract(source, name)).join('\n');
+  const functions = ['baseScope', 'currentModels', 'inputDetails', 'inputDetailHTML', 'editionMeta', 'ownCallCounts', 'chosenModel', 'cardPin', 'cardHTML', 'renderModels', 'closeHistory'].map(name => extract(source, name)).join('\n');
   const controls = ['mode', 'pinModel', 'splitModel'].map(name => {
     const line = source.split('\n').find(item => item.trimStart().startsWith('if(d.' + name + ')'));
     assert(line, 'Expected actual control: ' + name);

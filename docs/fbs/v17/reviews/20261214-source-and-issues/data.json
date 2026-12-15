@@ -1,0 +1,4465 @@
+{
+  "schema": "janus.fbs.dated-source-and-issue-review.v1",
+  "datePacific": "2026-12-14",
+  "scope": "Current official schedule census and retained source targets; saved model editions unchanged",
+  "nativeAdmission": "PENDING",
+  "newNativeQualification": false,
+  "modelGradesAssessed": false,
+  "newModelFits": 0,
+  "schedule": {
+    "fixtureIds": 949,
+    "finals": 902,
+    "futureOrBracketSlots": 47,
+    "preservedKickoffRevisions": 28,
+    "january2027Fixtures": 11,
+    "preparedModelCohortFinalsUnchanged": 901
+  },
+  "cellAccounting": {
+    "markets": 3,
+    "cutoffs": 10,
+    "venues": 4,
+    "timingViews": 2,
+    "coreScopeCells": 227760,
+    "finalGamePanelCells": 216480,
+    "futureOrSlotCells": 11280,
+    "secondaryContractCellsOutsideAudit": 18980,
+    "cellsAreNotUniqueGamesOrQuotes": true
+  },
+  "retainedFinalTargetStatusCounts": {
+    "quoted_terms_unproved": 46775,
+    "source_gap": 113420,
+    "later_only": 5119,
+    "selected": 51166
+  },
+  "coveragePanels": [
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T10M",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "quoted_terms_unproved": 838,
+        "source_gap": 63
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "quoted_terms_unproved": 839,
+        "source_gap": 63
+      },
+      "timing_view": "available_at_decision",
+      "venue": "draftkings"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T15M",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "quoted_terms_unproved": 838,
+        "source_gap": 63
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "quoted_terms_unproved": 839,
+        "source_gap": 63
+      },
+      "timing_view": "available_at_decision",
+      "venue": "draftkings"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T1D",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "later_only": 18,
+        "quoted_terms_unproved": 820,
+        "source_gap": 63
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "later_only": 18,
+        "quoted_terms_unproved": 821,
+        "source_gap": 63
+      },
+      "timing_view": "available_at_decision",
+      "venue": "draftkings"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T1H",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "later_only": 4,
+        "quoted_terms_unproved": 834,
+        "source_gap": 63
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "later_only": 4,
+        "quoted_terms_unproved": 835,
+        "source_gap": 63
+      },
+      "timing_view": "available_at_decision",
+      "venue": "draftkings"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T2D",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "later_only": 160,
+        "quoted_terms_unproved": 678,
+        "source_gap": 63
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "later_only": 160,
+        "quoted_terms_unproved": 679,
+        "source_gap": 63
+      },
+      "timing_view": "available_at_decision",
+      "venue": "draftkings"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T2H",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "later_only": 5,
+        "quoted_terms_unproved": 833,
+        "source_gap": 63
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "later_only": 5,
+        "quoted_terms_unproved": 834,
+        "source_gap": 63
+      },
+      "timing_view": "available_at_decision",
+      "venue": "draftkings"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T30M",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "later_only": 4,
+        "quoted_terms_unproved": 834,
+        "source_gap": 63
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "later_only": 4,
+        "quoted_terms_unproved": 835,
+        "source_gap": 63
+      },
+      "timing_view": "available_at_decision",
+      "venue": "draftkings"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T45M",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "later_only": 4,
+        "quoted_terms_unproved": 834,
+        "source_gap": 63
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "later_only": 4,
+        "quoted_terms_unproved": 835,
+        "source_gap": 63
+      },
+      "timing_view": "available_at_decision",
+      "venue": "draftkings"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T5D",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "later_only": 559,
+        "quoted_terms_unproved": 279,
+        "source_gap": 63
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "later_only": 559,
+        "quoted_terms_unproved": 280,
+        "source_gap": 63
+      },
+      "timing_view": "available_at_decision",
+      "venue": "draftkings"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T5M",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "quoted_terms_unproved": 838,
+        "source_gap": 63
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "quoted_terms_unproved": 839,
+        "source_gap": 63
+      },
+      "timing_view": "available_at_decision",
+      "venue": "draftkings"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T10M",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "quoted_terms_unproved": 838,
+        "source_gap": 63
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "quoted_terms_unproved": 839,
+        "source_gap": 63
+      },
+      "timing_view": "available_at_decision",
+      "venue": "draftkings"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T15M",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "quoted_terms_unproved": 838,
+        "source_gap": 63
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "quoted_terms_unproved": 839,
+        "source_gap": 63
+      },
+      "timing_view": "available_at_decision",
+      "venue": "draftkings"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T1D",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "later_only": 18,
+        "quoted_terms_unproved": 820,
+        "source_gap": 63
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "later_only": 18,
+        "quoted_terms_unproved": 821,
+        "source_gap": 63
+      },
+      "timing_view": "available_at_decision",
+      "venue": "draftkings"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T1H",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "later_only": 4,
+        "quoted_terms_unproved": 834,
+        "source_gap": 63
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "later_only": 4,
+        "quoted_terms_unproved": 835,
+        "source_gap": 63
+      },
+      "timing_view": "available_at_decision",
+      "venue": "draftkings"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T2D",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "later_only": 160,
+        "quoted_terms_unproved": 678,
+        "source_gap": 63
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "later_only": 160,
+        "quoted_terms_unproved": 679,
+        "source_gap": 63
+      },
+      "timing_view": "available_at_decision",
+      "venue": "draftkings"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T2H",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "later_only": 5,
+        "quoted_terms_unproved": 833,
+        "source_gap": 63
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "later_only": 5,
+        "quoted_terms_unproved": 834,
+        "source_gap": 63
+      },
+      "timing_view": "available_at_decision",
+      "venue": "draftkings"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T30M",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "later_only": 4,
+        "quoted_terms_unproved": 834,
+        "source_gap": 63
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "later_only": 4,
+        "quoted_terms_unproved": 835,
+        "source_gap": 63
+      },
+      "timing_view": "available_at_decision",
+      "venue": "draftkings"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T45M",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "later_only": 4,
+        "quoted_terms_unproved": 834,
+        "source_gap": 63
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "later_only": 4,
+        "quoted_terms_unproved": 835,
+        "source_gap": 63
+      },
+      "timing_view": "available_at_decision",
+      "venue": "draftkings"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T5D",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "later_only": 559,
+        "quoted_terms_unproved": 279,
+        "source_gap": 63
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "later_only": 559,
+        "quoted_terms_unproved": 280,
+        "source_gap": 63
+      },
+      "timing_view": "available_at_decision",
+      "venue": "draftkings"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T5M",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "quoted_terms_unproved": 838,
+        "source_gap": 63
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "quoted_terms_unproved": 839,
+        "source_gap": 63
+      },
+      "timing_view": "available_at_decision",
+      "venue": "draftkings"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T10M",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "later_only": 4,
+        "quoted_terms_unproved": 769,
+        "source_gap": 128
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "later_only": 4,
+        "quoted_terms_unproved": 770,
+        "source_gap": 128
+      },
+      "timing_view": "available_at_decision",
+      "venue": "draftkings"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T15M",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "later_only": 4,
+        "quoted_terms_unproved": 769,
+        "source_gap": 128
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "later_only": 4,
+        "quoted_terms_unproved": 770,
+        "source_gap": 128
+      },
+      "timing_view": "available_at_decision",
+      "venue": "draftkings"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T1D",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "later_only": 20,
+        "quoted_terms_unproved": 753,
+        "source_gap": 128
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "later_only": 20,
+        "quoted_terms_unproved": 754,
+        "source_gap": 128
+      },
+      "timing_view": "available_at_decision",
+      "venue": "draftkings"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T1H",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "later_only": 8,
+        "quoted_terms_unproved": 765,
+        "source_gap": 128
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "later_only": 8,
+        "quoted_terms_unproved": 766,
+        "source_gap": 128
+      },
+      "timing_view": "available_at_decision",
+      "venue": "draftkings"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T2D",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "later_only": 137,
+        "quoted_terms_unproved": 636,
+        "source_gap": 128
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "later_only": 137,
+        "quoted_terms_unproved": 637,
+        "source_gap": 128
+      },
+      "timing_view": "available_at_decision",
+      "venue": "draftkings"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T2H",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "later_only": 9,
+        "quoted_terms_unproved": 764,
+        "source_gap": 128
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "later_only": 9,
+        "quoted_terms_unproved": 765,
+        "source_gap": 128
+      },
+      "timing_view": "available_at_decision",
+      "venue": "draftkings"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T30M",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "later_only": 8,
+        "quoted_terms_unproved": 765,
+        "source_gap": 128
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "later_only": 8,
+        "quoted_terms_unproved": 766,
+        "source_gap": 128
+      },
+      "timing_view": "available_at_decision",
+      "venue": "draftkings"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T45M",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "later_only": 8,
+        "quoted_terms_unproved": 765,
+        "source_gap": 128
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "later_only": 8,
+        "quoted_terms_unproved": 766,
+        "source_gap": 128
+      },
+      "timing_view": "available_at_decision",
+      "venue": "draftkings"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T5D",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "later_only": 515,
+        "quoted_terms_unproved": 258,
+        "source_gap": 128
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "later_only": 515,
+        "quoted_terms_unproved": 259,
+        "source_gap": 128
+      },
+      "timing_view": "available_at_decision",
+      "venue": "draftkings"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T5M",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "later_only": 4,
+        "quoted_terms_unproved": 769,
+        "source_gap": 128
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "later_only": 4,
+        "quoted_terms_unproved": 770,
+        "source_gap": 128
+      },
+      "timing_view": "available_at_decision",
+      "venue": "draftkings"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T10M",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "available_at_decision",
+      "venue": "fanduel"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T15M",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "available_at_decision",
+      "venue": "fanduel"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T1D",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "available_at_decision",
+      "venue": "fanduel"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T1H",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "available_at_decision",
+      "venue": "fanduel"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T2D",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "available_at_decision",
+      "venue": "fanduel"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T2H",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "available_at_decision",
+      "venue": "fanduel"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T30M",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "available_at_decision",
+      "venue": "fanduel"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T45M",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "available_at_decision",
+      "venue": "fanduel"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T5D",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "available_at_decision",
+      "venue": "fanduel"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T5M",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "available_at_decision",
+      "venue": "fanduel"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T10M",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "available_at_decision",
+      "venue": "fanduel"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T15M",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "available_at_decision",
+      "venue": "fanduel"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T1D",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "available_at_decision",
+      "venue": "fanduel"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T1H",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "available_at_decision",
+      "venue": "fanduel"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T2D",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "available_at_decision",
+      "venue": "fanduel"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T2H",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "available_at_decision",
+      "venue": "fanduel"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T30M",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "available_at_decision",
+      "venue": "fanduel"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T45M",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "available_at_decision",
+      "venue": "fanduel"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T5D",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "available_at_decision",
+      "venue": "fanduel"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T5M",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "available_at_decision",
+      "venue": "fanduel"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T10M",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "available_at_decision",
+      "venue": "fanduel"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T15M",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "available_at_decision",
+      "venue": "fanduel"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T1D",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "available_at_decision",
+      "venue": "fanduel"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T1H",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "available_at_decision",
+      "venue": "fanduel"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T2D",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "available_at_decision",
+      "venue": "fanduel"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T2H",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "available_at_decision",
+      "venue": "fanduel"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T30M",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "available_at_decision",
+      "venue": "fanduel"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T45M",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "available_at_decision",
+      "venue": "fanduel"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T5D",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "available_at_decision",
+      "venue": "fanduel"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T5M",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "available_at_decision",
+      "venue": "fanduel"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T10M",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "selected": 901
+      },
+      "retained_selected_targets": 901,
+      "source_gap_count": 1,
+      "status_counts": {
+        "selected": 901,
+        "source_gap": 1
+      },
+      "timing_view": "available_at_decision",
+      "venue": "kalshi"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T15M",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "selected": 901
+      },
+      "retained_selected_targets": 901,
+      "source_gap_count": 1,
+      "status_counts": {
+        "selected": 901,
+        "source_gap": 1
+      },
+      "timing_view": "available_at_decision",
+      "venue": "kalshi"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T1D",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "selected": 901
+      },
+      "retained_selected_targets": 901,
+      "source_gap_count": 1,
+      "status_counts": {
+        "selected": 901,
+        "source_gap": 1
+      },
+      "timing_view": "available_at_decision",
+      "venue": "kalshi"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T1H",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "selected": 901
+      },
+      "retained_selected_targets": 901,
+      "source_gap_count": 1,
+      "status_counts": {
+        "selected": 901,
+        "source_gap": 1
+      },
+      "timing_view": "available_at_decision",
+      "venue": "kalshi"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T2D",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "later_only": 331,
+        "selected": 570
+      },
+      "retained_selected_targets": 570,
+      "source_gap_count": 332,
+      "status_counts": {
+        "later_only": 331,
+        "selected": 570,
+        "source_gap": 1
+      },
+      "timing_view": "available_at_decision",
+      "venue": "kalshi"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T2H",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "selected": 901
+      },
+      "retained_selected_targets": 901,
+      "source_gap_count": 1,
+      "status_counts": {
+        "selected": 901,
+        "source_gap": 1
+      },
+      "timing_view": "available_at_decision",
+      "venue": "kalshi"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T30M",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "selected": 901
+      },
+      "retained_selected_targets": 901,
+      "source_gap_count": 1,
+      "status_counts": {
+        "selected": 901,
+        "source_gap": 1
+      },
+      "timing_view": "available_at_decision",
+      "venue": "kalshi"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T45M",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "selected": 901
+      },
+      "retained_selected_targets": 901,
+      "source_gap_count": 1,
+      "status_counts": {
+        "selected": 901,
+        "source_gap": 1
+      },
+      "timing_view": "available_at_decision",
+      "venue": "kalshi"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T5D",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "later_only": 336,
+        "selected": 565
+      },
+      "retained_selected_targets": 565,
+      "source_gap_count": 337,
+      "status_counts": {
+        "later_only": 336,
+        "selected": 565,
+        "source_gap": 1
+      },
+      "timing_view": "available_at_decision",
+      "venue": "kalshi"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T5M",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "selected": 901
+      },
+      "retained_selected_targets": 901,
+      "source_gap_count": 1,
+      "status_counts": {
+        "selected": 901,
+        "source_gap": 1
+      },
+      "timing_view": "available_at_decision",
+      "venue": "kalshi"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T10M",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "selected": 901
+      },
+      "retained_selected_targets": 901,
+      "source_gap_count": 1,
+      "status_counts": {
+        "selected": 901,
+        "source_gap": 1
+      },
+      "timing_view": "available_at_decision",
+      "venue": "kalshi"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T15M",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "selected": 901
+      },
+      "retained_selected_targets": 901,
+      "source_gap_count": 1,
+      "status_counts": {
+        "selected": 901,
+        "source_gap": 1
+      },
+      "timing_view": "available_at_decision",
+      "venue": "kalshi"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T1D",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "selected": 901
+      },
+      "retained_selected_targets": 901,
+      "source_gap_count": 1,
+      "status_counts": {
+        "selected": 901,
+        "source_gap": 1
+      },
+      "timing_view": "available_at_decision",
+      "venue": "kalshi"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T1H",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "selected": 901
+      },
+      "retained_selected_targets": 901,
+      "source_gap_count": 1,
+      "status_counts": {
+        "selected": 901,
+        "source_gap": 1
+      },
+      "timing_view": "available_at_decision",
+      "venue": "kalshi"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T2D",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "later_only": 232,
+        "selected": 669
+      },
+      "retained_selected_targets": 669,
+      "source_gap_count": 233,
+      "status_counts": {
+        "later_only": 232,
+        "selected": 669,
+        "source_gap": 1
+      },
+      "timing_view": "available_at_decision",
+      "venue": "kalshi"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T2H",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "selected": 901
+      },
+      "retained_selected_targets": 901,
+      "source_gap_count": 1,
+      "status_counts": {
+        "selected": 901,
+        "source_gap": 1
+      },
+      "timing_view": "available_at_decision",
+      "venue": "kalshi"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T30M",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "selected": 901
+      },
+      "retained_selected_targets": 901,
+      "source_gap_count": 1,
+      "status_counts": {
+        "selected": 901,
+        "source_gap": 1
+      },
+      "timing_view": "available_at_decision",
+      "venue": "kalshi"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T45M",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "selected": 901
+      },
+      "retained_selected_targets": 901,
+      "source_gap_count": 1,
+      "status_counts": {
+        "selected": 901,
+        "source_gap": 1
+      },
+      "timing_view": "available_at_decision",
+      "venue": "kalshi"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T5D",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "later_only": 236,
+        "selected": 665
+      },
+      "retained_selected_targets": 665,
+      "source_gap_count": 237,
+      "status_counts": {
+        "later_only": 236,
+        "selected": 665,
+        "source_gap": 1
+      },
+      "timing_view": "available_at_decision",
+      "venue": "kalshi"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T5M",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "selected": 901
+      },
+      "retained_selected_targets": 901,
+      "source_gap_count": 1,
+      "status_counts": {
+        "selected": 901,
+        "source_gap": 1
+      },
+      "timing_view": "available_at_decision",
+      "venue": "kalshi"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T10M",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "later_only": 2,
+        "selected": 899
+      },
+      "retained_selected_targets": 899,
+      "source_gap_count": 3,
+      "status_counts": {
+        "later_only": 2,
+        "selected": 899,
+        "source_gap": 1
+      },
+      "timing_view": "available_at_decision",
+      "venue": "kalshi"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T15M",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "later_only": 2,
+        "selected": 899
+      },
+      "retained_selected_targets": 899,
+      "source_gap_count": 3,
+      "status_counts": {
+        "later_only": 2,
+        "selected": 899,
+        "source_gap": 1
+      },
+      "timing_view": "available_at_decision",
+      "venue": "kalshi"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T1D",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "later_only": 15,
+        "selected": 886
+      },
+      "retained_selected_targets": 886,
+      "source_gap_count": 16,
+      "status_counts": {
+        "later_only": 15,
+        "selected": 886,
+        "source_gap": 1
+      },
+      "timing_view": "available_at_decision",
+      "venue": "kalshi"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T1H",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "later_only": 10,
+        "selected": 891
+      },
+      "retained_selected_targets": 891,
+      "source_gap_count": 11,
+      "status_counts": {
+        "later_only": 10,
+        "selected": 891,
+        "source_gap": 1
+      },
+      "timing_view": "available_at_decision",
+      "venue": "kalshi"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T2D",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "later_only": 845,
+        "selected": 56
+      },
+      "retained_selected_targets": 56,
+      "source_gap_count": 846,
+      "status_counts": {
+        "later_only": 845,
+        "selected": 56,
+        "source_gap": 1
+      },
+      "timing_view": "available_at_decision",
+      "venue": "kalshi"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T2H",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "later_only": 13,
+        "selected": 888
+      },
+      "retained_selected_targets": 888,
+      "source_gap_count": 14,
+      "status_counts": {
+        "later_only": 13,
+        "selected": 888,
+        "source_gap": 1
+      },
+      "timing_view": "available_at_decision",
+      "venue": "kalshi"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T30M",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "later_only": 10,
+        "selected": 891
+      },
+      "retained_selected_targets": 891,
+      "source_gap_count": 11,
+      "status_counts": {
+        "later_only": 10,
+        "selected": 891,
+        "source_gap": 1
+      },
+      "timing_view": "available_at_decision",
+      "venue": "kalshi"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T45M",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "later_only": 10,
+        "selected": 891
+      },
+      "retained_selected_targets": 891,
+      "source_gap_count": 11,
+      "status_counts": {
+        "later_only": 10,
+        "selected": 891,
+        "source_gap": 1
+      },
+      "timing_view": "available_at_decision",
+      "venue": "kalshi"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T5D",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "later_only": 852,
+        "selected": 49
+      },
+      "retained_selected_targets": 49,
+      "source_gap_count": 853,
+      "status_counts": {
+        "later_only": 852,
+        "selected": 49,
+        "source_gap": 1
+      },
+      "timing_view": "available_at_decision",
+      "venue": "kalshi"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T5M",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "selected": 901
+      },
+      "retained_selected_targets": 901,
+      "source_gap_count": 1,
+      "status_counts": {
+        "selected": 901,
+        "source_gap": 1
+      },
+      "timing_view": "available_at_decision",
+      "venue": "kalshi"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T10M",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "available_at_decision",
+      "venue": "polymarket_us"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T15M",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "available_at_decision",
+      "venue": "polymarket_us"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T1D",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "available_at_decision",
+      "venue": "polymarket_us"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T1H",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "available_at_decision",
+      "venue": "polymarket_us"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T2D",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "available_at_decision",
+      "venue": "polymarket_us"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T2H",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "available_at_decision",
+      "venue": "polymarket_us"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T30M",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "available_at_decision",
+      "venue": "polymarket_us"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T45M",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "available_at_decision",
+      "venue": "polymarket_us"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T5D",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "available_at_decision",
+      "venue": "polymarket_us"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T5M",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "available_at_decision",
+      "venue": "polymarket_us"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T10M",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "available_at_decision",
+      "venue": "polymarket_us"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T15M",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "available_at_decision",
+      "venue": "polymarket_us"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T1D",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "available_at_decision",
+      "venue": "polymarket_us"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T1H",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "available_at_decision",
+      "venue": "polymarket_us"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T2D",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "available_at_decision",
+      "venue": "polymarket_us"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T2H",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "available_at_decision",
+      "venue": "polymarket_us"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T30M",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "available_at_decision",
+      "venue": "polymarket_us"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T45M",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "available_at_decision",
+      "venue": "polymarket_us"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T5D",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "available_at_decision",
+      "venue": "polymarket_us"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T5M",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "available_at_decision",
+      "venue": "polymarket_us"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T10M",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "available_at_decision",
+      "venue": "polymarket_us"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T15M",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "available_at_decision",
+      "venue": "polymarket_us"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T1D",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "available_at_decision",
+      "venue": "polymarket_us"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T1H",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "available_at_decision",
+      "venue": "polymarket_us"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T2D",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "available_at_decision",
+      "venue": "polymarket_us"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T2H",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "available_at_decision",
+      "venue": "polymarket_us"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T30M",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "available_at_decision",
+      "venue": "polymarket_us"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T45M",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "available_at_decision",
+      "venue": "polymarket_us"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T5D",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "available_at_decision",
+      "venue": "polymarket_us"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T5M",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "available_at_decision",
+      "venue": "polymarket_us"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T10M",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "quoted_terms_unproved": 838,
+        "source_gap": 63
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "quoted_terms_unproved": 839,
+        "source_gap": 63
+      },
+      "timing_view": "closest_observation",
+      "venue": "draftkings"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T15M",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "quoted_terms_unproved": 838,
+        "source_gap": 63
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "quoted_terms_unproved": 839,
+        "source_gap": 63
+      },
+      "timing_view": "closest_observation",
+      "venue": "draftkings"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T1D",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "quoted_terms_unproved": 838,
+        "source_gap": 63
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "quoted_terms_unproved": 839,
+        "source_gap": 63
+      },
+      "timing_view": "closest_observation",
+      "venue": "draftkings"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T1H",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "quoted_terms_unproved": 838,
+        "source_gap": 63
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "quoted_terms_unproved": 839,
+        "source_gap": 63
+      },
+      "timing_view": "closest_observation",
+      "venue": "draftkings"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T2D",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "quoted_terms_unproved": 838,
+        "source_gap": 63
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "quoted_terms_unproved": 839,
+        "source_gap": 63
+      },
+      "timing_view": "closest_observation",
+      "venue": "draftkings"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T2H",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "quoted_terms_unproved": 838,
+        "source_gap": 63
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "quoted_terms_unproved": 839,
+        "source_gap": 63
+      },
+      "timing_view": "closest_observation",
+      "venue": "draftkings"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T30M",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "quoted_terms_unproved": 838,
+        "source_gap": 63
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "quoted_terms_unproved": 839,
+        "source_gap": 63
+      },
+      "timing_view": "closest_observation",
+      "venue": "draftkings"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T45M",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "quoted_terms_unproved": 838,
+        "source_gap": 63
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "quoted_terms_unproved": 839,
+        "source_gap": 63
+      },
+      "timing_view": "closest_observation",
+      "venue": "draftkings"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T5D",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "quoted_terms_unproved": 838,
+        "source_gap": 63
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "quoted_terms_unproved": 839,
+        "source_gap": 63
+      },
+      "timing_view": "closest_observation",
+      "venue": "draftkings"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T5M",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "quoted_terms_unproved": 838,
+        "source_gap": 63
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "quoted_terms_unproved": 839,
+        "source_gap": 63
+      },
+      "timing_view": "closest_observation",
+      "venue": "draftkings"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T10M",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "quoted_terms_unproved": 838,
+        "source_gap": 63
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "quoted_terms_unproved": 839,
+        "source_gap": 63
+      },
+      "timing_view": "closest_observation",
+      "venue": "draftkings"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T15M",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "quoted_terms_unproved": 838,
+        "source_gap": 63
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "quoted_terms_unproved": 839,
+        "source_gap": 63
+      },
+      "timing_view": "closest_observation",
+      "venue": "draftkings"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T1D",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "quoted_terms_unproved": 838,
+        "source_gap": 63
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "quoted_terms_unproved": 839,
+        "source_gap": 63
+      },
+      "timing_view": "closest_observation",
+      "venue": "draftkings"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T1H",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "quoted_terms_unproved": 838,
+        "source_gap": 63
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "quoted_terms_unproved": 839,
+        "source_gap": 63
+      },
+      "timing_view": "closest_observation",
+      "venue": "draftkings"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T2D",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "quoted_terms_unproved": 838,
+        "source_gap": 63
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "quoted_terms_unproved": 839,
+        "source_gap": 63
+      },
+      "timing_view": "closest_observation",
+      "venue": "draftkings"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T2H",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "quoted_terms_unproved": 838,
+        "source_gap": 63
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "quoted_terms_unproved": 839,
+        "source_gap": 63
+      },
+      "timing_view": "closest_observation",
+      "venue": "draftkings"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T30M",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "quoted_terms_unproved": 838,
+        "source_gap": 63
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "quoted_terms_unproved": 839,
+        "source_gap": 63
+      },
+      "timing_view": "closest_observation",
+      "venue": "draftkings"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T45M",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "quoted_terms_unproved": 838,
+        "source_gap": 63
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "quoted_terms_unproved": 839,
+        "source_gap": 63
+      },
+      "timing_view": "closest_observation",
+      "venue": "draftkings"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T5D",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "quoted_terms_unproved": 838,
+        "source_gap": 63
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "quoted_terms_unproved": 839,
+        "source_gap": 63
+      },
+      "timing_view": "closest_observation",
+      "venue": "draftkings"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T5M",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "quoted_terms_unproved": 838,
+        "source_gap": 63
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "quoted_terms_unproved": 839,
+        "source_gap": 63
+      },
+      "timing_view": "closest_observation",
+      "venue": "draftkings"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T10M",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "quoted_terms_unproved": 769,
+        "source_gap": 132
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "quoted_terms_unproved": 770,
+        "source_gap": 132
+      },
+      "timing_view": "closest_observation",
+      "venue": "draftkings"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T15M",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "quoted_terms_unproved": 769,
+        "source_gap": 132
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "quoted_terms_unproved": 770,
+        "source_gap": 132
+      },
+      "timing_view": "closest_observation",
+      "venue": "draftkings"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T1D",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "quoted_terms_unproved": 769,
+        "source_gap": 132
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "quoted_terms_unproved": 770,
+        "source_gap": 132
+      },
+      "timing_view": "closest_observation",
+      "venue": "draftkings"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T1H",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "quoted_terms_unproved": 769,
+        "source_gap": 132
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "quoted_terms_unproved": 770,
+        "source_gap": 132
+      },
+      "timing_view": "closest_observation",
+      "venue": "draftkings"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T2D",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "quoted_terms_unproved": 769,
+        "source_gap": 132
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "quoted_terms_unproved": 770,
+        "source_gap": 132
+      },
+      "timing_view": "closest_observation",
+      "venue": "draftkings"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T2H",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "quoted_terms_unproved": 769,
+        "source_gap": 132
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "quoted_terms_unproved": 770,
+        "source_gap": 132
+      },
+      "timing_view": "closest_observation",
+      "venue": "draftkings"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T30M",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "quoted_terms_unproved": 769,
+        "source_gap": 132
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "quoted_terms_unproved": 770,
+        "source_gap": 132
+      },
+      "timing_view": "closest_observation",
+      "venue": "draftkings"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T45M",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "quoted_terms_unproved": 769,
+        "source_gap": 132
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "quoted_terms_unproved": 770,
+        "source_gap": 132
+      },
+      "timing_view": "closest_observation",
+      "venue": "draftkings"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T5D",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "quoted_terms_unproved": 769,
+        "source_gap": 132
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "quoted_terms_unproved": 770,
+        "source_gap": 132
+      },
+      "timing_view": "closest_observation",
+      "venue": "draftkings"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T5M",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "quoted_terms_unproved": 769,
+        "source_gap": 132
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "quoted_terms_unproved": 770,
+        "source_gap": 132
+      },
+      "timing_view": "closest_observation",
+      "venue": "draftkings"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T10M",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "closest_observation",
+      "venue": "fanduel"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T15M",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "closest_observation",
+      "venue": "fanduel"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T1D",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "closest_observation",
+      "venue": "fanduel"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T1H",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "closest_observation",
+      "venue": "fanduel"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T2D",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "closest_observation",
+      "venue": "fanduel"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T2H",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "closest_observation",
+      "venue": "fanduel"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T30M",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "closest_observation",
+      "venue": "fanduel"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T45M",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "closest_observation",
+      "venue": "fanduel"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T5D",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "closest_observation",
+      "venue": "fanduel"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T5M",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "closest_observation",
+      "venue": "fanduel"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T10M",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "closest_observation",
+      "venue": "fanduel"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T15M",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "closest_observation",
+      "venue": "fanduel"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T1D",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "closest_observation",
+      "venue": "fanduel"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T1H",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "closest_observation",
+      "venue": "fanduel"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T2D",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "closest_observation",
+      "venue": "fanduel"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T2H",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "closest_observation",
+      "venue": "fanduel"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T30M",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "closest_observation",
+      "venue": "fanduel"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T45M",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "closest_observation",
+      "venue": "fanduel"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T5D",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "closest_observation",
+      "venue": "fanduel"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T5M",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "closest_observation",
+      "venue": "fanduel"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T10M",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "closest_observation",
+      "venue": "fanduel"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T15M",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "closest_observation",
+      "venue": "fanduel"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T1D",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "closest_observation",
+      "venue": "fanduel"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T1H",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "closest_observation",
+      "venue": "fanduel"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T2D",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "closest_observation",
+      "venue": "fanduel"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T2H",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "closest_observation",
+      "venue": "fanduel"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T30M",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "closest_observation",
+      "venue": "fanduel"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T45M",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "closest_observation",
+      "venue": "fanduel"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T5D",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "closest_observation",
+      "venue": "fanduel"
+    },
+    {
+      "contract_design": "sportsbook_two_way",
+      "cutoff": "T5M",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "closest_observation",
+      "venue": "fanduel"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T10M",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "selected": 901
+      },
+      "retained_selected_targets": 901,
+      "source_gap_count": 1,
+      "status_counts": {
+        "selected": 901,
+        "source_gap": 1
+      },
+      "timing_view": "closest_observation",
+      "venue": "kalshi"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T15M",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "selected": 901
+      },
+      "retained_selected_targets": 901,
+      "source_gap_count": 1,
+      "status_counts": {
+        "selected": 901,
+        "source_gap": 1
+      },
+      "timing_view": "closest_observation",
+      "venue": "kalshi"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T1D",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "selected": 901
+      },
+      "retained_selected_targets": 901,
+      "source_gap_count": 1,
+      "status_counts": {
+        "selected": 901,
+        "source_gap": 1
+      },
+      "timing_view": "closest_observation",
+      "venue": "kalshi"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T1H",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "selected": 901
+      },
+      "retained_selected_targets": 901,
+      "source_gap_count": 1,
+      "status_counts": {
+        "selected": 901,
+        "source_gap": 1
+      },
+      "timing_view": "closest_observation",
+      "venue": "kalshi"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T2D",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "selected": 901
+      },
+      "retained_selected_targets": 901,
+      "source_gap_count": 1,
+      "status_counts": {
+        "selected": 901,
+        "source_gap": 1
+      },
+      "timing_view": "closest_observation",
+      "venue": "kalshi"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T2H",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "selected": 901
+      },
+      "retained_selected_targets": 901,
+      "source_gap_count": 1,
+      "status_counts": {
+        "selected": 901,
+        "source_gap": 1
+      },
+      "timing_view": "closest_observation",
+      "venue": "kalshi"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T30M",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "selected": 901
+      },
+      "retained_selected_targets": 901,
+      "source_gap_count": 1,
+      "status_counts": {
+        "selected": 901,
+        "source_gap": 1
+      },
+      "timing_view": "closest_observation",
+      "venue": "kalshi"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T45M",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "selected": 901
+      },
+      "retained_selected_targets": 901,
+      "source_gap_count": 1,
+      "status_counts": {
+        "selected": 901,
+        "source_gap": 1
+      },
+      "timing_view": "closest_observation",
+      "venue": "kalshi"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T5D",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "selected": 901
+      },
+      "retained_selected_targets": 901,
+      "source_gap_count": 1,
+      "status_counts": {
+        "selected": 901,
+        "source_gap": 1
+      },
+      "timing_view": "closest_observation",
+      "venue": "kalshi"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T5M",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "selected": 901
+      },
+      "retained_selected_targets": 901,
+      "source_gap_count": 1,
+      "status_counts": {
+        "selected": 901,
+        "source_gap": 1
+      },
+      "timing_view": "closest_observation",
+      "venue": "kalshi"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T10M",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "selected": 901
+      },
+      "retained_selected_targets": 901,
+      "source_gap_count": 1,
+      "status_counts": {
+        "selected": 901,
+        "source_gap": 1
+      },
+      "timing_view": "closest_observation",
+      "venue": "kalshi"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T15M",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "selected": 901
+      },
+      "retained_selected_targets": 901,
+      "source_gap_count": 1,
+      "status_counts": {
+        "selected": 901,
+        "source_gap": 1
+      },
+      "timing_view": "closest_observation",
+      "venue": "kalshi"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T1D",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "selected": 901
+      },
+      "retained_selected_targets": 901,
+      "source_gap_count": 1,
+      "status_counts": {
+        "selected": 901,
+        "source_gap": 1
+      },
+      "timing_view": "closest_observation",
+      "venue": "kalshi"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T1H",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "selected": 901
+      },
+      "retained_selected_targets": 901,
+      "source_gap_count": 1,
+      "status_counts": {
+        "selected": 901,
+        "source_gap": 1
+      },
+      "timing_view": "closest_observation",
+      "venue": "kalshi"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T2D",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "selected": 901
+      },
+      "retained_selected_targets": 901,
+      "source_gap_count": 1,
+      "status_counts": {
+        "selected": 901,
+        "source_gap": 1
+      },
+      "timing_view": "closest_observation",
+      "venue": "kalshi"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T2H",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "selected": 901
+      },
+      "retained_selected_targets": 901,
+      "source_gap_count": 1,
+      "status_counts": {
+        "selected": 901,
+        "source_gap": 1
+      },
+      "timing_view": "closest_observation",
+      "venue": "kalshi"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T30M",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "selected": 901
+      },
+      "retained_selected_targets": 901,
+      "source_gap_count": 1,
+      "status_counts": {
+        "selected": 901,
+        "source_gap": 1
+      },
+      "timing_view": "closest_observation",
+      "venue": "kalshi"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T45M",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "selected": 901
+      },
+      "retained_selected_targets": 901,
+      "source_gap_count": 1,
+      "status_counts": {
+        "selected": 901,
+        "source_gap": 1
+      },
+      "timing_view": "closest_observation",
+      "venue": "kalshi"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T5D",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "selected": 901
+      },
+      "retained_selected_targets": 901,
+      "source_gap_count": 1,
+      "status_counts": {
+        "selected": 901,
+        "source_gap": 1
+      },
+      "timing_view": "closest_observation",
+      "venue": "kalshi"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T5M",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "selected": 901
+      },
+      "retained_selected_targets": 901,
+      "source_gap_count": 1,
+      "status_counts": {
+        "selected": 901,
+        "source_gap": 1
+      },
+      "timing_view": "closest_observation",
+      "venue": "kalshi"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T10M",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "selected": 901
+      },
+      "retained_selected_targets": 901,
+      "source_gap_count": 1,
+      "status_counts": {
+        "selected": 901,
+        "source_gap": 1
+      },
+      "timing_view": "closest_observation",
+      "venue": "kalshi"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T15M",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "selected": 901
+      },
+      "retained_selected_targets": 901,
+      "source_gap_count": 1,
+      "status_counts": {
+        "selected": 901,
+        "source_gap": 1
+      },
+      "timing_view": "closest_observation",
+      "venue": "kalshi"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T1D",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "selected": 901
+      },
+      "retained_selected_targets": 901,
+      "source_gap_count": 1,
+      "status_counts": {
+        "selected": 901,
+        "source_gap": 1
+      },
+      "timing_view": "closest_observation",
+      "venue": "kalshi"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T1H",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "selected": 901
+      },
+      "retained_selected_targets": 901,
+      "source_gap_count": 1,
+      "status_counts": {
+        "selected": 901,
+        "source_gap": 1
+      },
+      "timing_view": "closest_observation",
+      "venue": "kalshi"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T2D",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "selected": 901
+      },
+      "retained_selected_targets": 901,
+      "source_gap_count": 1,
+      "status_counts": {
+        "selected": 901,
+        "source_gap": 1
+      },
+      "timing_view": "closest_observation",
+      "venue": "kalshi"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T2H",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "selected": 901
+      },
+      "retained_selected_targets": 901,
+      "source_gap_count": 1,
+      "status_counts": {
+        "selected": 901,
+        "source_gap": 1
+      },
+      "timing_view": "closest_observation",
+      "venue": "kalshi"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T30M",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "selected": 901
+      },
+      "retained_selected_targets": 901,
+      "source_gap_count": 1,
+      "status_counts": {
+        "selected": 901,
+        "source_gap": 1
+      },
+      "timing_view": "closest_observation",
+      "venue": "kalshi"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T45M",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "selected": 901
+      },
+      "retained_selected_targets": 901,
+      "source_gap_count": 1,
+      "status_counts": {
+        "selected": 901,
+        "source_gap": 1
+      },
+      "timing_view": "closest_observation",
+      "venue": "kalshi"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T5D",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "selected": 901
+      },
+      "retained_selected_targets": 901,
+      "source_gap_count": 1,
+      "status_counts": {
+        "selected": 901,
+        "source_gap": 1
+      },
+      "timing_view": "closest_observation",
+      "venue": "kalshi"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T5M",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "selected": 901
+      },
+      "retained_selected_targets": 901,
+      "source_gap_count": 1,
+      "status_counts": {
+        "selected": 901,
+        "source_gap": 1
+      },
+      "timing_view": "closest_observation",
+      "venue": "kalshi"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T10M",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "closest_observation",
+      "venue": "polymarket_us"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T15M",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "closest_observation",
+      "venue": "polymarket_us"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T1D",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "closest_observation",
+      "venue": "polymarket_us"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T1H",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "closest_observation",
+      "venue": "polymarket_us"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T2D",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "closest_observation",
+      "venue": "polymarket_us"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T2H",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "closest_observation",
+      "venue": "polymarket_us"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T30M",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "closest_observation",
+      "venue": "polymarket_us"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T45M",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "closest_observation",
+      "venue": "polymarket_us"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T5D",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "closest_observation",
+      "venue": "polymarket_us"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T5M",
+      "eligible_finals": 902,
+      "market": "spread",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "closest_observation",
+      "venue": "polymarket_us"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T10M",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "closest_observation",
+      "venue": "polymarket_us"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T15M",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "closest_observation",
+      "venue": "polymarket_us"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T1D",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "closest_observation",
+      "venue": "polymarket_us"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T1H",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "closest_observation",
+      "venue": "polymarket_us"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T2D",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "closest_observation",
+      "venue": "polymarket_us"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T2H",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "closest_observation",
+      "venue": "polymarket_us"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T30M",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "closest_observation",
+      "venue": "polymarket_us"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T45M",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "closest_observation",
+      "venue": "polymarket_us"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T5D",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "closest_observation",
+      "venue": "polymarket_us"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T5M",
+      "eligible_finals": 902,
+      "market": "total",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "closest_observation",
+      "venue": "polymarket_us"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T10M",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "closest_observation",
+      "venue": "polymarket_us"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T15M",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "closest_observation",
+      "venue": "polymarket_us"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T1D",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "closest_observation",
+      "venue": "polymarket_us"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T1H",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "closest_observation",
+      "venue": "polymarket_us"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T2D",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "closest_observation",
+      "venue": "polymarket_us"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T2H",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "closest_observation",
+      "venue": "polymarket_us"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T30M",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "closest_observation",
+      "venue": "polymarket_us"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T45M",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "closest_observation",
+      "venue": "polymarket_us"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T5D",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "closest_observation",
+      "venue": "polymarket_us"
+    },
+    {
+      "contract_design": "single_native_binary",
+      "cutoff": "T5M",
+      "eligible_finals": 902,
+      "market": "winner",
+      "model_grades_assessed": false,
+      "retained_901_status_counts": {
+        "source_gap": 901
+      },
+      "retained_selected_targets": 0,
+      "source_gap_count": 902,
+      "status_counts": {
+        "source_gap": 902
+      },
+      "timing_view": "closest_observation",
+      "venue": "polymarket_us"
+    }
+  ],
+  "asIssuedControlSettlement": {
+    "classification": "Historical public issues, independently checked current native settlements; control/fallback record only",
+    "comparison": {
+      "correct_decision_gain": 0,
+      "market_equal_probabilities": 3,
+      "question_count": 3,
+      "same_market_choice_results": "3 losses"
+    },
+    "created_at_utc": "2026-12-14T22:52:26.699199+00:00",
+    "final": {
+      "Army": 27,
+      "Navy": 24
+    },
+    "game": "Navy at Army",
+    "game_id": "401862844",
+    "kickoff_utc": "2026-12-12T20:00Z",
+    "limitations": [
+      "The current Dec 14 rules and settlement response does not establish the native rule version available before the Dec 11 issue. The total issue explicitly recorded unavailable exact native source/rule receipts.",
+      "The 629-byte authenticated calculation pointer and recorded clocks are verified. The 231,641,414-byte calculation body and 450,584,814-byte reviewed issue body were not downloaded or independently hashed in this audit.",
+      "All three reviewed decisions were publicly committed Dec 11, before the Dec 12 19:00 UTC T1H boundary. This does not create other cutoff observations.",
+      "All three selected reviewed rows carry direct=False/fallback=True and numerically equal the paired market probability. No gain over that identical market choice is established."
+    ],
+    "new_issues_or_model_fits": 0,
+    "official_result_observed_utc": "2026-12-14T22:09:31.857459+00:00",
+    "original_public_commit_utc": "2026-12-11T22:55:39Z",
+    "original_public_issue_utc": "2026-12-11T22:26:46.152974+00:00",
+    "public_edition": "1f5e9e86fe200ec8ba50ebdd7d1fad838fb7ded08a694d5bbae084cf5a05f2c0",
+    "rows": [
+      {
+        "direct": false,
+        "fallback": true,
+        "issued_pick": "Navy Midshipmen",
+        "market": "winner",
+        "native_settlement_result": "no",
+        "native_settlement_utc": "2026-12-12T23:28:30.781513Z",
+        "native_settlement_verified_at_utc": "2026-12-14T22:48:58.646396+00:00",
+        "probability_rounded": 0.585,
+        "public_policy_id": "policy-b094e2793f5b",
+        "result": "LOSS"
+      },
+      {
+        "direct": false,
+        "fallback": true,
+        "issued_pick": "Navy Midshipmen -2.5",
+        "market": "spread",
+        "native_settlement_result": "no",
+        "native_settlement_utc": "2026-12-12T23:28:20.559332Z",
+        "native_settlement_verified_at_utc": "2026-12-14T22:49:03.847557+00:00",
+        "probability_rounded": 0.535,
+        "public_policy_id": "policy-7a0d22e0b7a8",
+        "result": "LOSS"
+      },
+      {
+        "direct": false,
+        "fallback": true,
+        "issued_pick": "Under 37.5",
+        "market": "total",
+        "native_settlement_result": "yes",
+        "native_settlement_utc": "2026-12-12T23:28:20.464019Z",
+        "native_settlement_verified_at_utc": "2026-12-14T22:49:08.765994+00:00",
+        "probability_rounded": 0.515,
+        "public_policy_id": "policy-2eedc4cab7c8",
+        "result": "LOSS"
+      }
+    ],
+    "schema": "fbs.public-as-issued-control-settlement.v1",
+    "source_publication_commit": "53970a938dd98dd17cdb7c73fe0418c8894a3cb4",
+    "status": "Three preserved public fallback decisions settled as losses",
+    "strict_model_forward_qualified": false
+  },
+  "limitations": [
+    "These are retained source-target flags, not newly collected quotes, newly graded model decisions or current native-admission passes.",
+    "The two timing views and ten cutoffs repeat games. Do not add their counts to claim unique games, independent observations or accuracy.",
+    "Quoted terms unproved retains the observed source flag; the exact native contract/rule admission remains unresolved.",
+    "The prepared V194 model comparison remains on its saved901-final cohort. This902-final source review does not rescore or elect models.",
+    "The secondary18,980-cell contract grid is outside this aggregate audit.",
+    "Original issue-time rule-version possession remains unverified for the three Army–Navy fallback decisions; strict model-forward qualification is false."
+  ],
+  "sourceInputs": [
+    {
+      "name": "FINAL_902_PANEL_COVERAGE.json",
+      "sha256": "fef61c86404a76a0dabad7832ad4fdf713b15b24524ef5d73608630632978ddf",
+      "bytes": 107496
+    },
+    {
+      "name": "FINAL_902_PANEL_COVERAGE.csv",
+      "sha256": "4db009efbda198d44870edd130be8b753c2ec5a2f0725e433da47bd542921aa6",
+      "bytes": 20222
+    },
+    {
+      "name": "PUBLIC_SUMMARY.json",
+      "sha256": "947495734aeff089f3385d48c7be7f6c5492675100f3982e2ba72652c1dfc445",
+      "bytes": 3122
+    }
+  ]
+}

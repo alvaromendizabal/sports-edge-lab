@@ -13,12 +13,13 @@ function extract(source, first, next) {
   return source.slice(start, end);
 }
 
-function environment(models, limitation) {
+function environment(models, limitation, source) {
   const elements = new Map(), rendered = [];
   const get = id => {
     if (!elements.has(id)) elements.set(id, {textContent: '', innerHTML: '', hidden: false, dataset: {}});
     return elements.get(id);
   };
+  get('janus-model-input-details-registry').textContent = source.match(/<script[^>]+id="janus-model-input-details-registry"[^>]*>([\s\S]*?)<\/script>/)[1];
   const context = {
     view: {models, limitation},
     state: {market: 'winner', source: 'example', cutoff: 'T1H', track: 'example', mode: 'five'},
@@ -53,7 +54,7 @@ for (const page of pages) {
     const models = JSON.parse(JSON.stringify(test.models));
     for (const model of models) { if (model.ownCall) Object.freeze(model.ownCall); Object.freeze(model); }
     Object.freeze(models);
-    const env = environment(models, test.limitation);
+    const env = environment(models, test.limitation, source);
     vm.runInContext(code + ';renderModels();', env.context);
     assert.equal(env.get('model-count').textContent, test.calls + ' / ' + test.ranked + ' own calls', test.name);
     assert(env.get('model-basis').textContent.endsWith(test.ranked + ' / 5 ranked policies'), test.name);
