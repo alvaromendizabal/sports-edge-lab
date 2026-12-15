@@ -1,0 +1,117 @@
+{
+  "title": "NBA V18 Game Center site publication",
+  "site": "https://nba.janusforecast.com",
+  "published": "2026-12-15T06:06:21.254929+00:00",
+  "live_status": "active",
+  "version": 52,
+  "tls": "active",
+  "provider": "active",
+  "deployment": "succeeded",
+  "edition_commit": "3358983c117298b156116c839b9aa492cc24cf3f",
+  "root_url": "https://nba.janusforecast.com/",
+  "archive_url": "https://nba.janusforecast.com/v17-home.html",
+  "verification_url": "https://nba.janusforecast.com/v18/site-v18.json",
+  "source_testing": {
+    "all_original_public_bodies_verified": 3381,
+    "all_v18_public_bodies_verified": 3385,
+    "archival_build_outputs_preserved": 3395,
+    "archival_build_bytes": 572212285,
+    "worker_sample_requests": 22,
+    "selector_checks": 782,
+    "extended_selector_checks": 4430,
+    "panels": 360,
+    "selected_policy_checks": 664,
+    "theme_and_icon_checks": 59,
+    "default_and_reset": "Porcelain",
+    "offline_reproduction": "byte-equivalent download assembled from all seven hash-verified V17 parts and the live inline application",
+    "test_scope": "Local JS interaction and integrity tests on published client source. Domain and TLS verified through hosting. Real browser checks tracked separately."
+  },
+  "scope": "Validation excludes all test outcomes. Historical replay and appended finals remain separate. No signed forward issues. Older issues and dashboards retain their prior status.",
+  "edition": {
+    "data_sha256": "6370c37712097cb5dc7cbff12e2346631e391bc6c04df0e14b63ea3e7f09fd8b",
+    "declared_change": "New matched comparison, individual votes, algorithm standings, selected feature notes, schedule, per-team historical review and downloadable ledger. Original V17 releases preserved without reissuing decisions.",
+    "fragment_sha256": "b563d4a406821a8f0de75a8d67bc6314f6cfe189ecc1064f641bb8382b4930ef",
+    "generated_utc": "2026-12-15T06:04:34.398982+00:00",
+    "independent_grades": 0,
+    "index_bytes": 2940334,
+    "index_sha256": "8953bdf3a2231dd55b6257180c103f4f0516eff81a4277b7e9f75b4176e57a8b",
+    "offline_bytes": 58268755,
+    "offline_sha256": "a59360ce3bb42dc4f34d1ba0b51bb80cade877c3a155a7dbca85eb581961b0f0",
+    "previous": "NBA V17 R1 · 370-final snapshot",
+    "previous_index": "11e4d282426b1a87f8fd100956547bfdfd1de745af09064a691a9cc4c24e3028",
+    "previous_offline": "860088af3728201455e8b751619c8c921c1b2a1f3523f7fdb97740c133f17a8a",
+    "primary_url": "https://nba.janusforecast.com/",
+    "release": "Janus-NBA-V18-Offline.html",
+    "source": "Original NBA Game Center, pinned edition with original schedule, themes, images, history and independent V18 panel",
+    "version": "NBA V18"
+  },
+  "eligibility": {
+    "across": 6,
+    "algorithms": 1376,
+    "bytes": 2146382,
+    "checks": 349720,
+    "checks_by_year": {
+      "panel_grades_2025": 36702,
+      "panel_grades_2026": 8527,
+      "panel_grades_append": 174,
+      "top_five_panels": 83
+    },
+    "disagreements": 116631,
+    "loss": 152505,
+    "methods": 33,
+    "panels": 360,
+    "sha256": "6370c37712097cb5dc7cbff12e2346631e391bc6c04df0e14b63ea3e7f09fd8b"
+  },
+  "worker": {
+    "source": "2f3ecbfbe811013f259a1d306997631bc04d99200d22d6e980fcab01efd37f80",
+    "body_digests": 3385,
+    "bytes": 468423060,
+    "paths": [
+      "/",
+      "/index.html",
+      "/v17/",
+      "/v17/themes.js",
+      "/v17/offline-manifest.json",
+      "/v17-home.html",
+      "/v18/",
+      "/v18/index.html",
+      "/v18/evidence.json",
+      "/v18/site-v18.json",
+      "/?b18_view=coverage#b18"
+    ],
+    "get_head": 22,
+    "root_sha256": "8953bdf3a2231dd55b6257180c103f4f0516eff81a4277b7e9f75b4176e57a8b",
+    "source_commit": "3358983c117298b156116c839b9aa492cc24cf3f"
+  },
+  "browser": {
+    "url_verified": "https://nba.janusforecast.com/",
+    "public_manifest_matched": true,
+    "desktop": {
+      "venue": "Kalshi",
+      "observed_deadlines": [
+        "15 minutes",
+        "5 minutes"
+      ],
+      "total_slots_verified": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "tested_reload": "Graphite",
+      "reset": "Porcelain",
+      "matchup": "WAS at BOS"
+    },
+    "phone": {
+      "viewport_css": [
+        390,
+        844
+      ],
+      "selection_change": "WAS at BOS to NOP at LAL",
+      "tested_reload": "Frost",
+      "reset": "Porcelain"
+    },
+    "restored_default": true
+  }
+}
