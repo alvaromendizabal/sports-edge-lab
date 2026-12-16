@@ -1,7 +1,7 @@
 {
-  "sequence": 16,
+  "sequence": 17,
   "sport": "NFL",
-  "release": "nfl-r269-208-v16",
+  "release": "nfl-r269-208-v17",
   "ready": true,
   "finals": 208,
   "previous": 208,
@@ -12,8 +12,8 @@
   "cohort": "replay",
   "forward": 0,
   "week15_native_menus": 48,
-  "sha256": "a0f125a1f12824b4ce89af402d1f7e17a01ed4b13d463195f1ef8f815acc4544",
-  "offline_sha256": "1dab4334693d16b9c440008870a122c888426425c8e7800382452dba1c3d4de9",
+  "sha256": "7819659c16512938f266e3eb4d07f3003a9cf63372d4c94cd43fd38f7bfd001e",
+  "offline_sha256": "518a1f3496e6e11bfc2346d77791122e641d98558853ae986fbd63bc3ea9762e",
   "records_sha256": "e5c10e6d7db0680a9449e4afe232ff7c15c1abe6918478f6b86e415690e3daca",
   "results_sha256": "1b4466b57bb7736d63ab01c0a211f4c0b5c4adc44e142b0f59de3f0148b9b277",
   "top100_sha256": "43c9dd1419280c6d49ca0f1a8e4e43f7578da18a66754214c735ded30daa08f2",
@@ -22,11 +22,11 @@
   "preview_eligible": 1296,
   "preview_held": 624,
   "preview_digest": "ebae69aa73210db1e27efe2015172ab49b4d607399c3b003645b567c95266d17",
-  "predecessor": "nfl-r268-208-v15",
-  "predecessor_sha256": "2d64b11b4605d2ecffde84237a3913e6b68e969ba3583d4786ac65372dcd232b",
-  "built_utc": "2026-12-16T09:14:48Z",
-  "reviewed_utc": "2026-12-16T09:14:48Z",
-  "change": "R269 historical top 100, 2025 validation choices, 39 All-Pro combinations and R269, R268, R267, R266, R265, R264, R263 and R262 unsigned reserves alongside the separate score previews.",
+  "predecessor": "nfl-r269-208-v16",
+  "predecessor_sha256": "a0f125a1f12824b4ce89af402d1f7e17a01ed4b13d463195f1ef8f815acc4544",
+  "built_utc": "2026-12-16T17:11:11Z",
+  "reviewed_utc": "2026-12-16T17:11:11Z",
+  "change": "Week 15 matchup cards show all eligible estimates and preserve their exact model IDs, quote times, forecast ranks and held questions. Earlier season lineups stay in the archive.",
   "issues": 0,
   "reserve_utc": "2026-12-16T03:52:13.760399Z",
   "reserve_questions": 1236,
@@ -167,5 +167,13 @@
   "original269_roles": 154,
   "original269_utc": "2026-12-16T09:05:02.929381Z",
   "original269_digest": "4b525f09675dafad1a148503ffeb2b24b9f8f86d734f69607df4a290528370fd",
-  "reserve269_ballot_held": 47
+  "reserve269_ballot_held": 47,
+  "last_attempt": {
+    "run": "R270",
+    "status": "held before selection",
+    "stage": "model verification",
+    "reason": "worker lease expired",
+    "new_fits": 1983144,
+    "new_fit_failures": 0
+  }
 }
