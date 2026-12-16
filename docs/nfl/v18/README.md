@@ -1,5 +1,11 @@
 # NFL · Janus Forecast V18
 
+[Week 15 score previews](https://nfl.janusforecast.com/#tab=week15&source=kalshi&cutoff=T1D) · [R263 reserve](https://nfl.janusforecast.com/#tab=week15&source=kalshi&cutoff=T1D&w15set=r263) · [R263 results](r263-results/) · [All 120 panels](r263-results/R263-panels.csv) · [Changes since R262](r263-results/R262-R263-comparison.csv)
+
+R263 completed 1,070,528 configurations with zero reported fit failures. The 208-final replay shows 100 individual models per panel, a fixed 2025 top five and 20 All-Pro combinations. The R263 and R262 Week 15 reserves each include 6,180 unsigned previews using 57 of 192 weekly fields, with no live injury or weather observations. Score previews stay separate. No verified forward grades have been recorded.
+
+## R262 and prior editions
+
 [Week 15 score previews](https://nfl.janusforecast.com/#tab=week15&source=kalshi&cutoff=T1D) · [R262 reserve](https://nfl.janusforecast.com/#tab=week15&source=kalshi&cutoff=T1D&w15set=reserve) · [R262 results](r262-results/) · [All 120 panels](r262-results/R262-panels.csv) · [Changes since R261](r262-results/R261-R262-comparison.csv)
 
 R262 completed 1,024,934 configurations with zero failures. The 2025 election and 208-game historical replay remain separate. Week 15 contains two unsigned forecast sets. The reserve uses 57 of 192 weekly fields and no timed observations. No verified forward grades have been recorded.

@@ -1,0 +1,376 @@
+venue,market,rule,panels,panels_above_rank1,tied_rank1,below_rank1,panels_above_market,tied_market,below_market,repeated_questions,repeated_grades,correct,first_correct,control_correct,calls_gained_vs_first,calls_lost_vs_first,net_vs_first,net_vs_market,direct,fallback
+kalshi,winner,frozen_1,10,0,10,0,1,1,8,2080,2070,1352,1352,1391,0,0,0,-39,2070,0
+four venues,winner,frozen_1,40,0,40,0,3,2,35,8320,7485,4846,4846,5077,0,0,0,-231,7485,0
+kalshi,winner,frozen_2,10,7,0,3,4,0,6,2080,2070,1344,1352,1391,215,223,-8,-47,2070,0
+four venues,winner,frozen_2,40,25,2,13,7,1,32,8320,7485,4828,4846,5077,808,826,-18,-249,7485,0
+kalshi,winner,frozen_3,10,5,1,4,1,1,8,2080,2070,1348,1352,1391,197,201,-4,-43,2070,0
+four venues,winner,frozen_3,40,27,3,10,7,4,29,8320,7485,4945,4846,5077,746,647,99,-132,7485,0
+kalshi,winner,frozen_4,10,4,1,5,3,0,7,2080,2070,1353,1352,1391,220,219,1,-38,2070,0
+four venues,winner,frozen_4,40,24,5,11,10,1,29,8320,7485,4921,4846,5077,829,754,75,-156,7485,0
+kalshi,winner,frozen_5,10,7,0,3,1,3,6,2080,2070,1357,1352,1391,182,177,5,-34,2070,0
+four venues,winner,frozen_5,40,28,4,8,9,6,25,8320,7485,4967,4846,5077,731,610,121,-110,7485,0
+kalshi,winner,popular_vote,10,6,2,2,4,3,3,2080,2070,1398,1352,1391,166,120,46,7,2070,0
+four venues,winner,popular_vote,40,33,3,4,21,13,6,8320,7485,5106,4846,5077,712,452,260,29,7484,1
+kalshi,winner,equal_family,10,6,1,3,3,2,5,2080,2070,1389,1352,1391,164,127,37,-2,2069,1
+four venues,winner,equal_family,40,33,2,5,16,16,8,8320,7485,5092,4846,5077,706,460,246,15,7474,11
+kalshi,winner,validation_points,10,6,2,2,3,3,4,2080,2070,1391,1352,1391,164,125,39,0,2070,0
+four venues,winner,validation_points,40,33,3,4,17,16,7,8320,7485,5097,4846,5077,708,457,251,20,7485,0
+kalshi,winner,family_average,10,7,1,2,3,3,4,2080,2070,1390,1352,1391,162,124,38,-1,2070,0
+four venues,winner,family_average,40,34,1,5,11,11,18,8320,7485,5073,4846,5077,702,475,227,-4,7485,0
+kalshi,winner,error_weighted,10,7,1,2,2,2,6,2080,2070,1386,1352,1391,159,125,34,-5,2070,0
+four venues,winner,error_weighted,40,34,1,5,11,10,19,8320,7485,5073,4846,5077,700,473,227,-4,7485,0
+kalshi,winner,complementary_pair,10,7,0,3,3,2,5,2080,2070,1390,1352,1391,179,141,38,-1,2070,0
+four venues,winner,complementary_pair,40,35,0,5,21,5,14,8320,7485,5107,4846,5077,754,493,261,30,7485,0
+kalshi,winner,ridge_stack,10,7,0,3,7,0,3,2080,2070,1403,1352,1391,184,133,51,12,2070,0
+four venues,winner,ridge_stack,40,33,0,7,18,7,15,8320,7485,5090,4846,5077,746,502,244,13,7485,0
+kalshi,winner,team_average,10,7,1,2,4,2,4,2080,2070,1396,1352,1391,165,121,44,5,2070,0
+four venues,winner,team_average,40,33,3,4,15,12,13,8320,7485,5087,4846,5077,704,463,241,10,7485,0
+kalshi,winner,constrained_blend,10,7,1,2,6,1,3,2080,2070,1399,1352,1391,168,121,47,8,2070,0
+four venues,winner,constrained_blend,40,35,1,4,20,11,9,8320,7485,5100,4846,5077,717,463,254,23,7485,0
+kalshi,winner,disagreement_stack,10,9,0,1,7,2,1,2080,2070,1407,1352,1391,178,123,55,16,2070,0
+four venues,winner,disagreement_stack,40,37,0,3,26,6,8,8320,7485,5132,4846,5077,741,455,286,55,7485,0
+kalshi,winner,game_specialists,10,7,1,2,4,4,2,2080,2070,1398,1352,1391,168,122,46,7,2070,0
+four venues,winner,game_specialists,40,33,2,5,18,9,13,8320,7485,5102,4846,5077,720,464,256,25,7485,0
+kalshi,winner,reliability_blend,10,7,1,2,4,3,3,2080,2070,1397,1352,1391,168,123,45,6,2070,0
+four venues,winner,reliability_blend,40,33,3,4,18,11,11,8320,7485,5097,4846,5077,717,466,251,20,7485,0
+kalshi,winner,season_stability,10,7,1,2,5,2,3,2080,2070,1398,1352,1391,167,121,46,7,2070,0
+four venues,winner,season_stability,40,33,3,4,17,11,12,8320,7485,5090,4846,5077,711,467,244,13,7485,0
+kalshi,winner,minority_forecast,10,7,1,2,4,3,3,2080,2070,1397,1352,1391,167,122,45,6,2070,0
+four venues,winner,minority_forecast,40,33,3,4,17,10,13,8320,7485,5091,4846,5077,708,463,245,14,7485,0
+kalshi,winner,market_correction,10,9,0,1,6,3,1,2080,2070,1397,1352,1391,173,128,45,6,2070,0
+four venues,winner,market_correction,40,36,1,3,20,13,7,8320,7485,5101,4846,5077,726,471,255,24,7485,0
+kalshi,winner,second_stage_blend,10,8,0,2,5,3,2,2080,2070,1392,1352,1391,166,126,40,1,2070,0
+four venues,winner,second_stage_blend,40,35,1,4,7,21,12,8320,7485,5069,4846,5077,700,477,223,-8,7485,0
+kalshi,winner,cluster_balance,10,7,0,3,5,1,4,2080,2070,1390,1352,1391,164,126,38,-1,2070,0
+four venues,winner,cluster_balance,40,33,1,6,20,8,12,8320,7485,5090,4846,5077,709,465,244,13,7485,0
+kalshi,winner,peer_correction,10,7,0,3,4,3,3,2080,2070,1395,1352,1391,166,123,43,4,2070,0
+four venues,winner,peer_correction,40,33,1,6,16,12,12,8320,7485,5085,4846,5077,706,467,239,8,7485,0
+kalshi,winner,directional_correction,10,6,3,1,5,1,4,2080,2070,1390,1352,1391,165,127,38,-1,2070,0
+four venues,winner,directional_correction,40,28,6,6,12,4,24,8320,7485,5031,4846,5077,727,542,185,-46,7485,0
+kalshi,winner,context_router,10,7,1,2,3,2,5,2080,2070,1388,1352,1391,162,126,36,-3,2070,0
+four venues,winner,context_router,40,34,1,5,14,8,18,8320,7485,5074,4846,5077,700,472,228,-3,7485,0
+draftkings,winner,frozen_1,10,0,10,0,2,0,8,2080,2070,1345,1345,1387,0,0,0,-42,2070,0
+draftkings,winner,frozen_2,10,5,0,5,2,0,8,2080,2070,1297,1345,1387,209,257,-48,-90,2070,0
+draftkings,winner,frozen_3,10,6,1,3,2,2,6,2080,2070,1364,1345,1387,196,177,19,-23,2070,0
+draftkings,winner,frozen_4,10,4,3,3,4,0,6,2080,2070,1332,1345,1387,184,197,-13,-55,2070,0
+draftkings,winner,frozen_5,10,4,3,3,3,0,7,2080,2070,1346,1345,1387,147,146,1,-41,2070,0
+draftkings,winner,popular_vote,10,8,0,2,7,2,1,2080,2070,1394,1345,1387,160,111,49,7,2070,0
+draftkings,winner,equal_family,10,8,0,2,2,7,1,2080,2070,1389,1345,1387,156,112,44,2,2064,6
+draftkings,winner,validation_points,10,8,0,2,2,7,1,2080,2070,1389,1345,1387,157,113,44,2,2070,0
+draftkings,winner,family_average,10,7,0,3,2,3,5,2080,2070,1380,1345,1387,150,115,35,-7,2070,0
+draftkings,winner,error_weighted,10,7,0,3,2,4,4,2080,2070,1383,1345,1387,151,113,38,-4,2070,0
+draftkings,winner,complementary_pair,10,8,0,2,7,1,2,2080,2070,1404,1345,1387,175,116,59,17,2070,0
+draftkings,winner,ridge_stack,10,7,0,3,5,2,3,2080,2070,1394,1345,1387,169,120,49,7,2070,0
+draftkings,winner,team_average,10,7,1,2,2,3,5,2080,2070,1384,1345,1387,153,114,39,-3,2070,0
+draftkings,winner,constrained_blend,10,8,0,2,3,4,3,2080,2070,1389,1345,1387,158,114,44,2,2070,0
+draftkings,winner,disagreement_stack,10,8,0,2,6,2,2,2080,2070,1400,1345,1387,166,111,55,13,2070,0
+draftkings,winner,game_specialists,10,7,1,2,3,3,4,2080,2070,1389,1345,1387,161,117,44,2,2070,0
+draftkings,winner,reliability_blend,10,7,1,2,3,2,5,2080,2070,1387,1345,1387,157,115,42,0,2070,0
+draftkings,winner,season_stability,10,7,1,2,2,3,5,2080,2070,1384,1345,1387,153,114,39,-3,2070,0
+draftkings,winner,minority_forecast,10,7,1,2,2,4,4,2080,2070,1386,1345,1387,153,112,41,-1,2070,0
+draftkings,winner,market_correction,10,7,1,2,2,6,2,2080,2070,1388,1345,1387,154,111,43,1,2070,0
+draftkings,winner,second_stage_blend,10,8,0,2,0,6,4,2080,2070,1382,1345,1387,148,111,37,-5,2070,0
+draftkings,winner,cluster_balance,10,7,0,3,4,2,4,2080,2070,1387,1345,1387,157,115,42,0,2070,0
+draftkings,winner,peer_correction,10,7,1,2,3,2,5,2080,2070,1385,1345,1387,156,116,40,-2,2070,0
+draftkings,winner,directional_correction,10,7,1,2,4,2,4,2080,2070,1387,1345,1387,157,115,42,0,2070,0
+draftkings,winner,context_router,10,7,0,3,1,2,7,2080,2070,1377,1345,1387,147,115,32,-10,2070,0
+fanduel,winner,frozen_1,10,0,10,0,0,0,10,2080,2070,1307,1307,1395,0,0,0,-88,2070,0
+fanduel,winner,frozen_2,10,6,2,2,1,0,9,2080,2070,1336,1307,1395,253,224,29,-59,2070,0
+fanduel,winner,frozen_3,10,9,0,1,2,0,8,2080,2070,1360,1307,1395,226,173,53,-35,2070,0
+fanduel,winner,frozen_4,10,8,1,1,2,0,8,2080,2070,1362,1307,1395,274,219,55,-33,2070,0
+fanduel,winner,frozen_5,10,9,1,0,2,1,7,2080,2070,1375,1307,1395,253,185,68,-20,2070,0
+fanduel,winner,popular_vote,10,10,0,0,6,3,1,2080,2070,1407,1307,1395,244,144,100,12,2070,0
+fanduel,winner,equal_family,10,10,0,0,7,2,1,2080,2070,1406,1307,1395,243,144,99,11,2067,3
+fanduel,winner,validation_points,10,10,0,0,8,1,1,2080,2070,1409,1307,1395,244,142,102,14,2070,0
+fanduel,winner,family_average,10,10,0,0,2,3,5,2080,2070,1396,1307,1395,246,157,89,1,2070,0
+fanduel,winner,error_weighted,10,10,0,0,2,3,5,2080,2070,1395,1307,1395,245,157,88,0,2070,0
+fanduel,winner,complementary_pair,10,10,0,0,5,0,5,2080,2070,1399,1307,1395,250,158,92,4,2070,0
+fanduel,winner,ridge_stack,10,10,0,0,5,2,3,2080,2070,1397,1307,1395,254,164,90,2,2070,0
+fanduel,winner,team_average,10,10,0,0,6,2,2,2080,2070,1399,1307,1395,245,153,92,4,2070,0
+fanduel,winner,constrained_blend,10,10,0,0,6,2,2,2080,2070,1399,1307,1395,244,152,92,4,2070,0
+fanduel,winner,disagreement_stack,10,10,0,0,7,1,2,2080,2070,1415,1307,1395,254,146,108,20,2070,0
+fanduel,winner,game_specialists,10,10,0,0,6,1,3,2080,2070,1405,1307,1395,247,149,98,10,2070,0
+fanduel,winner,reliability_blend,10,10,0,0,6,2,2,2080,2070,1404,1307,1395,248,151,97,9,2070,0
+fanduel,winner,season_stability,10,10,0,0,5,2,3,2080,2070,1399,1307,1395,247,155,92,4,2070,0
+fanduel,winner,minority_forecast,10,10,0,0,6,0,4,2080,2070,1400,1307,1395,246,153,93,5,2070,0
+fanduel,winner,market_correction,10,10,0,0,6,1,3,2080,2070,1404,1307,1395,251,154,97,9,2070,0
+fanduel,winner,second_stage_blend,10,10,0,0,1,4,5,2080,2070,1390,1307,1395,243,160,83,-5,2070,0
+fanduel,winner,cluster_balance,10,10,0,0,7,1,2,2080,2070,1400,1307,1395,243,150,93,5,2070,0
+fanduel,winner,peer_correction,10,10,0,0,5,3,2,2080,2070,1397,1307,1395,242,152,90,2,2070,0
+fanduel,winner,directional_correction,10,9,0,1,1,1,8,2080,2070,1372,1307,1395,261,196,65,-23,2070,0
+fanduel,winner,context_router,10,10,0,0,3,3,4,2080,2070,1400,1307,1395,247,154,93,5,2070,0
+polymarket_us,winner,frozen_1,10,0,10,0,0,1,9,2080,1275,842,842,904,0,0,0,-62,1275,0
+polymarket_us,winner,frozen_2,10,7,0,3,0,1,9,2080,1275,851,842,904,131,122,9,-53,1275,0
+polymarket_us,winner,frozen_3,10,7,1,2,2,1,7,2080,1275,873,842,904,127,96,31,-31,1275,0
+polymarket_us,winner,frozen_4,10,8,0,2,1,1,8,2080,1275,874,842,904,151,119,32,-30,1275,0
+polymarket_us,winner,frozen_5,10,8,0,2,3,2,5,2080,1275,889,842,904,149,102,47,-15,1275,0
+polymarket_us,winner,popular_vote,10,9,1,0,4,5,1,2080,1275,907,842,904,142,77,65,3,1274,1
+polymarket_us,winner,equal_family,10,9,1,0,4,5,1,2080,1275,908,842,904,143,77,66,4,1274,1
+polymarket_us,winner,validation_points,10,9,1,0,4,5,1,2080,1275,908,842,904,143,77,66,4,1275,0
+polymarket_us,winner,family_average,10,10,0,0,4,2,4,2080,1275,907,842,904,144,79,65,3,1275,0
+polymarket_us,winner,error_weighted,10,10,0,0,5,1,4,2080,1275,909,842,904,145,78,67,5,1275,0
+polymarket_us,winner,complementary_pair,10,10,0,0,6,2,2,2080,1275,914,842,904,150,78,72,10,1275,0
+polymarket_us,winner,ridge_stack,10,9,0,1,1,3,6,2080,1275,896,842,904,139,85,54,-8,1275,0
+polymarket_us,winner,team_average,10,9,1,0,3,5,2,2080,1275,908,842,904,141,75,66,4,1275,0
+polymarket_us,winner,constrained_blend,10,10,0,0,5,4,1,2080,1275,913,842,904,147,76,71,9,1275,0
+polymarket_us,winner,disagreement_stack,10,10,0,0,6,1,3,2080,1275,910,842,904,143,75,68,6,1275,0
+polymarket_us,winner,game_specialists,10,9,0,1,5,1,4,2080,1275,910,842,904,144,76,68,6,1275,0
+polymarket_us,winner,reliability_blend,10,9,1,0,5,4,1,2080,1275,909,842,904,144,77,67,5,1275,0
+polymarket_us,winner,season_stability,10,9,1,0,5,4,1,2080,1275,909,842,904,144,77,67,5,1275,0
+polymarket_us,winner,minority_forecast,10,9,1,0,5,3,2,2080,1275,908,842,904,142,76,66,4,1275,0
+polymarket_us,winner,market_correction,10,10,0,0,6,3,1,2080,1275,912,842,904,148,78,70,8,1275,0
+polymarket_us,winner,second_stage_blend,10,9,1,0,1,8,1,2080,1275,905,842,904,143,80,63,1,1275,0
+polymarket_us,winner,cluster_balance,10,9,1,0,4,4,2,2080,1275,913,842,904,145,74,71,9,1275,0
+polymarket_us,winner,peer_correction,10,9,0,1,4,4,2,2080,1275,908,842,904,142,76,66,4,1275,0
+polymarket_us,winner,directional_correction,10,6,2,2,2,0,8,2080,1275,882,842,904,144,104,40,-22,1275,0
+polymarket_us,winner,context_router,10,10,0,0,7,1,2,2080,1275,909,842,904,144,77,67,5,1275,0
+kalshi,spread,frozen_1,10,0,10,0,3,1,6,2080,2079,1110,1110,1125,0,0,0,-15,2079,0
+four venues,spread,frozen_1,40,0,40,0,31,2,7,8320,6383,3365,3365,3208,0,0,0,157,6383,0
+kalshi,spread,frozen_2,10,4,2,4,4,0,6,2080,2079,1120,1110,1125,380,370,10,-5,2079,0
+four venues,spread,frozen_2,40,18,3,19,28,0,12,8320,6383,3339,3365,3208,1375,1401,-26,131,6383,0
+kalshi,spread,frozen_3,10,6,2,2,8,0,2,2080,2079,1159,1110,1125,372,323,49,34,2079,0
+four venues,spread,frozen_3,40,23,3,14,32,1,7,8320,6383,3406,3365,3208,1335,1294,41,198,6383,0
+kalshi,spread,frozen_4,10,6,2,2,5,2,3,2080,2079,1146,1110,1125,402,366,36,21,2079,0
+four venues,spread,frozen_4,40,17,5,18,30,6,4,8320,6383,3383,3365,3208,1354,1336,18,175,6383,0
+kalshi,spread,frozen_5,10,5,1,4,5,2,3,2080,2079,1144,1110,1125,368,334,34,19,2079,0
+four venues,spread,frozen_5,40,16,7,17,30,2,8,8320,6383,3360,3365,3208,1314,1319,-5,152,6383,0
+kalshi,spread,popular_vote,10,7,0,3,7,1,2,2080,2079,1148,1110,1125,357,319,38,23,2078,1
+four venues,spread,popular_vote,40,27,0,13,37,1,2,8320,6383,3482,3365,3208,1237,1120,117,274,6381,2
+kalshi,spread,equal_family,10,7,0,3,6,1,3,2080,2079,1138,1110,1125,360,332,28,13,2057,22
+four venues,spread,equal_family,40,26,3,11,35,2,3,8320,6383,3470,3365,3208,1239,1134,105,262,6314,69
+kalshi,spread,validation_points,10,5,2,3,7,0,3,2080,2079,1148,1110,1125,355,317,38,23,2079,0
+four venues,spread,validation_points,40,23,6,11,37,0,3,8320,6383,3498,3365,3208,1238,1105,133,290,6381,2
+kalshi,spread,family_average,10,5,1,4,4,1,5,2080,2079,1111,1110,1125,393,392,1,-14,2079,0
+four venues,spread,family_average,40,19,4,17,30,3,7,8320,6383,3373,3365,3208,1324,1316,8,165,6383,0
+kalshi,spread,error_weighted,10,5,2,3,5,2,3,2080,2079,1116,1110,1125,392,386,6,-9,2079,0
+four venues,spread,error_weighted,40,20,4,16,33,3,4,8320,6383,3383,3365,3208,1317,1299,18,175,6383,0
+kalshi,spread,complementary_pair,10,2,0,8,3,1,6,2080,2079,1060,1110,1125,520,570,-50,-65,2079,0
+four venues,spread,complementary_pair,40,14,4,22,26,2,12,8320,6383,3273,3365,3208,1545,1637,-92,65,6383,0
+kalshi,spread,ridge_stack,10,5,0,5,5,0,5,2080,2079,1083,1110,1125,429,456,-27,-42,2079,0
+four venues,spread,ridge_stack,40,18,1,21,31,0,9,8320,6383,3302,3365,3208,1387,1450,-63,94,6383,0
+kalshi,spread,team_average,10,6,2,2,7,1,2,2080,2079,1148,1110,1125,380,342,38,23,2079,0
+four venues,spread,team_average,40,20,2,18,34,2,4,8320,6383,3401,3365,3208,1280,1244,36,193,6383,0
+kalshi,spread,constrained_blend,10,7,0,3,5,2,3,2080,2079,1133,1110,1125,390,367,23,8,2079,0
+four venues,spread,constrained_blend,40,23,2,15,30,4,6,8320,6383,3405,3365,3208,1312,1272,40,197,6383,0
+kalshi,spread,disagreement_stack,10,6,1,3,3,4,3,2080,2079,1137,1110,1125,435,408,27,12,2079,0
+four venues,spread,disagreement_stack,40,24,3,13,28,7,5,8320,6383,3416,3365,3208,1369,1318,51,208,6383,0
+kalshi,spread,game_specialists,10,5,0,5,5,0,5,2080,2079,1121,1110,1125,406,395,11,-4,2079,0
+four venues,spread,game_specialists,40,20,3,17,32,2,6,8320,6383,3400,3365,3208,1355,1320,35,192,6383,0
+kalshi,spread,reliability_blend,10,6,1,3,5,1,4,2080,2079,1131,1110,1125,396,375,21,6,2079,0
+four venues,spread,reliability_blend,40,21,3,16,32,3,5,8320,6383,3407,3365,3208,1328,1286,42,199,6383,0
+kalshi,spread,season_stability,10,7,0,3,5,0,5,2080,2079,1137,1110,1125,381,354,27,12,2079,0
+four venues,spread,season_stability,40,21,2,17,31,2,7,8320,6383,3392,3365,3208,1285,1258,27,184,6383,0
+kalshi,spread,minority_forecast,10,6,1,3,5,1,4,2080,2079,1137,1110,1125,383,356,27,12,2079,0
+four venues,spread,minority_forecast,40,20,3,17,31,2,7,8320,6383,3386,3365,3208,1292,1271,21,178,6383,0
+kalshi,spread,market_correction,10,5,0,5,4,0,6,2080,2079,1106,1110,1125,497,501,-4,-19,2079,0
+four venues,spread,market_correction,40,20,2,18,30,2,8,8320,6383,3375,3365,3208,1441,1431,10,167,6383,0
+kalshi,spread,second_stage_blend,10,7,0,3,6,2,2,2080,2079,1139,1110,1125,375,346,29,14,2079,0
+four venues,spread,second_stage_blend,40,20,2,18,33,3,4,8320,6383,3392,3365,3208,1285,1258,27,184,6383,0
+kalshi,spread,cluster_balance,10,7,0,3,6,1,3,2080,2079,1152,1110,1125,377,335,42,27,2079,0
+four venues,spread,cluster_balance,40,21,0,19,32,4,4,8320,6383,3406,3365,3208,1277,1236,41,198,6383,0
+kalshi,spread,peer_correction,10,5,2,3,6,0,4,2080,2079,1135,1110,1125,381,356,25,10,2079,0
+four venues,spread,peer_correction,40,18,3,19,31,3,6,8320,6383,3377,3365,3208,1273,1261,12,169,6383,0
+kalshi,spread,directional_correction,10,5,3,2,7,0,3,2080,2079,1143,1110,1125,430,397,33,18,2079,0
+four venues,spread,directional_correction,40,19,6,15,31,2,7,8320,6383,3409,3365,3208,1428,1384,44,201,6383,0
+kalshi,spread,context_router,10,7,0,3,6,1,3,2080,2079,1137,1110,1125,380,353,27,12,2079,0
+four venues,spread,context_router,40,21,2,17,34,1,5,8320,6383,3398,3365,3208,1296,1263,33,190,6383,0
+draftkings,spread,frozen_1,10,0,10,0,10,0,0,2080,2023,1057,1057,983,0,0,0,74,2023,0
+draftkings,spread,frozen_2,10,5,0,5,6,0,4,2080,2023,1025,1057,983,459,491,-32,42,2023,0
+draftkings,spread,frozen_3,10,5,0,5,8,1,1,2080,2023,1031,1057,983,468,494,-26,48,2023,0
+draftkings,spread,frozen_4,10,3,1,6,8,2,0,2080,2023,1030,1057,983,431,458,-27,47,2023,0
+draftkings,spread,frozen_5,10,2,1,7,8,0,2,2080,2023,1027,1057,983,433,463,-30,44,2023,0
+draftkings,spread,popular_vote,10,6,0,4,10,0,0,2080,2023,1073,1057,983,417,401,16,90,2023,0
+draftkings,spread,equal_family,10,6,1,3,9,1,0,2080,2023,1073,1057,983,420,404,16,90,2004,19
+draftkings,spread,validation_points,10,7,0,3,10,0,0,2080,2023,1079,1057,983,418,396,22,96,2023,0
+draftkings,spread,family_average,10,5,1,4,8,1,1,2080,2023,1068,1057,983,460,449,11,85,2023,0
+draftkings,spread,error_weighted,10,5,1,4,10,0,0,2080,2023,1074,1057,983,456,439,17,91,2023,0
+draftkings,spread,complementary_pair,10,3,1,6,8,0,2,2080,2023,1046,1057,983,491,502,-11,63,2023,0
+draftkings,spread,ridge_stack,10,4,0,6,9,0,1,2080,2023,1044,1057,983,471,484,-13,61,2023,0
+draftkings,spread,team_average,10,6,0,4,9,0,1,2080,2023,1076,1057,983,440,421,19,93,2023,0
+draftkings,spread,constrained_blend,10,6,1,3,9,1,0,2080,2023,1082,1057,983,449,424,25,99,2023,0
+draftkings,spread,disagreement_stack,10,6,1,3,9,0,1,2080,2023,1082,1057,983,464,439,25,99,2023,0
+draftkings,spread,game_specialists,10,5,1,4,9,1,0,2080,2023,1087,1057,983,467,437,30,104,2023,0
+draftkings,spread,reliability_blend,10,5,0,5,8,2,0,2080,2023,1076,1057,983,455,436,19,93,2023,0
+draftkings,spread,season_stability,10,6,0,4,9,1,0,2080,2023,1072,1057,983,442,427,15,89,2023,0
+draftkings,spread,minority_forecast,10,6,1,3,8,0,2,2080,2023,1068,1057,983,440,429,11,85,2023,0
+draftkings,spread,market_correction,10,4,0,6,8,1,1,2080,2023,1067,1057,983,461,451,10,84,2023,0
+draftkings,spread,second_stage_blend,10,5,0,5,9,0,1,2080,2023,1065,1057,983,441,433,8,82,2023,0
+draftkings,spread,cluster_balance,10,6,0,4,9,1,0,2080,2023,1073,1057,983,439,423,16,90,2023,0
+draftkings,spread,peer_correction,10,6,0,4,8,1,1,2080,2023,1071,1057,983,436,422,14,88,2023,0
+draftkings,spread,directional_correction,10,5,0,5,8,1,1,2080,2023,1066,1057,983,484,475,9,83,2023,0
+draftkings,spread,context_router,10,5,1,4,10,0,0,2080,2023,1079,1057,983,452,430,22,96,2023,0
+fanduel,spread,frozen_1,10,0,10,0,8,1,1,2080,2052,1087,1087,1025,0,0,0,62,2052,0
+fanduel,spread,frozen_2,10,4,0,6,8,0,2,2080,2052,1075,1087,1025,476,488,-12,50,2052,0
+fanduel,spread,frozen_3,10,5,0,5,6,0,4,2080,2052,1098,1087,1025,441,430,11,73,2052,0
+fanduel,spread,frozen_4,10,4,1,5,8,1,1,2080,2052,1094,1087,1025,465,458,7,69,2052,0
+fanduel,spread,frozen_5,10,4,2,4,8,0,2,2080,2052,1070,1087,1025,459,476,-17,45,2052,0
+fanduel,spread,popular_vote,10,8,0,2,10,0,0,2080,2052,1157,1087,1025,419,349,70,132,2051,1
+fanduel,spread,equal_family,10,9,0,1,10,0,0,2080,2052,1159,1087,1025,418,346,72,134,2026,26
+fanduel,spread,validation_points,10,8,1,1,10,0,0,2080,2052,1168,1087,1025,420,339,81,143,2050,2
+fanduel,spread,family_average,10,4,1,5,9,0,1,2080,2052,1085,1087,1025,421,423,-2,60,2052,0
+fanduel,spread,error_weighted,10,5,0,5,9,0,1,2080,2052,1086,1087,1025,419,420,-1,61,2052,0
+fanduel,spread,complementary_pair,10,4,0,6,7,0,3,2080,2052,1044,1087,1025,468,511,-43,19,2052,0
+fanduel,spread,ridge_stack,10,4,0,6,8,0,2,2080,2052,1063,1087,1025,431,455,-24,38,2052,0
+fanduel,spread,team_average,10,4,0,6,10,0,0,2080,2052,1081,1087,1025,416,422,-6,56,2052,0
+fanduel,spread,constrained_blend,10,5,0,5,7,0,3,2080,2052,1076,1087,1025,422,433,-11,51,2052,0
+fanduel,spread,disagreement_stack,10,5,0,5,7,2,1,2080,2052,1075,1087,1025,415,427,-12,50,2052,0
+fanduel,spread,game_specialists,10,5,0,5,8,1,1,2080,2052,1079,1087,1025,428,436,-8,54,2052,0
+fanduel,spread,reliability_blend,10,5,0,5,9,0,1,2080,2052,1086,1087,1025,423,424,-1,61,2052,0
+fanduel,spread,season_stability,10,3,1,6,8,0,2,2080,2052,1080,1087,1025,416,423,-7,55,2052,0
+fanduel,spread,minority_forecast,10,4,1,5,10,0,0,2080,2052,1084,1087,1025,425,428,-3,59,2052,0
+fanduel,spread,market_correction,10,3,1,6,8,1,1,2080,2052,1075,1087,1025,422,434,-12,50,2052,0
+fanduel,spread,second_stage_blend,10,4,1,5,9,0,1,2080,2052,1088,1087,1025,424,423,1,63,2052,0
+fanduel,spread,cluster_balance,10,4,0,6,9,1,0,2080,2052,1083,1087,1025,415,419,-4,58,2052,0
+fanduel,spread,peer_correction,10,3,0,7,8,1,1,2080,2052,1069,1087,1025,411,429,-18,44,2052,0
+fanduel,spread,directional_correction,10,4,1,5,7,1,2,2080,2052,1080,1087,1025,459,466,-7,55,2052,0
+fanduel,spread,context_router,10,5,0,5,8,0,2,2080,2052,1077,1087,1025,420,430,-10,52,2052,0
+polymarket_us,spread,frozen_1,10,0,10,0,10,0,0,2080,229,111,111,75,0,0,0,36,229,0
+polymarket_us,spread,frozen_2,10,5,1,4,10,0,0,2080,229,119,111,75,60,52,8,44,229,0
+polymarket_us,spread,frozen_3,10,7,1,2,10,0,0,2080,229,118,111,75,54,47,7,43,229,0
+polymarket_us,spread,frozen_4,10,4,1,5,9,1,0,2080,229,113,111,75,56,54,2,38,229,0
+polymarket_us,spread,frozen_5,10,5,3,2,9,0,1,2080,229,119,111,75,54,46,8,44,229,0
+polymarket_us,spread,popular_vote,10,6,0,4,10,0,0,2080,229,104,111,75,44,51,-7,29,229,0
+polymarket_us,spread,equal_family,10,4,2,4,10,0,0,2080,229,100,111,75,41,52,-11,25,227,2
+polymarket_us,spread,validation_points,10,3,3,4,10,0,0,2080,229,103,111,75,45,53,-8,28,229,0
+polymarket_us,spread,family_average,10,5,1,4,9,1,0,2080,229,109,111,75,50,52,-2,34,229,0
+polymarket_us,spread,error_weighted,10,5,1,4,9,1,0,2080,229,107,111,75,50,54,-4,32,229,0
+polymarket_us,spread,complementary_pair,10,5,3,2,8,1,1,2080,229,123,111,75,66,54,12,48,229,0
+polymarket_us,spread,ridge_stack,10,5,1,4,9,0,1,2080,229,112,111,75,56,55,1,37,229,0
+polymarket_us,spread,team_average,10,4,0,6,8,1,1,2080,229,96,111,75,44,59,-15,21,229,0
+polymarket_us,spread,constrained_blend,10,5,1,4,9,1,0,2080,229,114,111,75,51,48,3,39,229,0
+polymarket_us,spread,disagreement_stack,10,7,1,2,9,1,0,2080,229,122,111,75,55,44,11,47,229,0
+polymarket_us,spread,game_specialists,10,5,2,3,10,0,0,2080,229,113,111,75,54,52,2,38,229,0
+polymarket_us,spread,reliability_blend,10,5,2,3,10,0,0,2080,229,114,111,75,54,51,3,39,229,0
+polymarket_us,spread,season_stability,10,5,1,4,9,1,0,2080,229,103,111,75,46,54,-8,28,229,0
+polymarket_us,spread,minority_forecast,10,4,0,6,8,1,1,2080,229,97,111,75,44,58,-14,22,229,0
+polymarket_us,spread,market_correction,10,8,1,1,10,0,0,2080,229,127,111,75,61,45,16,52,229,0
+polymarket_us,spread,second_stage_blend,10,4,1,5,9,1,0,2080,229,100,111,75,45,56,-11,25,229,0
+polymarket_us,spread,cluster_balance,10,4,0,6,8,1,1,2080,229,98,111,75,46,59,-13,23,229,0
+polymarket_us,spread,peer_correction,10,4,1,5,9,1,0,2080,229,102,111,75,45,54,-9,27,229,0
+polymarket_us,spread,directional_correction,10,5,2,3,9,0,1,2080,229,120,111,75,55,46,9,45,229,0
+polymarket_us,spread,context_router,10,4,1,5,10,0,0,2080,229,105,111,75,44,50,-6,30,229,0
+kalshi,total,frozen_1,10,0,10,0,7,0,3,2080,2079,1062,1062,1087,0,0,0,-25,2079,0
+four venues,total,frozen_1,40,0,40,0,23,7,10,8320,6468,3296,3296,3317,0,0,0,-21,6468,0
+kalshi,total,frozen_2,10,6,1,3,6,1,3,2080,2079,1106,1062,1087,435,391,44,19,2079,0
+four venues,total,frozen_2,40,21,4,15,26,2,12,8320,6468,3358,3296,3317,1306,1244,62,41,6468,0
+kalshi,total,frozen_3,10,4,0,6,4,0,6,2080,2079,1032,1062,1087,322,352,-30,-55,2079,0
+four venues,total,frozen_3,40,19,1,20,18,2,20,8320,6468,3228,3296,3317,1104,1172,-68,-89,6468,0
+kalshi,total,frozen_4,10,5,0,5,4,0,6,2080,2079,1043,1062,1087,340,359,-19,-44,2079,0
+four venues,total,frozen_4,40,19,2,19,24,1,15,8320,6468,3337,3296,3317,1255,1214,41,20,6468,0
+kalshi,total,frozen_5,10,6,0,4,5,0,5,2080,2079,1085,1062,1087,332,309,23,-2,2079,0
+four venues,total,frozen_5,40,23,2,15,23,4,13,8320,6468,3359,3296,3317,1143,1080,63,42,6468,0
+kalshi,total,popular_vote,10,4,0,6,4,1,5,2080,2079,1078,1062,1087,331,315,16,-9,2079,0
+four venues,total,popular_vote,40,15,1,24,23,2,15,8320,6468,3278,3296,3317,1059,1077,-18,-39,6464,4
+kalshi,total,equal_family,10,4,1,5,5,0,5,2080,2079,1085,1062,1087,326,303,23,-2,2063,16
+four venues,total,equal_family,40,11,4,25,20,2,18,8320,6468,3281,3296,3317,1052,1067,-15,-36,6411,57
+kalshi,total,validation_points,10,4,0,6,4,1,5,2080,2079,1079,1062,1087,317,300,17,-8,2079,0
+four venues,total,validation_points,40,11,1,28,20,2,18,8320,6468,3265,3296,3317,1032,1063,-31,-52,6468,0
+kalshi,total,family_average,10,4,0,6,3,2,5,2080,2079,1061,1062,1087,372,373,-1,-26,2079,0
+four venues,total,family_average,40,26,3,11,27,2,11,8320,6468,3412,3296,3317,1314,1198,116,95,6468,0
+kalshi,total,error_weighted,10,4,2,4,4,0,6,2080,2079,1070,1062,1087,375,367,8,-17,2079,0
+four venues,total,error_weighted,40,25,4,11,28,0,12,8320,6468,3399,3296,3317,1282,1179,103,82,6468,0
+kalshi,total,complementary_pair,10,3,0,7,3,0,7,2080,2079,1043,1062,1087,441,460,-19,-44,2079,0
+four venues,total,complementary_pair,40,19,3,18,23,2,15,8320,6468,3300,3296,3317,1368,1364,4,-17,6468,0
+kalshi,total,ridge_stack,10,7,0,3,5,1,4,2080,2079,1086,1062,1087,388,364,24,-1,2079,0
+four venues,total,ridge_stack,40,28,5,7,30,1,9,8320,6468,3421,3296,3317,1436,1311,125,104,6468,0
+kalshi,total,team_average,10,4,0,6,2,0,8,2080,2079,1058,1062,1087,362,366,-4,-29,2079,0
+four venues,total,team_average,40,22,3,15,25,2,13,8320,6468,3358,3296,3317,1223,1161,62,41,6468,0
+kalshi,total,constrained_blend,10,3,0,7,3,1,6,2080,2079,1052,1062,1087,356,366,-10,-35,2079,0
+four venues,total,constrained_blend,40,22,3,15,28,1,11,8320,6468,3385,3296,3317,1288,1199,89,68,6468,0
+kalshi,total,disagreement_stack,10,5,0,5,4,0,6,2080,2079,1062,1062,1087,389,389,0,-25,2079,0
+four venues,total,disagreement_stack,40,27,2,11,28,1,11,8320,6468,3401,3296,3317,1429,1324,105,84,6468,0
+kalshi,total,game_specialists,10,3,1,6,4,0,6,2080,2079,1047,1062,1087,363,378,-15,-40,2079,0
+four venues,total,game_specialists,40,21,5,14,29,0,11,8320,6468,3373,3296,3317,1319,1242,77,56,6468,0
+kalshi,total,reliability_blend,10,3,0,7,3,0,7,2080,2079,1048,1062,1087,357,371,-14,-39,2079,0
+four venues,total,reliability_blend,40,22,3,15,28,0,12,8320,6468,3370,3296,3317,1301,1227,74,53,6468,0
+kalshi,total,season_stability,10,3,0,7,2,0,8,2080,2079,1056,1062,1087,362,368,-6,-31,2079,0
+four venues,total,season_stability,40,20,3,17,26,1,13,8320,6468,3371,3296,3317,1257,1182,75,54,6468,0
+kalshi,total,minority_forecast,10,4,0,6,2,0,8,2080,2079,1049,1062,1087,354,367,-13,-38,2079,0
+four venues,total,minority_forecast,40,20,4,16,25,1,14,8320,6468,3353,3296,3317,1244,1187,57,36,6468,0
+kalshi,total,market_correction,10,4,0,6,3,1,6,2080,2079,1051,1062,1087,377,388,-11,-36,2079,0
+four venues,total,market_correction,40,23,5,12,27,2,11,8320,6468,3378,3296,3317,1405,1323,82,61,6468,0
+kalshi,total,second_stage_blend,10,4,0,6,4,1,5,2080,2079,1067,1062,1087,358,353,5,-20,2079,0
+four venues,total,second_stage_blend,40,24,2,14,29,1,10,8320,6468,3415,3296,3317,1307,1188,119,98,6468,0
+kalshi,total,cluster_balance,10,4,0,6,3,0,7,2080,2079,1064,1062,1087,364,362,2,-23,2079,0
+four venues,total,cluster_balance,40,24,0,16,26,1,13,8320,6468,3367,3296,3317,1229,1158,71,50,6468,0
+kalshi,total,peer_correction,10,4,0,6,3,0,7,2080,2079,1057,1062,1087,351,356,-5,-30,2079,0
+four venues,total,peer_correction,40,23,2,15,27,1,12,8320,6468,3387,3296,3317,1247,1156,91,70,6468,0
+kalshi,total,directional_correction,10,6,0,4,6,0,4,2080,2079,1082,1062,1087,397,377,20,-5,2079,0
+four venues,total,directional_correction,40,20,2,18,26,1,13,8320,6468,3363,3296,3317,1346,1279,67,46,6468,0
+kalshi,total,context_router,10,4,0,6,4,1,5,2080,2079,1061,1062,1087,351,352,-1,-26,2079,0
+four venues,total,context_router,40,22,1,17,28,1,11,8320,6468,3390,3296,3317,1287,1193,94,73,6468,0
+draftkings,total,frozen_1,10,0,10,0,4,2,4,2080,2080,1048,1048,1074,0,0,0,-26,2080,0
+draftkings,total,frozen_2,10,6,0,4,7,0,3,2080,2080,1081,1048,1074,414,381,33,7,2080,0
+draftkings,total,frozen_3,10,5,0,5,4,1,5,2080,2080,1045,1048,1074,327,330,-3,-29,2080,0
+draftkings,total,frozen_4,10,4,0,6,6,0,4,2080,2080,1081,1048,1074,405,372,33,7,2080,0
+draftkings,total,frozen_5,10,7,0,3,5,0,5,2080,2080,1069,1048,1074,380,359,21,-5,2080,0
+draftkings,total,popular_vote,10,5,0,5,5,0,5,2080,2080,1040,1048,1074,328,336,-8,-34,2077,3
+draftkings,total,equal_family,10,3,0,7,4,0,6,2080,2080,1045,1048,1074,332,335,-3,-29,2065,15
+draftkings,total,validation_points,10,3,0,7,5,0,5,2080,2080,1036,1048,1074,323,335,-12,-38,2080,0
+draftkings,total,family_average,10,8,0,2,6,0,4,2080,2080,1096,1048,1074,419,371,48,22,2080,0
+draftkings,total,error_weighted,10,7,0,3,6,0,4,2080,2080,1085,1048,1074,400,363,37,11,2080,0
+draftkings,total,complementary_pair,10,3,0,7,5,0,5,2080,2080,1040,1048,1074,425,433,-8,-34,2080,0
+draftkings,total,ridge_stack,10,9,0,1,7,0,3,2080,2080,1102,1048,1074,471,417,54,28,2080,0
+draftkings,total,team_average,10,5,0,5,6,0,4,2080,2080,1065,1048,1074,369,352,17,-9,2080,0
+draftkings,total,constrained_blend,10,5,0,5,6,0,4,2080,2080,1083,1048,1074,394,359,35,9,2080,0
+draftkings,total,disagreement_stack,10,7,0,3,7,0,3,2080,2080,1100,1048,1074,462,410,52,26,2080,0
+draftkings,total,game_specialists,10,4,1,5,6,0,4,2080,2080,1079,1048,1074,402,371,31,5,2080,0
+draftkings,total,reliability_blend,10,5,0,5,6,0,4,2080,2080,1077,1048,1074,388,359,29,3,2080,0
+draftkings,total,season_stability,10,5,0,5,6,0,4,2080,2080,1068,1048,1074,375,355,20,-6,2080,0
+draftkings,total,minority_forecast,10,5,2,3,6,0,4,2080,2080,1075,1048,1074,384,357,27,1,2080,0
+draftkings,total,market_correction,10,6,1,3,7,0,3,2080,2080,1092,1048,1074,454,410,44,18,2080,0
+draftkings,total,second_stage_blend,10,6,0,4,6,0,4,2080,2080,1097,1048,1074,411,362,49,23,2080,0
+draftkings,total,cluster_balance,10,5,0,5,6,0,4,2080,2080,1064,1048,1074,368,352,16,-10,2080,0
+draftkings,total,peer_correction,10,5,0,5,6,0,4,2080,2080,1079,1048,1074,384,353,31,5,2080,0
+draftkings,total,directional_correction,10,6,1,3,5,1,4,2080,2080,1083,1048,1074,439,404,35,9,2080,0
+draftkings,total,context_router,10,4,0,6,5,0,5,2080,2080,1076,1048,1074,403,375,28,2,2080,0
+fanduel,total,frozen_1,10,0,10,0,4,3,3,2080,2080,1058,1058,1067,0,0,0,-9,2080,0
+fanduel,total,frozen_2,10,5,1,4,5,0,5,2080,2080,1051,1058,1067,407,414,-7,-16,2080,0
+fanduel,total,frozen_3,10,4,1,5,2,1,7,2080,2080,1031,1058,1067,405,432,-27,-36,2080,0
+fanduel,total,frozen_4,10,5,0,5,5,0,5,2080,2080,1079,1058,1067,464,443,21,12,2080,0
+fanduel,total,frozen_5,10,6,1,3,4,3,3,2080,2080,1083,1058,1067,395,370,25,16,2080,0
+fanduel,total,popular_vote,10,4,0,6,4,1,5,2080,2080,1050,1058,1067,364,372,-8,-17,2079,1
+fanduel,total,equal_family,10,3,1,6,2,1,7,2080,2080,1042,1058,1067,359,375,-16,-25,2056,24
+fanduel,total,validation_points,10,3,0,7,2,0,8,2080,2080,1039,1058,1067,355,374,-19,-28,2080,0
+fanduel,total,family_average,10,8,1,1,8,0,2,2080,2080,1114,1058,1067,467,411,56,47,2080,0
+fanduel,total,error_weighted,10,8,0,2,8,0,2,2080,2080,1103,1058,1067,451,406,45,36,2080,0
+fanduel,total,complementary_pair,10,7,1,2,5,2,3,2080,2080,1086,1058,1067,460,432,28,19,2080,0
+fanduel,total,ridge_stack,10,7,2,1,8,0,2,2080,2080,1096,1058,1067,524,486,38,29,2080,0
+fanduel,total,team_average,10,8,1,1,7,2,1,2080,2080,1098,1058,1067,443,403,40,31,2080,0
+fanduel,total,constrained_blend,10,9,0,1,9,0,1,2080,2080,1115,1058,1067,488,431,57,48,2080,0
+fanduel,total,disagreement_stack,10,9,0,1,7,1,2,2080,2080,1103,1058,1067,525,480,45,36,2080,0
+fanduel,total,game_specialists,10,9,0,1,9,0,1,2080,2080,1111,1058,1067,503,450,53,44,2080,0
+fanduel,total,reliability_blend,10,9,0,1,9,0,1,2080,2080,1109,1058,1067,505,454,51,42,2080,0
+fanduel,total,season_stability,10,8,0,2,8,1,1,2080,2080,1111,1058,1067,471,418,53,44,2080,0
+fanduel,total,minority_forecast,10,6,1,3,7,1,2,2080,2080,1094,1058,1067,456,420,36,27,2080,0
+fanduel,total,market_correction,10,8,1,1,7,1,2,2080,2080,1100,1058,1067,522,480,42,33,2080,0
+fanduel,total,second_stage_blend,10,9,0,1,9,0,1,2080,2080,1116,1058,1067,489,431,58,49,2080,0
+fanduel,total,cluster_balance,10,9,0,1,7,1,2,2080,2080,1103,1058,1067,449,404,45,36,2080,0
+fanduel,total,peer_correction,10,9,0,1,8,1,1,2080,2080,1116,1058,1067,464,406,58,49,2080,0
+fanduel,total,directional_correction,10,4,1,5,6,0,4,2080,2080,1074,1058,1067,466,450,16,7,2080,0
+fanduel,total,context_router,10,9,0,1,9,0,1,2080,2080,1121,1058,1067,485,422,63,54,2080,0
+polymarket_us,total,frozen_1,10,0,10,0,8,2,0,2080,229,128,128,89,0,0,0,39,229,0
+polymarket_us,total,frozen_2,10,4,2,4,8,1,1,2080,229,120,128,89,50,58,-8,31,229,0
+polymarket_us,total,frozen_3,10,6,0,4,8,0,2,2080,229,120,128,89,50,58,-8,31,229,0
+polymarket_us,total,frozen_4,10,5,2,3,9,1,0,2080,229,134,128,89,46,40,6,45,229,0
+polymarket_us,total,frozen_5,10,4,1,5,9,1,0,2080,229,122,128,89,36,42,-6,33,229,0
+polymarket_us,total,popular_vote,10,2,1,7,10,0,0,2080,229,110,128,89,36,54,-18,21,229,0
+polymarket_us,total,equal_family,10,1,2,7,9,1,0,2080,229,109,128,89,35,54,-19,20,227,2
+polymarket_us,total,validation_points,10,1,1,8,9,1,0,2080,229,111,128,89,37,54,-17,22,229,0
+polymarket_us,total,family_average,10,6,2,2,10,0,0,2080,229,141,128,89,56,43,13,52,229,0
+polymarket_us,total,error_weighted,10,6,2,2,10,0,0,2080,229,141,128,89,56,43,13,52,229,0
+polymarket_us,total,complementary_pair,10,6,2,2,10,0,0,2080,229,131,128,89,42,39,3,42,229,0
+polymarket_us,total,ridge_stack,10,5,3,2,10,0,0,2080,229,137,128,89,53,44,9,48,229,0
+polymarket_us,total,team_average,10,5,2,3,10,0,0,2080,229,137,128,89,49,40,9,48,229,0
+polymarket_us,total,constrained_blend,10,5,3,2,10,0,0,2080,229,135,128,89,50,43,7,46,229,0
+polymarket_us,total,disagreement_stack,10,6,2,2,10,0,0,2080,229,136,128,89,53,45,8,47,229,0
+polymarket_us,total,game_specialists,10,5,3,2,10,0,0,2080,229,136,128,89,51,43,8,47,229,0
+polymarket_us,total,reliability_blend,10,5,3,2,10,0,0,2080,229,136,128,89,51,43,8,47,229,0
+polymarket_us,total,season_stability,10,4,3,3,10,0,0,2080,229,136,128,89,49,41,8,47,229,0
+polymarket_us,total,minority_forecast,10,5,1,4,10,0,0,2080,229,135,128,89,50,43,7,46,229,0
+polymarket_us,total,market_correction,10,5,3,2,10,0,0,2080,229,135,128,89,52,45,7,46,229,0
+polymarket_us,total,second_stage_blend,10,5,2,3,10,0,0,2080,229,135,128,89,49,42,7,46,229,0
+polymarket_us,total,cluster_balance,10,6,0,4,10,0,0,2080,229,136,128,89,48,40,8,47,229,0
+polymarket_us,total,peer_correction,10,5,2,3,10,0,0,2080,229,135,128,89,48,41,7,46,229,0
+polymarket_us,total,directional_correction,10,4,0,6,9,0,1,2080,229,124,128,89,44,48,-4,35,229,0
+polymarket_us,total,context_router,10,5,1,4,10,0,0,2080,229,132,128,89,48,44,4,43,229,0
