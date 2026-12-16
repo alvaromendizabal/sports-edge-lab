@@ -38,12 +38,10 @@ Across all graded outright outcomes the highest record was 704/901.
 
 The preseason winner rule scored 616/816, the weekly rule scored 618/816, and Kalshi scored 620/816.
 
-**Picks · 2026-12-15 through 2026-12-22, Pacific**
+**Picks · 2026-12-16 through 2026-12-23, Pacific**
 
 | Game | T−15 Pacific | Winner | Spread | Total | Issue |
 |---|---|---|---|---|---|
-| Kennesaw State vs Tulsa | Dec 15, 02:15 PM PST | Kennesaw State 53.7% · quoted Dec 08 09:33:15 PST · issued Dec 08 09:33:51 PST | no reported live pair; no two-sided Kalshi price with a frozen issue is available | no reported live pair; no two-sided Kalshi price with a frozen issue is available | The Odds API / Kalshi |
-| Buffalo vs North Texas | Dec 15, 05:45 PM PST | Buffalo 53.7% · quoted Dec 08 09:33:15 PST · issued Dec 08 09:33:51 PST | no reported live pair; no two-sided Kalshi price with a frozen issue is available | no reported live pair; no two-sided Kalshi price with a frozen issue is available | The Odds API / Kalshi |
 | South Alabama vs Fresno State | Dec 16, 04:15 PM PST | South Alabama 58.5% · quoted Dec 08 09:33:15 PST · issued Dec 08 09:33:51 PST | no reported live pair; no two-sided Kalshi price with a frozen issue is available | no reported live pair; no two-sided Kalshi price with a frozen issue is available | The Odds API / Kalshi |
 | UConn vs Florida Atlantic | Dec 18, 07:45 AM PST | Florida Atlantic 51.1% · quoted Dec 08 09:33:15 PST · issued Dec 08 09:33:51 PST | no reported live pair; no two-sided Kalshi price with a frozen issue is available | no reported live pair; no two-sided Kalshi price with a frozen issue is available | The Odds API / Kalshi |
 | Cincinnati vs Alabama | Dec 18, 11:15 AM PST | Alabama 65.3% · quoted Dec 08 09:33:15 PST · issued Dec 08 09:33:51 PST | no reported live pair; no two-sided Kalshi price with a frozen issue is available | no reported live pair; no two-sided Kalshi price with a frozen issue is available | The Odds API / Kalshi |
@@ -56,6 +54,10 @@ The preseason winner rule scored 616/816, the weekly rule scored 618/816, and Ka
 | Delaware vs Miami (OH) | Dec 22, 10:15 AM PST | Miami (OH) 60.6% · quoted Dec 08 09:33:15 PST · issued Dec 08 09:33:51 PST | no reported live pair; no two-sided Kalshi price with a frozen issue is available | no reported live pair; no two-sided Kalshi price with a frozen issue is available | The Odds API / Kalshi |
 | Toledo vs Georgia Southern | Dec 22, 01:45 PM PST | Georgia Southern 51.1% · quoted Dec 08 09:33:15 PST · issued Dec 08 09:33:51 PST | no reported live pair; no two-sided Kalshi price with a frozen issue is available | no reported live pair; no two-sided Kalshi price with a frozen issue is available | The Odds API / Kalshi |
 | Arizona State vs Washington | Dec 22, 05:15 PM PST | Washington 55.8% · quoted Dec 08 09:33:15 PST · issued Dec 08 09:33:51 PST | no reported live pair; no two-sided Kalshi price with a frozen issue is available | no reported live pair; no two-sided Kalshi price with a frozen issue is available | The Odds API / Kalshi |
+| Louisiana vs Jacksonville State | Dec 23, 10:45 AM PST | Jacksonville State 55.8% · quoted Dec 08 09:33:15 PST · issued Dec 08 09:33:51 PST | no reported live pair; no two-sided Kalshi price with a frozen issue is available | no reported live pair; no two-sided Kalshi price with a frozen issue is available | The Odds API / Kalshi |
+| UTSA vs Air Force | Dec 23, 02:15 PM PST | UTSA 53.7% · quoted Dec 08 09:33:15 PST · issued Dec 08 09:33:51 PST | no reported live pair; no two-sided Kalshi price with a frozen issue is available | no reported live pair; no two-sided Kalshi price with a frozen issue is available | The Odds API / Kalshi |
+| Stanford vs Oregon State | Dec 23, 04:15 PM PST | Oregon State 51.1% · quoted Dec 08 09:05:32 PST · issued Dec 08 09:33:51 PST | no reported live pair; no two-sided Kalshi price with a frozen issue is available | no reported live pair; no two-sided Kalshi price with a frozen issue is available | The Odds API / Kalshi |
+| Liberty vs New Mexico | Dec 23, 05:45 PM PST | Liberty 53.7% · quoted Dec 08 09:33:15 PST · issued Dec 08 09:33:51 PST | no reported live pair; no two-sided Kalshi price with a frozen issue is available | no reported live pair; no two-sided Kalshi price with a frozen issue is available | The Odds API / Kalshi |
 
 **Six registered V160 challenger methods** · Best of six registered challengers on held-out games. The choice among the six uses 2026 validation outcomes.
 
