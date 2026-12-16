@@ -1,0 +1,30 @@
+{
+  "frozen_parameters": "faa2a55e983158babd898f1955d91632ee9b725079b5e3fa420cd5b65c1859ac",
+  "folds": [
+    [
+      2022,
+      554,
+      284
+    ],
+    [
+      2023,
+      838,
+      285
+    ],
+    [
+      2024,
+      1123,
+      285
+    ]
+  ],
+  "training": 1408,
+  "validation": 285,
+  "recent_form": 208,
+  "calculated_utc": "2026-12-16T01:22:48Z",
+  "source_pairs": 144,
+  "games": 16,
+  "signed": 0,
+  "graded": 0,
+  "independent_issues": 0,
+  "weekly_locks_changed": 0
+}

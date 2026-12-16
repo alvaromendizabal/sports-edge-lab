@@ -1,0 +1,10 @@
+validation_venue,market,head_to_head_wins,ties,losses,added_blocks_mean_pp,added_blocks_wins,added_blocks_losses,best_cutoff,best_method,correct,graded,market_correct,old_leader_correct
+kalshi,winner,0,0,10,0.8559989832231825,7,1,T15M,nonlinear_full,189,281,185,196
+kalshi,spread,0,0,10,2.591073661943507,9,0,T5M,extra_full,174,285,169,187
+kalshi,total,0,0,10,0.22908056198441412,6,4,T15M,paired_ordinary,171,285,153,175
+draftkings,winner,0,0,10,-0.06851697925921361,2,6,T2D,extra_full,186,281,182,194
+draftkings,spread,0,0,10,-0.0015759257852428598,3,6,T5D,points_ordinary,162,275,146,171
+draftkings,total,0,0,10,0.8480627140534104,7,2,T15M,bias_ordinary,169,284,144,177
+fanduel,winner,0,0,10,2.929727672637454,10,0,T5M,logistic_full,173,251,167,178
+fanduel,spread,0,0,10,-1.3690884845710805,2,8,T2H,points_ordinary,144,249,133,159
+fanduel,total,0,0,10,0.7638160026485291,7,2,T1D,convex,145,249,120,158

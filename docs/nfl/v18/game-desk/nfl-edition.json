@@ -1,20 +1,21 @@
 {
-  "sequence": 4,
+  "sequence": 5,
   "sport": "NFL",
-  "release": "nfl-r259-208-v4",
+  "release": "nfl-r260-208-v5",
   "ready": true,
   "finals": 208,
   "previous": 208,
   "appended": [],
-  "last_closed": "R259",
+  "last_closed": "R260",
   "week14_graphics": 27,
   "validation": 285,
   "cohort": "replay",
   "forward": 0,
   "week15_native_menus": 48,
-  "sha256": "1aa7b67897b0441f2632484a0ac320aa494eedce492fe839a3beb1304ca78b03",
-  "offline_sha256": "560095d8a9426685b394732f445c01f3f91933c6c3bbef051472815459010988",
+  "sha256": "985f59389c8892e1cc6f812566fd5cab6fa957a5594444f0279ce510fa932b7b",
+  "offline_sha256": "eed4077c1777835bb5b49010c6e10155461003b773cd82a65feea9247c03c230",
   "records_sha256": "f1ebc0a8a5cc574f94d4bcee390fda16130cc5ff4223e51ce03f4726124d8d7a",
-  "results_sha256": "4bb2692b9407c78cb8993c1f25800675ea3c28c9c3892088747587f591ca60aa",
-  "top100_sha256": "e04bc0a851e5c0eb4acea3d57426847e69169c8ef42c5c1e016adef7a3e5018c"
+  "results_sha256": "605f95f63856a2b68aae83c4181ba989b79a60f43f882b7fa3d70b789279fa52",
+  "top100_sha256": "d4fd0f19bf2f7fd29a624f5651bfb9fc16210be46822991d7cb0f9f7c703b0af",
+  "forecasts": "Unsigned experimental score projection, 16 games"
 }

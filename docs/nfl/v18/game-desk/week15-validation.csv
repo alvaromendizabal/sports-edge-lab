@@ -1,0 +1,10 @@
+venue,market,cutoff,correct,market_correct,graded,held,official,brier,outcomes
+kalshi,winner,T1D,169,184,280,5,285,0.22604,2025 validation reconstruction
+kalshi,spread,T1D,145,171,284,1,285,0.25529,2025 validation reconstruction
+kalshi,total,T1D,136,132,284,1,285,0.25987,2025 validation reconstruction
+draftkings,winner,T1D,170,180,281,4,285,0.22586,2025 validation reconstruction
+draftkings,spread,T1D,136,148,280,5,285,0.26466,2025 validation reconstruction
+draftkings,total,T1D,139,141,282,3,285,0.25852,2025 validation reconstruction
+fanduel,winner,T1D,154,166,249,36,285,0.21875,2025 validation reconstruction
+fanduel,spread,T1D,115,123,248,37,285,0.26819,2025 validation reconstruction
+fanduel,total,T1D,124,120,249,36,285,0.25812,2025 validation reconstruction

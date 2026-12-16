@@ -24,3 +24,10 @@ python3 rebuild_records.py official-games.csv roles.csv desk-208.csv.gz replay-2
 ```
 
 For each subsequent edition substitute its final census, frozen role list, graded calls and new destination. Keep the old ledger. Preserve missing calls as rows with a reason and empty results. The checker rejects duplicate or dropped game slots and inconsistent lines. It writes matched control and model results for strict and inclusive panels. Compare these totals to every rendered card before release. This script does not infer grades, issue picks, make network calls or publish an unreviewed package.
+
+
+## New-game eligibility and reproducible replay
+
+Use the [event regrader](../../../docs/nfl/v18/r260-results/postgame/README.md) with the verified election and official final receipts. A game without a frozen forecast must still increment every panel’s official count. Do not turn a missing call into a loss. Reconcile the All-Pro Panel and model-level fallback counts before publication. A late correction creates a new revision.
+
+Future elections must preserve the original trained pipeline before validation. Store the transformations, fitted parameters, calibration, fallback and ensemble states privately with a versioned input schema and digests. Restore them in a clean process and prove equivalence against the frozen reference predictions. Add new fixtures to the inference ledger without changing fit inputs. At each deadline, require an eligible same-venue pair, as-of features and independent receipt. If any is missing, keep the question unissued. A later preview cannot replace an expired decision.

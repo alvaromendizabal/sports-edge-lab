@@ -1,5 +1,9 @@
 # Janus NFL game desk
 
+[Expanded results](../r260-results/) · [Week 15 evidence](../r260-results/week15/issue-check.md) · [Validation leaders](../r260-results/validation/top.csv) · [Replayed top 100](../r260-results/all-pro/historical-100.csv) · [All-Pro Panel](../r260-results/all-pro/README.md)
+
+The R260 results page lists five replay standouts from the validation reserves and the frozen 2025 choices separately. The Game desk retains the archived five for older issued and reconstructed decisions, including the records below. As-of previews stay separate from signed picks. All unsupported questions show as holds.
+
 [Live game desk](https://nfl.janusforecast.com/#tab=desk&week=REG-15&game=2026_15_SF_LAC&source=kalshi&market=spread&cutoff=T1D&basis=causal&design=native) · [Interactive HTML](index.html) · [Matched counts](matched-208.csv) · [Pittsburgh–Jacksonville audit](matched-208-audit.csv) · [Methods](matched-208-methods.md) · [Release hashes](nfl-edition.json)
 
 The game desk lists historical replay leaders first. Switch to Fixed rank for the original order. Select Compare to view five rows together. Select a model for details or pin it across views. Use Offline on the live site to package full-size Stories with the edition. The model data is embedded in this directory’s HTML. The live site hosts the supporting media and earlier site resources.
@@ -19,3 +23,4 @@ The earlier display sorted 127/197 ahead of 131/206 on percentage alone. The all
 [2025 election and historical replay](../r259-results/) · [R259 interactive tables](../r259-results/r259-full.html) · [All-Pro Panel](../r259-results/r259-team-audit.md) · [Refresh after each final](refresh_champions.md) · [R258 archive](../r258-results/)
 
 The 2025 choices stay fixed. Older historical leaders use all finals for the primary count. Matched accuracy breaks ties. Public Week 15 displays distinguish current quotes, older scoring projections, sportsbook previews and unsigned calls. No historical call receives a forward grade.
+
