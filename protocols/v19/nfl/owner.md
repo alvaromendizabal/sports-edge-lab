@@ -12,6 +12,8 @@ Compare the combined forecasts, fixed market control and models of earlier marke
 
 NFL validation covers 285 games including 13 postseason games. Preserve the 207-game snapshot and the separately appended PIT–JAX result as the original 208 exposed finals. Append subsequent finals once by stable ID. Exposed results remain historical replay only. The [dated NFL audit](../target-construction.md#nfl-worked-example-from-december-16-2026) records 12 verified flex prices, five shifted decisions and 27 separately identified title pairs. The owner approved excluding the 44 unresolved training pairs across five games. Keep every other verified question from those games. Leave the 26 dated comparisons outside primary training. Recheck the source ledger before each new study and require a separate decision on new exclusions.
 
+Apply [site maintenance](../site-maintenance.md) on every authorized refresh. Preserve the existing layout. Show descriptive model names and dates. Keep run numbers, model versions, internal IDs and pipeline labels private. Update picks, records and team histories without refitting or creating unattended jobs.
+
 [V19 season split and test eligibility](../seasons.md)
 
 **Train on 2020–21 through 2024–25. Use 2025–26 for validation only and 2026–27 for testing only. Football uses start years 2020–2024 for training, 2025 for validation and 2026 for testing. Keep postseason with its starting season.**

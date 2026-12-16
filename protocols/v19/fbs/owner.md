@@ -10,6 +10,8 @@ Compare the combined forecasts, fixed market control and models of earlier marke
 
 **If a price is missing**, retain the game and all its other verified questions. Report missing IDs before fitting. Use only approved exclusions. Respect any active pause. Omit only the affected pairs. Compare each book separately and a separate pooled model using both books, preserving source labels and unit total weight per game within a market and cutoff. Never copy a price between venues. Keep unconfirmed reports and stale published lines in a separate comparison.
 
+Apply [site maintenance](../site-maintenance.md) on every authorized refresh. Preserve the existing layout. Show descriptive model names and dates. Keep run numbers, model versions, internal IDs and pipeline labels private. Update picks, records and team histories without refitting or creating unattended jobs.
+
 [V19 season split and test eligibility](../seasons.md)
 
 **Train on 2020–21 through 2024–25. Use 2025–26 for validation only and 2026–27 for testing only. Football uses start years 2020–2024 for training, 2025 for validation and 2026 for testing. Keep postseason with its starting season.**

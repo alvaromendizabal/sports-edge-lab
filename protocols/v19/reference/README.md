@@ -20,6 +20,8 @@ Require an immutable lock of every listed component before the first 2026 cutoff
 
 ## Five-project checks
 
+- [test_site_maintenance.py](test_site_maintenance.py) checks the [maintenance guide](../site-maintenance.md), five owner prompts and public naming rules. Live layout, current picks and release parity require separate checks against the actual site.
+
 - [price_features.py](price_features.py) builds two-sided numeric inputs from a single authenticated question. See [the line and price rules](../line-inputs.md) and [invented pairs](test_price_features.py). Check the training schema and the actual inference inputs separately. An eligible quote alone does not prove a fitted model used it. Verify sport features, the contract, the signed line where applicable and both payouts together in each new candidate.
 - [test_kalshi_coverage.py](test_kalshi_coverage.py) verifies the [coverage directive](../kalshi.md), prompt placement and expected panel counts on synthetic IDs. Live coverage requires independent receipts.
 - [test_janus.py](test_janus.py) exercises [janus.py](janus.py) with invented observations. Use `price_sources` and `check_source` for the primary recipes. For the separate pooled study, `pooled_weights` gives one unit per game across the available books within a market and cutoff. Retain the original book for each offer. Seal each normalized question or gap with `target_sha256` after the adapter authenticates the source.

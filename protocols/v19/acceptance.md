@@ -12,6 +12,8 @@ Combine sport features with [the actual line and both quoted payouts](line-input
 
 ## Additional release checks
 
+Apply [site maintenance](site-maintenance.md) on every authorized update. Verify the same picks and records on all three surfaces. Check old links, corrections and rollback. Reject exposed run numbers, model versions, internal IDs or pipeline labels in the fan experience.
+
 - Verify availability clocks, replacement attribution, returns, conserved roles and missing data. Rebuild matched ablations separately for spreads and totals. Reject any use of later participation to reconstruct an earlier lineup.
 - Reconcile the 28-method register, at least 25 distinct eligible scikit-learn identities per sport for each of spread and total, extra libraries, held cohorts, all cutoff comparisons and the full algorithm leaderboard. A gap keeps research partial. Never hide an unsuccessful trial.
 - Reconcile approved Stories, original digests, team and matchup links, publication dates, both phone and desktop navigation, and the disconnected export. Reject any retired artwork or change to a forecast or grade from a display-only edit. An editorial build can ship independently while research remains incomplete.

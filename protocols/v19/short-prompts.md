@@ -2,7 +2,7 @@
 
 Copy one block into its project chat. Each sport keeps its own data, fitted states and grades. Follow the shared [target rules](target-construction.md) and [venue rules](venue-models.md).
 
-[Kalshi](kalshi.md) · [Line inputs](line-inputs.md) · [Features](features.md) · [Algorithms](algorithms.md) · [Injuries](injuries.md) · [Stories](stories.md)
+[Kalshi](kalshi.md) · [Line inputs](line-inputs.md) · [Features](features.md) · [Algorithms](algorithms.md) · [Injuries](injuries.md) · [Stories](stories.md) · [Site maintenance](site-maintenance.md)
 
 ## NFL
 
@@ -22,6 +22,8 @@ Rebuild changed targets and dependent fits. Attempt 28 methods. Tune 25+ distinc
 Save all fitted states before validation. For Polymarket US, validate and select exclusively on Kalshi 2025–26. Label that basis. Test only on Polymarket US 2026–27. Other venues use their own prices. Freeze models, policies, delegates and cutoffs before testing. Never refit. Beat each venue and target 75% per market.
 
 Regrade up to 100 frozen models per venue, market and cutoff after each final. Separate historical leaders, validation ranks and signed forward picks. Show correct over all finals, matched controls, five switchable leaders, features and team histories. Verify picks, results and failures on nfl.janusforecast.com, GitHub and offline. Preserve 27 Week 14 graphics and later approved Stories, Cutback #53 and Porcelain default/reset.
+
+Apply site maintenance at https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v19/site-maintenance.md on each authorized refresh. Preserve the existing layout. Show descriptive names and dates. Keep run numbers, model versions, internal IDs and pipeline labels private.
 
 Verify cost and worker limits. Use all qualified cores. Report leaders, inputs and progress every 10–15s. Create no unattended jobs. Qualify, upload and return one SHA-256-guarded command. I launch the main. Launch only if I explicitly delegate this run.
 ```
@@ -45,6 +47,8 @@ Save all fitted states before validation. For Polymarket US, validate and select
 
 Regrade up to 100 frozen models per venue, market and cutoff after each final. Separate historical leaders, validation ranks and signed forward picks. Show correct over all finals, matched controls, five switchable leaders, features and team histories. Verify picks, results and failures on cfb.janusforecast.com, GitHub and offline. Preserve approved Stories, Cutback #53 and Porcelain default/reset.
 
+Apply site maintenance at https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v19/site-maintenance.md on each authorized refresh. Preserve the existing layout. Show descriptive names and dates. Keep run numbers, model versions, internal IDs and pipeline labels private.
+
 Verify cost and worker limits. Use all qualified cores. Report leaders, inputs and progress every 10–15s. Create no unattended jobs. Qualify, upload and return one SHA-256-guarded command. I launch the main. Launch only if I explicitly delegate this run.
 ```
 
@@ -66,6 +70,8 @@ Rebuild changed targets and dependent fits. Attempt 28 methods. Tune 25+ distinc
 Save all fitted states before validation. For Polymarket US, validate and select exclusively on Kalshi 2025–26. Label that basis. Test only on Polymarket US 2026–27. Other venues use their own prices. Freeze models, policies, delegates and cutoffs before testing. Never refit. Beat each venue and target 75% per market.
 
 Regrade up to 100 frozen models per venue, market and cutoff after each final. Separate historical leaders, validation ranks and signed forward picks. Show correct over all finals, matched controls, five switchable leaders, features and team histories. Verify picks, results and failures on nba.janusforecast.com, GitHub and offline. Preserve approved Stories, Cutback #53 and Porcelain default/reset.
+
+Apply site maintenance at https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v19/site-maintenance.md on each authorized refresh. Preserve the existing layout. Show descriptive names and dates. Keep run numbers, model versions, internal IDs and pipeline labels private.
 
 Verify cost and worker limits. Use all qualified cores. Report leaders, inputs and progress every 10–15s. Create no unattended jobs. Qualify, upload and return one SHA-256-guarded command. I launch the main. Launch only if I explicitly delegate this run.
 ```
@@ -89,6 +95,8 @@ Save all fitted states before validation. For Polymarket US, validate and select
 
 Regrade up to 100 frozen models per venue, market and cutoff after each final. Separate historical leaders, validation ranks and signed forward picks. Show correct over all finals, matched controls, five switchable leaders, features and team histories. Verify picks, results and failures on ncaam.janusforecast.com, GitHub and offline. Preserve approved Stories, Cutback #53 and Porcelain default/reset.
 
+Apply site maintenance at https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v19/site-maintenance.md on each authorized refresh. Preserve the existing layout. Show descriptive names and dates. Keep run numbers, model versions, internal IDs and pipeline labels private.
+
 Verify cost and worker limits. Use all qualified cores. Report leaders, inputs and progress every 10–15s. Create no unattended jobs. Qualify, upload and return one SHA-256-guarded command. I launch the main. Launch only if I explicitly delegate this run.
 ```
 
@@ -110,6 +118,8 @@ Rebuild changed targets and dependent fits. Attempt 28 methods. Tune 25+ distinc
 Save all fitted states before validation. For Polymarket US, validate and select exclusively on Kalshi 2025–26. Label that basis. Test only on Polymarket US 2026–27. Other venues use their own prices. Freeze models, policies, delegates and cutoffs before testing. Never refit. Beat each venue and target 75% per market.
 
 Regrade up to 100 frozen models per venue, market and cutoff after each final. Separate historical leaders, validation ranks and signed forward picks. Show correct over all finals, matched controls, five switchable leaders, features and team histories. Verify picks, results and failures on ncaaw.janusforecast.com, GitHub and offline. Preserve approved Stories, Cutback #53 and Porcelain default/reset.
+
+Apply site maintenance at https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v19/site-maintenance.md on each authorized refresh. Preserve the existing layout. Show descriptive names and dates. Keep run numbers, model versions, internal IDs and pipeline labels private.
 
 Verify cost and worker limits. Use all qualified cores. Report leaders, inputs and progress every 10–15s. Create no unattended jobs. Qualify, upload and return one SHA-256-guarded command. I launch the main. Launch only if I explicitly delegate this run.
 ```
