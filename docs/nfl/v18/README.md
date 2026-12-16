@@ -1,5 +1,13 @@
 # NFL · Janus Forecast V18
 
+## Week 15 picks
+
+[Open the game desk](https://nfl.janusforecast.com/) · [Latest five](r271-results/NFL-Week15-Latest-v20.csv) · [Every cutoff](r271-results/NFL-Week15-Picks-v20.csv) · [Season results and failures](r271-results/) · [Why the shared two-hour comparison had 246 games](r271-results/R271-Kalshi-timing.md)
+
+The December 16 edition has 16 games, four venues and three markets at ten cutoffs. Each of the 1,920 questions has five picks. The 1,728 early forecasts use the prices on file when calculated. The remaining 192 are reconstructions using archived pregame prices. These records are separate from verified forward results. The display keeps all 208 finals in view across venues, with the number of graded games shown separately.
+
+## Previous editions
+
 [Week 15 previews](https://nfl.janusforecast.com/#tab=week15&source=kalshi&cutoff=T1D&w15set=r269) · [One-day picks](r269-results/NFL-Week15-R269-One-Day.csv) · [R269 results](r269-results/) · [All 120 panels](r269-results/R269-panels.csv) · [Changes since R268](r269-results/R268-R269-comparison.csv)
 
 R269 completed 1,287,021 configurations with zero reported fit failures. The 208-final replay compares 100 individual models per panel, the five selected on 2025 validation and 39 All-Pro combinations. The [original top five](r269-results/Week15-original-five-ledger.csv.gz) supply 2,302 unsigned Week 15 previews. Their 587 overlaps with the reserve count only once. A missing model retains its empty rank.
