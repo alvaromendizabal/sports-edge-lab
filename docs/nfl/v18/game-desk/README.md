@@ -2,6 +2,10 @@
 
 [Expanded results](../r260-results/) · [Week 15 evidence](../r260-results/week15/issue-check.md) · [Validation leaders](../r260-results/validation/top.csv) · [Replayed top 100](../r260-results/all-pro/historical-100.csv) · [All-Pro Panel](../r260-results/all-pro/README.md)
 
+[Five early Week 15 picks per supported question](../r260-results/week15/five/README.md) · [Picks and holds](../r260-results/week15/five/picks.csv) · [All nine candidates on 2025 validation](../r260-results/week15/five/validation.csv)
+
+At 5:41 p.m. Pacific, 16 games had score previews and 144 distinct price pairs supported 1,296 open slots. The models use a separate training freeze, with five early forecasts per supported slot. These 6,480 previews are unsigned. Earlier deadlines and unsupported Polymarket US contracts remain held.
+
 The R260 results page lists five replay standouts from the validation reserves and the frozen 2025 choices separately. The Game desk retains the archived five for older issued and reconstructed decisions, including the records below. As-of previews stay separate from signed picks. All unsupported questions show as holds.
 
 [Live game desk](https://nfl.janusforecast.com/#tab=desk&week=REG-15&game=2026_15_SF_LAC&source=kalshi&market=spread&cutoff=T1D&basis=causal&design=native) · [Interactive HTML](index.html) · [Matched counts](matched-208.csv) · [Pittsburgh–Jacksonville audit](matched-208-audit.csv) · [Methods](matched-208-methods.md) · [Release hashes](nfl-edition.json)

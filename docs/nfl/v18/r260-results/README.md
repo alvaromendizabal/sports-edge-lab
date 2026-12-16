@@ -2,6 +2,10 @@
 
 [Live NFL results](https://nfl.janusforecast.com/#tab=latest) · [Standalone comparison](r260-full.html) · [Top 100](all-pro/historical-100.csv) · [All-Pro Panel](all-pro/README.md) · [Week 15](week15/week15-forecast.md) · [R261 receipts](r261/launch.json)
 
+[Five early Week 15 picks per supported question](week15/five/README.md) · [Picks and holds](week15/five/picks.csv) · [All nine candidates on 2025 validation](week15/five/validation.csv)
+
+At 5:41 p.m. Pacific, 16 games had score previews and 144 distinct price pairs supported 1,296 open slots. The models use a separate training freeze, with five early forecasts per supported slot. These 6,480 previews are unsigned. Earlier deadlines and unsupported Polymarket US contracts remain held.
+
 R260 finished. All 85 Huber configurations excluded in R259 passed after a higher iteration limit. The earlier worker results, registers and weekly locks were retained. R261 passed two checks and started on December 15, 2026 at about 5:30 p.m. Pacific on 47 workers. This release records its launch, with no R261 score claim.
 
 ## The 208-final comparison

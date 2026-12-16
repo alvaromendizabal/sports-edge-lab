@@ -2,6 +2,10 @@
 
 [Live Game Center](https://nfl.janusforecast.com/) · [R260 results](r260-results/) · [Interactive comparison](r260-results/r260-full.html) · [Week 15](r260-results/week15/week15-forecast.md) · [Stories](https://nfl.janusforecast.com/#tab=stories) · [Owner guide](../../../protocols/v18/nfl/owner.md) · [Short prompt](../../../protocols/v18/nfl/run.md)
 
+[Five early Week 15 picks per supported question](r260-results/week15/five/README.md) · [Picks and holds](r260-results/week15/five/picks.csv) · [All nine candidates on 2025 validation](r260-results/week15/five/validation.csv)
+
+At 5:41 p.m. Pacific, 16 games had score previews and 144 distinct price pairs supported 1,296 open slots. The models use a separate training freeze, with five early forecasts per supported slot. These 6,480 previews are unsigned. Earlier deadlines and unsupported Polymarket US contracts remain held.
+
 ## R260 results and R261 launch
 
 R260 completed 887,479 configurations across all 33 methods, including the 85 prior Huber exclusions. Among the 100 previously selected individuals per panel, the best retrospective counts were 152/208 for winners, 136/208 for spreads and 132/208 for totals. The earlier 139/208 totals record stands separately. No independent forward grade was added.

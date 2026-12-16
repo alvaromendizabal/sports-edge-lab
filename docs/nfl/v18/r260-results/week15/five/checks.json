@@ -1,0 +1,64 @@
+{
+  "archive_manifest_sha256": "5c6d930ceee585e9b767bdab432ec00cb5d460a4b0793444614bcb58c4b42ecb",
+  "asof": "2026-12-16T01:41:02.891916Z",
+  "base_estimators": 8,
+  "corrected_history_matrices": 2,
+  "design_sha256": "b59a51b22ebbc9f3a82f14435414a77d09a1fc3bb2ed0b6e2a7aed7bdef09157",
+  "desk_sha256": "8319c2dfb60b0654283667b82bafcd817debc2ff0b2eb8cf3fca7df95f2c791a",
+  "first_current_form_access_utc": "2026-12-16T01:41:01.730001Z",
+  "fit_freeze_utc": "2026-12-16T01:38:49.439649Z",
+  "fit_sha256": "8ec0997aaabb979d3e555ce2ee2a2cfa0f4fa2cd1667bbca1ebed222a9825603",
+  "fold_error_pairs_per_model": 854,
+  "form_only_games": 208,
+  "last_exposed_game": "2026_14_PIT_JAX",
+  "matched_2025": {
+    "draftkings": 8462,
+    "fanduel": 7453,
+    "kalshi": 8418
+  },
+  "models": 9,
+  "official_grades": 0,
+  "open_preview_roles": 6480,
+  "panels": 90,
+  "picks_sha256": "ebae69aa73210db1e27efe2015172ab49b4d607399c3b003645b567c95266d17",
+  "polymarket_us_transfers_from_fanduel": 30,
+  "post_selection_fits": 0,
+  "question_slots": 1920,
+  "registered_utc": "2026-12-16T01:37:23Z",
+  "roundtrip_games_per_state": 48,
+  "selection_games": 285,
+  "selection_sha256": "52f1c97c3710cfb76cc22b52b1989d9f0c15db8e7d0fd905b2b1d79599aa223d",
+  "selection_utc": "2026-12-16T01:40:00.561258Z",
+  "signed_issues": 0,
+  "slot_counts": {
+    "Deadline passed": 192,
+    "US terms unverified": 432,
+    "Unsigned early preview": 1296
+  },
+  "stored_states": 2,
+  "term_pairs": 144,
+  "training_folds": [
+    [
+      2022,
+      554,
+      284
+    ],
+    [
+      2023,
+      838,
+      285
+    ],
+    [
+      2024,
+      1123,
+      285
+    ]
+  ],
+  "training_games": 1408,
+  "training_only_blend": true,
+  "validation_rows": 810,
+  "validation_sha256": "01993eaa5b279ac32418b21e8b25df53c9887af2a9065835a6030402ddc7213f",
+  "verified_source_files_per_phase": 9,
+  "week15_games": 16,
+  "weekly_locks_changed": 0
+}
