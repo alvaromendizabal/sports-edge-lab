@@ -1,5 +1,11 @@
 # Janus NFL game desk
 
+[Week 15 score previews](https://nfl.janusforecast.com/#tab=week15&source=kalshi&cutoff=T1D) · [R262 reserve](https://nfl.janusforecast.com/#tab=week15&source=kalshi&cutoff=T1D&w15set=reserve) · [R262 results](../r262-results/) · [All 120 panels](../r262-results/R262-panels.csv) · [Changes since R261](../r262-results/R261-R262-comparison.csv)
+
+R262 completed 1,024,934 configurations with zero failures. The 2025 election and 208-game historical replay remain separate. Week 15 contains two unsigned forecast sets. The reserve uses 57 of 192 weekly fields and no timed observations. No verified forward grades have been recorded.
+
+## R261 and prior editions
+
 [Week 15 forecasts](https://nfl.janusforecast.com/#tab=week15) · [R261 results](../r261-results/) · [120 panels](../r261-results/R261-panels.csv) · [Changes from R260](../r261-results/R260-R261-comparison.csv)
 
 The Week 15 board opens with 16 games. Select a venue, deadline and rank, then open a pick for the five-model comparison. The previews are unsigned. R261 regraded 100 individuals across each of 120 panels with 208 official finals, including Pittsburgh at Jacksonville once. There are zero verified forward grades. The All-Pro Panel and historical leaders are separate from the 2025 selections.
