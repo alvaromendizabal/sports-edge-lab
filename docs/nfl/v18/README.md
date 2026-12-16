@@ -2,6 +2,8 @@
 
 ## Week 15 picks
 
+[Price coverage by season, venue and cutoff](r271-results/coverage.md) · R272 stopped pending complete native history. All 208 test finals have historical prices at every venue and cutoff, including Polymarket US display history.
+
 [Open the game desk](https://nfl.janusforecast.com/) · [Latest five](r271-results/NFL-Week15-Latest-v20.csv) · [Every cutoff](r271-results/NFL-Week15-Picks-v20.csv) · [Season results and failures](r271-results/) · [Why the shared two-hour comparison had 246 games](r271-results/R271-Kalshi-timing.md)
 
 The December 16 edition has 16 games, four venues and three markets at ten cutoffs. Each of the 1,920 questions has five picks. The 1,728 early forecasts use the prices on file when calculated. The remaining 192 are reconstructions using archived pregame prices. These records are separate from verified forward results. The display keeps all 208 finals in view across venues, with the number of graded games shown separately.

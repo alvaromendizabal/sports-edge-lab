@@ -1,0 +1,115 @@
+{
+  "release": "nfl-r271-208-v22",
+  "scope": "Local static web and offline editions. Data, lineups and rankings unchanged. Timing windows are displayed only. No server, publication, quote request, model fitting or repricing.",
+  "verified_utc": "2026-12-16T21:03:47Z",
+  "candidate_web_sha256": "82f962e84b1a827ca3ae3d444b24d33e57f61a4dbc147cc7452c6d5a60299401",
+  "candidate_offline_sha256": "a25988460d2d44155fd0a8bfdeebca20b6a64c79ba78d9a55894fb31ccc3623a",
+  "candidate_manifest_sha256": "ffb07920849e3fa1838d786f131b53bb06fd6461afef7f974bceb5a776a1119a",
+  "prior_web_sha256": "cfd910e81de2638a94ac8bf172ba47e00505c6161a59ade5c379d7844ffda8a8",
+  "timing": {
+    "T5M": {
+      "latest_quote_matches": 192,
+      "both_payouts_equal": 192,
+      "early_individual_picks": 960,
+      "earliest_observation": "2026-12-16T19:39:08.770Z",
+      "latest_observation": "2026-12-16T19:54:51.787294Z",
+      "within_ten_minutes_at_capture": 0,
+      "after_cutoff": 0,
+      "different_majority_from_latest_lineup": 36,
+      "by_venue": {
+        "kalshi": 48,
+        "polymarket_us": 48,
+        "draftkings": 48,
+        "fanduel": 48
+      }
+    },
+    "T1H": {
+      "latest_quote_matches": 192,
+      "both_payouts_equal": 192,
+      "early_individual_picks": 960,
+      "earliest_observation": "2026-12-16T19:39:08.770Z",
+      "latest_observation": "2026-12-16T19:54:51.787294Z",
+      "within_ten_minutes_at_capture": 0,
+      "after_cutoff": 0,
+      "different_majority_from_latest_lineup": 28,
+      "by_venue": {
+        "kalshi": 48,
+        "polymarket_us": 48,
+        "draftkings": 48,
+        "fanduel": 48
+      }
+    }
+  },
+  "original_comparison_digest": "c25544d3b81856b857fc10361e99221fab05e24b9e1a0b0eb32a13ae7c0850de",
+  "unchanged_records": true,
+  "unchanged_approved_media": true,
+  "porcelain_default_reset": true,
+  "cutback_53": true,
+  "all_urls_consistent": true,
+  "window_tests_seconds": [
+    -301,
+    -300,
+    -1,
+    0,
+    1,
+    300,
+    301
+  ],
+  "site_bytes_if_deployed": 267330455,
+  "simulated_dom_per_edition": {
+    "routes": 2151,
+    "slates": 264,
+    "results": 120,
+    "results_slots": 600,
+    "cells": 1920,
+    "questions": 1920,
+    "latest": 192,
+    "actuals": 1728,
+    "replays": 192,
+    "picks": 9600,
+    "missingLedger": 0,
+    "missingFeatures": 0,
+    "missingQuote": 0,
+    "agree": 847,
+    "split": 1073,
+    "complete": 1920,
+    "venue": {
+      "kalshi": {
+        "latest": 48,
+        "latest5": 48,
+        "earlies": 432,
+        "replays": 48,
+        "picks": 2400,
+        "full": 480,
+        "missing": 0
+      },
+      "polymarket_us": {
+        "latest": 48,
+        "latest5": 48,
+        "earlies": 432,
+        "replays": 48,
+        "picks": 2400,
+        "full": 480,
+        "missing": 0
+      },
+      "draftkings": {
+        "latest": 48,
+        "latest5": 48,
+        "earlies": 432,
+        "replays": 48,
+        "picks": 2400,
+        "full": 480,
+        "missing": 0
+      },
+      "fanduel": {
+        "latest": 48,
+        "latest5": 48,
+        "earlies": 432,
+        "replays": 48,
+        "picks": 2400,
+        "full": 480,
+        "missing": 0
+      }
+    }
+  }
+}

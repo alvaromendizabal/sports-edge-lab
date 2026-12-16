@@ -1,7 +1,7 @@
 {
-  "sequence": 20,
+  "sequence": 22,
   "sport": "NFL",
-  "release": "nfl-r271-208-v20",
+  "release": "nfl-r271-208-v22",
   "ready": true,
   "finals": 208,
   "previous": 208,
@@ -12,13 +12,13 @@
   "postseason": 13,
   "cohort": "replay",
   "forward": 0,
-  "predecessor": "nfl-r269-208-v19",
-  "predecessor_sha256": "40fc772a9fc53584dcb0919cabd07d79831fe41a76482ed67d0805db1dc63212",
-  "sha256": "860c21488cea3513a7f530ab5a07319f439461428ef689c05b82922c8a2121e1",
-  "offline_sha256": "a562d3baaa341f00c547bef0ffb0c37ca3256595a0efde29ec61ac3915483954",
-  "built_utc": "2026-12-16T20:04:19Z",
-  "reviewed_utc": "2026-12-16T20:04:19Z",
-  "source_revision": "780d928fb3031473c380f692ac2f583b2ca6ddbf",
+  "predecessor": "nfl-r271-208-v21",
+  "predecessor_sha256": "cfd910e81de2638a94ac8bf172ba47e00505c6161a59ade5c379d7844ffda8a8",
+  "sha256": "82f962e84b1a827ca3ae3d444b24d33e57f61a4dbc147cc7452c6d5a60299401",
+  "offline_sha256": "a25988460d2d44155fd0a8bfdeebca20b6a64c79ba78d9a55894fb31ccc3623a",
+  "built_utc": "2026-12-16T21:02:57Z",
+  "reviewed_utc": "2026-12-16T21:02:57Z",
+  "source_revision": "01e9cd8c80cf592cb5e8cbdc5cc4097b78648845",
   "all_replay_slots": 600,
   "week15_verified_pairs": 1920,
   "week15_early_questions": 1728,
@@ -55,6 +55,6 @@
     "NFL-Week15-Picks-v20.csv": "44575fc2c2c4729e3b16b58766893705039fdfa75c4b2156795b8a06fb70f322",
     "NFL-Week15-Latest-v20.csv": "70fbf175115bc9559ad41f53ec4c72f968c70ca4d2d0b75c04ce6ef5738a5557"
   },
-  "change": "Week 15 leads with the five-model vote at the latest verified line. Individual picks, records, model inputs, team histories and all ten cutoffs share one view. Replays, validation and forward records stay separate.",
+  "change": "Week 15 timing labels now show the saved line time for each T−5m and T−1h pick. The one-hour view names its ten-minute window on each side and distinguishes late observations. All quotes, picks, lineups and records remain as published in v21.",
   "ensemble_history_digest": "16ed1977029ed318eb1808c354fea30149f49d5d6781e6b77a09dc89f20e4106"
 }
