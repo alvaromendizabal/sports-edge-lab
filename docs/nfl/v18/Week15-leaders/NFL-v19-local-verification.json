@@ -1,0 +1,50 @@
+{
+  "scope": "Local build verification with Node.js and a simulated DOM. Independent Python checks reconcile the ledgers and image files. Live network and device tests are separate.",
+  "date": "2026-12-16T18:00:11.488831+00:00",
+  "release": "nfl-r269-208-v19",
+  "sha256": {
+    "index.html": "40fc772a9fc53584dcb0919cabd07d79831fe41a76482ed67d0805db1dc63212",
+    "Janus-NFL-V18-R269-Week15-v19.html": "19783ee8420368c8d8a07cd1ecc1043254fa89333d590d3bd47e4ce93491b365",
+    "nfl-edition.json": "371490f728d728bd9f117c8fb5015f1ab65179e5b03bfc64a1181a27c4c712de"
+  },
+  "deep_link": "#tab=desk&week=REG-15&game=2026_15_SF_LAC&source=kalshi&market=total&cutoff=T5M&w15set=r269&w15rank=1&basis=causal&design=native&record=0",
+  "checks_per_edition": {
+    "game_views": 1920,
+    "historical_slots": 9600,
+    "active_historical_calls": 3665,
+    "held_historical_slots": 5935,
+    "questions_with_rank_one": 758,
+    "questions_with_any": 970,
+    "questions_with_n_calls": {
+      "0": 950,
+      "1": 112,
+      "2": 74,
+      "3": 177,
+      "4": 161,
+      "5": 446
+    },
+    "historical_matches": 600,
+    "substitutions": 0,
+    "archive_panel_views": 240,
+    "slate_views": 200,
+    "coverage_panels": 120,
+    "calendar_finals": 208,
+    "graded": 20336,
+    "held": 4624,
+    "final_score_mismatches": 0,
+    "skin": "Porcelain default and reset",
+    "mark": "Cutback #53",
+    "week14_graphics": 27,
+    "approved_stories": 4
+  },
+  "paired_checks": {
+    "approved_story_assets": 58,
+    "embedded_to_live_asset_mismatches": 0,
+    "model_game_ledgers": 2496000,
+    "reconciled_base_exports": 4,
+    "refits": 0,
+    "forward_grades": 0,
+    "hubers_in_official_rankings": 0
+  },
+  "sample": "SF–LAC, Kalshi total T−5m. Ridge reversed 136/208 inclusive, 131/199 by cutoff. Exact same model says Over 49.5. No probability assigned to reversed total."
+}

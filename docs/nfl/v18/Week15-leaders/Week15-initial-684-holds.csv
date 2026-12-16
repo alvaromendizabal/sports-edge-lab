@@ -1,0 +1,685 @@
+game,venue,market,cutoff,deadline_utc,initial_R269_status,prior_edition_assessment,earlier_by_cutoff_calls,earlier_observed_utc,earlier_calculated_utc,native_quote_context,additional_legacy_calls,signed,graded
+2026_15_ATL_WAS,kalshi,winner,T5D,2026-12-15T18:00:00Z,Deadline passed,Expired native deadline,0,,,Reconstructed native quote,0,0,0
+2026_15_ATL_WAS,kalshi,spread,T5D,2026-12-15T18:00:00Z,Deadline passed,Expired native deadline,0,,,Reconstructed native quote,0,0,0
+2026_15_ATL_WAS,kalshi,total,T5D,2026-12-15T18:00:00Z,Deadline passed,Expired native deadline,0,,,Reconstructed native quote,0,0,0
+2026_15_ATL_WAS,draftkings,winner,T5D,2026-12-15T18:00:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:58.062120+00:00,2026-12-13T19:46:13.036035+00:00,Archived sportsbook,0,0,0
+2026_15_ATL_WAS,draftkings,spread,T5D,2026-12-15T18:00:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:58.062120+00:00,2026-12-13T19:46:13.035333+00:00,Archived sportsbook,0,0,0
+2026_15_ATL_WAS,draftkings,total,T5D,2026-12-15T18:00:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:58.062120+00:00,2026-12-13T19:46:13.300863+00:00,Archived sportsbook,0,0,0
+2026_15_ATL_WAS,fanduel,winner,T5D,2026-12-15T18:00:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:58.062120+00:00,2026-12-13T19:46:13.030976+00:00,Archived sportsbook,0,0,0
+2026_15_ATL_WAS,fanduel,spread,T5D,2026-12-15T18:00:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:58.062120+00:00,2026-12-13T19:46:13.147674+00:00,Archived sportsbook,0,0,0
+2026_15_ATL_WAS,fanduel,total,T5D,2026-12-15T18:00:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:58.062120+00:00,2026-12-13T19:46:13.673928+00:00,Archived sportsbook,0,0,0
+2026_15_ATL_WAS,polymarket_us,winner,T5D,2026-12-15T18:00:00Z,Deadline passed,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_ATL_WAS,polymarket_us,winner,T2D,2026-12-18T18:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_ATL_WAS,polymarket_us,winner,T1D,2026-12-19T18:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_ATL_WAS,polymarket_us,winner,T2H,2026-12-20T16:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_ATL_WAS,polymarket_us,winner,T1H,2026-12-20T17:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_ATL_WAS,polymarket_us,winner,T45M,2026-12-20T17:15:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_ATL_WAS,polymarket_us,winner,T30M,2026-12-20T17:30:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_ATL_WAS,polymarket_us,winner,T15M,2026-12-20T17:45:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_ATL_WAS,polymarket_us,winner,T10M,2026-12-20T17:50:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_ATL_WAS,polymarket_us,winner,T5M,2026-12-20T17:55:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_ATL_WAS,polymarket_us,spread,T5D,2026-12-15T18:00:00Z,Deadline passed,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_ATL_WAS,polymarket_us,spread,T2D,2026-12-18T18:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_ATL_WAS,polymarket_us,spread,T1D,2026-12-19T18:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_ATL_WAS,polymarket_us,spread,T2H,2026-12-20T16:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_ATL_WAS,polymarket_us,spread,T1H,2026-12-20T17:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_ATL_WAS,polymarket_us,spread,T45M,2026-12-20T17:15:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_ATL_WAS,polymarket_us,spread,T30M,2026-12-20T17:30:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_ATL_WAS,polymarket_us,spread,T15M,2026-12-20T17:45:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_ATL_WAS,polymarket_us,spread,T10M,2026-12-20T17:50:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_ATL_WAS,polymarket_us,spread,T5M,2026-12-20T17:55:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_ATL_WAS,polymarket_us,total,T5D,2026-12-15T18:00:00Z,Deadline passed,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_ATL_WAS,polymarket_us,total,T2D,2026-12-18T18:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_ATL_WAS,polymarket_us,total,T1D,2026-12-19T18:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_ATL_WAS,polymarket_us,total,T2H,2026-12-20T16:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_ATL_WAS,polymarket_us,total,T1H,2026-12-20T17:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_ATL_WAS,polymarket_us,total,T45M,2026-12-20T17:15:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_ATL_WAS,polymarket_us,total,T30M,2026-12-20T17:30:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_ATL_WAS,polymarket_us,total,T15M,2026-12-20T17:45:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_ATL_WAS,polymarket_us,total,T10M,2026-12-20T17:50:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_ATL_WAS,polymarket_us,total,T5M,2026-12-20T17:55:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_BAL_PIT,kalshi,winner,T5D,2026-12-15T18:00:00Z,Deadline passed,Expired native deadline,0,,,Reconstructed native quote,0,0,0
+2026_15_BAL_PIT,kalshi,spread,T5D,2026-12-15T18:00:00Z,Deadline passed,Expired native deadline,0,,,Reconstructed native quote,0,0,0
+2026_15_BAL_PIT,kalshi,total,T5D,2026-12-15T18:00:00Z,Deadline passed,Expired native deadline,0,,,Reconstructed native quote,0,0,0
+2026_15_BAL_PIT,draftkings,winner,T5D,2026-12-15T18:00:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:57.922929+00:00,2026-12-13T19:46:13.036035+00:00,Archived sportsbook,0,0,0
+2026_15_BAL_PIT,draftkings,spread,T5D,2026-12-15T18:00:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:57.922929+00:00,2026-12-13T19:46:13.035333+00:00,Archived sportsbook,0,0,0
+2026_15_BAL_PIT,draftkings,total,T5D,2026-12-15T18:00:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:57.922929+00:00,2026-12-13T19:46:13.300863+00:00,Archived sportsbook,0,0,0
+2026_15_BAL_PIT,fanduel,winner,T5D,2026-12-15T18:00:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:57.922929+00:00,2026-12-13T19:46:13.030976+00:00,Archived sportsbook,0,0,0
+2026_15_BAL_PIT,fanduel,spread,T5D,2026-12-15T18:00:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:57.922929+00:00,2026-12-13T19:46:13.147674+00:00,Archived sportsbook,0,0,0
+2026_15_BAL_PIT,fanduel,total,T5D,2026-12-15T18:00:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:57.922929+00:00,2026-12-13T19:46:13.673928+00:00,Archived sportsbook,0,0,0
+2026_15_BAL_PIT,polymarket_us,winner,T5D,2026-12-15T18:00:00Z,Deadline passed,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_BAL_PIT,polymarket_us,winner,T2D,2026-12-18T18:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_BAL_PIT,polymarket_us,winner,T1D,2026-12-19T18:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_BAL_PIT,polymarket_us,winner,T2H,2026-12-20T16:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_BAL_PIT,polymarket_us,winner,T1H,2026-12-20T17:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_BAL_PIT,polymarket_us,winner,T45M,2026-12-20T17:15:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_BAL_PIT,polymarket_us,winner,T30M,2026-12-20T17:30:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_BAL_PIT,polymarket_us,winner,T15M,2026-12-20T17:45:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_BAL_PIT,polymarket_us,winner,T10M,2026-12-20T17:50:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_BAL_PIT,polymarket_us,winner,T5M,2026-12-20T17:55:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_BAL_PIT,polymarket_us,spread,T5D,2026-12-15T18:00:00Z,Deadline passed,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_BAL_PIT,polymarket_us,spread,T2D,2026-12-18T18:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_BAL_PIT,polymarket_us,spread,T1D,2026-12-19T18:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_BAL_PIT,polymarket_us,spread,T2H,2026-12-20T16:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_BAL_PIT,polymarket_us,spread,T1H,2026-12-20T17:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_BAL_PIT,polymarket_us,spread,T45M,2026-12-20T17:15:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_BAL_PIT,polymarket_us,spread,T30M,2026-12-20T17:30:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_BAL_PIT,polymarket_us,spread,T15M,2026-12-20T17:45:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_BAL_PIT,polymarket_us,spread,T10M,2026-12-20T17:50:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_BAL_PIT,polymarket_us,spread,T5M,2026-12-20T17:55:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_BAL_PIT,polymarket_us,total,T5D,2026-12-15T18:00:00Z,Deadline passed,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_BAL_PIT,polymarket_us,total,T2D,2026-12-18T18:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_BAL_PIT,polymarket_us,total,T1D,2026-12-19T18:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_BAL_PIT,polymarket_us,total,T2H,2026-12-20T16:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_BAL_PIT,polymarket_us,total,T1H,2026-12-20T17:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_BAL_PIT,polymarket_us,total,T45M,2026-12-20T17:15:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_BAL_PIT,polymarket_us,total,T30M,2026-12-20T17:30:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_BAL_PIT,polymarket_us,total,T15M,2026-12-20T17:45:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_BAL_PIT,polymarket_us,total,T10M,2026-12-20T17:50:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_BAL_PIT,polymarket_us,total,T5M,2026-12-20T17:55:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CHI_BUF,kalshi,winner,T5D,2026-12-15T01:20:00Z,Deadline passed,Expired native deadline,0,,,Reconstructed native quote,0,0,0
+2026_15_CHI_BUF,kalshi,spread,T5D,2026-12-15T01:20:00Z,Deadline passed,Expired native deadline,0,,,Reconstructed native quote,0,0,0
+2026_15_CHI_BUF,kalshi,total,T5D,2026-12-15T01:20:00Z,Deadline passed,Expired native deadline,0,,,Reconstructed native quote,0,0,0
+2026_15_CHI_BUF,draftkings,winner,T5D,2026-12-15T01:20:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:58.712357+00:00,2026-12-13T19:46:13.036035+00:00,Archived sportsbook,0,0,0
+2026_15_CHI_BUF,draftkings,spread,T5D,2026-12-15T01:20:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:58.712357+00:00,2026-12-13T19:46:13.035333+00:00,Archived sportsbook,0,0,0
+2026_15_CHI_BUF,draftkings,total,T5D,2026-12-15T01:20:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:58.712357+00:00,2026-12-13T19:46:13.300863+00:00,Archived sportsbook,0,0,0
+2026_15_CHI_BUF,fanduel,winner,T5D,2026-12-15T01:20:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:58.712357+00:00,2026-12-13T19:46:13.030976+00:00,Archived sportsbook,0,0,0
+2026_15_CHI_BUF,fanduel,spread,T5D,2026-12-15T01:20:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:58.712357+00:00,2026-12-13T19:46:13.147674+00:00,Archived sportsbook,0,0,0
+2026_15_CHI_BUF,fanduel,total,T5D,2026-12-15T01:20:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:58.712357+00:00,2026-12-13T19:46:13.673928+00:00,Archived sportsbook,0,0,0
+2026_15_CHI_BUF,polymarket_us,winner,T5D,2026-12-15T01:20:00Z,Deadline passed,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CHI_BUF,polymarket_us,winner,T2D,2026-12-18T01:20:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CHI_BUF,polymarket_us,winner,T1D,2026-12-19T01:20:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CHI_BUF,polymarket_us,winner,T2H,2026-12-19T23:20:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CHI_BUF,polymarket_us,winner,T1H,2026-12-20T00:20:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CHI_BUF,polymarket_us,winner,T45M,2026-12-20T00:35:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CHI_BUF,polymarket_us,winner,T30M,2026-12-20T00:50:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CHI_BUF,polymarket_us,winner,T15M,2026-12-20T01:05:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CHI_BUF,polymarket_us,winner,T10M,2026-12-20T01:10:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CHI_BUF,polymarket_us,winner,T5M,2026-12-20T01:15:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CHI_BUF,polymarket_us,spread,T5D,2026-12-15T01:20:00Z,Deadline passed,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CHI_BUF,polymarket_us,spread,T2D,2026-12-18T01:20:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CHI_BUF,polymarket_us,spread,T1D,2026-12-19T01:20:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CHI_BUF,polymarket_us,spread,T2H,2026-12-19T23:20:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CHI_BUF,polymarket_us,spread,T1H,2026-12-20T00:20:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CHI_BUF,polymarket_us,spread,T45M,2026-12-20T00:35:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CHI_BUF,polymarket_us,spread,T30M,2026-12-20T00:50:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CHI_BUF,polymarket_us,spread,T15M,2026-12-20T01:05:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CHI_BUF,polymarket_us,spread,T10M,2026-12-20T01:10:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CHI_BUF,polymarket_us,spread,T5M,2026-12-20T01:15:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CHI_BUF,polymarket_us,total,T5D,2026-12-15T01:20:00Z,Deadline passed,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CHI_BUF,polymarket_us,total,T2D,2026-12-18T01:20:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CHI_BUF,polymarket_us,total,T1D,2026-12-19T01:20:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CHI_BUF,polymarket_us,total,T2H,2026-12-19T23:20:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CHI_BUF,polymarket_us,total,T1H,2026-12-20T00:20:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CHI_BUF,polymarket_us,total,T45M,2026-12-20T00:35:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CHI_BUF,polymarket_us,total,T30M,2026-12-20T00:50:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CHI_BUF,polymarket_us,total,T15M,2026-12-20T01:05:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CHI_BUF,polymarket_us,total,T10M,2026-12-20T01:10:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CHI_BUF,polymarket_us,total,T5M,2026-12-20T01:15:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CIN_CAR,kalshi,winner,T5D,2026-12-15T18:00:00Z,Deadline passed,Expired native deadline,0,,,Reconstructed native quote,0,0,0
+2026_15_CIN_CAR,kalshi,spread,T5D,2026-12-15T18:00:00Z,Deadline passed,Expired native deadline,0,,,Reconstructed native quote,0,0,0
+2026_15_CIN_CAR,kalshi,total,T5D,2026-12-15T18:00:00Z,Deadline passed,Expired native deadline,0,,,Reconstructed native quote,0,0,0
+2026_15_CIN_CAR,draftkings,winner,T5D,2026-12-15T18:00:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:57.227638+00:00,2026-12-13T19:46:13.036035+00:00,Archived sportsbook,0,0,0
+2026_15_CIN_CAR,draftkings,spread,T5D,2026-12-15T18:00:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:57.227638+00:00,2026-12-13T19:46:13.035333+00:00,Archived sportsbook,0,0,0
+2026_15_CIN_CAR,draftkings,total,T5D,2026-12-15T18:00:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:57.227638+00:00,2026-12-13T19:46:13.300863+00:00,Archived sportsbook,0,0,0
+2026_15_CIN_CAR,fanduel,winner,T5D,2026-12-15T18:00:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:57.227638+00:00,2026-12-13T19:46:13.030976+00:00,Archived sportsbook,0,0,0
+2026_15_CIN_CAR,fanduel,spread,T5D,2026-12-15T18:00:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:57.227638+00:00,2026-12-13T19:46:13.147674+00:00,Archived sportsbook,0,0,0
+2026_15_CIN_CAR,fanduel,total,T5D,2026-12-15T18:00:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:57.227638+00:00,2026-12-13T19:46:13.673928+00:00,Archived sportsbook,0,0,0
+2026_15_CIN_CAR,polymarket_us,winner,T5D,2026-12-15T18:00:00Z,Deadline passed,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CIN_CAR,polymarket_us,winner,T2D,2026-12-18T18:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CIN_CAR,polymarket_us,winner,T1D,2026-12-19T18:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CIN_CAR,polymarket_us,winner,T2H,2026-12-20T16:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CIN_CAR,polymarket_us,winner,T1H,2026-12-20T17:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CIN_CAR,polymarket_us,winner,T45M,2026-12-20T17:15:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CIN_CAR,polymarket_us,winner,T30M,2026-12-20T17:30:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CIN_CAR,polymarket_us,winner,T15M,2026-12-20T17:45:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CIN_CAR,polymarket_us,winner,T10M,2026-12-20T17:50:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CIN_CAR,polymarket_us,winner,T5M,2026-12-20T17:55:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CIN_CAR,polymarket_us,spread,T5D,2026-12-15T18:00:00Z,Deadline passed,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CIN_CAR,polymarket_us,spread,T2D,2026-12-18T18:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CIN_CAR,polymarket_us,spread,T1D,2026-12-19T18:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CIN_CAR,polymarket_us,spread,T2H,2026-12-20T16:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CIN_CAR,polymarket_us,spread,T1H,2026-12-20T17:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CIN_CAR,polymarket_us,spread,T45M,2026-12-20T17:15:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CIN_CAR,polymarket_us,spread,T30M,2026-12-20T17:30:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CIN_CAR,polymarket_us,spread,T15M,2026-12-20T17:45:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CIN_CAR,polymarket_us,spread,T10M,2026-12-20T17:50:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CIN_CAR,polymarket_us,spread,T5M,2026-12-20T17:55:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CIN_CAR,polymarket_us,total,T5D,2026-12-15T18:00:00Z,Deadline passed,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CIN_CAR,polymarket_us,total,T2D,2026-12-18T18:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CIN_CAR,polymarket_us,total,T1D,2026-12-19T18:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CIN_CAR,polymarket_us,total,T2H,2026-12-20T16:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CIN_CAR,polymarket_us,total,T1H,2026-12-20T17:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CIN_CAR,polymarket_us,total,T45M,2026-12-20T17:15:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CIN_CAR,polymarket_us,total,T30M,2026-12-20T17:30:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CIN_CAR,polymarket_us,total,T15M,2026-12-20T17:45:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CIN_CAR,polymarket_us,total,T10M,2026-12-20T17:50:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CIN_CAR,polymarket_us,total,T5M,2026-12-20T17:55:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CLE_NYG,kalshi,winner,T5D,2026-12-15T18:00:00Z,Deadline passed,Expired native deadline,0,,,Reconstructed native quote,0,0,0
+2026_15_CLE_NYG,kalshi,spread,T5D,2026-12-15T18:00:00Z,Deadline passed,Expired native deadline,0,,,Reconstructed native quote,0,0,0
+2026_15_CLE_NYG,kalshi,total,T5D,2026-12-15T18:00:00Z,Deadline passed,Expired native deadline,0,,,Reconstructed native quote,0,0,0
+2026_15_CLE_NYG,draftkings,winner,T5D,2026-12-15T18:00:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:57.751310+00:00,2026-12-13T19:46:13.036035+00:00,Archived sportsbook,0,0,0
+2026_15_CLE_NYG,draftkings,spread,T5D,2026-12-15T18:00:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:57.751310+00:00,2026-12-13T19:46:13.035333+00:00,Archived sportsbook,0,0,0
+2026_15_CLE_NYG,draftkings,total,T5D,2026-12-15T18:00:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:57.751310+00:00,2026-12-13T19:46:13.300863+00:00,Archived sportsbook,0,0,0
+2026_15_CLE_NYG,fanduel,winner,T5D,2026-12-15T18:00:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:57.751310+00:00,2026-12-13T19:46:13.030976+00:00,Archived sportsbook,0,0,0
+2026_15_CLE_NYG,fanduel,spread,T5D,2026-12-15T18:00:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:57.751310+00:00,2026-12-13T19:46:13.147674+00:00,Archived sportsbook,0,0,0
+2026_15_CLE_NYG,fanduel,total,T5D,2026-12-15T18:00:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:57.751310+00:00,2026-12-13T19:46:13.673928+00:00,Archived sportsbook,0,0,0
+2026_15_CLE_NYG,polymarket_us,winner,T5D,2026-12-15T18:00:00Z,Deadline passed,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CLE_NYG,polymarket_us,winner,T2D,2026-12-18T18:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CLE_NYG,polymarket_us,winner,T1D,2026-12-19T18:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CLE_NYG,polymarket_us,winner,T2H,2026-12-20T16:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CLE_NYG,polymarket_us,winner,T1H,2026-12-20T17:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CLE_NYG,polymarket_us,winner,T45M,2026-12-20T17:15:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CLE_NYG,polymarket_us,winner,T30M,2026-12-20T17:30:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CLE_NYG,polymarket_us,winner,T15M,2026-12-20T17:45:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CLE_NYG,polymarket_us,winner,T10M,2026-12-20T17:50:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CLE_NYG,polymarket_us,winner,T5M,2026-12-20T17:55:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CLE_NYG,polymarket_us,spread,T5D,2026-12-15T18:00:00Z,Deadline passed,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CLE_NYG,polymarket_us,spread,T2D,2026-12-18T18:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CLE_NYG,polymarket_us,spread,T1D,2026-12-19T18:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CLE_NYG,polymarket_us,spread,T2H,2026-12-20T16:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CLE_NYG,polymarket_us,spread,T1H,2026-12-20T17:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CLE_NYG,polymarket_us,spread,T45M,2026-12-20T17:15:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CLE_NYG,polymarket_us,spread,T30M,2026-12-20T17:30:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CLE_NYG,polymarket_us,spread,T15M,2026-12-20T17:45:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CLE_NYG,polymarket_us,spread,T10M,2026-12-20T17:50:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CLE_NYG,polymarket_us,spread,T5M,2026-12-20T17:55:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CLE_NYG,polymarket_us,total,T5D,2026-12-15T18:00:00Z,Deadline passed,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CLE_NYG,polymarket_us,total,T2D,2026-12-18T18:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CLE_NYG,polymarket_us,total,T1D,2026-12-19T18:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CLE_NYG,polymarket_us,total,T2H,2026-12-20T16:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CLE_NYG,polymarket_us,total,T1H,2026-12-20T17:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CLE_NYG,polymarket_us,total,T45M,2026-12-20T17:15:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CLE_NYG,polymarket_us,total,T30M,2026-12-20T17:30:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CLE_NYG,polymarket_us,total,T15M,2026-12-20T17:45:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CLE_NYG,polymarket_us,total,T10M,2026-12-20T17:50:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_CLE_NYG,polymarket_us,total,T5M,2026-12-20T17:55:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DAL_LA,kalshi,winner,T5D,2026-12-15T21:25:00Z,Deadline passed,Expired native deadline,0,,,No compatible prior snapshot for this comparison,0,0,0
+2026_15_DAL_LA,kalshi,spread,T5D,2026-12-15T21:25:00Z,Deadline passed,Expired native deadline,0,,,No compatible prior snapshot for this comparison,0,0,0
+2026_15_DAL_LA,kalshi,total,T5D,2026-12-15T21:25:00Z,Deadline passed,Expired native deadline,0,,,No compatible prior snapshot for this comparison,0,0,0
+2026_15_DAL_LA,draftkings,winner,T5D,2026-12-15T21:25:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:58.697688+00:00,2026-12-13T19:46:13.036035+00:00,Archived sportsbook,0,0,0
+2026_15_DAL_LA,draftkings,spread,T5D,2026-12-15T21:25:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:58.697688+00:00,2026-12-13T19:46:13.035333+00:00,Archived sportsbook,0,0,0
+2026_15_DAL_LA,draftkings,total,T5D,2026-12-15T21:25:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:58.697688+00:00,2026-12-13T19:46:13.300863+00:00,Archived sportsbook,0,0,0
+2026_15_DAL_LA,fanduel,winner,T5D,2026-12-15T21:25:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:58.697688+00:00,2026-12-13T19:46:13.030976+00:00,Archived sportsbook,0,0,0
+2026_15_DAL_LA,fanduel,spread,T5D,2026-12-15T21:25:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:58.697688+00:00,2026-12-13T19:46:13.147674+00:00,Archived sportsbook,0,0,0
+2026_15_DAL_LA,fanduel,total,T5D,2026-12-15T21:25:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:58.697688+00:00,2026-12-13T19:46:13.673928+00:00,Archived sportsbook,0,0,0
+2026_15_DAL_LA,polymarket_us,winner,T5D,2026-12-15T21:25:00Z,Deadline passed,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DAL_LA,polymarket_us,winner,T2D,2026-12-18T21:25:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DAL_LA,polymarket_us,winner,T1D,2026-12-19T21:25:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DAL_LA,polymarket_us,winner,T2H,2026-12-20T19:25:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DAL_LA,polymarket_us,winner,T1H,2026-12-20T20:25:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DAL_LA,polymarket_us,winner,T45M,2026-12-20T20:40:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DAL_LA,polymarket_us,winner,T30M,2026-12-20T20:55:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DAL_LA,polymarket_us,winner,T15M,2026-12-20T21:10:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DAL_LA,polymarket_us,winner,T10M,2026-12-20T21:15:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DAL_LA,polymarket_us,winner,T5M,2026-12-20T21:20:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DAL_LA,polymarket_us,spread,T5D,2026-12-15T21:25:00Z,Deadline passed,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DAL_LA,polymarket_us,spread,T2D,2026-12-18T21:25:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DAL_LA,polymarket_us,spread,T1D,2026-12-19T21:25:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DAL_LA,polymarket_us,spread,T2H,2026-12-20T19:25:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DAL_LA,polymarket_us,spread,T1H,2026-12-20T20:25:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DAL_LA,polymarket_us,spread,T45M,2026-12-20T20:40:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DAL_LA,polymarket_us,spread,T30M,2026-12-20T20:55:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DAL_LA,polymarket_us,spread,T15M,2026-12-20T21:10:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DAL_LA,polymarket_us,spread,T10M,2026-12-20T21:15:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DAL_LA,polymarket_us,spread,T5M,2026-12-20T21:20:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DAL_LA,polymarket_us,total,T5D,2026-12-15T21:25:00Z,Deadline passed,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DAL_LA,polymarket_us,total,T2D,2026-12-18T21:25:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DAL_LA,polymarket_us,total,T1D,2026-12-19T21:25:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DAL_LA,polymarket_us,total,T2H,2026-12-20T19:25:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DAL_LA,polymarket_us,total,T1H,2026-12-20T20:25:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DAL_LA,polymarket_us,total,T45M,2026-12-20T20:40:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DAL_LA,polymarket_us,total,T30M,2026-12-20T20:55:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DAL_LA,polymarket_us,total,T15M,2026-12-20T21:10:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DAL_LA,polymarket_us,total,T10M,2026-12-20T21:15:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DAL_LA,polymarket_us,total,T5M,2026-12-20T21:20:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DEN_LV,kalshi,winner,T5D,2026-12-15T21:25:00Z,Deadline passed,Expired native deadline,0,,,No compatible prior snapshot for this comparison,0,0,0
+2026_15_DEN_LV,kalshi,spread,T5D,2026-12-15T21:25:00Z,Deadline passed,Expired native deadline,0,,,No compatible prior snapshot for this comparison,0,0,0
+2026_15_DEN_LV,kalshi,total,T5D,2026-12-15T21:25:00Z,Deadline passed,Expired native deadline,0,,,No compatible prior snapshot for this comparison,0,0,0
+2026_15_DEN_LV,draftkings,winner,T5D,2026-12-15T21:25:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:58.854495+00:00,2026-12-13T19:46:13.036035+00:00,Archived sportsbook,0,0,0
+2026_15_DEN_LV,draftkings,spread,T5D,2026-12-15T21:25:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:58.854495+00:00,2026-12-13T19:46:13.035333+00:00,Archived sportsbook,0,0,0
+2026_15_DEN_LV,draftkings,total,T5D,2026-12-15T21:25:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:58.854495+00:00,2026-12-13T19:46:13.300863+00:00,Archived sportsbook,0,0,0
+2026_15_DEN_LV,fanduel,winner,T5D,2026-12-15T21:25:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:58.854495+00:00,2026-12-13T19:46:13.030976+00:00,Archived sportsbook,0,0,0
+2026_15_DEN_LV,fanduel,spread,T5D,2026-12-15T21:25:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:58.854495+00:00,2026-12-13T19:46:13.147674+00:00,Archived sportsbook,0,0,0
+2026_15_DEN_LV,fanduel,total,T5D,2026-12-15T21:25:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:58.854495+00:00,2026-12-13T19:46:13.673928+00:00,Archived sportsbook,0,0,0
+2026_15_DEN_LV,polymarket_us,winner,T5D,2026-12-15T21:25:00Z,Deadline passed,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DEN_LV,polymarket_us,winner,T2D,2026-12-18T21:25:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DEN_LV,polymarket_us,winner,T1D,2026-12-19T21:25:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DEN_LV,polymarket_us,winner,T2H,2026-12-20T19:25:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DEN_LV,polymarket_us,winner,T1H,2026-12-20T20:25:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DEN_LV,polymarket_us,winner,T45M,2026-12-20T20:40:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DEN_LV,polymarket_us,winner,T30M,2026-12-20T20:55:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DEN_LV,polymarket_us,winner,T15M,2026-12-20T21:10:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DEN_LV,polymarket_us,winner,T10M,2026-12-20T21:15:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DEN_LV,polymarket_us,winner,T5M,2026-12-20T21:20:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DEN_LV,polymarket_us,spread,T5D,2026-12-15T21:25:00Z,Deadline passed,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DEN_LV,polymarket_us,spread,T2D,2026-12-18T21:25:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DEN_LV,polymarket_us,spread,T1D,2026-12-19T21:25:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DEN_LV,polymarket_us,spread,T2H,2026-12-20T19:25:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DEN_LV,polymarket_us,spread,T1H,2026-12-20T20:25:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DEN_LV,polymarket_us,spread,T45M,2026-12-20T20:40:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DEN_LV,polymarket_us,spread,T30M,2026-12-20T20:55:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DEN_LV,polymarket_us,spread,T15M,2026-12-20T21:10:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DEN_LV,polymarket_us,spread,T10M,2026-12-20T21:15:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DEN_LV,polymarket_us,spread,T5M,2026-12-20T21:20:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DEN_LV,polymarket_us,total,T5D,2026-12-15T21:25:00Z,Deadline passed,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DEN_LV,polymarket_us,total,T2D,2026-12-18T21:25:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DEN_LV,polymarket_us,total,T1D,2026-12-19T21:25:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DEN_LV,polymarket_us,total,T2H,2026-12-20T19:25:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DEN_LV,polymarket_us,total,T1H,2026-12-20T20:25:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DEN_LV,polymarket_us,total,T45M,2026-12-20T20:40:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DEN_LV,polymarket_us,total,T30M,2026-12-20T20:55:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DEN_LV,polymarket_us,total,T15M,2026-12-20T21:10:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DEN_LV,polymarket_us,total,T10M,2026-12-20T21:15:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DEN_LV,polymarket_us,total,T5M,2026-12-20T21:20:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DET_MIN,kalshi,winner,T5D,2026-12-16T01:20:00Z,Deadline passed,Expired native deadline,0,,,Dec 15 snapshot,0,0,0
+2026_15_DET_MIN,kalshi,spread,T5D,2026-12-16T01:20:00Z,Deadline passed,Expired native deadline,0,,,Dec 15 snapshot,0,0,0
+2026_15_DET_MIN,kalshi,total,T5D,2026-12-16T01:20:00Z,Deadline passed,Expired native deadline,0,,,Dec 15 snapshot,0,0,0
+2026_15_DET_MIN,draftkings,winner,T5D,2026-12-16T01:20:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:59.066821+00:00,2026-12-13T19:46:13.036035+00:00,Archived sportsbook,0,0,0
+2026_15_DET_MIN,draftkings,spread,T5D,2026-12-16T01:20:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:59.066821+00:00,2026-12-13T19:46:13.035333+00:00,Archived sportsbook,0,0,0
+2026_15_DET_MIN,draftkings,total,T5D,2026-12-16T01:20:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:59.066821+00:00,2026-12-13T19:46:13.300863+00:00,Archived sportsbook,0,0,0
+2026_15_DET_MIN,fanduel,winner,T5D,2026-12-16T01:20:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:59.066821+00:00,2026-12-13T19:46:13.030976+00:00,Archived sportsbook,0,0,0
+2026_15_DET_MIN,fanduel,spread,T5D,2026-12-16T01:20:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:59.066821+00:00,2026-12-13T19:46:13.147674+00:00,Archived sportsbook,0,0,0
+2026_15_DET_MIN,fanduel,total,T5D,2026-12-16T01:20:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:59.066821+00:00,2026-12-13T19:46:13.673928+00:00,Archived sportsbook,0,0,0
+2026_15_DET_MIN,polymarket_us,winner,T5D,2026-12-16T01:20:00Z,Deadline passed,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DET_MIN,polymarket_us,winner,T2D,2026-12-19T01:20:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DET_MIN,polymarket_us,winner,T1D,2026-12-20T01:20:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DET_MIN,polymarket_us,winner,T2H,2026-12-20T23:20:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DET_MIN,polymarket_us,winner,T1H,2026-12-21T00:20:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DET_MIN,polymarket_us,winner,T45M,2026-12-21T00:35:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DET_MIN,polymarket_us,winner,T30M,2026-12-21T00:50:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DET_MIN,polymarket_us,winner,T15M,2026-12-21T01:05:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DET_MIN,polymarket_us,winner,T10M,2026-12-21T01:10:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DET_MIN,polymarket_us,winner,T5M,2026-12-21T01:15:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DET_MIN,polymarket_us,spread,T5D,2026-12-16T01:20:00Z,Deadline passed,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DET_MIN,polymarket_us,spread,T2D,2026-12-19T01:20:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DET_MIN,polymarket_us,spread,T1D,2026-12-20T01:20:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DET_MIN,polymarket_us,spread,T2H,2026-12-20T23:20:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DET_MIN,polymarket_us,spread,T1H,2026-12-21T00:20:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DET_MIN,polymarket_us,spread,T45M,2026-12-21T00:35:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DET_MIN,polymarket_us,spread,T30M,2026-12-21T00:50:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DET_MIN,polymarket_us,spread,T15M,2026-12-21T01:05:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DET_MIN,polymarket_us,spread,T10M,2026-12-21T01:10:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DET_MIN,polymarket_us,spread,T5M,2026-12-21T01:15:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DET_MIN,polymarket_us,total,T5D,2026-12-16T01:20:00Z,Deadline passed,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DET_MIN,polymarket_us,total,T2D,2026-12-19T01:20:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DET_MIN,polymarket_us,total,T1D,2026-12-20T01:20:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DET_MIN,polymarket_us,total,T2H,2026-12-20T23:20:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DET_MIN,polymarket_us,total,T1H,2026-12-21T00:20:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DET_MIN,polymarket_us,total,T45M,2026-12-21T00:35:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DET_MIN,polymarket_us,total,T30M,2026-12-21T00:50:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DET_MIN,polymarket_us,total,T15M,2026-12-21T01:05:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DET_MIN,polymarket_us,total,T10M,2026-12-21T01:10:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_DET_MIN,polymarket_us,total,T5M,2026-12-21T01:15:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_IND_TEN,kalshi,winner,T5D,2026-12-15T18:00:00Z,Deadline passed,Expired native deadline,0,,,Reconstructed native quote,0,0,0
+2026_15_IND_TEN,kalshi,spread,T5D,2026-12-15T18:00:00Z,Deadline passed,Expired native deadline,0,,,Reconstructed native quote,0,0,0
+2026_15_IND_TEN,kalshi,total,T5D,2026-12-15T18:00:00Z,Deadline passed,Expired native deadline,0,,,Reconstructed native quote,0,0,0
+2026_15_IND_TEN,draftkings,winner,T5D,2026-12-15T18:00:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:57.908068+00:00,2026-12-13T19:46:13.036035+00:00,Archived sportsbook,0,0,0
+2026_15_IND_TEN,draftkings,spread,T5D,2026-12-15T18:00:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:57.908068+00:00,2026-12-13T19:46:13.035333+00:00,Archived sportsbook,0,0,0
+2026_15_IND_TEN,draftkings,total,T5D,2026-12-15T18:00:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:57.908068+00:00,2026-12-13T19:46:13.300863+00:00,Archived sportsbook,0,0,0
+2026_15_IND_TEN,fanduel,winner,T5D,2026-12-15T18:00:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:57.908068+00:00,2026-12-13T19:46:13.030976+00:00,Archived sportsbook,0,0,0
+2026_15_IND_TEN,fanduel,spread,T5D,2026-12-15T18:00:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:57.908068+00:00,2026-12-13T19:46:13.147674+00:00,Archived sportsbook,0,0,0
+2026_15_IND_TEN,fanduel,total,T5D,2026-12-15T18:00:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:57.908068+00:00,2026-12-13T19:46:13.673928+00:00,Archived sportsbook,0,0,0
+2026_15_IND_TEN,polymarket_us,winner,T5D,2026-12-15T18:00:00Z,Deadline passed,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_IND_TEN,polymarket_us,winner,T2D,2026-12-18T18:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_IND_TEN,polymarket_us,winner,T1D,2026-12-19T18:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_IND_TEN,polymarket_us,winner,T2H,2026-12-20T16:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_IND_TEN,polymarket_us,winner,T1H,2026-12-20T17:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_IND_TEN,polymarket_us,winner,T45M,2026-12-20T17:15:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_IND_TEN,polymarket_us,winner,T30M,2026-12-20T17:30:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_IND_TEN,polymarket_us,winner,T15M,2026-12-20T17:45:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_IND_TEN,polymarket_us,winner,T10M,2026-12-20T17:50:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_IND_TEN,polymarket_us,winner,T5M,2026-12-20T17:55:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_IND_TEN,polymarket_us,spread,T5D,2026-12-15T18:00:00Z,Deadline passed,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_IND_TEN,polymarket_us,spread,T2D,2026-12-18T18:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_IND_TEN,polymarket_us,spread,T1D,2026-12-19T18:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_IND_TEN,polymarket_us,spread,T2H,2026-12-20T16:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_IND_TEN,polymarket_us,spread,T1H,2026-12-20T17:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_IND_TEN,polymarket_us,spread,T45M,2026-12-20T17:15:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_IND_TEN,polymarket_us,spread,T30M,2026-12-20T17:30:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_IND_TEN,polymarket_us,spread,T15M,2026-12-20T17:45:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_IND_TEN,polymarket_us,spread,T10M,2026-12-20T17:50:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_IND_TEN,polymarket_us,spread,T5M,2026-12-20T17:55:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_IND_TEN,polymarket_us,total,T5D,2026-12-15T18:00:00Z,Deadline passed,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_IND_TEN,polymarket_us,total,T2D,2026-12-18T18:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_IND_TEN,polymarket_us,total,T1D,2026-12-19T18:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_IND_TEN,polymarket_us,total,T2H,2026-12-20T16:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_IND_TEN,polymarket_us,total,T1H,2026-12-20T17:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_IND_TEN,polymarket_us,total,T45M,2026-12-20T17:15:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_IND_TEN,polymarket_us,total,T30M,2026-12-20T17:30:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_IND_TEN,polymarket_us,total,T15M,2026-12-20T17:45:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_IND_TEN,polymarket_us,total,T10M,2026-12-20T17:50:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_IND_TEN,polymarket_us,total,T5M,2026-12-20T17:55:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_JAX_HOU,kalshi,winner,T5D,2026-12-15T18:00:00Z,Deadline passed,Expired native deadline,0,,,Reconstructed native quote,0,0,0
+2026_15_JAX_HOU,kalshi,spread,T5D,2026-12-15T18:00:00Z,Deadline passed,Expired native deadline,0,,,Reconstructed native quote,0,0,0
+2026_15_JAX_HOU,kalshi,total,T5D,2026-12-15T18:00:00Z,Deadline passed,Expired native deadline,0,,,Reconstructed native quote,0,0,0
+2026_15_JAX_HOU,draftkings,winner,T5D,2026-12-15T18:00:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:57.913373+00:00,2026-12-13T19:46:13.036035+00:00,Archived sportsbook,0,0,0
+2026_15_JAX_HOU,draftkings,spread,T5D,2026-12-15T18:00:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:57.913373+00:00,2026-12-13T19:46:13.035333+00:00,Archived sportsbook,0,0,0
+2026_15_JAX_HOU,draftkings,total,T5D,2026-12-15T18:00:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:57.913373+00:00,2026-12-13T19:46:13.300863+00:00,Archived sportsbook,0,0,0
+2026_15_JAX_HOU,fanduel,winner,T5D,2026-12-15T18:00:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:57.913373+00:00,2026-12-13T19:46:13.030976+00:00,Archived sportsbook,0,0,0
+2026_15_JAX_HOU,fanduel,spread,T5D,2026-12-15T18:00:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:57.913373+00:00,2026-12-13T19:46:13.147674+00:00,Archived sportsbook,0,0,0
+2026_15_JAX_HOU,fanduel,total,T5D,2026-12-15T18:00:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:57.913373+00:00,2026-12-13T19:46:13.673928+00:00,Archived sportsbook,0,0,0
+2026_15_JAX_HOU,polymarket_us,winner,T5D,2026-12-15T18:00:00Z,Deadline passed,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_JAX_HOU,polymarket_us,winner,T2D,2026-12-18T18:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_JAX_HOU,polymarket_us,winner,T1D,2026-12-19T18:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_JAX_HOU,polymarket_us,winner,T2H,2026-12-20T16:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_JAX_HOU,polymarket_us,winner,T1H,2026-12-20T17:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_JAX_HOU,polymarket_us,winner,T45M,2026-12-20T17:15:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_JAX_HOU,polymarket_us,winner,T30M,2026-12-20T17:30:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_JAX_HOU,polymarket_us,winner,T15M,2026-12-20T17:45:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_JAX_HOU,polymarket_us,winner,T10M,2026-12-20T17:50:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_JAX_HOU,polymarket_us,winner,T5M,2026-12-20T17:55:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_JAX_HOU,polymarket_us,spread,T5D,2026-12-15T18:00:00Z,Deadline passed,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_JAX_HOU,polymarket_us,spread,T2D,2026-12-18T18:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_JAX_HOU,polymarket_us,spread,T1D,2026-12-19T18:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_JAX_HOU,polymarket_us,spread,T2H,2026-12-20T16:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_JAX_HOU,polymarket_us,spread,T1H,2026-12-20T17:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_JAX_HOU,polymarket_us,spread,T45M,2026-12-20T17:15:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_JAX_HOU,polymarket_us,spread,T30M,2026-12-20T17:30:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_JAX_HOU,polymarket_us,spread,T15M,2026-12-20T17:45:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_JAX_HOU,polymarket_us,spread,T10M,2026-12-20T17:50:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_JAX_HOU,polymarket_us,spread,T5M,2026-12-20T17:55:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_JAX_HOU,polymarket_us,total,T5D,2026-12-15T18:00:00Z,Deadline passed,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_JAX_HOU,polymarket_us,total,T2D,2026-12-18T18:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_JAX_HOU,polymarket_us,total,T1D,2026-12-19T18:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_JAX_HOU,polymarket_us,total,T2H,2026-12-20T16:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_JAX_HOU,polymarket_us,total,T1H,2026-12-20T17:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_JAX_HOU,polymarket_us,total,T45M,2026-12-20T17:15:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_JAX_HOU,polymarket_us,total,T30M,2026-12-20T17:30:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_JAX_HOU,polymarket_us,total,T15M,2026-12-20T17:45:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_JAX_HOU,polymarket_us,total,T10M,2026-12-20T17:50:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_JAX_HOU,polymarket_us,total,T5M,2026-12-20T17:55:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_MIA_GB,kalshi,winner,T5D,2026-12-15T18:00:00Z,Deadline passed,Expired native deadline,0,,,Reconstructed native quote,0,0,0
+2026_15_MIA_GB,kalshi,spread,T5D,2026-12-15T18:00:00Z,Deadline passed,Expired native deadline,0,,,Reconstructed native quote,0,0,0
+2026_15_MIA_GB,kalshi,total,T5D,2026-12-15T18:00:00Z,Deadline passed,Expired native deadline,0,,,Reconstructed native quote,0,0,0
+2026_15_MIA_GB,draftkings,winner,T5D,2026-12-15T18:00:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:58.850459+00:00,2026-12-13T19:46:13.036035+00:00,Archived sportsbook,0,0,0
+2026_15_MIA_GB,draftkings,spread,T5D,2026-12-15T18:00:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:58.850459+00:00,2026-12-13T19:46:13.035333+00:00,Archived sportsbook,0,0,0
+2026_15_MIA_GB,draftkings,total,T5D,2026-12-15T18:00:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:58.850459+00:00,2026-12-13T19:46:13.300863+00:00,Archived sportsbook,0,0,0
+2026_15_MIA_GB,fanduel,winner,T5D,2026-12-15T18:00:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:58.850459+00:00,2026-12-13T19:46:13.030976+00:00,Archived sportsbook,0,0,0
+2026_15_MIA_GB,fanduel,spread,T5D,2026-12-15T18:00:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:58.850459+00:00,2026-12-13T19:46:13.147674+00:00,Archived sportsbook,0,0,0
+2026_15_MIA_GB,fanduel,total,T5D,2026-12-15T18:00:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:58.850459+00:00,2026-12-13T19:46:13.673928+00:00,Archived sportsbook,0,0,0
+2026_15_MIA_GB,polymarket_us,winner,T5D,2026-12-15T18:00:00Z,Deadline passed,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_MIA_GB,polymarket_us,winner,T2D,2026-12-18T18:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_MIA_GB,polymarket_us,winner,T1D,2026-12-19T18:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_MIA_GB,polymarket_us,winner,T2H,2026-12-20T16:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_MIA_GB,polymarket_us,winner,T1H,2026-12-20T17:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_MIA_GB,polymarket_us,winner,T45M,2026-12-20T17:15:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_MIA_GB,polymarket_us,winner,T30M,2026-12-20T17:30:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_MIA_GB,polymarket_us,winner,T15M,2026-12-20T17:45:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_MIA_GB,polymarket_us,winner,T10M,2026-12-20T17:50:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_MIA_GB,polymarket_us,winner,T5M,2026-12-20T17:55:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_MIA_GB,polymarket_us,spread,T5D,2026-12-15T18:00:00Z,Deadline passed,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_MIA_GB,polymarket_us,spread,T2D,2026-12-18T18:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_MIA_GB,polymarket_us,spread,T1D,2026-12-19T18:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_MIA_GB,polymarket_us,spread,T2H,2026-12-20T16:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_MIA_GB,polymarket_us,spread,T1H,2026-12-20T17:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_MIA_GB,polymarket_us,spread,T45M,2026-12-20T17:15:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_MIA_GB,polymarket_us,spread,T30M,2026-12-20T17:30:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_MIA_GB,polymarket_us,spread,T15M,2026-12-20T17:45:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_MIA_GB,polymarket_us,spread,T10M,2026-12-20T17:50:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_MIA_GB,polymarket_us,spread,T5M,2026-12-20T17:55:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_MIA_GB,polymarket_us,total,T5D,2026-12-15T18:00:00Z,Deadline passed,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_MIA_GB,polymarket_us,total,T2D,2026-12-18T18:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_MIA_GB,polymarket_us,total,T1D,2026-12-19T18:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_MIA_GB,polymarket_us,total,T2H,2026-12-20T16:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_MIA_GB,polymarket_us,total,T1H,2026-12-20T17:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_MIA_GB,polymarket_us,total,T45M,2026-12-20T17:15:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_MIA_GB,polymarket_us,total,T30M,2026-12-20T17:30:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_MIA_GB,polymarket_us,total,T15M,2026-12-20T17:45:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_MIA_GB,polymarket_us,total,T10M,2026-12-20T17:50:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_MIA_GB,polymarket_us,total,T5M,2026-12-20T17:55:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NE_KC,draftkings,winner,T5D,2026-12-17T01:15:00Z,No verified price pair,NE-KC recovered pair and R218 calls,5,2026-12-12T07:31:59.012993+00:00,2026-12-13T19:46:13.036035+00:00,Archived sportsbook,5,0,0
+2026_15_NE_KC,draftkings,winner,T2D,2026-12-20T01:15:00Z,No verified price pair,NE-KC recovered pair and R218 calls,5,2026-12-12T07:31:59.012993+00:00,2026-12-13T19:46:13.556078+00:00,Archived sportsbook,5,0,0
+2026_15_NE_KC,draftkings,winner,T1D,2026-12-21T01:15:00Z,No verified price pair,NE-KC recovered pair and R218 calls,5,2026-12-12T07:31:59.012993+00:00,2026-12-13T19:46:13.600996+00:00,Archived sportsbook,5,0,0
+2026_15_NE_KC,draftkings,winner,T2H,2026-12-21T23:15:00Z,No verified price pair,NE-KC recovered pair and R218 calls,5,2026-12-12T07:31:59.012993+00:00,2026-12-13T19:46:13.565415+00:00,Archived sportsbook,5,0,0
+2026_15_NE_KC,draftkings,winner,T1H,2026-12-22T00:15:00Z,No verified price pair,NE-KC recovered pair and R218 calls,5,2026-12-12T07:31:59.012993+00:00,2026-12-13T19:46:13.602229+00:00,Archived sportsbook,5,0,0
+2026_15_NE_KC,draftkings,winner,T45M,2026-12-22T00:30:00Z,No verified price pair,NE-KC recovered pair and R218 calls,5,2026-12-12T07:31:59.012993+00:00,2026-12-13T19:46:13.415558+00:00,Archived sportsbook,5,0,0
+2026_15_NE_KC,draftkings,winner,T30M,2026-12-22T00:45:00Z,No verified price pair,NE-KC recovered pair and R218 calls,5,2026-12-12T07:31:59.012993+00:00,2026-12-13T19:46:13.565666+00:00,Archived sportsbook,5,0,0
+2026_15_NE_KC,draftkings,winner,T15M,2026-12-22T01:00:00Z,No verified price pair,NE-KC recovered pair and R218 calls,5,2026-12-12T07:31:59.012993+00:00,2026-12-13T19:46:13.584352+00:00,Archived sportsbook,5,0,0
+2026_15_NE_KC,draftkings,winner,T10M,2026-12-22T01:05:00Z,No verified price pair,NE-KC recovered pair and R218 calls,5,2026-12-12T07:31:59.012993+00:00,2026-12-13T19:46:13.604107+00:00,Archived sportsbook,5,0,0
+2026_15_NE_KC,draftkings,winner,T5M,2026-12-22T01:10:00Z,No verified price pair,NE-KC recovered pair and R218 calls,5,2026-12-12T07:31:59.012993+00:00,2026-12-13T19:46:13.232609+00:00,Archived sportsbook,5,0,0
+2026_15_NE_KC,draftkings,spread,T5D,2026-12-17T01:15:00Z,No verified price pair,NE-KC recovered pair and R218 calls,5,2026-12-12T07:31:59.012993+00:00,2026-12-13T19:46:13.035333+00:00,Archived sportsbook,1,0,0
+2026_15_NE_KC,draftkings,spread,T2D,2026-12-20T01:15:00Z,No verified price pair,NE-KC recovered pair and R218 calls,5,2026-12-12T07:31:59.012993+00:00,2026-12-13T19:46:13.414550+00:00,Archived sportsbook,4,0,0
+2026_15_NE_KC,draftkings,spread,T1D,2026-12-21T01:15:00Z,No verified price pair,NE-KC recovered pair and R218 calls,5,2026-12-12T07:31:59.012993+00:00,2026-12-13T19:46:13.453492+00:00,Archived sportsbook,5,0,0
+2026_15_NE_KC,draftkings,spread,T2H,2026-12-21T23:15:00Z,No verified price pair,NE-KC recovered pair and R218 calls,5,2026-12-12T07:31:59.012993+00:00,2026-12-13T19:46:13.644607+00:00,Archived sportsbook,5,0,0
+2026_15_NE_KC,draftkings,spread,T1H,2026-12-22T00:15:00Z,No verified price pair,NE-KC recovered pair and R218 calls,5,2026-12-12T07:31:59.012993+00:00,2026-12-13T19:46:13.322573+00:00,Archived sportsbook,5,0,0
+2026_15_NE_KC,draftkings,spread,T45M,2026-12-22T00:30:00Z,No verified price pair,NE-KC recovered pair and R218 calls,5,2026-12-12T07:31:59.012993+00:00,2026-12-13T19:46:13.539015+00:00,Archived sportsbook,5,0,0
+2026_15_NE_KC,draftkings,spread,T30M,2026-12-22T00:45:00Z,No verified price pair,NE-KC recovered pair and R218 calls,5,2026-12-12T07:31:59.012993+00:00,2026-12-13T19:46:13.482302+00:00,Archived sportsbook,5,0,0
+2026_15_NE_KC,draftkings,spread,T15M,2026-12-22T01:00:00Z,No verified price pair,NE-KC recovered pair and R218 calls,5,2026-12-12T07:31:59.012993+00:00,2026-12-13T19:46:13.673760+00:00,Archived sportsbook,5,0,0
+2026_15_NE_KC,draftkings,spread,T10M,2026-12-22T01:05:00Z,No verified price pair,NE-KC recovered pair and R218 calls,5,2026-12-12T07:31:59.012993+00:00,2026-12-13T19:46:13.404594+00:00,Archived sportsbook,5,0,0
+2026_15_NE_KC,draftkings,spread,T5M,2026-12-22T01:10:00Z,No verified price pair,NE-KC recovered pair and R218 calls,5,2026-12-12T07:31:59.012993+00:00,2026-12-13T19:46:13.644573+00:00,Archived sportsbook,5,0,0
+2026_15_NE_KC,draftkings,total,T5D,2026-12-17T01:15:00Z,No verified price pair,NE-KC recovered pair and R218 calls,5,2026-12-12T07:31:59.012993+00:00,2026-12-13T19:46:13.300863+00:00,Archived sportsbook,5,0,0
+2026_15_NE_KC,draftkings,total,T2D,2026-12-20T01:15:00Z,No verified price pair,NE-KC recovered pair and R218 calls,5,2026-12-12T07:31:59.012993+00:00,2026-12-13T19:46:13.323573+00:00,Archived sportsbook,5,0,0
+2026_15_NE_KC,draftkings,total,T1D,2026-12-21T01:15:00Z,No verified price pair,NE-KC recovered pair and R218 calls,5,2026-12-12T07:31:59.012993+00:00,2026-12-13T19:46:13.298275+00:00,Archived sportsbook,5,0,0
+2026_15_NE_KC,draftkings,total,T2H,2026-12-21T23:15:00Z,No verified price pair,NE-KC recovered pair and R218 calls,5,2026-12-12T07:31:59.012993+00:00,2026-12-13T19:46:13.288429+00:00,Archived sportsbook,5,0,0
+2026_15_NE_KC,draftkings,total,T1H,2026-12-22T00:15:00Z,No verified price pair,NE-KC recovered pair and R218 calls,5,2026-12-12T07:31:59.012993+00:00,2026-12-13T19:46:13.629213+00:00,Archived sportsbook,5,0,0
+2026_15_NE_KC,draftkings,total,T45M,2026-12-22T00:30:00Z,No verified price pair,NE-KC recovered pair and R218 calls,5,2026-12-12T07:31:59.012993+00:00,2026-12-13T19:46:13.315132+00:00,Archived sportsbook,5,0,0
+2026_15_NE_KC,draftkings,total,T30M,2026-12-22T00:45:00Z,No verified price pair,NE-KC recovered pair and R218 calls,5,2026-12-12T07:31:59.012993+00:00,2026-12-13T19:46:13.383808+00:00,Archived sportsbook,5,0,0
+2026_15_NE_KC,draftkings,total,T15M,2026-12-22T01:00:00Z,No verified price pair,NE-KC recovered pair and R218 calls,5,2026-12-12T07:31:59.012993+00:00,2026-12-13T19:46:13.717888+00:00,Archived sportsbook,5,0,0
+2026_15_NE_KC,draftkings,total,T10M,2026-12-22T01:05:00Z,No verified price pair,NE-KC recovered pair and R218 calls,5,2026-12-12T07:31:59.012993+00:00,2026-12-13T19:46:13.383947+00:00,Archived sportsbook,5,0,0
+2026_15_NE_KC,draftkings,total,T5M,2026-12-22T01:10:00Z,No verified price pair,NE-KC recovered pair and R218 calls,5,2026-12-12T07:31:59.012993+00:00,2026-12-13T19:46:13.364529+00:00,Archived sportsbook,5,0,0
+2026_15_NE_KC,fanduel,winner,T5D,2026-12-17T01:15:00Z,No verified price pair,NE-KC recovered pair and R218 calls,5,2026-12-12T07:31:59.012993+00:00,2026-12-13T19:46:13.030976+00:00,Archived sportsbook,5,0,0
+2026_15_NE_KC,fanduel,winner,T2D,2026-12-20T01:15:00Z,No verified price pair,NE-KC recovered pair and R218 calls,5,2026-12-12T07:31:59.012993+00:00,2026-12-13T19:46:13.034521+00:00,Archived sportsbook,5,0,0
+2026_15_NE_KC,fanduel,winner,T1D,2026-12-21T01:15:00Z,No verified price pair,NE-KC recovered pair and R218 calls,5,2026-12-12T07:31:59.012993+00:00,2026-12-13T19:46:13.655333+00:00,Archived sportsbook,5,0,0
+2026_15_NE_KC,fanduel,winner,T2H,2026-12-21T23:15:00Z,No verified price pair,NE-KC recovered pair and R218 calls,5,2026-12-12T07:31:59.012993+00:00,2026-12-13T19:46:13.286297+00:00,Archived sportsbook,5,0,0
+2026_15_NE_KC,fanduel,winner,T1H,2026-12-22T00:15:00Z,No verified price pair,NE-KC recovered pair and R218 calls,5,2026-12-12T07:31:59.012993+00:00,2026-12-13T19:46:13.633652+00:00,Archived sportsbook,5,0,0
+2026_15_NE_KC,fanduel,winner,T45M,2026-12-22T00:30:00Z,No verified price pair,NE-KC recovered pair and R218 calls,5,2026-12-12T07:31:59.012993+00:00,2026-12-13T19:46:13.473663+00:00,Archived sportsbook,5,0,0
+2026_15_NE_KC,fanduel,winner,T30M,2026-12-22T00:45:00Z,No verified price pair,NE-KC recovered pair and R218 calls,5,2026-12-12T07:31:59.012993+00:00,2026-12-13T19:46:13.034457+00:00,Archived sportsbook,5,0,0
+2026_15_NE_KC,fanduel,winner,T15M,2026-12-22T01:00:00Z,No verified price pair,NE-KC recovered pair and R218 calls,5,2026-12-12T07:31:59.012993+00:00,2026-12-13T19:46:13.259143+00:00,Archived sportsbook,5,0,0
+2026_15_NE_KC,fanduel,winner,T10M,2026-12-22T01:05:00Z,No verified price pair,NE-KC recovered pair and R218 calls,5,2026-12-12T07:31:59.012993+00:00,2026-12-13T19:46:13.213670+00:00,Archived sportsbook,5,0,0
+2026_15_NE_KC,fanduel,winner,T5M,2026-12-22T01:10:00Z,No verified price pair,NE-KC recovered pair and R218 calls,5,2026-12-12T07:31:59.012993+00:00,2026-12-13T19:46:13.639178+00:00,Archived sportsbook,5,0,0
+2026_15_NE_KC,fanduel,spread,T5D,2026-12-17T01:15:00Z,No verified price pair,NE-KC recovered pair and R218 calls,5,2026-12-12T07:31:59.012993+00:00,2026-12-13T19:46:13.147674+00:00,Archived sportsbook,2,0,0
+2026_15_NE_KC,fanduel,spread,T2D,2026-12-20T01:15:00Z,No verified price pair,NE-KC recovered pair and R218 calls,5,2026-12-12T07:31:59.012993+00:00,2026-12-13T19:46:13.597521+00:00,Archived sportsbook,5,0,0
+2026_15_NE_KC,fanduel,spread,T1D,2026-12-21T01:15:00Z,No verified price pair,NE-KC recovered pair and R218 calls,5,2026-12-12T07:31:59.012993+00:00,2026-12-13T19:46:13.461876+00:00,Archived sportsbook,5,0,0
+2026_15_NE_KC,fanduel,spread,T2H,2026-12-21T23:15:00Z,No verified price pair,NE-KC recovered pair and R218 calls,5,2026-12-12T07:31:59.012993+00:00,2026-12-13T19:46:13.697279+00:00,Archived sportsbook,5,0,0
+2026_15_NE_KC,fanduel,spread,T1H,2026-12-22T00:15:00Z,No verified price pair,NE-KC recovered pair and R218 calls,5,2026-12-12T07:31:59.012993+00:00,2026-12-13T19:46:13.589220+00:00,Archived sportsbook,5,0,0
+2026_15_NE_KC,fanduel,spread,T45M,2026-12-22T00:30:00Z,No verified price pair,NE-KC recovered pair and R218 calls,5,2026-12-12T07:31:59.012993+00:00,2026-12-13T19:46:13.597288+00:00,Archived sportsbook,5,0,0
+2026_15_NE_KC,fanduel,spread,T30M,2026-12-22T00:45:00Z,No verified price pair,NE-KC recovered pair and R218 calls,5,2026-12-12T07:31:59.012993+00:00,2026-12-13T19:46:13.651497+00:00,Archived sportsbook,5,0,0
+2026_15_NE_KC,fanduel,spread,T15M,2026-12-22T01:00:00Z,No verified price pair,NE-KC recovered pair and R218 calls,5,2026-12-12T07:31:59.012993+00:00,2026-12-13T19:46:13.742975+00:00,Archived sportsbook,5,0,0
+2026_15_NE_KC,fanduel,spread,T10M,2026-12-22T01:05:00Z,No verified price pair,NE-KC recovered pair and R218 calls,5,2026-12-12T07:31:59.012993+00:00,2026-12-13T19:46:13.651279+00:00,Archived sportsbook,5,0,0
+2026_15_NE_KC,fanduel,spread,T5M,2026-12-22T01:10:00Z,No verified price pair,NE-KC recovered pair and R218 calls,5,2026-12-12T07:31:59.012993+00:00,2026-12-13T19:46:13.877922+00:00,Archived sportsbook,5,0,0
+2026_15_NE_KC,fanduel,total,T5D,2026-12-17T01:15:00Z,No verified price pair,NE-KC recovered pair and R218 calls,5,2026-12-12T07:31:59.012993+00:00,2026-12-13T19:46:13.673928+00:00,Archived sportsbook,5,0,0
+2026_15_NE_KC,fanduel,total,T2D,2026-12-20T01:15:00Z,No verified price pair,NE-KC recovered pair and R218 calls,5,2026-12-12T07:31:59.012993+00:00,2026-12-13T19:46:13.944582+00:00,Archived sportsbook,5,0,0
+2026_15_NE_KC,fanduel,total,T1D,2026-12-21T01:15:00Z,No verified price pair,NE-KC recovered pair and R218 calls,5,2026-12-12T07:31:59.012993+00:00,2026-12-13T19:46:13.774881+00:00,Archived sportsbook,4,0,0
+2026_15_NE_KC,fanduel,total,T2H,2026-12-21T23:15:00Z,No verified price pair,NE-KC recovered pair and R218 calls,5,2026-12-12T07:31:59.012993+00:00,2026-12-13T19:46:13.837419+00:00,Archived sportsbook,5,0,0
+2026_15_NE_KC,fanduel,total,T1H,2026-12-22T00:15:00Z,No verified price pair,NE-KC recovered pair and R218 calls,5,2026-12-12T07:31:59.012993+00:00,2026-12-13T19:46:13.940418+00:00,Archived sportsbook,5,0,0
+2026_15_NE_KC,fanduel,total,T45M,2026-12-22T00:30:00Z,No verified price pair,NE-KC recovered pair and R218 calls,5,2026-12-12T07:31:59.012993+00:00,2026-12-13T19:46:13.868381+00:00,Archived sportsbook,5,0,0
+2026_15_NE_KC,fanduel,total,T30M,2026-12-22T00:45:00Z,No verified price pair,NE-KC recovered pair and R218 calls,5,2026-12-12T07:31:59.012993+00:00,2026-12-13T19:46:14.001386+00:00,Archived sportsbook,5,0,0
+2026_15_NE_KC,fanduel,total,T15M,2026-12-22T01:00:00Z,No verified price pair,NE-KC recovered pair and R218 calls,5,2026-12-12T07:31:59.012993+00:00,2026-12-13T19:46:13.798970+00:00,Archived sportsbook,5,0,0
+2026_15_NE_KC,fanduel,total,T10M,2026-12-22T01:05:00Z,No verified price pair,NE-KC recovered pair and R218 calls,5,2026-12-12T07:31:59.012993+00:00,2026-12-13T19:46:13.834491+00:00,Archived sportsbook,5,0,0
+2026_15_NE_KC,fanduel,total,T5M,2026-12-22T01:10:00Z,No verified price pair,NE-KC recovered pair and R218 calls,5,2026-12-12T07:31:59.012993+00:00,2026-12-13T19:46:13.844070+00:00,Archived sportsbook,5,0,0
+2026_15_NE_KC,polymarket_us,winner,T5D,2026-12-17T01:15:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NE_KC,polymarket_us,winner,T2D,2026-12-20T01:15:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NE_KC,polymarket_us,winner,T1D,2026-12-21T01:15:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NE_KC,polymarket_us,winner,T2H,2026-12-21T23:15:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NE_KC,polymarket_us,winner,T1H,2026-12-22T00:15:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NE_KC,polymarket_us,winner,T45M,2026-12-22T00:30:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NE_KC,polymarket_us,winner,T30M,2026-12-22T00:45:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NE_KC,polymarket_us,winner,T15M,2026-12-22T01:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NE_KC,polymarket_us,winner,T10M,2026-12-22T01:05:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NE_KC,polymarket_us,winner,T5M,2026-12-22T01:10:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NE_KC,polymarket_us,spread,T5D,2026-12-17T01:15:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NE_KC,polymarket_us,spread,T2D,2026-12-20T01:15:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NE_KC,polymarket_us,spread,T1D,2026-12-21T01:15:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NE_KC,polymarket_us,spread,T2H,2026-12-21T23:15:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NE_KC,polymarket_us,spread,T1H,2026-12-22T00:15:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NE_KC,polymarket_us,spread,T45M,2026-12-22T00:30:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NE_KC,polymarket_us,spread,T30M,2026-12-22T00:45:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NE_KC,polymarket_us,spread,T15M,2026-12-22T01:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NE_KC,polymarket_us,spread,T10M,2026-12-22T01:05:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NE_KC,polymarket_us,spread,T5M,2026-12-22T01:10:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NE_KC,polymarket_us,total,T5D,2026-12-17T01:15:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NE_KC,polymarket_us,total,T2D,2026-12-20T01:15:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NE_KC,polymarket_us,total,T1D,2026-12-21T01:15:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NE_KC,polymarket_us,total,T2H,2026-12-21T23:15:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NE_KC,polymarket_us,total,T1H,2026-12-22T00:15:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NE_KC,polymarket_us,total,T45M,2026-12-22T00:30:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NE_KC,polymarket_us,total,T30M,2026-12-22T00:45:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NE_KC,polymarket_us,total,T15M,2026-12-22T01:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NE_KC,polymarket_us,total,T10M,2026-12-22T01:05:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NE_KC,polymarket_us,total,T5M,2026-12-22T01:10:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NO_TB,kalshi,winner,T5D,2026-12-15T18:00:00Z,Deadline passed,Expired native deadline,0,,,Reconstructed native quote,0,0,0
+2026_15_NO_TB,kalshi,spread,T5D,2026-12-15T18:00:00Z,Deadline passed,Expired native deadline,0,,,Reconstructed native quote,0,0,0
+2026_15_NO_TB,kalshi,total,T5D,2026-12-15T18:00:00Z,Deadline passed,Expired native deadline,0,,,Reconstructed native quote,0,0,0
+2026_15_NO_TB,draftkings,winner,T5D,2026-12-15T18:00:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:59.394562+00:00,2026-12-13T19:46:13.036035+00:00,Archived sportsbook,0,0,0
+2026_15_NO_TB,draftkings,spread,T5D,2026-12-15T18:00:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:59.394562+00:00,2026-12-13T19:46:13.035333+00:00,Archived sportsbook,0,0,0
+2026_15_NO_TB,draftkings,total,T5D,2026-12-15T18:00:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:59.394562+00:00,2026-12-13T19:46:13.300863+00:00,Archived sportsbook,0,0,0
+2026_15_NO_TB,fanduel,winner,T5D,2026-12-15T18:00:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:59.394562+00:00,2026-12-13T19:46:13.030976+00:00,Archived sportsbook,0,0,0
+2026_15_NO_TB,fanduel,spread,T5D,2026-12-15T18:00:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:59.394562+00:00,2026-12-13T19:46:13.147674+00:00,Archived sportsbook,0,0,0
+2026_15_NO_TB,fanduel,total,T5D,2026-12-15T18:00:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:59.394562+00:00,2026-12-13T19:46:13.673928+00:00,Archived sportsbook,0,0,0
+2026_15_NO_TB,polymarket_us,winner,T5D,2026-12-15T18:00:00Z,Deadline passed,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NO_TB,polymarket_us,winner,T2D,2026-12-18T18:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NO_TB,polymarket_us,winner,T1D,2026-12-19T18:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NO_TB,polymarket_us,winner,T2H,2026-12-20T16:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NO_TB,polymarket_us,winner,T1H,2026-12-20T17:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NO_TB,polymarket_us,winner,T45M,2026-12-20T17:15:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NO_TB,polymarket_us,winner,T30M,2026-12-20T17:30:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NO_TB,polymarket_us,winner,T15M,2026-12-20T17:45:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NO_TB,polymarket_us,winner,T10M,2026-12-20T17:50:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NO_TB,polymarket_us,winner,T5M,2026-12-20T17:55:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NO_TB,polymarket_us,spread,T5D,2026-12-15T18:00:00Z,Deadline passed,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NO_TB,polymarket_us,spread,T2D,2026-12-18T18:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NO_TB,polymarket_us,spread,T1D,2026-12-19T18:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NO_TB,polymarket_us,spread,T2H,2026-12-20T16:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NO_TB,polymarket_us,spread,T1H,2026-12-20T17:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NO_TB,polymarket_us,spread,T45M,2026-12-20T17:15:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NO_TB,polymarket_us,spread,T30M,2026-12-20T17:30:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NO_TB,polymarket_us,spread,T15M,2026-12-20T17:45:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NO_TB,polymarket_us,spread,T10M,2026-12-20T17:50:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NO_TB,polymarket_us,spread,T5M,2026-12-20T17:55:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NO_TB,polymarket_us,total,T5D,2026-12-15T18:00:00Z,Deadline passed,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NO_TB,polymarket_us,total,T2D,2026-12-18T18:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NO_TB,polymarket_us,total,T1D,2026-12-19T18:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NO_TB,polymarket_us,total,T2H,2026-12-20T16:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NO_TB,polymarket_us,total,T1H,2026-12-20T17:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NO_TB,polymarket_us,total,T45M,2026-12-20T17:15:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NO_TB,polymarket_us,total,T30M,2026-12-20T17:30:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NO_TB,polymarket_us,total,T15M,2026-12-20T17:45:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NO_TB,polymarket_us,total,T10M,2026-12-20T17:50:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NO_TB,polymarket_us,total,T5M,2026-12-20T17:55:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NYJ_ARI,kalshi,winner,T5D,2026-12-15T21:05:00Z,Deadline passed,Expired native deadline,0,,,No compatible prior snapshot for this comparison,0,0,0
+2026_15_NYJ_ARI,kalshi,spread,T5D,2026-12-15T21:05:00Z,Deadline passed,Expired native deadline,0,,,No compatible prior snapshot for this comparison,0,0,0
+2026_15_NYJ_ARI,kalshi,total,T5D,2026-12-15T21:05:00Z,Deadline passed,Expired native deadline,0,,,No compatible prior snapshot for this comparison,0,0,0
+2026_15_NYJ_ARI,draftkings,winner,T5D,2026-12-15T21:05:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:59.218852+00:00,2026-12-13T19:46:13.036035+00:00,Archived sportsbook,0,0,0
+2026_15_NYJ_ARI,draftkings,spread,T5D,2026-12-15T21:05:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:59.218852+00:00,2026-12-13T19:46:13.035333+00:00,Archived sportsbook,0,0,0
+2026_15_NYJ_ARI,draftkings,total,T5D,2026-12-15T21:05:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:59.218852+00:00,2026-12-13T19:46:13.300863+00:00,Archived sportsbook,0,0,0
+2026_15_NYJ_ARI,fanduel,winner,T5D,2026-12-15T21:05:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:59.218852+00:00,2026-12-13T19:46:13.030976+00:00,Archived sportsbook,0,0,0
+2026_15_NYJ_ARI,fanduel,spread,T5D,2026-12-15T21:05:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:59.218852+00:00,2026-12-13T19:46:13.147674+00:00,Archived sportsbook,0,0,0
+2026_15_NYJ_ARI,fanduel,total,T5D,2026-12-15T21:05:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:59.218852+00:00,2026-12-13T19:46:13.673928+00:00,Archived sportsbook,0,0,0
+2026_15_NYJ_ARI,polymarket_us,winner,T5D,2026-12-15T21:05:00Z,Deadline passed,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NYJ_ARI,polymarket_us,winner,T2D,2026-12-18T21:05:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NYJ_ARI,polymarket_us,winner,T1D,2026-12-19T21:05:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NYJ_ARI,polymarket_us,winner,T2H,2026-12-20T19:05:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NYJ_ARI,polymarket_us,winner,T1H,2026-12-20T20:05:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NYJ_ARI,polymarket_us,winner,T45M,2026-12-20T20:20:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NYJ_ARI,polymarket_us,winner,T30M,2026-12-20T20:35:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NYJ_ARI,polymarket_us,winner,T15M,2026-12-20T20:50:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NYJ_ARI,polymarket_us,winner,T10M,2026-12-20T20:55:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NYJ_ARI,polymarket_us,winner,T5M,2026-12-20T21:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NYJ_ARI,polymarket_us,spread,T5D,2026-12-15T21:05:00Z,Deadline passed,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NYJ_ARI,polymarket_us,spread,T2D,2026-12-18T21:05:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NYJ_ARI,polymarket_us,spread,T1D,2026-12-19T21:05:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NYJ_ARI,polymarket_us,spread,T2H,2026-12-20T19:05:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NYJ_ARI,polymarket_us,spread,T1H,2026-12-20T20:05:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NYJ_ARI,polymarket_us,spread,T45M,2026-12-20T20:20:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NYJ_ARI,polymarket_us,spread,T30M,2026-12-20T20:35:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NYJ_ARI,polymarket_us,spread,T15M,2026-12-20T20:50:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NYJ_ARI,polymarket_us,spread,T10M,2026-12-20T20:55:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NYJ_ARI,polymarket_us,spread,T5M,2026-12-20T21:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NYJ_ARI,polymarket_us,total,T5D,2026-12-15T21:05:00Z,Deadline passed,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NYJ_ARI,polymarket_us,total,T2D,2026-12-18T21:05:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NYJ_ARI,polymarket_us,total,T1D,2026-12-19T21:05:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NYJ_ARI,polymarket_us,total,T2H,2026-12-20T19:05:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NYJ_ARI,polymarket_us,total,T1H,2026-12-20T20:05:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NYJ_ARI,polymarket_us,total,T45M,2026-12-20T20:20:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NYJ_ARI,polymarket_us,total,T30M,2026-12-20T20:35:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NYJ_ARI,polymarket_us,total,T15M,2026-12-20T20:50:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NYJ_ARI,polymarket_us,total,T10M,2026-12-20T20:55:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_NYJ_ARI,polymarket_us,total,T5M,2026-12-20T21:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_SEA_PHI,kalshi,winner,T5D,2026-12-14T22:00:00Z,Deadline passed,Expired native deadline,0,,,Reconstructed native quote,0,0,0
+2026_15_SEA_PHI,kalshi,spread,T5D,2026-12-14T22:00:00Z,Deadline passed,Expired native deadline,0,,,Reconstructed native quote,0,0,0
+2026_15_SEA_PHI,kalshi,total,T5D,2026-12-14T22:00:00Z,Deadline passed,Expired native deadline,0,,,Reconstructed native quote,0,0,0
+2026_15_SEA_PHI,draftkings,winner,T5D,2026-12-14T22:00:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:57.752164+00:00,2026-12-13T19:46:13.036035+00:00,Archived sportsbook,0,0,0
+2026_15_SEA_PHI,draftkings,spread,T5D,2026-12-14T22:00:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:57.752164+00:00,2026-12-13T19:46:13.035333+00:00,Archived sportsbook,0,0,0
+2026_15_SEA_PHI,draftkings,total,T5D,2026-12-14T22:00:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:57.752164+00:00,2026-12-13T19:46:13.300863+00:00,Archived sportsbook,0,0,0
+2026_15_SEA_PHI,fanduel,winner,T5D,2026-12-14T22:00:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:57.752164+00:00,2026-12-13T19:46:13.030976+00:00,Archived sportsbook,0,0,0
+2026_15_SEA_PHI,fanduel,spread,T5D,2026-12-14T22:00:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:57.752164+00:00,2026-12-13T19:46:13.147674+00:00,Archived sportsbook,0,0,0
+2026_15_SEA_PHI,fanduel,total,T5D,2026-12-14T22:00:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:57.752164+00:00,2026-12-13T19:46:13.673928+00:00,Archived sportsbook,0,0,0
+2026_15_SEA_PHI,polymarket_us,winner,T5D,2026-12-14T22:00:00Z,Deadline passed,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_SEA_PHI,polymarket_us,winner,T2D,2026-12-17T22:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_SEA_PHI,polymarket_us,winner,T1D,2026-12-18T22:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_SEA_PHI,polymarket_us,winner,T2H,2026-12-19T20:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_SEA_PHI,polymarket_us,winner,T1H,2026-12-19T21:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_SEA_PHI,polymarket_us,winner,T45M,2026-12-19T21:15:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_SEA_PHI,polymarket_us,winner,T30M,2026-12-19T21:30:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_SEA_PHI,polymarket_us,winner,T15M,2026-12-19T21:45:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_SEA_PHI,polymarket_us,winner,T10M,2026-12-19T21:50:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_SEA_PHI,polymarket_us,winner,T5M,2026-12-19T21:55:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_SEA_PHI,polymarket_us,spread,T5D,2026-12-14T22:00:00Z,Deadline passed,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_SEA_PHI,polymarket_us,spread,T2D,2026-12-17T22:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_SEA_PHI,polymarket_us,spread,T1D,2026-12-18T22:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_SEA_PHI,polymarket_us,spread,T2H,2026-12-19T20:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_SEA_PHI,polymarket_us,spread,T1H,2026-12-19T21:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_SEA_PHI,polymarket_us,spread,T45M,2026-12-19T21:15:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_SEA_PHI,polymarket_us,spread,T30M,2026-12-19T21:30:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_SEA_PHI,polymarket_us,spread,T15M,2026-12-19T21:45:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_SEA_PHI,polymarket_us,spread,T10M,2026-12-19T21:50:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_SEA_PHI,polymarket_us,spread,T5M,2026-12-19T21:55:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_SEA_PHI,polymarket_us,total,T5D,2026-12-14T22:00:00Z,Deadline passed,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_SEA_PHI,polymarket_us,total,T2D,2026-12-17T22:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_SEA_PHI,polymarket_us,total,T1D,2026-12-18T22:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_SEA_PHI,polymarket_us,total,T2H,2026-12-19T20:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_SEA_PHI,polymarket_us,total,T1H,2026-12-19T21:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_SEA_PHI,polymarket_us,total,T45M,2026-12-19T21:15:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_SEA_PHI,polymarket_us,total,T30M,2026-12-19T21:30:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_SEA_PHI,polymarket_us,total,T15M,2026-12-19T21:45:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_SEA_PHI,polymarket_us,total,T10M,2026-12-19T21:50:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_SEA_PHI,polymarket_us,total,T5M,2026-12-19T21:55:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_SF_LAC,kalshi,winner,T5D,2026-12-13T01:15:00Z,Deadline passed,Expired native deadline,0,,,Reconstructed native quote,0,0,0
+2026_15_SF_LAC,kalshi,winner,T2D,2026-12-16T01:15:00Z,Deadline passed,Expired native deadline,0,,,Dec 15 snapshot,0,0,0
+2026_15_SF_LAC,kalshi,spread,T5D,2026-12-13T01:15:00Z,Deadline passed,Expired native deadline,0,,,Reconstructed native quote,0,0,0
+2026_15_SF_LAC,kalshi,spread,T2D,2026-12-16T01:15:00Z,Deadline passed,Expired native deadline,0,,,Dec 15 snapshot,0,0,0
+2026_15_SF_LAC,kalshi,total,T5D,2026-12-13T01:15:00Z,Deadline passed,Expired native deadline,0,,,Reconstructed native quote,0,0,0
+2026_15_SF_LAC,kalshi,total,T2D,2026-12-16T01:15:00Z,Deadline passed,Expired native deadline,0,,,Dec 15 snapshot,0,0,0
+2026_15_SF_LAC,draftkings,winner,T5D,2026-12-13T01:15:00Z,Deadline passed,R218 calculated after deadline,0,,,No compatible prior snapshot for this comparison,0,0,0
+2026_15_SF_LAC,draftkings,winner,T2D,2026-12-16T01:15:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:58.702820+00:00,2026-12-13T19:46:13.556078+00:00,Archived sportsbook,0,0,0
+2026_15_SF_LAC,draftkings,spread,T5D,2026-12-13T01:15:00Z,Deadline passed,R218 calculated after deadline,0,,,No compatible prior snapshot for this comparison,0,0,0
+2026_15_SF_LAC,draftkings,spread,T2D,2026-12-16T01:15:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:58.702820+00:00,2026-12-13T19:46:13.414550+00:00,Archived sportsbook,0,0,0
+2026_15_SF_LAC,draftkings,total,T5D,2026-12-13T01:15:00Z,Deadline passed,R218 calculated after deadline,0,,,No compatible prior snapshot for this comparison,0,0,0
+2026_15_SF_LAC,draftkings,total,T2D,2026-12-16T01:15:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:58.702820+00:00,2026-12-13T19:46:13.323573+00:00,Archived sportsbook,0,0,0
+2026_15_SF_LAC,fanduel,winner,T5D,2026-12-13T01:15:00Z,Deadline passed,R218 calculated after deadline,0,,,No compatible prior snapshot for this comparison,0,0,0
+2026_15_SF_LAC,fanduel,winner,T2D,2026-12-16T01:15:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:58.702820+00:00,2026-12-13T19:46:13.034521+00:00,Archived sportsbook,0,0,0
+2026_15_SF_LAC,fanduel,spread,T5D,2026-12-13T01:15:00Z,Deadline passed,R218 calculated after deadline,0,,,No compatible prior snapshot for this comparison,0,0,0
+2026_15_SF_LAC,fanduel,spread,T2D,2026-12-16T01:15:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:58.702820+00:00,2026-12-13T19:46:13.597521+00:00,Archived sportsbook,0,0,0
+2026_15_SF_LAC,fanduel,total,T5D,2026-12-13T01:15:00Z,Deadline passed,R218 calculated after deadline,0,,,No compatible prior snapshot for this comparison,0,0,0
+2026_15_SF_LAC,fanduel,total,T2D,2026-12-16T01:15:00Z,Deadline passed,Earlier pre-deadline R218 sportsbook calls,5,2026-12-12T07:31:58.702820+00:00,2026-12-13T19:46:13.944582+00:00,Archived sportsbook,0,0,0
+2026_15_SF_LAC,polymarket_us,winner,T5D,2026-12-13T01:15:00Z,Deadline passed,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_SF_LAC,polymarket_us,winner,T2D,2026-12-16T01:15:00Z,Deadline passed,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_SF_LAC,polymarket_us,winner,T1D,2026-12-17T01:15:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_SF_LAC,polymarket_us,winner,T2H,2026-12-17T23:15:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_SF_LAC,polymarket_us,winner,T1H,2026-12-18T00:15:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_SF_LAC,polymarket_us,winner,T45M,2026-12-18T00:30:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_SF_LAC,polymarket_us,winner,T30M,2026-12-18T00:45:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_SF_LAC,polymarket_us,winner,T15M,2026-12-18T01:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_SF_LAC,polymarket_us,winner,T10M,2026-12-18T01:05:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_SF_LAC,polymarket_us,winner,T5M,2026-12-18T01:10:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_SF_LAC,polymarket_us,spread,T5D,2026-12-13T01:15:00Z,Deadline passed,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_SF_LAC,polymarket_us,spread,T2D,2026-12-16T01:15:00Z,Deadline passed,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_SF_LAC,polymarket_us,spread,T1D,2026-12-17T01:15:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_SF_LAC,polymarket_us,spread,T2H,2026-12-17T23:15:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_SF_LAC,polymarket_us,spread,T1H,2026-12-18T00:15:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_SF_LAC,polymarket_us,spread,T45M,2026-12-18T00:30:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_SF_LAC,polymarket_us,spread,T30M,2026-12-18T00:45:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_SF_LAC,polymarket_us,spread,T15M,2026-12-18T01:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_SF_LAC,polymarket_us,spread,T10M,2026-12-18T01:05:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_SF_LAC,polymarket_us,spread,T5M,2026-12-18T01:10:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_SF_LAC,polymarket_us,total,T5D,2026-12-13T01:15:00Z,Deadline passed,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_SF_LAC,polymarket_us,total,T2D,2026-12-16T01:15:00Z,Deadline passed,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_SF_LAC,polymarket_us,total,T1D,2026-12-17T01:15:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_SF_LAC,polymarket_us,total,T2H,2026-12-17T23:15:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_SF_LAC,polymarket_us,total,T1H,2026-12-18T00:15:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_SF_LAC,polymarket_us,total,T45M,2026-12-18T00:30:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_SF_LAC,polymarket_us,total,T30M,2026-12-18T00:45:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_SF_LAC,polymarket_us,total,T15M,2026-12-18T01:00:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_SF_LAC,polymarket_us,total,T10M,2026-12-18T01:05:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0
+2026_15_SF_LAC,polymarket_us,total,T5M,2026-12-18T01:10:00Z,US terms unverified,No authenticated US settlement terms,0,,,US contract and settlement unverified,0,0,0

@@ -1,0 +1,28 @@
+{
+  "method": "Independent reconstruction from archived 32-bit forecast grids, earlier calibration parameters and original quote predicates",
+  "original": "750b5ec39d01fa7c7de26e7ce0a05a32c98cb21ba7ed2609e0e1ba6768be08d5",
+  "supplement_sha": "29c46b86680fa5f64ff4b509154c8ea1fc2dcd2d1569fbb48136d63d5ca6d8e8",
+  "historical": {
+    "direct": 70670,
+    "matched": 79048,
+    "correct": 52093,
+    "fallback": 8378
+  },
+  "legacy_sportsbook": {
+    "equal": 4656
+  },
+  "new_questions": {
+    "exact": 3267,
+    "unavailable": 1657,
+    "passed": 489,
+    "translated": 1227
+  },
+  "roles": 415,
+  "replay_roles": 415,
+  "verified": 4494,
+  "distinct_binaries": 77,
+  "saved_method_plans": 231,
+  "signed": 0,
+  "forward": 0,
+  "refits": 0
+}
