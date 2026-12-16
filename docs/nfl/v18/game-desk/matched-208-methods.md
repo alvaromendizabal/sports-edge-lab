@@ -1,6 +1,6 @@
 # NFL 2026 · 208 exposed finals
 
-The [original 207 comparisons](matched-207.csv) are frozen. The [updated table](matched-208.csv) uses each of the original five published model IDs on identical graded games. The [Pittsburgh at Jacksonville audit](matched-208-audit.csv) lists the five preview slots, their controls and decision clocks. All 208 games are historical replays. None are new signed forward grades.
+The [original 207 comparisons](https://nfl.janusforecast.com/matched-207.csv) are frozen. The [updated table](matched-208.csv) uses each of the original five published model IDs on identical graded games. The [Pittsburgh at Jacksonville audit](matched-208-audit.csv) lists the five preview slots, their controls and decision clocks. All 208 games are historical replays. None are new signed forward grades.
 
 The original 194 games use reconstructed pre-deadline prices. The next 13 use Sunday's stored previews. The by-cutoff comparison requires the Sunday and Monday observations and calculations by each game's deadline. All shared also includes late pregame calculations. All five slots must have a decisive grade before a game enters either comparison. Pushes, ties, refunds and missing slots stay out. Polymarket US has no comparable five-slot archive here. Opposing Kalshi YES contracts are separate from the native winner contract.
 

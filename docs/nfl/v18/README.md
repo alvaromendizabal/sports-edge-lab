@@ -2,7 +2,7 @@
 
 December 16, 2026 · [Game desk](https://nfl.janusforecast.com/) · [Coverage by season, venue and cutoff](https://nfl.janusforecast.com/coverage.html) · [Four-venue audit](r273-coverage/)
 
-**Fitting is paused.** R271 is the last completed set of predictions. The game desk shows 192 Week 15 market lines for 16 games. Each market has a dated earlier set of five picks, the model inputs and a team history. A different line can change a pick. None of the archived picks has been newly issued on these refreshed prices.
+**V19 rebuild.** Both qualification passes agreed on all 108 selections. Production started on December 16 with 44 approved training exclusions across five games. The [new target rules](https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v19/target-construction.md) use nine deadlines and Kalshi validation for Polymarket US. R271 is the last completed set of predictions. The game desk shows 192 Week 15 market lines for 16 games. Each market has a dated earlier set of five picks, the model inputs and a team history. A different line can change a pick. None of the archived picks has been newly issued on these refreshed prices.
 
 [Week 15 lines](r273-coverage/NFL-Week15-Lines-v24.csv) · [Saved picks](r273-coverage/NFL-Week15-Latest-R271-Archive-v24.csv) · [Historical top five](r273-coverage/NFL-2026-Historical-Top-Five-R271-Archive-v24.csv) · [R271 results and failures](r271-results/)
 
