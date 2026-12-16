@@ -14,7 +14,7 @@ from math import isfinite, sqrt
 from pathlib import Path
 
 from season_split import Evidence
-from janus import CUTOFFS, POLICY, VENUES, fingerprint, utc
+from janus import CUTOFFS, POLICY, VENUES, fingerprint, utc, check_source, price_sources
 
 SPEC = json.loads((Path(__file__).resolve().parents[1] / "contracts/algorithms.json").read_text())
 ALIASES = {name: key for group in SPEC["sklearn"].values()
@@ -30,6 +30,7 @@ class Question:
     cutoff: str
     deadline: datetime
     outcome: bool        # result of the positive predicate
+    price_source: str
 
 
 @dataclass(frozen=True)
@@ -106,6 +107,7 @@ def audit(project, venue, design, market, questions, trials):
     for q in questions:
         _require((q.cutoff, q.season) in panels and type(q.outcome) is bool
                  and q.target and q.target not in targets, "foreign or duplicate question")
+        check_source(venue,q.season,q.price_source)
         utc(q.deadline)
         panels[q.cutoff, q.season].append(q)
         targets[q.target] = q
@@ -165,6 +167,7 @@ def audit(project, venue, design, market, questions, trials):
                 counted.add(key)
     missing = REQUIRED - seen
     return dict(project=project, venue=venue, design=design, market=market,
+                validation_source=price_sources(venue,2025)[0],
                 target_sha256=fingerprint(sorted(targets)), trials=methods,
                 rankings={k: _rank(scores[k]) for k in [*CUTOFFS, "across"]},
                 counted=sorted(counted), distinct=len(counted), unreported=sorted(missing),

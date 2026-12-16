@@ -1,10 +1,10 @@
 # Janus Forecast accuracy priorities
 
-Apply the [four-venue model and market-error protocol](venue-models.md) to new studies. For Polymarket US only, validate and select on FanDuel’s 2025–26 quotes alone. Freeze the choices and test on 2026–27 Polymarket US contracts alone. Use each other venue’s own quotes in both phases. Compare sport-only, market and error-corrected models. Preserve historical, validation and verified forward boards separately.
+Follow the [four-venue model and market-error protocol](venue-models.md). Train DraftKings and FanDuel on their own lines. Add eligible native history to DraftKings for Kalshi and to FanDuel for Polymarket US. Select Polymarket US models, policies, delegates and cutoffs on **Kalshi 2025 only**. Freeze and test on **Polymarket US 2026 only**. Use each other venue’s own quotes for selection and testing. Keep historical, validation and verified forward boards separate.
 
-**[Kalshi coverage first](kalshi.md).** Before training or selection, recover winner, spread and total prices for every game at all ten cutoffs in 2025–26 validation and 2026–27 testing. Archive both ledgers and report gaps separately. Keep all four venues. Never select on test data.
+**[Kalshi coverage first](kalshi.md).** Follow [target construction](target-construction.md) for every season, venue and game. Freeze winner, spread and total prices and gaps at all nine cutoffs before fitting. Refresh before selection. Keep each approved shift at its actual pregame time and repeat the comparison without shifts. Never select on test data.
 
-[Use the actual line and both quoted payouts as model inputs](line-inputs.md) in training and at inference. Reprice every supported target at its cutoff. Test price-free, line-only, paired-price, movement and interaction variants chronologically. Report gaps in historical training prices separately.
+Combine sport features with [the actual line and both quoted payouts](line-inputs.md) in every new candidate. Reprice every supported target at its decision time. Test movement, freshness, interactions and earlier out-of-fold market errors on matched questions. Report training gaps separately.
 
 [Season rules](seasons.md) · Train on 2020–21 through 2024–25. Validate on 2025–26 only. Freeze before testing on 2026–27. Football uses the starting year. No refit on validation or test.
 
@@ -39,7 +39,7 @@ These are season-selected replays. Compare a new model against these records on 
 
 [The NFL R248 audit](../../docs/nfl/v17/r248-207.md) recorded 124/194 one-hour spreads and 130/198 five-minute totals on questions by the deadline. The broader 207-game replay included 13 late spreads and nine late totals. Its published leaders scored 129/207 and 135/207. Neither comparison is an independent issue ledger. Later reconstructions stay in their own edition. Each sport must load its own latest verified records and schedule.
 
-For a binary panel with N graded calls, the 75% threshold is `ceil(3 × N / 4)`. With 207 grades, it takes 156 correct. Always display graded calls divided by eligible finals as coverage beside the accuracy. Freeze gate criteria before reviewing results. A full schedule with partially graded lines cannot establish full-season accuracy. A control filling an empty election cannot be counted as a direct caucus call.
+For a binary panel with N graded calls, the 75% threshold is `ceil(3 × N / 4)`. With 208 grades, it takes 156 correct. Lead with correct calls over all official finals. Show correct over graded, graded over all finals and the control on the same questions alongside it. Display each leader’s model, fitted feature groups, cutoff and evidence period. Freeze gate criteria before reviewing results. A full schedule with partially graded lines cannot establish full-season accuracy. A control filling an empty election cannot be counted as a direct panel call.
 
 ## How to answer a progress question
 

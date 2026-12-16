@@ -26,8 +26,6 @@
     "LinearDiscriminantAnalysis",
     "KNeighborsClassifier",
     "CalibratedClassifierCV",
-    "WeeklyMarketLogistic",
-    "WeeklyFormLogistic",
     "WeeklyCombinedLogistic",
     "WeeklyNonlinearLogistic",
     "WeeklyShrunkGaussianNB",
@@ -36,8 +34,6 @@
     "MLPClassifier",
     "QuadraticDiscriminantAnalysis",
     "ComplementNB",
-    "WeeklyMarketLogisticLagFallback",
-    "WeeklyFormLogisticLagFallback",
     "WeeklyCombinedLogisticLagFallback",
     "WeeklyNonlinearLogisticLagFallback",
     "WeeklyShrunkGaussianNBLagFallback",
@@ -68,7 +64,7 @@
     "MedianHistogramBoost"
   ],
   "scope": "Local review catalog for five competitions. Keep supported methods, genuine controls and explicit exclusions. Multiple settings never create new voting families.",
-  "contract": "Use local eligibility, training origins and target semantics. Preserve the NFL-specific roster independently.",
+  "contract": "Apply the assigned sources, training origins and settlement terms in policy.json. Keep a fixed sport and paired-market core in every new model, including reserves. Preserve prior method IDs as historical diagnostics when they lack this core.",
   "calibrations": [
     "uncalibrated",
     "logistic",
@@ -86,13 +82,13 @@
   ],
   "ablations": [
     "omit each family",
-    "retain each group alone",
-    "omit each group"
+    "retain each optional group alone with the core",
+    "omit each optional group with the core"
   ],
   "policies": [
     "direct",
     "reversed",
-    "market-independent reserve",
+    "registered same-question reserve with paired market inputs",
     "market control",
     "no call on missing evidence"
   ],
@@ -106,8 +102,16 @@
     "short, medium and long histories",
     "opponent and dispersion ablations",
     "matchup and trend models",
-    "form-only models",
+    "form with paired market inputs",
     "residual distributions",
     "secondary score models"
-  ]
+  ],
+  "historical_diagnostics": [
+    "WeeklyMarketLogistic",
+    "WeeklyFormLogistic",
+    "WeeklyMarketLogisticLagFallback",
+    "WeeklyFormLogisticLagFallback"
+  ],
+  "weight_learning": "Earlier out-of-fold predictions within 2020–2024 only. Validation determines rankings and registered voting points.",
+  "family_roster": "Treat the eight forecast families as a benchmark. Include each qualifying family in the election and document missing representatives."
 }

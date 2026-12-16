@@ -1,0 +1,330 @@
+{
+  "sport": "NFL",
+  "version": 19,
+  "scope": "Historical method identifiers remain auditable. Every new prediction model combines football inputs with an eligible market pair.",
+  "forecast_families": [
+    "XGBoost",
+    "LightGBM",
+    "CatBoost",
+    "TensorFlow",
+    "PyTorch",
+    "Ridge",
+    "ExtraTrees",
+    "RandomForest"
+  ],
+  "views": [
+    "prior_with_market",
+    "lag_with_market",
+    "joint_with_market"
+  ],
+  "classifiers_and_policies": [
+    "DecisionTreeClassifier",
+    "ExtraTreeClassifier",
+    "RandomForestClassifier",
+    "ExtraTreesClassifier",
+    "AdaBoostClassifier",
+    "GradientBoostingClassifier",
+    "HistGradientBoostingClassifier",
+    "BaggingClassifier",
+    "VotingClassifier",
+    "StackingClassifier",
+    "GaussianNB",
+    "BernoulliNB",
+    "LogisticRegression",
+    "LinearDiscriminantAnalysis",
+    "KNeighborsClassifier",
+    "CalibratedClassifierCV",
+    "WeeklyCombinedLogistic",
+    "WeeklyNonlinearLogistic",
+    "WeeklyShrunkGaussianNB",
+    "WeeklyRidgeResidual",
+    "NFLPreviousExtraTrees",
+    "NFLPreviousRandomForest",
+    "NFLPreviousHistBoost",
+    "NFLPreviousRecencyLogit",
+    "NFLPreviousResidualCDF",
+    "NFLShortExtraTrees",
+    "NFLShortRandomForest",
+    "NFLShortHistBoost",
+    "NFLShortRecencyLogit",
+    "NFLShortResidualCDF",
+    "NFLMediumExtraTrees",
+    "NFLMediumRandomForest",
+    "NFLMediumHistBoost",
+    "NFLMediumRecencyLogit",
+    "NFLMediumResidualCDF",
+    "NFLLongExtraTrees",
+    "NFLLongRandomForest",
+    "NFLLongHistBoost",
+    "NFLLongRecencyLogit",
+    "NFLLongResidualCDF",
+    "NFLNoOpponentExtraTrees",
+    "NFLNoOpponentRandomForest",
+    "NFLNoOpponentHistBoost",
+    "NFLNoOpponentRecencyLogit",
+    "NFLNoOpponentResidualCDF",
+    "NFLNoDispersionExtraTrees",
+    "NFLNoDispersionRandomForest",
+    "NFLNoDispersionHistBoost",
+    "NFLNoDispersionRecencyLogit",
+    "NFLNoDispersionResidualCDF",
+    "NFLMatchupExtraTrees",
+    "NFLMatchupRandomForest",
+    "NFLMatchupHistBoost",
+    "NFLMatchupRecencyLogit",
+    "NFLMatchupResidualCDF",
+    "NFLTrendExtraTrees",
+    "NFLTrendRandomForest",
+    "NFLTrendHistBoost",
+    "NFLTrendRecencyLogit",
+    "NFLTrendResidualCDF",
+    "NFLTrendKernel",
+    "NFLTrendNB",
+    "NFLTrendStudent",
+    "NFLTrendCalLogit",
+    "NFLTrendCalIso",
+    "NFLTrendStack",
+    "SGDClassifier",
+    "MLPClassifier",
+    "QuadraticDiscriminantAnalysis",
+    "ComplementNB",
+    "WeeklyCombinedLogisticLagFallback",
+    "WeeklyNonlinearLogisticLagFallback",
+    "WeeklyShrunkGaussianNBLagFallback",
+    "WeeklyRidgeResidualLagFallback"
+  ],
+  "regressors": [
+    "DecisionTreeRegressor",
+    "ExtraTreeRegressor",
+    "RandomForestRegressor",
+    "ExtraTreesRegressor",
+    "AdaBoostRegressor",
+    "GradientBoostingRegressor",
+    "HistGradientBoostingRegressor",
+    "BaggingRegressor",
+    "VotingRegressor",
+    "StackingRegressor",
+    "KNeighborsRegressor",
+    "BayesianRidge",
+    "HuberRegressor",
+    "ElasticNet",
+    "TweedieRegressor",
+    "PoissonRegressor",
+    "KernelRidge",
+    "SVR",
+    "MLPRegressor",
+    "Ridge",
+    "PLSRegression",
+    "MedianHistogramBoost"
+  ],
+  "strategies": {
+    "base": [
+      "Agreement policy",
+      "Boosting only",
+      "Brier-weighted blend",
+      "Equal blend",
+      "Isotonic calibration",
+      "Logistic stack",
+      "Majority vote",
+      "Neural nets only",
+      "Platt calibration",
+      "Prior form with paired prices",
+      "Reverse direction",
+      "Without boosting",
+      "Without joint inputs",
+      "Without neural nets"
+    ],
+    "combined": [
+      "Cross-library Brier blend",
+      "Cross-library Platt",
+      "Cross-library isotonic",
+      "Cross-library logistic stack",
+      "Cross-library mean",
+      "Cross-library reverse",
+      "Cross-library vote",
+      "Three-group mean",
+      "Three-group policy",
+      "Without R219",
+      "Without R220 classifiers",
+      "Without R220 regressors"
+    ]
+  },
+  "full_search": {
+    "groups": [
+      "prior",
+      "lag",
+      "strength",
+      "venue",
+      "scoring",
+      "opponents",
+      "dispersion",
+      "trends",
+      "short",
+      "market"
+    ],
+    "subsets": "Enumerate every nonempty optional mask on a fixed core of pregame football features, the exact contract, signed line when applicable and both payouts. The optional market group adds movement, freshness and interactions. Keep the core through all ablations.",
+    "unrestricted_masks": 1023,
+    "paired_families": [
+      "XGBoost",
+      "LightGBM",
+      "CatBoost",
+      "TensorFlow",
+      "PyTorch",
+      "Ridge",
+      "ExtraTrees",
+      "RandomForest"
+    ],
+    "settings_per_family": 4,
+    "weights": [
+      "uniform",
+      "0.68 annual decay"
+    ],
+    "target_styles": [
+      "score",
+      "market residual"
+    ],
+    "outputs": [
+      "home margin",
+      "total"
+    ],
+    "shuffled_control_fits_per_family": 16,
+    "per_family": [
+      "base",
+      "reverse",
+      "Platt",
+      "isotonic"
+    ],
+    "combined": [
+      "mean",
+      "reverse mean",
+      "Brier-weighted mean",
+      "majority vote",
+      "logistic stack",
+      "Platt mean",
+      "isotonic mean"
+    ],
+    "ablations": [
+      "omit each family",
+      "retain each optional group alone with the core",
+      "omit each optional group with the core"
+    ],
+    "groups_for_ensembles": [
+      "boost",
+      "net",
+      "linear",
+      "forest"
+    ],
+    "validation": "Use expanding folds within 2020–2024. Fit final candidates only on 2020–2024. Select on the assigned 2025 source and freeze before testing. Never refit on validation or test. Preserve exposed 2026 records as historical replay.",
+    "additional_sklearn": "Use each eligible mask for supported estimators. Record any required weekly and lag input exclusions. Count identical feature sets only once.",
+    "reporting": "Separate scheduled work from new, reused, failed, and pending work. Show completed masks, settings, OOF and final fits, controls and strategy comparisons by family. Separate counts for model fits and market outputs. Keep all round continuations within the same authorized cost cap.",
+    "oof_origins": [
+      2022,
+      2023,
+      2024
+    ],
+    "final_fit_seasons": [
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ],
+    "oof_fits_per_family_excluding_controls": 49104,
+    "final_fits_per_family_excluding_controls": 16368,
+    "fits_per_family_excluding_controls": 65472,
+    "all_eight_fits_excluding_controls": 523776,
+    "fit_counts_basis": "Nominal settings before availability, deduplication, reuse and failures. Record actual counts separately."
+  },
+  "research_requirements": {
+    "distinct_sklearn_minimum_per_sport": 25,
+    "named_methods_to_attempt": 28,
+    "manifest": "protocols/v19/contracts/algorithms.json",
+    "exclude_variants": true,
+    "extras": [
+      "XGBoost",
+      "LightGBM",
+      "CatBoost",
+      "PyTorch",
+      "TensorFlow"
+    ],
+    "injury_impact": "protocols/v19/injuries.md",
+    "approved_stories": "protocols/v19/stories.md",
+    "algorithm_leaderboard_required": true,
+    "distinct_sklearn_minimum_per_market": {
+      "spread": 25,
+      "total": 25
+    }
+  },
+  "season_split": {
+    "season_key": "official_start_year",
+    "include_postseason": true,
+    "train": [
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ],
+    "oof_origins": [
+      2022,
+      2023,
+      2024
+    ],
+    "validation": 2025,
+    "test": 2026,
+    "missing_clocked_inputs": "partial_only",
+    "fit_on_validation": false,
+    "fit_on_test": false,
+    "lock_before_test": true
+  },
+  "target_policy": "protocols/v19/contracts/policy.json",
+  "source_assignment": {
+    "training_sources_by_venue": {
+      "kalshi": [
+        "draftkings",
+        "kalshi"
+      ],
+      "polymarket_us": [
+        "fanduel",
+        "polymarket_us"
+      ],
+      "draftkings": [
+        "draftkings"
+      ],
+      "fanduel": [
+        "fanduel"
+      ]
+    },
+    "validation_source_by_venue": {
+      "kalshi": "kalshi",
+      "polymarket_us": "kalshi",
+      "draftkings": "draftkings",
+      "fanduel": "fanduel"
+    },
+    "test_source_by_venue": {
+      "kalshi": "kalshi",
+      "polymarket_us": "polymarket_us",
+      "draftkings": "draftkings",
+      "fanduel": "fanduel"
+    }
+  },
+  "active_cutoffs": [
+    "T2D",
+    "T1D",
+    "T2H",
+    "T1H",
+    "T45M",
+    "T30M",
+    "T15M",
+    "T10M",
+    "T5M"
+  ],
+  "historical_diagnostics": [
+    "NFLFormOnlyLogit",
+    "NFLFormOnlyTrees",
+    "WeeklyFormLogistic",
+    "WeeklyFormLogisticLagFallback",
+    "WeeklyMarketLogistic",
+    "WeeklyMarketLogisticLagFallback"
+  ]
+}

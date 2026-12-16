@@ -10,7 +10,7 @@ import re
 from zoneinfo import ZoneInfo
 
 
-from janus import POLICY
+from janus import POLICY, check_source, price_sources
 
 HORIZONS = tuple((r["key"], r["label"], r["minutes"]) for r in POLICY["cutoffs"])
 VENUES = {
@@ -45,12 +45,19 @@ def team_mark(team):
 
 def ballot_row(ballot, model, venue):
     record = ballot.get("record")
+    source, = price_sources(venue,2025)
     if record:
         correct, graded, control = (record[k] for k in ("correct", "graded", "control_correct"))
-        if not (0 <= correct <= graded and 0 <= control <= graded):
-            raise ValueError("model and control require a common graded denominator")
-        accuracy = f"{correct}/{graded} · {correct/graded:.1%}" if graded else "Awaiting grades"
-        benchmark = f"{VENUES[venue]} {control}/{graded}" if graded else ""
+        check_source(venue,2025,record.get("validation_source"))
+        finals = record["finals"]
+        if (any(type(n) is not int for n in (finals,correct,graded,control))
+                or not (0 <= correct <= graded <= finals and 0 <= control <= graded)):
+            raise ValueError("Model and control require the same finals and matched games")
+        accuracy = f"{correct}/{finals} finals · {correct/finals:.1%}" if finals else "Awaiting finals"
+        benchmark = f"{VENUES[source]} {control}/{finals} finals" if finals else ""
+        if graded:
+            accuracy += f" · {correct}/{graded} matched"
+            benchmark += f" · {control}/{graded} matched"
     else:
         accuracy, benchmark = "Awaiting grades", ""
     rank = ballot["rank"]
@@ -73,7 +80,7 @@ def ballot_row(ballot, model, venue):
         f'<li class="ballot" data-model="{text(model["id"])}" data-rank="{rank}">'
         f'<div><small>#{rank}{role}</small><strong>{text(model["name"])}</strong><span>{group}</span></div>'
         f'<div><strong>{pick_label}</strong><span>{clock}</span></div>'
-        f'<div><small>Validation</small><strong>{accuracy}</strong><span>{benchmark}</span></div></li>'
+        f'<div><small>{VENUES[source]} 2025 validation</small><strong>{accuracy}</strong><span>{benchmark}</span></div></li>'
     )
 
 
@@ -102,7 +109,7 @@ def render(game):
                 if len({b["rank"] for b in ballots}) != len(ballots):
                     raise ValueError("duplicate role")
                 records = [b["record"] for b in ballots if b.get("record")]
-                if len({(r["graded"], r["control_correct"], r["cohort"]) for r in records}) > 1:
+                if len({(r["finals"], r["graded"], r["control_correct"], r["cohort"]) for r in records}) > 1:
                     raise ValueError("mixed validation cohorts")
                 rows = "".join(ballot_row(b, models[b["model"]], venue) for b in ballots)
                 status = cell.get("missing") or "No verified cutoff record in this edition."

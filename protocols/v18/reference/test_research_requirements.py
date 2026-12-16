@@ -23,9 +23,16 @@ class ResearchRequirements(unittest.TestCase):
             for name in ("owner", "run", "supplement"):
                 raw = (ROOT / key / (name + ".md")).read_text()
                 body = raw if name == "owner" else raw.split("```text\n")[1].split("\n```")[0]
-                for term in ("25", "28", "scikit-learn", "lost and recovered production",
-                             "chronological", "Stories", "algorithm leaderboard",
-                             "spreads and totals", "out-of-fold"):
+                terms = ("25", "28", "scikit-learn", "Stories", "out-of-fold")
+                if name == "run":
+                    terms += ("Attempt 28 methods", "25+ distinct scikit-learn algorithms",
+                              "per spread and total", "five external families", "injury ablations",
+                              "expanding 2022–24 folds", "Save all fitted states before validation",
+                              "stacking and three votes", "Freeze models, policies, delegates and cutoffs")
+                else:
+                    terms += ("lost and recovered production", "chronological",
+                              "algorithm leaderboard", "spreads and totals")
+                for term in terms:
                     self.assertIn(term.lower(), body.lower(), (key, name, term))
                 for doc in ("algorithms.md", "injuries.md", "stories.md"):
                     self.assertIn(doc, raw, (key, name, doc))

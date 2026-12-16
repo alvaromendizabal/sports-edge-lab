@@ -15,7 +15,7 @@ class AlgorithmTests(unittest.TestCase):
             for n in range(3):
                 target = f"2025-{cutoff}-{n}"
                 t = at(2025,11)
-                self.rows.append(Question(target, 2025, cutoff, t, True))
+                self.rows.append(Question(target, 2025, cutoff, t, True, "kalshi"))
                 calls.append(Call(target, at(2025,1), t, n != 0, .6))
         self.good = Trial("a", "Ridge", "verified", ("pressure",), 2, "e-a", tuple(calls),
                           split=evidence())
@@ -23,6 +23,14 @@ class AlgorithmTests(unittest.TestCase):
 
     def run_panel(self, *trials):
         return audit("nfl", "kalshi", "main", "spread", self.rows, trials)
+
+    def test_us_panel_rejects_mixed_validation_sources(self):
+        args = ("nfl","polymarket_us","main","spread",self.rows,[self.good])
+        self.assertEqual(audit(*args)["validation_source"],"kalshi")
+        for source in ("fanduel","polymarket_us"):
+            self.rows[0] = replace(self.rows[0],price_source=source)
+            with self.assertRaises(ValueError):
+                audit(*args)
 
     def test_identity(self):
         self.assertEqual(len(self.methods), 28)
@@ -97,14 +105,14 @@ class AlgorithmTests(unittest.TestCase):
         calls = list(self.good.calls)
         calls[1] = replace(calls[1], fallback=True)
         report = self.run_panel(replace(self.good, calls=tuple(calls)))
-        self.assertEqual(report["trials"]["a"]["panels"]["T5D"][2025]["fallback"], 1)
+        self.assertEqual(report["trials"]["a"]["panels"]["T2D"][2025]["fallback"], 1)
         self.assertEqual(report["distinct"], 1)
 
     def test_paired_ensemble_contribution(self):
         full = replace(self.good, estimator="stack")
         drop = replace(full, uid="without", estimator="ablation", evidence="e-drop",
                        calls=tuple(replace(c, side=True) for c in full.calls))
-        args = ("nba", "fanduel", "main", "total", self.rows)
+        args = ("nba", "fanduel", "main", "total", [replace(q,price_source="fanduel") for q in self.rows])
         result = contribution(*args, full, drop)
         self.assertAlmostEqual(result["across_delta_pp"], -100/3)
         self.assertEqual(result["panels"]["T5M"]["years"][2025]["loss"], 1)

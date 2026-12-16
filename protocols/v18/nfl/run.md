@@ -1,23 +1,25 @@
 # NFL · V18 execution prompt
 
-[Owner guide](owner.md) · [Four-venue research](../venue-models.md) · [All prompts](../short-prompts.md)
+[Owner guide](owner.md) · [Target rules](../target-construction.md) · [Venue rules](../venue-models.md) · [All prompts](../short-prompts.md)
+
+[Kalshi](../kalshi.md) · [Line inputs](../line-inputs.md) · [Features](../features.md) · [Algorithms](../algorithms.md) · [Injuries](../injuries.md) · [Stories](../stories.md)
 
 Copy this block into the matching project chat.
 
 ```text
-Follow https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v18/nfl/owner.md and https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v18/venue-models.md in full.
+Follow https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v18/nfl/owner.md, https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v18/target-construction.md and https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v18/venue-models.md in full.
 
-Resume NFL only in ~/Janus/nfl/. Keep weekly locks, flex revisions, Circa and postseason. Reconcile 285 validation games (13 postseason) and all 208 exposed finals (207 + PIT–JAX), then append. Preserve R258–R260. Check R261 (r261-b23d47838f34) and newer jobs before acting. Preserve the Space and checkpoints. Never duplicate a job. Apply V57 and refresh features.
+Resume NFL only in ~/Janus/nfl/. Preserve R258 and later checkpoints, weekly locks, flex revisions and Circa. Reconcile 285 validation games including 13 playoff games, then the original 208 exposed finals (207 plus PIT–JAX). Append new finals once. Check jobs, apply V57 and refresh stale data and features.
 
-Kalshi first. Archive all four venues, every game, ten cutoffs and three markets. Freeze gaps before fitting and refresh before selection. Require exact or latest earlier eligible pairs.
+Kalshi first. Archive winner, spread and total for every game on Kalshi, DraftKings, FanDuel and Polymarket US at T−2d, T−1d, T−2h, T−1h, T−45m, T−30m, T−15m, T−10m and T−5m. Use exact or latest eligible earlier pairs. Record approved later decisions separately at their actual times. Freeze coverage by season, venue, market and cutoff. Keep the 44 approved NFL exclusions by ID. Resolve any new gaps or get approval before fitting. Recheck before selection.
 
-Train 2020–2024 with expanding 2022–24 folds. Train each sportsbook on itself. Add eligible native history to DraftKings for Kalshi and FanDuel for Polymarket US. Audit global Polymarket separately. Compare both books individually and together, native-only, pooled and price-free models.
+Train 2020–2024 with expanding 2022–24 folds by starting year. Train each book on itself. Add eligible native history to DraftKings for Kalshi and FanDuel for Polymarket US. Compare both books separately and together, native-only and pooled sources. Audit global Polymarket separately. Combine sport features with exact predicates, signed lines and both payouts. Test movement, freshness, interactions, out-of-fold errors, opponent matchups, injury ablations, weather forecasts, pressure, passing, rushing, penalties and coaching.
 
-Reprice exact predicates, signed lines and both payouts. Test movement, freshness, interactions and out-of-fold market errors. Include pregame conditions, projected weather, pressure, passing, rushing, penalties and coaching, opponent comparisons and injury ablations.
+Rebuild changed targets and dependent fits. Attempt 28 methods. Tune 25+ distinct scikit-learn algorithms per spread and total plus five external families. Test the 1,023 subsets, stacking and three votes.
 
-Preserve verified work. Attempt 28 methods, tune 25+ distinct sklearn algorithms per spread and total plus five external families. Resume the 1,023 subsets, stacking and three votes.
+Save all fitted states before validation. For Polymarket US, validate and select exclusively on Kalshi 2025–26. Label that basis. Test only on Polymarket US 2026–27. Other venues use their own prices. Freeze models, policies, delegates and cutoffs before testing. Never refit. Beat each venue and target 75% per market.
 
-For Polymarket US, validate and select exclusively on FanDuel 2025–26. Freeze its models, policies, delegates and cutoffs. Reprice and test only on Polymarket US 2026–27. Label the FanDuel selection basis. Use each other venue’s own quotes for selection and testing. Hold unsupported questions. Freeze before testing. Never refit. Before validation, save and verify all fitted transforms, estimators, calibration and ensemble states for future scoring. After freeze, score new games only with those states. Archive each original predeadline decision with its evidence and independent timestamp. Keep experimental previews unsigned. Keep historical leaders, validation challengers and verified forward records separate. Beat each venue and target 75% independently for winners, spreads and totals.
+Regrade up to 100 frozen models per venue, market and cutoff after each final. Separate historical leaders, validation ranks and signed forward picks. Show correct over all finals, matched controls, five switchable leaders, features and team histories. Verify picks, results and failures on nfl.janusforecast.com, GitHub and offline. Preserve 27 Week 14 graphics and later approved Stories, Cutback #53 and Porcelain default/reset.
 
-After each verified final and run, refresh all model and control records. Regrade up to 100 validation-frozen models per venue, cutoff and market. Show correct/all finals, matched accuracy and exclusions. Reorder historical top fives by correct count, then matched accuracy. Keep validation slots fixed. Put five switchable individuals above the All-Pro Panel. Show live validation leaders, IDs and input summaries. Verify Week 15 and later native lines, source clocks and signed issues. Verify results, failures and all views on nfl.janusforecast.com, GitHub and offline. Preserve 27 Week 14 graphics and later approved Stories, Cutback #53 and Porcelain default/reset. Report every 10–15s. Verify worker and cost limits. Qualify, upload and return one SHA-256-guarded command. I launch unless explicitly delegated for this run.
+Verify cost and worker limits. Use all qualified cores. Report leaders, inputs and progress every 10–15s. Create no unattended jobs. Qualify, upload and return one SHA-256-guarded command. I launch the main. Launch only if I explicitly delegate this run.
 ```

@@ -77,6 +77,7 @@ def audit(project, finals, extra_panels, tables, *, allow_fallback=False):
         report[panel] = dict(finals=len(ids), graded=n, correct=calls["correct"],
                              direct=calls["direct"], fallback=calls["fallback"],
                              gaps=dict(gaps), target_digest=fingerprint(sorted(targets)),
+                             all_finals_accuracy=calls["correct"]/len(ids) if ids else None,
                              accuracy=calls["correct"]/n if n else None)
     if required:
         raise ValueError("Missing entire panel")

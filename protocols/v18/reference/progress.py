@@ -7,17 +7,20 @@ from math import fsum, isfinite
 import os
 from time import monotonic
 
+from janus import POLICY
 
-SHARED = 42
-SOLO = 47
-INSTANCE = "ml.c7i.12xlarge"
-HOURLY_USD = 2.57
-GUARD_USD = 200
+EXECUTION = POLICY["execution"]
+SHARED = EXECUTION["absolute_shared_max"]
+SOLO_BY_INSTANCE = EXECUTION["qualified_solo_max_by_instance"]
+COORDINATION = EXECUTION["coordination_vcpus"]
+INSTANCE = EXECUTION["preferred_instance"]
+HOURLY_USD = EXECUTION["example_rates_by_instance"][INSTANCE]
+GUARD_USD = EXECUTION["max_compute_cost_usd"]
 
 
 def capacity(requested, tokens, ready, cpu, memory_slots, io_slots, *,
              instance=None, qualified=False, solo=False, occupied=0,
-             waiting=0, native_threads=1, max_workers=SOLO):
+             waiting=0, native_threads=1, max_workers=max(SOLO_BY_INSTANCE.values())):
     """Recompute after admission or a safe drain. This cannot acquire a lease.
 
     tokens is the coordinator's available thread grant to this job. cpu is
@@ -34,9 +37,10 @@ def capacity(requested, tokens, ready, cpu, memory_slots, io_slots, *,
         raise ValueError("Nonnegative limits and positive thread count required")
     if type(qualified) is not bool or type(solo) is not bool:
         raise ValueError("Explicit qualification and solo flags required")
-    exclusive = (qualified and solo and instance == INSTANCE and cpu == 48
+    host_cap = SOLO_BY_INSTANCE.get(instance,0)
+    exclusive = (qualified and solo and host_cap and cpu == host_cap + COORDINATION
                  and not occupied and not waiting)
-    ceiling = SOLO if exclusive else max(0, SHARED - occupied - waiting)
+    ceiling = host_cap if exclusive else max(0, SHARED - occupied - waiting)
     slots = min(tokens, cpu, ceiling) // native_threads
     return min(slots, ready, memory_slots, io_slots, max_workers,
                max_workers if requested == "auto" else requested)
@@ -55,18 +59,31 @@ class ComputeMeter:
     price before supplying the verified rate. Keep the persistent ledger and
     stricter production stops outside this display helper.
     """
-    def __init__(self, *, clock=monotonic, prior_reserved_usd=0):
+    def __init__(self, *, clock=monotonic, prior_reserved_usd=0, approved_instance=INSTANCE,
+                 approved_hourly_usd=None):
         self._clock = clock
         self._start = self._last = _amount(clock())
         self._utc = datetime.now(timezone.utc).isoformat()
         self._prior = _amount(prior_reserved_usd)
+        if approved_instance not in SOLO_BY_INSTANCE:
+            raise ValueError("Unsupported worker host")
+        self.approved_instance = approved_instance
+        if approved_hourly_usd is None:
+            approved_hourly_usd = EXECUTION["example_rates_by_instance"][approved_instance]
+        if not _amount(approved_hourly_usd):
+            raise ValueError("Positive hourly rate required")
+        self._approved_rate = approved_hourly_usd
         self._hourly = None
 
     def set_verified_rate(self, instance, hourly_usd):
         self._hourly = None
-        if instance != INSTANCE or _amount(hourly_usd) != HOURLY_USD:
+        if instance != self.approved_instance or _amount(hourly_usd) != self._approved_rate:
             raise ValueError("Instance or rate outside approved scope")
         self._hourly = hourly_usd
+
+    @property
+    def worker_ceiling(self):
+        return SOLO_BY_INSTANCE[self.approved_instance] if self._hourly is not None else SHARED
 
     def snapshot(self):
         now = _amount(self._clock())
@@ -76,7 +93,8 @@ class ComputeMeter:
         elapsed = now - self._start
         estimate = None if self._hourly is None else elapsed * self._hourly / 3600
         return dict(start_utc=self._utc, as_of_utc=datetime.now(timezone.utc).isoformat(),
-                    compute_elapsed_seconds=elapsed, verified_hourly_usd=self._hourly,
+                    instance=self.approved_instance, compute_elapsed_seconds=elapsed,
+                    verified_hourly_usd=self._hourly,
                     run_instance_estimate_usd=estimate, guard_limit_usd=GUARD_USD,
                     guard_prior_reserved_usd=self._prior)
 
@@ -98,7 +116,7 @@ class ComputeMeter:
         hours, minutes = divmod(minutes, 60)
         amount = event["run_instance_estimate_usd"]
         quote = ("rate pending" if amount is None else
-                 f"${amount:.2f} at ${self._hourly:.2f}/h")
+                 f"${amount:.2f} at ${self._hourly}/h")
         return (f"Estimated compute {quote} · Elapsed {hours:02}:{minutes:02}:{seconds:02}"
                 f" · Safety guard ${GUARD_USD}")
 
@@ -109,8 +127,9 @@ def progress(stage, step, total, *, new=0, reused=0, failed=0, deferred=0,
     counters = [new, reused, failed, deferred, running, queued]
     if type(total) is not int or any(type(n) is not int or n < 0 for n in counters) or sum(counters) != total:
         raise ValueError("Nonexclusive task states or invalid total")
+    ceiling = meter.worker_ceiling if meter is not None else SHARED
     if (any(type(n) is not int for n in (active, admitted, grant))
-            or not 0 <= active <= admitted <= grant <= SOLO or active > running):
+            or not 0 <= active <= admitted <= grant <= ceiling or active > running):
         raise ValueError("Worker accounting error")
     done = new + reused
     n = 20 * done // total if total else 0

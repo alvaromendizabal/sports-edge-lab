@@ -31,13 +31,24 @@ class FeatureGuides(unittest.TestCase):
                         body = body.split("```text\n")[1].split("\n```")[0]
                     if name == "run.md":
                         self.assertEqual((ROOT / "short-prompts.md").read_text().count(body), 1)
+                        groups = {
+                            "nfl": ("weather", "pressure", "passing", "rushing", "penalties", "coaching"),
+                            "fbs": ("weather", "quarterback", "pressure", "coaching", "conference strength"),
+                            "nba": ("shot quality", "projected minutes", "rotations", "travel", "back-to-backs"),
+                            "ncaam": ("pace", "opponent-adjusted efficiency", "rotations", "travel", "venue effects"),
+                            "ncaaw": ("pace", "opponent-adjusted efficiency", "rotations", "travel", "sparse data"),
+                        }
+                        for token in (*groups[key], "sport features", "interactions", "opponent matchups",
+                                      "injury ablations", "out-of-fold", "stacking", "three votes",
+                                      "features and team histories"):
+                            self.assertIn(token,body,(key,name))
                     elif name == "supplement.md":
                         self.assertIn(body.split("Build and test new ")[1].split("\n\nRun the eight-family")[0], owner)
-                    for token in (sport + " features and interactions", "common and unique opponents",
-                                  "cross-family ensembles", "brief feature summary in plain language",
-                                  "weather" if football else "back-to-backs"):
-                        self.assertIn(token, body, (key, name))
                     if name != "run.md":
+                        for token in (sport + " features and interactions", "common and unique opponents",
+                                      "cross-family ensembles", "brief feature summary in plain language",
+                                      "weather" if football else "back-to-backs"):
+                            self.assertIn(token, body, (key, name))
                         groups = (("air yards", "sack rate", "tackles for loss", "turnovers",
                                    "penalties", "coaching") if football else
                                   ("shot quality", "expected minutes", "rotations", "travel"))

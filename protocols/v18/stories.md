@@ -4,6 +4,8 @@
 
 Stories explain a team, a matchup or a decision with graphics and accessible text. Keep Latest as the homepage. Keep the forecast selectors, clock, evidence labels, results and every prior URL intact. Editorial work must leave research processes, reservations, locks and model inputs untouched.
 
+Link any line or model claim to the [original target](target-construction.md), venue, timestamp, model version and evidence period. Keep an archived line and its original prediction together through later repricing. Preserve all 27 approved NFL Week 14 graphics and any later approved Stories across releases. Confirm their digests in all three editions.
+
 ## Approved editions
 
 Use the owner’s latest final selection. Verify the original archive against its manifest first. Remove superseded drafts and their thumbnails from every publication surface, including offline exports. Check new graphics separately. The Week 14 intake had 29 originals. Six were retired and four Giants graphics were added, giving [27 approved graphics](../../docs/nfl/v17/stories/catalog.json) across four stories, four editions, seven clubs and three fixtures. Do not reimport a draft to meet an earlier count.

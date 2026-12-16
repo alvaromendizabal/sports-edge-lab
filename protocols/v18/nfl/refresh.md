@@ -1,10 +1,10 @@
 # NFL game and run updates
 
-Apply this checklist on receipt of each official final, corrected settlement or completed NFL run. Do not launch training, buy data, establish a recurring monitor or shut down the Space to refresh grades.
+Apply [target construction](../target-construction.md) and this checklist on receipt of each official final, corrected settlement or completed NFL run. Do not launch training, buy data, establish a recurring monitor or shut down the Space to refresh grades.
 
 1. Verify the issuing source, game ID, starting season, schedule revision and official final. For a run verify the completion manifest, inputs, checksums, failures and protocol. Keep each prior cut immutable. Deduplicate by event ID and revision. Record the digest of a superseded correction.
 2. Join every original model, reserve, fallback, delegate, vote and control to its own frozen question and clock. Use both exact sides of the venue quote, original line and settlement rule. Record a reason for each gap, including pushes and refunds. No cross-strike grading. Keep missing, late, pending and verified separate. A reconstructed pick never becomes a forward issue.
-3. Rebuild from the game ledger. Reconcile unique finals to the schedule and each model’s decisive grades plus excluded final IDs to all finals. Rebuild all ten cutoffs and four venue panels, team pages, weekly totals, switches, comparisons, matched controls and coverage. Preserve prior selections and label older studies by release and cohort. Append only genuinely unseen signed issues to the forward record.
+3. Rebuild from the game ledger. Reconcile unique finals to the schedule and each model’s decisive grades plus excluded final IDs to all finals. Rebuild 108 panels across nine cutoffs, three markets and four venues, team pages, weekly totals, switches, comparisons, matched controls and coverage. Preserve prior selections and label older studies by release and cohort. Append only genuinely unseen signed issues to the forward record.
 4. Recheck all switches, model IDs, counts and gap explanations on both the live build and its self-contained download. Verify the approved Stories, Cutback #53, Porcelain default and reset, deep links, Circa and weekly locks. Display the current grading timestamp separately from each forecast clock.
 5. Publish the verified public package to GitHub and the NFL site, and regenerate the offline HTML. Advance the site edition sequence in the HTML and its matching nfl-edition.json together. Record the new cohort, event IDs, public record and application SHA-256 values. Read back all surfaces before declaring the update complete. Keep the last good edition on any failure and retry only the failed publication step.
 6. The game desk checks for an accepted edition when a visitor opens or returns to the tab. This is a delivery check. The final or run intake still needs to supply an approved release. Do not turn a client refresh into an automated permission to run models.
@@ -13,7 +13,11 @@ Apply this checklist on receipt of each official final, corrected settlement or 
 
 ## Refresh the top 100
 
-Run the [champion ledger checker](../../../docs/nfl/v18/game-desk/refresh_champions.md) on accepted grades for each final, correction or run. Confirm the registry digest and preserve the earlier cohort, including PIT–JAX as number 208. Require one row per rank per final. Keep 2025 selection slots fixed. Recompute the descriptive top five by correct calls out of every final, then matched accuracy. Show unavailable reserve grades explicitly. Reconcile all family counts, votes, stacks, held calls and controls before publishing. Preserve the earlier publication when a source or release check fails. Keep the new sequence in the shell and release manifest synchronized.
+At each final or correction, regrade up to 100 frozen models per venue, market and cutoff. Rank the five historical leaders by correct calls over all official finals, then matched accuracy and original rank. Keep validation ranks, earlier locks and independently verified forward records separate. No display rank can alter an election.
+
+Show the latest verified lines first. Label early previews with their observation time and warn that the line can change. Let the reader choose a cutoff and see its actual line, signed sides and payouts. Show the five-model majority only when five picks answer the same question. Show each pick, model record, features and both teams’ histories directly below. Keep older calls with their own lines and dates. Put validation in a separate expandable section. Explain missing picks in plain language.
+
+Run the [champion ledger checker](../../../docs/nfl/v18/game-desk/refresh_champions.md) on accepted grades for each final, correction or run. Confirm the registry digest and preserve the earlier cohort, including PIT–JAX as number 208. Require one row per rank per final. Keep 2025 selection slots fixed. Recompute the descriptive top five by correct calls out of every final, then matched accuracy. Show unavailable reserve grades explicitly. Reconcile all family counts, votes, stacks, unsupported calls and controls before publishing. Preserve the earlier publication when a source or release check fails. Keep the new sequence in the shell and release manifest synchronized.
 
 ## Rebuild the legacy five-slot comparisons
 
@@ -24,7 +28,6 @@ python3 rebuild_records.py official-games.csv roles.csv desk-208.csv.gz replay-2
 ```
 
 For each subsequent edition substitute its final census, frozen role list, graded calls and new destination. Keep the old ledger. Preserve missing calls as rows with a reason and empty results. The checker rejects duplicate or dropped game slots and inconsistent lines. It writes matched control and model results for strict and inclusive panels. Compare these totals to every rendered card before release. This script does not infer grades, issue picks, make network calls or publish an unreviewed package.
-
 
 ## New-game eligibility and reproducible replay
 

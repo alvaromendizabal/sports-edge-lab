@@ -9,6 +9,7 @@ from verify_forward import verify, unique_object
 def case():
     parts = {k: fingerprint(k) for k in LOCK_PARTS}
     f = {"lock_hash":fingerprint(parts), "project":"nfl","season":"2026","fixture":"Example", "venue":"kalshi",
+         "validation_source":"kalshi","price_source":"kalshi","display_only":False,
          "market":"spread","cutoff":"T1H","design":"binary","policy":"frozen-a",
          "kind":"original","basis":"decision","target":"target-hash","side":1,
          "start":"2026-12-12T21:00Z","schedule_known":"2026-10-10T10:00Z",
@@ -30,6 +31,21 @@ def case():
 
 
 class Independent(unittest.TestCase):
+    def test_us_forward_requires_its_own_prices_and_kalshi_validation(self):
+        a,b = case()
+        r = a["fixture"]
+        r["issue"].update(venue="polymarket_us",price_source="polymarket_us")
+        r["issue_hash"] = fingerprint(r["issue"])
+        self.assertEqual(verify(a,b)["panels"][0]["graded"],1)
+        for change in (dict(validation_source="fanduel"),dict(price_source="kalshi"),
+                       dict(display_only=True),dict(display_only=None)):
+            changed = deepcopy(a)
+            x = changed["fixture"]
+            x["issue"].update(change)
+            x["issue_hash"] = fingerprint(x["issue"])
+            with self.assertRaises(ValueError):
+                verify(changed,b)
+
     def test_verified(self):
         a, b = case()
         self.assertEqual(verify(a, b)["panels"][0]["model_only"],1)
