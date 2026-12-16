@@ -11,6 +11,10 @@ Apply this checklist on receipt of each official final, corrected settlement or 
 
 [View the published example](../../../docs/nfl/v18/game-desk/README.md)
 
+## Refresh the top 100
+
+Run the [champion ledger checker](../../../docs/nfl/v18/game-desk/refresh_champions.md) on accepted grades for each final, correction or run. Confirm the registry digest and preserve the earlier cohort, including PIT–JAX as number 208. Require one row per rank per final. Keep 2025 selection slots fixed. Recompute the descriptive top five by correct calls out of every final, then matched accuracy. Show unavailable reserve grades explicitly. Reconcile all family counts, votes, stacks, held calls and controls before publishing. Preserve the earlier publication when a source or release check fails. Keep the new sequence in the shell and release manifest synchronized.
+
 ## Rebuild the legacy five-slot comparisons
 
 Use [rebuild_records.py](../../../docs/nfl/v18/game-desk/rebuild_records.py) at the grade export stage, after confirming each verified final or run receipt. Run once for each frozen registry. The release input is the authenticated NFL game ledger with one row for every final, panel and original slot. The finals CSV must contain only confirmed 2026 finals for this season and any other seasons listed separately. The reference files are the [role manifest](../../../docs/nfl/v18/game-desk/roles.csv) and [208-final result](../../../docs/nfl/v18/game-desk/replay-208.csv).

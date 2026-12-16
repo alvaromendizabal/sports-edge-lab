@@ -1,0 +1,20 @@
+{
+  "sequence": 4,
+  "sport": "NFL",
+  "release": "nfl-r259-208-v4",
+  "ready": true,
+  "finals": 208,
+  "previous": 208,
+  "appended": [],
+  "last_closed": "R259",
+  "week14_graphics": 27,
+  "validation": 285,
+  "cohort": "replay",
+  "forward": 0,
+  "week15_native_menus": 48,
+  "sha256": "1aa7b67897b0441f2632484a0ac320aa494eedce492fe839a3beb1304ca78b03",
+  "offline_sha256": "560095d8a9426685b394732f445c01f3f91933c6c3bbef051472815459010988",
+  "records_sha256": "f1ebc0a8a5cc574f94d4bcee390fda16130cc5ff4223e51ce03f4726124d8d7a",
+  "results_sha256": "4bb2692b9407c78cb8993c1f25800675ea3c28c9c3892088747587f591ca60aa",
+  "top100_sha256": "e04bc0a851e5c0eb4acea3d57426847e69169c8ef42c5c1e016adef7a3e5018c"
+}

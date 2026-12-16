@@ -1,12 +1,18 @@
 # NFL · Janus Forecast V18
 
-[Live Game Center](https://nfl.janusforecast.com/) · [Full comparison](https://nfl.janusforecast.com/r258-full.html) · [Standalone HTML](game-desk/r258-full.html) · [Stories](https://nfl.janusforecast.com/#tab=stories) · [Owner guide](../../../protocols/v18/nfl/owner.md) · [Short prompt](../../../protocols/v18/nfl/run.md)
+[Live Game Center](https://nfl.janusforecast.com/) · [R259 comparison](https://nfl.janusforecast.com/r259-full.html) · [Standalone HTML](r259-results/r259-full.html) · [Stories](https://nfl.janusforecast.com/#tab=stories) · [Owner guide](../../../protocols/v18/nfl/owner.md) · [Short prompt](../../../protocols/v18/nfl/run.md)
+
+## R259 results and R260 qualification
+
+[Results and coverage](r259-results/) · [Top 100 per panel](r259-results/nfl-r259-top100.csv.gz) · [All-Pro Panel](r259-results/r259-team-audit.md) · [Feature comparisons](r259-results/ablation-review.md) · [Week 15](r259-results/week15-score-context.csv)
+
+R259 completed 887,394 configurations. The 85 Huber exclusions are recorded by market and cutoff. R260 passed two host checks on all 33 methods. Qualification is separate from production. The 208 exposed finals are historical replay. No verified prospective grades were added.
 
 ## Game desk · 208 exposed finals
 
 [View the updated matchup](https://nfl.janusforecast.com/#tab=desk&week=REG-15&game=2026_15_SF_LAC&source=kalshi&market=spread&cutoff=T1D&basis=causal&design=native) · [Game desk and audit](game-desk/) · [Postgame publication](../../../protocols/v18/nfl/refresh.md)
 
-All 208 finals are represented. The one-day Kalshi spread replay leader moved from 132/206 to 133/207. Jacksonville covered −6.5. The archived Chargers–Buccaneers pick was at a different line from its eligible quote, leaving one ungraded game. The comparison against Kalshi is 133 to 118 on the same 207 grades. Fixed rank preserves the original order. R259 launched after two qualification passes. Its production results remain separate.
+All 208 finals are represented. The one-day Kalshi spread replay leader has 133 correct across 208 finals, with 133/207 on graded games. Jacksonville covered −6.5. The archived Chargers–Buccaneers pick was at a different line from its eligible quote, leaving one ungraded game. The comparison against Kalshi is 133 to 118 on the same 207 grades. Fixed rank preserves the original order. The latest R259 validation choices are displayed separately from these older models.
 
 ## NFL R258 results · December 15, 2026
 

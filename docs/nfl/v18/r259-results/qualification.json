@@ -1,0 +1,49 @@
+{
+  "eligible_by_venue": {
+    "draftkings": 30,
+    "fanduel": 30,
+    "kalshi": 30,
+    "polymarket_us": 30
+  },
+  "excluded": 0,
+  "exposed_grades": 0,
+  "families": 33,
+  "origin_success": 4516,
+  "panels": 30,
+  "passes": 2,
+  "private_readback": true,
+  "release": "948dacf7e17725cc9e89fff56530dc3c3d5144a38de45d311a6bca6ce6d90f99",
+  "scope": "qualification",
+  "selection": "b61d97a19a0da4febf7d8f2b57efcf5460ebf2f02b9f49937fa0ee6dbdd67399",
+  "status": "passed",
+  "validation_by_target": {
+    "draftkings": "draftkings",
+    "fanduel": "fanduel",
+    "kalshi": "kalshi",
+    "polymarket_us": "fanduel"
+  },
+  "validation_elections": 90,
+  "venue_panels": 120,
+  "verified_resume": true,
+  "verified_warm": true,
+  "worker_grant": 8,
+  "production_started": false,
+  "host_receipts_sha256": [
+    "b7a7e3428e2abeb4f490df459b4d7690aa60599763a81e070da504213702c9d0",
+    "e762666753cf979fcf56e00a8c4af15ee4d1fa9d2b3f7922d451a2951e163609"
+  ],
+  "elapsed_seconds": [
+    192.228832,
+    134.796752
+  ],
+  "prior_guard_seconds_before_first_qualification": 32325,
+  "qualification_charge_seconds": [
+    253,
+    195
+  ],
+  "guard_usd": 200,
+  "verified_hourly_usd": 2.57,
+  "prior_run": "R259",
+  "prior_return_manifest_sha256": "5c6d930ceee585e9b767bdab432ec00cb5d460a4b0793444614bcb58c4b42ecb",
+  "prior_receipt_sha256": "f2a677c8e230e8d0511ecd245f5ffbd911ec8fc041ac0688e5049e5e6024fabe"
+}
