@@ -29,6 +29,7 @@ The [2025 top five](validation/top.csv) remain frozen. Training used 2020–24 w
 - [Resolved coverage, each game and hold](resolved/README.md) includes the later sportsbook and native evidence. Use it for model support.
 - [Before fitting](coverage/prefit/coverage.csv) and [before selection](coverage/preselect/coverage.csv) with dated source reports for [validation](coverage/preselect/2025-gap-report.csv) and [testing](coverage/preselect/2026-gap-report.csv). Official slots include missing, late and pending questions. A missing price is never filled from another venue.
 - [Week 15 evidence](week15/issue-check.md) and [early forecast rows](week15/week15-rolling.csv). The rolling preview covers 16 games. Saved market prices were usable for 144 comparisons, reused across 1,296 open questions. The 192 elapsed and 432 unsupported open questions stay unissued. The 2025 validation and 2026 replay tables are separate from these previews.
+- [Rank stability](rank-stability.md) tracks how often the top five on validation still included the historical replay leader.
 - [Matched injury, weather and price effects](feature-comparisons.md) across 1,416,411 controlled comparisons in R260.
 - [Independent feature study](feature-study/README.md). A separate experiment completed 3,965 fits and 1,530 validation comparisons. The extra features improved some baselines. No panel exceeded the elected R259 first choice.
 
