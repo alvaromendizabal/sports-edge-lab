@@ -1,5 +1,17 @@
 # NFL · Janus Forecast V18
 
+[Week 15 previews](https://nfl.janusforecast.com/#tab=week15&source=kalshi&cutoff=T1D&w15set=r268) · [One-day picks](r268-results/NFL-Week15-R268-One-Day.csv) · [R268 results](r268-results/) · [All 120 panels](r268-results/R268-panels.csv) · [Changes since R267](r268-results/R267-R268-comparison.csv)
+
+R268 completed 1,240,828 configurations with zero reported fit failures. The 208-final replay compares 100 individual models per panel, the five selected on 2025 validation and 36 All-Pro combinations. The [original top five](r268-results/Week15-original-five-ledger.csv.gz) supply 1,924 unsigned Week 15 previews. Their 668 overlaps with the reserve count only once. A missing model retains its empty rank.
+
+The R268 Week 15 reserve uses 100 of 192 weekly fields for 6,180 unsigned previews. Its team profiles are from 2021 and all 45 timed fields are missing. 44 of 420 reserve roles also made the corresponding original 2025 top five. Current injuries, recent form and weather remain unavailable. The R267, R266, R265, R264, R263 and R262 reserves remain selectable. Score previews stay separate. No verified forward grades have been recorded.
+
+[Week 15 model votes](r268-results/Week15-top100-votes.csv.gz) compare the restored subset of the top 100. They cover 1,236 of 1,920 questions. Each record shows turnout, the model majority, family majority and 2025 validation points. This is a separate preview from the full historical All-Pro Panel.
+
+[Week 15 All-Pro Panel](r268-results/Week15-All-Pro-votes.csv.gz) compares votes from 29,686 recovered delegates across 268,415 seats. Open a matchup to compare voting by family. These previews carry no forward credit.
+  
+## R267 and prior editions
+
 [Week 15 previews](https://nfl.janusforecast.com/#tab=week15&source=kalshi&cutoff=T1D&w15set=r267) · [One-day picks](r267-results/NFL-Week15-R267-One-Day.csv) · [R267 results](r267-results/) · [All 120 panels](r267-results/R267-panels.csv) · [Changes since R266](r267-results/R266-R267-comparison.csv)
 
 R267 completed 1,199,196 configurations with zero reported fit failures. The 208-final replay compares 100 individual models per panel, the five selected on 2025 validation and 33 All-Pro combinations. The [original top five](r267-results/Week15-original-five-ledger.csv.gz) supply 1,467 unsigned Week 15 previews. Their 357 overlaps with the reserve count only once. A missing model retains its empty rank.
