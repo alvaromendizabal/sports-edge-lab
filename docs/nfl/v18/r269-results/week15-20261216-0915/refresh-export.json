@@ -1,0 +1,38 @@
+{
+  "release": "R269",
+  "unsigned": true,
+  "calculated": "2026-12-16T17:15:55.792851Z",
+  "status": {
+    "Deadline passed": 192,
+    "Unsigned early preview": 1236,
+    "US terms unverified": 432,
+    "No verified price pair": 60
+  },
+  "weekly_fields": 102,
+  "forecast_rows": 9600,
+  "current_answers": 6180,
+  "all_pro_votes": 40788,
+  "all_pro_calls": 560916,
+  "top100_calls": 41987,
+  "original_five": 2302,
+  "overlap_top100_reserve": 4745,
+  "questions": 1920,
+  "selection": "407fc1d22ed0b41441e87865bfdb7f04b2871f7bdf17c61972857cfde1738810",
+  "source_digest": "cbab28cd9ba16106f7116e00879ea994d2500f001bcd815de4013ad80aade1f9",
+  "verified_output_files": {
+    "nfl-r269-week15-reserve.csv.gz": "690347f8502a91b72124e6e7314a697478da077d2350dc2d4105e20a1992196e",
+    "Week15-top100-roles.csv.gz": "56f3ea9a3473c5cbbf9e12c4f9c67c673fa1dcaf91048a4703acab703cbd629a",
+    "NFL-Week15-R269-One-Day.csv": "a514cca8af2b3626ec92b0655b16e6e8216eb27f64ec19d6128368f22bc33a9a",
+    "NFL-Week15-R269-Original-Top-Five.csv.gz": "dbf88053abf542fe6788d102f301832b3032a1a8b775d57f8bdab51cea55fa53",
+    "Week15-top100-votes.csv.gz": "71ce285f6740d9ae74c5115735d6b834742211177934505b6eba3996329e181e",
+    "NFL-Week15-R269-Original-Picks.csv": "77a07feddd5d25ae18ba65dab940208293a7f5179460593e5541449f705a5f3f",
+    "R269-reserve-validation.csv": "a42ed3d570ca6fee8ab84c7923ce5efb6f716c5f24b0f73762a91350dd71185e",
+    "Week15-All-Pro-votes.csv.gz": "679ef6a43dc07c2f93ce6e21b83f46d31e21e150e6e11781b91e44b0d5cb66e2",
+    "Week15-All-Pro-families.csv.gz": "9b9b6cb1298d756d34ffc607b26ed5261a2a06aabe8048a08dc5c01eb347de38",
+    "Week15-row-checks.csv": "99d08aad651248b1a3a43d1dfabf9ee5d3a7d86e8ff73d7074a3660525e2e2de",
+    "Week15-restoration-checks.csv": "c9d7492baa848196456301a6bc1cfb758fa05b23d1b1e60020e5d33e42c7d879",
+    "NFL-Week15-R269-Top100.csv.gz": "608b575f6c4f9de6e5b8b9bf3d5978d2fa6a448571aad15593d528ef2fd730fd",
+    "Week15-original-five-ledger.csv.gz": "02e042e835e70331ac51d7671b13b46827ebd21384ba09472fd164922f77d1b6",
+    "R269-Week15-coverage.csv": "3e49a5fdb00cc598c06db814eadb632579d4da0a0629f3161148f7610f25d791"
+  }
+}

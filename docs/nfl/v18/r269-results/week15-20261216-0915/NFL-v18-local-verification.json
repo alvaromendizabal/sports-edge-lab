@@ -1,0 +1,35 @@
+{
+  "scope": "Local build verification with Node.js and a simulated DOM, independent Python ledger and asset checks. Live network and browser checks are separate.",
+  "date": "2026-12-16T17:25:52.477842+00:00",
+  "release": "nfl-r269-208-v18",
+  "sha256": {
+    "index.html": "604b237556e790aae7fb8f5f9031dc6a8e052d17e931e9eb2834a33fce69ff7e",
+    "Janus-NFL-V18-R269-Week15-v18.html": "2245a862e0dc8c4f673e5ffdcc52e49eadf6f3ab0bb804ed88a4e8b7854dfb2d",
+    "nfl-edition.json": "70673c87724fb0e99ab7376415f89fbe7d549a6921e056e336da7b1ccfcda7d7"
+  },
+  "deep_link": "#tab=desk&week=REG-15&game=2026_15_SF_LAC&source=kalshi&market=total&cutoff=T5M&w15set=r269&w15rank=1&basis=causal&design=native&record=0",
+  "checks_per_edition": {
+    "game_views": 1920,
+    "picks": 6180,
+    "held_questions": 684,
+    "panel_views": 240,
+    "rank_checks": 96000,
+    "coverage_panels": 120,
+    "calendar_finals": 208,
+    "graded": 20336,
+    "held": 4624,
+    "final_score_mismatches": 0,
+    "skin": "Porcelain default and reset",
+    "mark": "Cutback #53",
+    "week14_graphics": 27,
+    "approved_stories": 4
+  },
+  "paired_checks": {
+    "approved_story_assets": 58,
+    "embedded_to_live_asset_mismatches": 0,
+    "model_game_ledgers": 2496000,
+    "reconciled_independent_exports": 4,
+    "refits": 0,
+    "forward_grades": 0
+  }
+}

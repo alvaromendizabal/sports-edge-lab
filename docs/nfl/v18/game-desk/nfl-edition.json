@@ -1,7 +1,7 @@
 {
-  "sequence": 17,
+  "sequence": 18,
   "sport": "NFL",
-  "release": "nfl-r269-208-v17",
+  "release": "nfl-r269-208-v18",
   "ready": true,
   "finals": 208,
   "previous": 208,
@@ -12,21 +12,21 @@
   "cohort": "replay",
   "forward": 0,
   "week15_native_menus": 48,
-  "sha256": "7819659c16512938f266e3eb4d07f3003a9cf63372d4c94cd43fd38f7bfd001e",
-  "offline_sha256": "518a1f3496e6e11bfc2346d77791122e641d98558853ae986fbd63bc3ea9762e",
+  "sha256": "604b237556e790aae7fb8f5f9031dc6a8e052d17e931e9eb2834a33fce69ff7e",
+  "offline_sha256": "2245a862e0dc8c4f673e5ffdcc52e49eadf6f3ab0bb804ed88a4e8b7854dfb2d",
   "records_sha256": "e5c10e6d7db0680a9449e4afe232ff7c15c1abe6918478f6b86e415690e3daca",
   "results_sha256": "1b4466b57bb7736d63ab01c0a211f4c0b5c4adc44e142b0f59de3f0148b9b277",
   "top100_sha256": "43c9dd1419280c6d49ca0f1a8e4e43f7578da18a66754214c735ded30daa08f2",
-  "forecasts": "Unsigned R269, R268, R267, R266, R265, R264, R263 and R262 reserves and experimental score previews.",
+  "forecasts": "Unsigned Week 15 previews. R269 with fresh Kalshi observations and the original R269, R268, R267, R266, R265, R264, R263 and R262 snapshots plus the score preview.",
   "preview_utc": "2026-12-16T01:41:02.891916Z",
   "preview_eligible": 1296,
   "preview_held": 624,
   "preview_digest": "ebae69aa73210db1e27efe2015172ab49b4d607399c3b003645b567c95266d17",
-  "predecessor": "nfl-r269-208-v16",
-  "predecessor_sha256": "a0f125a1f12824b4ce89af402d1f7e17a01ed4b13d463195f1ef8f815acc4544",
-  "built_utc": "2026-12-16T17:11:11Z",
-  "reviewed_utc": "2026-12-16T17:11:11Z",
-  "change": "Week 15 matchup cards show all eligible estimates and preserve their exact model IDs, quote times, forecast ranks and held questions. Earlier season lineups stay in the archive.",
+  "predecessor": "nfl-r269-208-v17",
+  "predecessor_sha256": "7819659c16512938f266e3eb4d07f3003a9cf63372d4c94cd43fd38f7bfd001e",
+  "built_utc": "2026-12-16T17:25:12Z",
+  "reviewed_utc": "2026-12-16T17:25:12Z",
+  "change": "New Kalshi prices with frozen R269 fits. Prior R269 forecast remains available. All 100 models in every venue, deadline and market have 208-game ledgers. Week 15 cards link to matching model and team histories where available.",
   "issues": 0,
   "reserve_utc": "2026-12-16T03:52:13.760399Z",
   "reserve_questions": 1236,
@@ -91,13 +91,13 @@
   "original267_roles": 99,
   "original267_utc": "2026-12-16T07:07:27.841147Z",
   "original267_digest": "2f82969a89ecfaa65b43fe0e11e33fdfaf94e3cc15c16c5db74cd3a9cc8238da",
-  "top100_preview_sha256": "567cb062e806323136ba9b28d5745e53af094721b7c20b04617941d422a2bad4",
+  "top100_preview_sha256": "71ce285f6740d9ae74c5115735d6b834742211177934505b6eba3996329e181e",
   "vote_questions": 1236,
   "vote_held": 684,
-  "vote_low": 183,
+  "vote_low": 178,
   "vote_ties": [
     20,
-    82,
+    85,
     2
   ],
   "vote_restored_range": [
@@ -126,18 +126,18 @@
   "original268_roles": 129,
   "original268_utc": "2026-12-16T07:58:41.566169Z",
   "original268_digest": "70a75d4198fbcdcd554ef096347cb46f223e4f10f63722224d625d4bd219000e",
-  "vote_opposed": 86,
+  "vote_opposed": 87,
   "vote_original_roles": 8400,
   "vote_restored": 2813,
   "panel_opposed": 102,
   "panel_original_roles": 268847,
   "panel_restored": 38072,
-  "panel_preview_sha256": "98bcae1763315302d8f95a447bc0dd32ffd6d1086953c0cbb5c567c4bb835c52",
+  "panel_preview_sha256": "679ef6a43dc07c2f93ce6e21b83f46d31e21e150e6e11781b91e44b0d5cb66e2",
   "panel_questions": 1236,
   "panel_held": 684,
   "panel_low": 0,
   "panel_ties": [
-    3,
+    4,
     29,
     0
   ],
@@ -149,10 +149,10 @@
     11,
     26
   ],
-  "reserve269_utc": "2026-12-16T09:04:50.210084Z",
+  "reserve269_utc": "2026-12-16T17:15:55.792851Z",
   "reserve269_questions": 1236,
   "reserve269_holds": 684,
-  "reserve269_digest": "461139eac01468898217f1e7585115f82dd117778cc6fb7224bafab15dc6e373",
+  "reserve269_digest": "d11b1167a79294a87c37461cd10174396539e22d5415f9f788e06b1681135012",
   "reserve269_reasons": {
     "Deadline passed": 192,
     "No verified price pair": 60,
@@ -165,8 +165,8 @@
   "original269_verified": 2302,
   "original269_overlap": 587,
   "original269_roles": 154,
-  "original269_utc": "2026-12-16T09:05:02.929381Z",
-  "original269_digest": "4b525f09675dafad1a148503ffeb2b24b9f8f86d734f69607df4a290528370fd",
+  "original269_utc": "2026-12-16T17:16:09.994677Z",
+  "original269_digest": "02e042e835e70331ac51d7671b13b46827ebd21384ba09472fd164922f77d1b6",
   "reserve269_ballot_held": 47,
   "last_attempt": {
     "run": "R270",
@@ -175,5 +175,45 @@
     "reason": "worker lease expired",
     "new_fits": 1983144,
     "new_fit_failures": 0
-  }
+  },
+  "original_snapshot": {
+    "reserve269_utc": "2026-12-16T09:04:50.210084Z",
+    "reserve269_digest": "461139eac01468898217f1e7585115f82dd117778cc6fb7224bafab15dc6e373",
+    "original269_utc": "2026-12-16T09:05:02.929381Z",
+    "original269_digest": "4b525f09675dafad1a148503ffeb2b24b9f8f86d734f69607df4a290528370fd",
+    "panel_preview_sha256": "98bcae1763315302d8f95a447bc0dd32ffd6d1086953c0cbb5c567c4bb835c52",
+    "top100_preview_sha256": "567cb062e806323136ba9b28d5745e53af094721b7c20b04617941d422a2bad4"
+  },
+  "week15_payload_sha256": "9ba77abe3c6c1e26042c772269785c069303315a2240a8513ca510e4c6e7bddb",
+  "historical_sides_sha256": "acaee90f57fd13deb84da32d1c8fcad7a20306df0a772abf4d68361a2eeb1f6c",
+  "historical_sides": 2496000,
+  "refreshed_kalshi_pairs": 48,
+  "refreshed_kalshi_picks": 2160,
+  "replay_status": {
+    "panel": {
+      "low": 0,
+      "oppose": 102,
+      "ties": [
+        4,
+        29,
+        0
+      ],
+      "total": 1236
+    },
+    "top": {
+      "low": 178,
+      "oppose": 87,
+      "ties": [
+        20,
+        85,
+        2
+      ],
+      "total": 1236
+    },
+    "extreme": 278,
+    "changes": 339,
+    "sha256": "d11b1167a79294a87c37461cd10174396539e22d5415f9f788e06b1681135012"
+  },
+  "source_revision": "aca6325103ebe0aecc5fce39cd0a8c0630cde57f",
+  "week15_quoted_at": "2026-12-16T17:15:08.739Z"
 }

@@ -1,0 +1,34 @@
+venue,market,cutoff,game,family,positive,negative,panel_elected,panel_verified,panel_yes,panel_no,panel_ballot,panel_points,panel_cast,top100_elected,top100_verified,top100_yes,top100_no,top100_ballot,top100_missing_archive,top100_missing_entry,top100_restore_held
+kalshi,total,T5M,2026_15_SF_LAC,LogisticRegression,Over 49.5,Under 49.5,100,91,20,71,Under 49.5,439,439,12,11,2,9,Under 49.5,1,0,0
+kalshi,total,T5M,2026_15_SF_LAC,ElasticNet,Over 49.5,Under 49.5,100,78,39,39,Tie,495,0,24,20,11,9,Over 49.5,4,0,0
+kalshi,total,T5M,2026_15_SF_LAC,GaussianNB,Over 49.5,Under 49.5,100,75,38,37,Over 49.5,349,349,0,0,0,0,No ballot,0,0,0
+kalshi,total,T5M,2026_15_SF_LAC,BernoulliNB,Over 49.5,Under 49.5,100,67,51,16,Over 49.5,394,394,3,2,1,1,Tie,1,0,0
+kalshi,total,T5M,2026_15_SF_LAC,Ridge,Over 49.5,Under 49.5,100,50,31,19,Over 49.5,506,506,23,18,14,4,Over 49.5,5,0,0
+kalshi,total,T5M,2026_15_SF_LAC,LinearDiscriminantAnalysis,Over 49.5,Under 49.5,100,25,7,18,Under 49.5,326,326,0,0,0,0,No ballot,0,0,0
+kalshi,total,T5M,2026_15_SF_LAC,PLSRegression,Over 49.5,Under 49.5,100,21,4,17,Under 49.5,371,371,3,1,1,0,Over 49.5,2,0,0
+kalshi,total,T5M,2026_15_SF_LAC,AdaBoostRegressor,Over 49.5,Under 49.5,100,18,4,14,Under 49.5,360,360,2,0,0,0,No ballot,2,0,0
+kalshi,total,T5M,2026_15_SF_LAC,KNeighborsRegressor,Over 49.5,Under 49.5,100,17,8,9,Under 49.5,247,247,0,0,0,0,No ballot,0,0,0
+kalshi,total,T5M,2026_15_SF_LAC,DecisionTreeRegressor,Over 49.5,Under 49.5,100,13,0,13,Under 49.5,236,236,1,0,0,0,No ballot,1,0,0
+kalshi,total,T5M,2026_15_SF_LAC,Perceptron,Over 49.5,Under 49.5,100,1,1,0,Over 49.5,281,281,0,0,0,0,No ballot,0,0,0
+kalshi,total,T5M,2026_15_SF_LAC,PyTorch,Over 49.5,Under 49.5,100,1,0,1,Under 49.5,281,281,0,0,0,0,No ballot,0,0,0
+kalshi,total,T5M,2026_15_SF_LAC,QuadraticDiscriminantAnalysis,Over 49.5,Under 49.5,100,1,0,1,Under 49.5,304,304,2,0,0,0,No ballot,2,0,0
+kalshi,total,T5M,2026_15_SF_LAC,RandomForestRegressor,Over 49.5,Under 49.5,100,1,0,1,Under 49.5,304,304,4,0,0,0,No ballot,4,0,0
+kalshi,total,T5M,2026_15_SF_LAC,TensorFlow,Over 49.5,Under 49.5,100,1,0,1,Under 49.5,292,292,2,0,0,0,No ballot,2,0,0
+kalshi,total,T5M,2026_15_SF_LAC,ARDRegression,Over 49.5,Under 49.5,100,0,0,0,No ballot,360,0,6,0,0,0,No ballot,6,0,0
+kalshi,total,T5M,2026_15_SF_LAC,CatBoost,Over 49.5,Under 49.5,100,0,0,0,No ballot,281,0,3,0,0,0,No ballot,3,0,0
+kalshi,total,T5M,2026_15_SF_LAC,ExtraTreesRegressor,Over 49.5,Under 49.5,100,0,0,0,No ballot,304,0,5,0,0,0,No ballot,5,0,0
+kalshi,total,T5M,2026_15_SF_LAC,GaussianProcessRegressor,Over 49.5,Under 49.5,100,0,0,0,No ballot,326,0,1,0,0,0,No ballot,1,0,0
+kalshi,total,T5M,2026_15_SF_LAC,GradientBoostingRegressor,Over 49.5,Under 49.5,100,0,0,0,No ballot,270,0,0,0,0,0,No ballot,0,0,0
+kalshi,total,T5M,2026_15_SF_LAC,HistGradientBoostingRegressor,Over 49.5,Under 49.5,100,0,0,0,No ballot,259,0,0,0,0,0,No ballot,0,0,0
+kalshi,total,T5M,2026_15_SF_LAC,HuberRegressor,Over 49.5,Under 49.5,100,0,0,0,No ballot,371,0,0,0,0,0,No ballot,0,0,0
+kalshi,total,T5M,2026_15_SF_LAC,LightGBM,Over 49.5,Under 49.5,100,0,0,0,No ballot,259,0,1,0,0,0,No ballot,1,0,0
+kalshi,total,T5M,2026_15_SF_LAC,LinearRegression,Over 49.5,Under 49.5,76,0,0,0,No ballot,45,0,0,0,0,0,No ballot,0,0,0
+kalshi,total,T5M,2026_15_SF_LAC,MLPRegressor,Over 49.5,Under 49.5,100,0,0,0,No ballot,304,0,1,0,0,0,No ballot,1,0,0
+kalshi,total,T5M,2026_15_SF_LAC,NearestCentroid,Over 49.5,Under 49.5,100,0,0,0,No ballot,281,0,1,0,0,0,No ballot,1,0,0
+kalshi,total,T5M,2026_15_SF_LAC,OrthogonalMatchingPursuit,Over 49.5,Under 49.5,100,0,0,0,No ballot,236,0,1,0,0,0,No ballot,1,0,0
+kalshi,total,T5M,2026_15_SF_LAC,PoissonRegressor,Over 49.5,Under 49.5,100,0,0,0,No ballot,315,0,0,0,0,0,No ballot,0,0,0
+kalshi,total,T5M,2026_15_SF_LAC,QuantileRegressor,Over 49.5,Under 49.5,97,0,0,0,No ballot,56,0,0,0,0,0,No ballot,0,0,0
+kalshi,total,T5M,2026_15_SF_LAC,RANSACRegressor,Over 49.5,Under 49.5,100,0,0,0,No ballot,394,0,3,0,0,0,No ballot,3,0,0
+kalshi,total,T5M,2026_15_SF_LAC,SVR,Over 49.5,Under 49.5,100,0,0,0,No ballot,304,0,0,0,0,0,No ballot,0,0,0
+kalshi,total,T5M,2026_15_SF_LAC,TheilSenRegressor,Over 49.5,Under 49.5,100,0,0,0,No ballot,146,0,0,0,0,0,No ballot,0,0,0
+kalshi,total,T5M,2026_15_SF_LAC,XGBoost,Over 49.5,Under 49.5,100,0,0,0,No ballot,304,0,2,0,0,0,No ballot,2,0,0
