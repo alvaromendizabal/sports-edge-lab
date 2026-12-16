@@ -1,5 +1,11 @@
 # NFL · Janus Forecast V18
 
+[Week 15 previews](https://nfl.janusforecast.com/#tab=week15&source=kalshi&cutoff=T1D&w15set=r266) · [One-day picks](r266-results/NFL-Week15-R266-One-Day.csv) · [R266 results](r266-results/) · [All 120 panels](r266-results/R266-panels.csv) · [Changes since R265](r266-results/R265-R266-comparison.csv)
+
+R266 completed 1,159,271 configurations with zero reported fit failures. The 208-final replay shows 100 individual models per panel, a fixed 2025 top five and 30 All-Pro combinations. The [original top five](r266-results/Week15-original-five-ledger.csv.gz) supply 1,171 unsigned Week 15 previews across 731 questions. Their 394 overlaps with the reserve count only once. Unavailable ranks show the reason for the hold. The R266 Week 15 reserve uses 100 of 192 weekly fields for 6,180 unsigned previews. It uses 2021 team profiles and 0 of 45 timed fields. 26 of 420 reserve roles also made the corresponding original 2025 top five. Current injuries, recent form and weather remain unavailable. The R265, R264, R263 and R262 reserves remain selectable. Score previews stay separate. No verified forward grades have been recorded.
+
+## R265 and prior editions
+
 [Week 15 previews](https://nfl.janusforecast.com/#tab=week15&source=kalshi&cutoff=T1D&w15set=r265) · [One-day picks](r265-results/NFL-Week15-R265-One-Day.csv) · [R265 results](r265-results/) · [All 120 panels](r265-results/R265-panels.csv) · [Changes since R264](r265-results/R264-R265-comparison.csv)
 
 R265 completed 1,121,188 configurations with zero reported fit failures. The 208-final replay shows 100 individual models per panel, a fixed 2025 top five and 27 All-Pro combinations. The R265 Week 15 reserve uses 96 of 192 weekly fields for 6,180 unsigned previews. It uses 2021 team profiles and 0 of 45 timed fields. Only 15 of 420 reserve roles also made the corresponding original 2025 top five. Current injuries, recent form and weather remain unavailable. The R264, R263 and R262 reserves remain selectable. Score previews stay separate. No verified forward grades have been recorded.
