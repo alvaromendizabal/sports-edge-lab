@@ -1,0 +1,109 @@
+Stage,Model venue,Price source,Evidence,Before kickoff,Games,Games with all three markets,Original complete games,Expected pairs,Covered,Exact,Earlier,Flex earlier,Exact title,Actual time after deadline,Unresolved,Coverage percent,Original covered,Initial gaps,Preferred window seconds,Within window including approved,Earlier than window,Earlier by over 24 hours
+Training,Kalshi,DraftKings,Sportsbook archive,T2D,1408,1407,1404,4224,4221,588,3627,3,0,3,3,99.929,4215,9,21600,4181,40,3
+Training,Kalshi,DraftKings,Sportsbook archive,T1D,1408,1408,1407,4224,4224,588,3633,3,0,0,0,100.0,4221,3,21600,4218,6,6
+Training,Kalshi,DraftKings,Sportsbook archive,T2H,1408,1408,1408,4224,4224,576,3648,0,0,0,0,100.0,4224,0,1800,4209,15,9
+Training,Kalshi,DraftKings,Sportsbook archive,T1H,1408,1408,1408,4224,4224,576,3648,0,0,0,0,100.0,4224,0,600,4203,21,9
+Training,Kalshi,DraftKings,Sportsbook archive,T45M,1408,1408,1408,4224,4224,1122,3102,0,0,0,0,100.0,4224,0,600,4206,18,9
+Training,Kalshi,DraftKings,Sportsbook archive,T30M,1408,1408,1408,4224,4224,564,3660,0,0,0,0,100.0,4224,0,600,4158,66,12
+Training,Kalshi,DraftKings,Sportsbook archive,T15M,1408,1408,1408,4224,4224,1052,3172,0,0,0,0,100.0,4224,0,600,4016,208,12
+Training,Kalshi,DraftKings,Sportsbook archive,T10M,1408,1408,1408,4224,4224,546,3678,0,0,0,0,100.0,4224,0,600,4067,157,42
+Training,Kalshi,DraftKings,Sportsbook archive,T5M,1408,1408,1408,4224,4224,1050,3174,0,0,0,0,100.0,4224,0,600,4123,101,35
+Training,DraftKings,DraftKings,Sportsbook archive,T2D,1408,1407,1404,4224,4221,588,3627,3,0,3,3,99.929,4215,9,21600,4181,40,3
+Training,DraftKings,DraftKings,Sportsbook archive,T1D,1408,1408,1407,4224,4224,588,3633,3,0,0,0,100.0,4221,3,21600,4218,6,6
+Training,DraftKings,DraftKings,Sportsbook archive,T2H,1408,1408,1408,4224,4224,576,3648,0,0,0,0,100.0,4224,0,1800,4209,15,9
+Training,DraftKings,DraftKings,Sportsbook archive,T1H,1408,1408,1408,4224,4224,576,3648,0,0,0,0,100.0,4224,0,600,4203,21,9
+Training,DraftKings,DraftKings,Sportsbook archive,T45M,1408,1408,1408,4224,4224,1122,3102,0,0,0,0,100.0,4224,0,600,4206,18,9
+Training,DraftKings,DraftKings,Sportsbook archive,T30M,1408,1408,1408,4224,4224,564,3660,0,0,0,0,100.0,4224,0,600,4158,66,12
+Training,DraftKings,DraftKings,Sportsbook archive,T15M,1408,1408,1408,4224,4224,1052,3172,0,0,0,0,100.0,4224,0,600,4016,208,12
+Training,DraftKings,DraftKings,Sportsbook archive,T10M,1408,1408,1408,4224,4224,546,3678,0,0,0,0,100.0,4224,0,600,4067,157,42
+Training,DraftKings,DraftKings,Sportsbook archive,T5M,1408,1408,1408,4224,4224,1050,3174,0,0,0,0,100.0,4224,0,600,4123,101,35
+Training,FanDuel,FanDuel,Sportsbook archive,T2D,1408,1403,1402,4224,4215,571,3641,3,0,0,9,99.7869,4212,12,21600,4167,48,23
+Training,FanDuel,FanDuel,Sportsbook archive,T1D,1408,1406,1405,4224,4220,578,3639,3,0,0,4,99.9053,4217,7,21600,4192,28,26
+Training,FanDuel,FanDuel,Sportsbook archive,T2H,1408,1406,1406,4224,4220,289,3931,0,0,0,4,99.9053,4220,4,1800,4143,77,26
+Training,FanDuel,FanDuel,Sportsbook archive,T1H,1408,1406,1406,4224,4220,569,3651,0,0,0,4,99.9053,4220,4,600,4180,40,26
+Training,FanDuel,FanDuel,Sportsbook archive,T45M,1408,1406,1406,4224,4220,1114,3106,0,0,0,4,99.9053,4220,4,600,4183,37,26
+Training,FanDuel,FanDuel,Sportsbook archive,T30M,1408,1406,1406,4224,4220,557,3663,0,0,0,4,99.9053,4220,4,600,4137,83,26
+Training,FanDuel,FanDuel,Sportsbook archive,T15M,1408,1406,1406,4224,4220,1024,3196,0,0,0,4,99.9053,4220,4,600,4102,118,26
+Training,FanDuel,FanDuel,Sportsbook archive,T10M,1408,1406,1406,4224,4220,545,3675,0,0,0,4,99.9053,4220,4,600,4095,125,26
+Training,FanDuel,FanDuel,Sportsbook archive,T5M,1408,1406,1406,4224,4220,1027,3193,0,0,0,4,99.9053,4220,4,600,4096,124,26
+Training,Polymarket US,FanDuel,Sportsbook archive,T2D,1408,1403,1402,4224,4215,571,3641,3,0,0,9,99.7869,4212,12,21600,4167,48,23
+Training,Polymarket US,FanDuel,Sportsbook archive,T1D,1408,1406,1405,4224,4220,578,3639,3,0,0,4,99.9053,4217,7,21600,4192,28,26
+Training,Polymarket US,FanDuel,Sportsbook archive,T2H,1408,1406,1406,4224,4220,289,3931,0,0,0,4,99.9053,4220,4,1800,4143,77,26
+Training,Polymarket US,FanDuel,Sportsbook archive,T1H,1408,1406,1406,4224,4220,569,3651,0,0,0,4,99.9053,4220,4,600,4180,40,26
+Training,Polymarket US,FanDuel,Sportsbook archive,T45M,1408,1406,1406,4224,4220,1114,3106,0,0,0,4,99.9053,4220,4,600,4183,37,26
+Training,Polymarket US,FanDuel,Sportsbook archive,T30M,1408,1406,1406,4224,4220,557,3663,0,0,0,4,99.9053,4220,4,600,4137,83,26
+Training,Polymarket US,FanDuel,Sportsbook archive,T15M,1408,1406,1406,4224,4220,1024,3196,0,0,0,4,99.9053,4220,4,600,4102,118,26
+Training,Polymarket US,FanDuel,Sportsbook archive,T10M,1408,1406,1406,4224,4220,545,3675,0,0,0,4,99.9053,4220,4,600,4095,125,26
+Training,Polymarket US,FanDuel,Sportsbook archive,T5M,1408,1406,1406,4224,4220,1027,3193,0,0,0,4,99.9053,4220,4,600,4096,124,26
+Validation,Kalshi,Kalshi,Kalshi selection,T2D,285,285,281,855,855,440,410,0,3,2,0,100.0,850,5,21600,855,0,0
+Validation,Kalshi,Kalshi,Kalshi selection,T1D,285,285,282,855,855,437,415,0,3,0,0,100.0,852,3,21600,854,1,1
+Validation,Kalshi,Kalshi,Kalshi selection,T2H,285,285,282,855,855,751,101,0,3,0,0,100.0,852,3,1800,855,0,0
+Validation,Kalshi,Kalshi,Kalshi selection,T1H,285,285,282,855,855,762,90,0,3,0,0,100.0,852,3,600,851,4,0
+Validation,Kalshi,Kalshi,Kalshi selection,T45M,285,285,282,855,855,713,139,0,3,0,0,100.0,852,3,600,842,13,0
+Validation,Kalshi,Kalshi,Kalshi selection,T30M,285,285,282,855,855,707,145,0,3,0,0,100.0,852,3,600,842,13,0
+Validation,Kalshi,Kalshi,Kalshi selection,T15M,285,285,282,855,855,756,96,0,3,0,0,100.0,852,3,600,848,7,2
+Validation,Kalshi,Kalshi,Kalshi selection,T10M,285,285,282,855,855,751,101,0,3,0,0,100.0,852,3,600,849,6,0
+Validation,Kalshi,Kalshi,Kalshi selection,T5M,285,285,282,855,855,794,58,0,3,0,0,100.0,852,3,600,855,0,0
+Validation,DraftKings,DraftKings,Sportsbook archive,T2D,285,285,285,855,855,0,855,0,0,0,0,100.0,855,0,21600,855,0,0
+Validation,DraftKings,DraftKings,Sportsbook archive,T1D,285,285,285,855,855,0,855,0,0,0,0,100.0,855,0,21600,855,0,0
+Validation,DraftKings,DraftKings,Sportsbook archive,T2H,285,285,285,855,855,0,855,0,0,0,0,100.0,855,0,1800,855,0,0
+Validation,DraftKings,DraftKings,Sportsbook archive,T1H,285,285,285,855,855,0,855,0,0,0,0,100.0,855,0,600,855,0,0
+Validation,DraftKings,DraftKings,Sportsbook archive,T45M,285,285,285,855,855,0,855,0,0,0,0,100.0,855,0,600,849,6,0
+Validation,DraftKings,DraftKings,Sportsbook archive,T30M,285,285,285,855,855,0,855,0,0,0,0,100.0,855,0,600,828,27,0
+Validation,DraftKings,DraftKings,Sportsbook archive,T15M,285,285,285,855,855,0,855,0,0,0,0,100.0,855,0,600,816,39,0
+Validation,DraftKings,DraftKings,Sportsbook archive,T10M,285,285,285,855,855,0,855,0,0,0,0,100.0,855,0,600,849,6,0
+Validation,DraftKings,DraftKings,Sportsbook archive,T5M,285,285,285,855,855,0,855,0,0,0,0,100.0,855,0,600,822,33,0
+Validation,FanDuel,FanDuel,Sportsbook archive,T2D,285,285,285,855,855,0,855,0,0,0,0,100.0,855,0,21600,855,0,0
+Validation,FanDuel,FanDuel,Sportsbook archive,T1D,285,285,285,855,855,0,855,0,0,0,0,100.0,855,0,21600,855,0,0
+Validation,FanDuel,FanDuel,Sportsbook archive,T2H,285,285,285,855,855,0,855,0,0,0,0,100.0,855,0,1800,849,6,0
+Validation,FanDuel,FanDuel,Sportsbook archive,T1H,285,285,285,855,855,0,855,0,0,0,0,100.0,855,0,600,852,3,0
+Validation,FanDuel,FanDuel,Sportsbook archive,T45M,285,285,285,855,855,0,855,0,0,0,0,100.0,855,0,600,846,9,0
+Validation,FanDuel,FanDuel,Sportsbook archive,T30M,285,285,285,855,855,0,855,0,0,0,0,100.0,855,0,600,825,30,0
+Validation,FanDuel,FanDuel,Sportsbook archive,T15M,285,285,285,855,855,0,855,0,0,0,0,100.0,855,0,600,813,42,0
+Validation,FanDuel,FanDuel,Sportsbook archive,T10M,285,285,285,855,855,0,855,0,0,0,0,100.0,855,0,600,846,9,0
+Validation,FanDuel,FanDuel,Sportsbook archive,T5M,285,285,285,855,855,0,855,0,0,0,0,100.0,855,0,600,819,36,0
+Validation,Polymarket US,Kalshi,Kalshi selection,T2D,285,285,281,855,855,440,410,0,3,2,0,100.0,850,5,21600,855,0,0
+Validation,Polymarket US,Kalshi,Kalshi selection,T1D,285,285,282,855,855,437,415,0,3,0,0,100.0,852,3,21600,854,1,1
+Validation,Polymarket US,Kalshi,Kalshi selection,T2H,285,285,282,855,855,751,101,0,3,0,0,100.0,852,3,1800,855,0,0
+Validation,Polymarket US,Kalshi,Kalshi selection,T1H,285,285,282,855,855,762,90,0,3,0,0,100.0,852,3,600,851,4,0
+Validation,Polymarket US,Kalshi,Kalshi selection,T45M,285,285,282,855,855,713,139,0,3,0,0,100.0,852,3,600,842,13,0
+Validation,Polymarket US,Kalshi,Kalshi selection,T30M,285,285,282,855,855,707,145,0,3,0,0,100.0,852,3,600,842,13,0
+Validation,Polymarket US,Kalshi,Kalshi selection,T15M,285,285,282,855,855,756,96,0,3,0,0,100.0,852,3,600,848,7,2
+Validation,Polymarket US,Kalshi,Kalshi selection,T10M,285,285,282,855,855,751,101,0,3,0,0,100.0,852,3,600,849,6,0
+Validation,Polymarket US,Kalshi,Kalshi selection,T5M,285,285,282,855,855,794,58,0,3,0,0,100.0,852,3,600,855,0,0
+Historical replay,Kalshi,Kalshi,Kalshi archive,T2D,208,208,208,624,624,357,267,0,0,0,0,100.0,624,0,21600,623,1,1
+Historical replay,Kalshi,Kalshi,Kalshi archive,T1D,208,208,208,624,624,377,247,0,0,0,0,100.0,624,0,21600,624,0,0
+Historical replay,Kalshi,Kalshi,Kalshi archive,T2H,208,208,208,624,624,475,149,0,0,0,0,100.0,624,0,1800,624,0,0
+Historical replay,Kalshi,Kalshi,Kalshi archive,T1H,208,208,208,624,624,477,147,0,0,0,0,100.0,624,0,600,624,0,0
+Historical replay,Kalshi,Kalshi,Kalshi archive,T45M,208,208,208,624,624,288,336,0,0,0,0,100.0,624,0,600,624,0,0
+Historical replay,Kalshi,Kalshi,Kalshi archive,T30M,208,208,208,624,624,313,311,0,0,0,0,100.0,624,0,600,619,5,0
+Historical replay,Kalshi,Kalshi,Kalshi archive,T15M,208,208,208,624,624,622,2,0,0,0,0,100.0,624,0,600,624,0,0
+Historical replay,Kalshi,Kalshi,Kalshi archive,T10M,208,208,208,624,624,83,541,0,0,0,0,100.0,624,0,600,624,0,0
+Historical replay,Kalshi,Kalshi,Kalshi archive,T5M,208,208,208,624,624,396,228,0,0,0,0,100.0,624,0,600,624,0,0
+Historical replay,DraftKings,DraftKings,Sportsbook archive,T2D,208,208,208,624,624,0,624,0,0,0,0,100.0,624,0,21600,624,0,0
+Historical replay,DraftKings,DraftKings,Sportsbook archive,T1D,208,208,208,624,624,0,624,0,0,0,0,100.0,624,0,21600,624,0,0
+Historical replay,DraftKings,DraftKings,Sportsbook archive,T2H,208,208,208,624,624,0,624,0,0,0,0,100.0,624,0,1800,624,0,0
+Historical replay,DraftKings,DraftKings,Sportsbook archive,T1H,208,208,208,624,624,0,624,0,0,0,0,100.0,624,0,600,624,0,0
+Historical replay,DraftKings,DraftKings,Sportsbook archive,T45M,208,208,208,624,624,0,624,0,0,0,0,100.0,624,0,600,624,0,0
+Historical replay,DraftKings,DraftKings,Sportsbook archive,T30M,208,208,208,624,624,0,624,0,0,0,0,100.0,624,0,600,621,3,0
+Historical replay,DraftKings,DraftKings,Sportsbook archive,T15M,208,208,208,624,624,0,624,0,0,0,0,100.0,624,0,600,570,54,3
+Historical replay,DraftKings,DraftKings,Sportsbook archive,T10M,208,208,208,624,624,0,624,0,0,0,0,100.0,624,0,600,561,63,3
+Historical replay,DraftKings,DraftKings,Sportsbook archive,T5M,208,208,208,624,624,0,624,0,0,0,0,100.0,624,0,600,567,57,15
+Historical replay,FanDuel,FanDuel,Sportsbook archive,T2D,208,208,208,624,624,0,624,0,0,0,0,100.0,624,0,21600,624,0,0
+Historical replay,FanDuel,FanDuel,Sportsbook archive,T1D,208,208,208,624,624,0,624,0,0,0,0,100.0,624,0,21600,624,0,0
+Historical replay,FanDuel,FanDuel,Sportsbook archive,T2H,208,208,208,624,624,0,624,0,0,0,0,100.0,624,0,1800,624,0,0
+Historical replay,FanDuel,FanDuel,Sportsbook archive,T1H,208,208,208,624,624,0,624,0,0,0,0,100.0,624,0,600,624,0,0
+Historical replay,FanDuel,FanDuel,Sportsbook archive,T45M,208,208,208,624,624,0,624,0,0,0,0,100.0,624,0,600,624,0,0
+Historical replay,FanDuel,FanDuel,Sportsbook archive,T30M,208,208,208,624,624,0,624,0,0,0,0,100.0,624,0,600,621,3,0
+Historical replay,FanDuel,FanDuel,Sportsbook archive,T15M,208,208,208,624,624,0,624,0,0,0,0,100.0,624,0,600,570,54,3
+Historical replay,FanDuel,FanDuel,Sportsbook archive,T10M,208,208,208,624,624,0,624,0,0,0,0,100.0,624,0,600,561,63,3
+Historical replay,FanDuel,FanDuel,Sportsbook archive,T5M,208,208,208,624,624,0,624,0,0,0,0,100.0,624,0,600,567,57,15
+Historical replay,Polymarket US,Polymarket US,US historical display only,T2D,208,208,208,624,624,624,0,0,0,0,0,100.0,624,0,21600,624,0,0
+Historical replay,Polymarket US,Polymarket US,US historical display only,T1D,208,208,208,624,624,624,0,0,0,0,0,100.0,624,0,21600,624,0,0
+Historical replay,Polymarket US,Polymarket US,US historical display only,T2H,208,208,208,624,624,622,2,0,0,0,0,100.0,624,0,1800,624,0,0
+Historical replay,Polymarket US,Polymarket US,US historical display only,T1H,208,208,208,624,624,624,0,0,0,0,0,100.0,624,0,600,624,0,0
+Historical replay,Polymarket US,Polymarket US,US historical display only,T45M,208,208,208,624,624,624,0,0,0,0,0,100.0,624,0,600,624,0,0
+Historical replay,Polymarket US,Polymarket US,US historical display only,T30M,208,208,208,624,624,624,0,0,0,0,0,100.0,624,0,600,624,0,0
+Historical replay,Polymarket US,Polymarket US,US historical display only,T15M,208,208,208,624,624,624,0,0,0,0,0,100.0,624,0,600,624,0,0
+Historical replay,Polymarket US,Polymarket US,US historical display only,T10M,208,208,208,624,624,624,0,0,0,0,0,100.0,624,0,600,624,0,0
+Historical replay,Polymarket US,Polymarket US,US historical display only,T5M,208,208,208,624,624,624,0,0,0,0,0,100.0,624,0,600,624,0,0

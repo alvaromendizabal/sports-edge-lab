@@ -1,6 +1,22 @@
-# NFL · Janus Forecast V18
+# NFL · Week 15 and the price coverage review
 
-## Week 15 picks
+December 16, 2026 · [Game desk](https://nfl.janusforecast.com/) · [Coverage by season, venue and cutoff](https://nfl.janusforecast.com/coverage.html) · [Four-venue audit](r273-coverage/)
+
+**Fitting is paused.** R271 is the last completed set of predictions. The game desk shows 192 Week 15 market lines for 16 games. Each market has a dated earlier set of five picks, the model inputs and a team history. A different line can change a pick. None of the archived picks has been newly issued on these refreshed prices.
+
+[Week 15 lines](r273-coverage/NFL-Week15-Lines-v24.csv) · [Saved picks](r273-coverage/NFL-Week15-Latest-R271-Archive-v24.csv) · [Historical top five](r273-coverage/NFL-2026-Historical-Top-Five-R271-Archive-v24.csv) · [R271 results and failures](r271-results/)
+
+| Data | Price pairs covered | Complete games |
+|---|---:|---:|
+| Training, 2020–24 | 75,988 / 76,032 | 1,403 / 1,408 |
+| Validation, 2025 | 23,085 / 23,085 | 285 / 285 |
+| Historical replay, 2026 | 22,464 / 22,464 | 208 / 208 |
+
+The current review uses four venues and nine deadlines. It includes 12 earlier prices for a rescheduled game, five prices evaluated at their actual later times and 27 title-market pairs after only the two finalists remained. The replay includes Polymarket US displayed prices. These numbers measure availability. They do not indicate how many forecasts were issued, graded or correct.
+
+## Previous editions
+
+The entries below describe earlier releases and their original cutoffs and selection rules. Use the four-venue audit above for current price coverage.
 
 [Price coverage by season, venue and cutoff](r271-results/coverage.md) · R272 stopped pending complete native history. All 208 test finals have historical prices at every venue and cutoff, including Polymarket US display history.
 
@@ -234,4 +250,3 @@ For example, at 15 minutes before kickoff the top spread selection went from 176
 These are retrospective results. They establish no independent forward record or live promotion. The study excluded player availability, injury replacements and weather. See the [Kalshi coverage rules](../../../protocols/v18/kalshi.md) and [line and price inputs](../../../protocols/v18/line-inputs.md).
 
 Download the HTML and open it locally with JavaScript enabled to use the controls offline.
-

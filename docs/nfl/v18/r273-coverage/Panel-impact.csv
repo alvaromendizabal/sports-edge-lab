@@ -1,0 +1,109 @@
+Model venue,Training book,Market,Cutoff,Training games,Usable prices,Missing prices,Validation prices,Historical replay prices
+Kalshi,DraftKings,winner,T2D,1408,1407,1,285,208
+Kalshi,DraftKings,spread,T2D,1408,1407,1,285,208
+Kalshi,DraftKings,total,T2D,1408,1407,1,285,208
+Kalshi,DraftKings,winner,T1D,1408,1408,0,285,208
+Kalshi,DraftKings,spread,T1D,1408,1408,0,285,208
+Kalshi,DraftKings,total,T1D,1408,1408,0,285,208
+Kalshi,DraftKings,winner,T2H,1408,1408,0,285,208
+Kalshi,DraftKings,spread,T2H,1408,1408,0,285,208
+Kalshi,DraftKings,total,T2H,1408,1408,0,285,208
+Kalshi,DraftKings,winner,T1H,1408,1408,0,285,208
+Kalshi,DraftKings,spread,T1H,1408,1408,0,285,208
+Kalshi,DraftKings,total,T1H,1408,1408,0,285,208
+Kalshi,DraftKings,winner,T45M,1408,1408,0,285,208
+Kalshi,DraftKings,spread,T45M,1408,1408,0,285,208
+Kalshi,DraftKings,total,T45M,1408,1408,0,285,208
+Kalshi,DraftKings,winner,T30M,1408,1408,0,285,208
+Kalshi,DraftKings,spread,T30M,1408,1408,0,285,208
+Kalshi,DraftKings,total,T30M,1408,1408,0,285,208
+Kalshi,DraftKings,winner,T15M,1408,1408,0,285,208
+Kalshi,DraftKings,spread,T15M,1408,1408,0,285,208
+Kalshi,DraftKings,total,T15M,1408,1408,0,285,208
+Kalshi,DraftKings,winner,T10M,1408,1408,0,285,208
+Kalshi,DraftKings,spread,T10M,1408,1408,0,285,208
+Kalshi,DraftKings,total,T10M,1408,1408,0,285,208
+Kalshi,DraftKings,winner,T5M,1408,1408,0,285,208
+Kalshi,DraftKings,spread,T5M,1408,1408,0,285,208
+Kalshi,DraftKings,total,T5M,1408,1408,0,285,208
+DraftKings,DraftKings,winner,T2D,1408,1407,1,285,208
+DraftKings,DraftKings,spread,T2D,1408,1407,1,285,208
+DraftKings,DraftKings,total,T2D,1408,1407,1,285,208
+DraftKings,DraftKings,winner,T1D,1408,1408,0,285,208
+DraftKings,DraftKings,spread,T1D,1408,1408,0,285,208
+DraftKings,DraftKings,total,T1D,1408,1408,0,285,208
+DraftKings,DraftKings,winner,T2H,1408,1408,0,285,208
+DraftKings,DraftKings,spread,T2H,1408,1408,0,285,208
+DraftKings,DraftKings,total,T2H,1408,1408,0,285,208
+DraftKings,DraftKings,winner,T1H,1408,1408,0,285,208
+DraftKings,DraftKings,spread,T1H,1408,1408,0,285,208
+DraftKings,DraftKings,total,T1H,1408,1408,0,285,208
+DraftKings,DraftKings,winner,T45M,1408,1408,0,285,208
+DraftKings,DraftKings,spread,T45M,1408,1408,0,285,208
+DraftKings,DraftKings,total,T45M,1408,1408,0,285,208
+DraftKings,DraftKings,winner,T30M,1408,1408,0,285,208
+DraftKings,DraftKings,spread,T30M,1408,1408,0,285,208
+DraftKings,DraftKings,total,T30M,1408,1408,0,285,208
+DraftKings,DraftKings,winner,T15M,1408,1408,0,285,208
+DraftKings,DraftKings,spread,T15M,1408,1408,0,285,208
+DraftKings,DraftKings,total,T15M,1408,1408,0,285,208
+DraftKings,DraftKings,winner,T10M,1408,1408,0,285,208
+DraftKings,DraftKings,spread,T10M,1408,1408,0,285,208
+DraftKings,DraftKings,total,T10M,1408,1408,0,285,208
+DraftKings,DraftKings,winner,T5M,1408,1408,0,285,208
+DraftKings,DraftKings,spread,T5M,1408,1408,0,285,208
+DraftKings,DraftKings,total,T5M,1408,1408,0,285,208
+FanDuel,FanDuel,winner,T2D,1408,1405,3,285,208
+FanDuel,FanDuel,spread,T2D,1408,1405,3,285,208
+FanDuel,FanDuel,total,T2D,1408,1405,3,285,208
+FanDuel,FanDuel,winner,T1D,1408,1406,2,285,208
+FanDuel,FanDuel,spread,T1D,1408,1406,2,285,208
+FanDuel,FanDuel,total,T1D,1408,1408,0,285,208
+FanDuel,FanDuel,winner,T2H,1408,1406,2,285,208
+FanDuel,FanDuel,spread,T2H,1408,1406,2,285,208
+FanDuel,FanDuel,total,T2H,1408,1408,0,285,208
+FanDuel,FanDuel,winner,T1H,1408,1406,2,285,208
+FanDuel,FanDuel,spread,T1H,1408,1406,2,285,208
+FanDuel,FanDuel,total,T1H,1408,1408,0,285,208
+FanDuel,FanDuel,winner,T45M,1408,1406,2,285,208
+FanDuel,FanDuel,spread,T45M,1408,1406,2,285,208
+FanDuel,FanDuel,total,T45M,1408,1408,0,285,208
+FanDuel,FanDuel,winner,T30M,1408,1406,2,285,208
+FanDuel,FanDuel,spread,T30M,1408,1406,2,285,208
+FanDuel,FanDuel,total,T30M,1408,1408,0,285,208
+FanDuel,FanDuel,winner,T15M,1408,1406,2,285,208
+FanDuel,FanDuel,spread,T15M,1408,1406,2,285,208
+FanDuel,FanDuel,total,T15M,1408,1408,0,285,208
+FanDuel,FanDuel,winner,T10M,1408,1406,2,285,208
+FanDuel,FanDuel,spread,T10M,1408,1406,2,285,208
+FanDuel,FanDuel,total,T10M,1408,1408,0,285,208
+FanDuel,FanDuel,winner,T5M,1408,1406,2,285,208
+FanDuel,FanDuel,spread,T5M,1408,1406,2,285,208
+FanDuel,FanDuel,total,T5M,1408,1408,0,285,208
+Polymarket US,FanDuel,winner,T2D,1408,1405,3,285,208
+Polymarket US,FanDuel,spread,T2D,1408,1405,3,285,208
+Polymarket US,FanDuel,total,T2D,1408,1405,3,285,208
+Polymarket US,FanDuel,winner,T1D,1408,1406,2,285,208
+Polymarket US,FanDuel,spread,T1D,1408,1406,2,285,208
+Polymarket US,FanDuel,total,T1D,1408,1408,0,285,208
+Polymarket US,FanDuel,winner,T2H,1408,1406,2,285,208
+Polymarket US,FanDuel,spread,T2H,1408,1406,2,285,208
+Polymarket US,FanDuel,total,T2H,1408,1408,0,285,208
+Polymarket US,FanDuel,winner,T1H,1408,1406,2,285,208
+Polymarket US,FanDuel,spread,T1H,1408,1406,2,285,208
+Polymarket US,FanDuel,total,T1H,1408,1408,0,285,208
+Polymarket US,FanDuel,winner,T45M,1408,1406,2,285,208
+Polymarket US,FanDuel,spread,T45M,1408,1406,2,285,208
+Polymarket US,FanDuel,total,T45M,1408,1408,0,285,208
+Polymarket US,FanDuel,winner,T30M,1408,1406,2,285,208
+Polymarket US,FanDuel,spread,T30M,1408,1406,2,285,208
+Polymarket US,FanDuel,total,T30M,1408,1408,0,285,208
+Polymarket US,FanDuel,winner,T15M,1408,1406,2,285,208
+Polymarket US,FanDuel,spread,T15M,1408,1406,2,285,208
+Polymarket US,FanDuel,total,T15M,1408,1408,0,285,208
+Polymarket US,FanDuel,winner,T10M,1408,1406,2,285,208
+Polymarket US,FanDuel,spread,T10M,1408,1406,2,285,208
+Polymarket US,FanDuel,total,T10M,1408,1408,0,285,208
+Polymarket US,FanDuel,winner,T5M,1408,1406,2,285,208
+Polymarket US,FanDuel,spread,T5M,1408,1406,2,285,208
+Polymarket US,FanDuel,total,T5M,1408,1408,0,285,208

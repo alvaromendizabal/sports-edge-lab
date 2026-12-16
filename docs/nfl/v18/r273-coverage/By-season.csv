@@ -1,0 +1,757 @@
+Season,Stage,Model venue,Price source,Evidence,Before kickoff,Market,Games,Covered,Exact,Earlier,Flex earlier,Exact title,Actual time after deadline,Unresolved,Coverage percent,Original covered,Initial gaps
+2020,Training,Kalshi,DraftKings,Sportsbook archive,T2D,winner,269,268,91,175,1,0,1,1,99.6283,266,3
+2021,Training,Kalshi,DraftKings,Sportsbook archive,T2D,winner,285,285,93,192,0,0,0,0,100.0,285,0
+2022,Training,Kalshi,DraftKings,Sportsbook archive,T2D,winner,284,284,12,272,0,0,0,0,100.0,284,0
+2023,Training,Kalshi,DraftKings,Sportsbook archive,T2D,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,Kalshi,DraftKings,Sportsbook archive,T2D,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,Kalshi,DraftKings,Sportsbook archive,T2D,spread,269,268,91,176,1,0,0,1,99.6283,267,2
+2021,Training,Kalshi,DraftKings,Sportsbook archive,T2D,spread,285,285,93,192,0,0,0,0,100.0,285,0
+2022,Training,Kalshi,DraftKings,Sportsbook archive,T2D,spread,284,284,12,272,0,0,0,0,100.0,284,0
+2023,Training,Kalshi,DraftKings,Sportsbook archive,T2D,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,Kalshi,DraftKings,Sportsbook archive,T2D,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,Kalshi,DraftKings,Sportsbook archive,T2D,total,269,268,91,174,1,0,2,1,99.6283,265,4
+2021,Training,Kalshi,DraftKings,Sportsbook archive,T2D,total,285,285,93,192,0,0,0,0,100.0,285,0
+2022,Training,Kalshi,DraftKings,Sportsbook archive,T2D,total,284,284,12,272,0,0,0,0,100.0,284,0
+2023,Training,Kalshi,DraftKings,Sportsbook archive,T2D,total,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,Kalshi,DraftKings,Sportsbook archive,T2D,total,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,Kalshi,DraftKings,Sportsbook archive,T1D,winner,269,269,92,176,1,0,0,0,100.0,268,1
+2021,Training,Kalshi,DraftKings,Sportsbook archive,T1D,winner,285,285,93,192,0,0,0,0,100.0,285,0
+2022,Training,Kalshi,DraftKings,Sportsbook archive,T1D,winner,284,284,11,273,0,0,0,0,100.0,284,0
+2023,Training,Kalshi,DraftKings,Sportsbook archive,T1D,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,Kalshi,DraftKings,Sportsbook archive,T1D,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,Kalshi,DraftKings,Sportsbook archive,T1D,spread,269,269,92,176,1,0,0,0,100.0,268,1
+2021,Training,Kalshi,DraftKings,Sportsbook archive,T1D,spread,285,285,93,192,0,0,0,0,100.0,285,0
+2022,Training,Kalshi,DraftKings,Sportsbook archive,T1D,spread,284,284,11,273,0,0,0,0,100.0,284,0
+2023,Training,Kalshi,DraftKings,Sportsbook archive,T1D,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,Kalshi,DraftKings,Sportsbook archive,T1D,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,Kalshi,DraftKings,Sportsbook archive,T1D,total,269,269,92,176,1,0,0,0,100.0,268,1
+2021,Training,Kalshi,DraftKings,Sportsbook archive,T1D,total,285,285,93,192,0,0,0,0,100.0,285,0
+2022,Training,Kalshi,DraftKings,Sportsbook archive,T1D,total,284,284,11,273,0,0,0,0,100.0,284,0
+2023,Training,Kalshi,DraftKings,Sportsbook archive,T1D,total,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,Kalshi,DraftKings,Sportsbook archive,T1D,total,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,Kalshi,DraftKings,Sportsbook archive,T2H,winner,269,269,93,176,0,0,0,0,100.0,269,0
+2021,Training,Kalshi,DraftKings,Sportsbook archive,T2H,winner,285,285,93,192,0,0,0,0,100.0,285,0
+2022,Training,Kalshi,DraftKings,Sportsbook archive,T2H,winner,284,284,6,278,0,0,0,0,100.0,284,0
+2023,Training,Kalshi,DraftKings,Sportsbook archive,T2H,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,Kalshi,DraftKings,Sportsbook archive,T2H,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,Kalshi,DraftKings,Sportsbook archive,T2H,spread,269,269,93,176,0,0,0,0,100.0,269,0
+2021,Training,Kalshi,DraftKings,Sportsbook archive,T2H,spread,285,285,93,192,0,0,0,0,100.0,285,0
+2022,Training,Kalshi,DraftKings,Sportsbook archive,T2H,spread,284,284,6,278,0,0,0,0,100.0,284,0
+2023,Training,Kalshi,DraftKings,Sportsbook archive,T2H,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,Kalshi,DraftKings,Sportsbook archive,T2H,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,Kalshi,DraftKings,Sportsbook archive,T2H,total,269,269,93,176,0,0,0,0,100.0,269,0
+2021,Training,Kalshi,DraftKings,Sportsbook archive,T2H,total,285,285,93,192,0,0,0,0,100.0,285,0
+2022,Training,Kalshi,DraftKings,Sportsbook archive,T2H,total,284,284,6,278,0,0,0,0,100.0,284,0
+2023,Training,Kalshi,DraftKings,Sportsbook archive,T2H,total,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,Kalshi,DraftKings,Sportsbook archive,T2H,total,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,Kalshi,DraftKings,Sportsbook archive,T1H,winner,269,269,93,176,0,0,0,0,100.0,269,0
+2021,Training,Kalshi,DraftKings,Sportsbook archive,T1H,winner,285,285,93,192,0,0,0,0,100.0,285,0
+2022,Training,Kalshi,DraftKings,Sportsbook archive,T1H,winner,284,284,6,278,0,0,0,0,100.0,284,0
+2023,Training,Kalshi,DraftKings,Sportsbook archive,T1H,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,Kalshi,DraftKings,Sportsbook archive,T1H,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,Kalshi,DraftKings,Sportsbook archive,T1H,spread,269,269,93,176,0,0,0,0,100.0,269,0
+2021,Training,Kalshi,DraftKings,Sportsbook archive,T1H,spread,285,285,93,192,0,0,0,0,100.0,285,0
+2022,Training,Kalshi,DraftKings,Sportsbook archive,T1H,spread,284,284,6,278,0,0,0,0,100.0,284,0
+2023,Training,Kalshi,DraftKings,Sportsbook archive,T1H,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,Kalshi,DraftKings,Sportsbook archive,T1H,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,Kalshi,DraftKings,Sportsbook archive,T1H,total,269,269,93,176,0,0,0,0,100.0,269,0
+2021,Training,Kalshi,DraftKings,Sportsbook archive,T1H,total,285,285,93,192,0,0,0,0,100.0,285,0
+2022,Training,Kalshi,DraftKings,Sportsbook archive,T1H,total,284,284,6,278,0,0,0,0,100.0,284,0
+2023,Training,Kalshi,DraftKings,Sportsbook archive,T1H,total,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,Kalshi,DraftKings,Sportsbook archive,T1H,total,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,Kalshi,DraftKings,Sportsbook archive,T45M,winner,269,269,175,94,0,0,0,0,100.0,269,0
+2021,Training,Kalshi,DraftKings,Sportsbook archive,T45M,winner,285,285,188,97,0,0,0,0,100.0,285,0
+2022,Training,Kalshi,DraftKings,Sportsbook archive,T45M,winner,284,284,11,273,0,0,0,0,100.0,284,0
+2023,Training,Kalshi,DraftKings,Sportsbook archive,T45M,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,Kalshi,DraftKings,Sportsbook archive,T45M,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,Kalshi,DraftKings,Sportsbook archive,T45M,spread,269,269,175,94,0,0,0,0,100.0,269,0
+2021,Training,Kalshi,DraftKings,Sportsbook archive,T45M,spread,285,285,188,97,0,0,0,0,100.0,285,0
+2022,Training,Kalshi,DraftKings,Sportsbook archive,T45M,spread,284,284,11,273,0,0,0,0,100.0,284,0
+2023,Training,Kalshi,DraftKings,Sportsbook archive,T45M,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,Kalshi,DraftKings,Sportsbook archive,T45M,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,Kalshi,DraftKings,Sportsbook archive,T45M,total,269,269,175,94,0,0,0,0,100.0,269,0
+2021,Training,Kalshi,DraftKings,Sportsbook archive,T45M,total,285,285,188,97,0,0,0,0,100.0,285,0
+2022,Training,Kalshi,DraftKings,Sportsbook archive,T45M,total,284,284,11,273,0,0,0,0,100.0,284,0
+2023,Training,Kalshi,DraftKings,Sportsbook archive,T45M,total,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,Kalshi,DraftKings,Sportsbook archive,T45M,total,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,Kalshi,DraftKings,Sportsbook archive,T30M,winner,269,269,89,180,0,0,0,0,100.0,269,0
+2021,Training,Kalshi,DraftKings,Sportsbook archive,T30M,winner,285,285,93,192,0,0,0,0,100.0,285,0
+2022,Training,Kalshi,DraftKings,Sportsbook archive,T30M,winner,284,284,6,278,0,0,0,0,100.0,284,0
+2023,Training,Kalshi,DraftKings,Sportsbook archive,T30M,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,Kalshi,DraftKings,Sportsbook archive,T30M,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,Kalshi,DraftKings,Sportsbook archive,T30M,spread,269,269,89,180,0,0,0,0,100.0,269,0
+2021,Training,Kalshi,DraftKings,Sportsbook archive,T30M,spread,285,285,93,192,0,0,0,0,100.0,285,0
+2022,Training,Kalshi,DraftKings,Sportsbook archive,T30M,spread,284,284,6,278,0,0,0,0,100.0,284,0
+2023,Training,Kalshi,DraftKings,Sportsbook archive,T30M,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,Kalshi,DraftKings,Sportsbook archive,T30M,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,Kalshi,DraftKings,Sportsbook archive,T30M,total,269,269,89,180,0,0,0,0,100.0,269,0
+2021,Training,Kalshi,DraftKings,Sportsbook archive,T30M,total,285,285,93,192,0,0,0,0,100.0,285,0
+2022,Training,Kalshi,DraftKings,Sportsbook archive,T30M,total,284,284,6,278,0,0,0,0,100.0,284,0
+2023,Training,Kalshi,DraftKings,Sportsbook archive,T30M,total,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,Kalshi,DraftKings,Sportsbook archive,T30M,total,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,Kalshi,DraftKings,Sportsbook archive,T15M,winner,269,269,151,118,0,0,0,0,100.0,269,0
+2021,Training,Kalshi,DraftKings,Sportsbook archive,T15M,winner,285,285,189,96,0,0,0,0,100.0,285,0
+2022,Training,Kalshi,DraftKings,Sportsbook archive,T15M,winner,284,284,11,273,0,0,0,0,100.0,284,0
+2023,Training,Kalshi,DraftKings,Sportsbook archive,T15M,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,Kalshi,DraftKings,Sportsbook archive,T15M,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,Kalshi,DraftKings,Sportsbook archive,T15M,spread,269,269,151,118,0,0,0,0,100.0,269,0
+2021,Training,Kalshi,DraftKings,Sportsbook archive,T15M,spread,285,285,189,96,0,0,0,0,100.0,285,0
+2022,Training,Kalshi,DraftKings,Sportsbook archive,T15M,spread,284,284,11,273,0,0,0,0,100.0,284,0
+2023,Training,Kalshi,DraftKings,Sportsbook archive,T15M,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,Kalshi,DraftKings,Sportsbook archive,T15M,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,Kalshi,DraftKings,Sportsbook archive,T15M,total,269,269,151,118,0,0,0,0,100.0,269,0
+2021,Training,Kalshi,DraftKings,Sportsbook archive,T15M,total,285,285,188,97,0,0,0,0,100.0,285,0
+2022,Training,Kalshi,DraftKings,Sportsbook archive,T15M,total,284,284,11,273,0,0,0,0,100.0,284,0
+2023,Training,Kalshi,DraftKings,Sportsbook archive,T15M,total,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,Kalshi,DraftKings,Sportsbook archive,T15M,total,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,Kalshi,DraftKings,Sportsbook archive,T10M,winner,269,269,83,186,0,0,0,0,100.0,269,0
+2021,Training,Kalshi,DraftKings,Sportsbook archive,T10M,winner,285,285,93,192,0,0,0,0,100.0,285,0
+2022,Training,Kalshi,DraftKings,Sportsbook archive,T10M,winner,284,284,6,278,0,0,0,0,100.0,284,0
+2023,Training,Kalshi,DraftKings,Sportsbook archive,T10M,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,Kalshi,DraftKings,Sportsbook archive,T10M,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,Kalshi,DraftKings,Sportsbook archive,T10M,spread,269,269,83,186,0,0,0,0,100.0,269,0
+2021,Training,Kalshi,DraftKings,Sportsbook archive,T10M,spread,285,285,93,192,0,0,0,0,100.0,285,0
+2022,Training,Kalshi,DraftKings,Sportsbook archive,T10M,spread,284,284,6,278,0,0,0,0,100.0,284,0
+2023,Training,Kalshi,DraftKings,Sportsbook archive,T10M,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,Kalshi,DraftKings,Sportsbook archive,T10M,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,Kalshi,DraftKings,Sportsbook archive,T10M,total,269,269,83,186,0,0,0,0,100.0,269,0
+2021,Training,Kalshi,DraftKings,Sportsbook archive,T10M,total,285,285,93,192,0,0,0,0,100.0,285,0
+2022,Training,Kalshi,DraftKings,Sportsbook archive,T10M,total,284,284,6,278,0,0,0,0,100.0,284,0
+2023,Training,Kalshi,DraftKings,Sportsbook archive,T10M,total,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,Kalshi,DraftKings,Sportsbook archive,T10M,total,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,Kalshi,DraftKings,Sportsbook archive,T5M,winner,269,269,152,117,0,0,0,0,100.0,269,0
+2021,Training,Kalshi,DraftKings,Sportsbook archive,T5M,winner,285,285,187,98,0,0,0,0,100.0,285,0
+2022,Training,Kalshi,DraftKings,Sportsbook archive,T5M,winner,284,284,11,273,0,0,0,0,100.0,284,0
+2023,Training,Kalshi,DraftKings,Sportsbook archive,T5M,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,Kalshi,DraftKings,Sportsbook archive,T5M,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,Kalshi,DraftKings,Sportsbook archive,T5M,spread,269,269,152,117,0,0,0,0,100.0,269,0
+2021,Training,Kalshi,DraftKings,Sportsbook archive,T5M,spread,285,285,187,98,0,0,0,0,100.0,285,0
+2022,Training,Kalshi,DraftKings,Sportsbook archive,T5M,spread,284,284,11,273,0,0,0,0,100.0,284,0
+2023,Training,Kalshi,DraftKings,Sportsbook archive,T5M,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,Kalshi,DraftKings,Sportsbook archive,T5M,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,Kalshi,DraftKings,Sportsbook archive,T5M,total,269,269,152,117,0,0,0,0,100.0,269,0
+2021,Training,Kalshi,DraftKings,Sportsbook archive,T5M,total,285,285,187,98,0,0,0,0,100.0,285,0
+2022,Training,Kalshi,DraftKings,Sportsbook archive,T5M,total,284,284,11,273,0,0,0,0,100.0,284,0
+2023,Training,Kalshi,DraftKings,Sportsbook archive,T5M,total,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,Kalshi,DraftKings,Sportsbook archive,T5M,total,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,DraftKings,DraftKings,Sportsbook archive,T2D,winner,269,268,91,175,1,0,1,1,99.6283,266,3
+2021,Training,DraftKings,DraftKings,Sportsbook archive,T2D,winner,285,285,93,192,0,0,0,0,100.0,285,0
+2022,Training,DraftKings,DraftKings,Sportsbook archive,T2D,winner,284,284,12,272,0,0,0,0,100.0,284,0
+2023,Training,DraftKings,DraftKings,Sportsbook archive,T2D,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,DraftKings,DraftKings,Sportsbook archive,T2D,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,DraftKings,DraftKings,Sportsbook archive,T2D,spread,269,268,91,176,1,0,0,1,99.6283,267,2
+2021,Training,DraftKings,DraftKings,Sportsbook archive,T2D,spread,285,285,93,192,0,0,0,0,100.0,285,0
+2022,Training,DraftKings,DraftKings,Sportsbook archive,T2D,spread,284,284,12,272,0,0,0,0,100.0,284,0
+2023,Training,DraftKings,DraftKings,Sportsbook archive,T2D,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,DraftKings,DraftKings,Sportsbook archive,T2D,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,DraftKings,DraftKings,Sportsbook archive,T2D,total,269,268,91,174,1,0,2,1,99.6283,265,4
+2021,Training,DraftKings,DraftKings,Sportsbook archive,T2D,total,285,285,93,192,0,0,0,0,100.0,285,0
+2022,Training,DraftKings,DraftKings,Sportsbook archive,T2D,total,284,284,12,272,0,0,0,0,100.0,284,0
+2023,Training,DraftKings,DraftKings,Sportsbook archive,T2D,total,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,DraftKings,DraftKings,Sportsbook archive,T2D,total,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,DraftKings,DraftKings,Sportsbook archive,T1D,winner,269,269,92,176,1,0,0,0,100.0,268,1
+2021,Training,DraftKings,DraftKings,Sportsbook archive,T1D,winner,285,285,93,192,0,0,0,0,100.0,285,0
+2022,Training,DraftKings,DraftKings,Sportsbook archive,T1D,winner,284,284,11,273,0,0,0,0,100.0,284,0
+2023,Training,DraftKings,DraftKings,Sportsbook archive,T1D,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,DraftKings,DraftKings,Sportsbook archive,T1D,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,DraftKings,DraftKings,Sportsbook archive,T1D,spread,269,269,92,176,1,0,0,0,100.0,268,1
+2021,Training,DraftKings,DraftKings,Sportsbook archive,T1D,spread,285,285,93,192,0,0,0,0,100.0,285,0
+2022,Training,DraftKings,DraftKings,Sportsbook archive,T1D,spread,284,284,11,273,0,0,0,0,100.0,284,0
+2023,Training,DraftKings,DraftKings,Sportsbook archive,T1D,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,DraftKings,DraftKings,Sportsbook archive,T1D,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,DraftKings,DraftKings,Sportsbook archive,T1D,total,269,269,92,176,1,0,0,0,100.0,268,1
+2021,Training,DraftKings,DraftKings,Sportsbook archive,T1D,total,285,285,93,192,0,0,0,0,100.0,285,0
+2022,Training,DraftKings,DraftKings,Sportsbook archive,T1D,total,284,284,11,273,0,0,0,0,100.0,284,0
+2023,Training,DraftKings,DraftKings,Sportsbook archive,T1D,total,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,DraftKings,DraftKings,Sportsbook archive,T1D,total,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,DraftKings,DraftKings,Sportsbook archive,T2H,winner,269,269,93,176,0,0,0,0,100.0,269,0
+2021,Training,DraftKings,DraftKings,Sportsbook archive,T2H,winner,285,285,93,192,0,0,0,0,100.0,285,0
+2022,Training,DraftKings,DraftKings,Sportsbook archive,T2H,winner,284,284,6,278,0,0,0,0,100.0,284,0
+2023,Training,DraftKings,DraftKings,Sportsbook archive,T2H,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,DraftKings,DraftKings,Sportsbook archive,T2H,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,DraftKings,DraftKings,Sportsbook archive,T2H,spread,269,269,93,176,0,0,0,0,100.0,269,0
+2021,Training,DraftKings,DraftKings,Sportsbook archive,T2H,spread,285,285,93,192,0,0,0,0,100.0,285,0
+2022,Training,DraftKings,DraftKings,Sportsbook archive,T2H,spread,284,284,6,278,0,0,0,0,100.0,284,0
+2023,Training,DraftKings,DraftKings,Sportsbook archive,T2H,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,DraftKings,DraftKings,Sportsbook archive,T2H,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,DraftKings,DraftKings,Sportsbook archive,T2H,total,269,269,93,176,0,0,0,0,100.0,269,0
+2021,Training,DraftKings,DraftKings,Sportsbook archive,T2H,total,285,285,93,192,0,0,0,0,100.0,285,0
+2022,Training,DraftKings,DraftKings,Sportsbook archive,T2H,total,284,284,6,278,0,0,0,0,100.0,284,0
+2023,Training,DraftKings,DraftKings,Sportsbook archive,T2H,total,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,DraftKings,DraftKings,Sportsbook archive,T2H,total,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,DraftKings,DraftKings,Sportsbook archive,T1H,winner,269,269,93,176,0,0,0,0,100.0,269,0
+2021,Training,DraftKings,DraftKings,Sportsbook archive,T1H,winner,285,285,93,192,0,0,0,0,100.0,285,0
+2022,Training,DraftKings,DraftKings,Sportsbook archive,T1H,winner,284,284,6,278,0,0,0,0,100.0,284,0
+2023,Training,DraftKings,DraftKings,Sportsbook archive,T1H,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,DraftKings,DraftKings,Sportsbook archive,T1H,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,DraftKings,DraftKings,Sportsbook archive,T1H,spread,269,269,93,176,0,0,0,0,100.0,269,0
+2021,Training,DraftKings,DraftKings,Sportsbook archive,T1H,spread,285,285,93,192,0,0,0,0,100.0,285,0
+2022,Training,DraftKings,DraftKings,Sportsbook archive,T1H,spread,284,284,6,278,0,0,0,0,100.0,284,0
+2023,Training,DraftKings,DraftKings,Sportsbook archive,T1H,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,DraftKings,DraftKings,Sportsbook archive,T1H,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,DraftKings,DraftKings,Sportsbook archive,T1H,total,269,269,93,176,0,0,0,0,100.0,269,0
+2021,Training,DraftKings,DraftKings,Sportsbook archive,T1H,total,285,285,93,192,0,0,0,0,100.0,285,0
+2022,Training,DraftKings,DraftKings,Sportsbook archive,T1H,total,284,284,6,278,0,0,0,0,100.0,284,0
+2023,Training,DraftKings,DraftKings,Sportsbook archive,T1H,total,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,DraftKings,DraftKings,Sportsbook archive,T1H,total,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,DraftKings,DraftKings,Sportsbook archive,T45M,winner,269,269,175,94,0,0,0,0,100.0,269,0
+2021,Training,DraftKings,DraftKings,Sportsbook archive,T45M,winner,285,285,188,97,0,0,0,0,100.0,285,0
+2022,Training,DraftKings,DraftKings,Sportsbook archive,T45M,winner,284,284,11,273,0,0,0,0,100.0,284,0
+2023,Training,DraftKings,DraftKings,Sportsbook archive,T45M,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,DraftKings,DraftKings,Sportsbook archive,T45M,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,DraftKings,DraftKings,Sportsbook archive,T45M,spread,269,269,175,94,0,0,0,0,100.0,269,0
+2021,Training,DraftKings,DraftKings,Sportsbook archive,T45M,spread,285,285,188,97,0,0,0,0,100.0,285,0
+2022,Training,DraftKings,DraftKings,Sportsbook archive,T45M,spread,284,284,11,273,0,0,0,0,100.0,284,0
+2023,Training,DraftKings,DraftKings,Sportsbook archive,T45M,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,DraftKings,DraftKings,Sportsbook archive,T45M,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,DraftKings,DraftKings,Sportsbook archive,T45M,total,269,269,175,94,0,0,0,0,100.0,269,0
+2021,Training,DraftKings,DraftKings,Sportsbook archive,T45M,total,285,285,188,97,0,0,0,0,100.0,285,0
+2022,Training,DraftKings,DraftKings,Sportsbook archive,T45M,total,284,284,11,273,0,0,0,0,100.0,284,0
+2023,Training,DraftKings,DraftKings,Sportsbook archive,T45M,total,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,DraftKings,DraftKings,Sportsbook archive,T45M,total,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,DraftKings,DraftKings,Sportsbook archive,T30M,winner,269,269,89,180,0,0,0,0,100.0,269,0
+2021,Training,DraftKings,DraftKings,Sportsbook archive,T30M,winner,285,285,93,192,0,0,0,0,100.0,285,0
+2022,Training,DraftKings,DraftKings,Sportsbook archive,T30M,winner,284,284,6,278,0,0,0,0,100.0,284,0
+2023,Training,DraftKings,DraftKings,Sportsbook archive,T30M,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,DraftKings,DraftKings,Sportsbook archive,T30M,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,DraftKings,DraftKings,Sportsbook archive,T30M,spread,269,269,89,180,0,0,0,0,100.0,269,0
+2021,Training,DraftKings,DraftKings,Sportsbook archive,T30M,spread,285,285,93,192,0,0,0,0,100.0,285,0
+2022,Training,DraftKings,DraftKings,Sportsbook archive,T30M,spread,284,284,6,278,0,0,0,0,100.0,284,0
+2023,Training,DraftKings,DraftKings,Sportsbook archive,T30M,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,DraftKings,DraftKings,Sportsbook archive,T30M,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,DraftKings,DraftKings,Sportsbook archive,T30M,total,269,269,89,180,0,0,0,0,100.0,269,0
+2021,Training,DraftKings,DraftKings,Sportsbook archive,T30M,total,285,285,93,192,0,0,0,0,100.0,285,0
+2022,Training,DraftKings,DraftKings,Sportsbook archive,T30M,total,284,284,6,278,0,0,0,0,100.0,284,0
+2023,Training,DraftKings,DraftKings,Sportsbook archive,T30M,total,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,DraftKings,DraftKings,Sportsbook archive,T30M,total,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,DraftKings,DraftKings,Sportsbook archive,T15M,winner,269,269,151,118,0,0,0,0,100.0,269,0
+2021,Training,DraftKings,DraftKings,Sportsbook archive,T15M,winner,285,285,189,96,0,0,0,0,100.0,285,0
+2022,Training,DraftKings,DraftKings,Sportsbook archive,T15M,winner,284,284,11,273,0,0,0,0,100.0,284,0
+2023,Training,DraftKings,DraftKings,Sportsbook archive,T15M,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,DraftKings,DraftKings,Sportsbook archive,T15M,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,DraftKings,DraftKings,Sportsbook archive,T15M,spread,269,269,151,118,0,0,0,0,100.0,269,0
+2021,Training,DraftKings,DraftKings,Sportsbook archive,T15M,spread,285,285,189,96,0,0,0,0,100.0,285,0
+2022,Training,DraftKings,DraftKings,Sportsbook archive,T15M,spread,284,284,11,273,0,0,0,0,100.0,284,0
+2023,Training,DraftKings,DraftKings,Sportsbook archive,T15M,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,DraftKings,DraftKings,Sportsbook archive,T15M,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,DraftKings,DraftKings,Sportsbook archive,T15M,total,269,269,151,118,0,0,0,0,100.0,269,0
+2021,Training,DraftKings,DraftKings,Sportsbook archive,T15M,total,285,285,188,97,0,0,0,0,100.0,285,0
+2022,Training,DraftKings,DraftKings,Sportsbook archive,T15M,total,284,284,11,273,0,0,0,0,100.0,284,0
+2023,Training,DraftKings,DraftKings,Sportsbook archive,T15M,total,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,DraftKings,DraftKings,Sportsbook archive,T15M,total,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,DraftKings,DraftKings,Sportsbook archive,T10M,winner,269,269,83,186,0,0,0,0,100.0,269,0
+2021,Training,DraftKings,DraftKings,Sportsbook archive,T10M,winner,285,285,93,192,0,0,0,0,100.0,285,0
+2022,Training,DraftKings,DraftKings,Sportsbook archive,T10M,winner,284,284,6,278,0,0,0,0,100.0,284,0
+2023,Training,DraftKings,DraftKings,Sportsbook archive,T10M,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,DraftKings,DraftKings,Sportsbook archive,T10M,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,DraftKings,DraftKings,Sportsbook archive,T10M,spread,269,269,83,186,0,0,0,0,100.0,269,0
+2021,Training,DraftKings,DraftKings,Sportsbook archive,T10M,spread,285,285,93,192,0,0,0,0,100.0,285,0
+2022,Training,DraftKings,DraftKings,Sportsbook archive,T10M,spread,284,284,6,278,0,0,0,0,100.0,284,0
+2023,Training,DraftKings,DraftKings,Sportsbook archive,T10M,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,DraftKings,DraftKings,Sportsbook archive,T10M,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,DraftKings,DraftKings,Sportsbook archive,T10M,total,269,269,83,186,0,0,0,0,100.0,269,0
+2021,Training,DraftKings,DraftKings,Sportsbook archive,T10M,total,285,285,93,192,0,0,0,0,100.0,285,0
+2022,Training,DraftKings,DraftKings,Sportsbook archive,T10M,total,284,284,6,278,0,0,0,0,100.0,284,0
+2023,Training,DraftKings,DraftKings,Sportsbook archive,T10M,total,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,DraftKings,DraftKings,Sportsbook archive,T10M,total,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,DraftKings,DraftKings,Sportsbook archive,T5M,winner,269,269,152,117,0,0,0,0,100.0,269,0
+2021,Training,DraftKings,DraftKings,Sportsbook archive,T5M,winner,285,285,187,98,0,0,0,0,100.0,285,0
+2022,Training,DraftKings,DraftKings,Sportsbook archive,T5M,winner,284,284,11,273,0,0,0,0,100.0,284,0
+2023,Training,DraftKings,DraftKings,Sportsbook archive,T5M,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,DraftKings,DraftKings,Sportsbook archive,T5M,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,DraftKings,DraftKings,Sportsbook archive,T5M,spread,269,269,152,117,0,0,0,0,100.0,269,0
+2021,Training,DraftKings,DraftKings,Sportsbook archive,T5M,spread,285,285,187,98,0,0,0,0,100.0,285,0
+2022,Training,DraftKings,DraftKings,Sportsbook archive,T5M,spread,284,284,11,273,0,0,0,0,100.0,284,0
+2023,Training,DraftKings,DraftKings,Sportsbook archive,T5M,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,DraftKings,DraftKings,Sportsbook archive,T5M,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,DraftKings,DraftKings,Sportsbook archive,T5M,total,269,269,152,117,0,0,0,0,100.0,269,0
+2021,Training,DraftKings,DraftKings,Sportsbook archive,T5M,total,285,285,187,98,0,0,0,0,100.0,285,0
+2022,Training,DraftKings,DraftKings,Sportsbook archive,T5M,total,284,284,11,273,0,0,0,0,100.0,284,0
+2023,Training,DraftKings,DraftKings,Sportsbook archive,T5M,total,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,DraftKings,DraftKings,Sportsbook archive,T5M,total,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,FanDuel,FanDuel,Sportsbook archive,T2D,winner,269,268,88,179,1,0,0,1,99.6283,267,2
+2021,Training,FanDuel,FanDuel,Sportsbook archive,T2D,winner,285,283,89,194,0,0,0,2,99.2982,283,2
+2022,Training,FanDuel,FanDuel,Sportsbook archive,T2D,winner,284,284,12,272,0,0,0,0,100.0,284,0
+2023,Training,FanDuel,FanDuel,Sportsbook archive,T2D,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,FanDuel,FanDuel,Sportsbook archive,T2D,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,FanDuel,FanDuel,Sportsbook archive,T2D,spread,269,268,88,179,1,0,0,1,99.6283,267,2
+2021,Training,FanDuel,FanDuel,Sportsbook archive,T2D,spread,285,283,89,194,0,0,0,2,99.2982,283,2
+2022,Training,FanDuel,FanDuel,Sportsbook archive,T2D,spread,284,284,12,272,0,0,0,0,100.0,284,0
+2023,Training,FanDuel,FanDuel,Sportsbook archive,T2D,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,FanDuel,FanDuel,Sportsbook archive,T2D,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,FanDuel,FanDuel,Sportsbook archive,T2D,total,269,266,88,177,1,0,0,3,98.8848,265,4
+2021,Training,FanDuel,FanDuel,Sportsbook archive,T2D,total,285,285,93,192,0,0,0,0,100.0,285,0
+2022,Training,FanDuel,FanDuel,Sportsbook archive,T2D,total,284,284,12,272,0,0,0,0,100.0,284,0
+2023,Training,FanDuel,FanDuel,Sportsbook archive,T2D,total,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,FanDuel,FanDuel,Sportsbook archive,T2D,total,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,FanDuel,FanDuel,Sportsbook archive,T1D,winner,269,269,91,177,1,0,0,0,100.0,268,1
+2021,Training,FanDuel,FanDuel,Sportsbook archive,T1D,winner,285,283,90,193,0,0,0,2,99.2982,283,2
+2022,Training,FanDuel,FanDuel,Sportsbook archive,T1D,winner,284,284,11,273,0,0,0,0,100.0,284,0
+2023,Training,FanDuel,FanDuel,Sportsbook archive,T1D,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,FanDuel,FanDuel,Sportsbook archive,T1D,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,FanDuel,FanDuel,Sportsbook archive,T1D,spread,269,269,91,177,1,0,0,0,100.0,268,1
+2021,Training,FanDuel,FanDuel,Sportsbook archive,T1D,spread,285,283,90,193,0,0,0,2,99.2982,283,2
+2022,Training,FanDuel,FanDuel,Sportsbook archive,T1D,spread,284,284,11,273,0,0,0,0,100.0,284,0
+2023,Training,FanDuel,FanDuel,Sportsbook archive,T1D,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,FanDuel,FanDuel,Sportsbook archive,T1D,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,FanDuel,FanDuel,Sportsbook archive,T1D,total,269,269,91,177,1,0,0,0,100.0,268,1
+2021,Training,FanDuel,FanDuel,Sportsbook archive,T1D,total,285,285,92,193,0,0,0,0,100.0,285,0
+2022,Training,FanDuel,FanDuel,Sportsbook archive,T1D,total,284,284,11,273,0,0,0,0,100.0,284,0
+2023,Training,FanDuel,FanDuel,Sportsbook archive,T1D,total,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,FanDuel,FanDuel,Sportsbook archive,T1D,total,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,FanDuel,FanDuel,Sportsbook archive,T2H,winner,269,269,43,226,0,0,0,0,100.0,269,0
+2021,Training,FanDuel,FanDuel,Sportsbook archive,T2H,winner,285,283,51,232,0,0,0,2,99.2982,283,2
+2022,Training,FanDuel,FanDuel,Sportsbook archive,T2H,winner,284,284,2,282,0,0,0,0,100.0,284,0
+2023,Training,FanDuel,FanDuel,Sportsbook archive,T2H,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,FanDuel,FanDuel,Sportsbook archive,T2H,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,FanDuel,FanDuel,Sportsbook archive,T2H,spread,269,269,43,226,0,0,0,0,100.0,269,0
+2021,Training,FanDuel,FanDuel,Sportsbook archive,T2H,spread,285,283,51,232,0,0,0,2,99.2982,283,2
+2022,Training,FanDuel,FanDuel,Sportsbook archive,T2H,spread,284,284,2,282,0,0,0,0,100.0,284,0
+2023,Training,FanDuel,FanDuel,Sportsbook archive,T2H,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,FanDuel,FanDuel,Sportsbook archive,T2H,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,FanDuel,FanDuel,Sportsbook archive,T2H,total,269,269,43,226,0,0,0,0,100.0,269,0
+2021,Training,FanDuel,FanDuel,Sportsbook archive,T2H,total,285,285,52,233,0,0,0,0,100.0,285,0
+2022,Training,FanDuel,FanDuel,Sportsbook archive,T2H,total,284,284,2,282,0,0,0,0,100.0,284,0
+2023,Training,FanDuel,FanDuel,Sportsbook archive,T2H,total,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,FanDuel,FanDuel,Sportsbook archive,T2H,total,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,FanDuel,FanDuel,Sportsbook archive,T1H,winner,269,269,93,176,0,0,0,0,100.0,269,0
+2021,Training,FanDuel,FanDuel,Sportsbook archive,T1H,winner,285,283,90,193,0,0,0,2,99.2982,283,2
+2022,Training,FanDuel,FanDuel,Sportsbook archive,T1H,winner,284,284,6,278,0,0,0,0,100.0,284,0
+2023,Training,FanDuel,FanDuel,Sportsbook archive,T1H,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,FanDuel,FanDuel,Sportsbook archive,T1H,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,FanDuel,FanDuel,Sportsbook archive,T1H,spread,269,269,93,176,0,0,0,0,100.0,269,0
+2021,Training,FanDuel,FanDuel,Sportsbook archive,T1H,spread,285,283,90,193,0,0,0,2,99.2982,283,2
+2022,Training,FanDuel,FanDuel,Sportsbook archive,T1H,spread,284,284,6,278,0,0,0,0,100.0,284,0
+2023,Training,FanDuel,FanDuel,Sportsbook archive,T1H,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,FanDuel,FanDuel,Sportsbook archive,T1H,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,FanDuel,FanDuel,Sportsbook archive,T1H,total,269,269,93,176,0,0,0,0,100.0,269,0
+2021,Training,FanDuel,FanDuel,Sportsbook archive,T1H,total,285,285,92,193,0,0,0,0,100.0,285,0
+2022,Training,FanDuel,FanDuel,Sportsbook archive,T1H,total,284,284,6,278,0,0,0,0,100.0,284,0
+2023,Training,FanDuel,FanDuel,Sportsbook archive,T1H,total,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,FanDuel,FanDuel,Sportsbook archive,T1H,total,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,FanDuel,FanDuel,Sportsbook archive,T45M,winner,269,269,175,94,0,0,0,0,100.0,269,0
+2021,Training,FanDuel,FanDuel,Sportsbook archive,T45M,winner,285,283,184,99,0,0,0,2,99.2982,283,2
+2022,Training,FanDuel,FanDuel,Sportsbook archive,T45M,winner,284,284,11,273,0,0,0,0,100.0,284,0
+2023,Training,FanDuel,FanDuel,Sportsbook archive,T45M,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,FanDuel,FanDuel,Sportsbook archive,T45M,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,FanDuel,FanDuel,Sportsbook archive,T45M,spread,269,269,175,94,0,0,0,0,100.0,269,0
+2021,Training,FanDuel,FanDuel,Sportsbook archive,T45M,spread,285,283,184,99,0,0,0,2,99.2982,283,2
+2022,Training,FanDuel,FanDuel,Sportsbook archive,T45M,spread,284,284,11,273,0,0,0,0,100.0,284,0
+2023,Training,FanDuel,FanDuel,Sportsbook archive,T45M,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,FanDuel,FanDuel,Sportsbook archive,T45M,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,FanDuel,FanDuel,Sportsbook archive,T45M,total,269,269,175,94,0,0,0,0,100.0,269,0
+2021,Training,FanDuel,FanDuel,Sportsbook archive,T45M,total,285,285,188,97,0,0,0,0,100.0,285,0
+2022,Training,FanDuel,FanDuel,Sportsbook archive,T45M,total,284,284,11,273,0,0,0,0,100.0,284,0
+2023,Training,FanDuel,FanDuel,Sportsbook archive,T45M,total,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,FanDuel,FanDuel,Sportsbook archive,T45M,total,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,FanDuel,FanDuel,Sportsbook archive,T30M,winner,269,269,89,180,0,0,0,0,100.0,269,0
+2021,Training,FanDuel,FanDuel,Sportsbook archive,T30M,winner,285,283,90,193,0,0,0,2,99.2982,283,2
+2022,Training,FanDuel,FanDuel,Sportsbook archive,T30M,winner,284,284,6,278,0,0,0,0,100.0,284,0
+2023,Training,FanDuel,FanDuel,Sportsbook archive,T30M,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,FanDuel,FanDuel,Sportsbook archive,T30M,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,FanDuel,FanDuel,Sportsbook archive,T30M,spread,269,269,89,180,0,0,0,0,100.0,269,0
+2021,Training,FanDuel,FanDuel,Sportsbook archive,T30M,spread,285,283,90,193,0,0,0,2,99.2982,283,2
+2022,Training,FanDuel,FanDuel,Sportsbook archive,T30M,spread,284,284,6,278,0,0,0,0,100.0,284,0
+2023,Training,FanDuel,FanDuel,Sportsbook archive,T30M,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,FanDuel,FanDuel,Sportsbook archive,T30M,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,FanDuel,FanDuel,Sportsbook archive,T30M,total,269,269,89,180,0,0,0,0,100.0,269,0
+2021,Training,FanDuel,FanDuel,Sportsbook archive,T30M,total,285,285,92,193,0,0,0,0,100.0,285,0
+2022,Training,FanDuel,FanDuel,Sportsbook archive,T30M,total,284,284,6,278,0,0,0,0,100.0,284,0
+2023,Training,FanDuel,FanDuel,Sportsbook archive,T30M,total,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,FanDuel,FanDuel,Sportsbook archive,T30M,total,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,FanDuel,FanDuel,Sportsbook archive,T15M,winner,269,269,146,123,0,0,0,0,100.0,269,0
+2021,Training,FanDuel,FanDuel,Sportsbook archive,T15M,winner,285,283,183,100,0,0,0,2,99.2982,283,2
+2022,Training,FanDuel,FanDuel,Sportsbook archive,T15M,winner,284,284,11,273,0,0,0,0,100.0,284,0
+2023,Training,FanDuel,FanDuel,Sportsbook archive,T15M,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,FanDuel,FanDuel,Sportsbook archive,T15M,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,FanDuel,FanDuel,Sportsbook archive,T15M,spread,269,269,146,123,0,0,0,0,100.0,269,0
+2021,Training,FanDuel,FanDuel,Sportsbook archive,T15M,spread,285,283,183,100,0,0,0,2,99.2982,283,2
+2022,Training,FanDuel,FanDuel,Sportsbook archive,T15M,spread,284,284,11,273,0,0,0,0,100.0,284,0
+2023,Training,FanDuel,FanDuel,Sportsbook archive,T15M,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,FanDuel,FanDuel,Sportsbook archive,T15M,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,FanDuel,FanDuel,Sportsbook archive,T15M,total,269,269,146,123,0,0,0,0,100.0,269,0
+2021,Training,FanDuel,FanDuel,Sportsbook archive,T15M,total,285,285,187,98,0,0,0,0,100.0,285,0
+2022,Training,FanDuel,FanDuel,Sportsbook archive,T15M,total,284,284,11,273,0,0,0,0,100.0,284,0
+2023,Training,FanDuel,FanDuel,Sportsbook archive,T15M,total,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,FanDuel,FanDuel,Sportsbook archive,T15M,total,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,FanDuel,FanDuel,Sportsbook archive,T10M,winner,269,269,85,184,0,0,0,0,100.0,269,0
+2021,Training,FanDuel,FanDuel,Sportsbook archive,T10M,winner,285,283,90,193,0,0,0,2,99.2982,283,2
+2022,Training,FanDuel,FanDuel,Sportsbook archive,T10M,winner,284,284,6,278,0,0,0,0,100.0,284,0
+2023,Training,FanDuel,FanDuel,Sportsbook archive,T10M,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,FanDuel,FanDuel,Sportsbook archive,T10M,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,FanDuel,FanDuel,Sportsbook archive,T10M,spread,269,269,85,184,0,0,0,0,100.0,269,0
+2021,Training,FanDuel,FanDuel,Sportsbook archive,T10M,spread,285,283,90,193,0,0,0,2,99.2982,283,2
+2022,Training,FanDuel,FanDuel,Sportsbook archive,T10M,spread,284,284,6,278,0,0,0,0,100.0,284,0
+2023,Training,FanDuel,FanDuel,Sportsbook archive,T10M,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,FanDuel,FanDuel,Sportsbook archive,T10M,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,FanDuel,FanDuel,Sportsbook archive,T10M,total,269,269,85,184,0,0,0,0,100.0,269,0
+2021,Training,FanDuel,FanDuel,Sportsbook archive,T10M,total,285,285,92,193,0,0,0,0,100.0,285,0
+2022,Training,FanDuel,FanDuel,Sportsbook archive,T10M,total,284,284,6,278,0,0,0,0,100.0,284,0
+2023,Training,FanDuel,FanDuel,Sportsbook archive,T10M,total,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,FanDuel,FanDuel,Sportsbook archive,T10M,total,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,FanDuel,FanDuel,Sportsbook archive,T5M,winner,269,269,148,121,0,0,0,0,100.0,269,0
+2021,Training,FanDuel,FanDuel,Sportsbook archive,T5M,winner,285,283,182,101,0,0,0,2,99.2982,283,2
+2022,Training,FanDuel,FanDuel,Sportsbook archive,T5M,winner,284,284,11,273,0,0,0,0,100.0,284,0
+2023,Training,FanDuel,FanDuel,Sportsbook archive,T5M,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,FanDuel,FanDuel,Sportsbook archive,T5M,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,FanDuel,FanDuel,Sportsbook archive,T5M,spread,269,269,148,121,0,0,0,0,100.0,269,0
+2021,Training,FanDuel,FanDuel,Sportsbook archive,T5M,spread,285,283,182,101,0,0,0,2,99.2982,283,2
+2022,Training,FanDuel,FanDuel,Sportsbook archive,T5M,spread,284,284,11,273,0,0,0,0,100.0,284,0
+2023,Training,FanDuel,FanDuel,Sportsbook archive,T5M,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,FanDuel,FanDuel,Sportsbook archive,T5M,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,FanDuel,FanDuel,Sportsbook archive,T5M,total,269,269,148,121,0,0,0,0,100.0,269,0
+2021,Training,FanDuel,FanDuel,Sportsbook archive,T5M,total,285,285,186,99,0,0,0,0,100.0,285,0
+2022,Training,FanDuel,FanDuel,Sportsbook archive,T5M,total,284,284,11,273,0,0,0,0,100.0,284,0
+2023,Training,FanDuel,FanDuel,Sportsbook archive,T5M,total,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,FanDuel,FanDuel,Sportsbook archive,T5M,total,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,Polymarket US,FanDuel,Sportsbook archive,T2D,winner,269,268,88,179,1,0,0,1,99.6283,267,2
+2021,Training,Polymarket US,FanDuel,Sportsbook archive,T2D,winner,285,283,89,194,0,0,0,2,99.2982,283,2
+2022,Training,Polymarket US,FanDuel,Sportsbook archive,T2D,winner,284,284,12,272,0,0,0,0,100.0,284,0
+2023,Training,Polymarket US,FanDuel,Sportsbook archive,T2D,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,Polymarket US,FanDuel,Sportsbook archive,T2D,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,Polymarket US,FanDuel,Sportsbook archive,T2D,spread,269,268,88,179,1,0,0,1,99.6283,267,2
+2021,Training,Polymarket US,FanDuel,Sportsbook archive,T2D,spread,285,283,89,194,0,0,0,2,99.2982,283,2
+2022,Training,Polymarket US,FanDuel,Sportsbook archive,T2D,spread,284,284,12,272,0,0,0,0,100.0,284,0
+2023,Training,Polymarket US,FanDuel,Sportsbook archive,T2D,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,Polymarket US,FanDuel,Sportsbook archive,T2D,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,Polymarket US,FanDuel,Sportsbook archive,T2D,total,269,266,88,177,1,0,0,3,98.8848,265,4
+2021,Training,Polymarket US,FanDuel,Sportsbook archive,T2D,total,285,285,93,192,0,0,0,0,100.0,285,0
+2022,Training,Polymarket US,FanDuel,Sportsbook archive,T2D,total,284,284,12,272,0,0,0,0,100.0,284,0
+2023,Training,Polymarket US,FanDuel,Sportsbook archive,T2D,total,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,Polymarket US,FanDuel,Sportsbook archive,T2D,total,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,Polymarket US,FanDuel,Sportsbook archive,T1D,winner,269,269,91,177,1,0,0,0,100.0,268,1
+2021,Training,Polymarket US,FanDuel,Sportsbook archive,T1D,winner,285,283,90,193,0,0,0,2,99.2982,283,2
+2022,Training,Polymarket US,FanDuel,Sportsbook archive,T1D,winner,284,284,11,273,0,0,0,0,100.0,284,0
+2023,Training,Polymarket US,FanDuel,Sportsbook archive,T1D,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,Polymarket US,FanDuel,Sportsbook archive,T1D,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,Polymarket US,FanDuel,Sportsbook archive,T1D,spread,269,269,91,177,1,0,0,0,100.0,268,1
+2021,Training,Polymarket US,FanDuel,Sportsbook archive,T1D,spread,285,283,90,193,0,0,0,2,99.2982,283,2
+2022,Training,Polymarket US,FanDuel,Sportsbook archive,T1D,spread,284,284,11,273,0,0,0,0,100.0,284,0
+2023,Training,Polymarket US,FanDuel,Sportsbook archive,T1D,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,Polymarket US,FanDuel,Sportsbook archive,T1D,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,Polymarket US,FanDuel,Sportsbook archive,T1D,total,269,269,91,177,1,0,0,0,100.0,268,1
+2021,Training,Polymarket US,FanDuel,Sportsbook archive,T1D,total,285,285,92,193,0,0,0,0,100.0,285,0
+2022,Training,Polymarket US,FanDuel,Sportsbook archive,T1D,total,284,284,11,273,0,0,0,0,100.0,284,0
+2023,Training,Polymarket US,FanDuel,Sportsbook archive,T1D,total,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,Polymarket US,FanDuel,Sportsbook archive,T1D,total,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,Polymarket US,FanDuel,Sportsbook archive,T2H,winner,269,269,43,226,0,0,0,0,100.0,269,0
+2021,Training,Polymarket US,FanDuel,Sportsbook archive,T2H,winner,285,283,51,232,0,0,0,2,99.2982,283,2
+2022,Training,Polymarket US,FanDuel,Sportsbook archive,T2H,winner,284,284,2,282,0,0,0,0,100.0,284,0
+2023,Training,Polymarket US,FanDuel,Sportsbook archive,T2H,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,Polymarket US,FanDuel,Sportsbook archive,T2H,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,Polymarket US,FanDuel,Sportsbook archive,T2H,spread,269,269,43,226,0,0,0,0,100.0,269,0
+2021,Training,Polymarket US,FanDuel,Sportsbook archive,T2H,spread,285,283,51,232,0,0,0,2,99.2982,283,2
+2022,Training,Polymarket US,FanDuel,Sportsbook archive,T2H,spread,284,284,2,282,0,0,0,0,100.0,284,0
+2023,Training,Polymarket US,FanDuel,Sportsbook archive,T2H,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,Polymarket US,FanDuel,Sportsbook archive,T2H,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,Polymarket US,FanDuel,Sportsbook archive,T2H,total,269,269,43,226,0,0,0,0,100.0,269,0
+2021,Training,Polymarket US,FanDuel,Sportsbook archive,T2H,total,285,285,52,233,0,0,0,0,100.0,285,0
+2022,Training,Polymarket US,FanDuel,Sportsbook archive,T2H,total,284,284,2,282,0,0,0,0,100.0,284,0
+2023,Training,Polymarket US,FanDuel,Sportsbook archive,T2H,total,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,Polymarket US,FanDuel,Sportsbook archive,T2H,total,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,Polymarket US,FanDuel,Sportsbook archive,T1H,winner,269,269,93,176,0,0,0,0,100.0,269,0
+2021,Training,Polymarket US,FanDuel,Sportsbook archive,T1H,winner,285,283,90,193,0,0,0,2,99.2982,283,2
+2022,Training,Polymarket US,FanDuel,Sportsbook archive,T1H,winner,284,284,6,278,0,0,0,0,100.0,284,0
+2023,Training,Polymarket US,FanDuel,Sportsbook archive,T1H,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,Polymarket US,FanDuel,Sportsbook archive,T1H,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,Polymarket US,FanDuel,Sportsbook archive,T1H,spread,269,269,93,176,0,0,0,0,100.0,269,0
+2021,Training,Polymarket US,FanDuel,Sportsbook archive,T1H,spread,285,283,90,193,0,0,0,2,99.2982,283,2
+2022,Training,Polymarket US,FanDuel,Sportsbook archive,T1H,spread,284,284,6,278,0,0,0,0,100.0,284,0
+2023,Training,Polymarket US,FanDuel,Sportsbook archive,T1H,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,Polymarket US,FanDuel,Sportsbook archive,T1H,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,Polymarket US,FanDuel,Sportsbook archive,T1H,total,269,269,93,176,0,0,0,0,100.0,269,0
+2021,Training,Polymarket US,FanDuel,Sportsbook archive,T1H,total,285,285,92,193,0,0,0,0,100.0,285,0
+2022,Training,Polymarket US,FanDuel,Sportsbook archive,T1H,total,284,284,6,278,0,0,0,0,100.0,284,0
+2023,Training,Polymarket US,FanDuel,Sportsbook archive,T1H,total,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,Polymarket US,FanDuel,Sportsbook archive,T1H,total,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,Polymarket US,FanDuel,Sportsbook archive,T45M,winner,269,269,175,94,0,0,0,0,100.0,269,0
+2021,Training,Polymarket US,FanDuel,Sportsbook archive,T45M,winner,285,283,184,99,0,0,0,2,99.2982,283,2
+2022,Training,Polymarket US,FanDuel,Sportsbook archive,T45M,winner,284,284,11,273,0,0,0,0,100.0,284,0
+2023,Training,Polymarket US,FanDuel,Sportsbook archive,T45M,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,Polymarket US,FanDuel,Sportsbook archive,T45M,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,Polymarket US,FanDuel,Sportsbook archive,T45M,spread,269,269,175,94,0,0,0,0,100.0,269,0
+2021,Training,Polymarket US,FanDuel,Sportsbook archive,T45M,spread,285,283,184,99,0,0,0,2,99.2982,283,2
+2022,Training,Polymarket US,FanDuel,Sportsbook archive,T45M,spread,284,284,11,273,0,0,0,0,100.0,284,0
+2023,Training,Polymarket US,FanDuel,Sportsbook archive,T45M,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,Polymarket US,FanDuel,Sportsbook archive,T45M,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,Polymarket US,FanDuel,Sportsbook archive,T45M,total,269,269,175,94,0,0,0,0,100.0,269,0
+2021,Training,Polymarket US,FanDuel,Sportsbook archive,T45M,total,285,285,188,97,0,0,0,0,100.0,285,0
+2022,Training,Polymarket US,FanDuel,Sportsbook archive,T45M,total,284,284,11,273,0,0,0,0,100.0,284,0
+2023,Training,Polymarket US,FanDuel,Sportsbook archive,T45M,total,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,Polymarket US,FanDuel,Sportsbook archive,T45M,total,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,Polymarket US,FanDuel,Sportsbook archive,T30M,winner,269,269,89,180,0,0,0,0,100.0,269,0
+2021,Training,Polymarket US,FanDuel,Sportsbook archive,T30M,winner,285,283,90,193,0,0,0,2,99.2982,283,2
+2022,Training,Polymarket US,FanDuel,Sportsbook archive,T30M,winner,284,284,6,278,0,0,0,0,100.0,284,0
+2023,Training,Polymarket US,FanDuel,Sportsbook archive,T30M,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,Polymarket US,FanDuel,Sportsbook archive,T30M,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,Polymarket US,FanDuel,Sportsbook archive,T30M,spread,269,269,89,180,0,0,0,0,100.0,269,0
+2021,Training,Polymarket US,FanDuel,Sportsbook archive,T30M,spread,285,283,90,193,0,0,0,2,99.2982,283,2
+2022,Training,Polymarket US,FanDuel,Sportsbook archive,T30M,spread,284,284,6,278,0,0,0,0,100.0,284,0
+2023,Training,Polymarket US,FanDuel,Sportsbook archive,T30M,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,Polymarket US,FanDuel,Sportsbook archive,T30M,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,Polymarket US,FanDuel,Sportsbook archive,T30M,total,269,269,89,180,0,0,0,0,100.0,269,0
+2021,Training,Polymarket US,FanDuel,Sportsbook archive,T30M,total,285,285,92,193,0,0,0,0,100.0,285,0
+2022,Training,Polymarket US,FanDuel,Sportsbook archive,T30M,total,284,284,6,278,0,0,0,0,100.0,284,0
+2023,Training,Polymarket US,FanDuel,Sportsbook archive,T30M,total,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,Polymarket US,FanDuel,Sportsbook archive,T30M,total,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,Polymarket US,FanDuel,Sportsbook archive,T15M,winner,269,269,146,123,0,0,0,0,100.0,269,0
+2021,Training,Polymarket US,FanDuel,Sportsbook archive,T15M,winner,285,283,183,100,0,0,0,2,99.2982,283,2
+2022,Training,Polymarket US,FanDuel,Sportsbook archive,T15M,winner,284,284,11,273,0,0,0,0,100.0,284,0
+2023,Training,Polymarket US,FanDuel,Sportsbook archive,T15M,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,Polymarket US,FanDuel,Sportsbook archive,T15M,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,Polymarket US,FanDuel,Sportsbook archive,T15M,spread,269,269,146,123,0,0,0,0,100.0,269,0
+2021,Training,Polymarket US,FanDuel,Sportsbook archive,T15M,spread,285,283,183,100,0,0,0,2,99.2982,283,2
+2022,Training,Polymarket US,FanDuel,Sportsbook archive,T15M,spread,284,284,11,273,0,0,0,0,100.0,284,0
+2023,Training,Polymarket US,FanDuel,Sportsbook archive,T15M,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,Polymarket US,FanDuel,Sportsbook archive,T15M,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,Polymarket US,FanDuel,Sportsbook archive,T15M,total,269,269,146,123,0,0,0,0,100.0,269,0
+2021,Training,Polymarket US,FanDuel,Sportsbook archive,T15M,total,285,285,187,98,0,0,0,0,100.0,285,0
+2022,Training,Polymarket US,FanDuel,Sportsbook archive,T15M,total,284,284,11,273,0,0,0,0,100.0,284,0
+2023,Training,Polymarket US,FanDuel,Sportsbook archive,T15M,total,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,Polymarket US,FanDuel,Sportsbook archive,T15M,total,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,Polymarket US,FanDuel,Sportsbook archive,T10M,winner,269,269,85,184,0,0,0,0,100.0,269,0
+2021,Training,Polymarket US,FanDuel,Sportsbook archive,T10M,winner,285,283,90,193,0,0,0,2,99.2982,283,2
+2022,Training,Polymarket US,FanDuel,Sportsbook archive,T10M,winner,284,284,6,278,0,0,0,0,100.0,284,0
+2023,Training,Polymarket US,FanDuel,Sportsbook archive,T10M,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,Polymarket US,FanDuel,Sportsbook archive,T10M,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,Polymarket US,FanDuel,Sportsbook archive,T10M,spread,269,269,85,184,0,0,0,0,100.0,269,0
+2021,Training,Polymarket US,FanDuel,Sportsbook archive,T10M,spread,285,283,90,193,0,0,0,2,99.2982,283,2
+2022,Training,Polymarket US,FanDuel,Sportsbook archive,T10M,spread,284,284,6,278,0,0,0,0,100.0,284,0
+2023,Training,Polymarket US,FanDuel,Sportsbook archive,T10M,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,Polymarket US,FanDuel,Sportsbook archive,T10M,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,Polymarket US,FanDuel,Sportsbook archive,T10M,total,269,269,85,184,0,0,0,0,100.0,269,0
+2021,Training,Polymarket US,FanDuel,Sportsbook archive,T10M,total,285,285,92,193,0,0,0,0,100.0,285,0
+2022,Training,Polymarket US,FanDuel,Sportsbook archive,T10M,total,284,284,6,278,0,0,0,0,100.0,284,0
+2023,Training,Polymarket US,FanDuel,Sportsbook archive,T10M,total,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,Polymarket US,FanDuel,Sportsbook archive,T10M,total,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,Polymarket US,FanDuel,Sportsbook archive,T5M,winner,269,269,148,121,0,0,0,0,100.0,269,0
+2021,Training,Polymarket US,FanDuel,Sportsbook archive,T5M,winner,285,283,182,101,0,0,0,2,99.2982,283,2
+2022,Training,Polymarket US,FanDuel,Sportsbook archive,T5M,winner,284,284,11,273,0,0,0,0,100.0,284,0
+2023,Training,Polymarket US,FanDuel,Sportsbook archive,T5M,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,Polymarket US,FanDuel,Sportsbook archive,T5M,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,Polymarket US,FanDuel,Sportsbook archive,T5M,spread,269,269,148,121,0,0,0,0,100.0,269,0
+2021,Training,Polymarket US,FanDuel,Sportsbook archive,T5M,spread,285,283,182,101,0,0,0,2,99.2982,283,2
+2022,Training,Polymarket US,FanDuel,Sportsbook archive,T5M,spread,284,284,11,273,0,0,0,0,100.0,284,0
+2023,Training,Polymarket US,FanDuel,Sportsbook archive,T5M,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,Polymarket US,FanDuel,Sportsbook archive,T5M,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2020,Training,Polymarket US,FanDuel,Sportsbook archive,T5M,total,269,269,148,121,0,0,0,0,100.0,269,0
+2021,Training,Polymarket US,FanDuel,Sportsbook archive,T5M,total,285,285,186,99,0,0,0,0,100.0,285,0
+2022,Training,Polymarket US,FanDuel,Sportsbook archive,T5M,total,284,284,11,273,0,0,0,0,100.0,284,0
+2023,Training,Polymarket US,FanDuel,Sportsbook archive,T5M,total,285,285,0,285,0,0,0,0,100.0,285,0
+2024,Training,Polymarket US,FanDuel,Sportsbook archive,T5M,total,285,285,0,285,0,0,0,0,100.0,285,0
+2025,Validation,Kalshi,Kalshi,Kalshi selection,T2D,winner,285,285,147,135,0,3,0,0,100.0,282,3
+2025,Validation,Kalshi,Kalshi,Kalshi selection,T2D,spread,285,285,148,136,0,0,1,0,100.0,284,1
+2025,Validation,Kalshi,Kalshi,Kalshi selection,T2D,total,285,285,145,139,0,0,1,0,100.0,284,1
+2025,Validation,Kalshi,Kalshi,Kalshi selection,T1D,winner,285,285,147,135,0,3,0,0,100.0,282,3
+2025,Validation,Kalshi,Kalshi,Kalshi selection,T1D,spread,285,285,142,143,0,0,0,0,100.0,285,0
+2025,Validation,Kalshi,Kalshi,Kalshi selection,T1D,total,285,285,148,137,0,0,0,0,100.0,285,0
+2025,Validation,Kalshi,Kalshi,Kalshi selection,T2H,winner,285,285,282,0,0,3,0,0,100.0,282,3
+2025,Validation,Kalshi,Kalshi,Kalshi selection,T2H,spread,285,285,230,55,0,0,0,0,100.0,285,0
+2025,Validation,Kalshi,Kalshi,Kalshi selection,T2H,total,285,285,239,46,0,0,0,0,100.0,285,0
+2025,Validation,Kalshi,Kalshi,Kalshi selection,T1H,winner,285,285,281,1,0,3,0,0,100.0,282,3
+2025,Validation,Kalshi,Kalshi,Kalshi selection,T1H,spread,285,285,239,46,0,0,0,0,100.0,285,0
+2025,Validation,Kalshi,Kalshi,Kalshi selection,T1H,total,285,285,242,43,0,0,0,0,100.0,285,0
+2025,Validation,Kalshi,Kalshi,Kalshi selection,T45M,winner,285,285,282,0,0,3,0,0,100.0,282,3
+2025,Validation,Kalshi,Kalshi,Kalshi selection,T45M,spread,285,285,212,73,0,0,0,0,100.0,285,0
+2025,Validation,Kalshi,Kalshi,Kalshi selection,T45M,total,285,285,219,66,0,0,0,0,100.0,285,0
+2025,Validation,Kalshi,Kalshi,Kalshi selection,T30M,winner,285,285,281,1,0,3,0,0,100.0,282,3
+2025,Validation,Kalshi,Kalshi,Kalshi selection,T30M,spread,285,285,212,73,0,0,0,0,100.0,285,0
+2025,Validation,Kalshi,Kalshi,Kalshi selection,T30M,total,285,285,214,71,0,0,0,0,100.0,285,0
+2025,Validation,Kalshi,Kalshi,Kalshi selection,T15M,winner,285,285,282,0,0,3,0,0,100.0,282,3
+2025,Validation,Kalshi,Kalshi,Kalshi selection,T15M,spread,285,285,235,50,0,0,0,0,100.0,285,0
+2025,Validation,Kalshi,Kalshi,Kalshi selection,T15M,total,285,285,239,46,0,0,0,0,100.0,285,0
+2025,Validation,Kalshi,Kalshi,Kalshi selection,T10M,winner,285,285,282,0,0,3,0,0,100.0,282,3
+2025,Validation,Kalshi,Kalshi,Kalshi selection,T10M,spread,285,285,235,50,0,0,0,0,100.0,285,0
+2025,Validation,Kalshi,Kalshi,Kalshi selection,T10M,total,285,285,234,51,0,0,0,0,100.0,285,0
+2025,Validation,Kalshi,Kalshi,Kalshi selection,T5M,winner,285,285,282,0,0,3,0,0,100.0,282,3
+2025,Validation,Kalshi,Kalshi,Kalshi selection,T5M,spread,285,285,257,28,0,0,0,0,100.0,285,0
+2025,Validation,Kalshi,Kalshi,Kalshi selection,T5M,total,285,285,255,30,0,0,0,0,100.0,285,0
+2025,Validation,DraftKings,DraftKings,Sportsbook archive,T2D,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2025,Validation,DraftKings,DraftKings,Sportsbook archive,T2D,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2025,Validation,DraftKings,DraftKings,Sportsbook archive,T2D,total,285,285,0,285,0,0,0,0,100.0,285,0
+2025,Validation,DraftKings,DraftKings,Sportsbook archive,T1D,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2025,Validation,DraftKings,DraftKings,Sportsbook archive,T1D,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2025,Validation,DraftKings,DraftKings,Sportsbook archive,T1D,total,285,285,0,285,0,0,0,0,100.0,285,0
+2025,Validation,DraftKings,DraftKings,Sportsbook archive,T2H,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2025,Validation,DraftKings,DraftKings,Sportsbook archive,T2H,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2025,Validation,DraftKings,DraftKings,Sportsbook archive,T2H,total,285,285,0,285,0,0,0,0,100.0,285,0
+2025,Validation,DraftKings,DraftKings,Sportsbook archive,T1H,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2025,Validation,DraftKings,DraftKings,Sportsbook archive,T1H,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2025,Validation,DraftKings,DraftKings,Sportsbook archive,T1H,total,285,285,0,285,0,0,0,0,100.0,285,0
+2025,Validation,DraftKings,DraftKings,Sportsbook archive,T45M,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2025,Validation,DraftKings,DraftKings,Sportsbook archive,T45M,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2025,Validation,DraftKings,DraftKings,Sportsbook archive,T45M,total,285,285,0,285,0,0,0,0,100.0,285,0
+2025,Validation,DraftKings,DraftKings,Sportsbook archive,T30M,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2025,Validation,DraftKings,DraftKings,Sportsbook archive,T30M,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2025,Validation,DraftKings,DraftKings,Sportsbook archive,T30M,total,285,285,0,285,0,0,0,0,100.0,285,0
+2025,Validation,DraftKings,DraftKings,Sportsbook archive,T15M,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2025,Validation,DraftKings,DraftKings,Sportsbook archive,T15M,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2025,Validation,DraftKings,DraftKings,Sportsbook archive,T15M,total,285,285,0,285,0,0,0,0,100.0,285,0
+2025,Validation,DraftKings,DraftKings,Sportsbook archive,T10M,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2025,Validation,DraftKings,DraftKings,Sportsbook archive,T10M,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2025,Validation,DraftKings,DraftKings,Sportsbook archive,T10M,total,285,285,0,285,0,0,0,0,100.0,285,0
+2025,Validation,DraftKings,DraftKings,Sportsbook archive,T5M,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2025,Validation,DraftKings,DraftKings,Sportsbook archive,T5M,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2025,Validation,DraftKings,DraftKings,Sportsbook archive,T5M,total,285,285,0,285,0,0,0,0,100.0,285,0
+2025,Validation,FanDuel,FanDuel,Sportsbook archive,T2D,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2025,Validation,FanDuel,FanDuel,Sportsbook archive,T2D,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2025,Validation,FanDuel,FanDuel,Sportsbook archive,T2D,total,285,285,0,285,0,0,0,0,100.0,285,0
+2025,Validation,FanDuel,FanDuel,Sportsbook archive,T1D,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2025,Validation,FanDuel,FanDuel,Sportsbook archive,T1D,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2025,Validation,FanDuel,FanDuel,Sportsbook archive,T1D,total,285,285,0,285,0,0,0,0,100.0,285,0
+2025,Validation,FanDuel,FanDuel,Sportsbook archive,T2H,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2025,Validation,FanDuel,FanDuel,Sportsbook archive,T2H,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2025,Validation,FanDuel,FanDuel,Sportsbook archive,T2H,total,285,285,0,285,0,0,0,0,100.0,285,0
+2025,Validation,FanDuel,FanDuel,Sportsbook archive,T1H,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2025,Validation,FanDuel,FanDuel,Sportsbook archive,T1H,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2025,Validation,FanDuel,FanDuel,Sportsbook archive,T1H,total,285,285,0,285,0,0,0,0,100.0,285,0
+2025,Validation,FanDuel,FanDuel,Sportsbook archive,T45M,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2025,Validation,FanDuel,FanDuel,Sportsbook archive,T45M,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2025,Validation,FanDuel,FanDuel,Sportsbook archive,T45M,total,285,285,0,285,0,0,0,0,100.0,285,0
+2025,Validation,FanDuel,FanDuel,Sportsbook archive,T30M,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2025,Validation,FanDuel,FanDuel,Sportsbook archive,T30M,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2025,Validation,FanDuel,FanDuel,Sportsbook archive,T30M,total,285,285,0,285,0,0,0,0,100.0,285,0
+2025,Validation,FanDuel,FanDuel,Sportsbook archive,T15M,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2025,Validation,FanDuel,FanDuel,Sportsbook archive,T15M,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2025,Validation,FanDuel,FanDuel,Sportsbook archive,T15M,total,285,285,0,285,0,0,0,0,100.0,285,0
+2025,Validation,FanDuel,FanDuel,Sportsbook archive,T10M,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2025,Validation,FanDuel,FanDuel,Sportsbook archive,T10M,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2025,Validation,FanDuel,FanDuel,Sportsbook archive,T10M,total,285,285,0,285,0,0,0,0,100.0,285,0
+2025,Validation,FanDuel,FanDuel,Sportsbook archive,T5M,winner,285,285,0,285,0,0,0,0,100.0,285,0
+2025,Validation,FanDuel,FanDuel,Sportsbook archive,T5M,spread,285,285,0,285,0,0,0,0,100.0,285,0
+2025,Validation,FanDuel,FanDuel,Sportsbook archive,T5M,total,285,285,0,285,0,0,0,0,100.0,285,0
+2025,Validation,Polymarket US,Kalshi,Kalshi selection,T2D,winner,285,285,147,135,0,3,0,0,100.0,282,3
+2025,Validation,Polymarket US,Kalshi,Kalshi selection,T2D,spread,285,285,148,136,0,0,1,0,100.0,284,1
+2025,Validation,Polymarket US,Kalshi,Kalshi selection,T2D,total,285,285,145,139,0,0,1,0,100.0,284,1
+2025,Validation,Polymarket US,Kalshi,Kalshi selection,T1D,winner,285,285,147,135,0,3,0,0,100.0,282,3
+2025,Validation,Polymarket US,Kalshi,Kalshi selection,T1D,spread,285,285,142,143,0,0,0,0,100.0,285,0
+2025,Validation,Polymarket US,Kalshi,Kalshi selection,T1D,total,285,285,148,137,0,0,0,0,100.0,285,0
+2025,Validation,Polymarket US,Kalshi,Kalshi selection,T2H,winner,285,285,282,0,0,3,0,0,100.0,282,3
+2025,Validation,Polymarket US,Kalshi,Kalshi selection,T2H,spread,285,285,230,55,0,0,0,0,100.0,285,0
+2025,Validation,Polymarket US,Kalshi,Kalshi selection,T2H,total,285,285,239,46,0,0,0,0,100.0,285,0
+2025,Validation,Polymarket US,Kalshi,Kalshi selection,T1H,winner,285,285,281,1,0,3,0,0,100.0,282,3
+2025,Validation,Polymarket US,Kalshi,Kalshi selection,T1H,spread,285,285,239,46,0,0,0,0,100.0,285,0
+2025,Validation,Polymarket US,Kalshi,Kalshi selection,T1H,total,285,285,242,43,0,0,0,0,100.0,285,0
+2025,Validation,Polymarket US,Kalshi,Kalshi selection,T45M,winner,285,285,282,0,0,3,0,0,100.0,282,3
+2025,Validation,Polymarket US,Kalshi,Kalshi selection,T45M,spread,285,285,212,73,0,0,0,0,100.0,285,0
+2025,Validation,Polymarket US,Kalshi,Kalshi selection,T45M,total,285,285,219,66,0,0,0,0,100.0,285,0
+2025,Validation,Polymarket US,Kalshi,Kalshi selection,T30M,winner,285,285,281,1,0,3,0,0,100.0,282,3
+2025,Validation,Polymarket US,Kalshi,Kalshi selection,T30M,spread,285,285,212,73,0,0,0,0,100.0,285,0
+2025,Validation,Polymarket US,Kalshi,Kalshi selection,T30M,total,285,285,214,71,0,0,0,0,100.0,285,0
+2025,Validation,Polymarket US,Kalshi,Kalshi selection,T15M,winner,285,285,282,0,0,3,0,0,100.0,282,3
+2025,Validation,Polymarket US,Kalshi,Kalshi selection,T15M,spread,285,285,235,50,0,0,0,0,100.0,285,0
+2025,Validation,Polymarket US,Kalshi,Kalshi selection,T15M,total,285,285,239,46,0,0,0,0,100.0,285,0
+2025,Validation,Polymarket US,Kalshi,Kalshi selection,T10M,winner,285,285,282,0,0,3,0,0,100.0,282,3
+2025,Validation,Polymarket US,Kalshi,Kalshi selection,T10M,spread,285,285,235,50,0,0,0,0,100.0,285,0
+2025,Validation,Polymarket US,Kalshi,Kalshi selection,T10M,total,285,285,234,51,0,0,0,0,100.0,285,0
+2025,Validation,Polymarket US,Kalshi,Kalshi selection,T5M,winner,285,285,282,0,0,3,0,0,100.0,282,3
+2025,Validation,Polymarket US,Kalshi,Kalshi selection,T5M,spread,285,285,257,28,0,0,0,0,100.0,285,0
+2025,Validation,Polymarket US,Kalshi,Kalshi selection,T5M,total,285,285,255,30,0,0,0,0,100.0,285,0
+2026,Historical replay,Kalshi,Kalshi,Kalshi archive,T2D,winner,208,208,142,66,0,0,0,0,100.0,208,0
+2026,Historical replay,Kalshi,Kalshi,Kalshi archive,T2D,spread,208,208,108,100,0,0,0,0,100.0,208,0
+2026,Historical replay,Kalshi,Kalshi,Kalshi archive,T2D,total,208,208,107,101,0,0,0,0,100.0,208,0
+2026,Historical replay,Kalshi,Kalshi,Kalshi archive,T1D,winner,208,208,159,49,0,0,0,0,100.0,208,0
+2026,Historical replay,Kalshi,Kalshi,Kalshi archive,T1D,spread,208,208,110,98,0,0,0,0,100.0,208,0
+2026,Historical replay,Kalshi,Kalshi,Kalshi archive,T1D,total,208,208,108,100,0,0,0,0,100.0,208,0
+2026,Historical replay,Kalshi,Kalshi,Kalshi archive,T2H,winner,208,208,207,1,0,0,0,0,100.0,208,0
+2026,Historical replay,Kalshi,Kalshi,Kalshi archive,T2H,spread,208,208,134,74,0,0,0,0,100.0,208,0
+2026,Historical replay,Kalshi,Kalshi,Kalshi archive,T2H,total,208,208,134,74,0,0,0,0,100.0,208,0
+2026,Historical replay,Kalshi,Kalshi,Kalshi archive,T1H,winner,208,208,208,0,0,0,0,0,100.0,208,0
+2026,Historical replay,Kalshi,Kalshi,Kalshi archive,T1H,spread,208,208,135,73,0,0,0,0,100.0,208,0
+2026,Historical replay,Kalshi,Kalshi,Kalshi archive,T1H,total,208,208,134,74,0,0,0,0,100.0,208,0
+2026,Historical replay,Kalshi,Kalshi,Kalshi archive,T45M,winner,208,208,208,0,0,0,0,0,100.0,208,0
+2026,Historical replay,Kalshi,Kalshi,Kalshi archive,T45M,spread,208,208,44,164,0,0,0,0,100.0,208,0
+2026,Historical replay,Kalshi,Kalshi,Kalshi archive,T45M,total,208,208,36,172,0,0,0,0,100.0,208,0
+2026,Historical replay,Kalshi,Kalshi,Kalshi archive,T30M,winner,208,208,208,0,0,0,0,0,100.0,208,0
+2026,Historical replay,Kalshi,Kalshi,Kalshi archive,T30M,spread,208,208,50,158,0,0,0,0,100.0,208,0
+2026,Historical replay,Kalshi,Kalshi,Kalshi archive,T30M,total,208,208,55,153,0,0,0,0,100.0,208,0
+2026,Historical replay,Kalshi,Kalshi,Kalshi archive,T15M,winner,208,208,208,0,0,0,0,0,100.0,208,0
+2026,Historical replay,Kalshi,Kalshi,Kalshi archive,T15M,spread,208,208,207,1,0,0,0,0,100.0,208,0
+2026,Historical replay,Kalshi,Kalshi,Kalshi archive,T15M,total,208,208,207,1,0,0,0,0,100.0,208,0
+2026,Historical replay,Kalshi,Kalshi,Kalshi archive,T10M,winner,208,208,29,179,0,0,0,0,100.0,208,0
+2026,Historical replay,Kalshi,Kalshi,Kalshi archive,T10M,spread,208,208,26,182,0,0,0,0,100.0,208,0
+2026,Historical replay,Kalshi,Kalshi,Kalshi archive,T10M,total,208,208,28,180,0,0,0,0,100.0,208,0
+2026,Historical replay,Kalshi,Kalshi,Kalshi archive,T5M,winner,208,208,208,0,0,0,0,0,100.0,208,0
+2026,Historical replay,Kalshi,Kalshi,Kalshi archive,T5M,spread,208,208,91,117,0,0,0,0,100.0,208,0
+2026,Historical replay,Kalshi,Kalshi,Kalshi archive,T5M,total,208,208,97,111,0,0,0,0,100.0,208,0
+2026,Historical replay,DraftKings,DraftKings,Sportsbook archive,T2D,winner,208,208,0,208,0,0,0,0,100.0,208,0
+2026,Historical replay,DraftKings,DraftKings,Sportsbook archive,T2D,spread,208,208,0,208,0,0,0,0,100.0,208,0
+2026,Historical replay,DraftKings,DraftKings,Sportsbook archive,T2D,total,208,208,0,208,0,0,0,0,100.0,208,0
+2026,Historical replay,DraftKings,DraftKings,Sportsbook archive,T1D,winner,208,208,0,208,0,0,0,0,100.0,208,0
+2026,Historical replay,DraftKings,DraftKings,Sportsbook archive,T1D,spread,208,208,0,208,0,0,0,0,100.0,208,0
+2026,Historical replay,DraftKings,DraftKings,Sportsbook archive,T1D,total,208,208,0,208,0,0,0,0,100.0,208,0
+2026,Historical replay,DraftKings,DraftKings,Sportsbook archive,T2H,winner,208,208,0,208,0,0,0,0,100.0,208,0
+2026,Historical replay,DraftKings,DraftKings,Sportsbook archive,T2H,spread,208,208,0,208,0,0,0,0,100.0,208,0
+2026,Historical replay,DraftKings,DraftKings,Sportsbook archive,T2H,total,208,208,0,208,0,0,0,0,100.0,208,0
+2026,Historical replay,DraftKings,DraftKings,Sportsbook archive,T1H,winner,208,208,0,208,0,0,0,0,100.0,208,0
+2026,Historical replay,DraftKings,DraftKings,Sportsbook archive,T1H,spread,208,208,0,208,0,0,0,0,100.0,208,0
+2026,Historical replay,DraftKings,DraftKings,Sportsbook archive,T1H,total,208,208,0,208,0,0,0,0,100.0,208,0
+2026,Historical replay,DraftKings,DraftKings,Sportsbook archive,T45M,winner,208,208,0,208,0,0,0,0,100.0,208,0
+2026,Historical replay,DraftKings,DraftKings,Sportsbook archive,T45M,spread,208,208,0,208,0,0,0,0,100.0,208,0
+2026,Historical replay,DraftKings,DraftKings,Sportsbook archive,T45M,total,208,208,0,208,0,0,0,0,100.0,208,0
+2026,Historical replay,DraftKings,DraftKings,Sportsbook archive,T30M,winner,208,208,0,208,0,0,0,0,100.0,208,0
+2026,Historical replay,DraftKings,DraftKings,Sportsbook archive,T30M,spread,208,208,0,208,0,0,0,0,100.0,208,0
+2026,Historical replay,DraftKings,DraftKings,Sportsbook archive,T30M,total,208,208,0,208,0,0,0,0,100.0,208,0
+2026,Historical replay,DraftKings,DraftKings,Sportsbook archive,T15M,winner,208,208,0,208,0,0,0,0,100.0,208,0
+2026,Historical replay,DraftKings,DraftKings,Sportsbook archive,T15M,spread,208,208,0,208,0,0,0,0,100.0,208,0
+2026,Historical replay,DraftKings,DraftKings,Sportsbook archive,T15M,total,208,208,0,208,0,0,0,0,100.0,208,0
+2026,Historical replay,DraftKings,DraftKings,Sportsbook archive,T10M,winner,208,208,0,208,0,0,0,0,100.0,208,0
+2026,Historical replay,DraftKings,DraftKings,Sportsbook archive,T10M,spread,208,208,0,208,0,0,0,0,100.0,208,0
+2026,Historical replay,DraftKings,DraftKings,Sportsbook archive,T10M,total,208,208,0,208,0,0,0,0,100.0,208,0
+2026,Historical replay,DraftKings,DraftKings,Sportsbook archive,T5M,winner,208,208,0,208,0,0,0,0,100.0,208,0
+2026,Historical replay,DraftKings,DraftKings,Sportsbook archive,T5M,spread,208,208,0,208,0,0,0,0,100.0,208,0
+2026,Historical replay,DraftKings,DraftKings,Sportsbook archive,T5M,total,208,208,0,208,0,0,0,0,100.0,208,0
+2026,Historical replay,FanDuel,FanDuel,Sportsbook archive,T2D,winner,208,208,0,208,0,0,0,0,100.0,208,0
+2026,Historical replay,FanDuel,FanDuel,Sportsbook archive,T2D,spread,208,208,0,208,0,0,0,0,100.0,208,0
+2026,Historical replay,FanDuel,FanDuel,Sportsbook archive,T2D,total,208,208,0,208,0,0,0,0,100.0,208,0
+2026,Historical replay,FanDuel,FanDuel,Sportsbook archive,T1D,winner,208,208,0,208,0,0,0,0,100.0,208,0
+2026,Historical replay,FanDuel,FanDuel,Sportsbook archive,T1D,spread,208,208,0,208,0,0,0,0,100.0,208,0
+2026,Historical replay,FanDuel,FanDuel,Sportsbook archive,T1D,total,208,208,0,208,0,0,0,0,100.0,208,0
+2026,Historical replay,FanDuel,FanDuel,Sportsbook archive,T2H,winner,208,208,0,208,0,0,0,0,100.0,208,0
+2026,Historical replay,FanDuel,FanDuel,Sportsbook archive,T2H,spread,208,208,0,208,0,0,0,0,100.0,208,0
+2026,Historical replay,FanDuel,FanDuel,Sportsbook archive,T2H,total,208,208,0,208,0,0,0,0,100.0,208,0
+2026,Historical replay,FanDuel,FanDuel,Sportsbook archive,T1H,winner,208,208,0,208,0,0,0,0,100.0,208,0
+2026,Historical replay,FanDuel,FanDuel,Sportsbook archive,T1H,spread,208,208,0,208,0,0,0,0,100.0,208,0
+2026,Historical replay,FanDuel,FanDuel,Sportsbook archive,T1H,total,208,208,0,208,0,0,0,0,100.0,208,0
+2026,Historical replay,FanDuel,FanDuel,Sportsbook archive,T45M,winner,208,208,0,208,0,0,0,0,100.0,208,0
+2026,Historical replay,FanDuel,FanDuel,Sportsbook archive,T45M,spread,208,208,0,208,0,0,0,0,100.0,208,0
+2026,Historical replay,FanDuel,FanDuel,Sportsbook archive,T45M,total,208,208,0,208,0,0,0,0,100.0,208,0
+2026,Historical replay,FanDuel,FanDuel,Sportsbook archive,T30M,winner,208,208,0,208,0,0,0,0,100.0,208,0
+2026,Historical replay,FanDuel,FanDuel,Sportsbook archive,T30M,spread,208,208,0,208,0,0,0,0,100.0,208,0
+2026,Historical replay,FanDuel,FanDuel,Sportsbook archive,T30M,total,208,208,0,208,0,0,0,0,100.0,208,0
+2026,Historical replay,FanDuel,FanDuel,Sportsbook archive,T15M,winner,208,208,0,208,0,0,0,0,100.0,208,0
+2026,Historical replay,FanDuel,FanDuel,Sportsbook archive,T15M,spread,208,208,0,208,0,0,0,0,100.0,208,0
+2026,Historical replay,FanDuel,FanDuel,Sportsbook archive,T15M,total,208,208,0,208,0,0,0,0,100.0,208,0
+2026,Historical replay,FanDuel,FanDuel,Sportsbook archive,T10M,winner,208,208,0,208,0,0,0,0,100.0,208,0
+2026,Historical replay,FanDuel,FanDuel,Sportsbook archive,T10M,spread,208,208,0,208,0,0,0,0,100.0,208,0
+2026,Historical replay,FanDuel,FanDuel,Sportsbook archive,T10M,total,208,208,0,208,0,0,0,0,100.0,208,0
+2026,Historical replay,FanDuel,FanDuel,Sportsbook archive,T5M,winner,208,208,0,208,0,0,0,0,100.0,208,0
+2026,Historical replay,FanDuel,FanDuel,Sportsbook archive,T5M,spread,208,208,0,208,0,0,0,0,100.0,208,0
+2026,Historical replay,FanDuel,FanDuel,Sportsbook archive,T5M,total,208,208,0,208,0,0,0,0,100.0,208,0
+2026,Historical replay,Polymarket US,Polymarket US,US historical display only,T2D,winner,208,208,208,0,0,0,0,0,100.0,208,0
+2026,Historical replay,Polymarket US,Polymarket US,US historical display only,T2D,spread,208,208,208,0,0,0,0,0,100.0,208,0
+2026,Historical replay,Polymarket US,Polymarket US,US historical display only,T2D,total,208,208,208,0,0,0,0,0,100.0,208,0
+2026,Historical replay,Polymarket US,Polymarket US,US historical display only,T1D,winner,208,208,208,0,0,0,0,0,100.0,208,0
+2026,Historical replay,Polymarket US,Polymarket US,US historical display only,T1D,spread,208,208,208,0,0,0,0,0,100.0,208,0
+2026,Historical replay,Polymarket US,Polymarket US,US historical display only,T1D,total,208,208,208,0,0,0,0,0,100.0,208,0
+2026,Historical replay,Polymarket US,Polymarket US,US historical display only,T2H,winner,208,208,207,1,0,0,0,0,100.0,208,0
+2026,Historical replay,Polymarket US,Polymarket US,US historical display only,T2H,spread,208,208,208,0,0,0,0,0,100.0,208,0
+2026,Historical replay,Polymarket US,Polymarket US,US historical display only,T2H,total,208,208,207,1,0,0,0,0,100.0,208,0
+2026,Historical replay,Polymarket US,Polymarket US,US historical display only,T1H,winner,208,208,208,0,0,0,0,0,100.0,208,0
+2026,Historical replay,Polymarket US,Polymarket US,US historical display only,T1H,spread,208,208,208,0,0,0,0,0,100.0,208,0
+2026,Historical replay,Polymarket US,Polymarket US,US historical display only,T1H,total,208,208,208,0,0,0,0,0,100.0,208,0
+2026,Historical replay,Polymarket US,Polymarket US,US historical display only,T45M,winner,208,208,208,0,0,0,0,0,100.0,208,0
+2026,Historical replay,Polymarket US,Polymarket US,US historical display only,T45M,spread,208,208,208,0,0,0,0,0,100.0,208,0
+2026,Historical replay,Polymarket US,Polymarket US,US historical display only,T45M,total,208,208,208,0,0,0,0,0,100.0,208,0
+2026,Historical replay,Polymarket US,Polymarket US,US historical display only,T30M,winner,208,208,208,0,0,0,0,0,100.0,208,0
+2026,Historical replay,Polymarket US,Polymarket US,US historical display only,T30M,spread,208,208,208,0,0,0,0,0,100.0,208,0
+2026,Historical replay,Polymarket US,Polymarket US,US historical display only,T30M,total,208,208,208,0,0,0,0,0,100.0,208,0
+2026,Historical replay,Polymarket US,Polymarket US,US historical display only,T15M,winner,208,208,208,0,0,0,0,0,100.0,208,0
+2026,Historical replay,Polymarket US,Polymarket US,US historical display only,T15M,spread,208,208,208,0,0,0,0,0,100.0,208,0
+2026,Historical replay,Polymarket US,Polymarket US,US historical display only,T15M,total,208,208,208,0,0,0,0,0,100.0,208,0
+2026,Historical replay,Polymarket US,Polymarket US,US historical display only,T10M,winner,208,208,208,0,0,0,0,0,100.0,208,0
+2026,Historical replay,Polymarket US,Polymarket US,US historical display only,T10M,spread,208,208,208,0,0,0,0,0,100.0,208,0
+2026,Historical replay,Polymarket US,Polymarket US,US historical display only,T10M,total,208,208,208,0,0,0,0,0,100.0,208,0
+2026,Historical replay,Polymarket US,Polymarket US,US historical display only,T5M,winner,208,208,208,0,0,0,0,0,100.0,208,0
+2026,Historical replay,Polymarket US,Polymarket US,US historical display only,T5M,spread,208,208,208,0,0,0,0,0,100.0,208,0
+2026,Historical replay,Polymarket US,Polymarket US,US historical display only,T5M,total,208,208,208,0,0,0,0,0,100.0,208,0

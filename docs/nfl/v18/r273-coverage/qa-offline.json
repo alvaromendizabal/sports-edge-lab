@@ -1,0 +1,495 @@
+{
+  "audit": {
+    "routes": 1959,
+    "slates": 240,
+    "results": 108,
+    "results_slots": 540,
+    "cells": 1728,
+    "questions": 1728,
+    "latest": 192,
+    "actuals": 1716,
+    "replays": 12,
+    "picks": 8640,
+    "missingLedger": 0,
+    "missingFeatures": 0,
+    "missingQuote": 0,
+    "agree": 770,
+    "split": 958,
+    "complete": 1728,
+    "venue": {
+      "kalshi": {
+        "latest": 48,
+        "latest5": 48,
+        "earlies": 429,
+        "replays": 3,
+        "picks": 2160,
+        "full": 432,
+        "missing": 0
+      },
+      "polymarket_us": {
+        "latest": 48,
+        "latest5": 48,
+        "earlies": 429,
+        "replays": 3,
+        "picks": 2160,
+        "full": 432,
+        "missing": 0
+      },
+      "draftkings": {
+        "latest": 48,
+        "latest5": 48,
+        "earlies": 429,
+        "replays": 3,
+        "picks": 2160,
+        "full": 432,
+        "missing": 0
+      },
+      "fanduel": {
+        "latest": 48,
+        "latest5": 48,
+        "earlies": 429,
+        "replays": 3,
+        "picks": 2160,
+        "full": 432,
+        "missing": 0
+      }
+    },
+    "allLines": 1920,
+    "current": 1920,
+    "currentResults": 108
+  },
+  "examples": {
+    "winner|latest": [
+      "No LAC",
+      5,
+      [
+        [
+          "Logistic regression",
+          "No LAC",
+          148,
+          "T5M"
+        ],
+        [
+          "ARDRegression",
+          "No LAC",
+          147,
+          "T1H"
+        ],
+        [
+          "Archived model",
+          "No LAC",
+          147,
+          "T5M"
+        ],
+        [
+          "Logistic regression",
+          "No LAC",
+          147,
+          "T5M"
+        ],
+        [
+          "Ridge",
+          "No LAC",
+          146,
+          "T15M"
+        ]
+      ]
+    ],
+    "spread|latest": [
+      "SF -10.5",
+      4,
+      [
+        [
+          "LightGBM",
+          "SF -10.5",
+          130,
+          "T30M"
+        ],
+        [
+          "LogisticRegression",
+          "SF -10.5",
+          129,
+          "T1D"
+        ],
+        [
+          "LightGBM",
+          "LAC +10.5",
+          128,
+          "T1D"
+        ],
+        [
+          "XGBoost",
+          "SF -10.5",
+          127,
+          "T1D"
+        ],
+        [
+          "ExtraTreesRegressor",
+          "SF -10.5",
+          127,
+          "T1D"
+        ]
+      ]
+    ],
+    "total|latest": [
+      "Over 49.5",
+      5,
+      [
+        [
+          "Ridge score model · reversed",
+          "Over 49.5",
+          136,
+          "T5M"
+        ],
+        [
+          "Extra trees score model · reversed",
+          "Over 49.5",
+          136,
+          "T15M"
+        ],
+        [
+          "Random forest score model · reversed",
+          "Over 49.5",
+          135,
+          "T5M"
+        ],
+        [
+          "Extra trees score model · reversed",
+          "Over 49.5",
+          135,
+          "T10M"
+        ],
+        [
+          "Extra trees score model · reversed",
+          "Over 49.5",
+          135,
+          "T30M"
+        ]
+      ]
+    ],
+    "winner|T2D": [
+      "No LAC",
+      5,
+      [
+        [
+          "QuantileRegressor",
+          "No LAC",
+          142,
+          "T2D"
+        ],
+        [
+          "ExtraTreesRegressor",
+          "No LAC",
+          142,
+          "T2D"
+        ],
+        [
+          "ElasticNet",
+          "No LAC",
+          142,
+          "T2D"
+        ],
+        [
+          "ElasticNet",
+          "No LAC",
+          141,
+          "T2D"
+        ],
+        [
+          "Ridge",
+          "No LAC",
+          141,
+          "T2D"
+        ]
+      ]
+    ],
+    "spread|T2D": [
+      "SF -10.5",
+      3,
+      [
+        [
+          "Ridge",
+          "LAC +10.5",
+          131,
+          "T2D"
+        ],
+        [
+          "LogisticRegression",
+          "SF -10.5",
+          128,
+          "T2D"
+        ],
+        [
+          "LogisticRegression",
+          "SF -10.5",
+          127,
+          "T2D"
+        ],
+        [
+          "ElasticNet",
+          "LAC +10.5",
+          125,
+          "T2D"
+        ],
+        [
+          "ElasticNet",
+          "SF -10.5",
+          124,
+          "T2D"
+        ]
+      ]
+    ],
+    "total|T2D": [
+      "Over 49.5",
+      4,
+      [
+        [
+          "Archived model",
+          "Over 49.5",
+          126,
+          "T2D"
+        ],
+        [
+          "LogisticRegression",
+          "Over 49.5",
+          115,
+          "T2D"
+        ],
+        [
+          "GaussianNB",
+          "Over 49.5",
+          115,
+          "T2D"
+        ],
+        [
+          "BernoulliNB",
+          "Under 49.5",
+          113,
+          "T2D"
+        ],
+        [
+          "HuberRegressor",
+          "Over 49.5",
+          110,
+          "T2D"
+        ]
+      ]
+    ],
+    "winner|T1D": [
+      "No LAC",
+      5,
+      [
+        [
+          "HistGradientBoostingRegressor",
+          "No LAC",
+          143,
+          "T1D"
+        ],
+        [
+          "Ridge",
+          "No LAC",
+          142,
+          "T1D"
+        ],
+        [
+          "QuantileRegressor",
+          "No LAC",
+          141,
+          "T1D"
+        ],
+        [
+          "Ridge",
+          "No LAC",
+          140,
+          "T1D"
+        ],
+        [
+          "QuantileRegressor",
+          "No LAC",
+          140,
+          "T1D"
+        ]
+      ]
+    ],
+    "spread|T1D": [
+      "SF -10.5",
+      4,
+      [
+        [
+          "LogisticRegression",
+          "SF -10.5",
+          129,
+          "T1D"
+        ],
+        [
+          "LightGBM",
+          "LAC +10.5",
+          128,
+          "T1D"
+        ],
+        [
+          "XGBoost",
+          "SF -10.5",
+          127,
+          "T1D"
+        ],
+        [
+          "ExtraTreesRegressor",
+          "SF -10.5",
+          127,
+          "T1D"
+        ],
+        [
+          "Ridge",
+          "SF -10.5",
+          127,
+          "T1D"
+        ]
+      ]
+    ],
+    "total|T1D": [
+      "Over 49.5",
+      3,
+      [
+        [
+          "Histogram gradient boosting score model · reversed",
+          "Over 49.5",
+          130,
+          "T1D"
+        ],
+        [
+          "Histogram gradient boosting score model · reversed",
+          "Under 49.5",
+          128,
+          "T1D"
+        ],
+        [
+          "Histogram gradient boosting score model · reversed",
+          "Over 49.5",
+          127,
+          "T1D"
+        ],
+        [
+          "Ridge",
+          "Under 49.5",
+          120,
+          "T1D"
+        ],
+        [
+          "ElasticNet",
+          "Over 49.5",
+          117,
+          "T1D"
+        ]
+      ]
+    ],
+    "winner|T5M": [
+      "No LAC",
+      5,
+      [
+        [
+          "Logistic regression",
+          "No LAC",
+          148,
+          "T5M"
+        ],
+        [
+          "Logistic regression",
+          "No LAC",
+          147,
+          "T5M"
+        ],
+        [
+          "Archived model",
+          "No LAC",
+          147,
+          "T5M"
+        ],
+        [
+          "Archived model",
+          "No LAC",
+          146,
+          "T5M"
+        ],
+        [
+          "BernoulliNB",
+          "No LAC",
+          144,
+          "T5M"
+        ]
+      ]
+    ],
+    "spread|T5M": [
+      "LAC +10.5",
+      3,
+      [
+        [
+          "LogisticRegression",
+          "LAC +10.5",
+          118,
+          "T5M"
+        ],
+        [
+          "LogisticRegression",
+          "LAC +10.5",
+          117,
+          "T5M"
+        ],
+        [
+          "Ridge",
+          "LAC +10.5",
+          117,
+          "T5M"
+        ],
+        [
+          "LogisticRegression",
+          "SF -10.5",
+          117,
+          "T5M"
+        ],
+        [
+          "Logistic regression",
+          "SF -10.5",
+          116,
+          "T5M"
+        ]
+      ]
+    ],
+    "total|T5M": [
+      "Over 49.5",
+      5,
+      [
+        [
+          "Ridge score model · reversed",
+          "Over 49.5",
+          136,
+          "T5M"
+        ],
+        [
+          "Random forest score model · reversed",
+          "Over 49.5",
+          135,
+          "T5M"
+        ],
+        [
+          "Extra trees score model · reversed",
+          "Over 49.5",
+          134,
+          "T5M"
+        ],
+        [
+          "Extra trees score model · reversed",
+          "Over 49.5",
+          134,
+          "T5M"
+        ],
+        [
+          "Extra trees score model · reversed",
+          "Over 49.5",
+          133,
+          "T5M"
+        ]
+      ]
+    ]
+  }
+}

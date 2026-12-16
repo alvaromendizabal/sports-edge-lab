@@ -1,0 +1,109 @@
+Training recipe,Market,Cutoff,Planned configurations,Configurations touching at least one missing source,Missing price pairs,Games with any missing source,Games without either required source at this cutoff,Source coverage only
+Both books,spread,T10M,6045,6045,2,2,0,1408
+Both books,spread,T15M,6043,6043,2,2,0,1408
+Both books,spread,T1D,5956,5956,2,2,0,1408
+Both books,spread,T1H,6043,6043,2,2,0,1408
+Both books,spread,T2D,5946,5946,4,3,1,1407
+Both books,spread,T2H,5962,5962,2,2,0,1408
+Both books,spread,T30M,6051,6051,2,2,0,1408
+Both books,spread,T45M,6046,6046,2,2,0,1408
+Both books,spread,T5M,6050,6050,2,2,0,1408
+Both books,total,T10M,6046,0,0,0,0,1408
+Both books,total,T15M,6045,0,0,0,0,1408
+Both books,total,T1D,5957,0,0,0,0,1408
+Both books,total,T1H,6045,0,0,0,0,1408
+Both books,total,T2D,5947,5947,4,3,1,1407
+Both books,total,T2H,5960,0,0,0,0,1408
+Both books,total,T30M,6048,0,0,0,0,1408
+Both books,total,T45M,6046,0,0,0,0,1408
+Both books,total,T5M,6049,0,0,0,0,1408
+Both books,winner,T10M,5351,5351,2,2,0,1408
+Both books,winner,T15M,5354,5354,2,2,0,1408
+Both books,winner,T1D,5262,5262,2,2,0,1408
+Both books,winner,T1H,5353,5353,2,2,0,1408
+Both books,winner,T2D,5257,5257,4,3,1,1407
+Both books,winner,T2H,5261,5261,2,2,0,1408
+Both books,winner,T30M,5351,5351,2,2,0,1408
+Both books,winner,T45M,5351,5351,2,2,0,1408
+Both books,winner,T5M,5351,5351,2,2,0,1408
+DraftKings,spread,T10M,54739,0,0,0,0,1408
+DraftKings,spread,T15M,56826,0,0,0,0,1408
+DraftKings,spread,T1D,55559,0,0,0,0,1408
+DraftKings,spread,T1H,53809,0,0,0,0,1408
+DraftKings,spread,T2D,54339,54339,1,1,1,1407
+DraftKings,spread,T2H,54539,0,0,0,0,1408
+DraftKings,spread,T30M,54744,0,0,0,0,1408
+DraftKings,spread,T45M,55763,0,0,0,0,1408
+DraftKings,spread,T5M,53820,0,0,0,0,1408
+DraftKings,total,T10M,54843,0,0,0,0,1408
+DraftKings,total,T15M,54867,0,0,0,0,1408
+DraftKings,total,T1D,55479,0,0,0,0,1408
+DraftKings,total,T1H,55769,0,0,0,0,1408
+DraftKings,total,T2D,53224,53224,1,1,1,1407
+DraftKings,total,T2H,54444,0,0,0,0,1408
+DraftKings,total,T30M,53802,0,0,0,0,1408
+DraftKings,total,T45M,54826,0,0,0,0,1408
+DraftKings,total,T5M,55859,0,0,0,0,1408
+DraftKings,winner,T10M,54142,0,0,0,0,1408
+DraftKings,winner,T15M,53129,0,0,0,0,1408
+DraftKings,winner,T1D,53858,0,0,0,0,1408
+DraftKings,winner,T1H,54136,0,0,0,0,1408
+DraftKings,winner,T2D,53618,53618,1,1,1,1407
+DraftKings,winner,T2H,53854,0,0,0,0,1408
+DraftKings,winner,T30M,54136,0,0,0,0,1408
+DraftKings,winner,T45M,55164,0,0,0,0,1408
+DraftKings,winner,T5M,54054,0,0,0,0,1408
+FanDuel,spread,T10M,47738,47738,2,2,2,1406
+FanDuel,spread,T15M,49780,49780,2,2,2,1406
+FanDuel,spread,T1D,48477,48477,2,2,2,1406
+FanDuel,spread,T1H,46709,46709,2,2,2,1406
+FanDuel,spread,T2D,47239,47239,3,3,3,1405
+FanDuel,spread,T2H,47441,47441,2,2,2,1406
+FanDuel,spread,T30M,47734,47734,2,2,2,1406
+FanDuel,spread,T45M,48760,48760,2,2,2,1406
+FanDuel,spread,T5M,46723,46723,2,2,2,1406
+FanDuel,total,T10M,47746,0,0,0,0,1408
+FanDuel,total,T15M,47747,0,0,0,0,1408
+FanDuel,total,T1D,48461,0,0,0,0,1408
+FanDuel,total,T1H,48758,0,0,0,0,1408
+FanDuel,total,T2D,46221,46221,3,3,3,1405
+FanDuel,total,T2H,47438,0,0,0,0,1408
+FanDuel,total,T30M,46709,0,0,0,0,1408
+FanDuel,total,T45M,47730,0,0,0,0,1408
+FanDuel,total,T5M,48766,0,0,0,0,1408
+FanDuel,winner,T10M,47038,47038,2,2,2,1406
+FanDuel,winner,T15M,46019,46019,2,2,2,1406
+FanDuel,winner,T1D,46756,46756,2,2,2,1406
+FanDuel,winner,T1H,47054,47054,2,2,2,1406
+FanDuel,winner,T2D,46531,46531,3,3,3,1405
+FanDuel,winner,T2H,46758,46758,2,2,2,1406
+FanDuel,winner,T30M,47041,47041,2,2,2,1406
+FanDuel,winner,T45M,48063,48063,2,2,2,1406
+FanDuel,winner,T5M,47041,47041,2,2,2,1406
+Game-weighted books,spread,T10M,118,118,2,2,0,1408
+Game-weighted books,spread,T15M,118,118,2,2,0,1408
+Game-weighted books,spread,T1D,118,118,2,2,0,1408
+Game-weighted books,spread,T1H,118,118,2,2,0,1408
+Game-weighted books,spread,T2D,118,118,4,3,1,1407
+Game-weighted books,spread,T2H,118,118,2,2,0,1408
+Game-weighted books,spread,T30M,118,118,2,2,0,1408
+Game-weighted books,spread,T45M,118,118,2,2,0,1408
+Game-weighted books,spread,T5M,118,118,2,2,0,1408
+Game-weighted books,total,T10M,118,0,0,0,0,1408
+Game-weighted books,total,T15M,118,0,0,0,0,1408
+Game-weighted books,total,T1D,118,0,0,0,0,1408
+Game-weighted books,total,T1H,118,0,0,0,0,1408
+Game-weighted books,total,T2D,118,118,4,3,1,1407
+Game-weighted books,total,T2H,118,0,0,0,0,1408
+Game-weighted books,total,T30M,118,0,0,0,0,1408
+Game-weighted books,total,T45M,118,0,0,0,0,1408
+Game-weighted books,total,T5M,118,0,0,0,0,1408
+Game-weighted books,winner,T10M,118,118,2,2,0,1408
+Game-weighted books,winner,T15M,118,118,2,2,0,1408
+Game-weighted books,winner,T1D,118,118,2,2,0,1408
+Game-weighted books,winner,T1H,118,118,2,2,0,1408
+Game-weighted books,winner,T2D,118,118,4,3,1,1407
+Game-weighted books,winner,T2H,118,118,2,2,0,1408
+Game-weighted books,winner,T30M,118,118,2,2,0,1408
+Game-weighted books,winner,T45M,118,118,2,2,0,1408
+Game-weighted books,winner,T5M,118,118,2,2,0,1408
