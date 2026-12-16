@@ -1,5 +1,11 @@
 # NFL · Janus Forecast V18
 
+[Week 15 previews](https://nfl.janusforecast.com/#tab=week15&source=kalshi&cutoff=T1D&w15set=r265) · [One-day picks](r265-results/NFL-Week15-R265-One-Day.csv) · [R265 results](r265-results/) · [All 120 panels](r265-results/R265-panels.csv) · [Changes since R264](r265-results/R264-R265-comparison.csv)
+
+R265 completed 1,121,188 configurations with zero reported fit failures. The 208-final replay shows 100 individual models per panel, a fixed 2025 top five and 27 All-Pro combinations. The R265 Week 15 reserve uses 96 of 192 weekly fields for 6,180 unsigned previews. It uses 2021 team profiles and 0 of 45 timed fields. Only 15 of 420 reserve roles also made the corresponding original 2025 top five. Current injuries, recent form and weather remain unavailable. The R264, R263 and R262 reserves remain selectable. Score previews stay separate. No verified forward grades have been recorded.
+
+## R264 and prior editions
+
 [Week 15 previews](https://nfl.janusforecast.com/#tab=week15&source=kalshi&cutoff=T1D&w15set=r264) · [One-day picks](r264-results/NFL-Week15-R264-One-Day.csv) · [R264 results](r264-results/) · [All 120 panels](r264-results/R264-panels.csv) · [Changes since R263](r264-results/R263-R264-comparison.csv)
 
 R264 completed 1,095,855 configurations with zero reported fit failures. The 208-final replay shows 100 individual models per panel, a fixed 2025 top five and 24 All-Pro combinations. The R264, R263 and R262 Week 15 reserves each include 6,180 unsigned previews using 57 of 192 weekly fields, with no live injury or weather observations. Score previews stay separate. No verified forward grades have been recorded.
