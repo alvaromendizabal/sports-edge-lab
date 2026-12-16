@@ -1,6 +1,6 @@
 # NFL price coverage by season
 
-**December 16, 2026 · Modeling stopped.** The archive covers 135,080 of 228,120 historical slots. Of those, 30,229 match the requested second and 104,851 have approximate times. Every season includes the playoffs through its last completed game. There are 1,408 training finals, 285 validation finals including 13 playoff games, and 208 test finals including Pittsburgh at Jacksonville. The canceled Buffalo at Cincinnati game leaves 284 finals in 2022.
+**December 16, 2026 · Modeling stopped.** The archive covers 135,090 of 228,120 historical slots. Of those, 30,229 match the requested second and 104,851 have approximate times. The remaining ten included slots have an inferred venue and unknown time. Every season includes the playoffs through its last completed game. There are 1,408 training finals, 285 validation finals including 13 playoff games, and 208 test finals including Pittsburgh at Jacksonville. The canceled Buffalo at Cincinnati game leaves 284 finals in 2022.
 
 [Week 15 game desk](https://nfl.janusforecast.com/) · [Market and cutoff counts](all-cutoffs.csv) · [Original R271 results](README.md)
 
@@ -8,7 +8,7 @@ One slot means one game, one venue, one market and one cutoff. The three markets
 
 ## What changed in the 2020 and 2021 sportsbook review
 
-The two books cover 33,230 of 33,240 questions across those seasons. The archive originally lacked 46. Six revised-schedule slots and 30 explicitly attributed report slots are now included as approximate. The ten Bengals–Raiders winner slots remain open because the Las Vegas price could not be attributed to FanDuel.
+The two books cover 33,240 of 33,240 questions across those seasons. The archive originally lacked 46. Six revised-schedule slots and 30 explicitly attributed report slots are now included as approximate. The ten Bengals–Raiders winner slots are included only in the expanded count. They have no verified FanDuel pair or paired timestamp.
 
 - **Buffalo at Tennessee, October 2020.** The [NFL moved this game](https://www.tennesseetitans.com/news/titans-bills-rescheduled-for-tuesday-at-nissan-stadium) from Sunday to Tuesday. Both books have all three markets on the Tuesday schedule. The October 6 five-day deadline keeps its original time. For historical comparison only, the closest verified pairs recovered on the new clock were October 12 at 13:55 UTC for DraftKings and 14:45 UTC for FanDuel. This also brings six two-day comparisons closer to the deadline. The [October 4 FanDuel opening spread](https://www.sportsbettingdime.com/news/nfl/nfl-week-5-opening-lines-spreads/) has no publication hour and the page was subsequently edited. It remains a separate reference.
 - **Miami at the New York Jets.** [Sports Betting Dime](https://www.sportsbettingdime.com/news/nfl/week-11-odds-opening-lines-spreads-all-games/) reported both FanDuel moneyline and spread payouts at 23:23 UTC on November 14, 2021. [Jets X-Factor](https://jetsxfactor.com/2021/11/21/ny-jets-vs-miami-dolphins-week-10-preview-joe-flacco/) reported both pairs at 12:00 UTC on November 21. The closer publication supplies each approximate comparison. Publication time is distinct from a sportsbook update.
@@ -49,7 +49,7 @@ The preferred windows are ±48 hours for five days, ±6 hours for two days and o
 | 2022 | Polymarket US | 8,520 | 0 | 0 | 0 | 8,520 | 0 |
 | 2021 | Kalshi | 8,550 | 0 | 0 | 0 | 8,550 | 0 |
 | 2021 | DraftKings | 8,550 | 3,624 | 4,926 | 0 | 0 | 8,515 |
-| 2021 | FanDuel | 8,550 | 3,214 | 5,326 | 0 | 10 | 8,413 |
+| 2021 | FanDuel | 8,550 | 3,214 | 5,326 | 10 | 0 | 8,413 |
 | 2021 | Polymarket US | 8,550 | 0 | 0 | 0 | 8,550 | 0 |
 | 2020 | Kalshi | 8,070 | 0 | 0 | 0 | 8,070 | 0 |
 | 2020 | DraftKings | 8,070 | 3,323 | 4,747 | 0 | 0 | 7,987 |
@@ -84,7 +84,7 @@ The denominator applies separately to each cutoff. Each number counts game and m
 | 2022 | Polymarket US | 852 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 2021 | Kalshi | 855 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 2021 | DraftKings | 855 | 855 | 855 | 855 | 855 | 855 | 855 | 855 | 855 | 855 | 855 |
-| 2021 | FanDuel | 855 | 854 | 854 | 854 | 854 | 854 | 854 | 854 | 854 | 854 | 854 |
+| 2021 | FanDuel | 855 | 855 | 855 | 855 | 855 | 855 | 855 | 855 | 855 | 855 | 855 |
 | 2021 | Polymarket US | 855 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 2020 | Kalshi | 807 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 2020 | DraftKings | 807 | 807 | 807 | 807 | 807 | 807 | 807 | 807 | 807 | 807 | 807 |
@@ -189,7 +189,7 @@ The denominator applies separately to each cutoff. Each number counts game and m
 | 2022 | Polymarket US | 852 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 2021 | Kalshi | 855 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 2021 | DraftKings | 855 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 2021 | FanDuel | 855 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 2021 | FanDuel | 855 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
 | 2021 | Polymarket US | 855 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 2020 | Kalshi | 807 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 2020 | DraftKings | 807 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -224,7 +224,7 @@ The denominator applies separately to each cutoff. Each number counts game and m
 | 2022 | Polymarket US | 852 | 852 | 852 | 852 | 852 | 852 | 852 | 852 | 852 | 852 | 852 |
 | 2021 | Kalshi | 855 | 855 | 855 | 855 | 855 | 855 | 855 | 855 | 855 | 855 | 855 |
 | 2021 | DraftKings | 855 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 2021 | FanDuel | 855 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
+| 2021 | FanDuel | 855 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 2021 | Polymarket US | 855 | 855 | 855 | 855 | 855 | 855 | 855 | 855 | 855 | 855 | 855 |
 | 2020 | Kalshi | 807 | 807 | 807 | 807 | 807 | 807 | 807 | 807 | 807 | 807 | 807 |
 | 2020 | DraftKings | 807 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
