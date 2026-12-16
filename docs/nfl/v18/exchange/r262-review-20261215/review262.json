@@ -1,0 +1,191 @@
+{
+  "schema": "nfl.v18.exchange.review.1",
+  "edition": "R262",
+  "project": "nfl",
+  "review_utc": "2026-12-16T02:32:39Z",
+  "repository": "alvaromendizabal/sports-edge-lab",
+  "reviewed_commit": "34b887465bf7dab6d1920e8369df984ccc12c018",
+  "catalog_sources_commit": "1ade55c80fa9385e686a47d47a835be13b3f9e35",
+  "catalog_sha256": "0b70e2896fa44e8df29a16712a75004977b6aa719839f58ba15c59eebb8127d3",
+  "legacy_ledger_sha256": "c915247a06dbb2d6aff8aefd7273a1cdbfb7cd0c34c8c787c8da825685785869",
+  "legacy_records": 266,
+  "catalog_trials": 10,
+  "projects": {
+    "nfl": {
+      "reports": {
+        "docs/nfl/v18/r260-results/README.md": "9de58c9b687daa75b12feb1d476b5350d63d318342f75f61297614da5176e1d3",
+        "docs/nfl/v18/r260-results/rank-stability.csv": "7d4174b5ce1d56a9ed20ed0d7230cbda6a7ea3bffcf9936481619e957752cc5e",
+        "docs/nfl/v18/r259-results/legacy-cutoff-leaders.csv": "7f049d904ead9392bb2c3d9d4ed39495e9a65c8b4ad6b86c79ae103688c05c39"
+      },
+      "catalog_sources": {
+        "docs/nfl/v17/r248-repriced.md": "454ad1606f0ad45ce3b56193993bda772225e955a54b87373c16207670735f45",
+        "docs/nfl/v17/round-248.md": "7d53029e303b233d471bb0dfd48327880491c7df020d4a83e1532e216352df1e"
+      },
+      "index": "verified",
+      "finding": "R260 replay leaders started in the validation top five in 3/40 winner, 3/40 spread and 1/40 total panels. R261 launch alone provides no result.",
+      "index_sha256": "0046dce658eb6a7e44f8be6443504222687e0aa5fea2d6a8b02758e9e9798da9",
+      "events_sha256": {
+        "r254-review-20261214/events.csv": "63bec078dea75bd9dad8a1bf3e1b18d3feb6f587b5620358fb7c2129565a2cb2"
+      },
+      "verified_events": 8,
+      "last_event": "X18-NFL-02-R254-REVIEW-POINT"
+    },
+    "fbs": {
+      "reports": {
+        "docs/fbs/v17/README.md": "6ca2e895bff460f3c2d64fbaeda1b8e860c9950b07e34586004b46e67eec9223"
+      },
+      "catalog_sources": {
+        "docs/fbs/v16/research/2026-12-11-v193-review-3798a92322f6/README.md": "fdff3c5a2b517c6e4672f24bad745588b7fd011da08902f492b4d2e498e307f5",
+        "docs/fbs/v17/status/v194-recovery-20261212.json": "a38c86c5f790935c056c233a4f8a2e71c1185ca7e9f18df84c4fd6db98d18cdf"
+      },
+      "index": "pending",
+      "finding": "V193 preserved original policies. V194 restored 257 cold starts across 1853 fixtures without a multiplicity-adjusted gain. Separate coverage and accuracy."
+    },
+    "nba": {
+      "reports": {
+        "docs/nba/v18/README.md": "1c1ede4546e78aa316e827bb781546cb8abda2e0bc6b2ee76664e9d64c835d6c",
+        "docs/nba/v18/exchange/r2-review-20261215/README.md": "1a8a3bc663f61e2dfabfc51376e9d216087e79d48f535bc57978c828c9f9d4d6"
+      },
+      "catalog_sources": {
+        "docs/nba/v17/data.json.gz": "ca10ac44caa42bdedb2274fa15c995ababbaab4c0eebca31a688ea66735310de"
+      },
+      "index": "verified",
+      "finding": "R1 five-minute Kalshi validation reached 653/1230 spreads and 677/1241 totals. R2 retained the negative neighbor study, 591/1154 versus pooled 604, placebo 596 and market 611. Native training totals at one hour were unavailable.",
+      "index_sha256": "7c44bad78e46c35df6eca787b708c0f489dad0315f823d6c0432406dd17879b0",
+      "events_sha256": {
+        "r1-review-20261214/events.csv": "d21b6f4b822da91f8217c461edf60559389421cbfa6a96bccd2986b9c93e518a",
+        "r2-review-20261215/events.csv": "297b769f472c93dfd9f8e6303179195aecb8725e11bf491fcd70ebefaf30fc0c"
+      },
+      "verified_events": 6,
+      "last_event": "X18-NBA-02-R2-EVIDENCE-REVIEW"
+    },
+    "ncaam": {
+      "reports": {
+        "docs/ncaa/v16/dashboard/edition.json": "dccb0cab13b93f872fc79743341c8a1989e268ee3592567c253172cec70ff63c"
+      },
+      "catalog_sources": {
+        "docs/ncaa/v15/research/2026-12-08-reviewed-225-transfer/README.md": "ba07d31f23ede2ddd077ee35711b43c113963af3b5f5ac1ff263cbf5b70dde1c"
+      },
+      "index": "pending",
+      "finding": "Transfer 225 inverse probability reached 882/1605 versus incumbent 900. Only five direct calls and none on exact quotes. Retain the ordinary direction as a control. V16 shared edition has 6091 men\u2019s fixtures."
+    },
+    "ncaaw": {
+      "reports": {
+        "docs/ncaaw/v17/manifest.json": "31ecc957f549007d40dd0a62239c8f6ce0de15d53bba33bbebf7da4f1ce973cc"
+      },
+      "catalog_sources": {
+        "docs/ncaaw/v17/manifest.json": "31ecc957f549007d40dd0a62239c8f6ce0de15d53bba33bbebf7da4f1ce973cc"
+      },
+      "index": "pending",
+      "finding": "R003 native one-hour total W-5B6940CC scored 209/363 versus 187. Spread W-9A58A737 used 165 fallbacks among 225 grades. Both were selection-exposed."
+    }
+  },
+  "incoming": [
+    {
+      "target_trial_id": "X18-NFL-01",
+      "origin": "nba",
+      "disposition": "negative",
+      "decision": "reuse prior review only",
+      "source_event": "X18-NFL-01-R254-REVIEW-MARKET",
+      "method": "NFL margin recalibration",
+      "venue": "kalshi",
+      "market": "spread",
+      "cutoff": "T1H",
+      "season": 2025,
+      "graded": 251,
+      "direct": 251,
+      "fallback": 0,
+      "missing": 34,
+      "correct": 133,
+      "market_correct": 150,
+      "candidate_only": 42,
+      "market_only": 59,
+      "r254_correct": 157,
+      "control": "499 weekly permutations. Corrected tail 0.386. No nomination.",
+      "limitation": "Weekly proxy lines lacked paired training payouts. A new price-aware transfer needs a separate sealed trial."
+    },
+    {
+      "target_trial_id": "X18-NFL-02",
+      "origin": "ncaam",
+      "disposition": "negative",
+      "decision": "reuse prior review only",
+      "source_event": "X18-NFL-02-R254-REVIEW-MARKET",
+      "method": "NFL total residual probability",
+      "venue": "kalshi",
+      "market": "total",
+      "cutoff": "T5M",
+      "season": 2025,
+      "graded": 254,
+      "direct": 254,
+      "fallback": 0,
+      "missing": 31,
+      "correct": 121,
+      "market_correct": 136,
+      "candidate_only": 53,
+      "market_only": 68,
+      "r254_correct": 148,
+      "control": "Clock check rejected the late record. No nomination.",
+      "limitation": "Weekly proxy lines lacked paired training payouts. A new price-aware transfer needs a separate sealed trial."
+    }
+  ],
+  "outgoing": [
+    {
+      "target_trial_id": "X18-FBS-01",
+      "status": "index pending",
+      "follow_up": "Check equal-family versus popular voting with matched turnout and shared errors."
+    },
+    {
+      "target_trial_id": "X18-NBA-01",
+      "status": "prior negative retained",
+      "follow_up": "Keep the failed randomized comparison. A changed study needs its own registration."
+    }
+  ],
+  "scope": "Public evidence review only. Earlier 2025 validation and 208 exposed 2026 finals are known. Only NFL observations may enter local fits. No weights, policies, thresholds, seats or fitted states imported.",
+  "automatic_promotion": false,
+  "timing_review": {
+    "reports": {
+      "research-methods.md": "e50e580a51c1d36ac889cc54bb2fbf5b526740e1431605408adc88a3b8acbe4e",
+      "deadline-audit.csv": "99ee7c4e01ed0bc012148b4e5846418c0cf33f65d901ba90798cb754dc9a8921",
+      "grid-methods.md": "055c1d93eca5dbb7233fa0b89784c372fd86b46bbd5429c73321fd485ba195d5"
+    },
+    "rows": 500,
+    "strict_rank_one_repeated_questions": {
+      "spread": 5747,
+      "total": 5840
+    },
+    "condition": "Require actual finite inputs and availability by quote, an eligible pair by deadline and a separately timed issue. Preserve weekly locks, revisions and Circa. The V17 sweep used an incompatible split and retrospective maxima."
+  },
+  "nfl_design": {
+    "algorithms_sha256": "f5610238ad0716602599cf84427b097fa838e42271a0829a2b7e47a6fa3cb1e0",
+    "roster_sha256": "1eded5523a6926f90796c686a390a638e4a23530a31073bd30045f1be84d5635",
+    "train": [
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ],
+    "expanding_origins": [
+      2022,
+      2023,
+      2024
+    ],
+    "validation": 2025,
+    "test": 2026,
+    "polymarket_us_selection": "FanDuel only",
+    "post_selection_fits_allowed": false,
+    "required_sklearn_attempts": 28,
+    "minimum_qualified_each_spread_total": 25,
+    "external": [
+      "XGBoost",
+      "LightGBM",
+      "CatBoost",
+      "PyTorch",
+      "TensorFlow"
+    ],
+    "required_subset_masks": 1023,
+    "full_grid_eight_families_before_controls": 523776,
+    "coverage": "Incremental grid. Separately reconcile all family, mask, setting, decay, target and control combinations before claiming the full search.",
+    "gate": "G1 requires strict matched gains over incumbent and market, weekly uncertainty, search adjustment, valid negative controls and independently verified future issues. No adoption in this review."
+  }
+}

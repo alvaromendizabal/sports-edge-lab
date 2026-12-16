@@ -1,5 +1,11 @@
 # NFL · Janus Forecast V18
 
+[Week 15 forecasts](https://nfl.janusforecast.com/#tab=week15) · [R261 results](r261-results/) · [120 panels](r261-results/R261-panels.csv) · [Changes from R260](r261-results/R260-R261-comparison.csv)
+
+The Week 15 board opens with 16 games. Select a venue, deadline and rank, then open a pick for the five-model comparison. The previews are unsigned. R261 regraded 100 individuals across each of 120 panels with 208 official finals, including Pittsburgh at Jacksonville once. There are zero verified forward grades. The All-Pro Panel and historical leaders are separate from the 2025 selections.
+
+## R260 and earlier editions
+
 [Live Game Center](https://nfl.janusforecast.com/) · [R260 results](r260-results/) · [Interactive comparison](r260-results/r260-full.html) · [Week 15](r260-results/week15/week15-forecast.md) · [Stories](https://nfl.janusforecast.com/#tab=stories) · [Owner guide](../../../protocols/v18/nfl/owner.md) · [Short prompt](../../../protocols/v18/nfl/run.md)
 
 [Five early Week 15 picks per supported question](r260-results/week15/five/README.md) · [Picks and holds](r260-results/week15/five/picks.csv) · [All nine candidates on 2025 validation](r260-results/week15/five/validation.csv)
