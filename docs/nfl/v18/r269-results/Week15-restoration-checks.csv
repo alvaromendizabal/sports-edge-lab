@@ -1,0 +1,5 @@
+venue,market,cutoff,model,algorithm,source,rank,top100_status,top100_calls,panel_restore_held,reserve_rank,reserve_calls,probability_mismatches,maximum_difference,side_mismatches,fallbacks,other_failures
+draftkings,total,T5M,M-315a3a006897c4901b0b,KNeighborsRegressor,R269,71,Restore held,0,1,,0,3,2.220446049250313e-16,0,0,
+draftkings,winner,T5M,M-4fe57abd3bc9f1303af7,KNeighborsRegressor,R269,55,Restore held,0,1,3,15,11,2.220446049250313e-16,0,0,
+kalshi,spread,T1H,M-b4e0a26584285e889ad8,KNeighborsRegressor,R269,27,Restore held,0,1,2,16,10,2.220446049250313e-16,0,0,
+kalshi,winner,T5M,M-fac1dee0d4605ffd4f7e,KNeighborsRegressor,R269,28,Restore held,0,1,1,16,11,1.1102230246251565e-16,0,0,

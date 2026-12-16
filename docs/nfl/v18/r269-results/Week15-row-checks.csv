@@ -1,0 +1,121 @@
+venue,market,cutoff,official,available,expired,missing_pair,unverified_US,preview_slot_count,original_calls,original_five_complete,original_any,original_first,available_top100,elected_delegates,active_delegates,active_families,families_with_one_delegate,largest_five_seats,largest_five,effective_families,maximum_family_points,low_turnout,all_three_agree,signed,graded,reserve_1_model_id,reserve_1_graded,reserve_1_market_correct,reserve_1_full_correct,reserve_1_baseline_100_correct,reserve_1_reduced_correct,reserve_1_interaction_gains,reserve_1_interaction_losses,reserve_1_interaction_changed_picks,opposite_voting_sides
+kalshi,winner,T5D,16,1,15,0,0,5,0,0,0,0,11,2974,448,23,13,338,LogisticRegression (78) / ElasticNet (75) / BernoulliNB (70) / GaussianNB (59) / Ridge (56),7.823,6925,0,1,0,0,M-0efc80c5af297ceb5138,280,181,188,182,182,0,0,0,0
+kalshi,winner,T2D,16,15,1,0,0,75,15,0,15,15,16,3031,416,25,15,306,LogisticRegression (84) / ElasticNet (71) / BernoulliNB (61) / GaussianNB (57) / Ridge (33),7.807,7726,0,15,0,0,M-969b3eb58cfe91464dfa,280,184,195,188,188,0,0,0,0
+kalshi,winner,T1D,16,16,0,0,0,80,0,0,0,0,20,3016,429,21,11,338,LogisticRegression (81) / ElasticNet (77) / BernoulliNB (73) / GaussianNB (67) / Ridge (40),7.205,6449,0,16,0,0,M-84dc75da8dfbd815897d,280,184,192,187,189,3,1,0,0
+kalshi,winner,T2H,16,16,0,0,0,80,16,0,16,0,15,3076,443,20,10,329,LogisticRegression (80) / ElasticNet (72) / BernoulliNB (63) / Ridge (60) / GaussianNB (54),8.03,6085,0,16,0,0,M-c196a2f627d7209656ce,280,185,190,183,185,2,0,0,0
+kalshi,winner,T1H,16,16,0,0,0,80,0,0,0,0,30,3022,455,23,13,346,ElasticNet (80) / LogisticRegression (77) / GaussianNB (67) / BernoulliNB (65) / Ridge (57),7.808,6928,0,16,0,0,M-c522896bd924d1e03568,281,184,191,179,179,0,0,0,0
+kalshi,winner,T45M,16,16,0,0,0,80,0,0,0,0,24,3032,457,25,15,327,LogisticRegression (76) / ElasticNet (65) / BernoulliNB (64) / GaussianNB (62) / Ridge (60),8.516,7527,0,16,0,0,M-bfa2ccb2b54d85f972ea,281,183,191,185,184,0,1,0,0
+kalshi,winner,T30M,16,16,0,0,0,80,16,0,16,0,22,3065,471,26,16,349,ElasticNet (84) / BernoulliNB (71) / LogisticRegression (70) / GaussianNB (67) / Ridge (57),8.155,7814,0,16,0,0,M-298fae95eb3de22e6da8,281,184,191,182,182,0,0,0,0
+kalshi,winner,T15M,16,16,0,0,0,80,48,0,16,0,29,3064,471,22,12,341,LogisticRegression (79) / ElasticNet (69) / GaussianNB (68) / Ridge (64) / BernoulliNB (61),8.415,6714,0,16,0,0,M-feab2b7000e3ad930612,281,185,193,185,185,0,0,0,0
+kalshi,winner,T10M,16,16,0,0,0,80,48,0,16,16,34,3071,499,23,13,369,ElasticNet (84) / LogisticRegression (77) / BernoulliNB (72) / GaussianNB (69) / Ridge (67),8.146,7020,0,16,0,0,M-3971cd38caeedac4756f,281,184,192,190,190,1,1,1,0
+kalshi,winner,T5M,16,16,0,0,0,80,0,0,0,0,29,3067,478,25,15,332,LogisticRegression (77) / ElasticNet (68) / GaussianNB (66) / BernoulliNB (64) / Ridge (57),8.8,7624,0,16,0,0,M-fac1dee0d4605ffd4f7e,281,184,192,187,187,0,0,0,0
+kalshi,spread,T5D,16,1,15,0,0,5,2,0,1,0,35,3190,406,14,4,313,LogisticRegression (86) / ElasticNet (75) / BernoulliNB (62) / GaussianNB (47) / Ridge (43),7.261,4697,0,1,0,0,M-33f2cff9097f9cf84ced,246,135,149,139,139,0,0,0,0
+kalshi,spread,T2D,16,15,1,0,0,75,15,0,15,0,26,3266,378,16,6,316,ElasticNet (68) / GaussianNB (67) / Ridge (65) / LogisticRegression (58) / BernoulliNB (58),6.866,4986,0,11,0,0,M-36978963560b3529e80e,283,163,170,170,170,0,0,0,3
+kalshi,spread,T1D,16,16,0,0,0,80,16,0,16,0,26,3226,363,14,4,289,ElasticNet (72) / BernoulliNB (64) / GaussianNB (62) / LogisticRegression (56) / Ridge (35),7.005,4460,0,15,0,0,M-2c8409cacf7a93530544,284,171,177,159,159,0,0,0,0
+kalshi,spread,T2H,16,16,0,0,0,80,16,0,16,0,31,3245,485,18,8,372,ElasticNet (78) / Ridge (77) / BernoulliNB (77) / LogisticRegression (75) / GaussianNB (65),7.823,5680,0,14,0,0,M-3414b6c6e3f7b565b2ee,284,171,177,174,174,0,0,0,1
+kalshi,spread,T1H,16,16,0,0,0,80,32,0,16,0,52,3227,485,20,10,377,ElasticNet (82) / BernoulliNB (79) / Ridge (77) / LogisticRegression (73) / GaussianNB (66),7.681,6548,0,13,0,0,M-6459e724491fd310b1a2,285,171,177,169,169,0,0,0,2
+kalshi,spread,T45M,16,16,0,0,0,80,16,0,16,0,45,3251,499,16,6,385,LogisticRegression (82) / ElasticNet (82) / GaussianNB (74) / BernoulliNB (74) / Ridge (73),7.742,5398,0,13,0,0,M-f3e695120b21dcf4c0c0,285,172,176,173,173,0,0,0,2
+kalshi,spread,T30M,16,16,0,0,0,80,48,0,16,0,59,3224,511,15,5,400,LogisticRegression (87) / Ridge (80) / BernoulliNB (80) / ElasticNet (79) / GaussianNB (74),7.584,4770,0,13,0,0,M-93b40c0776b0ea1a6554,285,171,179,170,170,0,0,0,3
+kalshi,spread,T15M,16,16,0,0,0,80,32,0,16,0,46,3282,436,19,9,346,BernoulliNB (75) / ElasticNet (70) / Ridge (69) / LogisticRegression (68) / GaussianNB (64),7.437,6373,0,15,0,0,M-5ebbb5e034fa470b8557,285,166,176,167,167,0,0,0,1
+kalshi,spread,T10M,16,16,0,0,0,80,16,0,16,0,41,3251,449,16,6,357,BernoulliNB (82) / LogisticRegression (81) / ElasticNet (73) / Ridge (63) / GaussianNB (58),7.334,5300,0,13,0,0,M-a5f59de0175609981694,285,169,175,174,175,2,1,0,1
+kalshi,spread,T5M,16,16,0,0,0,80,16,0,16,0,29,3273,421,16,6,332,LogisticRegression (84) / BernoulliNB (71) / Ridge (68) / ElasticNet (58) / GaussianNB (51),7.333,5600,0,14,0,0,M-d29fae2016251ac3b367,285,169,177,174,174,0,0,0,2
+kalshi,total,T5D,16,1,15,0,0,5,0,0,0,0,15,3208,461,20,10,334,BernoulliNB (85) / GaussianNB (73) / ElasticNet (70) / Ridge (53) / LogisticRegression (53),8.212,6666,0,1,0,0,M-22bbfcf4857c0ed10010,244,110,143,122,122,0,0,0,0
+kalshi,total,T2D,16,15,1,0,0,75,75,15,15,15,35,3279,430,20,11,341,GaussianNB (84) / LogisticRegression (80) / BernoulliNB (77) / ElasticNet (72) / PLSRegression (28),6.852,6204,0,10,0,0,M-99a6b113ed4f59e084bf,283,126,175,156,158,5,3,0,4
+kalshi,total,T1D,16,16,0,0,0,80,16,0,16,0,22,3284,398,11,1,324,GaussianNB (81) / BernoulliNB (75) / ElasticNet (71) / LogisticRegression (66) / Ridge (31),6.651,3745,0,15,0,0,M-4565fcd16f30d8a087a4,284,132,174,151,154,4,1,0,1
+kalshi,total,T2H,16,16,0,0,0,80,0,0,0,0,29,3211,454,13,3,360,GaussianNB (93) / LogisticRegression (76) / ElasticNet (76) / BernoulliNB (65) / Ridge (50),7.169,4370,0,16,0,0,M-566288e3c68f864c9251,284,144,172,132,131,3,4,1,0
+kalshi,total,T1H,16,16,0,0,0,80,16,0,16,0,42,3207,477,11,1,382,GaussianNB (99) / LogisticRegression (77) / ElasticNet (73) / BernoulliNB (72) / Ridge (61),7.134,3986,0,14,0,0,M-cd59fd700a404d774a76,285,144,174,148,148,0,0,0,2
+kalshi,total,T45M,16,16,0,0,0,80,32,0,16,0,36,3280,475,12,2,369,GaussianNB (99) / ElasticNet (78) / LogisticRegression (75) / BernoulliNB (66) / Ridge (51),7.349,4122,0,15,0,0,M-ba7f9192bfa170f95fa9,285,149,171,145,145,0,0,0,1
+kalshi,total,T30M,16,16,0,0,0,80,0,0,0,0,31,3288,443,12,2,345,GaussianNB (99) / ElasticNet (74) / LogisticRegression (69) / BernoulliNB (66) / Ridge (37),7.078,4314,0,14,0,0,M-15835f24926fe49f1308,285,149,167,158,158,0,0,0,1
+kalshi,total,T15M,16,16,0,0,0,80,48,0,16,16,42,3273,406,15,5,330,ElasticNet (84) / LogisticRegression (66) / BernoulliNB (63) / GaussianNB (59) / Ridge (58),7.016,5204,0,14,0,0,M-ec9fff4243558691dffd,285,153,175,154,151,0,3,1,1
+kalshi,total,T10M,16,16,0,0,0,80,16,0,16,0,37,3285,426,13,3,339,Ridge (71) / LogisticRegression (71) / ElasticNet (68) / BernoulliNB (66) / GaussianNB (63),7.39,4572,0,16,0,0,M-37d7718c96888001feab,285,148,171,158,160,3,1,0,0
+kalshi,total,T5M,16,16,0,0,0,80,48,0,16,0,52,3273,460,15,5,361,LogisticRegression (91) / ElasticNet (78) / GaussianNB (75) / BernoulliNB (67) / Ridge (50),7.339,5185,0,16,0,0,M-77c706653e88eb1554a4,285,152,174,157,157,0,0,0,0
+draftkings,winner,T5D,16,0,15,1,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,,,,,,,,,,0
+draftkings,winner,T2D,16,14,1,1,0,70,14,0,14,14,19,3046,413,16,6,305,LogisticRegression (72) / ElasticNet (72) / BernoulliNB (64) / GaussianNB (49) / Ridge (48),7.922,5025,0,13,0,0,M-d39cb0f8256e44e7456e,281,182,190,186,186,0,0,0,1
+draftkings,winner,T1D,16,15,0,1,0,75,15,0,15,0,19,3071,421,19,9,338,LogisticRegression (80) / ElasticNet (74) / BernoulliNB (70) / Ridge (58) / GaussianNB (56),7.216,5736,0,14,0,0,M-dc75403cd665208fa13c,281,180,190,180,180,0,0,0,1
+draftkings,winner,T2H,16,15,0,1,0,75,0,0,0,0,15,3123,436,15,5,332,LogisticRegression (79) / ElasticNet (71) / BernoulliNB (71) / Ridge (61) / GaussianNB (50),7.697,4573,0,15,0,0,M-218726a31e0a3da75356,282,182,193,174,174,0,0,0,0
+draftkings,winner,T1H,16,15,0,1,0,75,0,0,0,0,26,3114,464,23,13,343,LogisticRegression (83) / ElasticNet (75) / Ridge (65) / GaussianNB (65) / BernoulliNB (55),8.097,6926,0,15,0,0,M-9d9e53dcf3c2ca736ace,282,182,191,186,186,0,0,0,0
+draftkings,winner,T45M,16,15,0,1,0,75,0,0,0,0,16,3111,484,18,8,368,LogisticRegression (81) / ElasticNet (75) / Ridge (73) / BernoulliNB (72) / GaussianNB (67),7.887,5361,0,15,0,0,M-ac8a001d76389be73dc2,282,182,190,170,170,0,0,0,0
+draftkings,winner,T30M,16,15,0,1,0,75,0,0,0,0,27,3139,469,20,10,354,ElasticNet (79) / LogisticRegression (78) / GaussianNB (71) / Ridge (68) / BernoulliNB (58),7.87,5923,0,15,0,0,M-6d9ad32fbd3b63ee804f,283,183,190,177,178,1,0,0,0
+draftkings,winner,T15M,16,15,0,1,0,75,45,0,15,15,30,3143,463,17,7,363,LogisticRegression (82) / Ridge (81) / BernoulliNB (71) / ElasticNet (68) / GaussianNB (61),7.498,5085,0,15,0,0,M-f739077df21994d22b8f,283,183,192,184,184,0,0,0,0
+draftkings,winner,T10M,16,15,0,1,0,75,30,0,15,15,27,3137,500,20,10,378,LogisticRegression (86) / ElasticNet (86) / Ridge (74) / GaussianNB (67) / BernoulliNB (65),7.828,5948,0,15,0,0,M-8f53b20634705d1d27db,283,184,192,185,185,0,0,0,0
+draftkings,winner,T5M,16,15,0,1,0,75,0,0,0,0,20,3147,504,19,9,370,LogisticRegression (79) / Ridge (77) / ElasticNet (75) / BernoulliNB (73) / GaussianNB (66),8.242,5844,0,15,0,0,M-b79988a707e53fc52f5a,283,184,194,184,184,0,0,0,0
+draftkings,spread,T5D,16,0,15,1,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,,,,,,,,,,0
+draftkings,spread,T2D,16,14,1,1,0,70,28,0,14,14,18,3261,403,17,7,322,LogisticRegression (76) / ElasticNet (68) / GaussianNB (67) / BernoulliNB (59) / Ridge (52),7.247,5346,0,12,0,0,M-b24968671022d67e8204,278,146,161,134,134,0,0,0,2
+draftkings,spread,T1D,16,15,0,1,0,75,45,0,15,0,41,3235,425,18,8,346,LogisticRegression (86) / ElasticNet (72) / Ridge (64) / GaussianNB (63) / BernoulliNB (61),7.069,5610,0,13,0,0,M-491ced3b18231587f6d5,280,148,165,156,154,2,4,0,1
+draftkings,spread,T2H,16,15,0,1,0,75,45,0,15,0,38,3285,420,19,9,309,ElasticNet (78) / LogisticRegression (63) / GaussianNB (63) / BernoulliNB (56) / Ridge (49),8.131,5989,0,12,0,0,M-fe0369214c877ade196d,282,146,171,147,152,7,2,1,3
+draftkings,spread,T1H,16,15,0,1,0,75,15,0,15,0,19,3239,439,22,12,350,LogisticRegression (90) / BernoulliNB (70) / ElasticNet (69) / GaussianNB (68) / Ridge (53),7.273,6662,0,13,0,0,M-622bb3c9c2dfabd7fd5f,282,142,172,152,156,5,1,0,1
+draftkings,spread,T45M,16,15,0,1,0,75,60,0,15,15,34,3287,426,18,8,337,ElasticNet (73) / LogisticRegression (72) / GaussianNB (70) / Ridge (67) / BernoulliNB (55),7.452,5627,0,13,0,0,M-81743130b35c054bd273,282,142,176,150,152,3,1,0,1
+draftkings,spread,T30M,16,15,0,1,0,75,30,0,15,0,31,3231,433,20,10,336,LogisticRegression (86) / ElasticNet (68) / BernoulliNB (64) / GaussianNB (63) / Ridge (55),7.545,6197,0,14,0,0,M-db889c7e24c7ef5b781e,283,142,172,158,159,3,2,0,1
+draftkings,spread,T15M,16,15,0,1,0,75,15,0,15,0,32,3279,488,19,9,400,Ridge (85) / GaussianNB (84) / LogisticRegression (78) / BernoulliNB (77) / ElasticNet (76),7.099,6000,0,14,0,0,M-4d7650485e9c3353f39b,284,149,172,159,161,4,2,1,1
+draftkings,spread,T10M,16,15,0,1,0,75,30,0,15,15,33,3237,462,23,13,375,LogisticRegression (88) / Ridge (78) / GaussianNB (72) / ElasticNet (71) / BernoulliNB (66),7.19,7168,0,14,0,0,M-7169239114ab1a973e45,284,150,173,157,157,0,0,0,1
+draftkings,spread,T5M,16,15,0,1,0,75,30,0,15,0,25,3267,478,20,10,383,Ridge (84) / GaussianNB (80) / BernoulliNB (78) / LogisticRegression (76) / ElasticNet (65),7.331,6159,0,12,0,0,M-f6517e1d57273b870f23,284,150,167,145,148,6,3,1,3
+draftkings,total,T5D,16,0,15,1,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,,,,,,,,,,0
+draftkings,total,T2D,16,14,1,1,0,70,28,0,14,14,38,3279,485,11,1,374,LogisticRegression (89) / GaussianNB (83) / ElasticNet (83) / BernoulliNB (82) / PLSRegression (37),7.295,4204,0,12,0,0,M-e5724033ec99c63f59b2,282,143,167,142,142,0,0,0,2
+draftkings,total,T1D,16,15,0,1,0,75,45,0,15,0,42,3285,469,18,8,372,GaussianNB (85) / ElasticNet (82) / BernoulliNB (82) / LogisticRegression (71) / Ridge (52),7.311,5971,0,11,0,0,M-e0e716ebd7cc37738fe2,282,141,172,153,156,8,5,0,3
+draftkings,total,T2H,16,15,0,1,0,75,45,0,15,0,39,3264,491,14,4,360,LogisticRegression (87) / ElasticNet (74) / BernoulliNB (74) / GaussianNB (68) / Ridge (57),8.073,5056,0,13,0,0,M-b3c259796416b12078f2,283,142,171,150,150,0,0,0,2
+draftkings,total,T1H,16,15,0,1,0,75,45,0,15,15,58,3275,515,13,3,389,GaussianNB (84) / LogisticRegression (82) / ElasticNet (80) / BernoulliNB (75) / Ridge (68),7.871,4860,0,11,0,0,M-ce882ec8df6c54d942cd,283,144,171,145,145,0,0,0,4
+draftkings,total,T45M,16,15,0,1,0,75,60,0,15,15,62,3279,527,14,4,387,LogisticRegression (91) / ElasticNet (84) / GaussianNB (81) / BernoulliNB (74) / Ridge (57),8.087,5253,0,9,0,0,M-cf5d14d42da75339b301,283,144,171,140,140,0,0,0,4
+draftkings,total,T30M,16,15,0,1,0,75,45,0,15,0,45,3293,506,12,2,381,LogisticRegression (86) / ElasticNet (82) / GaussianNB (74) / Ridge (70) / BernoulliNB (69),7.896,4403,0,12,0,0,M-ec4554b9992d685c19d3,284,148,172,143,143,0,0,0,3
+draftkings,total,T15M,16,15,0,1,0,75,0,0,0,0,38,3283,420,17,7,329,LogisticRegression (81) / GaussianNB (79) / ElasticNet (74) / BernoulliNB (68) / Ridge (27),7.027,5722,0,14,0,0,M-03ce07d9d78d3e64c4c2,284,144,170,164,164,0,0,0,1
+draftkings,total,T10M,16,15,0,1,0,75,15,0,15,0,40,3289,435,17,7,333,BernoulliNB (79) / LogisticRegression (78) / ElasticNet (75) / GaussianNB (69) / LinearDiscriminantAnalysis (32),7.361,5670,0,10,0,0,M-340dd87b63197f85b1d1,284,148,171,148,150,6,4,1,4
+draftkings,total,T5M,16,15,0,1,0,75,60,0,15,15,60,3296,478,15,5,369,LogisticRegression (89) / ElasticNet (83) / GaussianNB (79) / BernoulliNB (76) / Ridge (42),7.378,5296,0,12,0,0,M-b7981f44809a951e169b,284,147,172,166,166,0,0,0,3
+fanduel,winner,T5D,16,0,15,1,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,,,,,,,,,,0
+fanduel,winner,T2D,16,14,1,1,0,70,42,0,14,0,33,3034,427,20,10,313,LogisticRegression (76) / ElasticNet (76) / BernoulliNB (64) / GaussianNB (52) / Ridge (45),8.006,6292,0,13,0,0,M-969b3eb58cfe91464dfa,248,163,173,165,165,0,0,0,0
+fanduel,winner,T1D,16,15,0,1,0,75,15,0,15,0,20,3071,436,20,10,345,LogisticRegression (79) / ElasticNet (79) / BernoulliNB (70) / GaussianNB (60) / Ridge (57),7.42,6132,0,15,0,0,M-827aec7a127cf14ac84b,249,166,172,170,170,0,0,0,0
+fanduel,winner,T2H,16,15,0,1,0,75,15,0,15,0,32,3064,445,18,8,346,LogisticRegression (87) / ElasticNet (76) / BernoulliNB (70) / Ridge (60) / GaussianNB (53),7.483,5495,0,14,0,0,M-218726a31e0a3da75356,250,166,178,163,163,0,0,0,1
+fanduel,winner,T1H,16,15,0,1,0,75,30,0,15,15,29,3117,470,21,11,361,LogisticRegression (86) / ElasticNet (82) / GaussianNB (73) / BernoulliNB (63) / Ridge (57),7.645,6316,0,15,0,0,M-67da9ddde54bf0685ec8,250,166,173,166,166,0,0,0,0
+fanduel,winner,T45M,16,15,0,1,0,75,15,0,15,0,27,3083,492,22,12,369,LogisticRegression (79) / GaussianNB (75) / ElasticNet (74) / BernoulliNB (71) / Ridge (70),8.08,6728,0,15,0,0,M-ad9e4163d739900c8f66,250,166,173,168,167,0,1,0,0
+fanduel,winner,T30M,16,15,0,1,0,75,30,0,15,0,24,3103,469,23,13,354,LogisticRegression (81) / ElasticNet (81) / GaussianNB (70) / BernoulliNB (62) / Ridge (60),7.852,7014,0,15,0,0,M-54355951f06556e88acc,251,167,175,167,166,2,3,0,0
+fanduel,winner,T15M,16,15,0,1,0,75,75,15,15,15,37,3072,481,18,8,365,LogisticRegression (84) / Ridge (77) / ElasticNet (71) / BernoulliNB (68) / GaussianNB (65),7.847,5461,0,14,0,0,M-d98cbbd71da023f227f8,251,166,176,178,178,0,0,0,1
+fanduel,winner,T10M,16,15,0,1,0,75,30,0,15,15,39,3058,485,18,8,369,ElasticNet (84) / LogisticRegression (76) / GaussianNB (73) / BernoulliNB (70) / Ridge (66),7.762,5510,0,15,0,0,M-595d36360ef02788b616,251,167,176,167,168,2,1,0,0
+fanduel,winner,T5M,16,15,0,1,0,75,45,0,15,0,47,3054,502,23,13,369,Ridge (85) / LogisticRegression (81) / ElasticNet (73) / GaussianNB (72) / BernoulliNB (58),8.166,7115,0,15,0,0,M-b79988a707e53fc52f5a,251,167,176,172,172,0,0,0,0
+fanduel,spread,T5D,16,0,15,1,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,,,,,,,,,,0
+fanduel,spread,T2D,16,14,1,1,0,70,14,0,14,0,25,3256,448,16,6,365,LogisticRegression (81) / ElasticNet (77) / GaussianNB (75) / Ridge (67) / BernoulliNB (65),7.136,5047,0,13,0,0,M-30a624a766a6f700fe50,247,126,147,117,117,0,0,0,0
+fanduel,spread,T1D,16,15,0,1,0,75,15,0,15,0,32,3230,394,19,9,328,Ridge (77) / LogisticRegression (75) / ElasticNet (71) / GaussianNB (64) / BernoulliNB (41),6.676,6064,0,12,0,0,M-801a515451ac5ed53029,248,123,152,148,145,3,6,0,3
+fanduel,spread,T2H,16,15,0,1,0,75,60,0,15,0,44,3281,414,19,9,326,LogisticRegression (71) / Ridge (68) / ElasticNet (68) / GaussianNB (65) / BernoulliNB (54),7.539,5810,0,13,0,0,M-fe0369214c877ade196d,249,133,156,147,148,3,2,0,2
+fanduel,spread,T1H,16,15,0,1,0,75,60,0,15,15,42,3236,436,19,9,363,LogisticRegression (85) / Ridge (83) / GaussianNB (75) / ElasticNet (63) / BernoulliNB (57),6.813,5829,0,13,0,0,M-cc60a84c5cd1a8d78292,249,135,157,152,153,4,3,1,2
+fanduel,spread,T45M,16,15,0,1,0,75,75,15,15,15,33,3285,432,18,8,349,LogisticRegression (82) / ElasticNet (78) / GaussianNB (76) / Ridge (59) / BernoulliNB (54),7.093,5601,0,13,0,0,M-7e5b811a6faf788f57b7,249,135,159,143,147,5,1,1,2
+fanduel,spread,T30M,16,15,0,1,0,75,45,0,15,15,35,3233,444,20,10,366,LogisticRegression (92) / GaussianNB (81) / ElasticNet (70) / Ridge (63) / BernoulliNB (60),6.903,6141,0,12,0,0,M-a4459ead38566c3e5114,250,136,159,144,142,1,3,0,3
+fanduel,spread,T15M,16,15,0,1,0,75,45,0,15,15,40,3279,462,20,10,383,GaussianNB (90) / LogisticRegression (81) / BernoulliNB (74) / Ridge (70) / ElasticNet (68),6.935,6207,0,13,0,0,M-4d7650485e9c3353f39b,250,133,154,144,145,2,1,0,2
+fanduel,spread,T10M,16,15,0,1,0,75,0,0,0,0,51,3239,432,20,10,355,LogisticRegression (83) / Ridge (75) / GaussianNB (68) / BernoulliNB (66) / ElasticNet (63),7.05,6014,0,14,0,0,M-39be786d2a902b74fa2f,250,134,153,136,136,1,1,0,1
+fanduel,spread,T5M,16,15,0,1,0,75,45,0,15,15,33,3264,453,19,9,370,LogisticRegression (85) / GaussianNB (80) / Ridge (73) / BernoulliNB (67) / ElasticNet (65),7.093,5777,0,14,0,0,M-87e08e20d67729e0658b,250,135,155,142,141,0,1,0,1
+fanduel,total,T5D,16,0,15,1,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,,,,,,,,,,0
+fanduel,total,T2D,16,14,1,1,0,70,28,0,14,14,44,3279,469,20,10,337,LogisticRegression (88) / BernoulliNB (82) / ElasticNet (76) / GaussianNB (61) / PLSRegression (30),7.888,6677,0,14,0,0,M-a1eb9bb420b0a09a2ab6,248,122,154,123,123,0,0,0,0
+fanduel,total,T1D,16,15,0,1,0,75,45,0,15,15,29,3286,439,14,4,351,GaussianNB (77) / ElasticNet (77) / BernoulliNB (74) / LogisticRegression (70) / Ridge (53),7.232,4706,0,12,0,0,M-d4d44e3437fe5a89a01f,249,120,148,124,123,0,1,0,3
+fanduel,total,T2H,16,15,0,1,0,75,45,0,15,15,38,3267,479,14,4,358,LogisticRegression (86) / BernoulliNB (70) / Ridge (68) / GaussianNB (67) / ElasticNet (67),7.992,4897,0,14,0,0,M-7a9cdaa964bb8fa5db60,250,129,156,133,133,0,0,0,0
+fanduel,total,T1H,16,15,0,1,0,75,45,0,15,15,49,3283,473,13,3,360,LogisticRegression (78) / BernoulliNB (78) / ElasticNet (77) / GaussianNB (74) / Ridge (53),7.726,4436,0,13,0,0,M-86315fc4c839c87a9071,250,129,153,128,128,0,0,0,2
+fanduel,total,T45M,16,15,0,1,0,75,15,0,15,0,46,3279,471,15,5,351,LogisticRegression (82) / ElasticNet (81) / GaussianNB (70) / Ridge (59) / BernoulliNB (59),7.969,5085,0,11,0,0,M-ba68a7e40feadaf04f07,250,129,152,140,140,0,0,0,4
+fanduel,total,T30M,16,15,0,1,0,75,0,0,0,0,37,3293,466,14,4,352,LogisticRegression (81) / ElasticNet (80) / GaussianNB (72) / BernoulliNB (68) / Ridge (51),7.753,4643,0,10,0,0,M-e483bc41094de3a04564,251,128,156,134,134,0,0,0,3
+fanduel,total,T15M,16,15,0,1,0,75,30,0,15,15,25,3283,411,18,8,324,LogisticRegression (81) / ElasticNet (77) / GaussianNB (75) / BernoulliNB (68) / DecisionTreeRegressor (23),6.843,6047,0,14,0,0,M-a17907d6fd81db0df919,251,124,153,127,127,0,0,0,1
+fanduel,total,T10M,16,15,0,1,0,75,15,0,15,0,26,3284,422,18,8,318,BernoulliNB (77) / ElasticNet (75) / LogisticRegression (74) / GaussianNB (65) / LinearDiscriminantAnalysis (27),7.457,5938,0,12,0,0,M-0b7cf3b6b75c64b7a950,251,124,156,133,133,0,0,0,3
+fanduel,total,T5M,16,15,0,1,0,75,75,15,15,15,43,3298,436,18,8,337,LogisticRegression (85) / ElasticNet (76) / GaussianNB (75) / BernoulliNB (73) / LinearDiscriminantAnalysis (28),7.178,5914,0,13,0,0,M-2226f52b0efb4fe39a78,251,125,154,137,137,0,0,0,1
+polymarket_us,winner,T5D,16,0,15,0,1,0,0,0,0,0,,,,,,,,,,0,0,0,0,,,,,,,,,,0
+polymarket_us,winner,T2D,16,0,1,0,15,0,0,0,0,0,,,,,,,,,,0,0,0,0,,,,,,,,,,0
+polymarket_us,winner,T1D,16,0,0,0,16,0,0,0,0,0,,,,,,,,,,0,0,0,0,,,,,,,,,,0
+polymarket_us,winner,T2H,16,0,0,0,16,0,0,0,0,0,,,,,,,,,,0,0,0,0,,,,,,,,,,0
+polymarket_us,winner,T1H,16,0,0,0,16,0,0,0,0,0,,,,,,,,,,0,0,0,0,,,,,,,,,,0
+polymarket_us,winner,T45M,16,0,0,0,16,0,0,0,0,0,,,,,,,,,,0,0,0,0,,,,,,,,,,0
+polymarket_us,winner,T30M,16,0,0,0,16,0,0,0,0,0,,,,,,,,,,0,0,0,0,,,,,,,,,,0
+polymarket_us,winner,T15M,16,0,0,0,16,0,0,0,0,0,,,,,,,,,,0,0,0,0,,,,,,,,,,0
+polymarket_us,winner,T10M,16,0,0,0,16,0,0,0,0,0,,,,,,,,,,0,0,0,0,,,,,,,,,,0
+polymarket_us,winner,T5M,16,0,0,0,16,0,0,0,0,0,,,,,,,,,,0,0,0,0,,,,,,,,,,0
+polymarket_us,spread,T5D,16,0,15,0,1,0,0,0,0,0,,,,,,,,,,0,0,0,0,,,,,,,,,,0
+polymarket_us,spread,T2D,16,0,1,0,15,0,0,0,0,0,,,,,,,,,,0,0,0,0,,,,,,,,,,0
+polymarket_us,spread,T1D,16,0,0,0,16,0,0,0,0,0,,,,,,,,,,0,0,0,0,,,,,,,,,,0
+polymarket_us,spread,T2H,16,0,0,0,16,0,0,0,0,0,,,,,,,,,,0,0,0,0,,,,,,,,,,0
+polymarket_us,spread,T1H,16,0,0,0,16,0,0,0,0,0,,,,,,,,,,0,0,0,0,,,,,,,,,,0
+polymarket_us,spread,T45M,16,0,0,0,16,0,0,0,0,0,,,,,,,,,,0,0,0,0,,,,,,,,,,0
+polymarket_us,spread,T30M,16,0,0,0,16,0,0,0,0,0,,,,,,,,,,0,0,0,0,,,,,,,,,,0
+polymarket_us,spread,T15M,16,0,0,0,16,0,0,0,0,0,,,,,,,,,,0,0,0,0,,,,,,,,,,0
+polymarket_us,spread,T10M,16,0,0,0,16,0,0,0,0,0,,,,,,,,,,0,0,0,0,,,,,,,,,,0
+polymarket_us,spread,T5M,16,0,0,0,16,0,0,0,0,0,,,,,,,,,,0,0,0,0,,,,,,,,,,0
+polymarket_us,total,T5D,16,0,15,0,1,0,0,0,0,0,,,,,,,,,,0,0,0,0,,,,,,,,,,0
+polymarket_us,total,T2D,16,0,1,0,15,0,0,0,0,0,,,,,,,,,,0,0,0,0,,,,,,,,,,0
+polymarket_us,total,T1D,16,0,0,0,16,0,0,0,0,0,,,,,,,,,,0,0,0,0,,,,,,,,,,0
+polymarket_us,total,T2H,16,0,0,0,16,0,0,0,0,0,,,,,,,,,,0,0,0,0,,,,,,,,,,0
+polymarket_us,total,T1H,16,0,0,0,16,0,0,0,0,0,,,,,,,,,,0,0,0,0,,,,,,,,,,0
+polymarket_us,total,T45M,16,0,0,0,16,0,0,0,0,0,,,,,,,,,,0,0,0,0,,,,,,,,,,0
+polymarket_us,total,T30M,16,0,0,0,16,0,0,0,0,0,,,,,,,,,,0,0,0,0,,,,,,,,,,0
+polymarket_us,total,T15M,16,0,0,0,16,0,0,0,0,0,,,,,,,,,,0,0,0,0,,,,,,,,,,0
+polymarket_us,total,T10M,16,0,0,0,16,0,0,0,0,0,,,,,,,,,,0,0,0,0,,,,,,,,,,0
+polymarket_us,total,T5M,16,0,0,0,16,0,0,0,0,0,,,,,,,,,,0,0,0,0,,,,,,,,,,0
