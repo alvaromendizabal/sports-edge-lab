@@ -1,0 +1,121 @@
+venue,validation_source,market,cutoff,games,previewed,closed,missing_pair,terms_held,model_picks,distinct_algorithms,all_five_agree,four_to_one,three_to_two,algorithms
+kalshi,kalshi,winner,T5D,16,1,15,0,0,5,3,1,0,0,LightGBM | LightGBM | LogisticRegression | PLSRegression | PLSRegression
+kalshi,kalshi,winner,T2D,16,15,1,0,0,75,4,11,2,2,BernoulliNB | ElasticNet | ElasticNet | LogisticRegression | PLSRegression
+kalshi,kalshi,winner,T1D,16,16,0,0,0,80,5,11,1,4,BernoulliNB | ExtraTreesRegressor | QuadraticDiscriminantAnalysis | Ridge | XGBoost
+kalshi,kalshi,winner,T2H,16,16,0,0,0,80,4,12,0,4,BernoulliNB | BernoulliNB | LogisticRegression | PLSRegression | Ridge
+kalshi,kalshi,winner,T1H,16,16,0,0,0,80,4,13,2,1,BernoulliNB | ExtraTreesRegressor | LogisticRegression | LogisticRegression | Ridge
+kalshi,kalshi,winner,T45M,16,16,0,0,0,80,3,15,0,1,ElasticNet | ExtraTreesRegressor | ExtraTreesRegressor | LogisticRegression | LogisticRegression
+kalshi,kalshi,winner,T30M,16,16,0,0,0,80,4,14,1,1,ElasticNet | ElasticNet | ExtraTreesRegressor | LogisticRegression | Ridge
+kalshi,kalshi,winner,T15M,16,16,0,0,0,80,4,14,1,1,ExtraTreesRegressor | LogisticRegression | LogisticRegression | PLSRegression | Ridge
+kalshi,kalshi,winner,T10M,16,16,0,0,0,80,5,12,3,1,ElasticNet | ExtraTreesRegressor | PLSRegression | QuadraticDiscriminantAnalysis | TheilSenRegressor
+kalshi,kalshi,winner,T5M,16,16,0,0,0,80,4,11,2,3,BernoulliNB | BernoulliNB | CatBoost | PLSRegression | XGBoost
+kalshi,kalshi,spread,T5D,16,1,15,0,0,5,2,1,0,0,LogisticRegression | LogisticRegression | LogisticRegression | LogisticRegression | Ridge
+kalshi,kalshi,spread,T2D,16,15,1,0,0,75,2,1,4,10,LogisticRegression | LogisticRegression | LogisticRegression | Ridge | Ridge
+kalshi,kalshi,spread,T1D,16,16,0,0,0,80,4,3,5,8,BernoulliNB | ElasticNet | LogisticRegression | Ridge | Ridge
+kalshi,kalshi,spread,T2H,16,16,0,0,0,80,3,3,8,5,ElasticNet | LogisticRegression | Ridge | Ridge | Ridge
+kalshi,kalshi,spread,T1H,16,16,0,0,0,80,4,1,7,8,ElasticNet | ElasticNet | LogisticRegression | PLSRegression | Ridge
+kalshi,kalshi,spread,T45M,16,16,0,0,0,80,3,6,5,5,ElasticNet | PLSRegression | Ridge | Ridge | Ridge
+kalshi,kalshi,spread,T30M,16,16,0,0,0,80,4,4,5,7,ElasticNet | ElasticNet | LogisticRegression | PLSRegression | Ridge
+kalshi,kalshi,spread,T15M,16,16,0,0,0,80,3,8,4,4,ElasticNet | ElasticNet | ElasticNet | ExtraTreesRegressor | Ridge
+kalshi,kalshi,spread,T10M,16,16,0,0,0,80,2,4,8,4,LogisticRegression | LogisticRegression | Ridge | Ridge | Ridge
+kalshi,kalshi,spread,T5M,16,16,0,0,0,80,3,10,3,3,ElasticNet | LogisticRegression | LogisticRegression | LogisticRegression | Ridge
+kalshi,kalshi,total,T5D,16,1,15,0,0,5,3,0,1,0,BernoulliNB | BernoulliNB | BernoulliNB | LogisticRegression | TheilSenRegressor
+kalshi,kalshi,total,T2D,16,15,1,0,0,75,3,1,13,1,BernoulliNB | ElasticNet | LogisticRegression | LogisticRegression | LogisticRegression
+kalshi,kalshi,total,T1D,16,16,0,0,0,80,2,8,4,4,BernoulliNB | LogisticRegression | LogisticRegression | LogisticRegression | LogisticRegression
+kalshi,kalshi,total,T2H,16,16,0,0,0,80,4,11,2,3,ElasticNet | ElasticNet | GaussianNB | LogisticRegression | Ridge
+kalshi,kalshi,total,T1H,16,16,0,0,0,80,2,7,2,7,BernoulliNB | BernoulliNB | LogisticRegression | LogisticRegression | LogisticRegression
+kalshi,kalshi,total,T45M,16,16,0,0,0,80,3,9,4,3,BernoulliNB | ElasticNet | ElasticNet | LogisticRegression | LogisticRegression
+kalshi,kalshi,total,T30M,16,16,0,0,0,80,2,0,12,4,BernoulliNB | LogisticRegression | LogisticRegression | LogisticRegression | LogisticRegression
+kalshi,kalshi,total,T15M,16,16,0,0,0,80,3,2,9,5,ElasticNet | ElasticNet | ExtraTreesRegressor | LogisticRegression | LogisticRegression
+kalshi,kalshi,total,T10M,16,16,0,0,0,80,3,9,3,4,ElasticNet | LogisticRegression | LogisticRegression | LogisticRegression | Ridge
+kalshi,kalshi,total,T5M,16,16,0,0,0,80,2,6,7,3,LogisticRegression | LogisticRegression | Ridge | Ridge | Ridge
+draftkings,draftkings,winner,T5D,16,0,15,1,0,0,0,0,0,0,
+draftkings,draftkings,winner,T2D,16,14,1,1,0,70,4,12,0,2,ElasticNet | ElasticNet | LogisticRegression | PLSRegression | Ridge
+draftkings,draftkings,winner,T1D,16,15,0,1,0,75,4,10,4,1,BernoulliNB | ElasticNet | ElasticNet | LogisticRegression | Ridge
+draftkings,draftkings,winner,T2H,16,15,0,1,0,75,4,10,4,1,BernoulliNB | BernoulliNB | ElasticNet | LogisticRegression | Ridge
+draftkings,draftkings,winner,T1H,16,15,0,1,0,75,3,10,1,4,BernoulliNB | BernoulliNB | ElasticNet | ElasticNet | Ridge
+draftkings,draftkings,winner,T45M,16,15,0,1,0,75,2,6,5,4,BernoulliNB | BernoulliNB | ElasticNet | ElasticNet | ElasticNet
+draftkings,draftkings,winner,T30M,16,15,0,1,0,75,2,9,5,1,BernoulliNB | ElasticNet | ElasticNet | ElasticNet | ElasticNet
+draftkings,draftkings,winner,T15M,16,15,0,1,0,75,3,10,2,3,BernoulliNB | BernoulliNB | BernoulliNB | ElasticNet | PLSRegression
+draftkings,draftkings,winner,T10M,16,15,0,1,0,75,3,11,1,3,BernoulliNB | BernoulliNB | ElasticNet | ElasticNet | LogisticRegression
+draftkings,draftkings,winner,T5M,16,15,0,1,0,75,3,13,2,0,BernoulliNB | ElasticNet | ElasticNet | ElasticNet | Ridge
+draftkings,draftkings,spread,T5D,16,0,15,1,0,0,0,0,0,0,
+draftkings,draftkings,spread,T2D,16,14,1,1,0,70,4,0,6,8,BernoulliNB | DecisionTreeRegressor | LogisticRegression | NearestCentroid | NearestCentroid
+draftkings,draftkings,spread,T1D,16,15,0,1,0,75,4,3,5,7,BernoulliNB | ElasticNet | ElasticNet | LogisticRegression | NearestCentroid
+draftkings,draftkings,spread,T2H,16,15,0,1,0,75,3,6,7,2,GaussianNB | GaussianNB | GaussianNB | NearestCentroid | RandomForestRegressor
+draftkings,draftkings,spread,T1H,16,15,0,1,0,75,3,7,2,6,GaussianNB | GaussianNB | GaussianNB | LogisticRegression | PLSRegression
+draftkings,draftkings,spread,T45M,16,15,0,1,0,75,3,2,7,6,ExtraTreesRegressor | GaussianNB | GaussianNB | GaussianNB | PLSRegression
+draftkings,draftkings,spread,T30M,16,15,0,1,0,75,4,1,7,7,AdaBoostRegressor | ElasticNet | GaussianNB | GaussianNB | PLSRegression
+draftkings,draftkings,spread,T15M,16,15,0,1,0,75,4,1,4,10,ElasticNet | ExtraTreesRegressor | GaussianNB | GaussianNB | Perceptron
+draftkings,draftkings,spread,T10M,16,15,0,1,0,75,4,6,1,8,ElasticNet | ExtraTreesRegressor | GaussianNB | GaussianNB | Ridge
+draftkings,draftkings,spread,T5M,16,15,0,1,0,75,3,0,8,7,BernoulliNB | ExtraTreesRegressor | ExtraTreesRegressor | GaussianNB | GaussianNB
+draftkings,draftkings,total,T5D,16,0,15,1,0,0,0,0,0,0,
+draftkings,draftkings,total,T2D,16,14,1,1,0,70,3,2,5,7,ElasticNet | GaussianNB | LogisticRegression | LogisticRegression | LogisticRegression
+draftkings,draftkings,total,T1D,16,15,0,1,0,75,2,3,5,7,ElasticNet | ElasticNet | LogisticRegression | LogisticRegression | LogisticRegression
+draftkings,draftkings,total,T2H,16,15,0,1,0,75,3,0,2,13,BernoulliNB | ElasticNet | LogisticRegression | LogisticRegression | LogisticRegression
+draftkings,draftkings,total,T1H,16,15,0,1,0,75,2,0,11,4,LogisticRegression | LogisticRegression | LogisticRegression | Ridge | Ridge
+draftkings,draftkings,total,T45M,16,15,0,1,0,75,3,3,4,8,BernoulliNB | LogisticRegression | LogisticRegression | LogisticRegression | Ridge
+draftkings,draftkings,total,T30M,16,15,0,1,0,75,3,0,7,8,ElasticNet | ElasticNet | LogisticRegression | Ridge | Ridge
+draftkings,draftkings,total,T15M,16,15,0,1,0,75,2,1,3,11,GaussianNB | GaussianNB | GaussianNB | GaussianNB | LogisticRegression
+draftkings,draftkings,total,T10M,16,15,0,1,0,75,4,3,5,7,ElasticNet | ExtraTreesRegressor | GaussianNB | GaussianNB | LogisticRegression
+draftkings,draftkings,total,T5M,16,15,0,1,0,75,2,0,6,9,GaussianNB | GaussianNB | LogisticRegression | LogisticRegression | LogisticRegression
+fanduel,fanduel,winner,T5D,16,0,15,1,0,0,0,0,0,0,
+fanduel,fanduel,winner,T2D,16,14,1,1,0,70,5,8,5,1,BernoulliNB | ElasticNet | LogisticRegression | PLSRegression | Ridge
+fanduel,fanduel,winner,T1D,16,15,0,1,0,75,4,11,3,1,AdaBoostRegressor | ElasticNet | PLSRegression | Ridge | Ridge
+fanduel,fanduel,winner,T2H,16,15,0,1,0,75,4,13,1,1,BernoulliNB | BernoulliNB | ElasticNet | PLSRegression | Ridge
+fanduel,fanduel,winner,T1H,16,15,0,1,0,75,3,10,0,5,BernoulliNB | BernoulliNB | ElasticNet | ElasticNet | Ridge
+fanduel,fanduel,winner,T45M,16,15,0,1,0,75,4,11,3,1,BernoulliNB | BernoulliNB | ElasticNet | LogisticRegression | Ridge
+fanduel,fanduel,winner,T30M,16,15,0,1,0,75,4,10,4,1,ElasticNet | ElasticNet | GaussianNB | PLSRegression | Ridge
+fanduel,fanduel,winner,T15M,16,15,0,1,0,75,5,11,4,0,BernoulliNB | ElasticNet | LogisticRegression | PLSRegression | Ridge
+fanduel,fanduel,winner,T10M,16,15,0,1,0,75,3,12,1,2,ElasticNet | ElasticNet | PLSRegression | Ridge | Ridge
+fanduel,fanduel,winner,T5M,16,15,0,1,0,75,4,10,4,1,BernoulliNB | BernoulliNB | CatBoost | PLSRegression | Ridge
+fanduel,fanduel,spread,T5D,16,0,15,1,0,0,0,0,0,0,
+fanduel,fanduel,spread,T2D,16,14,1,1,0,70,5,0,5,9,BernoulliNB | DecisionTreeRegressor | ExtraTreesRegressor | NearestCentroid | TheilSenRegressor
+fanduel,fanduel,spread,T1D,16,15,0,1,0,75,5,4,5,6,GaussianNB | LogisticRegression | NearestCentroid | Perceptron | TheilSenRegressor
+fanduel,fanduel,spread,T2H,16,15,0,1,0,75,2,4,7,4,BernoulliNB | BernoulliNB | BernoulliNB | BernoulliNB | QuadraticDiscriminantAnalysis
+fanduel,fanduel,spread,T1H,16,15,0,1,0,75,3,2,6,7,BernoulliNB | BernoulliNB | GaussianNB | GaussianNB | PLSRegression
+fanduel,fanduel,spread,T45M,16,15,0,1,0,75,2,1,7,7,BernoulliNB | BernoulliNB | GaussianNB | GaussianNB | GaussianNB
+fanduel,fanduel,spread,T30M,16,15,0,1,0,75,4,3,9,3,BernoulliNB | GaussianNB | GaussianNB | PLSRegression | Perceptron
+fanduel,fanduel,spread,T15M,16,15,0,1,0,75,4,0,5,10,ElasticNet | GaussianNB | GaussianNB | HistGradientBoostingRegressor | Perceptron
+fanduel,fanduel,spread,T10M,16,15,0,1,0,75,2,9,4,2,ExtraTreesRegressor | ExtraTreesRegressor | ExtraTreesRegressor | GaussianNB | GaussianNB
+fanduel,fanduel,spread,T5M,16,15,0,1,0,75,4,4,4,7,ExtraTreesRegressor | ExtraTreesRegressor | GaussianNB | PLSRegression | RandomForestRegressor
+fanduel,fanduel,total,T5D,16,0,15,1,0,0,0,0,0,0,
+fanduel,fanduel,total,T2D,16,14,1,1,0,70,3,7,3,4,ElasticNet | ElasticNet | GaussianNB | LogisticRegression | LogisticRegression
+fanduel,fanduel,total,T1D,16,15,0,1,0,75,2,4,2,9,ElasticNet | LogisticRegression | LogisticRegression | LogisticRegression | LogisticRegression
+fanduel,fanduel,total,T2H,16,15,0,1,0,75,4,1,4,10,BernoulliNB | ElasticNet | ExtraTreesRegressor | LogisticRegression | LogisticRegression
+fanduel,fanduel,total,T1H,16,15,0,1,0,75,2,1,10,4,LogisticRegression | LogisticRegression | LogisticRegression | LogisticRegression | Ridge
+fanduel,fanduel,total,T45M,16,15,0,1,0,75,4,2,2,11,BernoulliNB | ElasticNet | LogisticRegression | LogisticRegression | Ridge
+fanduel,fanduel,total,T30M,16,15,0,1,0,75,3,0,4,11,ElasticNet | LogisticRegression | LogisticRegression | LogisticRegression | Ridge
+fanduel,fanduel,total,T15M,16,15,0,1,0,75,2,1,6,8,LogisticRegression | LogisticRegression | LogisticRegression | LogisticRegression | Ridge
+fanduel,fanduel,total,T10M,16,15,0,1,0,75,2,0,6,9,LogisticRegression | LogisticRegression | LogisticRegression | LogisticRegression | Ridge
+fanduel,fanduel,total,T5M,16,15,0,1,0,75,1,3,2,10,LogisticRegression | LogisticRegression | LogisticRegression | LogisticRegression | LogisticRegression
+polymarket_us,fanduel,winner,T5D,16,0,15,0,1,0,0,0,0,0,
+polymarket_us,fanduel,winner,T2D,16,0,1,0,15,0,0,0,0,0,
+polymarket_us,fanduel,winner,T1D,16,0,0,0,16,0,0,0,0,0,
+polymarket_us,fanduel,winner,T2H,16,0,0,0,16,0,0,0,0,0,
+polymarket_us,fanduel,winner,T1H,16,0,0,0,16,0,0,0,0,0,
+polymarket_us,fanduel,winner,T45M,16,0,0,0,16,0,0,0,0,0,
+polymarket_us,fanduel,winner,T30M,16,0,0,0,16,0,0,0,0,0,
+polymarket_us,fanduel,winner,T15M,16,0,0,0,16,0,0,0,0,0,
+polymarket_us,fanduel,winner,T10M,16,0,0,0,16,0,0,0,0,0,
+polymarket_us,fanduel,winner,T5M,16,0,0,0,16,0,0,0,0,0,
+polymarket_us,fanduel,spread,T5D,16,0,15,0,1,0,0,0,0,0,
+polymarket_us,fanduel,spread,T2D,16,0,1,0,15,0,0,0,0,0,
+polymarket_us,fanduel,spread,T1D,16,0,0,0,16,0,0,0,0,0,
+polymarket_us,fanduel,spread,T2H,16,0,0,0,16,0,0,0,0,0,
+polymarket_us,fanduel,spread,T1H,16,0,0,0,16,0,0,0,0,0,
+polymarket_us,fanduel,spread,T45M,16,0,0,0,16,0,0,0,0,0,
+polymarket_us,fanduel,spread,T30M,16,0,0,0,16,0,0,0,0,0,
+polymarket_us,fanduel,spread,T15M,16,0,0,0,16,0,0,0,0,0,
+polymarket_us,fanduel,spread,T10M,16,0,0,0,16,0,0,0,0,0,
+polymarket_us,fanduel,spread,T5M,16,0,0,0,16,0,0,0,0,0,
+polymarket_us,fanduel,total,T5D,16,0,15,0,1,0,0,0,0,0,
+polymarket_us,fanduel,total,T2D,16,0,1,0,15,0,0,0,0,0,
+polymarket_us,fanduel,total,T1D,16,0,0,0,16,0,0,0,0,0,
+polymarket_us,fanduel,total,T2H,16,0,0,0,16,0,0,0,0,0,
+polymarket_us,fanduel,total,T1H,16,0,0,0,16,0,0,0,0,0,
+polymarket_us,fanduel,total,T45M,16,0,0,0,16,0,0,0,0,0,
+polymarket_us,fanduel,total,T30M,16,0,0,0,16,0,0,0,0,0,
+polymarket_us,fanduel,total,T15M,16,0,0,0,16,0,0,0,0,0,
+polymarket_us,fanduel,total,T10M,16,0,0,0,16,0,0,0,0,0,
+polymarket_us,fanduel,total,T5M,16,0,0,0,16,0,0,0,0,0,
