@@ -1,20 +1,16 @@
-<!-- JANUS_FORECAST_V18 -->
-# Janus Forecast · V18
+<!-- JANUS_FORECAST_V19 -->
+# Janus Forecast · V19
 
-**[Kalshi coverage first](protocols/v18/kalshi.md).** Before training or selection, recover winner, spread and total prices for every game at all ten cutoffs in 2025–26 validation and 2026–27 testing. Archive both ledgers and report gaps separately. Keep all four venues. Never select on test data.
+[Five sport guides](protocols/v19/README.md) · [Execution prompts](protocols/v19/short-prompts.md) · [Target construction](protocols/v19/target-construction.md) · [Acceptance checks](protocols/v19/acceptance.md) · [Previous protocol](protocols/v18/README.md)
 
-[Use the actual line and both quoted payouts as model inputs](protocols/v18/line-inputs.md) in training and at inference. Reprice every supported target at its cutoff. Test price-free, line-only, paired-price, movement and interaction variants chronologically. Report gaps in historical training prices separately.
+[**NFL**](https://nfl.janusforecast.com/) · [**FBS**](https://cfb.janusforecast.com/) · [**NBA**](https://nba.janusforecast.com/) · [**NCAA men**](https://ncaam.janusforecast.com/) · [**NCAA women**](https://ncaaw.janusforecast.com/)
 
-[Five owner guides](protocols/v18/README.md) · [Copy an execution prompt](protocols/v18/short-prompts.md) · [Model caucus](protocols/v18/caucus.md) · [Project exchange](protocols/v18/exchange.md) · [Current evidence](protocols/v18/status.md) · [Check the implementation](protocols/v18/reference/README.md)
+Each game has 108 questions across four venues, three markets and nine cutoffs from two days through five minutes before kickoff. Preserve the schedule revision, market terms, signed line, both payouts and observation time for every question. Record missing prices explicitly and keep each game in the census.
 
-[**NFL**](https://nfl.janusforecast.com/) · [**College football**](https://cfb.janusforecast.com/) · [**NBA**](https://nba.janusforecast.com/) · [**College men**](https://ncaam.janusforecast.com/) · [**College women**](https://ncaaw.janusforecast.com/)
+Train on seasons starting in 2020–24, validate on 2025 and freeze before testing on 2026. Polymarket US uses Kalshi for selection and its own US prices for testing. Each other venue selects and tests on its own prices. Compare the [All-Pro Panel](protocols/v19/caucus.md) with the best individual models on matched questions. Show five leaders and their records across all finals. Earlier reports below preserve their original definitions.
 
-V18 governs new work across five independent competitions. Keep every game visible at all ten decision times. Test shared methods on each competition’s own history. Compare individual picks and three caucuses on matched questions. Track spread and total accuracy separately toward 75%. The existing dashboards retain their actual edition labels until each project publishes new verified results. Earlier reports below preserve their original definitions.
-
-[Injury impact](protocols/v18/injuries.md) · [Algorithm requirements](protocols/v18/algorithms.md) · [Stories](protocols/v18/stories.md)
-
-[Season boundaries](protocols/v18/seasons.md) · Fit on 2020–21 through 2024–25, validate on 2025–26 and test on 2026–27. Football uses the start year. Freeze before testing. [V17 archive](protocols/v17/README.md).
-<!-- /JANUS_FORECAST_V18 -->
+[Source matrix](protocols/v19/venue-models.md) · [Research exchange](protocols/v19/exchange.md) · [Verified status](protocols/v19/status.md) · [Reference checks](protocols/v19/reference/README.md) · [V17 archive](protocols/v17/README.md)
+<!-- /JANUS_FORECAST_V19 -->
 
 <!-- NCAA_V15_CURRENT -->
 ## NCAA Division I basketball · December 7 validation and picks

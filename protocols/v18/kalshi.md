@@ -1,8 +1,8 @@
 # Kalshi coverage comes first
 
-Apply the [four-venue model and market-error protocol](venue-models.md) to new studies. For Polymarket US only, validate and select on FanDuel’s 2025–26 quotes alone. Freeze the choices and test on 2026–27 Polymarket US contracts alone. Use each other venue’s own quotes in both phases. Compare sport-only, market and error-corrected models. Preserve historical, validation and verified forward boards separately.
+Follow [target construction](target-construction.md) and the [source matrix](venue-models.md). Select Polymarket US candidates exclusively on Kalshi 2025–26 and test them on Polymarket US 2026–27 only. Use each other venue’s own prices in both phases. Keep historical leaders, validation choices and verified forward results separate.
 
-Before training or selection, build both season ledgers, recover missing prices and issue a dated gap report. Work separately for NFL, FBS, NBA, Division I men and Division I women. Apply [the season boundaries](seasons.md) to every project.
+Before fitting, recover native history for the five training seasons, build validation and test ledgers, and issue a dated gap report. Refresh the ledgers before selection. Work separately for NFL, FBS, NBA, Division I men and Division I women under the [season boundaries](seasons.md).
 
 | Competition | Validation only | Testing only |
 | --- | --- | --- |
@@ -16,21 +16,24 @@ Before training or selection, build both season ledgers, recover missing prices 
 
 Start with the [official schedule](coverage.md), including unresolved slots. Preserve the edition, official IDs, status and every start-time revision. Keep upcoming, pending and unannounced games separate from finals. Append new finals without changing prior snapshots. Preserve canceled and excluded games with reasons.
 
-For each game create **winner, spread and total** rows at **T−5d, T−2d, T−1d, T−2h, T−1h, T−45m, T−30m, T−15m, T−10m and T−5m**. Use the start known at each deadline in UTC. Mark future deadlines as pending and unknown times as unscheduled. A missing quote never removes a row.
+For each game create **winner, spread and total** rows at **T−2d, T−1d, T−2h, T−1h, T−45m, T−30m, T−15m, T−10m and T−5m**. Use the start known at each deadline in UTC. For future deadlines show the latest verified pair as a changeable preview and mark the deadline as pending. Keep unknown starts unscheduled. A missing quote never removes a row.
 
-NFL validation requires 285 games and 8,550 Kalshi questions. The original 207 exposed test finals require 6,210 questions. Pittsburgh at Jacksonville adds 30 for 6,240 across 208 finals. Add 30 per additional game and reconcile IDs before counting. These are expected questions. Report how many actually have quotes. Preserve weekly locks, flex revisions and Circa independently. Never fill a Kalshi gap with their lines.
+NFL validation requires 285 games and 7,695 Kalshi questions across nine cutoffs. The first 207 exposed test finals require 5,589 questions. Pittsburgh at Jacksonville adds 27 for 5,616 across 208 finals. Add 27 per additional game and reconcile IDs before counting. Preserve weekly locks, flex revisions and Circa independently. Never fill a Kalshi gap with their lines.
+
+The December 2026 NFL validation review verified 7,666 ordinary on-time pairs. Separately it admitted 27 exact title-market pairs, one per cutoff in the two conference finals and Super Bowl, and two later Eagles–Giants observations at their actual decision times. The resulting 7,695 covered questions retain these distinct labels. Recompute the strict comparison without the 29 exceptions. The [dated exception policy](target-construction.md#nfl-worked-example-from-december-16-2026) applies only to those games.
 
 ## Recover the missing windows now
 
-1. Reuse authenticated private receipts first. Match the event and contract, period, orientation, strike, settlement, schedule version and trading window. Search prior editions and archived responses. Queue the remaining windows for both seasons and all ten cutoffs before any fitting.
+1. Reuse authenticated private receipts first. Match the event and contract, period, orientation, strike, settlement, schedule version and trading window. Search prior editions and archived responses. Queue the remaining windows for all applicable seasons and all nine cutoffs before any fitting.
 2. Within authorized quota, use [The Odds API historical routes](https://the-odds-api.com/liveapi/guides/v4/) with the [Kalshi key](https://the-odds-api.com/sports-odds-data/bookmaker-apis.html). Filter requests with `bookmakers=kalshi` and require `kalshi` on the returned book. Request `h2h,spreads,totals`. Check event menus including `alternate_spreads,alternate_totals` wherever supported. Save every eligible strike. Batch shared snapshots and deduplicate requests.
 3. Record the requested deadline, returned snapshot, individual updates, publication, retrieval and receipt clocks. Follow both `previous_timestamp` and `next_timestamp`, recording visited cursors and failures. Find the last eligible pair by the deadline and the first later pregame pair. Search older observations back to opening or documented exhaustion. Stop at pregame closure in the other direction. A later snapshot with an old update time cannot prove earlier availability.
-4. Check eligible native Kalshi archives independently for historical bids and asks, ticker lifecycle, active menus, withdrawals, fees, precision and depth. Only a coherent executable pair from the same contract and instant qualifies under [the pricing rules](markets.md). Do not infer quotes from trades, candle ranges, midpoints, final prices, opposite team contracts or other venues. Do not stitch sources or carry a withdrawn offer forward.
-5. Before the next stage, archive the dated grid, source manifests, query receipts, unresolved IDs, last cursors, quota costs and hashes under the [private storage rules](storage.md). Retain both raw and normalized history. Report quota or access limits and the next distinct recovery action. Never publish licensed payloads.
+4. Check native Kalshi archives independently for bids, asks, ticker lifecycle, active menus, withdrawals, fees, precision and depth. A binary needs both buy sides of the same contract and instant under the [pricing rules](markets.md). A trade, midpoint, candle range or another team's YES cannot fill a missing binary side. Keep raw bids, asks and bar endpoints. Distinguish displayed pairs from verified execution capacity.
+5. For a separately approved two-finalist title comparison, require the official matchup and proof that every other competitor was eliminated by that deadline. Record both named YES asks at the same instant, both contract IDs and full terms. Grade the title predicates on their own settlements. Never infer equivalence to a game contract from a price match.
+6. Before the next stage, archive the dated grid, source manifests, query receipts, unresolved IDs, last cursors, quota costs and hashes under the [private storage rules](storage.md). Retain both raw and normalized history. Report quota or access limits and the next distinct recovery action. Never publish licensed payloads.
 
 ## Preserve the model inputs
 
-[Use the actual line and both quoted payouts as model inputs](line-inputs.md) in training and at inference. Reprice every supported target at its cutoff. Test price-free, line-only, paired-price, movement and interaction variants chronologically. Report gaps in historical training prices separately.
+[Use the actual line and both quoted payouts as model inputs](line-inputs.md) alongside sport features in training and inference. Reprice each supported question. Test the effects of movement, freshness and interactions in chronological folds. Preserve unsupported questions in the coverage report.
 
 ## Report what was actually found
 
@@ -45,6 +48,6 @@ For each sport, season, cohort, market and cutoff show expected, due, pending, e
 | Missing or excluded | Give a reason such as incomplete archive, unavailable side, identity conflict, unsupported market or void. An empty response alone proves no absence. |
 | Pending | Retain future deadlines, schedule uncertainty and unsettled outcomes separately. |
 
-Keep as-issued calls, verified forward issues, by-deadline reconstructions and nearest replays separate. Quote coverage, prediction coverage and graded counts each need a denominator. Show direct calls, fallbacks and exclusions. Publish the permitted aggregate gap report before training and refresh it before selection. Freeze the report and its hashes. A partial study may proceed on explicitly matched rows after this audit. Never describe a complete grid as complete pricing when a required quote is absent.
+Keep as-issued calls, verified forward issues, by-deadline reconstructions and nearest replays separate. Quote coverage, prediction coverage and graded counts each need a denominator. Show direct calls, fallbacks and exclusions. Publish the permitted aggregate gap report before training and refresh it before selection. Freeze the report and its hashes. A partial study may proceed within a documented owner-approved scope after this audit. Never describe a complete grid as complete pricing when a required quote is absent.
 
 Keep test outcomes sealed from training and selection. Do not use test coverage patterns to choose models, cutoffs, policies, features or delegates. Use only 2025 validation for selection and freeze before testing. Previously exposed games remain historical replay. Continue the full four-venue ledger for Kalshi, Polymarket US, DraftKings and FanDuel with separate prices, gaps and matched comparisons.

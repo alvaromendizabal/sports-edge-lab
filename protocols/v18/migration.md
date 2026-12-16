@@ -15,18 +15,20 @@ The [source inventory](contracts/v16-sources.json) pins all 24 files under [V16]
 | V16 source | V18 disposition |
 | --- | --- |
 | [Master](../v16/master.md) and [index](../v16/README.md) | [Five independent owners](README.md), one [master](master.md), every week and all future fixtures, original scientific custody |
-| [Markets](../v16/markets.md) and [clock reference](../v16/reference/cutoffs.py) | [Ten unique times](markets.md), nearest historical neighbor, causal decisions and separate frozen issues, four named venue products |
+| [Markets](../v16/markets.md) and [clock reference](../v16/reference/cutoffs.py) | [Nine unique times](markets.md), exact or latest eligible earlier pairs, separately timed historical comparisons and separate frozen issues, four named venue products |
 | [Models](../v16/models.md) and [transfer procedure](../v15/transfer.md) | [Accuracy and validation](models.md), [new studies](frontier.md), distinct ballots, exposure and forward verification |
 | [Dashboard](../v16/dashboard.md) and [comparison code](../v16/reference/pick_panel.py) | [Janus web and GitHub editions](dashboard.md) with per-policy ownership and team branding |
-| [Execution](../v16/execution.md) and [live supervisor](../../runtime/execution/README.md) | [Bounded multicore work](execution.md), progress, resumable releases, private installation and owner-only production |
+| [Execution](../v16/execution.md) and [live supervisor](../../runtime/execution/README.md) | [Bounded multicore work](execution.md), progress, resumable releases, private installation and owner-controlled production |
 | [NFL](../v16/nfl/owner.md), [FBS](../v16/fbs/owner.md), [NBA](../v16/nba/owner.md), [men](../v16/ncaam/owner.md), [women](../v16/ncaaw/owner.md) | Preserve sport-specific populations, methods, frozen original issues and dated controls. Each V18 owner has its own run prompt. |
 | [Shared NCAA](../v16/ncaa/owner.md) | Keep lease, cache and common engineering compatibility. Maintain separate local leader selection, division-qualified release paths and publication. No sixth scientific owner. |
 
 ## Convert the clocks once
 
-Preserve T5D, T1D, T1H, T45M, T30M and T5M as elapsed horizons. Add T2D, T2H and T10M from their own evidence. Recover T15_BEFORE, T15_EXACT and T15_PREFERRED, including historical spelling variants, as evidence contributing to one T15M row. The old LIVE row is a preview. Map by duration, schedule revision and evidence, never by loosely parsed digits. A five-day key and five-minute key are different.
+Use exactly T2D, T1D, T2H, T1H, T45M, T30M, T15M, T10M and T5M. Map old records by elapsed duration, known schedule revision and evidence. Keep inactive deadlines and products in the historical archive. Exclude their rows from current training, ranks, votes, progress counts, commands, menus and denominators. Recover T15_BEFORE, T15_EXACT and T15_PREFERRED, including historical spelling variants, as evidence for a single T15M row. The former LIVE row is a preview.
 
-Re-evaluate the full snapshot search around all ten times. Preserve later pregame observations for nearest-book reporting with their real signed offsets. Do not add overlapping grade counts, assign an original issue to a new time, move training windows, copy a missing quote or change an earlier signed record. A change in a spread, total, orientation, precision, pricing source or settlement can invalidate a binary answer. Reprice the original law where eligible and produce a distinct reconstruction.
+Apply [target construction](target-construction.md) to every migrated competition. New models must learn jointly from sport inputs, the line where applicable and both payouts. Filter to the four [authorized products](markets.md). For Polymarket US, train from regular FanDuel and eligible native US pairs, select exclusively on Kalshi 2025–26 and test on Polymarket US 2026–27. Keep previous elections under their original source labels. Never transfer a prior rank or a validation result to a changed target.
+
+Re-evaluate all nine times. Preserve later pregame observations with their real signed offsets. Separate approved actual-time decisions, strict by-deadline records and nearest historical comparisons. Do not add overlapping grades, assign old issues to new times, copy a missing quote or alter a signed record. Reprice a compatible frozen joint model where eligible. Register a new fit when any training price, predicate, side, deadline, feature, support or label changes, including affected transformations, calibration, folds, ensembles and downstream elections.
 
 ## Advance without destroying history
 

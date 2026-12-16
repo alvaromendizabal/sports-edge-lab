@@ -1,10 +1,10 @@
 # Select by accuracy and verify out of time
 
-Apply the [four-venue model and market-error protocol](venue-models.md) to new studies. For Polymarket US only, validate and select on FanDuel’s 2025–26 quotes alone. Freeze the choices and test on 2026–27 Polymarket US contracts alone. Use each other venue’s own quotes in both phases. Compare sport-only, market and error-corrected models. Preserve historical, validation and verified forward boards separately.
+Follow the [four-venue model and market-error protocol](venue-models.md). Train DraftKings and FanDuel on their own lines. Add eligible native history to DraftKings for Kalshi and to FanDuel for Polymarket US. Select Polymarket US models, policies, delegates and cutoffs on **Kalshi 2025 only**. Freeze and test on **Polymarket US 2026 only**. Use each other venue’s own quotes for selection and testing. Keep historical, validation and verified forward boards separate.
 
-**[Kalshi coverage first](kalshi.md).** Before training or selection, recover winner, spread and total prices for every game at all ten cutoffs in 2025–26 validation and 2026–27 testing. Archive both ledgers and report gaps separately. Keep all four venues. Never select on test data.
+**[Kalshi coverage first](kalshi.md).** Follow [target construction](target-construction.md) for every season, venue and game. Freeze winner, spread and total prices and gaps at all nine cutoffs before fitting. Refresh before selection. Keep each approved shift at its actual pregame time and repeat the comparison without shifts. Never select on test data.
 
-[Use the actual line and both quoted payouts as model inputs](line-inputs.md) in training and at inference. Reprice every supported target at its cutoff. Test price-free, line-only, paired-price, movement and interaction variants chronologically. Report gaps in historical training prices separately.
+Combine sport features with [the actual line and both quoted payouts](line-inputs.md) in every new candidate. Reprice every supported target at its decision time. Test movement, freshness, interactions and earlier out-of-fold market errors on matched questions. Report training gaps separately.
 
 [Season rules](seasons.md) · Train on 2020–21 through 2024–25. Validate on 2025–26 only. Freeze before testing on 2026–27. Football uses the starting year. No refit on validation or test.
 
@@ -16,13 +16,15 @@ Apply the [algorithm register](contracts/algorithms.json) and [comparison rules]
 
 Rank independently by **competition × venue × market × cutoff × contract design × evidence basis**. Winner, spread and total may have different leaders. Never select on training performance, expected profit, return, the size of winning wagers, selective confidence or a variable subset. Use only validation results for this ranking. Publish historical and verified forward results in [separate boards](dashboard.md#three-leaderboards-for-each-venue), with exposure labels and denominators. Keep the best ordinary policy, unrestricted leader and market control visible even when identical.
 
+At each authorized refresh, append verified finals by game ID. Re-evaluate the best 100 historical models and other eligible challengers per venue, market and cutoff on identical targets. If fewer qualify, report the exact count. Show five distinct historical leaders and their current picks at the selected line where supported. Keep these exposed standings separate from the frozen validation lineup and its prospective decisions. Sign no retroactive issue. Show correct over all official finals before matched correct over graded.
+
 ## Separate the records
 
 | Track | Eligible evidence and use |
 | --- | --- |
 | Training and validation | Train on 2020–24 by start year, including postseason. Fit preprocessing and all learned parameters on earlier training rows. Compare fixed candidates on the single 2025 validation season. Rank by correct calls, comparable Brier and stable ID. |
 | Current test | Evaluate the frozen 2025 choice on every completed 2026 football or 2026–27 basketball game. Use the identical model state. No refit, reselection or use of results to adjust policies. Flag previously seen outcomes. |
-| Archived, season-selected | Preserve earlier exposed policies and their prices, rankings, records and trial counts in a separate historical view. They cannot select preview defaults or count as a blind test. |
+| Archived, season-selected | Preserve earlier exposed policies and their prices, rankings, records and trial counts in a separate historical view. Use a dated alias and never count archived records as blind tests. |
 | Earlier-only weekly | Preserve each actual prior lock and its fit vintage. A reconstructed lock remains separate. Use only the frozen V18 choice and cutoff-eligible facts for new V18 tests. |
 | Independent forward | Count only genuine original issues produced after preregistration and policy freeze, with permitted inputs, immutable on-time delivery and independently checked settlements. Stratify by policy version. Print zero when none have settled. |
 
@@ -38,7 +40,7 @@ Use **available-at-decision** validation for the forward lineup. Report the clos
 
 ## Evaluate the vote as a challenger
 
-Use the [shared caucus procedure](caucus.md) in all five projects. Select contenders on earlier local validation, record each family’s availability, and publish the ranked and direct alternatives separately. For a common binary cohort, report both correct, only the individual correct, only the vote correct and both wrong. The vote’s gain is its sole wins minus its sole losses. Pair every challenger with the incumbent and the market before considering an upgrade.
+Use the [shared All-Pro Panel procedure](caucus.md) in all five projects. Select contenders on earlier local validation, record each family’s availability, and publish the ranked and direct alternatives separately. For a common binary cohort, report both correct, only the individual correct, only the vote correct and both wrong. The vote’s gain is its sole wins minus its sole losses. Pair every challenger with the incumbent and the market before considering an upgrade.
 
 An ensemble improves accuracy only when the members correct enough different errors. Count repeated decisions, common residual errors, direct turnout by family and directional imbalances. Test a genuine reserve and calibrated specialists with fixed eligibility on earlier chronological folds. An exchange candidate enters as a local challenger and must pass the [transfer gates](exchange.md). Use the same frozen selection rule for a loss as for a gain.
 
@@ -52,7 +54,7 @@ Apply the [feature search checks](frontier.md#feature-search-coverage) before el
 
 ## Scoring and claims
 
-For each panel show official finals, eligible, paired, menu-certified, issued, graded, ungraded by reason, direct, fallback, model and control correct/graded, percentage and paired percentage-point change. Include counts for both right, model only, control only and both wrong. Report a 95% Wilson interval, Brier and log loss for supported probabilities, calibration by reliability band, paired week/slate-block bootstrap intervals and sensitivity to dependence and repeated search. Use a registered family-wise procedure such as Holm for declared comparisons. Disclose when there are too few independent blocks. A point lead alone does not prove an edge.
+For each panel show correct over all official finals, eligible, paired, menu-certified, issued, graded, ungraded by reason, direct, fallback, model and control correct/graded, percentage and paired percentage-point change. Include counts for both right, model only, control only and both wrong. Report a 95% Wilson interval, Brier and log loss for supported probabilities, calibration by reliability band, paired week/slate-block bootstrap intervals and sensitivity to dependence and repeated search. Use a registered family-wise procedure such as Holm for declared comparisons. Disclose when there are too few independent blocks. A point lead alone does not prove an edge.
 
 Apply [Accuracy priorities](accuracy-priorities.md) separately to spreads and totals. Compare unrounded accuracy with 66.9%, then 70%, then 75%. Report the separate 75% winner objective at each venue. For a fixed binary cohort with G graded and C correct, the additional correct calls needed at threshold t are **max(0, ceil(t × G) − C)**. Use t = 669/1000, 7/10 or 3/4. Show shortfalls separately in validation and testing. With U unresolved but known binary outcomes in N, show bounds C/N to (C+U)/N. Unknown eligibility stays separate. Zero graded is unavailable. A partial cohort cannot establish season-wide performance.
 

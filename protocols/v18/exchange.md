@@ -1,10 +1,14 @@
 # What the five sports can learn from each other
 
+Follow the [four-venue model and market-error protocol](venue-models.md). Train DraftKings and FanDuel on their own lines. Add eligible native history to DraftKings for Kalshi and to FanDuel for Polymarket US. Select Polymarket US models, policies, delegates and cutoffs on **Kalshi 2025 only**. Freeze and test on **Polymarket US 2026 only**. Use each other venue’s own quotes for selection and testing. Keep historical, validation and verified forward boards separate.
+
 [Season rules](seasons.md) · Train on 2020–21 through 2024–25. Validate on 2025–26 only. Freeze before testing on 2026–27. Football uses the starting year. No refit on validation or test.
+
+Rebuild each [target](target-construction.md) with the receiving competition’s schedule, decision clocks, both payouts and settlement. Preserve the original evidence with its date and source. Transfer the idea and re-evaluate it on local sport and price inputs.
 
 The [reviewed catalog](contracts/exchange.csv) contains ten proposals. Each sport contributes two ideas and receives two. **None of these new transfers has been trained, approved or promoted.** A source result explains why a question is worth asking. The receiving sport must answer it on its own games.
 
-[Record a transfer](contracts/transfer-template.csv) · [Register the local experiment](contracts/trial-template.csv) · [Caucus rules](caucus.md) · [Selection and evidence](models.md)
+[Record a transfer](contracts/transfer-template.csv) · [Register the local experiment](contracts/trial-template.csv) · [All-Pro Panel rules](caucus.md) · [Selection and evidence](models.md)
 
 ## Reviewed evidence through December 14, 2026
 
@@ -35,7 +39,7 @@ Each ID fixes one question on a native Kalshi contract available by its cutoff. 
 ## What each owner does on every return
 
 1. **Read changes.** Check the [earlier transfer ledger](../v15/transfer-ledger.jsonl), the catalog and every project’s new result records since the last verified checkpoint. Reconcile corrections and unsuccessful attempts. Save the reviewed commit and per-project receipt hashes. Missing evidence leaves the prior checkpoint in force.
-2. **Share a finding.** Record the public model alias, family, broad inputs, calibration, policy, blend or caucus rule, benchmark and prior exposure. Include failed controls, direct and fallback counts, coverage limits and a next receiver. Mark unavailable fields unknown. Send no private recipes, feature values, licensed observations, fitted objects, votes tied to private identities or credentials.
+2. **Share a finding.** Record the public model alias, family, broad inputs, calibration, policy, blend or panel rule, benchmark and prior exposure. Include failed controls, direct and fallback counts, coverage limits and a next receiver. Mark unavailable fields unknown. Send no private recipes, feature values, licensed observations, fitted objects, votes tied to private identities or credentials.
 3. **Choose locally.** The receiving owner checks sport rules, eligibility, source rights, roster and injury clocks, season membership, market identity and settlement. Record a decision on each incoming item. Reuse an identical verified local result. A changed definition receives a new trial ID and parent. One owner never launches a different sport.
 4. **Freeze before grading.** After [storage and feature refresh](storage.md), seal the private [trial registry](contracts/trial-template.csv). Include the exact local algorithm and comparator IDs, ablation, negative control, seeds, folds, manifests, family of tests, finite search and budget, stopping rule, planned forward review and minimum support. Timestamp and hash the registration before viewing receiver outcomes. Record earlier data exposure honestly.
 5. **Test and return.** Apply G1 below. Publish one sanitized transfer history with the receiving release, including failures and gaps. Include the next owner’s question and trial ID when proposing a follow-up. Advance the checkpoint only after readback verifies the published records and the private receipts.

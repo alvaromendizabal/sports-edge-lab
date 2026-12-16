@@ -1,8 +1,8 @@
 # Use the quoted line and both payouts in the model
 
-Apply the [four-venue model and market-error protocol](venue-models.md) to new studies. For Polymarket US only, validate and select on FanDuel’s 2025–26 quotes alone. Freeze the choices and test on 2026–27 Polymarket US contracts alone. Use each other venue’s own quotes in both phases. Compare sport-only, market and error-corrected models. Preserve historical, validation and verified forward boards separately.
+Follow [target construction](target-construction.md) and the [source matrix](venue-models.md). Select Polymarket US candidates exclusively on Kalshi 2025–26 and test them on Polymarket US 2026–27 only. Use each other venue’s own prices in both phases. Keep historical leaders, validation choices and verified forward results separate.
 
-Start with the [Kalshi coverage audit](kalshi.md). For each sport, venue, game, market and cutoff, predict the question a reader can actually take. Pass the sealed target into inference every time. Require a study that uses the actual line where applicable **and both quoted payouts as predictors** during fitting and inference. Keep an independent comparison that learns without market inputs. Merely grading a score forecast against a line gives no evidence that the model learned from prices.
+Begin with the [Kalshi coverage audit](kalshi.md). Pass the same sealed question into fitting and inference. Each new candidate must learn from sport features, the actual signed line where applicable **and both quoted payouts as predictors**. Grading an old forecast against a new line cannot demonstrate that the model learned from prices.
 
 ## Bind one question
 
@@ -16,7 +16,7 @@ Use the [line and price rules](markets.md) before evaluating a model or seeing a
 
 For example, a hypothetical home team at −3.5 with gross returns of 1.91 home and 1.97 away gives a spread model three numeric inputs before any derived features. Moving to −4.5 changes the question. Holding −3.5 and changing the returns still changes the input. Recompute the prediction with the frozen fitted pipeline in either case. Never carry over a previous side, confidence or vote as the answer to a different quote.
 
-Score and distribution models with no learned market features must still convert their frozen predictions to the exact target before a pick. Apply the settlement rule to the predicted distribution. Keep any model-based interpolation clearly separate from actual quoted evidence. A classifier that cannot answer another line has a gap on that line. Reprice each delegate and each of the five model choices separately before comparing or voting. Never change a signed prior decision.
+Apply the exact settlement rule to the priced model’s distribution. Keep model interpolation separate from quoted evidence. A classifier unable to answer a different line has a gap on that line. Reprice each delegate and each of the five choices separately before comparing or voting. Never change a signed prior decision.
 
 ## Build features from information available then
 
@@ -30,19 +30,19 @@ Score and distribution models with no learned market features must still convert
 
 Within the [five training seasons](seasons.md), use expanding folds, training-only transformations and out-of-fold predictions. Register the comparison before evaluation. Fit all applicable model families and compare these variants on identical, clock-eligible questions.
 
-1. A market-only control and a separate price-free model trained without market features or market-derived targets.
-2. The same base inputs plus the actual line alone where meaningful. Mark this comparison inapplicable for a straight winner.
-3. The evaluated line where present plus **both payouts**, then test adding implied and no-vig probabilities, overround and quote age.
+1. Build a fixed market control on the chosen pair. It serves as a benchmark and has no learned parameters.
+2. Establish a joint model with verified sport inputs, both offered payouts and the exact line where applicable. Preserve a named winner predicate without a point line.
+3. Test the incremental effect of implied probabilities, no-vig probabilities, overround, quote age and individual side ages.
 4. Add paired movement, rolling changes and menu dispersion. Remove each group in turn.
-5. Add matchup interactions, then remove the market block, each interaction and each underlying component independently.
+5. Add matchup interactions. Remove each optional group and each interaction in turn while keeping the required sport and pricing inputs. Evaluate all variants on the same eligible questions.
 
 Report incremental spread and total accuracy separately, correct counts, denominators, paired changes, calibration, uncertainty, coverage and failures for every cutoff. Keep winner results separate. Use only 2025 validation to select any variant. Freeze the fitted state and choices before testing on 2026. A previously exposed test remains a replay. Never revise a selection using its test performance.
 
 ## Gaps and publication
 
-Report unavailable training prices separately by training year, market, venue and cutoff. Missing historical input blocks a direct price-aware fit for those rows. Do not substitute another year, a different book, a weekly line, an unpaired side or future evidence. Report partial studies on shared support beside the full census. Preserve a separately qualified price-free fallback and label it. If the question itself is unsupported, keep score-only output separate from a wager.
+Report unavailable training prices by year, market, venue and cutoff. A missing source blocks only the affected row in that fit. Preserve other verified rows from the same game. Compare an independently registered pooled model using verified sources and one total weight per game within each market and cutoff. Keep publications without original book clocks in the comparison ledger. An eligible reserve uses the same sealed terms and its own identity. No venue pick can be issued without a supported question.
 
-Record target and feature hashes, fit schema, applied input groups, exclusions, age and fallback at inference. In the [model summary](features.md#what-this-model-uses), say whether the model learned from the line, both payouts, movement or none of these. Keep exact private transformations, credentials and restricted observations out of public releases.
+Record target and feature hashes, fit schema, applied input groups, exclusions, age and fallback at inference. In the [model summary](features.md#what-this-model-uses), explain which sport features, prices and derived signals the selected model actually used. Keep exact private transformations, credentials and restricted observations out of public releases.
 
 ## Check the adapter
 

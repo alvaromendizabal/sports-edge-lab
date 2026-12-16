@@ -30,8 +30,31 @@ class Documents(unittest.TestCase):
             self.assertIn(project["owner"],prompt)
             self.assertTrue(project["owner"].endswith(f"/protocols/v18/{key}/owner.md"))
             self.assertIn("I launch the main.",prompt)
+            version = project["owner"].rsplit("/",2)[0]
+            for document in ("target-construction.md","venue-models.md"):
+                self.assertIn(f"{version}/{document}",prompt)
+            self.assertIn("Never refit",prompt)
+            self.assertIn("Regrade up to 100 frozen models per venue, market and cutoff",prompt)
+            self.assertIn("correct over all finals",prompt)
             for row in POLICY["cutoffs"]:
                 self.assertIn(row["label"],guide)
+                self.assertIn(row["label"],prompt)
+
+    def test_target_guide_and_source_policy(self):
+        rules = POLICY["target_construction"]
+        guide = REPO / rules["guide"]
+        self.assertEqual(guide, ROOT / "target-construction.md")
+        body = guide.read_text()
+        self.assertEqual(re.findall(r"`(T\d+[DHM])`",body),[c["key"] for c in POLICY["cutoffs"]])
+        self.assertEqual(POLICY["snapshots"]["preferred_distance_seconds"],
+                         dict(T2D=21600,T1D=21600,T2H=1800,T1H=600,T45M=600,
+                              T30M=600,T15M=600,T10M=600,T5M=600))
+        for term in ("Kalshi 2025 only","27 questions per game per venue","108 rows per game",
+                     "47h03","2h24","earlier pair","target hashes","outcomes"):
+            self.assertIn(term,body)
+        self.assertTrue(POLICY["coverage"]["freeze_before_fitting"])
+        self.assertTrue(POLICY["coverage"]["refresh_before_selection"])
+        self.assertTrue(POLICY["coverage"]["owner_approval_for_unresolved_training_gaps"])
 
     def test_links(self):
         for p in ROOT.rglob("*.md"):

@@ -25,6 +25,18 @@ class CapacityTests(unittest.TestCase):
             dict(occupied=42), dict(tokens=30, occupied=12), {})]
         self.assertEqual(sequence, [4, 47, 41, 30, 0, 30, 47])
 
+    def test_larger_grants_require_exclusive_qualified_host(self):
+        for size in (16,24,48):
+            cpu = size * 4
+            host = dict(instance=f"ml.c7i.{size}xlarge",cpu=cpu,tokens=cpu,
+                        memory_slots=cpu,io_slots=cpu)
+            self.assertEqual(self.slots(**host),cpu-1)
+            self.assertEqual(self.slots(**host,native_threads=2),(cpu-1)//2)
+            self.assertEqual(self.slots(**host,qualified=False),42)
+            self.assertEqual(self.slots(**host,solo=False),42)
+            self.assertEqual(self.slots(**host,waiting=1,occupied=1),40)
+            self.assertEqual(self.slots(**host,max_workers=22),22)
+
     def test_effective_capacity(self):
         for changes, expected in (
             (dict(native_threads=2), 23), (dict(occupied=1, native_threads=2), 20),
@@ -39,16 +51,21 @@ class CapacityTests(unittest.TestCase):
 
     def test_enforce_recorded_grant(self):
         args = dict(stage="Train", step="Fit", total=47, running=47, active=47, admitted=47)
-        self.assertIn("47/47 active", progress(**args, grant=self.slots()))
+        meter = ComputeMeter(approved_instance="ml.c7i.12xlarge")
+        with self.assertRaises(ValueError):
+            progress(**args,grant=self.slots(),meter=meter)
+        meter.set_verified_rate("ml.c7i.12xlarge",2.57)
+        self.assertIn("47/47 active", progress(**args, grant=self.slots(), meter=meter))
         for grant in (42, 46, 48, True):
             with self.subTest(grant), self.assertRaises(ValueError):
-                progress(**args, grant=grant)
+                progress(**args, grant=grant, meter=meter)
 
 
 class CostTests(unittest.TestCase):
     def setUp(self):
         self.now = 5.
-        self.meter = ComputeMeter(clock=lambda: self.now, prior_reserved_usd=75)
+        self.meter = ComputeMeter(clock=lambda: self.now, prior_reserved_usd=75,
+                                  approved_instance="ml.c7i.12xlarge")
         self.budget = dict(current_bound_usd=20.03, proposed_usd=4, closeout_usd=1)
 
     def verify(self):
@@ -64,6 +81,19 @@ class CostTests(unittest.TestCase):
                 self.meter.set_verified_rate(host, price)
             with self.assertRaises(RuntimeError):
                 self.meter.check_admission(**self.budget)
+
+    def test_preferred_host_rate_and_worker_ceiling(self):
+        meter = ComputeMeter(clock=lambda: self.now)
+        with self.assertRaises(ValueError):
+            meter.set_verified_rate("ml.c7i.12xlarge",2.57)
+        meter.set_verified_rate("ml.c7i.48xlarge",10.282)
+        self.now += 3600
+        line = progress("Train","Fit",191,running=191,active=191,admitted=191,grant=191,meter=meter)
+        self.assertIn("191/191 active",line)
+        self.assertIn("$10.28 at $10.282/h",line)
+        self.assertEqual(meter.snapshot()["run_instance_estimate_usd"],10.282)
+        with self.assertRaises(ValueError):
+            progress("Train","Fit",192,running=192,active=192,admitted=192,grant=192,meter=meter)
 
     def test_preflight_heartbeat_and_upload(self):
         self.now += 120  # Time spent verifying prerequisites belongs to this invocation.
@@ -88,6 +118,7 @@ class CostTests(unittest.TestCase):
         old = self.meter.check_admission(**self.budget)
         self.now += 7200  # App time outside the run.
         self.meter = ComputeMeter(clock=lambda: self.now,
+                                  approved_instance="ml.c7i.12xlarge",
                                   prior_reserved_usd=old["guard_bound_not_bill_usd"])
         self.assertIn("rate pending", self.meter.line())
         self.verify()
@@ -113,7 +144,7 @@ class CostTests(unittest.TestCase):
 
     def test_real_elapsed_clock(self):
         before = monotonic()
-        meter = ComputeMeter()
+        meter = ComputeMeter(approved_instance="ml.c7i.12xlarge")
         meter.set_verified_rate("ml.c7i.12xlarge", 2.57)
         event = meter.snapshot()
         elapsed = event["compute_elapsed_seconds"]

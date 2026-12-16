@@ -1,0 +1,117 @@
+{
+  "forecast_families": [
+    "XGBoost",
+    "LightGBM",
+    "CatBoost",
+    "TensorFlow",
+    "PyTorch",
+    "Ridge",
+    "ExtraTrees",
+    "RandomForest"
+  ],
+  "classifiers_and_policies": [
+    "DecisionTreeClassifier",
+    "ExtraTreeClassifier",
+    "RandomForestClassifier",
+    "ExtraTreesClassifier",
+    "AdaBoostClassifier",
+    "GradientBoostingClassifier",
+    "HistGradientBoostingClassifier",
+    "BaggingClassifier",
+    "VotingClassifier",
+    "StackingClassifier",
+    "GaussianNB",
+    "BernoulliNB",
+    "LogisticRegression",
+    "LinearDiscriminantAnalysis",
+    "KNeighborsClassifier",
+    "CalibratedClassifierCV",
+    "WeeklyCombinedLogistic",
+    "WeeklyNonlinearLogistic",
+    "WeeklyShrunkGaussianNB",
+    "WeeklyRidgeResidual",
+    "SGDClassifier",
+    "MLPClassifier",
+    "QuadraticDiscriminantAnalysis",
+    "ComplementNB",
+    "WeeklyCombinedLogisticLagFallback",
+    "WeeklyNonlinearLogisticLagFallback",
+    "WeeklyShrunkGaussianNBLagFallback",
+    "WeeklyRidgeResidualLagFallback"
+  ],
+  "regressors": [
+    "DecisionTreeRegressor",
+    "ExtraTreeRegressor",
+    "RandomForestRegressor",
+    "ExtraTreesRegressor",
+    "AdaBoostRegressor",
+    "GradientBoostingRegressor",
+    "HistGradientBoostingRegressor",
+    "BaggingRegressor",
+    "VotingRegressor",
+    "StackingRegressor",
+    "KNeighborsRegressor",
+    "BayesianRidge",
+    "HuberRegressor",
+    "ElasticNet",
+    "TweedieRegressor",
+    "PoissonRegressor",
+    "KernelRidge",
+    "SVR",
+    "MLPRegressor",
+    "Ridge",
+    "PLSRegression",
+    "MedianHistogramBoost"
+  ],
+  "scope": "Local review catalog for five competitions. Keep supported methods, genuine controls and explicit exclusions. Multiple settings never create new voting families.",
+  "contract": "Apply the assigned sources, training origins and settlement terms in policy.json. Keep a fixed sport and paired-market core in every new model, including reserves. Preserve prior method IDs as historical diagnostics when they lack this core.",
+  "calibrations": [
+    "uncalibrated",
+    "logistic",
+    "isotonic",
+    "predeclared conditional"
+  ],
+  "combinations": [
+    "mean",
+    "reverse mean",
+    "Brier-weighted mean",
+    "majority vote",
+    "logistic stack",
+    "Platt mean",
+    "isotonic mean"
+  ],
+  "ablations": [
+    "omit each family",
+    "retain each optional group alone with the core",
+    "omit each optional group with the core"
+  ],
+  "policies": [
+    "direct",
+    "reversed",
+    "registered same-question reserve with paired market inputs",
+    "market control",
+    "no call on missing evidence"
+  ],
+  "votes": [
+    "popular",
+    "equal_family",
+    "validation_weighted"
+  ],
+  "local_adaptations": [
+    "previous-period baselines",
+    "short, medium and long histories",
+    "opponent and dispersion ablations",
+    "matchup and trend models",
+    "form with paired market inputs",
+    "residual distributions",
+    "secondary score models"
+  ],
+  "historical_diagnostics": [
+    "WeeklyMarketLogistic",
+    "WeeklyFormLogistic",
+    "WeeklyMarketLogisticLagFallback",
+    "WeeklyFormLogisticLagFallback"
+  ],
+  "weight_learning": "Earlier out-of-fold predictions within 2020–2024 only. Validation determines rankings and registered voting points.",
+  "family_roster": "Treat the eight forecast families as a benchmark. Include each qualifying family in the election and document missing representatives."
+}

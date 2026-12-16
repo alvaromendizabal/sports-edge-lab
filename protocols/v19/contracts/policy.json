@@ -1,0 +1,444 @@
+{
+  "edition": "Janus Forecast V19",
+  "cutoffs": [
+    {
+      "key": "T2D",
+      "label": "T−2d",
+      "minutes": 2880
+    },
+    {
+      "key": "T1D",
+      "label": "T−1d",
+      "minutes": 1440
+    },
+    {
+      "key": "T2H",
+      "label": "T−2h",
+      "minutes": 120
+    },
+    {
+      "key": "T1H",
+      "label": "T−1h",
+      "minutes": 60
+    },
+    {
+      "key": "T45M",
+      "label": "T−45m",
+      "minutes": 45
+    },
+    {
+      "key": "T30M",
+      "label": "T−30m",
+      "minutes": 30
+    },
+    {
+      "key": "T15M",
+      "label": "T−15m",
+      "minutes": 15
+    },
+    {
+      "key": "T10M",
+      "label": "T−10m",
+      "minutes": 10
+    },
+    {
+      "key": "T5M",
+      "label": "T−5m",
+      "minutes": 5
+    }
+  ],
+  "markets": [
+    "winner",
+    "spread",
+    "total"
+  ],
+  "venues": [
+    "kalshi",
+    "polymarket_us",
+    "draftkings",
+    "fanduel"
+  ],
+  "books": [
+    "draftkings",
+    "fanduel"
+  ],
+  "exchanges": [
+    "kalshi",
+    "polymarket_us"
+  ],
+  "feed": "The Odds API",
+  "snapshots": {
+    "historical": "Keep the nearest pregame pair separately. Prefer the earlier observation on ties. Later pairs never qualify at the original deadline.",
+    "decision": "Exact pair or latest earlier eligible pair against the schedule revision known at decision time",
+    "forward": "original verified issue only",
+    "preferred_distance_seconds": {
+      "T2D": 21600,
+      "T1D": 21600,
+      "T2H": 1800,
+      "T1H": 600,
+      "T45M": 600,
+      "T30M": 600,
+      "T15M": 600,
+      "T10M": 600,
+      "T5M": 600
+    },
+    "outside_preferred_window": "Flag age and verify continued eligibility. Reject withdrawn, superseded or conflicting offers.",
+    "shifted_decision": "Require explicit policy approval, a distinct actual time and a strict comparison without shifts. Keep the nominal deadline and original gap.",
+    "preview": "Latest verified pair with observation time and a change warning until the future deadline arrives",
+    "display_only": "Historical replay with no claim of size, fills or signed forward issues"
+  },
+  "selection": {
+    "objective": "accuracy",
+    "milestone_markets": [
+      "spread",
+      "total"
+    ],
+    "first_milestone": 0.669,
+    "ambition": 0.75,
+    "roles": 5,
+    "fallback": "registered_before_outcomes",
+    "ties": [
+      "comparable_brier",
+      "stable_id"
+    ],
+    "goal": 0.75,
+    "milestones": [
+      0.669,
+      0.7,
+      0.75
+    ],
+    "rank_season": 2025,
+    "training_sources_by_venue": {
+      "kalshi": [
+        "draftkings",
+        "kalshi"
+      ],
+      "polymarket_us": [
+        "fanduel",
+        "polymarket_us"
+      ],
+      "draftkings": [
+        "draftkings"
+      ],
+      "fanduel": [
+        "fanduel"
+      ]
+    },
+    "validation_source_by_venue": {
+      "kalshi": "kalshi",
+      "polymarket_us": "kalshi",
+      "draftkings": "draftkings",
+      "fanduel": "fanduel"
+    },
+    "test_source_by_venue": {
+      "kalshi": "kalshi",
+      "polymarket_us": "polymarket_us",
+      "draftkings": "draftkings",
+      "fanduel": "fanduel"
+    },
+    "native_history": "Require independently verified eligibility. Report missing source periods separately.",
+    "global_polymarket": "separate_feasibility_audit_only",
+    "validation_scope": "Use the assigned source for every validation choice, including support, policy, training recipe, thresholds, delegates, reserves, weights and cutoff.",
+    "historical_roster_size": 100,
+    "showcase_size": 5,
+    "historical_sort": [
+      "correct_over_all_finals",
+      "matched_accuracy",
+      "immutable_rank"
+    ],
+    "historical_reselection": "Regrade each panel on authorized refresh. Only historical ranks may change. Keep signed issues and frozen validation choices immutable.",
+    "trained_candidate_inputs": [
+      "sport_features",
+      "contract_predicate",
+      "signed_line_if_applicable",
+      "both_gross_payouts"
+    ],
+    "comparisons": [
+      "draftkings",
+      "fanduel",
+      "both_books",
+      "game_weighted_books",
+      "eligible_native_history",
+      "assigned_recipe",
+      "compatible_pooled",
+      "out_of_fold_market_errors"
+    ],
+    "sport_only": "historical_diagnostic_only",
+    "market_only": "control_only"
+  },
+  "execution": {
+    "worker_target": [
+      4,
+      42
+    ],
+    "absolute_shared_max": 42,
+    "heartbeat_seconds": [
+      10,
+      15
+    ],
+    "max_compute_cost_usd": 200,
+    "max_hours": 24,
+    "max_part_mib": 512,
+    "owner_launch_only": true,
+    "qualified_solo_max": 191,
+    "coordination_vcpus": 1,
+    "preferred_instance": "ml.c7i.48xlarge",
+    "example_verified_rate_usd_per_hour": 10.282,
+    "rate_verification_required": true,
+    "estimate_basis": "monotonic_elapsed_seconds_this_invocation * verified_host_rate / 3600",
+    "guard_separate": true,
+    "delegation": "explicit_current_run_only",
+    "qualified_solo_max_by_instance": {
+      "ml.c7i.12xlarge": 47,
+      "ml.c7i.16xlarge": 63,
+      "ml.c7i.24xlarge": 95,
+      "ml.c7i.48xlarge": 191
+    },
+    "qualified_solo_scope": "Use the matching host ceiling only for an explicitly authorized exclusive job. Apply sport limits, the CPU grant, ready work, thread consumption, memory, I/O and pressure limits. Preserve capacity for coordination.",
+    "shared_scope": "Count simultaneous projects and native threads together. Enforce any stricter project limit.",
+    "rate_scope": "Verify the selected live JupyterLab app, region, size and hourly rate before computing. Example rates provide no spending or launch authorization.",
+    "unattended_updates": false,
+    "feature_refresh": "Refresh changed or stale inputs once per feature. Verify as-of times and reuse only content-matched dependencies.",
+    "warm_resume": "Rebuild changed targets, downstream fits and ensembles. Reuse only verified compatible work.",
+    "preferred_instance_project": "nfl",
+    "example_rate_region": "us-west-2",
+    "example_rates_by_instance": {
+      "ml.c7i.12xlarge": 2.57,
+      "ml.c7i.16xlarge": 3.427,
+      "ml.c7i.24xlarge": 5.141,
+      "ml.c7i.48xlarge": 10.282
+    },
+    "worker_target_scope": "Shared default. Exclusive qualified runs use the applicable per-instance limit and one coordination vCPU, subject to stricter sport limits and resource availability."
+  },
+  "projects": {
+    "nfl": {
+      "sport_key": "americanfootball_nfl",
+      "season": "2026",
+      "host": "https://nfl.janusforecast.com/",
+      "owner": "https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v19/nfl/owner.md",
+      "github_edition": "docs/nfl/v19/",
+      "history": "Train 2020–2024, validate 2025, test 2026 by official season start year including postseason"
+    },
+    "fbs": {
+      "sport_key": "americanfootball_ncaaf",
+      "season": "2026",
+      "host": "https://cfb.janusforecast.com/",
+      "owner": "https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v19/fbs/owner.md",
+      "github_edition": "docs/fbs/v19/",
+      "history": "Train 2020–2024, validate 2025, test 2026 by official season start year including postseason"
+    },
+    "nba": {
+      "sport_key": "basketball_nba",
+      "season": "2026–27",
+      "host": "https://nba.janusforecast.com/",
+      "owner": "https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v19/nba/owner.md",
+      "github_edition": "docs/nba/v19/",
+      "history": "Train 2020–2024, validate 2025, test 2026 by official season start year including postseason"
+    },
+    "ncaam": {
+      "sport_key": "basketball_ncaab",
+      "season": "2026–27",
+      "host": "https://ncaam.janusforecast.com/",
+      "owner": "https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v19/ncaam/owner.md",
+      "github_edition": "docs/ncaam/v19/",
+      "history": "Train 2020–2024, validate 2025, test 2026 by official season start year including postseason"
+    },
+    "ncaaw": {
+      "sport_key": "basketball_wncaab",
+      "season": "2026–27",
+      "host": "https://ncaaw.janusforecast.com/",
+      "owner": "https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v19/ncaaw/owner.md",
+      "github_edition": "docs/ncaaw/v19/",
+      "history": "Train 2020–2024, validate 2025, test 2026 by official season start year including postseason"
+    }
+  },
+  "coverage": {
+    "population": "all official fixtures and postseason slots by stable ID",
+    "base_opportunities_per_game": 108,
+    "compare_every_final": true,
+    "reconcile": [
+      "direct_graded",
+      "fallback_graded",
+      "ungraded_with_reason"
+    ],
+    "fixed_game_count": null,
+    "opportunities_per_game_per_venue": 27,
+    "source_counts": "Count distinct source questions once. Report assigned training and selection support separately by model venue.",
+    "stages": [
+      "training",
+      "validation",
+      "historical_replay",
+      "verified_forward"
+    ],
+    "primary_accuracy": "correct_over_official_finals",
+    "secondary_accuracy": "correct_over_matched_graded",
+    "freeze_before_fitting": true,
+    "refresh_before_selection": true,
+    "owner_approval_for_unresolved_training_gaps": true,
+    "missing_pair": "Preserve the fixture and the gap. Exclude only the unsupported question in an authorized partial study. Never substitute another source under the missing venue.",
+    "pooled_weight": "one_per_game_within_market_and_cutoff",
+    "published_reports_without_verified_updates": "comparison_only",
+    "append_finals": "Append once per stable ID at each authorized refresh and preserve previous editions."
+  },
+  "caucus": {
+    "families": [
+      "XGBoost",
+      "LightGBM",
+      "CatBoost",
+      "TensorFlow",
+      "PyTorch",
+      "Ridge",
+      "ExtraTrees",
+      "RandomForest"
+    ],
+    "max_per_family_market": 100,
+    "min_pairwise_disagreement": 0.05,
+    "distinct_masks": true,
+    "votes": [
+      "popular",
+      "equal_family",
+      "validation_weighted"
+    ],
+    "points": 10000,
+    "cap_per_family": 2000,
+    "low_turnout_fraction": 0.1,
+    "min_families_with_majority_and_turnout": 5,
+    "automatic_promotion": false,
+    "display_name": "All-Pro Panel",
+    "families_scope": "Incumbent benchmark. Register all eligible additional families independently and report every exclusion.",
+    "fit_ensemble_weights": "expanding_training_out_of_fold_only"
+  },
+  "exchange": {
+    "catalog": "exchange.csv",
+    "return_template": "transfer-template.csv",
+    "local_refit_required": true,
+    "share_fitted_state": false
+  },
+  "brand": {
+    "mark": "Cutback #53",
+    "first_visit": "Porcelain",
+    "reset": "Porcelain",
+    "accent": "#183FAD",
+    "background": "#F2F6FE"
+  },
+  "research_requirements": {
+    "distinct_sklearn_minimum_per_sport": 25,
+    "named_methods_to_attempt": 28,
+    "manifest": "protocols/v19/contracts/algorithms.json",
+    "exclude_variants": true,
+    "extras": [
+      "XGBoost",
+      "LightGBM",
+      "CatBoost",
+      "PyTorch",
+      "TensorFlow"
+    ],
+    "injury_impact": "protocols/v19/injuries.md",
+    "approved_stories": "protocols/v19/stories.md",
+    "algorithm_leaderboard_required": true,
+    "distinct_sklearn_minimum_per_market": {
+      "spread": 25,
+      "total": 25
+    }
+  },
+  "version": 19,
+  "season_split": {
+    "season_key": "official_start_year",
+    "include_postseason": true,
+    "train": [
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ],
+    "oof_origins": [
+      2022,
+      2023,
+      2024
+    ],
+    "validation": 2025,
+    "test": 2026,
+    "missing_clocked_inputs": "partial_only",
+    "fit_on_validation": false,
+    "fit_on_test": false,
+    "lock_before_test": true
+  },
+  "target_construction": {
+    "guide": "protocols/v19/target-construction.md",
+    "key": [
+      "competition",
+      "season",
+      "game_id",
+      "schedule_revision",
+      "venue",
+      "market",
+      "design",
+      "cutoff",
+      "timing_policy"
+    ],
+    "seal": [
+      "nominal_deadline_utc",
+      "decision_utc",
+      "observation_utc",
+      "positive_update_utc",
+      "negative_update_utc",
+      "event_id",
+      "positive_contract_id",
+      "negative_contract_id",
+      "positive_side",
+      "negative_side",
+      "signed_line",
+      "period",
+      "settlement_predicate",
+      "overtime_rule",
+      "draw_rule",
+      "equality_rule",
+      "refund_rule",
+      "void_rule",
+      "positive_gross",
+      "negative_gross",
+      "fee_basis",
+      "positive_size",
+      "negative_size",
+      "menu_sha256",
+      "terms_sha256",
+      "receipt_sha256",
+      "evidence_scope",
+      "gap_reason",
+      "schedule_sha256",
+      "revision_published_utc",
+      "start_utc",
+      "observation_published_utc",
+      "prior_target_sha256"
+    ],
+    "exclude_from_hash": [
+      "outcomes",
+      "prediction",
+      "grades",
+      "model_id"
+    ],
+    "source_priority": "kalshi",
+    "verify_without_outcomes": true,
+    "sportsbook_line": "designated_main",
+    "exchange_strike_order": [
+      "smaller_gross_desc",
+      "larger_gross_desc",
+      "contract_id_asc"
+    ],
+    "fixed_control": "shorter_gross_payout",
+    "tied_controls": {
+      "native_binary": "no",
+      "two_team_yes": "home",
+      "sportsbook_winner": "home",
+      "sportsbook_spread": "home",
+      "sportsbook_total": "under",
+      "draw_market": "registered_order"
+    },
+    "title_contracts": "Require a separately approved title design and verified finalist gate. Preserve both affirmative identifiers and distinct settlement terms.",
+    "flex_revision": "Require official announcement, matched event identity, both clocks and independent corroboration. Preserve earlier locks.",
+    "template": "contracts/target-template.csv",
+    "template_use": "Keep one private evidence row per scheduled source question and policy version, including unresolved questions. Store raw identifiers and receipt locations privately. Share only sanitized public summaries.",
+    "digest_rule": "Seal the ordered key and observations before connecting grades or predictions. Store observation scope and an explicit null for unknown fields. Never count an absent side as a pair."
+  }
+}

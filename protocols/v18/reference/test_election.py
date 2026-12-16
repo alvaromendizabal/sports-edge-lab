@@ -26,6 +26,16 @@ def slate(family, size):
 
 
 class Selection(unittest.TestCase):
+    def test_us_delegate_election(self):
+        panel = ("nfl","polymarket_us",*PANEL[2:])
+        candidates = [replace(model("a"),panel=panel)]
+        for source in (None,"fanduel","polymarket_us"):
+            with self.assertRaises(ValueError):
+                elect(panel,held(),candidates,"A",validation_source=source)
+        result = elect(panel,held(),candidates,"A",validation_source="kalshi")
+        self.assertEqual(result.validation_source,"kalshi")
+        self.assertEqual(result.roster["A"],("a",))
+
     def test_validation_only(self):
         a = model("A", 1, [0, 1], n=12)
         b = model("B", 2, range(2, 6), n=12)

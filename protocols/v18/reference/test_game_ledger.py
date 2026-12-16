@@ -17,11 +17,12 @@ class CoverageTests(unittest.TestCase):
         for project in POLICY["projects"]:
             report = audit(project, ["a","b"], [extra],
                            ((p,[self.a,self.b]) for p in (*self.panels, extra)))
-            self.assertEqual(len(report),121)
+            self.assertEqual(len(report),109)
             self.assertEqual(report[extra]["graded"],1)
             self.assertEqual(report[extra]["gaps"], {"no verified offer":1})
             self.assertEqual(report[extra]["accuracy"],1)
-        self.assertEqual(len(self.panels) * 207,24840)
+            self.assertEqual(report[extra]["all_finals_accuracy"],0.5)
+        self.assertEqual(len(self.panels) * 208,22464)
 
     def test_unsupported_and_empty(self):
         gap = Decision("a",None,"gap",reason="contract not verified")

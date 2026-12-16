@@ -8,7 +8,7 @@ from datetime import datetime, timedelta
 import json
 from pathlib import Path
 from season_split import Evidence, Fold, label
-from janus import CUTOFFS, MARKETS, POLICY, VENUES, fingerprint, utc
+from janus import CUTOFFS, MARKETS, POLICY, VENUES, fingerprint, utc, check_source
 
 
 def stamp(t):
@@ -31,6 +31,10 @@ def verify(frozen, outcomes):
         if (project not in POLICY["projects"] or venue not in VENUES or
                 market not in MARKETS or horizon not in CUTOFFS or not design or not policy):
             raise ValueError("Invalid issue scope")
+        check_source(venue,2025,original.get("validation_source"))
+        check_source(venue,2026,original.get("price_source"))
+        if original.get("display_only") is not False:
+            raise ValueError("An original issue must explicitly exclude display-only evidence")
         if original["kind"] != "original" or original["basis"] != "decision":
             raise ValueError("Cannot admit a preview or replay")
         if r["frozen_policy"] != policy or r["sealed_target"] != original["target"]:

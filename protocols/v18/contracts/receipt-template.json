@@ -74,7 +74,17 @@
     "extended_opportunities": null,
     "missing_by_reason_sha256": null,
     "timing_sha256": null,
-    "comparison_sha256": null
+    "comparison_sha256": null,
+    "counts_by_stage_source_season_market_cutoff_sha256": null,
+    "shared_sources_deduplicated_sha256": null,
+    "exact": null,
+    "earlier": null,
+    "approved_shifts": null,
+    "title_pairs": null,
+    "display_only": null,
+    "unresolved": null,
+    "correct_over_finals": null,
+    "correct_over_graded": null
   },
   "compute": {
     "instance": null,
@@ -85,7 +95,15 @@
     "observed_workers": null,
     "prior_reservations": null,
     "guard_limit_usd": null,
-    "guard_result": null
+    "guard_result": null,
+    "region": null,
+    "effective_vcpus": null,
+    "shared_workers": null,
+    "native_threads": null,
+    "qualified_grant": null,
+    "throughput": null,
+    "pressure": null,
+    "qualification_evidence_sha256": null
   },
   "launch": {
     "authority": null,
@@ -129,5 +147,27 @@
     "lock_sha256": null,
     "lock_utc": null,
     "exposure": null
+  },
+  "target_evidence": {
+    "source_assignment_sha256": null,
+    "timing_policy_sha256": null,
+    "scheduled_starts_sha256": null,
+    "event_mapping_sha256": null,
+    "both_sides_sha256": null,
+    "settlements_sha256": null,
+    "menu_sha256": null,
+    "prefit_gaps_sha256": null,
+    "preselection_gaps_sha256": null,
+    "gap_changes_sha256": null,
+    "target_replay_without_outcomes_sha256": null,
+    "unresolved_training_approval": null,
+    "strict_comparison_sha256": null,
+    "shifted_decisions_sha256": null,
+    "title_pairs_sha256": null,
+    "pooled_game_weights_sha256": null,
+    "feature_clocks_sha256": null,
+    "training_dependencies_sha256": null,
+    "selection_lock_sha256": null,
+    "verified_forward_issues_sha256": null
   }
 }

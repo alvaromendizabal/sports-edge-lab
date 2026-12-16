@@ -17,6 +17,45 @@ VENUES = tuple(POLICY["venues"])
 MARKETS = tuple(POLICY["markets"])
 
 
+def price_sources(venue: str, season: int):
+    """Return the permitted source IDs for the primary recipe in this season.
+
+    Additional training comparisons, including pooled books, have their own
+    registered source sets. They share the primary validation and test routes.
+    """
+    if venue not in VENUES or type(season) is not int:
+        raise ValueError("Unknown target venue or season")
+    split, rules = POLICY["season_split"], POLICY["selection"]
+    if season in split["train"]:
+        return tuple(rules["training_sources_by_venue"][venue])
+    for stage in ("validation", "test"):
+        if season == split[stage]:
+            return (rules[stage + "_source_by_venue"][venue],)
+    raise ValueError("Season outside frozen split")
+
+
+def check_source(venue: str, season: int, source: str):
+    if source not in price_sources(venue, season):
+        raise ValueError("Quote source does not match the venue and season")
+    return source
+
+
+def pooled_weights(rows):
+    """One unit per game in a single training market and cutoff.
+
+    Supply (game, book) pairs for eligible offers only. No new offer is created.
+    """
+    rows = list(rows)
+    if len(rows) != len(set(rows)):
+        raise ValueError("Duplicate game and book")
+    counts = {}
+    for game, book in rows:
+        if not game or book not in POLICY["books"]:
+            raise ValueError("Expected a stable game ID and regular sportsbook")
+        counts[game] = counts.get(game, 0) + 1
+    return {(game, book): Fraction(1, counts[game]) for game, book in rows}
+
+
 def utc(t: datetime) -> datetime:
     if t.utcoffset() is None:
         raise ValueError("Timezone required")
@@ -34,6 +73,33 @@ def census(project: str, fixture_ids: Iterable[str]):
 def fingerprint(rows) -> str:
     return sha256(json.dumps(rows, sort_keys=True, allow_nan=False,
                              separators=(",", ":")).encode()).hexdigest()
+
+
+def target_sha256(row) -> str:
+    """Seal a normalized target or gap independently of outcomes and calls.
+
+    The source adapter authenticates terms and evidence, normalizes UTC and
+    exact decimal strings, and supplies None for every unknown field. A digest
+    binds the evidence. It does not certify eligibility.
+    """
+    rules = POLICY["target_construction"]
+    fields = rules["key"] + rules["seal"]
+    if any(name not in row for name in fields):
+        raise ValueError("Missing target fields. Use explicit nulls for unknown evidence")
+    if (any(row[name] in (None, "") for name in rules["key"])
+            or row["competition"] not in POLICY["projects"] or row["venue"] not in VENUES
+            or row["market"] not in MARKETS or row["cutoff"] not in CUTOFFS):
+        raise ValueError("Incomplete or foreign target key")
+    if not row["evidence_scope"]:
+        raise ValueError("Specify the evidence basis, including for gaps")
+    if not row["gap_reason"]:
+        if any(row[name] in (None, "") for name in (
+                "positive_side", "negative_side", "positive_gross", "negative_gross",
+                "observation_utc", "settlement_predicate", "receipt_sha256")):
+            raise ValueError("Incomplete pair requires a gap reason")
+        if row["market"] != "winner" and row["signed_line"] in (None, ""):
+            raise ValueError("Missing line on a spread or total")
+    return fingerprint([(name,row[name]) for name in fields])
 
 
 @dataclass(frozen=True)
@@ -66,6 +132,8 @@ def target(venue: str, market: str, menu: Iterable[Offer], *, alternate=False):
         raise ValueError("Bind the registered winner predicate first")
     if venue in POLICY["books"] and not alternate:
         offers = [x for x in offers if x.main]
+        if len(offers) > 1:
+            raise ValueError("Ambiguous designated main line")
     def line_key(x):
         p = x.payouts()
         return -min(p), -max(p), x.contract
@@ -124,8 +192,16 @@ def clocks(start, known, samples, *, stop=None):
                 return None
             return {"snapshot": v[2].identity, "time": v[0],
                     "offset_seconds": (v[0] - d).total_seconds()}
-        out[code] = {"deadline": d, "closest": choose(possible),
-                     "decision": choose(p for p in possible if p[0] <= d)}
+        closest = choose(possible)
+        decision = choose(p for p in possible if p[0] <= d)
+        next_pair = choose(p for p in possible if p[0] > d)
+        window = POLICY["snapshots"]["preferred_distance_seconds"][code]
+        for candidate in (closest, decision, next_pair):
+            if candidate is not None:
+                candidate["within_window"] = abs(candidate["offset_seconds"]) <= window
+                candidate["seconds_to_start"] = (start - candidate["time"]).total_seconds()
+        out[code] = {"deadline": d, "closest": closest, "decision": decision,
+                     "later_pregame": next_pair}
     return out
 
 
@@ -168,10 +244,11 @@ def paired(truth, decisions, benchmark):
                 needed=max(0, (3 * len(ids) + 3) // 4 - sum(a)))
 
 
-def top_five(truth, policies, probabilities=None, *, season_start):
+def top_five(truth, policies, probabilities=None, *, season_start, venue, validation_source):
     """Select display roles on one audited season of matched questions."""
     if type(season_start) is not int or season_start != POLICY["selection"]["rank_season"]:
         raise ValueError("Select on 2025 only")
+    check_source(venue, season_start, validation_source)
     check_aligned(truth, truth)
     ids = sorted(truth)
     groups, incomplete = {}, []
@@ -200,5 +277,6 @@ def top_five(truth, policies, probabilities=None, *, season_start):
             if len(roles) < 5:
                 roles.append(dict(rank=len(roles)+1, policy=name, correct=n,
                                   graded=len(ids), ballot=fingerprint(bits)))
-    return dict(roles=roles, shortfall=5-len(roles), incomplete=sorted(incomplete),
+    return dict(venue=venue, validation_source=validation_source,
+                roles=roles, shortfall=5-len(roles), incomplete=sorted(incomplete),
                 equivalent=equivalent, cohort=fingerprint(ids))

@@ -6,7 +6,7 @@ from statistics import median
 from types import MappingProxyType as frozen
 
 from season_split import label
-from janus import CUTOFFS, MARKETS, POLICY, VENUES
+from janus import CUTOFFS, MARKETS, POLICY, VENUES, check_source
 
 
 @dataclass(frozen=True)
@@ -28,6 +28,7 @@ class Election:
     points: frozen
     excluded: frozen
     shared: tuple  # delegates sharing validation ballots across families
+    validation_source: str
 
 
 def _allocate(weights):
@@ -58,12 +59,13 @@ def _binary(x):
     return type(x) is int and x in (0, 1)
 
 
-def elect(panel, validation, candidates, families):
+def elect(panel, validation, candidates, families, *, validation_source=None):
     """Input adapters seal comparable questions and register families before outcomes."""
     sport, venue, market, cutoff, design, basis = panel
     if (not isinstance(panel, tuple) or sport not in POLICY["projects"] or venue not in VENUES
             or market not in MARKETS or cutoff not in CUTOFFS or not design or not basis):
         raise ValueError("Invalid election panel")
+    source = check_source(venue,2025,venue if validation_source is None else validation_source)
     year = label(sport, POLICY["season_split"]["validation"])
     if len(validation) != 1 or str(next(iter(validation))).replace("–", "-") != year:
         raise ValueError("Election requires the 2025 season only")
@@ -122,7 +124,7 @@ def elect(panel, validation, candidates, families):
         rate = median(rates) if rates else F(0)
         weights[family] = max(F(0), rate - F(1, 2))
     shared = tuple(sorted(tuple(sorted(v)) for v in patterns.values() if len(v) > 1))
-    return Election(panel, frozen(roster), frozen(_allocate(weights)), frozen(excluded), shared)
+    return Election(panel, frozen(roster), frozen(_allocate(weights)), frozen(excluded), shared, source)
 
 
 def tally(election, panel, ballots, *, replay_control=None):

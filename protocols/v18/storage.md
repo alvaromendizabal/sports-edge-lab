@@ -4,6 +4,8 @@
 
 This V57 storage policy applies to NFL, FBS, NBA, NCAA Division I men and NCAA Division I women. V18 still defines the scientific work, coverage, outcomes, production launch authority and publication gates. V57 identifies the storage rules. Applying these instructions does not by itself install a cleaner or make an existing reader capable of restoring a file.
 
+Apply [target construction](target-construction.md) and [execution limits](execution.md#workers-cost-and-launch) before materializing a run. Each owner keeps its own host authorization, worker grant and safety guard. Count compression, archive, verification, transfer and reader jobs within the same grant. Reserve scratch and readback space across all concurrent writers. After a resize remeasure memory, write headroom and throughput on the actual host before increasing concurrency.
+
 For [cross-project research](exchange.md), retain each project’s own immutable trial receipts, manifests, target keys, missingness ledger and ballot versions. Share an approved aggregate and reference. A similar method in another sport does not establish identical data, ownership or permission to release a copy. Protect both sides of every active dependency during cleanup. Keep private object paths and release artifacts out of the public exchange.
 
 ## One project layout
@@ -15,6 +17,7 @@ Write new project work beneath `~/Janus/`. Use exactly one competition root per 
 | `<sport>/features/current/` | One catalog entry per unique feature pointing to its latest verified generation and local partitions. |
 | `<sport>/features/history/` | Immutable revisions, shared partitions, changes and historical indexes. Resolve an as-known view without duplicating an entire table per release. |
 | `<sport>/inputs/` | Authorized inputs and immutable source references with their collection and availability clocks. |
+| `<sport>/inputs/targets/` | Versioned schedule, source snapshots, contract and gap manifests, timing policies and hashes. Preserve earlier releases and prior issue evidence. |
 | `<sport>/models/` | Versioned fits, transforms and required fast arrays, bound to the exact input snapshot. |
 | `<sport>/runs/` | Run records, logs and checkpoints by stable run ID. |
 | `<sport>/releases/` | Qualified artifacts and distinct preparation, qualification, production and publication references. |
@@ -25,6 +28,13 @@ Write new project work beneath `~/Janus/`. Use exactly one competition root per 
 Use stable IDs and a private index to locate artifacts. Save a reference when identical material already exists and custody permits reuse. Keep a single physical copy of each required representation wherever the access and protection checks allow it. Count redundancy by physical allocation. A catalog alias or shared partition must never generate a second savings claim.
 
 For old layouts, map source paths and consumers before migration. Stage, verify and switch one dependency group at a time under the existing coordinator. Keep original paths, permissions, lock identities and launch commands intact while any reader still needs them. Verify installed readers, recovery and rollback before retiring a duplicate path. Do not relocate active work, redirect a lock, merge independent owners or silently widen the cleaner’s approved scope. Report remaining legacy paths and blockers privately.
+
+## Target evidence and recovery
+
+1. **Archive the question before the result.** Recover Kalshi first. Preserve separate immutable source histories for Kalshi, DraftKings, FanDuel and Polymarket US. Keep global Polymarket outside the four-venue census. Reconcile all nine cutoffs for winner, spread and total, including gaps. Require 27 base rows per game per venue and 108 across all four. Preserve later corrections and inactive historical definitions under their original keys.
+2. **Pin evidence once.** Keep raw response digests, authorized source records, publication and side clocks, schedule versions, settlement terms, menus, signed lines, both payouts, size where known, timing offsets, rejection reasons and source identity. Save the primary exact or latest eligible earlier pair separately from shifted decisions, dated reports and display history. Keep outcomes and model calls outside the target digest. Test that removing results leaves the same target hashes.
+3. **Retain the assigned source.** Bind each consumer to the [source matrix](venue-models.md). Reuse the same authenticated Kalshi 2025 records for Kalshi validation and for the separate Polymarket US election. Count unique observations once. Keep separate policy, delegate and lock manifests. Only Polymarket US 2026 evidence belongs in its test ledger. Each other venue validates and tests on its own terms.
+4. **Compare before reuse.** Reconcile training, validation and test manifests to the frozen census before fitting. Refresh gaps before selection. Record added, changed, removed and unchanged keys by season, venue, market and cutoff. Rebuild affected training folds, feature selections, fits, calibrators and ensembles in a new generation when upstream training evidence changes. For a newly settled test question, append its grade and update the published totals. Refresh affected future inputs under their own decision clocks. Keep the fitted states frozen. Keep original selections and delivered issues immutable. Reconcile the restored manifest and hashes on every resume.
 
 ## What stays local
 
@@ -53,6 +63,8 @@ After the authorized cleanup pass, verify measured headroom and refresh this own
 3. **Extend or branch.** Append only genuinely new, unique, eligible rows to a verified base using immutable partitions. Keep revisions, changed overlaps, missing keys and incompatible definitions on separate branches. Preserve earlier as-known states. Investigate gaps and conflicting keys before promoting a branch. A revised input must never change what a historical forecast could see. Register a new identity for changed feature meaning.
 4. **Promote one current entry.** Select the latest approved complete generation by verified source coverage and evidence clock. Require unambiguous precedence, lineage, fidelity and throughput checks, then update the local catalog atomically against its recorded predecessor. Retain the prior selection on any conflict. Preserve immutable manifests, generations, original locks, issue receipts and release references in private recovery. Resolve local historical views by decision clock and pinned version. Index only genuinely changed partitions for the next refresh.
 5. **Audit and resume.** Privately report distinct features, duplicate representations, rows added, corrections, conflicts, stale inputs, selected generations and source freshness by owner. Record physical savings and the next unresolved dependency. Freeze a catalog snapshot for each research run. Keep missing or blocked updates visible and retain all scientifically eligible trials.
+
+Cache sport inputs by entity, source clock and feature definition. Join them to each verified price pair at the permitted decision time. Key price-dependent features by target hash and timing policy. A changed offer must trigger new pricing, movement and interaction inputs wherever it contributes. Share verified read-only partitions among workers and bound per-worker copies using the measured peak for each algorithm. A candidate requiring unavailable market inputs remains in the audit with its reason.
 
 ## Local feature access
 
@@ -87,7 +99,7 @@ If the copy is unavailable, corrupt, incompatible or fails its clock or identity
 
 ## Qualification and handoff
 
-Test cold and warm recovery, interrupted transfer and restore, changed source, missing or corrupt archive, concurrent reader, live writer, lock conflict, insufficient disk, partial inventory and repeat execution against isolated fixtures. Verify the installed reader can actually consume the restored artifact with identical identity and results. A reader that cannot restore must retain its local dependencies.
+Test cold and warm recovery, interrupted transfer and restore, changed source, missing or corrupt archive, concurrent reader, live writer, lock conflict, insufficient disk, partial inventory and repeat execution against isolated fixtures. Verify the installed reader can actually consume the restored artifact with identical identity and results. A reader that cannot restore must retain its local dependencies. Test simultaneous reuse of a shared input, one revised offer affecting several model families and a newly settled game with unchanged inputs. Verify that restoring a historical schedule revision reproduces the original clocks, target hashes and eligibility decisions.
 
 Record the private census and receipt hashes, free bytes before and after, net change, remaining shortfall, verified archive bytes, released allocation estimate, held bytes by reason and owner, recall results and any unmeasured capacity. Distinguish transfer workers from discovery and held work in normal progress reports. Keep paths, manifests, unpublished evidence and storage details private. A qualification result does not establish production reclamation.
 
