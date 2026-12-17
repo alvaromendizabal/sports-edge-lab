@@ -1,0 +1,41 @@
+Venue,Market,Test,Against,Better,Tied,Worse,Mean_net_per_208,Graded,Difference_pp,Week_sign_p,Holm_40
+Kalshi,spread,AllPro,Ensemble,5,2,2,3.67,1872,1.763,0.58374,1
+Kalshi,spread,AllPro,Market,5,1,3,0.67,1872,0.321,0.93652,1
+Kalshi,spread,Ensemble,Market,2,1,6,-3.0,1872,-1.442,0.31555,1
+Kalshi,spread,LaggedPanel,AllPro,3,2,4,1.11,1872,0.534,0.2998,1
+Kalshi,spread,LaggedEnsemble,Ensemble,4,1,4,2.22,1872,1.068,0.52832,1
+Kalshi,total,AllPro,Ensemble,4,2,3,1.67,1872,0.801,0.66064,1
+Kalshi,total,AllPro,Market,6,0,3,2.67,1872,1.282,0.70483,1
+Kalshi,total,Ensemble,Market,5,1,3,1.0,1872,0.481,0.88538,1
+Kalshi,total,LaggedPanel,AllPro,3,1,5,-0.44,1872,-0.214,0.85938,1
+Kalshi,total,LaggedEnsemble,Ensemble,4,1,4,-2.33,1872,-1.122,0.5498,1
+Polymarket US,spread,AllPro,Ensemble,5,1,3,0.78,1872,0.374,0.85693,1
+Polymarket US,spread,AllPro,Market,2,1,6,-2.56,1872,-1.229,0.69238,1
+Polymarket US,spread,Ensemble,Market,3,1,5,-3.33,1872,-1.603,0.29834,1
+Polymarket US,spread,LaggedPanel,AllPro,3,2,4,-0.33,1872,-0.16,0.82227,1
+Polymarket US,spread,LaggedEnsemble,Ensemble,6,1,2,4.33,1872,2.083,0.19385,1
+Polymarket US,total,AllPro,Ensemble,5,0,4,0.11,1872,0.053,1.0,1
+Polymarket US,total,AllPro,Market,6,0,3,1.78,1872,0.855,0.82275,1
+Polymarket US,total,Ensemble,Market,4,0,5,1.67,1872,0.801,0.80786,1
+Polymarket US,total,LaggedPanel,AllPro,3,4,2,0.22,1872,0.107,0.90527,1
+Polymarket US,total,LaggedEnsemble,Ensemble,3,1,5,-1.56,1872,-0.748,0.63184,1
+DraftKings,spread,AllPro,Ensemble,6,0,3,4.89,1815,2.424,0.34229,1
+DraftKings,spread,AllPro,Market,8,0,1,5.0,1815,2.479,0.4541,1
+DraftKings,spread,Ensemble,Market,5,0,4,0.11,1815,0.055,1.0,1
+DraftKings,spread,LaggedPanel,AllPro,2,4,3,0.0,1815,0.0,1.0,1
+DraftKings,spread,LaggedEnsemble,Ensemble,4,1,4,-0.67,1815,-0.331,0.89941,1
+DraftKings,total,AllPro,Ensemble,4,2,3,2.44,1872,1.175,0.46484,1
+DraftKings,total,AllPro,Market,7,1,1,4.44,1872,2.137,0.64636,1
+DraftKings,total,Ensemble,Market,6,0,3,2.0,1872,0.962,0.81641,1
+DraftKings,total,LaggedPanel,AllPro,1,2,6,-1.44,1872,-0.694,0.16211,1
+DraftKings,total,LaggedEnsemble,Ensemble,4,0,5,-2.78,1872,-1.335,0.44922,1
+FanDuel,spread,AllPro,Ensemble,5,1,3,3.11,1845,1.518,0.27222,1
+FanDuel,spread,AllPro,Market,8,0,1,6.56,1845,3.198,0.21826,1
+FanDuel,spread,Ensemble,Market,7,0,2,3.44,1845,1.68,0.38354,1
+FanDuel,spread,LaggedPanel,AllPro,2,2,5,-1.22,1845,-0.596,0.56055,1
+FanDuel,spread,LaggedEnsemble,Ensemble,5,0,4,1.78,1845,0.867,0.66992,1
+FanDuel,total,AllPro,Ensemble,4,0,5,-1.44,1872,-0.694,0.7522,1
+FanDuel,total,AllPro,Market,5,0,4,1.44,1872,0.694,0.86182,1
+FanDuel,total,Ensemble,Market,6,0,3,2.89,1872,1.389,0.68066,1
+FanDuel,total,LaggedPanel,AllPro,5,3,1,2.33,1872,1.122,0.375,1
+FanDuel,total,LaggedEnsemble,Ensemble,4,2,3,-0.56,1872,-0.267,0.8501,1
