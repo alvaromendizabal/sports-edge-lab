@@ -164,7 +164,36 @@
       "out_of_fold_market_errors"
     ],
     "sport_only": "historical_diagnostic_only",
-    "market_only": "control_only"
+    "market_only": "control_only",
+    "training_comparison": {
+      "single_book_fits": [
+        "draftkings",
+        "fanduel"
+      ],
+      "target_venues": [
+        "kalshi",
+        "polymarket_us"
+      ],
+      "cutoffs": "all",
+      "match": "identical_target_and_clock",
+      "validation_only": 2025,
+      "historical_display_only": 2026,
+      "display_group": [
+        "sport",
+        "venue",
+        "market",
+        "cutoff",
+        "contract_design",
+        "timing_basis"
+      ],
+      "display_tie_source": {
+        "kalshi": "draftkings",
+        "polymarket_us": "fanduel"
+      },
+      "single_game_hindsight_selection": false,
+      "can_change_validation": false,
+      "can_change_issued_picks": false
+    }
   },
   "execution": {
     "worker_target": [
@@ -182,8 +211,8 @@
     "owner_launch_only": true,
     "qualified_solo_max": 191,
     "coordination_vcpus": 1,
-    "preferred_instance": "ml.c7i.48xlarge",
-    "example_verified_rate_usd_per_hour": 10.282,
+    "preferred_instance": "ml.c7i.16xlarge",
+    "example_verified_rate_usd_per_hour": 3.427,
     "rate_verification_required": true,
     "estimate_basis": "monotonic_elapsed_seconds_this_invocation * verified_host_rate / 3600",
     "guard_separate": true,
@@ -217,7 +246,11 @@
       "host": "https://nfl.janusforecast.com/",
       "owner": "https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v19/nfl/owner.md",
       "github_edition": "docs/nfl/v19/",
-      "history": "Train 2020–2024, validate 2025, test 2026 by official season start year including postseason"
+      "history": "Train 2020–2024, validate 2025, test 2026 by official season start year including postseason",
+      "cumulative_guard_usd": 800,
+      "qualification_checks": 2,
+      "original_replay_finals": 208,
+      "minimum_correct_per_spread_or_total": 140
     },
     "fbs": {
       "sport_key": "americanfootball_ncaaf",

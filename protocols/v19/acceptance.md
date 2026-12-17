@@ -1,6 +1,6 @@
 # V19 acceptance checklist
 
-Follow the [four-venue model and market-error protocol](venue-models.md). Train DraftKings and FanDuel on their own lines. Add eligible native history to DraftKings for Kalshi and to FanDuel for Polymarket US. Select Polymarket US models, policies, delegates and cutoffs on **Kalshi 2025 only**. Freeze and test on **Polymarket US 2026 only**. Use each other venue’s own quotes for selection and testing. Keep historical, validation and verified forward boards separate.
+Follow the [four-venue model and market-error protocol](venue-models.md). Train DraftKings and FanDuel on their own lines. Compare separate DraftKings and FanDuel fits on both exchanges at every cutoff. Keep the original native-history recipes as controls. Follow the [training comparison](venue-models.md#compare-the-two-sportsbooks). Select Polymarket US models, policies, delegates and cutoffs on **Kalshi 2025 only**. Freeze and test on **Polymarket US 2026 only**. Use each other venue’s own quotes for selection and testing. Keep historical, validation and verified forward boards separate.
 
 **[Kalshi coverage first](kalshi.md).** Follow [target construction](target-construction.md) for every season, venue and game. Freeze winner, spread and total prices and gaps at all nine cutoffs before fitting. Refresh before selection. Keep each approved shift at its actual pregame time and repeat the comparison without shifts. Never select on test data.
 
@@ -50,7 +50,7 @@ Use this on each sport’s own release. Record **pass**, **failed**, **blocked**
 - Compare the official final IDs with every expected panel, independently of offers or picks. Reject a duplicate paired with a missing ID even if counts match. Test an entirely absent panel, an unannounced game, a revision and a late-only quote. Check 108 base rows per fixture before additional designs and require direct grades + fallback grades + reasoned gaps = all finals for every method.
 - Check [election](caucus.md) identity, mask uniqueness, one validation season and a separate locked test, exactly 5% disagreement, the 100-seat limit, ties, empty families, zero weight, withheld points and turnout. Retain a no-call on unsigned previews. The selected fallback needs a known eligible line. Reject weights or rosters fitted to the evaluation season.
 - Recreate the paired disagreements and direction counts against both incumbent and control. Inspect full-turnout losses and repeated errors. Require independent verification before promotion. Record each [receiver trial](exchange.md), even when deferred, rejected or blocked. Reject imported weights, another sport’s game IDs, unverified champions and duplicated evidence.
-- Verify [cost and capacity](execution.md#workers-cost-and-launch) at one and at the granted worker limit (NFL on the approved 192-vCPU host allows at most 191 single-thread workers plus one supervisor), at zero workers during archive, with a shared host and on retry. Equal elapsed times on the same host must give equal estimates. Prior reservations remain in the applicable safety check. Verify that the limit still stops admission and that a restart cannot erase guard history.
+- Verify [cost and capacity](execution.md#workers-cost-and-launch) at one and at the granted worker limit (NFL on an approved exclusive 64-vCPU host allows at most 63 single-thread workers plus one supervisor), at zero workers during archive, with a shared host and on retry. Equal elapsed times on the same host must give equal estimates. Prior reservations remain in the applicable safety check. Verify that the limit still stops admission and that a restart cannot erase guard history.
 
 ### Storage, logo and history checks
 
@@ -72,3 +72,10 @@ Use this on each sport’s own release. Record **pass**, **failed**, **blocked**
 - Men and women each verify their own division on the bare hostname, a deep link, a missing market, a late bracket assignment and no unintended change to the other study.
 
 Run [offline tests](reference/README.md) first. Store detailed receipts privately and publish the bounded aggregate status and remaining work. Partial scientific evidence can be published with its limitations. The guarded launch command requires passed delivery and recovery checks.
+
+## Training comparison checks
+
+- Reconcile both books on the same game, venue, deadline, terms and prices. Change one book’s training inputs and verify the other’s fit is unchanged. Remove a target quote and require a gap for both. Count the game once.
+- Reverse a 2026 result. Only the replay grade, subsequent historical ranking and dependent summaries may change. Check that states, validated choices, signed issues and the previously displayed preview are unchanged. Removing US 2025 must leave both elections intact. Removing Kalshi 2025 must block both exchange elections.
+- Check the per-cutoff leader on a tie, split wins, unsupported terms and incomplete support. Confirm that the combined result cannot count the winning side of each past disagreement. Compare the historical top five, individual models, majority, three panel votes, ensembles and control on matched questions.
+- Verify the NFL 208-game snapshot separately from later finals. A 140/208 result passes the requested floor. A 145/208 result still misses 70%. A 146/208 result clears 70% on that replay only. No historical pick earns an independent forward grade.

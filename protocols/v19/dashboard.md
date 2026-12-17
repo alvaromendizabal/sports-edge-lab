@@ -2,7 +2,7 @@
 
 **[Kalshi coverage first](kalshi.md).** Follow [target construction](target-construction.md) for every season, venue and game. Freeze winner, spread and total prices and gaps at all nine cutoffs before fitting. Refresh before selection. Keep each approved shift at its actual pregame time and repeat the comparison without shifts. Never select on test data.
 
-Follow the [four-venue model and market-error protocol](venue-models.md). Train DraftKings and FanDuel on their own lines. Add eligible native history to DraftKings for Kalshi and to FanDuel for Polymarket US. Select Polymarket US models, policies, delegates and cutoffs on **Kalshi 2025 only**. Freeze and test on **Polymarket US 2026 only**. Use each other venue’s own quotes for selection and testing. Keep historical, validation and verified forward boards separate.
+Follow the [four-venue model and market-error protocol](venue-models.md). Train DraftKings and FanDuel on their own lines. Compare separate DraftKings and FanDuel fits on both exchanges at every cutoff. Keep the original native-history recipes as controls. Follow the [training comparison](venue-models.md#compare-the-two-sportsbooks). Select Polymarket US models, policies, delegates and cutoffs on **Kalshi 2025 only**. Freeze and test on **Polymarket US 2026 only**. Use each other venue’s own quotes for selection and testing. Keep historical, validation and verified forward boards separate.
 
 Combine sport features with [the actual line and both quoted payouts](line-inputs.md) in every new candidate. Reprice every supported target at its decision time. Test movement, freshness, interactions and earlier out-of-fold market errors on matched questions. Report training gaps separately.
 
@@ -40,6 +40,10 @@ Use the [activation register](status.md) before announcing a live URL. Preserve 
 ## What this model uses
 
 Place a [brief feature summary](features.md#what-this-model-uses) next to each model and selected pick. Give one or two plain-language sentences grounded in verified fitted inputs for that version. Update the summary with every rank, market, cutoff and game switch. Name the reserve or market fallback when it supplied the decision. Distinguish features, pricing lines and missing evidence. Describe participating models in a blend or vote without implying every voter uses every group. Keep exact transformations, weights and licensed inputs private. Verify all three editions, the card, team history and comparisons against the same evidence.
+
+## Choose the training source
+
+Keep the exchange and deadline fixed when a reader selects **DraftKings trained**, **FanDuel trained** or **Best of both**. Show each side of the [comparison](venue-models.md#compare-the-two-sportsbooks), the chosen book, observed price time, calculation time, deadline, season and coverage. Label the leading pick “Historical replay” and identify the basis as Kalshi validation for both exchanges. Keep the five individual ranks, majority vote, All-Pro Panel and ensembles distinct. A source switch must keep the same offer, score history and cutoff for the corresponding model. Name unavailable options and explain the gap. Reopen the same selection by link and in the offline edition.
 
 ## Three leaderboards for each venue
 

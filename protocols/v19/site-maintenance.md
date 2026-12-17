@@ -23,6 +23,10 @@ Open on **Latest**. Show the venue, current signed spread or total, winner terms
 
 Use descriptive model names and dates. Keep run numbers, model iterations, internal IDs, pipeline stages and diagnostic codes private, including in links, tooltips, accessible names, downloads and error messages. Resolve old links to the same selection through clean public routes. Keep the exact mapping privately.
 
+## Compare sportsbook training
+
+For Kalshi and Polymarket US, preserve [both training options](venue-models.md#compare-the-two-sportsbooks) and **Best of both**. Refresh each supported forecast from saved states on the identical venue offer. Display the source, deadline, calculation and observation times, 2025 Kalshi validation and target-venue replay. Keep the previous issue and its ranking intact. Test each book, a tie, a disagreement, a missing source and a new final on live and offline views. Report unsupported markets explicitly.
+
 ## Verify before publishing
 
 - Reconcile every panel to unique official finals for that season. Show correct over all finals first, then correct over graded and the matched control. Graded games plus mutually exclusive exceptions must equal finals. Test a new final, a duplicate and a correction. Only the new final increases the denominator.

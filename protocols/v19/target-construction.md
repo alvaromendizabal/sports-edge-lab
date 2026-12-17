@@ -26,10 +26,12 @@ Use the year the season starts. Recover Kalshi first. Archive all four venues an
 
 | Model venue | Training in 2020–24 | Selection in 2025 | Test in 2026 |
 | --- | --- | --- | --- |
-| Kalshi | DraftKings plus eligible native Kalshi | Kalshi | Kalshi |
+| Kalshi | Separate DraftKings and FanDuel fits, plus the original DraftKings with eligible Kalshi history | Kalshi | Kalshi |
 | DraftKings Sportsbook | DraftKings | DraftKings | DraftKings |
 | FanDuel Sportsbook | FanDuel | FanDuel | FanDuel |
-| Polymarket US | FanDuel plus eligible native US history | Kalshi only | Polymarket US only |
+| Polymarket US | Separate DraftKings and FanDuel fits, plus the original FanDuel with eligible US history | Kalshi only | Polymarket US only |
+
+A training source identifies a fit. It never creates another target. Link both candidates to one [frozen question](venue-models.md#compare-the-two-sportsbooks) per evaluation venue, game revision, contract and deadline. The 108 base questions per game stay fixed. A different source’s price cannot fill a missing evaluation pair.
 
 For basketball the validation and test seasons are 2025–26 and 2026–27. Use the regular sportsbook products through The Odds API. Keep global Polymarket in a separate feasibility audit. Show unavailable native training periods explicitly. A sportsbook training example retains its original source and settlement.
 
