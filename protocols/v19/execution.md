@@ -10,6 +10,12 @@ Follow [target construction](target-construction.md) and the [source matrix](ven
 
 [Injury impact](injuries.md) · [Algorithm requirements](algorithms.md) · [Stories](stories.md)
 
+## Reuse before spending
+
+Read the last verified receipt and check existing work first. Use cached source manifests, fitted states and results when their hashes and information clocks match. For a status request read one current checkpoint. For a refresh process only changed fixtures, new finals, corrections, stale inputs and changed prices. Batch missing data once across matching requests. Do not repeat paid downloads, launch another study, poll continuously or create a monitor to answer a comparison. Keep progress in the terminal and summarize only changes in chat.
+
+During authorized research rebuild changed dependencies and run registered new challenges. Verify the remaining provider allowance and the separate compute guard first. Report new credits, reused data and elapsed compute separately. Preserve gaps when fresh data is unavailable. A previous launch, rate or allowance never transfers to a new run.
+
 ## Research scheduling
 
 Reconcile the official schedule and archive prices before admitting fits. Expand each fixture to 108 rows across the four venues, winner, spread and total at T−2d, T−1d, T−2h, T−1h, T−45m, T−30m, T−15m, T−10m and T−5m. Pin the exact or latest eligible earlier observation, schedule revision, timing policy, settlement, actual evidence clocks and exclusions. Confirm the owner’s gap decision. Isolate later comparisons and display-only evidence. Any approved timing shift gets a separate decision at its true time.
@@ -73,7 +79,7 @@ The owner launches production by default. Only a current, explicit request for t
 
 ## NFL worker and launch rules
 
-For NFL the preferred host is `ml.c7i.48xlarge` with **192 vCPUs** and a reference rate of **$10.282/hour**. A requalified exclusive run can use **191 single-thread workers plus one supervisor**. Recheck the instance, current rate, leases, effective capacity, worker and storage limits, progress forwarding and warm recovery after any resize. Keep the original NFL R248 executable’s 42-worker ceiling. Preserve R258, all checkpoint identities, the [NFL owner guide](nfl/owner.md) and the prior ledger when resuming. Each other project retains its own host approval and guard.
+For NFL prefer `ml.c7i.16xlarge` with **64 vCPUs** and a reference rate of **$3.427/hour**. A qualified exclusive run can use **63 single-thread workers plus one supervisor**. Check the $200 invocation and $800 cumulative guards including prior reservations, plus any tighter approval. Run two fresh qualification checks before a delegated main. Stop on storage pressure and verify recovery before admission. Recheck the instance, current rate, leases, effective capacity, worker and storage limits, progress forwarding and warm recovery after any resize. Keep the original NFL R248 executable’s 42-worker ceiling. Preserve R258, all checkpoint identities, the [NFL owner guide](nfl/owner.md) and the prior ledger when resuming. Each other project retains its own host approval and guard.
 
 Refresh schedules, official finals, quotes, features and the site at each authorized run or requested update. Regrade up to 100 eligible frozen candidates per venue, market and cutoff on identical targets. Show the five historical leaders apart from the frozen validation lineup and verified forward records. Keep unattended updates off.
 
@@ -82,7 +88,7 @@ Refresh schedules, official finals, quotes, features and the site at each author
 Start before authentication, imports and recovery. Flush startup, progress changes, failures and **10–15 second** heartbeats throughout idle fits, locks, quiet children, network waits, upload and readback. Use an independent parent, unbuffered children and live forwarding of both output streams. A terminal may redraw its bar. Pipes, files and notebooks must receive newline-delimited text. Keep tracebacks intact and color optional.
 
 ```text
-Estimated compute $1.71 at $10.282/h · Elapsed 00:10:00 · Safety guard $200
+Estimated compute $0.57 at $3.427/h · Elapsed 00:10:00 · Safety guard $200
 13:42:10 PT  NFL  03/08 Reprice  02/04 Totals  [███████████████·····] 36/48
              24 new + 12 reused   0 failed   0 deferred   8 running   4 queued
              8/12 active   12 left   1.5 rows/s   ETA 8 s   checkpoint 36

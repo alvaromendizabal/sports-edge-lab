@@ -10,9 +10,9 @@ Use the [season rules](seasons.md) by season start. Fit on 2020–24 only. Keep 
 
 | Target | Starting training recipe | 2025–26 validation and selection | 2026–27 test |
 | --- | --- | --- | --- |
-| Kalshi | Regular DraftKings plus every eligible native Kalshi training pair. Keep DraftKings alone as the sparse-history baseline. | Kalshi | Kalshi |
+| Kalshi | DraftKings alone and FanDuel alone. Retain DraftKings plus eligible Kalshi history as the original recipe. | Kalshi | Kalshi |
 | DraftKings | Regular DraftKings Sportsbook | DraftKings | DraftKings |
-| Polymarket US | Regular FanDuel plus every eligible native Polymarket US training pair. Keep FanDuel alone as the sparse-history baseline. | **Kalshi only** | **Polymarket US only** |
+| Polymarket US | DraftKings alone and FanDuel alone. Retain FanDuel plus eligible US history as the original recipe. | **Kalshi only** | **Polymarket US only** |
 | FanDuel | Regular FanDuel Sportsbook | FanDuel | FanDuel |
 
 For **each** target and market, train joint sport and market models. Include the signed line where applicable, the named predicate and both actual payouts in every new candidate. Compare each sportsbook individually, both books together, each eligible exchange alone, compatible combined sportsbook and exchange histories, and direct market-error corrections. Include same-source controls, the assigned recipe and source-removal tests. Preserve each example’s real source and settlement. Use source, missingness and regime indicators where estimable. Record unsupported recipes with causes and counts.
@@ -24,6 +24,20 @@ In a single-book fit, skip an absent pair only for that source, game, market and
 Freeze the choices before testing. Apply those exact states to **2026–27 Polymarket US only**, repricing each eligible US contract on its actual terms and both payouts. Compare against the US control on matched questions. An unsupported contract remains a gap. Label the selection result as Kalshi validation. Report native US grades separately. A genuine US historical display may establish a paired price for replay without proving executable size, individual updates or a signed issue. Never refit, recalibrate, tune, re-elect or change the cutoff after transfer.
 
 Outside the specified Kalshi selection assignment for Polymarket US, each target uses its own venue for validation and testing. Cross-venue data can supply tagged training examples or aligned features. If the assigned validation source is absent or fails preregistered support requirements, leave the election unavailable and give the reason. Freeze minimum support and fallback rules before opening validation grades. Exclude all 2026 evidence from those decisions.
+
+## Compare the two sportsbooks
+
+For each sport, compare **DraftKings trained** and **FanDuel trained** at all nine cutoffs for Kalshi and Polymarket US. Start with spreads and totals. Include winners where the exact contract is supported. Apply the same protocol to both books and keep every sport’s own data, exclusions and results. Check support before promising a pick.
+
+1. **Isolate the source.** Register the same algorithms, features, tuning budgets, seeds, seasons, folds, cutoffs and scoring rules for each book. Fit regular sportsbook history separately through 2024. Each fit uses its book’s actual line and payouts. Run a common-training-game comparison as well as the full available history. Explain differing coverage. Label native additions, pooled fits and ensembles separately.
+2. **Hold the question fixed.** Restore the saved states and verify prediction parity. Give both the same evaluation game revision, market, period, predicate, signed line, pair of payouts, settlement, cutoff and observed time. A price from the training book cannot replace an exchange quote. Reprice only supported contracts. Preserve a missing side as a gap. Separate direct calls, fallbacks, shifts and late observations.
+3. **Freeze validation.** Evaluate both training sources using Kalshi 2025 for each exchange, with separate elections. Save each book’s validation champion and the joint validation choice with their 2025 scores. Keep 2026 and US 2025 out of every election decision. Score each frozen champion on the target exchange in 2026 without refitting. A pooled candidate never stands in for a single-book result.
+4. **Rank historical picks.** Separately regrade all compatible saved challengers, including older fits outside the original 100. Register the pool and report searched, eligible, blocked and missing counts by source. Restore and verify states before using them for new predictions. Keep forecast-only archives in the historical audit. Let both books compete for all five historical places by target, market and cutoff. Use the [historical ranking](dashboard.md#three-leaderboards-for-each-venue) and retain a matched incumbent on ties. Keep the 2025 selections and issued picks immutable.
+5. **Show why the leaders differ.** For each book, show the 2025 winner’s validation and replay scores and the 2026 replay leader’s scores in both periods. Distinguish the same specification across books from a comparison between each book’s best model. Include exact denominators, paired wins and losses on disagreements, missing rows, matched controls and uncertainty. Use the same schedule for both books. A selected replay maximum is descriptive and cannot establish future accuracy.
+
+**Best of both** uses the higher eligible single-book replay leader for the entire venue, market and cutoff. On an exact source tie keep DraftKings for Kalshi and FanDuel for Polymarket US. This rule only resolves the two-source display. It does not break validation ties. Fix the comparison as of the last verified results before generating a preview. Never choose the correct book separately for each finished game. If only one book can answer, show its name and the other book’s gap. If neither can answer, leave the preview pending. Keep the distinct top-five majority, All-Pro Panel and ensemble views available.
+
+Save the comparison date, game manifest, training source, specification, model identity, evidence period and each ranking privately. A new final or a correction may change the replay order for the next preview. Preserve what was actually shown and when. Reproduce earlier previews using their original cutoff and rankings. Count only independently verified, preregistered issues in forward results.
 
 ## Reconstruct the question first
 

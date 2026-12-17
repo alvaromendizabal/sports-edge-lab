@@ -1,8 +1,10 @@
 # Janus Forecast · V19 master directive
 
+At every market and cutoff, [compare both training sources](venue-models.md#compare-the-two-sportsbooks) on Kalshi and Polymarket US. Publish both books’ records, the leads based on known results and the original 2025 choices separately. Use the [low-usage workflow](execution.md#reuse-before-spending) for each request. A refresh alone requires no new fit or paid launch.
+
 Follow [target construction](target-construction.md) and the [source matrix](venue-models.md). Select Polymarket US candidates exclusively on Kalshi 2025–26 and test them on Polymarket US 2026–27 only. Use each other venue’s own prices in both phases. Keep historical leaders, validation choices and verified forward results separate.
 
-**[Kalshi coverage first](kalshi.md).** Recover winner, spread and total pairs for every game at all nine cutoffs. Freeze source manifests for training, validation and testing before fitting. Publish gaps by season, venue, market and cutoff. Refresh the audit before selection. Test evidence never drives model choice.
+**[Kalshi coverage first](kalshi.md).** Recover winner, spread and total pairs for every game at all nine cutoffs. Freeze source manifests for training, validation and testing before fitting. Publish gaps by season, venue, market and cutoff. Refresh the audit before selection. Test evidence cannot change a frozen validation choice. Only the historical display can change rank after results arrive.
 
 [Use the actual line and both quoted payouts as model inputs](line-inputs.md) alongside sport features in training and inference. Reprice each supported question. Test the effects of movement, freshness and interactions in chronological folds. Preserve unsupported questions in the coverage report.
 

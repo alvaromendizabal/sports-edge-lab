@@ -1,6 +1,6 @@
 # Building new inputs and explaining each model
 
-Follow the [four-venue model and market-error protocol](venue-models.md). Train DraftKings and FanDuel on their own lines. Add eligible native history to DraftKings for Kalshi and to FanDuel for Polymarket US. Select Polymarket US models, policies, delegates and cutoffs on **Kalshi 2025 only**. Freeze and test on **Polymarket US 2026 only**. Use each other venue’s own quotes for selection and testing. Keep historical, validation and verified forward boards separate.
+Follow the [four-venue model and market-error protocol](venue-models.md). Train DraftKings and FanDuel on their own lines. Compare separate DraftKings and FanDuel fits on both exchanges at every cutoff. Keep the original native-history recipes as controls. Follow the [training comparison](venue-models.md#compare-the-two-sportsbooks). Select Polymarket US models, policies, delegates and cutoffs on **Kalshi 2025 only**. Freeze and test on **Polymarket US 2026 only**. Use each other venue’s own quotes for selection and testing. Keep historical, validation and verified forward boards separate.
 
 **[Kalshi coverage first](kalshi.md).** Follow [target construction](target-construction.md) for every season, venue and game. Freeze winner, spread and total prices and gaps at all nine cutoffs before fitting. Refresh before selection. Keep each approved shift at its actual pregame time and repeat the comparison without shifts. Never select on test data.
 
@@ -47,6 +47,12 @@ Build two prior-opponent lists as of the decision. Scope by season, team, game o
 | Have they faced this style? | Contrast how a team performed against prior opponents similar to the current opponent with how its rival fared against comparable teams | Fit profiles and similarity scales inside earlier training folds. Test swapped opponents and irrelevant style matches. |
 
 For no common opponent or no close analogue, record missing support and use the registered prior. Zero games is different from a zero performance difference. Cap repeated-opponent influence using a rule fixed before evaluation. Report team-swapped results. Competitive advantages should reverse sign while expected combined scoring should remain consistent after holding venue effects fixed.
+
+## Earlier games and price changes
+
+At each pregame cutoff test line and payout changes, reversals, quote age and cross-book disagreement using only observations already available. Isolate past in-game paths from pregame inputs. For a completed earlier training game, measure movement after score changes, pressure or weather shifts when both event and market clocks are known. Build lagged team and opponent summaries only after that game settled. Use only earlier training-fold predictions for error features. Exclude the current game’s live path, later forecasts, revised injuries and final conditions. Keep any live-game study on its own clock and ledger.
+
+For football test wind direction and gusts with passing depth, precipitation with ball security, and temperature with pace. Respect roof status and forecast issue times. Compare each addition against the same baseline, one group removed at a time. Report matched changes in correct spreads and totals, coverage and uncertainty by cutoff. Retain failed trials.
 
 ## Football research
 

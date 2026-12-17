@@ -1,10 +1,12 @@
 # Janus Forecast · V19
 
-[Five execution prompts](short-prompts.md) · [Construct the targets](target-construction.md) · [Site maintenance](site-maintenance.md) · [V18 guide](../v18/README.md)
+**[Copy a short prompt](short-prompts.md)** for one competition. At each cutoff, compare DraftKings and FanDuel training on the same Kalshi or Polymarket US offer. Use replay to feature historical picks and 2025 validation to freeze the independent lineup. Start with verified work and refresh only what changed. The prompts leave production launch with the owner.
+
+[Construct the targets](target-construction.md) · [Site maintenance](site-maintenance.md) · [V18 guide](../v18/README.md)
 
 Start with the game census and price ledger. Rebuild features and fitted states only where the target, source or input changed. For each final, show the top five frozen models against the complete season record and keep their prospective results separate.
 
-Follow the [four-venue model and market-error protocol](venue-models.md). Train DraftKings and FanDuel on their own lines. Add eligible native history to DraftKings for Kalshi and to FanDuel for Polymarket US. Select Polymarket US models, policies, delegates and cutoffs on **Kalshi 2025 only**. Freeze and test on **Polymarket US 2026 only**. Use each other venue’s own quotes for selection and testing. Keep historical, validation and verified forward boards separate.
+Follow the [four-venue model and market-error protocol](venue-models.md). Train DraftKings and FanDuel on their own lines. Compare separate DraftKings and FanDuel fits on both exchanges at every cutoff. Keep the original native-history recipes as controls. Follow the [training comparison](venue-models.md#compare-the-two-sportsbooks). Select Polymarket US models, policies, delegates and cutoffs on **Kalshi 2025 only**. Freeze and test on **Polymarket US 2026 only**. Use each other venue’s own quotes for selection and testing. Keep historical, validation and verified forward boards separate.
 
 **[Kalshi coverage first](kalshi.md).** Follow [target construction](target-construction.md) for every season, venue and game. Freeze winner, spread and total prices and gaps at all nine cutoffs before fitting. Refresh before selection. Keep each approved shift at its actual pregame time and repeat the comparison without shifts. Never select on test data.
 

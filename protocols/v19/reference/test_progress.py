@@ -86,6 +86,19 @@ class CostTests(unittest.TestCase):
         meter = ComputeMeter(clock=lambda: self.now)
         with self.assertRaises(ValueError):
             meter.set_verified_rate("ml.c7i.12xlarge",2.57)
+        with self.assertRaises(ValueError):
+            meter.set_verified_rate("ml.c7i.48xlarge", 10.282)
+        meter.set_verified_rate("ml.c7i.16xlarge", 3.427)
+        self.now += 3600
+        line = progress("Train", "Fit", 63, running=63, active=63, admitted=63, grant=63, meter=meter)
+        self.assertIn("63/63 active", line)
+        self.assertIn("$3.43 at $3.427/h", line)
+        self.assertEqual(meter.snapshot()["run_instance_estimate_usd"], 3.427)
+        with self.assertRaises(ValueError):
+            progress("Train", "Fit", 64, running=64, active=64, admitted=64, grant=64, meter=meter)
+
+    def test_larger_host_requires_specific_approval(self):
+        meter = ComputeMeter(clock=lambda: self.now, approved_instance="ml.c7i.48xlarge")
         meter.set_verified_rate("ml.c7i.48xlarge",10.282)
         self.now += 3600
         line = progress("Train","Fit",191,running=191,active=191,admitted=191,grant=191,meter=meter)

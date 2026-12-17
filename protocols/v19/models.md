@@ -1,6 +1,6 @@
 # Select by accuracy and verify out of time
 
-Follow the [four-venue model and market-error protocol](venue-models.md). Train DraftKings and FanDuel on their own lines. Add eligible native history to DraftKings for Kalshi and to FanDuel for Polymarket US. Select Polymarket US models, policies, delegates and cutoffs on **Kalshi 2025 only**. Freeze and test on **Polymarket US 2026 only**. Use each other venue’s own quotes for selection and testing. Keep historical, validation and verified forward boards separate.
+Follow the [four-venue model and market-error protocol](venue-models.md). Train DraftKings and FanDuel on their own lines. Compare separate DraftKings and FanDuel fits on both exchanges at every cutoff. Keep the original native-history recipes as controls. Follow the [training comparison](venue-models.md#compare-the-two-sportsbooks). Select Polymarket US models, policies, delegates and cutoffs on **Kalshi 2025 only**. Freeze and test on **Polymarket US 2026 only**. Use each other venue’s own quotes for selection and testing. Keep historical, validation and verified forward boards separate.
 
 **[Kalshi coverage first](kalshi.md).** Follow [target construction](target-construction.md) for every season, venue and game. Freeze winner, spread and total prices and gaps at all nine cutoffs before fitting. Refresh before selection. Keep each approved shift at its actual pregame time and repeat the comparison without shifts. Never select on test data.
 
@@ -17,6 +17,10 @@ Apply the [algorithm register](contracts/algorithms.json) and [comparison rules]
 Rank independently by **competition × venue × market × cutoff × contract design × evidence basis**. Winner, spread and total may have different leaders. Never select on training performance, expected profit, return, the size of winning wagers, selective confidence or a variable subset. Use only validation results for this ranking. Publish historical and verified forward results in [separate boards](dashboard.md#three-leaderboards-for-each-venue), with exposure labels and denominators. Keep the best ordinary policy, unrestricted leader and market control visible even when identical.
 
 At each authorized refresh, append verified finals by game ID. Re-evaluate the best 100 historical models and other eligible challengers per venue, market and cutoff on identical targets. If fewer qualify, report the exact count. Show five distinct historical leaders and their current picks at the selected line where supported. Keep these exposed standings separate from the frozen validation lineup and its prospective decisions. Sign no retroactive issue. Show correct over all official finals before matched correct over graded.
+
+## Training source and historical rank
+
+Apply the [two-book comparison](venue-models.md#compare-the-two-sportsbooks) before publishing the five historical picks. Deduplicate identical fits and ballots. Give both training sources access to every rank. Compare source-matched specifications separately from the best models within each book. Keep validation, replay and issued lineups independent. When older saved predictions lack a restorable state, display the historical evidence and explain why that model cannot price a new game.
 
 ## Separate the records
 

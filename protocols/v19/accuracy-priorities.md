@@ -1,6 +1,6 @@
 # Janus Forecast accuracy priorities
 
-Follow the [four-venue model and market-error protocol](venue-models.md). Train DraftKings and FanDuel on their own lines. Add eligible native history to DraftKings for Kalshi and to FanDuel for Polymarket US. Select Polymarket US models, policies, delegates and cutoffs on **Kalshi 2025 only**. Freeze and test on **Polymarket US 2026 only**. Use each other venue’s own quotes for selection and testing. Keep historical, validation and verified forward boards separate.
+Follow the [four-venue model and market-error protocol](venue-models.md). Train DraftKings and FanDuel on their own lines. Compare separate DraftKings and FanDuel fits on both exchanges at every cutoff. Keep the original native-history recipes as controls. Follow the [training comparison](venue-models.md#compare-the-two-sportsbooks). Select Polymarket US models, policies, delegates and cutoffs on **Kalshi 2025 only**. Freeze and test on **Polymarket US 2026 only**. Use each other venue’s own quotes for selection and testing. Keep historical, validation and verified forward boards separate.
 
 **[Kalshi coverage first](kalshi.md).** Follow [target construction](target-construction.md) for every season, venue and game. Freeze winner, spread and total prices and gaps at all nine cutoffs before fitting. Refresh before selection. Keep each approved shift at its actual pregame time and repeat the comparison without shifts. Never select on test data.
 
@@ -40,6 +40,10 @@ These are season-selected replays. Compare a new model against these records on 
 [The NFL R248 audit](../../docs/nfl/v17/r248-207.md) recorded 124/194 one-hour spreads and 130/198 five-minute totals on questions by the deadline. The broader 207-game replay included 13 late spreads and nine late totals. Its published leaders scored 129/207 and 135/207. Neither comparison is an independent issue ledger. Later reconstructions stay in their own edition. Each sport must load its own latest verified records and schedule.
 
 For a binary panel with N graded calls, the 75% threshold is `ceil(3 × N / 4)`. With 208 grades, it takes 156 correct. Lead with correct calls over all official finals. Show correct over graded, graded over all finals and the control on the same questions alongside it. Display each leader’s model, fitted feature groups, cutoff and evidence period. Freeze gate criteria before reviewing results. A full schedule with partially graded lines cannot establish full-season accuracy. A control filling an empty election cannot be counted as a direct panel call.
+
+## NFL full-schedule check
+
+Preserve the original 208 finals, including PIT–JAX once. For each spread and total, 140/208 is the requested minimum (67.31%) and 146/208 is the first score at or above 70%. Track 156/208 separately for 75%. Compare the incumbent, both training sources, top five, All-Pro votes, ensembles and control on identical questions. Break out direct calls, fallbacks, timing and missing coverage. Keep later finals in a growing ledger and recompute thresholds with the ceiling of the unrounded target times the new denominator. Do not credit winner results toward either target.
 
 ## How to answer a progress question
 

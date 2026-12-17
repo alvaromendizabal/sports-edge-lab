@@ -20,6 +20,36 @@ class Documents(unittest.TestCase):
         self.assertEqual(owners, {p.parent.name for p in ROOT.glob("*/run.md")})
         self.assertEqual((ROOT/"short-prompts.md").read_text().count("```text"),5)
 
+    def test_quick_prompts_stay_short_and_scoped(self):
+        combined = (ROOT/"short-prompts.md").read_text()
+        for key, project in POLICY["projects"].items():
+            prompt = (ROOT/key/"run.md").read_text().split("```plain\n")[1].split("\n```")[0]
+            self.assertEqual(combined.count(prompt), 1)
+            self.assertIn(project["owner"], prompt)
+            self.assertEqual(prompt.count("https://"), 1)
+            self.assertLessEqual(len(prompt.split()), 45)
+            self.assertIn("I launch.", prompt)
+            for phrase in ("both books", "Kalshi", "Polymarket US", "every cutoff", "reuse verified work"):
+                self.assertIn(phrase, prompt)
+            for name in ("owner.md", "run.md", "supplement.md"):
+                guide = (ROOT/key/name).read_text()
+                for label in ("DraftKings trained", "FanDuel trained", "Best of both"):
+                    self.assertIn(label, guide)
+
+    def test_two_source_comparison_is_display_only(self):
+        selection = POLICY["selection"]
+        rules = selection["training_comparison"]
+        self.assertEqual(rules["single_book_fits"], ["draftkings", "fanduel"])
+        self.assertEqual(rules["target_venues"], ["kalshi", "polymarket_us"])
+        self.assertEqual(rules["display_tie_source"], {"kalshi": "draftkings", "polymarket_us": "fanduel"})
+        for venue in rules["target_venues"]:
+            self.assertEqual(selection["validation_source_by_venue"][venue], "kalshi")
+            self.assertEqual(selection["test_source_by_venue"][venue], venue)
+        self.assertEqual(rules["validation_only"], 2025)
+        self.assertEqual(rules["historical_display_only"], 2026)
+        for key in ("single_game_hindsight_selection", "can_change_validation", "can_change_issued_picks"):
+            self.assertIs(rules[key], False)
+
     def test_prompt_parity_and_host(self):
         combined = (ROOT/"short-prompts.md").read_text()
         for key, project in POLICY["projects"].items():

@@ -11,6 +11,12 @@ Apply [target construction](../target-construction.md) and this checklist on rec
 
 [View the published example](../../../docs/nfl/v18/game-desk/README.md)
 
+## Keep both training sources on the desk
+
+For all nine deadlines, check the [Kalshi comparison](https://nfl.janusforecast.com/#tab=week15&source=kalshi&cutoff=latest&hrank=0&lineup=train-best) and [Polymarket US comparison](https://nfl.janusforecast.com/#tab=week15&source=polymarket_us&cutoff=latest&hrank=0&lineup=train-best). These links open Week 15. Follow the current week as the schedule advances. Keep **DraftKings trained**, **FanDuel trained** and **Best of both** switchable on the same offer. Check spreads and totals on both venues and winners only where paired forecasts are supported. Keep US winner picks on their existing basis until both states and terms have been verified.
+
+Compare each saved state on the original 208 and separately on the latest complete schedule. Show both sources’ 2025 Kalshi scores and their 2026 venue results. Report direct calls, control substitutions, disagreements, game coverage and the calculation time. Switching source cannot change the exchange, deadline or line. Confirm that corrections update the relevant replay ranks without rewriting any historical issues or the original 2025 election.
+
 ## Refresh the top 100
 
 At each final or correction, regrade up to 100 frozen models per venue, market and cutoff. Rank the five historical leaders by correct calls over all official finals, then matched accuracy and original rank. Keep validation ranks, earlier locks and independently verified forward records separate. No display rank can alter an election.
