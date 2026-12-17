@@ -1,109 +1,109 @@
 Venue,Market,Time before kickoff,2025 validation venue,Method,How combined,2025 correct,2025 games,2025 graded,2025 ungraded,2025 market correct,2026 replay correct,2026 finals,2026 graded,2026 ungraded,2026 market correct,2026 fallback calls
-Kalshi,Winner,T−2d,Kalshi,One vote per family,Each model family has one vote.,191,285,284,1,188,140,208,207,1,140,0
-Kalshi,Winner,T−1d,Kalshi,Independent contributions,Looks for information each family adds beyond other models and the market.,196,285,284,1,188,141,208,207,1,139,0
-Kalshi,Winner,T−2h,Kalshi,Reliability of dissenting families,Checks whether a family improved earlier forecasts when it disagreed with its peers.,192,285,284,1,189,139,208,207,1,137,0
-Kalshi,Winner,T−1h,Kalshi,Independent training folds,Combines predictions made on games outside each model’s training sample.,192,285,284,1,187,138,208,207,1,138,0
-Kalshi,Winner,T−45m,Kalshi,One vote per family,Each model family has one vote.,191,285,284,1,186,139,208,207,1,138,0
-Kalshi,Winner,T−30m,Kalshi,Panel disagreement,Compares dissenting forecasts with the market and panel consensus.,192,285,284,1,187,140,208,207,1,139,0
-Kalshi,Winner,T−15m,Kalshi,Panel disagreement,Compares dissenting forecasts with the market and panel consensus.,192,285,284,1,188,140,208,207,1,140,0
-Kalshi,Winner,T−10m,Kalshi,Bias correction,Adjusts for systematic errors in earlier model probabilities.,191,285,284,1,187,139,208,207,1,140,0
-Kalshi,Winner,T−5m,Kalshi,Independent training folds,Combines predictions made on games outside each model’s training sample.,191,285,284,1,187,140,208,207,1,140,0
-Kalshi,Spread,T−2d,Kalshi,Large forecast errors,Gives more weight to large errors on earlier games.,178,285,285,0,165,117,208,208,0,122,0
-Kalshi,Spread,T−1d,Kalshi,Market disagreement blend,Changes the mix based on disagreement with the market.,185,285,285,0,171,112,208,208,0,120,0
-Kalshi,Spread,T−2h,Kalshi,Sequential error correction,Combines market and family forecasts and tests for residual errors.,175,285,285,0,170,109,208,208,0,107,0
-Kalshi,Spread,T−1h,Kalshi,One vote per family,Each model family has one vote.,175,285,285,0,169,116,208,208,0,112,2
-Kalshi,Spread,T−45m,Kalshi,One vote per family,Each model family has one vote.,178,285,285,0,171,117,208,208,0,115,2
-Kalshi,Spread,T−30m,Kalshi,Validation-weighted vote,Families receive weight from their validation performance.,179,285,285,0,170,122,208,208,0,117,0
-Kalshi,Spread,T−15m,Kalshi,All-model majority,Each eligible delegate has one vote.,177,285,285,0,166,104,208,208,0,104,0
-Kalshi,Spread,T−10m,Kalshi,Validation-weighted vote,Families receive weight from their validation performance.,176,285,285,0,169,106,208,208,0,104,0
-Kalshi,Spread,T−5m,Kalshi,One vote per family,Each model family has one vote.,177,285,285,0,166,112,208,208,0,116,2
-Kalshi,Total,T−2d,Kalshi,Validation-weighted vote,Families receive weight from their validation performance.,169,285,285,0,126,107,208,208,0,116,0
-Kalshi,Total,T−1d,Kalshi,Validation-weighted vote,Families receive weight from their validation performance.,167,285,285,0,131,105,208,208,0,107,0
-Kalshi,Total,T−2h,Kalshi,Validation-weighted vote,Families receive weight from their validation performance.,169,285,285,0,143,112,208,208,0,113,0
-Kalshi,Total,T−1h,Kalshi,Earlier form and forecast errors,Combines predictions made on games outside each model’s training sample.,161,285,285,0,140,113,208,208,0,112,0
-Kalshi,Total,T−45m,Kalshi,Validation-weighted vote,Families receive weight from their validation performance.,166,285,285,0,149,117,208,208,0,109,0
-Kalshi,Total,T−30m,Kalshi,Earlier form and pairwise comparisons,Combines predictions made on games outside each model’s training sample.,161,285,285,0,145,109,208,208,0,98,0
-Kalshi,Total,T−15m,Kalshi,Validation-weighted vote,Families receive weight from their validation performance.,159,285,285,0,152,113,208,208,0,110,0
-Kalshi,Total,T−10m,Kalshi,Validation-weighted vote,Families receive weight from their validation performance.,177,285,285,0,147,112,208,208,0,102,0
-Kalshi,Total,T−5m,Kalshi,One vote per family,Each model family has one vote.,169,285,285,0,152,109,208,208,0,106,1
-DraftKings,Winner,T−2d,DraftKings,Validation-weighted vote,Families receive weight from their validation performance.,194,285,284,1,189,139,208,207,1,139,0
-DraftKings,Winner,T−1d,DraftKings,One vote per family,Each model family has one vote.,194,285,284,1,188,140,208,207,1,139,0
-DraftKings,Winner,T−2h,DraftKings,Season risk blend,Gives more weight to seasons with greater errors against the market.,192,285,284,1,189,141,208,207,1,137,0
-DraftKings,Winner,T−1h,DraftKings,Constrained average,Combines family predictions with nonnegative weights.,191,285,284,1,189,140,208,207,1,138,0
-DraftKings,Winner,T−45m,DraftKings,Constrained average,Combines family predictions with nonnegative weights.,191,285,284,1,188,139,208,207,1,139,0
-DraftKings,Winner,T−30m,DraftKings,One vote per family,Each model family has one vote.,192,285,284,1,187,135,208,207,1,138,0
-DraftKings,Winner,T−15m,DraftKings,Reliability of dissenting families,Checks whether a family improved earlier forecasts when it disagreed with its peers.,192,285,284,1,188,139,208,207,1,139,0
-DraftKings,Winner,T−10m,DraftKings,Weighted blend,Combines predictions made on games outside each model’s training sample.,193,285,284,1,188,139,208,207,1,138,0
-DraftKings,Winner,T−5m,DraftKings,One vote per family,Each model family has one vote.,192,285,284,1,187,136,208,207,1,139,0
-DraftKings,Spread,T−2d,DraftKings,Validation-weighted vote,Families receive weight from their validation performance.,158,285,282,3,147,110,208,204,4,106,0
-DraftKings,Spread,T−1d,DraftKings,Market error correction,Uses model disagreement to estimate the error in the market probability.,163,285,283,2,143,103,208,201,7,92,0
-DraftKings,Spread,T−2h,DraftKings,Validation-weighted vote,Families receive weight from their validation performance.,166,285,283,2,147,109,208,202,6,108,0
-DraftKings,Spread,T−1h,DraftKings,Validation-weighted vote,Families receive weight from their validation performance.,164,285,284,1,146,106,208,202,6,105,0
+Kalshi,Winner,T−2d,Kalshi,Validation-weighted vote,Families receive weight from their validation performance.,193,285,284,1,188,142,208,207,1,140,0
+Kalshi,Winner,T−1d,Kalshi,Family pairs,Favors families that corrected specific peers in earlier games.,193,285,284,1,188,140,208,207,1,139,0
+Kalshi,Winner,T−2h,Kalshi,One vote per family,Each model family has one vote.,192,285,284,1,189,140,208,207,1,137,2
+Kalshi,Winner,T−1h,Kalshi,One vote per family,Each model family has one vote.,192,285,284,1,187,139,208,207,1,138,0
+Kalshi,Winner,T−45m,Kalshi,Consensus correction,Examines which models helped when the consensus was wrong.,193,285,284,1,186,139,208,207,1,138,0
+Kalshi,Winner,T−30m,Kalshi,Past errors,Uses errors on earlier out-of-sample forecasts.,192,285,284,1,187,138,208,207,1,139,0
+Kalshi,Winner,T−15m,Kalshi,Bias correction,Adjusts for systematic errors in earlier model probabilities.,192,285,284,1,188,138,208,207,1,140,0
+Kalshi,Winner,T−10m,Kalshi,One vote per family,Each model family has one vote.,190,285,284,1,187,141,208,207,1,140,1
+Kalshi,Winner,T−5m,Kalshi,One vote per family,Each model family has one vote.,192,285,284,1,187,139,208,207,1,140,0
+Kalshi,Spread,T−2d,Kalshi,Disagreement weighting,Weights correct calls gained or lost on earlier disagreements.,172,285,285,0,165,119,208,208,0,122,0
+Kalshi,Spread,T−1d,Kalshi,Validation-weighted vote,Families receive weight from their validation performance.,179,285,285,0,171,126,208,208,0,120,0
+Kalshi,Spread,T−2h,Kalshi,One vote per family,Each model family has one vote.,177,285,285,0,170,109,208,208,0,107,2
+Kalshi,Spread,T−1h,Kalshi,One vote per family,Each model family has one vote.,170,285,285,0,169,119,208,208,0,112,7
+Kalshi,Spread,T−45m,Kalshi,Common mistakes,Checks when families corrected errors shared by the market and the average forecast.,173,285,285,0,171,112,208,208,0,115,0
+Kalshi,Spread,T−30m,Kalshi,Market error correction,Uses model disagreement to estimate the error in the market probability.,174,285,285,0,170,124,208,208,0,117,0
+Kalshi,Spread,T−15m,Kalshi,All-model majority,Each eligible delegate has one vote.,173,285,285,0,166,108,208,208,0,104,0
+Kalshi,Spread,T−10m,Kalshi,Validation-weighted vote,Families receive weight from their validation performance.,177,285,285,0,169,113,208,208,0,104,0
+Kalshi,Spread,T−5m,Kalshi,All-model majority,Each eligible delegate has one vote.,173,285,285,0,166,112,208,208,0,116,2
+Kalshi,Total,T−2d,Kalshi,Validation-weighted vote,Families receive weight from their validation performance.,174,285,285,0,126,108,208,208,0,116,1
+Kalshi,Total,T−1d,Kalshi,Validation-weighted vote,Families receive weight from their validation performance.,173,285,285,0,131,109,208,208,0,107,0
+Kalshi,Total,T−2h,Kalshi,Validation-weighted vote,Families receive weight from their validation performance.,171,285,285,0,143,117,208,208,0,113,1
+Kalshi,Total,T−1h,Kalshi,Validation-weighted vote,Families receive weight from their validation performance.,168,285,285,0,140,116,208,208,0,112,0
+Kalshi,Total,T−45m,Kalshi,Validation-weighted vote,Families receive weight from their validation performance.,173,285,285,0,149,116,208,208,0,109,0
+Kalshi,Total,T−30m,Kalshi,Validation-weighted vote,Families receive weight from their validation performance.,175,285,285,0,145,117,208,208,0,98,0
+Kalshi,Total,T−15m,Kalshi,Validation-weighted vote,Families receive weight from their validation performance.,171,285,285,0,152,105,208,208,0,110,0
+Kalshi,Total,T−10m,Kalshi,Validation-weighted vote,Families receive weight from their validation performance.,182,285,285,0,147,113,208,208,0,102,0
+Kalshi,Total,T−5m,Kalshi,Validation-weighted vote,Families receive weight from their validation performance.,179,285,285,0,152,112,208,208,0,106,0
+DraftKings,Winner,T−2d,DraftKings,One vote per family,Each model family has one vote.,191,285,284,1,189,141,208,207,1,139,1
+DraftKings,Winner,T−1d,DraftKings,One vote per family,Each model family has one vote.,193,285,284,1,188,140,208,207,1,139,0
+DraftKings,Winner,T−2h,DraftKings,Past errors,Uses errors on earlier out-of-sample forecasts.,191,285,284,1,189,139,208,207,1,137,0
+DraftKings,Winner,T−1h,DraftKings,Constrained average,Combines family predictions with nonnegative weights.,192,285,284,1,189,139,208,207,1,138,0
+DraftKings,Winner,T−45m,DraftKings,Constrained average,Combines family predictions with nonnegative weights.,193,285,284,1,188,139,208,207,1,139,0
+DraftKings,Winner,T−30m,DraftKings,Independent training folds,Combines predictions made on games outside each model’s training sample.,192,285,284,1,187,140,208,207,1,138,0
+DraftKings,Winner,T−15m,DraftKings,Independent training folds,Combines predictions made on games outside each model’s training sample.,191,285,284,1,188,138,208,207,1,139,0
+DraftKings,Winner,T−10m,DraftKings,Directional disagreement,Uses past patterns of disagreement to adjust the blended forecast.,191,285,284,1,188,138,208,207,1,138,0
+DraftKings,Winner,T−5m,DraftKings,One vote per family,Each model family has one vote.,191,285,284,1,187,137,208,207,1,139,2
+DraftKings,Spread,T−2d,DraftKings,Validation-weighted vote,Families receive weight from their validation performance.,164,285,282,3,147,110,208,204,4,106,0
+DraftKings,Spread,T−1d,DraftKings,Validation-weighted vote,Families receive weight from their validation performance.,162,285,283,2,143,101,208,201,7,92,0
+DraftKings,Spread,T−2h,DraftKings,One vote per family,Each model family has one vote.,158,285,283,2,147,115,208,202,6,108,3
+DraftKings,Spread,T−1h,DraftKings,Validation-weighted vote,Families receive weight from their validation performance.,173,285,284,1,146,116,208,202,6,105,0
 DraftKings,Spread,T−45m,DraftKings,Validation-weighted vote,Families receive weight from their validation performance.,180,285,284,1,142,110,208,202,6,101,0
-DraftKings,Spread,T−30m,DraftKings,Validation-weighted vote,Families receive weight from their validation performance.,169,285,284,1,144,111,208,201,7,102,0
-DraftKings,Spread,T−15m,DraftKings,Validation-weighted vote,Families receive weight from their validation performance.,174,285,284,1,145,103,208,201,7,105,0
-DraftKings,Spread,T−10m,DraftKings,Validation-weighted vote,Families receive weight from their validation performance.,164,285,284,1,150,116,208,201,7,103,0
-DraftKings,Spread,T−5m,DraftKings,Validation-weighted vote,Families receive weight from their validation performance.,170,285,284,1,146,100,208,201,7,103,0
-DraftKings,Total,T−2d,DraftKings,Directional disagreement,Combines predictions made on games outside each model’s training sample.,166,285,285,0,146,101,208,208,0,106,0
-DraftKings,Total,T−1d,DraftKings,Validation-weighted vote,Families receive weight from their validation performance.,173,285,285,0,137,109,208,208,0,108,0
-DraftKings,Total,T−2h,DraftKings,One vote per family,Each model family has one vote.,163,285,285,0,136,114,208,208,0,98,0
-DraftKings,Total,T−1h,DraftKings,Earlier form and forecast errors,Combines predictions made on games outside each model’s training sample.,163,285,285,0,139,111,208,208,0,103,0
-DraftKings,Total,T−45m,DraftKings,Validation-weighted vote,Families receive weight from their validation performance.,163,285,285,0,145,120,208,208,0,112,0
-DraftKings,Total,T−30m,DraftKings,Sequential error correction,Combines market and family forecasts and tests for residual errors.,168,285,285,0,144,114,208,208,0,114,0
-DraftKings,Total,T−15m,DraftKings,Complement,Combines forecasts whose previous errors differed.,178,285,285,0,138,102,208,208,0,105,0
-DraftKings,Total,T−10m,DraftKings,Validation-weighted vote,Families receive weight from their validation performance.,174,285,285,0,142,112,208,208,0,107,0
-DraftKings,Total,T−5m,DraftKings,Validation-weighted vote,Families receive weight from their validation performance.,168,285,285,0,147,101,208,208,0,107,0
-FanDuel,Winner,T−2d,FanDuel,One vote per family,Each model family has one vote.,191,285,284,1,187,137,208,207,1,140,0
-FanDuel,Winner,T−1d,FanDuel,Season risk blend,Gives more weight to seasons with greater errors against the market.,191,285,284,1,189,141,208,207,1,140,0
-FanDuel,Winner,T−2h,FanDuel,One vote per family,Each model family has one vote.,191,285,284,1,187,139,208,207,1,139,0
-FanDuel,Winner,T−1h,FanDuel,Reliability of dissenting families,Checks whether a family improved earlier forecasts when it disagreed with its peers.,192,285,284,1,189,138,208,207,1,139,0
-FanDuel,Winner,T−45m,FanDuel,Season risk blend,Gives more weight to seasons with greater errors against the market.,191,285,284,1,188,138,208,207,1,137,0
-FanDuel,Winner,T−30m,FanDuel,Similar forecast groups,Reduces the influence of closely correlated forecasts.,190,285,284,1,187,142,208,207,1,138,0
-FanDuel,Winner,T−15m,FanDuel,Ridge combination,A ridge regression combines earlier forecasts.,190,285,284,1,186,137,208,207,1,138,0
-FanDuel,Winner,T−10m,FanDuel,Weighted weekly forecasts,Combines predictions made on games outside each model’s training sample.,190,285,284,1,186,139,208,207,1,137,0
-FanDuel,Winner,T−5m,FanDuel,Validation-weighted vote,Families receive weight from their validation performance.,192,285,284,1,186,138,208,207,1,138,0
-FanDuel,Spread,T−2d,FanDuel,All-model majority,Each eligible delegate has one vote.,155,285,283,2,137,100,208,206,2,103,0
-FanDuel,Spread,T−1d,FanDuel,Validation-weighted vote,Families receive weight from their validation performance.,169,285,284,1,143,103,208,206,2,104,0
-FanDuel,Spread,T−2h,FanDuel,Validation-weighted vote,Families receive weight from their validation performance.,176,285,284,1,147,105,208,204,4,100,0
-FanDuel,Spread,T−1h,FanDuel,One vote per family,Each model family has one vote.,168,285,283,2,144,115,208,204,4,102,0
-FanDuel,Spread,T−45m,FanDuel,One vote per family,Each model family has one vote.,168,285,283,2,144,117,208,205,3,108,0
-FanDuel,Spread,T−30m,FanDuel,One vote per family,Each model family has one vote.,174,285,284,1,147,112,208,205,3,111,0
-FanDuel,Spread,T−15m,FanDuel,Validation-weighted vote,Families receive weight from their validation performance.,174,285,284,1,151,113,208,205,3,111,0
-FanDuel,Spread,T−10m,FanDuel,Validation-weighted vote,Families receive weight from their validation performance.,175,285,285,0,152,118,208,205,3,109,0
-FanDuel,Spread,T−5m,FanDuel,Validation-weighted vote,Families receive weight from their validation performance.,169,285,285,0,144,114,208,205,3,106,0
-FanDuel,Total,T−2d,FanDuel,Validation-weighted vote,Families receive weight from their validation performance.,164,285,285,0,136,104,208,208,0,105,0
-FanDuel,Total,T−1d,FanDuel,One vote per family,Each model family has one vote.,163,285,285,0,132,113,208,208,0,109,0
-FanDuel,Total,T−2h,FanDuel,Sequential error correction,Combines market and family forecasts and tests for residual errors.,163,285,285,0,143,111,208,208,0,100,0
-FanDuel,Total,T−1h,FanDuel,Validation-weighted vote,Families receive weight from their validation performance.,162,285,285,0,140,108,208,208,0,105,0
-FanDuel,Total,T−45m,FanDuel,Earlier form and forecast errors,Combines predictions made on games outside each model’s training sample.,157,285,285,0,142,110,208,208,0,101,0
-FanDuel,Total,T−30m,FanDuel,Selective disagreement,Tests whether a group previously improved a strong market forecast.,162,285,285,0,148,108,208,208,0,104,0
-FanDuel,Total,T−15m,FanDuel,Validation-weighted vote,Families receive weight from their validation performance.,170,285,285,0,142,110,208,208,0,109,0
-FanDuel,Total,T−10m,FanDuel,Directional disagreement,Combines predictions made on games outside each model’s training sample.,160,285,285,0,144,103,208,208,0,107,0
+DraftKings,Spread,T−30m,DraftKings,Validation-weighted vote,Families receive weight from their validation performance.,167,285,284,1,144,107,208,201,7,102,0
+DraftKings,Spread,T−15m,DraftKings,Validation-weighted vote,Families receive weight from their validation performance.,167,285,284,1,145,104,208,201,7,105,0
+DraftKings,Spread,T−10m,DraftKings,Validation-weighted vote,Families receive weight from their validation performance.,167,285,284,1,150,111,208,201,7,103,0
+DraftKings,Spread,T−5m,DraftKings,Validation-weighted vote,Families receive weight from their validation performance.,163,285,284,1,146,98,208,201,7,103,0
+DraftKings,Total,T−2d,DraftKings,Validation-weighted vote,Families receive weight from their validation performance.,163,285,285,0,146,102,208,208,0,106,0
+DraftKings,Total,T−1d,DraftKings,Validation-weighted vote,Families receive weight from their validation performance.,168,285,285,0,137,109,208,208,0,108,0
+DraftKings,Total,T−2h,DraftKings,Validation-weighted vote,Families receive weight from their validation performance.,177,285,285,0,136,118,208,208,0,98,0
+DraftKings,Total,T−1h,DraftKings,Validation-weighted vote,Families receive weight from their validation performance.,168,285,285,0,139,106,208,208,0,103,0
+DraftKings,Total,T−45m,DraftKings,Validation-weighted vote,Families receive weight from their validation performance.,177,285,285,0,145,119,208,208,0,112,0
+DraftKings,Total,T−30m,DraftKings,Common mistakes,Checks when families corrected errors shared by the market and the average forecast.,166,285,285,0,144,107,208,208,0,114,0
+DraftKings,Total,T−15m,DraftKings,Validation-weighted vote,Families receive weight from their validation performance.,171,285,285,0,138,105,208,208,0,105,0
+DraftKings,Total,T−10m,DraftKings,Validation-weighted vote,Families receive weight from their validation performance.,179,285,285,0,142,109,208,208,0,107,0
+DraftKings,Total,T−5m,DraftKings,Margin blend,Combines predictions made on games outside each model’s training sample.,171,285,285,0,147,113,208,208,0,107,0
+FanDuel,Winner,T−2d,FanDuel,Validation-weighted vote,Families receive weight from their validation performance.,195,285,284,1,187,140,208,207,1,140,0
+FanDuel,Winner,T−1d,FanDuel,One vote per family,Each model family has one vote.,192,285,284,1,189,141,208,207,1,140,2
+FanDuel,Winner,T−2h,FanDuel,One vote per family,Each model family has one vote.,189,285,284,1,187,139,208,207,1,139,2
+FanDuel,Winner,T−1h,FanDuel,One vote per family,Each model family has one vote.,191,285,284,1,189,140,208,207,1,139,1
+FanDuel,Winner,T−45m,FanDuel,One vote per family,Each model family has one vote.,190,285,284,1,188,139,208,207,1,137,3
+FanDuel,Winner,T−30m,FanDuel,Complement,Combines forecasts whose previous errors differed.,192,285,284,1,187,136,208,207,1,138,0
+FanDuel,Winner,T−15m,FanDuel,Weekly stability,Reduces the weight on improvements concentrated in a single week.,191,285,284,1,186,137,208,207,1,138,0
+FanDuel,Winner,T−10m,FanDuel,Specialist weighting,Adjusts weights using past errors in games with similar levels of confidence and disagreement.,191,285,284,1,186,138,208,207,1,137,0
+FanDuel,Winner,T−5m,FanDuel,Independent training folds,Combines predictions made on games outside each model’s training sample.,191,285,284,1,186,137,208,207,1,138,0
+FanDuel,Spread,T−2d,FanDuel,Validation-weighted vote,Families receive weight from their validation performance.,157,285,283,2,137,114,208,206,2,103,0
+FanDuel,Spread,T−1d,FanDuel,Validation-weighted vote,Families receive weight from their validation performance.,162,285,284,1,143,110,208,206,2,104,0
+FanDuel,Spread,T−2h,FanDuel,Validation-weighted vote,Families receive weight from their validation performance.,166,285,284,1,147,114,208,204,4,100,0
+FanDuel,Spread,T−1h,FanDuel,Validation-weighted vote,Families receive weight from their validation performance.,174,285,283,2,144,110,208,204,4,102,0
+FanDuel,Spread,T−45m,FanDuel,Validation-weighted vote,Families receive weight from their validation performance.,170,285,283,2,144,115,208,205,3,108,0
+FanDuel,Spread,T−30m,FanDuel,Validation-weighted vote,Families receive weight from their validation performance.,177,285,284,1,147,119,208,205,3,111,0
+FanDuel,Spread,T−15m,FanDuel,Validation-weighted vote,Families receive weight from their validation performance.,173,285,284,1,151,114,208,205,3,111,0
+FanDuel,Spread,T−10m,FanDuel,Validation-weighted vote,Families receive weight from their validation performance.,179,285,285,0,152,115,208,205,3,109,0
+FanDuel,Spread,T−5m,FanDuel,Validation-weighted vote,Families receive weight from their validation performance.,171,285,285,0,144,120,208,205,3,106,1
+FanDuel,Total,T−2d,FanDuel,Validation-weighted vote,Families receive weight from their validation performance.,160,285,285,0,136,107,208,208,0,105,0
+FanDuel,Total,T−1d,FanDuel,Validation-weighted vote,Families receive weight from their validation performance.,174,285,285,0,132,106,208,208,0,109,0
+FanDuel,Total,T−2h,FanDuel,Validation-weighted vote,Families receive weight from their validation performance.,175,285,285,0,143,114,208,208,0,100,0
+FanDuel,Total,T−1h,FanDuel,Validation-weighted vote,Families receive weight from their validation performance.,170,285,285,0,140,114,208,208,0,105,0
+FanDuel,Total,T−45m,FanDuel,Selective disagreement,Tests whether a group previously improved a strong market forecast.,162,285,285,0,142,116,208,208,0,101,0
+FanDuel,Total,T−30m,FanDuel,One vote per family,Each model family has one vote.,161,285,285,0,148,112,208,208,0,104,3
+FanDuel,Total,T−15m,FanDuel,Validation-weighted vote,Families receive weight from their validation performance.,171,285,285,0,142,116,208,208,0,109,0
+FanDuel,Total,T−10m,FanDuel,Validation-weighted vote,Families receive weight from their validation performance.,178,285,285,0,144,118,208,208,0,107,0
 FanDuel,Total,T−5m,FanDuel,Validation-weighted vote,Families receive weight from their validation performance.,169,285,285,0,148,110,208,208,0,113,0
-Polymarket US,Winner,T−2d,Kalshi,Consensus correction,Examines which models helped when the consensus was wrong.,192,285,284,1,188,140,208,207,1,140,0
-Polymarket US,Winner,T−1d,Kalshi,One vote per family,Each model family has one vote.,192,285,284,1,188,140,208,207,1,139,0
-Polymarket US,Winner,T−2h,Kalshi,Constrained average,Combines family predictions with nonnegative weights.,192,285,284,1,189,139,208,207,1,137,0
-Polymarket US,Winner,T−1h,Kalshi,Reliability of dissenting families,Checks whether a family improved earlier forecasts when it disagreed with its peers.,192,285,284,1,187,137,208,207,1,138,0
-Polymarket US,Winner,T−45m,Kalshi,Independent training folds,Combines predictions made on games outside each model’s training sample.,191,285,284,1,186,140,208,207,1,138,0
-Polymarket US,Winner,T−30m,Kalshi,Family pairs,Favors families that corrected specific peers in earlier games.,192,285,284,1,187,138,208,207,1,139,0
-Polymarket US,Winner,T−15m,Kalshi,Bias correction,Adjusts for systematic errors in earlier model probabilities.,191,285,284,1,188,140,208,207,1,139,0
-Polymarket US,Winner,T−10m,Kalshi,Past errors,Combines predictions made on games outside each model’s training sample.,192,285,284,1,187,142,208,207,1,139,0
-Polymarket US,Winner,T−5m,Kalshi,Probability calibration,Combines predictions made on games outside each model’s training sample.,190,285,284,1,187,137,208,207,1,140,0
-Polymarket US,Spread,T−2d,Kalshi,Validation-weighted vote,Families receive weight from their validation performance.,182,285,285,0,165,113,208,208,0,123,0
-Polymarket US,Spread,T−1d,Kalshi,Earlier form and pairwise comparisons,Combines predictions made on games outside each model’s training sample.,177,285,285,0,171,113,208,208,0,109,0
-Polymarket US,Spread,T−2h,Kalshi,One vote per family,Each model family has one vote.,182,285,285,0,170,109,208,208,0,119,0
-Polymarket US,Spread,T−1h,Kalshi,Validation-weighted vote,Families receive weight from their validation performance.,175,285,285,0,169,119,208,208,0,117,0
-Polymarket US,Spread,T−45m,Kalshi,Large forecast errors,Gives more weight to large errors on earlier games.,176,285,285,0,171,125,208,208,0,116,0
-Polymarket US,Spread,T−30m,Kalshi,One vote per family,Each model family has one vote.,174,285,285,0,170,120,208,208,0,118,0
-Polymarket US,Spread,T−15m,Kalshi,One vote per family,Each model family has one vote.,173,285,285,0,166,119,208,208,0,117,0
-Polymarket US,Spread,T−10m,Kalshi,One vote per family,Each model family has one vote.,174,285,285,0,169,126,208,208,0,120,0
-Polymarket US,Spread,T−5m,Kalshi,Family reliability,Combines predictions made on games outside each model’s training sample.,174,285,285,0,166,115,208,208,0,121,0
-Polymarket US,Total,T−2d,Kalshi,One vote per family,Each model family has one vote.,158,285,285,0,126,110,208,208,0,104,0
-Polymarket US,Total,T−1d,Kalshi,One vote per family,Each model family has one vote.,169,285,285,0,131,116,208,208,0,111,0
-Polymarket US,Total,T−2h,Kalshi,Validation-weighted vote,Families receive weight from their validation performance.,168,285,285,0,143,110,208,208,0,115,0
-Polymarket US,Total,T−1h,Kalshi,Validation-weighted vote,Families receive weight from their validation performance.,165,285,285,0,140,110,208,208,0,108,0
-Polymarket US,Total,T−45m,Kalshi,Validation-weighted vote,Families receive weight from their validation performance.,178,285,285,0,149,115,208,208,0,111,0
-Polymarket US,Total,T−30m,Kalshi,Validation-weighted vote,Families receive weight from their validation performance.,170,285,285,0,145,109,208,208,0,108,0
-Polymarket US,Total,T−15m,Kalshi,One vote per family,Each model family has one vote.,171,285,285,0,152,105,208,208,0,110,0
-Polymarket US,Total,T−10m,Kalshi,Validation-weighted vote,Families receive weight from their validation performance.,167,285,285,0,147,106,208,208,0,108,0
-Polymarket US,Total,T−5m,Kalshi,Validation-weighted vote,Families receive weight from their validation performance.,171,285,285,0,152,118,208,208,0,103,0
+Polymarket US,Winner,T−2d,Kalshi,One vote per family,Each model family has one vote.,194,285,284,1,188,140,208,207,1,140,0
+Polymarket US,Winner,T−1d,Kalshi,Validation-weighted vote,Families receive weight from their validation performance.,194,285,284,1,188,140,208,207,1,139,0
+Polymarket US,Winner,T−2h,Kalshi,One vote per family,Each model family has one vote.,191,285,284,1,189,140,208,207,1,137,1
+Polymarket US,Winner,T−1h,Kalshi,One vote per family,Each model family has one vote.,193,285,284,1,187,139,208,207,1,138,0
+Polymarket US,Winner,T−45m,Kalshi,Past errors,Uses errors on earlier out-of-sample forecasts.,191,285,284,1,186,138,208,207,1,138,0
+Polymarket US,Winner,T−30m,Kalshi,One vote per family,Each model family has one vote.,190,285,284,1,187,140,208,207,1,139,2
+Polymarket US,Winner,T−15m,Kalshi,Reliability of dissenting families,Checks whether a family improved earlier forecasts when it disagreed with its peers.,192,285,284,1,188,138,208,207,1,139,0
+Polymarket US,Winner,T−10m,Kalshi,Independent training folds,Combines predictions made on games outside each model’s training sample.,192,285,284,1,187,139,208,207,1,139,0
+Polymarket US,Winner,T−5m,Kalshi,Independent training folds,Combines predictions made on games outside each model’s training sample.,190,285,284,1,187,139,208,207,1,140,0
+Polymarket US,Spread,T−2d,Kalshi,Validation-weighted vote,Families receive weight from their validation performance.,179,285,285,0,165,113,208,208,0,123,0
+Polymarket US,Spread,T−1d,Kalshi,Validation-weighted vote,Families receive weight from their validation performance.,181,285,285,0,171,111,208,208,0,109,0
+Polymarket US,Spread,T−2h,Kalshi,Validation-weighted vote,Families receive weight from their validation performance.,177,285,285,0,170,120,208,208,0,119,0
+Polymarket US,Spread,T−1h,Kalshi,Validation-weighted vote,Families receive weight from their validation performance.,175,285,285,0,169,117,208,208,0,117,0
+Polymarket US,Spread,T−45m,Kalshi,Validation-weighted vote,Families receive weight from their validation performance.,178,285,285,0,171,111,208,208,0,116,0
+Polymarket US,Spread,T−30m,Kalshi,Common mistakes,Checks when families corrected errors shared by the market and the average forecast.,174,285,285,0,170,118,208,208,0,118,0
+Polymarket US,Spread,T−15m,Kalshi,One vote per family,Each model family has one vote.,175,285,285,0,166,115,208,208,0,117,3
+Polymarket US,Spread,T−10m,Kalshi,One vote per family,Each model family has one vote.,174,285,285,0,169,118,208,208,0,120,5
+Polymarket US,Spread,T−5m,Kalshi,Weighted blend,Combines predictions made on games outside each model’s training sample.,176,285,285,0,166,121,208,208,0,121,0
+Polymarket US,Total,T−2d,Kalshi,Validation-weighted vote,Families receive weight from their validation performance.,168,285,285,0,126,105,208,208,0,104,0
+Polymarket US,Total,T−1d,Kalshi,One vote per family,Each model family has one vote.,171,285,285,0,131,111,208,208,0,111,1
+Polymarket US,Total,T−2h,Kalshi,Validation-weighted vote,Families receive weight from their validation performance.,169,285,285,0,143,113,208,208,0,115,0
+Polymarket US,Total,T−1h,Kalshi,One vote per family,Each model family has one vote.,162,285,285,0,140,110,208,208,0,108,7
+Polymarket US,Total,T−45m,Kalshi,Validation-weighted vote,Families receive weight from their validation performance.,170,285,285,0,149,117,208,208,0,111,0
+Polymarket US,Total,T−30m,Kalshi,Validation-weighted vote,Families receive weight from their validation performance.,167,285,285,0,145,108,208,208,0,108,0
+Polymarket US,Total,T−15m,Kalshi,Validation-weighted vote,Families receive weight from their validation performance.,172,285,285,0,152,112,208,208,0,110,0
+Polymarket US,Total,T−10m,Kalshi,Validation-weighted vote,Families receive weight from their validation performance.,174,285,285,0,147,105,208,208,0,108,0
+Polymarket US,Total,T−5m,Kalshi,Validation-weighted vote,Families receive weight from their validation performance.,176,285,285,0,152,113,208,208,0,103,1
