@@ -1,0 +1,109 @@
+﻿Venue,Market,Cutoff,Rule,Model,Correct,Finals,Graded,BestNativeIndividual,NativeVote,MarketCorrect,Forward
+draftkings,spread,T10M,transfer-member,LinearDiscriminantAnalysis,127,208,201,124,126,103,0
+draftkings,spread,T15M,transfer-member,LinearDiscriminantAnalysis,126,208,201,124,123,105,0
+draftkings,spread,T1D,native-vote,5-model vote,126,208,201,123,126,92,0
+draftkings,spread,T1H,native-vote,5-model vote,135,208,202,130,135,105,0
+draftkings,spread,T2D,transfer-member,Ridge,127,208,204,122,126,106,0
+draftkings,spread,T2H,transfer-vote,Polymarket US vote,126,208,202,124,121,108,0
+draftkings,spread,T30M,transfer-vote,FanDuel vote,127,208,201,123,126,102,0
+draftkings,spread,T45M,native-vote,5-model vote,128,208,202,126,128,101,0
+draftkings,spread,T5M,native-vote,5-model vote,128,208,201,125,128,103,0
+draftkings,total,T10M,native-vote,5-model vote,130,208,208,121,130,107,0
+draftkings,total,T15M,native-vote,5-model vote,131,208,208,120,131,105,0
+draftkings,total,T1D,native-vote,5-model vote,131,208,208,122,131,108,0
+draftkings,total,T1H,transfer-vote,Polymarket US vote,127,208,208,124,126,103,0
+draftkings,total,T2D,transfer-vote,Kalshi vote,126,208,208,121,125,106,0
+draftkings,total,T2H,individual,LinearRegression,128,208,208,128,117,98,0
+draftkings,total,T30M,native-vote,5-model vote,127,208,208,120,127,114,0
+draftkings,total,T45M,transfer-vote,Polymarket US vote,125,208,208,122,123,112,0
+draftkings,total,T5M,native-vote,5-model vote,127,208,208,121,127,107,0
+draftkings,winner,T10M,individual,XGBoost,145,208,207,145,143,138,0
+draftkings,winner,T15M,native-vote,5-model vote,147,208,207,146,147,139,0
+draftkings,winner,T1D,transfer-member,KNeighborsRegressor,148,208,207,147,145,139,0
+draftkings,winner,T1H,transfer-member,LightGBM,146,208,207,144,144,138,0
+draftkings,winner,T2D,native-vote,5-model vote,145,208,207,144,145,139,0
+draftkings,winner,T2H,transfer-member,QuadraticDiscriminantAnalysis,144,208,207,143,143,137,0
+draftkings,winner,T30M,native-vote,5-model vote,147,208,207,144,147,138,0
+draftkings,winner,T45M,transfer-vote,Kalshi vote,147,208,207,145,146,139,0
+draftkings,winner,T5M,native-vote,5-model vote,146,208,207,145,146,139,0
+fanduel,spread,T10M,native-vote,5-model vote,134,208,205,133,134,109,0
+fanduel,spread,T15M,individual,LinearDiscriminantAnalysis,132,208,205,132,128,111,0
+fanduel,spread,T1D,native-vote,5-model vote,129,208,206,126,129,104,0
+fanduel,spread,T1H,transfer-member,LightGBM,127,208,204,125,123,102,0
+fanduel,spread,T2D,native-vote,5-model vote,129,208,206,127,129,103,0
+fanduel,spread,T2H,native-vote,5-model vote,131,208,204,127,131,100,0
+fanduel,spread,T30M,native-vote,5-model vote,132,208,205,131,132,111,0
+fanduel,spread,T45M,transfer-vote,Kalshi vote,131,208,205,130,128,108,0
+fanduel,spread,T5M,transfer-vote,DraftKings vote,138,208,205,130,129,106,0
+fanduel,total,T10M,native-vote,5-model vote,126,208,208,124,126,107,0
+fanduel,total,T15M,native-vote,5-model vote,130,208,208,122,130,109,0
+fanduel,total,T1D,native-vote,5-model vote,126,208,208,121,126,109,0
+fanduel,total,T1H,transfer-vote,DraftKings vote,126,208,208,123,123,105,0
+fanduel,total,T2D,native-vote,5-model vote,130,208,208,122,130,105,0
+fanduel,total,T2H,native-vote,5-model vote,132,208,208,124,132,100,0
+fanduel,total,T30M,native-vote,5-model vote,124,208,208,122,124,104,0
+fanduel,total,T45M,transfer-member,ExtraTreesRegressor,123,208,208,121,120,101,0
+fanduel,total,T5M,individual,KNeighborsRegressor,124,208,208,124,123,113,0
+fanduel,winner,T10M,transfer-member,QuadraticDiscriminantAnalysis,146,208,207,145,142,137,0
+fanduel,winner,T15M,native-vote,5-model vote,149,208,207,146,149,138,0
+fanduel,winner,T1D,native-vote,5-model vote,150,208,207,147,150,140,0
+fanduel,winner,T1H,individual,LightGBM,145,208,207,145,141,139,0
+fanduel,winner,T2D,individual,GradientBoostingRegressor,146,208,207,146,145,140,0
+fanduel,winner,T2H,native-vote,5-model vote,145,208,207,144,145,139,0
+fanduel,winner,T30M,individual,ARDRegression,148,208,207,148,146,138,0
+fanduel,winner,T45M,individual,ARDRegression,147,208,207,147,144,137,0
+fanduel,winner,T5M,individual,XGBoost,147,208,207,147,146,138,0
+kalshi,spread,T10M,native-vote,5-model vote,138,208,208,131,138,104,0
+kalshi,spread,T15M,native-vote,5-model vote,135,208,208,133,135,104,0
+kalshi,spread,T1D,transfer-vote,Polymarket US vote,141,208,208,140,140,120,0
+kalshi,spread,T1H,transfer-vote,FanDuel vote,132,208,208,129,129,112,0
+kalshi,spread,T2D,native-vote,5-model vote,132,208,208,131,132,122,0
+kalshi,spread,T2H,native-vote,FanDuel vote,137,208,208,131,136,107,0
+kalshi,spread,T30M,native-vote,5-model vote,132,208,208,131,132,117,0
+kalshi,spread,T45M,native-vote,5-model vote,134,208,208,133,134,115,0
+kalshi,spread,T5M,native-vote,5-model vote,139,208,208,132,139,116,0
+kalshi,total,T10M,native-vote,DraftKings vote,123,208,208,120,122,102,0
+kalshi,total,T15M,native-vote,5-model vote,128,208,208,122,128,110,0
+kalshi,total,T1D,native-vote,5-model vote,128,208,208,121,128,107,0
+kalshi,total,T1H,native-vote,5-model vote,127,208,208,123,127,112,0
+kalshi,total,T2D,native-vote,5-model vote,132,208,208,127,132,116,0
+kalshi,total,T2H,native-vote,5-model vote,130,208,208,127,130,113,0
+kalshi,total,T30M,native-vote,5-model vote,127,208,208,121,127,98,0
+kalshi,total,T45M,transfer-vote,Polymarket US vote,129,208,208,125,123,109,0
+kalshi,total,T5M,native-vote,5-model vote,125,208,208,122,125,106,0
+kalshi,winner,T10M,native-vote,5-model vote,149,208,207,147,149,140,0
+kalshi,winner,T15M,transfer-vote,Polymarket US vote,148,208,207,146,145,140,0
+kalshi,winner,T1D,transfer-vote,Polymarket US vote,146,208,207,145,145,139,0
+kalshi,winner,T1H,individual,ExtraTreesRegressor,145,208,207,145,145,138,0
+kalshi,winner,T2D,native-vote,DraftKings vote,147,208,207,146,146,140,0
+kalshi,winner,T2H,individual,XGBoost,148,208,207,148,148,137,0
+kalshi,winner,T30M,native-vote,FanDuel vote,147,208,207,145,145,139,0
+kalshi,winner,T45M,native-vote,DraftKings vote,149,208,207,146,148,138,0
+kalshi,winner,T5M,native-vote,5-model vote,147,208,207,146,147,140,0
+polymarket_us,spread,T10M,native-vote,5-model vote,140,208,208,138,140,120,0
+polymarket_us,spread,T15M,native-vote,5-model vote,142,208,208,136,142,117,0
+polymarket_us,spread,T1D,native-vote,5-model vote,137,208,208,132,137,109,0
+polymarket_us,spread,T1H,native-vote,5-model vote,139,208,208,136,139,117,0
+polymarket_us,spread,T2D,native-vote,5-model vote,133,208,208,131,133,123,0
+polymarket_us,spread,T2H,native-vote,5-model vote,143,208,208,139,143,119,0
+polymarket_us,spread,T30M,individual,LinearDiscriminantAnalysis,133,208,208,133,131,118,0
+polymarket_us,spread,T45M,native-vote,5-model vote,134,208,208,133,134,116,0
+polymarket_us,spread,T5M,individual,LinearDiscriminantAnalysis,135,208,208,135,135,121,0
+polymarket_us,total,T10M,native-vote,DraftKings vote,127,208,208,123,124,108,0
+polymarket_us,total,T15M,native-vote,DraftKings vote,134,208,208,126,133,110,0
+polymarket_us,total,T1D,native-vote,5-model vote,124,208,208,122,124,111,0
+polymarket_us,total,T1H,native-vote,5-model vote,125,208,208,121,125,108,0
+polymarket_us,total,T2D,native-vote,FanDuel vote,130,208,208,124,126,104,0
+polymarket_us,total,T2H,individual,KNeighborsRegressor,129,208,208,129,129,115,0
+polymarket_us,total,T30M,native-vote,5-model vote,128,208,208,121,128,108,0
+polymarket_us,total,T45M,native-vote,DraftKings vote,127,208,208,124,122,111,0
+polymarket_us,total,T5M,native-vote,5-model vote,128,208,208,123,128,103,0
+polymarket_us,winner,T10M,transfer-vote,Kalshi vote,148,208,207,147,145,139,0
+polymarket_us,winner,T15M,native-vote,DraftKings vote,149,208,207,146,147,139,0
+polymarket_us,winner,T1D,native-vote,5-model vote,149,208,207,144,149,139,0
+polymarket_us,winner,T1H,native-vote,5-model vote,145,208,207,144,145,138,0
+polymarket_us,winner,T2D,native-vote,5-model vote,146,208,207,145,146,140,0
+polymarket_us,winner,T2H,individual,LightGBM,147,208,207,147,146,137,0
+polymarket_us,winner,T30M,native-vote,DraftKings vote,148,208,207,146,144,139,0
+polymarket_us,winner,T45M,native-vote,FanDuel vote,149,208,207,146,148,138,0
+polymarket_us,winner,T5M,individual,ExtraTreesRegressor,146,208,207,146,144,140,0
