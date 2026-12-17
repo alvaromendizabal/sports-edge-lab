@@ -1,0 +1,25 @@
+Venue,Market,Role,Better,Tied,Worse,Mean_net_per_208
+Kalshi,spread,AllPro,7,0,2,3.33
+Kalshi,spread,Ensemble,4,1,4,1.22
+Kalshi,spread,First_individual,5,0,4,0.89
+Kalshi,total,AllPro,0,0,9,-6.56
+Kalshi,total,Ensemble,3,1,5,-0.44
+Kalshi,total,First_individual,5,0,4,-0.22
+Polymarket US,spread,AllPro,7,0,2,1.56
+Polymarket US,spread,Ensemble,3,0,6,-4.11
+Polymarket US,spread,First_individual,2,1,6,-3.11
+Polymarket US,total,AllPro,2,1,6,-3.78
+Polymarket US,total,Ensemble,3,0,6,0.44
+Polymarket US,total,First_individual,3,1,5,-2.0
+DraftKings,spread,AllPro,3,0,6,-3.0
+DraftKings,spread,Ensemble,3,0,6,-1.11
+DraftKings,spread,First_individual,5,0,4,3.56
+DraftKings,total,AllPro,2,0,7,-5.33
+DraftKings,total,Ensemble,4,1,4,-2.44
+DraftKings,total,First_individual,6,0,3,1.11
+FanDuel,spread,AllPro,4,0,5,-0.22
+FanDuel,spread,Ensemble,5,0,4,1.56
+FanDuel,spread,First_individual,7,0,2,6.11
+FanDuel,total,AllPro,2,1,6,-3.44
+FanDuel,total,Ensemble,1,0,8,-6.89
+FanDuel,total,First_individual,3,0,6,-1.0
