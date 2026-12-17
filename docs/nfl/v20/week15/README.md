@@ -1,15 +1,24 @@
-# Week 15 · Featured picks
+# NFL Week 15 · Game desk
 
-[Game desk](https://nfl.janusforecast.com/) · [Two hours on Polymarket US](https://nfl.janusforecast.com/#tab=week15&source=polymarket_us&cutoff=T2H&hrank=0&lineup=joint) · [Black and amber-gold](https://nfl.janusforecast.com/?theme=gold#tab=week15&source=polymarket_us&cutoff=T2H&hrank=0&lineup=joint)
+[Next game](https://nfl.janusforecast.com/) · [Black and amber-gold](https://nfl.janusforecast.com/?theme=gold) · [Polymarket US two-hour spread](https://nfl.janusforecast.com/#tab=desk&source=polymarket_us&cutoff=T2H&hrank=0&lineup=pm-five&game=2026_15_SF_LAC&market=spread&week=REG-15&basis=causal)
 
-[All 1,728 picks](Picks.csv) · [Leaders at 108 settings](Leaders.csv) · [V20 guide](../../../../protocols/v20/nfl/owner.md) · [Previous individual leaders and control tables](../../v19/week15/20261217-1514/README.md)
+[1,728 picks](Picks.csv) · [108 leaders](Leaders.csv) · [Weekly records](Weekly.csv) · [V20 guide](../../../../protocols/v20/nfl/owner.md) · [Earlier comparisons](../../v19/week15/20261217-1514/README.md)
 
-This snapshot uses verified Track A forecasts. Each row shows the quote time and the calculation time in UTC. Retrospective forecasts can use only features and prices available by the cutoff. A preview is subject to price changes. Every row here has zero independent forward grades.
+On a fresh visit the Game desk opens the next game on Kalshi at the nearest upcoming deadline. Change the venue or deadline to see the best supported pick in each market. Use Undo to go back or Reset to return to the next game and Porcelain. Weekly records and both teams’ signed lines and results are in the game details.
 
-The Polymarket US spread pick at two hours comes from the five-model vote that scored 143/208 in the 2026 replay. The highest individual scored 139/208. The same five on Kalshi scored 122/208 on its own offers. For totals on Polymarket US the highest vote was 134/208 at 15 minutes, using the five DraftKings-trained models.
+## Results through Week 14
 
-At each venue, market and cutoff, compare individual models, five-model majorities, book-specific votes, and verified transfers at the destination quote. Use one method across games and keep distinct training sources visible. The selected All-Pro Panel and learned ensemble in each of the two most recent comparisons did not exceed these scores at any of the 108 settings.
+| Replay or validation | Spread | Total |
+| --- | --- | --- |
+| Polymarket US | 143/208 at two hours, A | 134/208 at 15 minutes, A |
+| Kalshi | 142/208 at one day, B | 132/208 at two days, A |
+| DraftKings | 135/208 at one hour, A | 132/208 at 15 minutes, A |
+| FanDuel | 138/208 at five minutes, A | 132/208 at two hours, A |
 
-For these 208 exposed games, 16 settings retained a local individual, 68 chose a local vote, 15 used a transferred vote and nine used a transferred individual. The automatic method changed 290 of 1,728 picks compared with defaulting to the local individual. The rankings use the same games as the reported scores. Neither spreads nor totals have reached 146 correct, the 70% target.
+The Polymarket US spread is a majority of five. The same five scored 122/208 using Kalshi terms at two hours and 167/285 on Kalshi in 2025, against a market control of 170. Kalshi’s 142/208 one-day leader is a different vote. The top Polymarket US total uses five DraftKings-trained models. It takes 146 correct to reach 70%. Pushes appear separately in the weekly records.
 
-Each featured card gives its weekly and running record. Team histories show the chosen side, signed spread or total, final score, result and margin. Pushes stay visible and outside graded accuracy.
+Track A fits 2020–24, validates on 2025 and replays 2026. Track B fits 2020–25 and validates on 2026. Both use the 208 current-season finals for the public ranking. These are retrospective comparisons with zero independently graded forward picks. A method is chosen once per venue, market and deadline across the slate.
+
+The December 17 comparison verified 6,048 matched designs in each window. Adding the two-track candidates raised 34 of 108 records and changed 139 of 1,728 calls. Track B supplies 18 spread, one total and 14 winner selections. This comparison covers part of the prior research. The historical backlog remains open.
+
+QuoteUTC is the earlier observed offer. PredictionUTC is the method calculation time and RankedUTC is the batch comparison time. All use UTC. The export has 1,680 previews and 48 elapsed rows as of comparison. A captured earlier forecast may still be shown after its deadline. Prices are dated snapshots. A later calculation cannot move a quote back in time or earn forward credit.
