@@ -25,7 +25,9 @@ Lead with the best eligible model’s pick, tracking the rank, source, year wind
 
 ## Default game desk
 
-Open the Polymarket US spread at two hours on a fresh visit and feature its winning method with its record and pick. The December 17 example is the five-model vote at 143/208, compared with 139/208 for the strongest eligible individual. The exact same five scored 122/208 on Kalshi. The default must follow the verified leader if the results change. A saved link still opens its specified game, venue and cutoff. Keep Porcelain as the default theme and black with amber-gold as an option.
+On a fresh visit open the Game desk for the next scheduled game on Kalshi. Use the first supported deadline still ahead of the current time. After the last deadline and before kickoff use the latest recorded pregame offer. Recalculate this choice on reset and when a new game is selected. Honor explicit links, including earlier deadlines. Keep secondary pages in one menu. Use concise two-team rows, aligned picks and visible records, with Porcelain by default and black with amber-gold as an option.
+
+Keep a direct link to the Polymarket US two-hour spread and show its replay record separately from the current selection. On December 17 the historical five-model vote scored 143/208 compared with 139/208 for the strongest eligible individual in that edition. The exact same five scored 122/208 on Kalshi. Show the actual leader for the selected venue and deadline as the standings change.
 
 Every change of time or venue returns to the strongest supported 2026 replay pick for each market. Rank each venue, cutoff and market once, then use that method across games. Keep unavailable methods in research. Show all games immediately. Keep earlier-only prices, two clocks, ungraded reasons, weekly results and signed team histories one action away. Put advanced filters under details and make changes reversible.
 
