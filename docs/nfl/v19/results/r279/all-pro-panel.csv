@@ -1,0 +1,325 @@
+Venue,Market,Before kickoff,2025 validation venue,Families represented,Delegates,Voting rule,2026 first individual correct,Net vs first individual,2025 correct,2025 official games,2025 graded,2025 ungraded,2025 market correct,2026 replay correct,2026 finals,2026 graded,2026 ungraded,2026 market correct,Direct correct,Direct graded,Fallback correct,Fallback calls,Gains over market,Losses to market,Market and model both correct,Market and model both wrong,All prices after deadline,Graded after deadline,By deadline correct,By deadline graded,By deadline market correct,Verified forward grades
+Kalshi,Winner,T−2d,Kalshi,33,215,Validation-weighted family vote,129,12,195,285,284,1,188,141,208,207,1,140,141,207,0,0,3,2,138,64,0,0,141,207,140,0
+Kalshi,Winner,T−2d,Kalshi,33,215,One vote per family,129,12,193,285,284,1,188,141,208,207,1,140,141,206,0,1,3,2,138,64,0,0,141,207,140,0
+Kalshi,Winner,T−2d,Kalshi,33,215,Each delegate votes,129,6,186,285,284,1,188,135,208,207,1,140,135,207,0,0,5,10,130,62,0,0,135,207,140,0
+Kalshi,Winner,T−1d,Kalshi,33,220,Validation-weighted family vote,128,10,192,285,284,1,188,138,208,207,1,139,138,207,0,0,4,5,134,64,0,0,138,207,139,0
+Kalshi,Winner,T−1d,Kalshi,33,220,One vote per family,128,11,190,285,284,1,188,139,208,207,1,139,139,207,0,0,5,5,134,63,0,0,139,207,139,0
+Kalshi,Winner,T−1d,Kalshi,33,220,Each delegate votes,128,5,186,285,284,1,188,133,208,207,1,139,133,206,0,1,4,10,129,64,0,0,133,207,139,0
+Kalshi,Winner,T−2h,Kalshi,33,214,Validation-weighted family vote,129,9,192,285,284,1,189,138,208,207,1,137,138,207,0,0,5,4,133,65,0,0,138,207,137,0
+Kalshi,Winner,T−2h,Kalshi,33,214,One vote per family,129,12,192,285,284,1,189,141,208,207,1,137,139,205,2,2,6,2,135,64,0,0,141,207,137,0
+Kalshi,Winner,T−2h,Kalshi,33,214,Each delegate votes,129,6,185,285,284,1,189,135,208,207,1,137,135,207,0,0,6,8,129,64,0,0,135,207,137,0
+Kalshi,Winner,T−1h,Kalshi,33,209,Validation-weighted family vote,136,4,191,285,284,1,187,140,208,207,1,138,140,207,0,0,8,6,132,61,0,0,140,207,138,0
+Kalshi,Winner,T−1h,Kalshi,33,209,One vote per family,136,4,191,285,284,1,187,140,208,207,1,138,140,207,0,0,8,6,132,61,0,0,140,207,138,0
+Kalshi,Winner,T−1h,Kalshi,33,209,Each delegate votes,136,0,186,285,284,1,187,136,208,207,1,138,136,207,0,0,7,9,129,62,0,0,136,207,138,0
+Kalshi,Winner,T−45m,Kalshi,33,217,Validation-weighted family vote,137,3,190,285,284,1,186,140,208,207,1,138,140,207,0,0,5,3,135,64,0,0,140,207,138,0
+Kalshi,Winner,T−45m,Kalshi,33,217,One vote per family,137,4,190,285,284,1,186,141,208,207,1,138,141,206,0,1,6,3,135,63,0,0,141,207,138,0
+Kalshi,Winner,T−45m,Kalshi,33,217,Each delegate votes,137,-1,186,285,284,1,186,136,208,207,1,138,136,207,0,0,7,9,129,62,0,0,136,207,138,0
+Kalshi,Winner,T−30m,Kalshi,33,214,Validation-weighted family vote,134,6,189,285,284,1,187,140,208,207,1,139,140,207,0,0,6,5,134,62,0,0,140,207,139,0
+Kalshi,Winner,T−30m,Kalshi,33,214,One vote per family,134,6,189,285,284,1,187,140,208,207,1,139,139,206,1,1,6,5,134,62,0,0,140,207,139,0
+Kalshi,Winner,T−30m,Kalshi,33,214,Each delegate votes,134,1,188,285,284,1,187,135,208,207,1,139,135,207,0,0,5,9,130,63,0,0,135,207,139,0
+Kalshi,Winner,T−15m,Kalshi,33,216,Validation-weighted family vote,131,10,191,285,284,1,188,141,208,207,1,140,141,207,0,0,5,4,136,62,0,0,141,207,140,0
+Kalshi,Winner,T−15m,Kalshi,33,216,One vote per family,131,11,191,285,284,1,188,142,208,207,1,140,141,205,1,2,5,3,137,62,0,0,142,207,140,0
+Kalshi,Winner,T−15m,Kalshi,33,216,Each delegate votes,131,6,184,285,284,1,188,137,208,207,1,140,137,207,0,0,6,9,131,61,0,0,137,207,140,0
+Kalshi,Winner,T−10m,Kalshi,33,213,Validation-weighted family vote,139,2,189,285,284,1,187,141,208,207,1,140,141,207,0,0,6,5,135,61,0,0,141,207,140,0
+Kalshi,Winner,T−10m,Kalshi,33,213,One vote per family,139,3,190,285,284,1,187,142,208,207,1,140,142,207,0,0,7,5,135,60,0,0,142,207,140,0
+Kalshi,Winner,T−10m,Kalshi,33,213,Each delegate votes,139,-2,185,285,284,1,187,137,208,207,1,140,137,207,0,0,6,9,131,61,0,0,137,207,140,0
+Kalshi,Winner,T−5m,Kalshi,33,217,Validation-weighted family vote,133,8,192,285,284,1,187,141,208,207,1,140,141,207,0,0,6,5,135,61,0,0,141,207,140,0
+Kalshi,Winner,T−5m,Kalshi,33,217,One vote per family,133,8,193,285,284,1,187,141,208,207,1,140,139,205,2,2,6,5,135,61,0,0,141,207,140,0
+Kalshi,Winner,T−5m,Kalshi,33,217,Each delegate votes,133,3,185,285,284,1,187,136,208,207,1,140,136,207,0,0,6,10,130,61,0,0,136,207,140,0
+Kalshi,Spread,T−2d,Kalshi,33,225,Validation-weighted family vote,111,1,169,285,285,0,165,112,208,208,0,122,112,208,0,0,29,39,83,57,0,0,112,208,122,0
+Kalshi,Spread,T−2d,Kalshi,33,225,One vote per family,111,1,172,285,285,0,165,112,208,208,0,122,107,199,5,9,41,51,71,45,0,0,112,208,122,0
+Kalshi,Spread,T−2d,Kalshi,33,225,Each delegate votes,111,4,172,285,285,0,165,115,208,208,0,122,115,208,0,0,37,44,78,49,0,0,115,208,122,0
+Kalshi,Spread,T−1d,Kalshi,33,223,Validation-weighted family vote,115,11,176,285,285,0,171,126,208,208,0,120,126,208,0,0,34,28,92,54,0,0,126,208,120,0
+Kalshi,Spread,T−1d,Kalshi,33,223,One vote per family,115,12,183,285,285,0,171,127,208,208,0,120,124,201,3,7,33,26,94,55,0,0,127,208,120,0
+Kalshi,Spread,T−1d,Kalshi,33,223,Each delegate votes,115,4,173,285,285,0,171,119,208,208,0,120,119,208,0,0,38,39,81,50,0,0,119,208,120,0
+Kalshi,Spread,T−2h,Kalshi,33,198,Validation-weighted family vote,121,-13,176,285,285,0,170,108,208,208,0,107,108,208,0,0,12,11,96,89,0,0,108,208,107,0
+Kalshi,Spread,T−2h,Kalshi,33,198,One vote per family,121,-14,174,285,285,0,170,107,208,208,0,107,106,204,1,4,11,11,96,90,0,0,107,208,107,0
+Kalshi,Spread,T−2h,Kalshi,33,198,Each delegate votes,121,-11,168,285,285,0,170,110,208,208,0,107,109,207,1,1,12,9,98,89,0,0,110,208,107,0
+Kalshi,Spread,T−1h,Kalshi,33,225,Validation-weighted family vote,106,10,173,285,285,0,169,116,208,208,0,112,116,208,0,0,31,27,85,65,0,0,116,208,112,0
+Kalshi,Spread,T−1h,Kalshi,33,225,One vote per family,106,7,172,285,285,0,169,113,208,208,0,112,109,202,4,6,25,24,88,71,0,0,113,208,112,0
+Kalshi,Spread,T−1h,Kalshi,33,225,Each delegate votes,106,12,172,285,285,0,169,118,208,208,0,112,118,208,0,0,28,22,90,68,0,0,118,208,112,0
+Kalshi,Spread,T−45m,Kalshi,33,221,Validation-weighted family vote,103,9,171,285,285,0,171,112,208,208,0,115,112,208,0,0,32,35,80,61,0,0,112,208,115,0
+Kalshi,Spread,T−45m,Kalshi,33,221,One vote per family,103,6,169,285,285,0,171,109,208,208,0,115,107,202,2,6,30,36,79,63,0,0,109,208,115,0
+Kalshi,Spread,T−45m,Kalshi,33,221,Each delegate votes,103,12,177,285,285,0,171,115,208,208,0,115,115,208,0,0,39,39,76,54,0,0,115,208,115,0
+Kalshi,Spread,T−30m,Kalshi,33,227,Validation-weighted family vote,116,-1,175,285,285,0,170,115,208,208,0,117,115,208,0,0,41,43,74,50,0,0,115,208,117,0
+Kalshi,Spread,T−30m,Kalshi,33,227,One vote per family,116,3,172,285,285,0,170,119,208,208,0,117,115,201,4,7,42,40,77,49,0,0,119,208,117,0
+Kalshi,Spread,T−30m,Kalshi,33,227,Each delegate votes,116,-9,173,285,285,0,170,107,208,208,0,117,107,208,0,0,42,52,65,49,0,0,107,208,117,0
+Kalshi,Spread,T−15m,Kalshi,33,229,Validation-weighted family vote,105,16,171,285,285,0,166,121,208,208,0,104,121,208,0,0,54,37,67,50,0,0,121,208,104,0
+Kalshi,Spread,T−15m,Kalshi,33,229,One vote per family,105,11,172,285,285,0,166,116,208,208,0,104,113,201,3,7,56,44,60,48,0,0,116,208,104,0
+Kalshi,Spread,T−15m,Kalshi,33,229,Each delegate votes,105,3,173,285,285,0,166,108,208,208,0,104,108,208,0,0,54,50,54,50,0,0,108,208,104,0
+Kalshi,Spread,T−10m,Kalshi,33,226,Validation-weighted family vote,111,4,174,285,285,0,169,115,208,208,0,104,115,208,0,0,41,30,74,63,0,0,115,208,104,0
+Kalshi,Spread,T−10m,Kalshi,33,226,One vote per family,111,2,173,285,285,0,169,113,208,208,0,104,110,204,3,4,45,36,68,59,0,0,113,208,104,0
+Kalshi,Spread,T−10m,Kalshi,33,226,Each delegate votes,111,-3,171,285,285,0,169,108,208,208,0,104,108,208,0,0,51,47,57,53,0,0,108,208,104,0
+Kalshi,Spread,T−5m,Kalshi,33,229,Validation-weighted family vote,104,10,172,285,285,0,166,114,208,208,0,116,114,208,0,0,41,43,73,51,0,0,114,208,116,0
+Kalshi,Spread,T−5m,Kalshi,33,229,One vote per family,104,14,166,285,285,0,166,118,208,208,0,116,111,199,7,9,44,42,74,48,0,0,118,208,116,0
+Kalshi,Spread,T−5m,Kalshi,33,229,Each delegate votes,104,4,172,285,285,0,166,108,208,208,0,116,108,208,0,0,41,49,67,51,0,0,108,208,116,0
+Kalshi,Total,T−2d,Kalshi,33,221,Validation-weighted family vote,100,13,174,285,285,0,126,113,208,208,0,116,113,208,0,0,45,48,68,47,0,0,113,208,116,0
+Kalshi,Total,T−2d,Kalshi,33,221,One vote per family,100,11,165,285,285,0,126,111,208,208,0,116,107,202,4,6,37,42,74,55,0,0,111,208,116,0
+Kalshi,Total,T−2d,Kalshi,33,221,Each delegate votes,100,19,153,285,285,0,126,119,208,208,0,116,119,208,0,0,20,17,99,72,0,0,119,208,116,0
+Kalshi,Total,T−1d,Kalshi,33,223,Validation-weighted family vote,103,10,171,285,285,0,131,113,208,208,0,107,112,207,1,1,46,40,67,55,0,0,113,208,107,0
+Kalshi,Total,T−1d,Kalshi,33,223,One vote per family,103,11,167,285,285,0,131,114,208,208,0,107,110,200,4,8,41,34,73,60,0,0,114,208,107,0
+Kalshi,Total,T−1d,Kalshi,33,223,Each delegate votes,103,8,157,285,285,0,131,111,208,208,0,107,111,208,0,0,22,18,89,79,0,0,111,208,107,0
+Kalshi,Total,T−2h,Kalshi,33,222,Validation-weighted family vote,112,0,173,285,285,0,143,112,208,208,0,113,112,208,0,0,39,40,73,56,0,0,112,208,113,0
+Kalshi,Total,T−2h,Kalshi,33,222,One vote per family,112,6,168,285,285,0,143,118,208,208,0,113,112,202,6,6,38,33,80,57,0,0,118,208,113,0
+Kalshi,Total,T−2h,Kalshi,33,222,Each delegate votes,112,1,160,285,285,0,143,113,208,208,0,113,113,208,0,0,28,28,85,67,0,0,113,208,113,0
+Kalshi,Total,T−1h,Kalshi,33,224,Validation-weighted family vote,106,8,178,285,285,0,140,114,208,208,0,112,114,208,0,0,40,38,74,56,0,0,114,208,112,0
+Kalshi,Total,T−1h,Kalshi,33,224,One vote per family,106,9,173,285,285,0,140,115,208,208,0,112,110,200,5,8,40,37,75,56,0,0,115,208,112,0
+Kalshi,Total,T−1h,Kalshi,33,224,Each delegate votes,106,4,163,285,285,0,140,110,208,208,0,112,110,208,0,0,34,36,76,62,0,0,110,208,112,0
+Kalshi,Total,T−45m,Kalshi,33,223,Validation-weighted family vote,102,10,177,285,285,0,149,112,208,208,0,109,112,208,0,0,60,57,52,39,0,0,112,208,109,0
+Kalshi,Total,T−45m,Kalshi,33,223,One vote per family,102,9,174,285,285,0,149,111,208,208,0,109,109,203,2,5,60,58,51,39,0,0,111,208,109,0
+Kalshi,Total,T−45m,Kalshi,33,223,Each delegate votes,102,0,156,285,285,0,149,102,208,208,0,109,102,208,0,0,59,66,43,40,0,0,102,208,109,0
+Kalshi,Total,T−30m,Kalshi,33,232,Validation-weighted family vote,98,16,169,285,285,0,145,114,208,208,0,98,113,207,1,1,62,46,52,48,0,0,114,208,98,0
+Kalshi,Total,T−30m,Kalshi,33,232,One vote per family,98,17,162,285,285,0,145,115,208,208,0,98,111,202,4,6,61,44,54,49,0,0,115,208,98,0
+Kalshi,Total,T−30m,Kalshi,33,232,Each delegate votes,98,7,165,285,285,0,145,105,208,208,0,98,105,208,0,0,57,50,48,53,0,0,105,208,98,0
+Kalshi,Total,T−15m,Kalshi,33,216,Validation-weighted family vote,117,-13,167,285,285,0,152,104,208,208,0,110,104,208,0,0,63,69,41,35,0,0,104,208,110,0
+Kalshi,Total,T−15m,Kalshi,33,216,One vote per family,117,-11,165,285,285,0,152,106,208,208,0,110,102,203,4,5,66,70,40,32,0,0,106,208,110,0
+Kalshi,Total,T−15m,Kalshi,33,216,Each delegate votes,117,-11,148,285,285,0,152,106,208,208,0,110,106,208,0,0,78,82,28,20,0,0,106,208,110,0
+Kalshi,Total,T−10m,Kalshi,33,227,Validation-weighted family vote,108,-1,182,285,285,0,147,107,208,208,0,102,107,208,0,0,60,55,47,46,0,0,107,208,102,0
+Kalshi,Total,T−10m,Kalshi,33,227,One vote per family,108,-6,171,285,285,0,147,102,208,208,0,102,100,202,2,6,62,62,40,44,0,0,102,208,102,0
+Kalshi,Total,T−10m,Kalshi,33,227,Each delegate votes,108,-1,151,285,285,0,147,107,208,208,0,102,107,208,0,0,83,78,24,23,0,0,107,208,102,0
+Kalshi,Total,T−5m,Kalshi,33,220,Validation-weighted family vote,108,0,175,285,285,0,152,108,208,208,0,106,108,207,0,1,55,53,53,47,0,0,108,208,106,0
+Kalshi,Total,T−5m,Kalshi,33,220,One vote per family,108,8,174,285,285,0,152,116,208,208,0,106,108,199,8,9,62,52,54,40,0,0,116,208,106,0
+Kalshi,Total,T−5m,Kalshi,33,220,Each delegate votes,108,4,149,285,285,0,152,112,208,208,0,106,111,207,1,1,74,68,38,28,0,0,112,208,106,0
+DraftKings,Winner,T−2d,DraftKings,33,218,Validation-weighted family vote,131,11,189,285,284,1,189,142,208,207,1,139,142,207,0,0,4,1,138,64,0,0,142,207,139,0
+DraftKings,Winner,T−2d,DraftKings,33,218,One vote per family,131,11,188,285,284,1,189,142,208,207,1,139,142,207,0,0,4,1,138,64,0,0,142,207,139,0
+DraftKings,Winner,T−2d,DraftKings,33,218,Each delegate votes,131,3,188,285,284,1,189,134,208,207,1,139,134,206,0,1,4,9,130,64,0,0,134,207,139,0
+DraftKings,Winner,T−1d,DraftKings,33,219,Validation-weighted family vote,129,10,191,285,284,1,188,139,208,207,1,139,139,207,0,0,4,4,135,64,0,0,139,207,139,0
+DraftKings,Winner,T−1d,DraftKings,33,219,One vote per family,129,11,191,285,284,1,188,140,208,207,1,139,140,206,0,1,5,4,135,63,0,0,140,207,139,0
+DraftKings,Winner,T−1d,DraftKings,33,219,Each delegate votes,129,4,184,285,284,1,188,133,208,207,1,139,133,207,0,0,4,10,129,64,0,0,133,207,139,0
+DraftKings,Winner,T−2h,DraftKings,33,214,Validation-weighted family vote,130,6,190,285,284,1,189,136,208,207,1,137,136,207,0,0,6,7,130,64,0,0,136,207,137,0
+DraftKings,Winner,T−2h,DraftKings,33,214,One vote per family,130,5,189,285,284,1,189,135,208,207,1,137,135,206,0,1,5,7,130,65,0,0,135,207,137,0
+DraftKings,Winner,T−2h,DraftKings,33,214,Each delegate votes,130,7,186,285,284,1,189,137,208,207,1,137,137,207,0,0,7,7,130,63,0,0,137,207,137,0
+DraftKings,Winner,T−1h,DraftKings,33,221,Validation-weighted family vote,133,5,190,285,284,1,189,138,208,207,1,138,138,207,0,0,6,6,132,63,0,0,138,207,138,0
+DraftKings,Winner,T−1h,DraftKings,33,221,One vote per family,133,5,190,285,284,1,189,138,208,207,1,138,137,205,1,2,6,6,132,63,0,0,138,207,138,0
+DraftKings,Winner,T−1h,DraftKings,33,221,Each delegate votes,133,3,185,285,284,1,189,136,208,207,1,138,136,207,0,0,7,9,129,62,0,0,136,207,138,0
+DraftKings,Winner,T−45m,DraftKings,33,220,Validation-weighted family vote,146,-7,189,285,284,1,188,139,208,207,1,139,139,207,0,0,3,3,136,65,0,0,139,207,139,0
+DraftKings,Winner,T−45m,DraftKings,33,220,One vote per family,146,-6,189,285,284,1,188,140,208,207,1,139,140,207,0,0,4,3,136,64,0,0,140,207,139,0
+DraftKings,Winner,T−45m,DraftKings,33,220,Each delegate votes,146,-11,186,285,284,1,188,135,208,207,1,139,135,207,0,0,6,10,129,62,0,0,135,207,139,0
+DraftKings,Winner,T−30m,DraftKings,33,217,Validation-weighted family vote,138,1,190,285,284,1,187,139,208,207,1,138,139,207,0,0,4,3,135,65,0,0,139,207,138,0
+DraftKings,Winner,T−30m,DraftKings,33,217,One vote per family,138,2,191,285,284,1,187,140,208,207,1,138,140,207,0,0,5,3,135,64,0,0,140,207,138,0
+DraftKings,Winner,T−30m,DraftKings,33,217,Each delegate votes,138,-4,184,285,284,1,187,134,208,207,1,138,134,207,0,0,5,9,129,64,0,0,134,207,138,0
+DraftKings,Winner,T−15m,DraftKings,33,216,Validation-weighted family vote,133,6,191,285,284,1,188,139,208,207,1,139,139,207,0,0,5,5,134,63,0,0,139,207,139,0
+DraftKings,Winner,T−15m,DraftKings,33,216,One vote per family,133,6,191,285,284,1,188,139,208,207,1,139,139,207,0,0,5,5,134,63,0,0,139,207,139,0
+DraftKings,Winner,T−15m,DraftKings,33,216,Each delegate votes,133,3,184,285,284,1,188,136,208,207,1,139,136,207,0,0,6,9,130,62,0,0,136,207,139,0
+DraftKings,Winner,T−10m,DraftKings,33,214,Validation-weighted family vote,138,0,191,285,284,1,188,138,208,207,1,138,138,207,0,0,3,3,135,66,0,0,138,207,138,0
+DraftKings,Winner,T−10m,DraftKings,33,214,One vote per family,138,0,191,285,284,1,188,138,208,207,1,138,138,206,0,1,3,3,135,66,0,0,138,207,138,0
+DraftKings,Winner,T−10m,DraftKings,33,214,Each delegate votes,138,-3,185,285,284,1,188,135,208,207,1,138,135,207,0,0,6,9,129,63,0,0,135,207,138,0
+DraftKings,Winner,T−5m,DraftKings,33,217,Validation-weighted family vote,139,0,189,285,284,1,187,139,208,207,1,139,139,207,0,0,6,6,133,62,0,0,139,207,139,0
+DraftKings,Winner,T−5m,DraftKings,33,217,One vote per family,139,0,189,285,284,1,187,139,208,207,1,139,138,206,1,1,6,6,133,62,0,0,139,207,139,0
+DraftKings,Winner,T−5m,DraftKings,33,217,Each delegate votes,139,-4,186,285,284,1,187,135,208,207,1,139,135,207,0,0,6,10,129,62,0,0,135,207,139,0
+DraftKings,Spread,T−2d,DraftKings,33,229,Validation-weighted family vote,110,-1,166,285,282,3,147,109,208,204,4,106,109,204,0,0,61,58,48,37,0,0,109,204,106,0
+DraftKings,Spread,T−2d,DraftKings,33,229,One vote per family,110,1,160,285,282,3,147,111,208,204,4,106,107,199,4,5,61,56,50,37,0,0,111,204,106,0
+DraftKings,Spread,T−2d,DraftKings,33,229,Each delegate votes,110,-9,156,285,282,3,147,101,208,204,4,106,101,204,0,0,46,51,55,52,0,0,101,204,106,0
+DraftKings,Spread,T−1d,DraftKings,33,226,Validation-weighted family vote,96,10,164,285,283,2,143,106,208,201,7,92,106,201,0,0,59,45,47,50,0,0,106,201,92,0
+DraftKings,Spread,T−1d,DraftKings,33,226,One vote per family,96,12,155,285,283,2,143,108,208,201,7,92,105,196,3,5,57,41,51,52,0,0,108,201,92,0
+DraftKings,Spread,T−1d,DraftKings,33,226,Each delegate votes,96,5,165,285,283,2,143,101,208,201,7,92,101,201,0,0,55,46,46,54,0,0,101,201,92,0
+DraftKings,Spread,T−2h,DraftKings,33,226,Validation-weighted family vote,104,14,166,285,283,2,147,118,208,202,6,108,118,202,0,0,32,22,86,62,0,0,118,202,108,0
+DraftKings,Spread,T−2h,DraftKings,33,226,One vote per family,104,11,159,285,283,2,147,115,208,202,6,108,112,197,3,5,31,24,84,63,0,0,115,202,108,0
+DraftKings,Spread,T−2h,DraftKings,33,226,Each delegate votes,104,4,151,285,283,2,147,108,208,202,6,108,108,200,0,2,23,23,85,71,0,0,108,202,108,0
+DraftKings,Spread,T−1h,DraftKings,33,225,Validation-weighted family vote,93,16,174,285,284,1,146,109,208,202,6,105,109,202,0,0,38,34,71,59,0,0,109,202,105,0
+DraftKings,Spread,T−1h,DraftKings,33,225,One vote per family,93,16,168,285,284,1,146,109,208,202,6,105,107,195,2,7,38,34,71,59,0,0,109,202,105,0
+DraftKings,Spread,T−1h,DraftKings,33,225,Each delegate votes,93,14,162,285,284,1,146,107,208,202,6,105,107,202,0,0,37,35,70,60,0,0,107,202,105,0
+DraftKings,Spread,T−45m,DraftKings,33,221,Validation-weighted family vote,107,9,176,285,284,1,142,116,208,202,6,101,116,202,0,0,61,46,55,40,0,0,116,202,101,0
+DraftKings,Spread,T−45m,DraftKings,33,221,One vote per family,107,5,163,285,284,1,142,112,208,202,6,101,106,192,6,10,54,43,58,47,0,0,112,202,101,0
+DraftKings,Spread,T−45m,DraftKings,33,221,Each delegate votes,107,-4,163,285,284,1,142,103,208,202,6,101,103,202,0,0,40,38,63,61,0,0,103,202,101,0
+DraftKings,Spread,T−30m,DraftKings,33,228,Validation-weighted family vote,112,-9,169,285,284,1,144,103,208,201,7,102,103,201,0,0,45,44,58,54,0,0,103,201,102,0
+DraftKings,Spread,T−30m,DraftKings,33,228,One vote per family,112,-8,159,285,284,1,144,104,208,201,7,102,101,197,3,4,46,44,58,53,0,0,104,201,102,0
+DraftKings,Spread,T−30m,DraftKings,33,228,Each delegate votes,112,-13,162,285,284,1,144,99,208,201,7,102,99,200,0,1,42,45,57,57,0,0,99,201,102,0
+DraftKings,Spread,T−15m,DraftKings,33,227,Validation-weighted family vote,95,11,164,285,284,1,145,106,208,201,7,105,106,201,0,0,42,41,64,54,0,0,106,201,105,0
+DraftKings,Spread,T−15m,DraftKings,33,227,One vote per family,95,8,157,285,284,1,145,103,208,201,7,105,100,196,3,5,43,45,60,53,0,0,103,201,105,0
+DraftKings,Spread,T−15m,DraftKings,33,227,Each delegate votes,95,6,159,285,284,1,145,101,208,201,7,105,101,201,0,0,41,45,60,55,0,0,101,201,105,0
+DraftKings,Spread,T−10m,DraftKings,33,227,Validation-weighted family vote,109,-3,171,285,284,1,150,106,208,201,7,103,105,200,1,1,52,49,54,46,0,0,106,201,103,0
+DraftKings,Spread,T−10m,DraftKings,33,227,One vote per family,109,-1,171,285,284,1,150,108,208,201,7,103,100,191,8,10,51,46,57,47,0,0,108,201,103,0
+DraftKings,Spread,T−10m,DraftKings,33,227,Each delegate votes,109,-4,160,285,284,1,150,105,208,201,7,103,105,201,0,0,44,42,61,54,0,0,105,201,103,0
+DraftKings,Spread,T−5m,DraftKings,33,229,Validation-weighted family vote,106,-5,170,285,284,1,146,101,208,201,7,103,101,201,0,0,42,44,59,56,0,0,101,201,103,0
+DraftKings,Spread,T−5m,DraftKings,33,229,One vote per family,106,-4,157,285,284,1,146,102,208,201,7,103,98,194,4,7,42,43,60,56,0,0,102,201,103,0
+DraftKings,Spread,T−5m,DraftKings,33,229,Each delegate votes,106,-6,159,285,284,1,146,100,208,201,7,103,100,201,0,0,37,40,63,61,0,0,100,201,103,0
+DraftKings,Total,T−2d,DraftKings,33,223,Validation-weighted family vote,107,2,169,285,285,0,146,109,208,208,0,106,109,208,0,0,53,50,56,49,0,0,109,208,106,0
+DraftKings,Total,T−2d,DraftKings,33,223,One vote per family,107,-4,166,285,285,0,146,103,208,208,0,106,102,205,1,3,50,53,53,52,0,0,103,208,106,0
+DraftKings,Total,T−2d,DraftKings,33,223,Each delegate votes,107,-3,166,285,285,0,146,104,208,208,0,106,104,208,0,0,46,48,58,56,0,0,104,208,106,0
+DraftKings,Total,T−1d,DraftKings,33,227,Validation-weighted family vote,104,7,172,285,285,0,137,111,208,208,0,108,111,208,0,0,54,51,57,46,0,0,111,208,108,0
+DraftKings,Total,T−1d,DraftKings,33,227,One vote per family,104,7,171,285,285,0,137,111,208,208,0,108,111,207,0,1,54,51,57,46,0,0,111,208,108,0
+DraftKings,Total,T−1d,DraftKings,33,227,Each delegate votes,104,5,166,285,285,0,137,109,208,208,0,108,109,208,0,0,48,47,61,52,0,0,109,208,108,0
+DraftKings,Total,T−2h,DraftKings,33,226,Validation-weighted family vote,110,7,176,285,285,0,136,117,208,208,0,98,117,208,0,0,60,41,57,50,0,0,117,208,98,0
+DraftKings,Total,T−2h,DraftKings,33,226,One vote per family,110,6,171,285,285,0,136,116,208,208,0,98,116,204,0,4,59,41,57,51,0,0,116,208,98,0
+DraftKings,Total,T−2h,DraftKings,33,226,Each delegate votes,110,-3,171,285,285,0,136,107,208,208,0,98,107,208,0,0,55,46,52,55,0,0,107,208,98,0
+DraftKings,Total,T−1h,DraftKings,33,226,Validation-weighted family vote,99,11,171,285,285,0,139,110,208,208,0,103,110,208,0,0,49,42,61,56,0,0,110,208,103,0
+DraftKings,Total,T−1h,DraftKings,33,226,One vote per family,99,7,166,285,285,0,139,106,208,208,0,103,105,204,1,4,45,42,61,60,0,0,106,208,103,0
+DraftKings,Total,T−1h,DraftKings,33,226,Each delegate votes,99,11,166,285,285,0,139,110,208,208,0,103,110,207,0,1,49,42,61,56,0,0,110,208,103,0
+DraftKings,Total,T−45m,DraftKings,33,228,Validation-weighted family vote,107,8,179,285,285,0,145,115,208,208,0,112,115,208,0,0,57,54,58,39,0,0,115,208,112,0
+DraftKings,Total,T−45m,DraftKings,33,228,One vote per family,107,8,174,285,285,0,145,115,208,208,0,112,111,202,4,6,58,55,57,38,0,0,115,208,112,0
+DraftKings,Total,T−45m,DraftKings,33,228,Each delegate votes,107,2,162,285,285,0,145,109,208,208,0,112,108,207,1,1,57,60,52,39,0,0,109,208,112,0
+DraftKings,Total,T−30m,DraftKings,33,234,Validation-weighted family vote,98,22,163,285,285,0,144,120,208,208,0,114,120,208,0,0,60,54,60,34,0,0,120,208,114,0
+DraftKings,Total,T−30m,DraftKings,33,234,One vote per family,98,20,162,285,285,0,144,118,208,208,0,114,114,202,4,6,59,55,59,35,0,0,118,208,114,0
+DraftKings,Total,T−30m,DraftKings,33,234,Each delegate votes,98,7,159,285,285,0,144,105,208,208,0,114,104,207,1,1,53,62,52,41,0,0,105,208,114,0
+DraftKings,Total,T−15m,DraftKings,33,224,Validation-weighted family vote,94,12,172,285,285,0,138,106,208,208,0,105,106,208,0,0,70,69,36,33,0,0,106,208,105,0
+DraftKings,Total,T−15m,DraftKings,33,224,One vote per family,94,14,163,285,285,0,138,108,208,208,0,105,105,204,3,4,72,69,36,31,0,0,108,208,105,0
+DraftKings,Total,T−15m,DraftKings,33,224,Each delegate votes,94,13,163,285,285,0,138,107,208,208,0,105,106,207,1,1,78,76,29,25,0,0,107,208,105,0
+DraftKings,Total,T−10m,DraftKings,33,228,Validation-weighted family vote,114,-1,174,285,285,0,142,113,208,208,0,107,113,208,0,0,67,61,46,34,0,0,113,208,107,0
+DraftKings,Total,T−10m,DraftKings,33,228,One vote per family,114,-5,173,285,285,0,142,109,208,208,0,107,105,202,4,6,64,62,45,37,0,0,109,208,107,0
+DraftKings,Total,T−10m,DraftKings,33,228,Each delegate votes,114,-5,160,285,285,0,142,109,208,208,0,107,107,206,2,2,73,71,36,28,0,0,109,208,107,0
+DraftKings,Total,T−5m,DraftKings,33,225,Validation-weighted family vote,101,8,173,285,285,0,147,109,208,208,0,107,109,208,0,0,59,57,50,42,0,0,109,208,107,0
+DraftKings,Total,T−5m,DraftKings,33,225,One vote per family,101,3,172,285,285,0,147,104,208,208,0,107,103,204,1,4,57,60,47,44,0,0,104,208,107,0
+DraftKings,Total,T−5m,DraftKings,33,225,Each delegate votes,101,8,159,285,285,0,147,109,208,208,0,107,109,208,0,0,64,62,45,37,0,0,109,208,107,0
+FanDuel,Winner,T−2d,FanDuel,33,213,Validation-weighted family vote,141,0,193,285,284,1,187,141,208,207,1,140,141,207,0,0,3,2,138,64,0,0,141,207,140,0
+FanDuel,Winner,T−2d,FanDuel,33,213,One vote per family,141,1,192,285,284,1,187,142,208,207,1,140,142,207,0,0,4,2,138,63,0,0,142,207,140,0
+FanDuel,Winner,T−2d,FanDuel,33,213,Each delegate votes,141,-5,185,285,284,1,187,136,208,207,1,140,136,207,0,0,5,9,131,62,0,0,136,207,140,0
+FanDuel,Winner,T−1d,FanDuel,33,212,Validation-weighted family vote,130,11,194,285,284,1,189,141,208,207,1,140,141,207,0,0,5,4,136,62,0,0,141,207,140,0
+FanDuel,Winner,T−1d,FanDuel,33,212,One vote per family,130,12,194,285,284,1,189,142,208,207,1,140,140,205,2,2,5,3,137,62,0,0,142,207,140,0
+FanDuel,Winner,T−1d,FanDuel,33,212,Each delegate votes,130,5,186,285,284,1,189,135,208,207,1,140,135,207,0,0,6,11,129,61,0,0,135,207,140,0
+FanDuel,Winner,T−2h,FanDuel,33,214,Validation-weighted family vote,129,8,189,285,284,1,187,137,208,207,1,139,137,207,0,0,5,7,132,63,0,0,137,207,139,0
+FanDuel,Winner,T−2h,FanDuel,33,214,One vote per family,129,8,189,285,284,1,187,137,208,207,1,139,137,207,0,0,5,7,132,63,0,0,137,207,139,0
+FanDuel,Winner,T−2h,FanDuel,33,214,Each delegate votes,129,6,184,285,284,1,187,135,208,207,1,139,135,207,0,0,5,9,130,63,0,0,135,207,139,0
+FanDuel,Winner,T−1h,FanDuel,33,212,Validation-weighted family vote,136,4,191,285,284,1,189,140,208,207,1,139,140,207,0,0,6,5,134,62,0,0,140,207,139,0
+FanDuel,Winner,T−1h,FanDuel,33,212,One vote per family,136,3,191,285,284,1,189,139,208,207,1,139,139,206,0,1,5,5,134,63,0,0,139,207,139,0
+FanDuel,Winner,T−1h,FanDuel,33,212,Each delegate votes,136,0,183,285,284,1,189,136,208,207,1,139,136,207,0,0,6,9,130,62,0,0,136,207,139,0
+FanDuel,Winner,T−45m,FanDuel,33,215,Validation-weighted family vote,139,0,187,285,284,1,188,139,208,207,1,137,139,207,0,0,5,3,134,65,0,0,139,207,137,0
+FanDuel,Winner,T−45m,FanDuel,33,215,One vote per family,139,0,188,285,284,1,188,139,208,207,1,137,137,204,2,3,5,3,134,65,0,0,139,207,137,0
+FanDuel,Winner,T−45m,FanDuel,33,215,Each delegate votes,139,-5,184,285,284,1,188,134,208,207,1,137,134,207,0,0,6,9,128,64,0,0,134,207,137,0
+FanDuel,Winner,T−30m,FanDuel,33,209,Validation-weighted family vote,138,3,189,285,284,1,187,141,208,207,1,138,141,207,0,0,6,3,135,63,0,0,141,207,138,0
+FanDuel,Winner,T−30m,FanDuel,33,209,One vote per family,138,3,189,285,284,1,187,141,208,207,1,138,141,206,0,1,6,3,135,63,0,0,141,207,138,0
+FanDuel,Winner,T−30m,FanDuel,33,209,Each delegate votes,138,-3,185,285,284,1,187,135,208,207,1,138,135,207,0,0,6,9,129,63,0,0,135,207,138,0
+FanDuel,Winner,T−15m,FanDuel,33,211,Validation-weighted family vote,136,4,190,285,284,1,186,140,208,207,1,138,140,207,0,0,7,5,133,62,0,0,140,207,138,0
+FanDuel,Winner,T−15m,FanDuel,33,211,One vote per family,136,4,189,285,284,1,186,140,208,207,1,138,140,207,0,0,7,5,133,62,0,0,140,207,138,0
+FanDuel,Winner,T−15m,FanDuel,33,211,Each delegate votes,136,0,184,285,284,1,186,136,208,207,1,138,136,207,0,0,7,9,129,62,0,0,136,207,138,0
+FanDuel,Winner,T−10m,FanDuel,33,208,Validation-weighted family vote,141,-1,189,285,284,1,186,140,208,207,1,137,140,207,0,0,5,2,135,65,0,0,140,207,137,0
+FanDuel,Winner,T−10m,FanDuel,33,208,One vote per family,141,-1,189,285,284,1,186,140,208,207,1,137,139,206,1,1,5,2,135,65,0,0,140,207,137,0
+FanDuel,Winner,T−10m,FanDuel,33,208,Each delegate votes,141,-5,183,285,284,1,186,136,208,207,1,137,135,206,1,1,7,8,129,63,0,0,136,207,137,0
+FanDuel,Winner,T−5m,FanDuel,33,214,Validation-weighted family vote,140,0,189,285,284,1,186,140,208,207,1,138,140,207,0,0,6,4,134,63,0,0,140,207,138,0
+FanDuel,Winner,T−5m,FanDuel,33,214,One vote per family,140,-1,189,285,284,1,186,139,208,207,1,138,139,206,0,1,5,4,134,64,0,0,139,207,138,0
+FanDuel,Winner,T−5m,FanDuel,33,214,Each delegate votes,140,-4,185,285,284,1,186,136,208,207,1,138,136,207,0,0,7,9,129,62,0,0,136,207,138,0
+FanDuel,Spread,T−2d,FanDuel,33,234,Validation-weighted family vote,101,7,155,285,283,2,137,108,208,206,2,103,108,206,0,0,40,35,68,63,0,0,108,206,103,0
+FanDuel,Spread,T−2d,FanDuel,33,234,One vote per family,101,10,157,285,283,2,137,111,208,206,2,103,110,204,1,2,39,31,72,64,0,0,111,206,103,0
+FanDuel,Spread,T−2d,FanDuel,33,234,Each delegate votes,101,2,153,285,283,2,137,103,208,206,2,103,103,205,0,1,35,35,68,68,0,0,103,206,103,0
+FanDuel,Spread,T−1d,FanDuel,33,222,Validation-weighted family vote,107,-1,161,285,284,1,143,106,208,206,2,104,106,206,0,0,35,33,71,67,0,0,106,206,104,0
+FanDuel,Spread,T−1d,FanDuel,33,222,One vote per family,107,1,156,285,284,1,143,108,208,206,2,104,107,203,1,3,32,28,76,70,0,0,108,206,104,0
+FanDuel,Spread,T−1d,FanDuel,33,222,Each delegate votes,107,5,152,285,284,1,143,112,208,206,2,104,111,205,1,1,31,23,81,71,0,0,112,206,104,0
+FanDuel,Spread,T−2h,FanDuel,33,227,Validation-weighted family vote,98,16,169,285,284,1,147,114,208,204,4,100,114,204,0,0,58,44,56,46,0,0,114,204,100,0
+FanDuel,Spread,T−2h,FanDuel,33,227,One vote per family,98,12,167,285,284,1,147,110,208,204,4,100,107,199,3,5,52,42,58,52,0,0,110,204,100,0
+FanDuel,Spread,T−2h,FanDuel,33,227,Each delegate votes,98,11,157,285,284,1,147,109,208,204,4,100,109,204,0,0,46,37,63,58,0,0,109,204,100,0
+FanDuel,Spread,T−1h,FanDuel,33,223,Validation-weighted family vote,108,-3,173,285,283,2,144,105,208,204,4,102,105,204,0,0,49,46,56,53,0,0,105,204,102,0
+FanDuel,Spread,T−1h,FanDuel,33,223,One vote per family,108,2,166,285,283,2,144,110,208,204,4,102,108,199,2,5,46,38,64,56,0,0,110,204,102,0
+FanDuel,Spread,T−1h,FanDuel,33,223,Each delegate votes,108,-3,156,285,283,2,144,105,208,204,4,102,105,204,0,0,38,35,67,64,0,0,105,204,102,0
+FanDuel,Spread,T−45m,FanDuel,33,223,Validation-weighted family vote,98,14,176,285,283,2,144,112,208,205,3,108,112,205,0,0,39,35,73,58,0,0,112,205,108,0
+FanDuel,Spread,T−45m,FanDuel,33,223,One vote per family,98,15,164,285,283,2,144,113,208,205,3,108,110,198,3,7,39,34,74,58,0,0,113,205,108,0
+FanDuel,Spread,T−45m,FanDuel,33,223,Each delegate votes,98,18,156,285,283,2,144,116,208,205,3,108,116,205,0,0,37,29,79,60,0,0,116,205,108,0
+FanDuel,Spread,T−30m,FanDuel,33,223,Validation-weighted family vote,112,6,171,285,284,1,147,118,208,205,3,111,118,205,0,0,32,25,86,62,0,0,118,205,111,0
+FanDuel,Spread,T−30m,FanDuel,33,223,One vote per family,112,13,162,285,284,1,147,125,208,205,3,111,123,202,2,3,36,22,89,58,0,0,125,205,111,0
+FanDuel,Spread,T−30m,FanDuel,33,223,Each delegate votes,112,7,166,285,284,1,147,119,208,205,3,111,119,205,0,0,27,19,92,67,0,0,119,205,111,0
+FanDuel,Spread,T−15m,FanDuel,33,227,Validation-weighted family vote,110,0,177,285,284,1,151,110,208,205,3,111,110,205,0,0,26,27,84,68,0,0,110,205,111,0
+FanDuel,Spread,T−15m,FanDuel,33,227,One vote per family,110,4,165,285,284,1,151,114,208,205,3,111,113,199,1,6,31,28,83,63,0,0,114,205,111,0
+FanDuel,Spread,T−15m,FanDuel,33,227,Each delegate votes,110,2,164,285,284,1,151,112,208,205,3,111,112,205,0,0,25,24,87,69,0,0,112,205,111,0
+FanDuel,Spread,T−10m,FanDuel,33,232,Validation-weighted family vote,108,7,185,285,285,0,152,115,208,205,3,109,115,205,0,0,24,18,91,72,0,0,115,205,109,0
+FanDuel,Spread,T−10m,FanDuel,33,232,One vote per family,108,8,166,285,285,0,152,116,208,205,3,109,113,199,3,6,26,19,90,70,0,0,116,205,109,0
+FanDuel,Spread,T−10m,FanDuel,33,232,Each delegate votes,108,5,173,285,285,0,152,113,208,205,3,109,113,203,0,2,24,20,89,72,0,0,113,205,109,0
+FanDuel,Spread,T−5m,FanDuel,33,227,Validation-weighted family vote,115,3,169,285,285,0,144,118,208,205,3,106,118,205,0,0,40,28,78,59,0,0,118,205,106,0
+FanDuel,Spread,T−5m,FanDuel,33,227,One vote per family,115,2,162,285,285,0,144,117,208,205,3,106,115,201,2,4,43,32,74,56,0,0,117,205,106,0
+FanDuel,Spread,T−5m,FanDuel,33,227,Each delegate votes,115,2,160,285,285,0,144,117,208,205,3,106,117,205,0,0,35,24,82,64,0,0,117,205,106,0
+FanDuel,Total,T−2d,FanDuel,33,219,Validation-weighted family vote,109,-7,177,285,285,0,136,102,208,208,0,105,102,208,0,0,56,59,46,47,0,0,102,208,105,0
+FanDuel,Total,T−2d,FanDuel,33,219,One vote per family,109,-4,166,285,285,0,136,105,208,208,0,105,99,199,6,9,56,56,49,47,0,0,105,208,105,0
+FanDuel,Total,T−2d,FanDuel,33,219,Each delegate votes,109,-2,161,285,285,0,136,107,208,208,0,105,107,208,0,0,60,58,47,43,0,0,107,208,105,0
+FanDuel,Total,T−1d,FanDuel,33,221,Validation-weighted family vote,97,9,172,285,285,0,132,106,208,208,0,109,106,208,0,0,59,62,47,40,0,0,106,208,109,0
+FanDuel,Total,T−1d,FanDuel,33,221,One vote per family,97,10,169,285,285,0,132,107,208,208,0,109,106,202,1,6,56,58,51,43,0,0,107,208,109,0
+FanDuel,Total,T−1d,FanDuel,33,221,Each delegate votes,97,12,165,285,285,0,132,109,208,208,0,109,109,208,0,0,60,60,49,39,0,0,109,208,109,0
+FanDuel,Total,T−2h,FanDuel,33,220,Validation-weighted family vote,112,1,172,285,285,0,143,113,208,208,0,100,113,208,0,0,62,49,51,46,0,0,113,208,100,0
+FanDuel,Total,T−2h,FanDuel,33,220,One vote per family,112,1,164,285,285,0,143,113,208,208,0,100,110,204,3,4,61,48,52,47,0,0,113,208,100,0
+FanDuel,Total,T−2h,FanDuel,33,220,Each delegate votes,112,-3,167,285,285,0,143,109,208,208,0,100,107,205,2,3,65,56,44,43,0,0,109,208,100,0
+FanDuel,Total,T−1h,FanDuel,33,222,Validation-weighted family vote,102,13,163,285,285,0,140,115,208,208,0,105,115,208,0,0,57,47,58,46,0,0,115,208,105,0
+FanDuel,Total,T−1h,FanDuel,33,222,One vote per family,102,3,162,285,285,0,140,105,208,208,0,105,105,204,0,4,54,54,51,49,0,0,105,208,105,0
+FanDuel,Total,T−1h,FanDuel,33,222,Each delegate votes,102,4,165,285,285,0,140,106,208,208,0,105,105,207,1,1,59,58,47,44,0,0,106,208,105,0
+FanDuel,Total,T−45m,FanDuel,33,224,Validation-weighted family vote,109,6,158,285,285,0,142,115,208,208,0,101,115,208,0,0,59,45,56,48,0,0,115,208,101,0
+FanDuel,Total,T−45m,FanDuel,33,224,One vote per family,109,1,160,285,285,0,142,110,208,208,0,101,108,204,2,4,57,48,53,50,0,0,110,208,101,0
+FanDuel,Total,T−45m,FanDuel,33,224,Each delegate votes,109,-3,162,285,285,0,142,106,208,208,0,101,106,208,0,0,57,52,49,50,0,0,106,208,101,0
+FanDuel,Total,T−30m,FanDuel,33,224,Validation-weighted family vote,113,-1,162,285,285,0,148,112,208,208,0,104,112,208,0,0,59,51,53,45,0,0,112,208,104,0
+FanDuel,Total,T−30m,FanDuel,33,224,One vote per family,113,-1,161,285,285,0,148,112,208,208,0,104,108,200,4,8,61,53,51,43,0,0,112,208,104,0
+FanDuel,Total,T−30m,FanDuel,33,224,Each delegate votes,113,-6,167,285,285,0,148,107,208,208,0,104,106,206,1,2,61,58,46,43,0,0,107,208,104,0
+FanDuel,Total,T−15m,FanDuel,33,220,Validation-weighted family vote,103,10,166,285,285,0,142,113,208,208,0,109,113,208,0,0,61,57,52,38,0,0,113,208,109,0
+FanDuel,Total,T−15m,FanDuel,33,220,One vote per family,103,5,162,285,285,0,142,108,208,208,0,109,106,203,2,5,62,63,46,37,0,0,108,208,109,0
+FanDuel,Total,T−15m,FanDuel,33,220,Each delegate votes,103,0,167,285,285,0,142,103,208,208,0,109,102,206,1,2,58,64,45,41,0,0,103,208,109,0
+FanDuel,Total,T−10m,FanDuel,33,224,Validation-weighted family vote,104,10,170,285,285,0,144,114,208,208,0,107,114,208,0,0,62,55,52,39,0,0,114,208,107,0
+FanDuel,Total,T−10m,FanDuel,33,224,One vote per family,104,6,167,285,285,0,144,110,208,208,0,107,109,205,1,3,63,60,47,38,0,0,110,208,107,0
+FanDuel,Total,T−10m,FanDuel,33,224,Each delegate votes,104,0,162,285,285,0,144,104,208,208,0,107,104,208,0,0,57,60,47,44,0,0,104,208,107,0
+FanDuel,Total,T−5m,FanDuel,33,219,Validation-weighted family vote,111,-4,166,285,285,0,148,107,208,208,0,113,107,208,0,0,51,57,56,44,0,0,107,208,113,0
+FanDuel,Total,T−5m,FanDuel,33,219,One vote per family,111,-4,168,285,285,0,148,107,208,208,0,113,106,206,1,2,54,60,53,41,0,0,107,208,113,0
+FanDuel,Total,T−5m,FanDuel,33,219,Each delegate votes,111,-7,165,285,285,0,148,104,208,208,0,113,104,208,0,0,54,63,50,41,0,0,104,208,113,0
+Polymarket US,Winner,T−2d,Kalshi,33,212,Validation-weighted family vote,143,-4,194,285,284,1,188,139,208,207,1,140,139,207,0,0,2,3,137,65,0,0,139,207,140,0
+Polymarket US,Winner,T−2d,Kalshi,33,212,One vote per family,143,-4,194,285,284,1,188,139,208,207,1,140,139,207,0,0,2,3,137,65,0,0,139,207,140,0
+Polymarket US,Winner,T−2d,Kalshi,33,212,Each delegate votes,143,-9,187,285,284,1,188,134,208,207,1,140,134,207,0,0,4,10,130,63,0,0,134,207,140,0
+Polymarket US,Winner,T−1d,Kalshi,33,214,Validation-weighted family vote,140,0,194,285,284,1,188,140,208,207,1,139,140,207,0,0,4,3,136,64,0,0,140,207,139,0
+Polymarket US,Winner,T−1d,Kalshi,33,214,One vote per family,140,1,194,285,284,1,188,141,208,207,1,139,140,206,1,1,4,2,137,64,0,0,141,207,139,0
+Polymarket US,Winner,T−1d,Kalshi,33,214,Each delegate votes,140,-4,188,285,284,1,188,136,208,207,1,139,136,207,0,0,6,9,130,62,0,0,136,207,139,0
+Polymarket US,Winner,T−2h,Kalshi,33,213,Validation-weighted family vote,130,9,191,285,284,1,189,139,208,207,1,137,139,207,0,0,7,5,132,63,0,0,139,207,137,0
+Polymarket US,Winner,T−2h,Kalshi,33,213,One vote per family,130,10,191,285,284,1,189,140,208,207,1,137,139,205,1,2,7,4,133,63,0,0,140,207,137,0
+Polymarket US,Winner,T−2h,Kalshi,33,213,Each delegate votes,130,4,187,285,284,1,189,134,208,207,1,137,134,207,0,0,6,9,128,64,0,0,134,207,137,0
+Polymarket US,Winner,T−1h,Kalshi,33,211,Validation-weighted family vote,143,-4,192,285,284,1,187,139,208,207,1,138,139,207,0,0,5,4,134,64,0,0,139,207,138,0
+Polymarket US,Winner,T−1h,Kalshi,33,211,One vote per family,143,-4,191,285,284,1,187,139,208,207,1,138,138,206,1,1,5,4,134,64,0,0,139,207,138,0
+Polymarket US,Winner,T−1h,Kalshi,33,211,Each delegate votes,143,-6,186,285,284,1,187,137,208,207,1,138,137,207,0,0,7,8,130,62,0,0,137,207,138,0
+Polymarket US,Winner,T−45m,Kalshi,33,217,Validation-weighted family vote,140,0,188,285,284,1,186,140,208,207,1,138,140,207,0,0,6,4,134,63,0,0,140,207,138,0
+Polymarket US,Winner,T−45m,Kalshi,33,217,One vote per family,140,0,189,285,284,1,186,140,208,207,1,138,138,203,2,4,6,4,134,63,0,0,140,207,138,0
+Polymarket US,Winner,T−45m,Kalshi,33,217,Each delegate votes,140,-6,188,285,284,1,186,134,208,207,1,138,134,207,0,0,6,10,128,63,0,0,134,207,138,0
+Polymarket US,Winner,T−30m,Kalshi,33,212,Validation-weighted family vote,140,-1,189,285,284,1,187,139,208,207,1,139,139,207,0,0,6,6,133,62,0,0,139,207,139,0
+Polymarket US,Winner,T−30m,Kalshi,33,212,One vote per family,140,-1,189,285,284,1,187,139,208,207,1,139,139,207,0,0,6,6,133,62,0,0,139,207,139,0
+Polymarket US,Winner,T−30m,Kalshi,33,212,Each delegate votes,140,-5,188,285,284,1,187,135,208,207,1,139,135,207,0,0,6,10,129,62,0,0,135,207,139,0
+Polymarket US,Winner,T−15m,Kalshi,33,212,Validation-weighted family vote,139,3,191,285,284,1,188,142,208,207,1,139,142,207,0,0,8,5,134,60,0,0,142,207,139,0
+Polymarket US,Winner,T−15m,Kalshi,33,212,One vote per family,139,3,189,285,284,1,188,142,208,207,1,139,142,207,0,0,8,5,134,60,0,0,142,207,139,0
+Polymarket US,Winner,T−15m,Kalshi,33,212,Each delegate votes,139,-3,184,285,284,1,188,136,208,207,1,139,136,207,0,0,6,9,130,62,0,0,136,207,139,0
+Polymarket US,Winner,T−10m,Kalshi,33,211,Validation-weighted family vote,135,7,189,285,284,1,187,142,208,207,1,139,142,207,0,0,7,4,135,61,0,0,142,207,139,0
+Polymarket US,Winner,T−10m,Kalshi,33,211,One vote per family,135,7,190,285,284,1,187,142,208,207,1,139,142,207,0,0,7,4,135,61,0,0,142,207,139,0
+Polymarket US,Winner,T−10m,Kalshi,33,211,Each delegate votes,135,1,186,285,284,1,187,136,208,207,1,139,136,207,0,0,6,9,130,62,0,0,136,207,139,0
+Polymarket US,Winner,T−5m,Kalshi,33,211,Validation-weighted family vote,139,0,190,285,284,1,187,139,208,207,1,140,139,207,0,0,6,7,133,61,0,0,139,207,140,0
+Polymarket US,Winner,T−5m,Kalshi,33,211,One vote per family,139,1,190,285,284,1,187,140,208,207,1,140,140,207,0,0,7,7,133,60,0,0,140,207,140,0
+Polymarket US,Winner,T−5m,Kalshi,33,211,Each delegate votes,139,-3,188,285,284,1,187,136,208,207,1,140,136,207,0,0,6,10,130,61,0,0,136,207,140,0
+Polymarket US,Spread,T−2d,Kalshi,33,236,Validation-weighted family vote,126,-13,177,285,285,0,165,113,208,208,0,123,113,208,0,0,31,41,82,54,0,0,113,208,123,0
+Polymarket US,Spread,T−2d,Kalshi,33,236,One vote per family,126,-17,176,285,285,0,165,109,208,208,0,123,108,207,1,1,30,44,79,55,0,0,109,208,123,0
+Polymarket US,Spread,T−2d,Kalshi,33,236,Each delegate votes,126,-17,178,285,285,0,165,109,208,208,0,123,109,208,0,0,31,45,78,54,0,0,109,208,123,0
+Polymarket US,Spread,T−1d,Kalshi,33,219,Validation-weighted family vote,106,6,186,285,285,0,171,112,208,208,0,109,112,208,0,0,36,33,76,63,0,0,112,208,109,0
+Polymarket US,Spread,T−1d,Kalshi,33,219,One vote per family,106,5,184,285,285,0,171,111,208,208,0,109,110,205,1,3,37,35,74,62,0,0,111,208,109,0
+Polymarket US,Spread,T−1d,Kalshi,33,219,Each delegate votes,106,1,177,285,285,0,171,107,208,208,0,109,107,208,0,0,33,35,74,66,0,0,107,208,109,0
+Polymarket US,Spread,T−2h,Kalshi,33,226,Validation-weighted family vote,115,4,179,285,285,0,170,119,208,208,0,119,119,208,0,0,35,35,84,54,0,0,119,208,119,0
+Polymarket US,Spread,T−2h,Kalshi,33,226,One vote per family,115,1,177,285,285,0,170,116,208,208,0,119,115,206,1,2,34,37,82,55,0,0,116,208,119,0
+Polymarket US,Spread,T−2h,Kalshi,33,226,Each delegate votes,115,0,176,285,285,0,170,115,208,208,0,119,114,207,1,1,33,37,82,56,0,0,115,208,119,0
+Polymarket US,Spread,T−1h,Kalshi,33,222,Validation-weighted family vote,116,0,176,285,285,0,169,116,208,208,0,117,116,208,0,0,23,24,93,68,0,0,116,208,117,0
+Polymarket US,Spread,T−1h,Kalshi,33,222,One vote per family,116,-1,170,285,285,0,169,115,208,208,0,117,113,206,2,2,27,29,88,64,0,0,115,208,117,0
+Polymarket US,Spread,T−1h,Kalshi,33,222,Each delegate votes,116,4,173,285,285,0,169,120,208,208,0,117,119,207,1,1,27,24,93,64,0,0,120,208,117,0
+Polymarket US,Spread,T−45m,Kalshi,33,221,Validation-weighted family vote,116,-3,176,285,285,0,171,113,208,208,0,116,113,208,0,0,19,22,94,73,0,0,113,208,116,0
+Polymarket US,Spread,T−45m,Kalshi,33,221,One vote per family,116,-4,177,285,285,0,171,112,208,208,0,116,109,203,3,5,21,25,91,71,0,0,112,208,116,0
+Polymarket US,Spread,T−45m,Kalshi,33,221,Each delegate votes,116,3,173,285,285,0,171,119,208,208,0,116,119,208,0,0,27,24,92,65,0,0,119,208,116,0
+Polymarket US,Spread,T−30m,Kalshi,33,211,Validation-weighted family vote,121,-7,170,285,285,0,170,114,208,208,0,118,114,208,0,0,22,26,92,68,0,0,114,208,118,0
+Polymarket US,Spread,T−30m,Kalshi,33,211,One vote per family,121,-7,172,285,285,0,170,114,208,208,0,118,112,204,2,4,24,28,90,66,0,0,114,208,118,0
+Polymarket US,Spread,T−30m,Kalshi,33,211,Each delegate votes,121,-6,170,285,285,0,170,115,208,208,0,118,115,208,0,0,18,21,97,72,0,0,115,208,118,0
+Polymarket US,Spread,T−15m,Kalshi,33,224,Validation-weighted family vote,128,-12,178,285,285,0,166,116,208,208,0,117,116,208,0,0,20,21,96,71,0,0,116,208,117,0
+Polymarket US,Spread,T−15m,Kalshi,33,224,One vote per family,128,-12,177,285,285,0,166,116,208,208,0,117,115,205,1,3,21,22,95,70,0,0,116,208,117,0
+Polymarket US,Spread,T−15m,Kalshi,33,224,Each delegate votes,128,-13,169,285,285,0,166,115,208,208,0,117,114,207,1,1,20,22,95,71,0,0,115,208,117,0
+Polymarket US,Spread,T−10m,Kalshi,33,219,Validation-weighted family vote,123,2,171,285,285,0,169,125,208,208,0,120,125,208,0,0,22,17,103,66,0,0,125,208,120,0
+Polymarket US,Spread,T−10m,Kalshi,33,219,One vote per family,123,0,173,285,285,0,169,123,208,208,0,120,123,204,0,4,23,20,100,65,0,0,123,208,120,0
+Polymarket US,Spread,T−10m,Kalshi,33,219,Each delegate votes,123,-6,173,285,285,0,169,117,208,208,0,120,117,208,0,0,19,22,98,69,0,0,117,208,120,0
+Polymarket US,Spread,T−5m,Kalshi,33,224,Validation-weighted family vote,113,3,173,285,285,0,166,116,208,208,0,121,116,208,0,0,20,25,96,67,0,0,116,208,121,0
+Polymarket US,Spread,T−5m,Kalshi,33,224,One vote per family,113,6,167,285,285,0,166,119,208,208,0,121,114,200,5,8,24,26,95,63,0,0,119,208,121,0
+Polymarket US,Spread,T−5m,Kalshi,33,224,Each delegate votes,113,2,171,285,285,0,166,115,208,208,0,121,114,207,1,1,20,26,95,67,0,0,115,208,121,0
+Polymarket US,Total,T−2d,Kalshi,33,219,Validation-weighted family vote,104,1,168,285,285,0,126,105,208,208,0,104,105,208,0,0,59,58,46,45,0,0,105,208,104,0
+Polymarket US,Total,T−2d,Kalshi,33,219,One vote per family,104,-2,161,285,285,0,126,102,208,208,0,104,102,204,0,4,51,53,51,53,0,0,102,208,104,0
+Polymarket US,Total,T−2d,Kalshi,33,219,Each delegate votes,104,5,161,285,285,0,126,109,208,208,0,104,109,208,0,0,55,50,54,49,0,0,109,208,104,0
+Polymarket US,Total,T−1d,Kalshi,33,220,Validation-weighted family vote,105,4,176,285,285,0,131,109,208,208,0,111,109,208,0,0,53,55,56,44,0,0,109,208,111,0
+Polymarket US,Total,T−1d,Kalshi,33,220,One vote per family,105,0,171,285,285,0,131,105,208,208,0,111,104,205,1,3,51,57,54,46,0,0,105,208,111,0
+Polymarket US,Total,T−1d,Kalshi,33,220,Each delegate votes,105,6,164,285,285,0,131,111,208,208,0,111,111,206,0,2,48,48,63,49,0,0,111,208,111,0
+Polymarket US,Total,T−2h,Kalshi,33,220,Validation-weighted family vote,111,-1,174,285,285,0,143,110,208,208,0,115,110,208,0,0,44,49,66,49,0,0,110,208,115,0
+Polymarket US,Total,T−2h,Kalshi,33,220,One vote per family,111,-6,164,285,285,0,143,105,208,208,0,115,102,203,3,5,39,49,66,54,0,0,105,208,115,0
+Polymarket US,Total,T−2h,Kalshi,33,220,Each delegate votes,111,-4,170,285,285,0,143,107,208,208,0,115,107,208,0,0,36,44,71,57,0,0,107,208,115,0
+Polymarket US,Total,T−1h,Kalshi,33,223,Validation-weighted family vote,106,8,173,285,285,0,140,114,208,208,0,108,114,208,0,0,54,48,60,46,0,0,114,208,108,0
+Polymarket US,Total,T−1h,Kalshi,33,223,One vote per family,106,7,167,285,285,0,140,113,208,208,0,108,109,200,4,8,53,48,60,47,0,0,113,208,108,0
+Polymarket US,Total,T−1h,Kalshi,33,223,Each delegate votes,106,-1,166,285,285,0,140,105,208,208,0,108,105,208,0,0,46,49,59,54,0,0,105,208,108,0
+Polymarket US,Total,T−45m,Kalshi,33,223,Validation-weighted family vote,89,24,169,285,285,0,149,113,208,208,0,111,113,208,0,0,49,47,64,48,0,0,113,208,111,0
+Polymarket US,Total,T−45m,Kalshi,33,223,One vote per family,89,27,171,285,285,0,149,116,208,208,0,111,112,204,4,4,50,45,66,47,0,0,116,208,111,0
+Polymarket US,Total,T−45m,Kalshi,33,223,Each delegate votes,89,17,169,285,285,0,149,106,208,208,0,111,106,208,0,0,46,51,60,51,0,0,106,208,111,0
+Polymarket US,Total,T−30m,Kalshi,33,225,Validation-weighted family vote,112,-6,160,285,285,0,145,106,208,208,0,108,106,208,0,0,48,50,58,52,0,0,106,208,108,0
+Polymarket US,Total,T−30m,Kalshi,33,225,One vote per family,112,-8,158,285,285,0,145,104,208,208,0,108,102,203,2,5,48,52,56,52,0,0,104,208,108,0
+Polymarket US,Total,T−30m,Kalshi,33,225,Each delegate votes,112,-6,167,285,285,0,145,106,208,208,0,108,106,208,0,0,46,48,60,54,0,0,106,208,108,0
+Polymarket US,Total,T−15m,Kalshi,33,220,Validation-weighted family vote,93,17,173,285,285,0,152,110,208,208,0,110,110,207,0,1,52,52,58,46,0,0,110,208,110,0
+Polymarket US,Total,T−15m,Kalshi,33,220,One vote per family,93,18,165,285,285,0,152,111,208,208,0,110,110,207,1,1,53,52,58,45,0,0,111,208,110,0
+Polymarket US,Total,T−15m,Kalshi,33,220,Each delegate votes,93,15,165,285,285,0,152,108,208,208,0,110,108,206,0,2,47,49,61,51,0,0,108,208,110,0
+Polymarket US,Total,T−10m,Kalshi,33,226,Validation-weighted family vote,105,6,176,285,285,0,147,111,208,208,0,108,111,208,0,0,50,47,61,50,0,0,111,208,108,0
+Polymarket US,Total,T−10m,Kalshi,33,226,One vote per family,105,8,171,285,285,0,147,113,208,208,0,108,110,204,3,4,51,46,62,49,0,0,113,208,108,0
+Polymarket US,Total,T−10m,Kalshi,33,226,Each delegate votes,105,3,166,285,285,0,147,108,208,208,0,108,108,208,0,0,46,46,62,54,0,0,108,208,108,0
+Polymarket US,Total,T−5m,Kalshi,33,221,Validation-weighted family vote,105,5,171,285,285,0,152,110,208,208,0,103,110,208,0,0,49,42,61,56,0,0,110,208,103,0
+Polymarket US,Total,T−5m,Kalshi,33,221,One vote per family,105,2,168,285,285,0,152,107,208,208,0,103,105,203,2,5,50,46,57,55,0,0,107,208,103,0
+Polymarket US,Total,T−5m,Kalshi,33,221,Each delegate votes,105,-2,163,285,285,0,152,103,208,208,0,103,103,208,0,0,48,48,55,57,0,0,103,208,103,0
