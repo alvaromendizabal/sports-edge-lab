@@ -2,9 +2,34 @@
 
 **December 16, 2026** · [NFL game desk](https://nfl.janusforecast.com/) · [Price coverage](https://nfl.janusforecast.com/coverage.html) · [Target construction](../../../../protocols/v19/target-construction.md)
 
-The highest individual records in this study’s 2026 replay were **149/208 winners (71.6%)**, **136/208 spreads (65.4%)** and **130/208 totals (62.5%)**. Reaching 75% would take 156 correct in each market. These games were already known to the research team. This report has **zero verified forward grades**.
+## Highest historical counts by venue
 
-## Which models beat the market?
+The NFL game desk retains earlier studies alongside the latest completed study. These are season-selected records across 208 known finals. None reached 75% on its graded games. The target for 208 decisive games is 156 correct. This report contains **zero verified forward grades**.
+
+| Venue | Market | Model and cutoff | Correct / finals | Correct / graded | Graded / finals | Control / finals | Late prices |
+| --- | --- | --- | ---: | ---: | ---: | ---: | ---: |
+| Kalshi | Winner | PyTorch · T−10m | 151/208 | 151/207 | 207/208 | 140/208 | 0 |
+| Kalshi | Spread | Huber regression · T−1d | 136/208 | 136/208 | 208/208 | 120/208 | 0 |
+| Kalshi | Total | Extra trees score model · reversed · T−15m | 136/208 | 136/208 | 208/208 | 109/208 | 9 |
+| DraftKings | Winner | AdaBoost · T−45m | 152/208 | 152/207 | 207/208 | 139/208 | 0 |
+| DraftKings | Spread | Kernel ridge residual model · T−2h | 127/208 | 127/202 | 202/208 | 108/208 | 13 |
+| DraftKings | Total | Random forest score model · reversed · T−15m | 139/208 | 139/208 | 208/208 | 107/208 | 9 |
+| FanDuel | Winner | Automatic relevance determination · T−15m | 148/208 | 148/207 | 207/208 | 140/208 | 0 |
+| FanDuel | Spread | Histogram gradient boosting · T−1h | 132/208 | 132/205 | 205/208 | 103/208 | 0 |
+| FanDuel | Total | Extra trees score model · reversed · T−1h | 138/208 | 138/208 | 208/208 | 105/208 | 13 |
+| Polymarket US | Winner | Logistic regression · T−2h | 148/208 | 148/207 | 207/208 | 137/208 | 0 |
+| Polymarket US | Spread | Logistic regression · T−2h | 136/208 | 136/208 | 208/208 | 119/208 | 0 |
+| Polymarket US | Total | Ridge regression · T−1d | 126/208 | 126/208 | 208/208 | 111/208 | 0 |
+
+Each row uses the original model’s market, line and grading rules. Late prices were observed after that historical deadline and support retrospective comparisons only. Where several records tie, the table favors fewer late prices and then the desk’s published rank. Reversed models take the opposite side of the source model’s call. The [game desk](https://nfl.janusforecast.com/) preserves the other tied records.
+
+The first nine rows come from the earlier historical standings, which include different training sources and timing rules. Polymarket US winner and spread come from the latest study, and total comes from the preceding study. The table records maxima across studies. A change of cutoff, line or eligible price history prevents a direct claim of improvement.
+
+## Latest study
+
+The latest study’s highest individual replay counts were 149/208 winners, 136/208 spreads and 130/208 totals. Its selected models, voting results and full comparisons follow. The earlier records above remain available even where the latest study scored lower.
+
+### Which models beat the market?
 
 In the replay, the vote or blend chosen using 2025 results beat its market control in 68 of 108 comparisons. The first individual chosen using 2025 results beat its control in 40. Repeated deadlines and venues cover the same games, so the comparisons are dependent. They measure correct calls. They do not establish profitability.
 
@@ -13,7 +38,7 @@ In the replay, the vote or blend chosen using 2025 results beat its market contr
 | First individual | 40 | 8 | 60 |
 | Selected vote or blend | 68 | 13 | 27 |
 
-## Leaders by venue
+### Latest study leaders by venue
 
 Each row compares the highest individual **replay** count with the individual ranked first at the cutoff with the highest **2025 validation** count. The final column follows that 2025 choice through 2026. The controls and grades in the middle belong to the replay leader. Use the files below for each model’s own market control.
 
@@ -32,7 +57,7 @@ Each row compares the highest individual **replay** count with the individual ra
 | Polymarket US | Spread | Logistic regression · T−2h | 136/208 | 208/208 | 119/208 | Random forest · T−2h | 180/285 | 115/208 |
 | Polymarket US | Total | Orthogonal matching pursuit · T−45m | 125/208 | 208/208 | 111/208 | Random forest · T−1h | 173/285 | 106/208 |
 
-T−2h means two hours before scheduled kickoff. The summary shows the earlier deadline when counts tie across cutoffs. Within each cutoff the tables keep the game desk’s order. Lines can change between deadlines. Selecting a historical winner after looking at many records can overstate future accuracy. The game desk also shows earlier studies in its combined standings. This report covers the latest completed study alone.
+T−2h means two hours before scheduled kickoff. The latest study summary shows the earlier deadline when counts tie across cutoffs. Within each cutoff the tables keep the game desk’s order. Lines can change between deadlines. Selecting a historical winner after looking at many records can overstate future accuracy. The game desk also shows earlier studies in its combined standings. This report covers the latest completed study alone.
 
 ## Compare all nine cutoffs
 
