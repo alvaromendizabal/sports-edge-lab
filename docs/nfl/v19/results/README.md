@@ -2,6 +2,8 @@
 
 **December 16, 2026** · [NFL game desk](https://nfl.janusforecast.com/) · [Price coverage](https://nfl.janusforecast.com/coverage.html) · [Target construction](../../../../protocols/v19/target-construction.md)
 
+[All-Pro Panel study](all-pro-study.md) compares the latest completed combinations with their markets at all nine deadlines. It keeps the published game desk and the historical records below separate.
+
 ## Highest historical counts by venue
 
 These individual records cover **208 known finals**. The rankings use the season’s outcomes. No individual leader reached 75% on its graded games. With 208 decisive games, the thresholds are 140 correct for 66.9%, 146 for 70% and 156 for 75%. Each market has a separate goal. There are **zero verified forward grades** in this report.
