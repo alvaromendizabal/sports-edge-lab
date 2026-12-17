@@ -1,0 +1,41 @@
+Venue,Market,Test,Against,Better,Tied,Worse,Mean_net_per_208
+Kalshi,spread,AllPro,Ensemble,7,0,2,6.78
+Kalshi,spread,AllPro,Control,7,0,2,5.89
+Kalshi,spread,Ensemble,Control,4,0,5,-0.89
+Kalshi,spread,Lagged_panel,AllPro,2,4,3,-0.33
+Kalshi,spread,Lagged_ensemble,Ensemble,3,1,5,-0.22
+Kalshi,total,AllPro,Ensemble,4,0,5,-0.56
+Kalshi,total,AllPro,Control,3,1,5,-2.11
+Kalshi,total,Ensemble,Control,3,0,6,-1.56
+Kalshi,total,Lagged_panel,AllPro,3,2,4,-0.44
+Kalshi,total,Lagged_ensemble,Ensemble,1,3,5,-1.67
+Polymarket US,spread,AllPro,Ensemble,7,0,2,3.33
+Polymarket US,spread,AllPro,Control,5,1,3,0.11
+Polymarket US,spread,Ensemble,Control,0,3,6,-3.22
+Polymarket US,spread,Lagged_panel,AllPro,1,6,2,0.67
+Polymarket US,spread,Lagged_ensemble,Ensemble,5,0,4,0.0
+Polymarket US,total,AllPro,Ensemble,4,0,5,-0.67
+Polymarket US,total,AllPro,Control,1,0,8,-2.89
+Polymarket US,total,Ensemble,Control,3,1,5,-2.22
+Polymarket US,total,Lagged_panel,AllPro,3,1,5,-0.78
+Polymarket US,total,Lagged_ensemble,Ensemble,3,1,5,-1.78
+DraftKings,spread,AllPro,Ensemble,7,0,2,4.56
+DraftKings,spread,AllPro,Control,7,0,2,5.22
+DraftKings,spread,Ensemble,Control,4,1,4,0.67
+DraftKings,spread,Lagged_panel,AllPro,1,3,5,-1.22
+DraftKings,spread,Lagged_ensemble,Ensemble,2,0,7,-6.33
+DraftKings,total,AllPro,Ensemble,7,0,2,0.89
+DraftKings,total,AllPro,Control,2,2,5,-1.0
+DraftKings,total,Ensemble,Control,3,0,6,-1.89
+DraftKings,total,Lagged_panel,AllPro,2,4,3,-0.78
+DraftKings,total,Lagged_ensemble,Ensemble,4,0,5,-1.11
+FanDuel,spread,AllPro,Ensemble,5,0,4,2.89
+FanDuel,spread,AllPro,Control,8,1,0,6.0
+FanDuel,spread,Ensemble,Control,7,0,2,3.11
+FanDuel,spread,Lagged_panel,AllPro,0,4,5,-1.67
+FanDuel,spread,Lagged_ensemble,Ensemble,2,1,6,-4.44
+FanDuel,total,AllPro,Ensemble,7,0,2,2.89
+FanDuel,total,AllPro,Control,4,0,5,0.0
+FanDuel,total,Ensemble,Control,4,1,4,-2.89
+FanDuel,total,Lagged_panel,AllPro,2,3,4,-0.11
+FanDuel,total,Lagged_ensemble,Ensemble,5,0,4,3.33

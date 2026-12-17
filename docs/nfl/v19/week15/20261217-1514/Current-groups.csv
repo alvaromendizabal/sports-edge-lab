@@ -1,0 +1,109 @@
+Venue,Market,Cutoff,Official,Graded,Validation_venue,Control,First_individual,AllPro,AllPro_fallbacks,Ensemble,Ensemble_fallbacks,Only_panel,Only_ensemble,Lagged_panel,Lagged_ensemble,Panel_hindsight,Ensemble_hindsight,Panel_method,Panel_validation,Ensemble_method,Ensemble_validation,Forward
+DraftKings,spread,T10M,208,201,DraftKings,103,105,115,0,110,0,68,63,113,94,115,110,Validation-weighted family vote,155,Earlier form and margins,158,0
+DraftKings,spread,T15M,208,201,DraftKings,105,104,107,6,104,0,37,34,105,95,107,116,Each delegate votes,146,Complementary pair,159,0
+DraftKings,spread,T1D,208,201,DraftKings,92,109,111,0,97,0,61,47,108,103,111,115,Validation-weighted family vote,156,Weekly margin blend,151,0
+DraftKings,spread,T1H,208,202,DraftKings,105,108,110,0,99,0,59,48,110,92,111,117,Validation-weighted family vote,159,Ridge combination,153,0
+DraftKings,spread,T2D,208,204,DraftKings,106,107,109,0,104,0,79,74,103,107,109,117,Validation-weighted family vote,156,Selective dissent,154,0
+DraftKings,spread,T2H,208,202,DraftKings,108,111,109,0,107,0,54,52,109,95,111,114,Validation-weighted family vote,155,Cross-fitted family forecasts,151,0
+DraftKings,spread,T30M,208,201,DraftKings,102,107,101,0,105,0,31,35,105,101,108,110,Validation-weighted family vote,155,Market and panel agreement,153,0
+DraftKings,spread,T45M,208,202,DraftKings,101,108,108,1,102,0,26,20,108,94,109,112,Validation-weighted family vote,149,Independent family forecasts,150,0
+DraftKings,spread,T5M,208,201,DraftKings,103,106,102,1,103,0,34,35,100,93,105,110,Validation-weighted family vote,154,Complementary pair,163,0
+DraftKings,total,T10M,208,208,DraftKings,107,103,107,0,104,0,24,21,108,102,110,115,Validation-weighted family vote,161,Weekly rank distribution,154,0
+DraftKings,total,T15M,208,208,DraftKings,105,100,105,0,103,0,21,19,105,106,107,120,Validation-weighted family vote,159,Corrections for shared misses,160,0
+DraftKings,total,T1D,208,208,DraftKings,108,107,105,0,94,0,37,26,105,99,108,116,Validation-weighted family vote,164,Corrections for shared misses,162,0
+DraftKings,total,T1H,208,208,DraftKings,103,119,113,0,108,0,13,8,113,103,113,115,Validation-weighted family vote,164,Stable family forecasts,158,0
+DraftKings,total,T2D,208,208,DraftKings,106,110,107,0,101,0,16,10,102,106,107,113,Validation-weighted family vote,160,Weekly inputs and shared misses,155,0
+DraftKings,total,T2H,208,208,DraftKings,98,106,97,0,109,0,9,21,98,101,102,111,Each delegate votes,155,Independent family forecasts,158,0
+DraftKings,total,T30M,208,208,DraftKings,114,104,106,0,103,0,34,31,104,105,107,115,Validation-weighted family vote,157,Credit for correct calls,158,0
+DraftKings,total,T45M,208,208,DraftKings,112,87,107,1,105,0,18,16,105,104,108,114,One vote per family,155,Market and panel agreement,159,0
+DraftKings,total,T5M,208,208,DraftKings,107,108,104,0,116,0,48,60,104,107,104,116,Validation-weighted family vote,158,Neighboring forecasts,154,0
+DraftKings,winner,T10M,208,207,DraftKings,138,139,141,0,139,0,11,9,141,139,142,142,One vote per family,183,Weekly leader and panel check,191,0
+DraftKings,winner,T15M,208,207,DraftKings,139,138,141,0,141,0,5,5,139,139,141,142,One vote per family,182,Weekly predictions weighted by prior results,192,0
+DraftKings,winner,T1D,208,207,DraftKings,139,138,140,0,138,0,6,4,140,142,140,142,Validation-weighted family vote,188,Weekly leader and panel check,192,0
+DraftKings,winner,T1H,208,207,DraftKings,138,139,136,0,139,0,6,9,135,140,136,143,Validation-weighted family vote,183,Weekly leader and panel check,190,0
+DraftKings,winner,T2D,208,207,DraftKings,139,125,139,2,137,0,7,5,140,138,141,142,One vote per family,184,Weekly rank distribution,192,0
+DraftKings,winner,T2H,208,207,DraftKings,137,137,136,2,137,0,7,8,136,140,136,142,One vote per family,187,Price correction with weekly inputs,190,0
+DraftKings,winner,T30M,208,207,DraftKings,138,139,135,0,139,0,5,9,136,138,139,142,Validation-weighted family vote,183,Weekly leader and panel check,191,0
+DraftKings,winner,T45M,208,207,DraftKings,139,138,137,0,138,0,5,6,136,136,138,143,One vote per family,185,Corrections for shared misses,191,0
+DraftKings,winner,T5M,208,207,DraftKings,139,138,139,0,138,0,10,9,136,141,140,142,Validation-weighted family vote,183,Weekly leader and panel check,190,0
+FanDuel,spread,T10M,208,205,FanDuel,109,119,109,1,115,0,28,34,109,109,111,120,Validation-weighted family vote,157,Credit for correct calls,158,0
+FanDuel,spread,T15M,208,205,FanDuel,111,121,112,2,115,0,54,57,109,108,115,125,Validation-weighted family vote,155,Family forecast distribution,157,0
+FanDuel,spread,T1D,208,206,FanDuel,104,114,112,0,105,0,50,43,105,101,112,115,Validation-weighted family vote,159,Weekly switch based on earlier games,145,0
+FanDuel,spread,T1H,208,204,FanDuel,102,95,112,0,111,0,29,28,112,111,112,118,Validation-weighted family vote,166,Team resolution,153,0
+FanDuel,spread,T2D,208,206,FanDuel,103,97,108,0,112,0,13,17,108,93,108,115,Validation-weighted family vote,154,Corrections from dissenting families,148,0
+FanDuel,spread,T2H,208,204,FanDuel,100,108,113,1,97,0,51,35,111,102,113,114,Validation-weighted family vote,154,Corrections for shared misses,148,0
+FanDuel,spread,T30M,208,205,FanDuel,111,120,116,0,117,0,25,26,114,107,116,122,Validation-weighted family vote,170,Corrections for shared misses,157,0
+FanDuel,spread,T45M,208,205,FanDuel,108,120,110,0,109,0,30,29,110,111,110,120,Validation-weighted family vote,150,Probability calibration,152,0
+FanDuel,spread,T5M,208,205,FanDuel,106,118,116,0,101,0,41,26,115,100,116,116,Validation-weighted family vote,155,Complementary pair,154,0
+FanDuel,total,T10M,208,208,FanDuel,107,109,104,1,110,0,35,41,104,109,106,116,One vote per family,155,Spectrum of family estimates,159,0
+FanDuel,total,T15M,208,208,FanDuel,109,94,105,0,104,0,16,15,102,108,105,121,Validation-weighted family vote,161,Corrections for shared misses,161,0
+FanDuel,total,T1D,208,208,FanDuel,109,107,103,0,95,0,69,61,102,108,104,117,Validation-weighted family vote,158,Independent contribution of each family,154,0
+FanDuel,total,T1H,208,208,FanDuel,105,107,98,1,110,0,46,58,103,107,106,115,One vote per family,155,Selective dissent,161,0
+FanDuel,total,T2D,208,208,FanDuel,105,103,106,0,94,0,39,27,107,100,109,111,Validation-weighted family vote,152,Directional disagreement,156,0
+FanDuel,total,T2H,208,208,FanDuel,100,109,113,1,106,0,28,21,113,104,113,114,Validation-weighted family vote,157,Directional disagreement,157,0
+FanDuel,total,T30M,208,208,FanDuel,104,106,109,0,104,0,20,15,109,101,109,113,Validation-weighted family vote,154,Earlier market errors,159,0
+FanDuel,total,T45M,208,208,FanDuel,101,107,107,0,104,0,66,63,105,105,107,114,Validation-weighted family vote,156,Selective dissent,158,0
+FanDuel,total,T5M,208,208,FanDuel,113,109,108,0,100,0,29,21,107,115,108,124,Validation-weighted family vote,157,Weekly rank distribution,160,0
+FanDuel,winner,T10M,208,207,FanDuel,137,135,139,2,140,0,7,8,138,140,139,143,One vote per family,184,Nested family blend,190,0
+FanDuel,winner,T15M,208,207,FanDuel,138,139,142,3,141,0,12,11,141,140,142,143,One vote per family,183,Independent contribution of each family,191,0
+FanDuel,winner,T1D,208,207,FanDuel,140,126,135,0,139,0,10,14,137,137,138,144,Each delegate votes,184,Improvement from paired families,191,0
+FanDuel,winner,T1H,208,207,FanDuel,139,138,139,0,141,0,7,9,139,143,139,145,Validation-weighted family vote,184,Family coalitions,191,0
+FanDuel,winner,T2D,208,207,FanDuel,140,128,138,0,142,0,3,7,138,145,140,146,One vote per family,181,Nested family blend,189,0
+FanDuel,winner,T2H,208,207,FanDuel,139,135,136,0,139,0,11,14,137,143,138,144,Each delegate votes,184,Family coalitions,190,0
+FanDuel,winner,T30M,208,207,FanDuel,138,139,141,2,142,0,6,7,141,141,141,144,One vote per family,185,Nested family blend,191,0
+FanDuel,winner,T45M,208,207,FanDuel,137,139,140,0,142,0,3,5,140,140,140,143,Validation-weighted family vote,184,Nested family blend,192,0
+FanDuel,winner,T5M,208,207,FanDuel,138,139,141,0,139,0,9,7,140,142,141,145,Validation-weighted family vote,184,Weekly switch based on earlier games,190,0
+Kalshi,spread,T10M,208,208,Kalshi,104,117,118,0,103,0,50,35,114,117,123,120,Validation-weighted family vote,174,Market and panel agreement,171,0
+Kalshi,spread,T15M,208,208,Kalshi,104,106,114,0,111,0,36,33,110,110,115,121,Validation-weighted family vote,172,Complementary pair,177,0
+Kalshi,spread,T1D,208,208,Kalshi,120,116,132,0,119,0,31,18,132,129,132,136,Validation-weighted family vote,178,Probability correction across prices,175,0
+Kalshi,spread,T1H,208,208,Kalshi,112,105,122,0,113,0,39,30,120,108,122,122,Validation-weighted family vote,178,Lower bound on family rank,171,0
+Kalshi,spread,T2D,208,208,Kalshi,122,115,114,1,120,0,22,28,119,112,122,124,Validation-weighted family vote,168,Team resolution,176,0
+Kalshi,spread,T2H,208,208,Kalshi,107,111,117,0,110,0,26,19,117,114,117,119,Each delegate votes,176,Market and panel agreement,177,0
+Kalshi,spread,T30M,208,208,Kalshi,117,114,114,3,118,0,29,33,116,110,124,123,One vote per family,177,Shared errors across families,173,0
+Kalshi,spread,T45M,208,208,Kalshi,115,113,119,0,111,0,41,33,119,103,119,121,Validation-weighted family vote,171,Shared errors across families,177,0
+Kalshi,spread,T5M,208,208,Kalshi,116,103,120,0,104,0,72,56,120,104,120,118,Validation-weighted family vote,180,Earlier form and relative ranks,175,0
+Kalshi,total,T10M,208,208,Kalshi,102,111,103,0,97,0,18,12,100,96,103,110,Validation-weighted family vote,162,Probability calibration,159,0
+Kalshi,total,T15M,208,208,Kalshi,110,95,105,0,107,0,16,18,99,103,105,118,Validation-weighted family vote,173,Incremental family signal,160,0
+Kalshi,total,T1D,208,208,Kalshi,107,106,101,0,102,0,42,43,109,101,110,114,Validation-weighted family vote,167,Corrections for shared misses,165,0
+Kalshi,total,T1H,208,208,Kalshi,112,116,107,1,114,0,10,17,109,107,111,116,Each delegate votes,164,Independent family forecasts,165,0
+Kalshi,total,T2D,208,208,Kalshi,116,94,103,1,111,0,17,25,103,111,103,117,Validation-weighted family vote,164,Earlier form and shared misses,158,0
+Kalshi,total,T2H,208,208,Kalshi,113,111,114,1,116,0,12,14,114,112,114,122,Validation-weighted family vote,165,Weekly rank distribution,158,0
+Kalshi,total,T30M,208,208,Kalshi,98,113,110,0,107,0,18,15,107,109,110,115,Validation-weighted family vote,173,Probability correction across prices,161,0
+Kalshi,total,T45M,208,208,Kalshi,109,111,109,1,105,0,12,8,104,105,110,117,Validation-weighted family vote,171,Selection among earlier mixtures,164,0
+Kalshi,total,T5M,208,208,Kalshi,106,95,102,0,100,0,21,19,105,100,107,114,Validation-weighted family vote,158,Team resolution,157,0
+Kalshi,winner,T10M,208,207,Kalshi,140,138,140,0,141,0,5,6,140,142,141,143,Validation-weighted family vote,184,Nested family blend,191,0
+Kalshi,winner,T15M,208,207,Kalshi,140,140,137,1,140,0,5,8,138,141,141,143,One vote per family,182,Corrections for shared misses,191,0
+Kalshi,winner,T1D,208,207,Kalshi,139,126,140,0,137,0,6,3,139,138,140,144,Validation-weighted family vote,190,Corrections for shared misses,191,0
+Kalshi,winner,T1H,208,207,Kalshi,138,138,138,0,141,0,11,14,135,142,138,144,Each delegate votes,184,Earlier form and joint vote,190,0
+Kalshi,winner,T2D,208,207,Kalshi,140,133,138,0,140,0,5,7,138,141,140,146,Each delegate votes,183,Earlier form and market switch,191,0
+Kalshi,winner,T2H,208,207,Kalshi,137,139,137,2,137,0,7,7,138,140,139,143,One vote per family,186,Weekly head-to-head comparison,190,0
+Kalshi,winner,T30M,208,207,Kalshi,139,139,138,0,144,0,11,17,135,144,138,144,Each delegate votes,183,Independent contribution of each family,192,0
+Kalshi,winner,T45M,208,207,Kalshi,138,138,137,0,142,0,4,9,136,139,138,143,Validation-weighted family vote,185,Earlier form and joint vote,191,0
+Kalshi,winner,T5M,208,207,Kalshi,140,131,136,1,139,0,5,8,135,139,138,143,One vote per family,181,Corrections for shared misses,189,0
+Polymarket US,spread,T10M,208,208,Kalshi,120,128,121,0,120,0,31,30,119,121,121,125,Validation-weighted family vote,173,Selection among earlier mixtures,174,0
+Polymarket US,spread,T15M,208,208,Kalshi,117,119,117,0,112,0,16,11,117,114,117,123,Validation-weighted family vote,175,Earlier form and weighted forecasts,169,0
+Polymarket US,spread,T1D,208,208,Kalshi,109,107,114,0,109,0,21,16,114,122,114,129,Validation-weighted family vote,178,Past record on dissent,175,0
+Polymarket US,spread,T1H,208,208,Kalshi,117,111,121,0,114,0,35,28,121,122,121,122,Validation-weighted family vote,174,Shared errors across families,172,0
+Polymarket US,spread,T2D,208,208,Kalshi,123,104,115,0,118,0,20,23,115,111,115,127,Validation-weighted family vote,168,Probability correction across prices,178,0
+Polymarket US,spread,T2H,208,208,Kalshi,119,110,121,0,118,0,28,25,121,123,125,131,Each delegate votes,176,Incremental family signal,174,0
+Polymarket US,spread,T30M,208,208,Kalshi,118,117,110,2,118,0,32,40,119,105,121,123,One vote per family,174,Shared errors across families,172,0
+Polymarket US,spread,T45M,208,208,Kalshi,116,116,124,0,110,0,35,21,124,102,124,120,Validation-weighted family vote,171,Shared errors across families,175,0
+Polymarket US,spread,T5M,208,208,Kalshi,121,107,118,0,112,0,30,24,117,111,118,122,Validation-weighted family vote,180,Head-to-head family comparison,172,0
+Polymarket US,total,T10M,208,208,Kalshi,108,95,107,0,111,0,22,26,105,105,110,115,Validation-weighted family vote,160,Logistic family blend,165,0
+Polymarket US,total,T15M,208,208,Kalshi,110,93,105,0,110,0,19,24,99,108,106,118,Validation-weighted family vote,168,Probability correction across prices,164,0
+Polymarket US,total,T1D,208,208,Kalshi,111,97,107,0,100,0,13,6,106,102,107,119,Validation-weighted family vote,167,Equal family average,159,0
+Polymarket US,total,T1H,208,208,Kalshi,108,108,102,4,105,0,13,16,106,105,107,112,Each delegate votes,162,Cross-fitted family forecasts,163,0
+Polymarket US,total,T2D,208,208,Kalshi,104,102,100,0,102,0,8,10,102,103,104,116,Validation-weighted family vote,164,Pairs that corrected each other,159,0
+Polymarket US,total,T2H,208,208,Kalshi,115,113,113,0,111,0,14,12,113,100,113,114,Validation-weighted family vote,166,Price and family adjustment,160,0
+Polymarket US,total,T30M,208,208,Kalshi,108,111,104,0,109,0,19,24,105,107,108,113,Validation-weighted family vote,170,Weekly rank distribution,161,0
+Polymarket US,total,T45M,208,208,Kalshi,111,106,108,1,105,0,11,8,106,104,108,119,Each delegate votes,171,Probability correction across prices,167,0
+Polymarket US,total,T5M,208,208,Kalshi,103,98,106,0,105,0,15,14,103,108,106,117,Validation-weighted family vote,152,Corrections for panel misses,158,0
+Polymarket US,winner,T10M,208,207,Kalshi,139,138,141,0,141,0,9,9,141,139,141,143,Validation-weighted family vote,184,Earlier form and rank distribution,190,0
+Polymarket US,winner,T15M,208,207,Kalshi,139,140,138,1,139,0,5,6,136,138,140,143,One vote per family,182,Corrections for shared misses,191,0
+Polymarket US,winner,T1D,208,207,Kalshi,139,127,140,0,138,0,6,4,140,138,140,144,Validation-weighted family vote,190,Weekly leader and panel check,190,0
+Polymarket US,winner,T1H,208,207,Kalshi,138,139,137,1,140,0,9,12,133,142,138,144,Each delegate votes,184,Family forecast distribution,190,0
+Polymarket US,winner,T2D,208,207,Kalshi,140,129,138,0,142,0,5,9,138,142,140,145,Each delegate votes,183,Nested family blend,190,0
+Polymarket US,winner,T2H,208,207,Kalshi,137,139,137,3,138,0,7,8,138,139,139,143,One vote per family,186,Weekly head-to-head comparison,190,0
+Polymarket US,winner,T30M,208,207,Kalshi,139,141,139,1,143,0,10,14,136,144,139,145,Each delegate votes,183,Earlier form and joint vote,191,0
+Polymarket US,winner,T45M,208,207,Kalshi,138,140,139,0,142,0,2,5,139,139,139,144,Validation-weighted family vote,185,Weekly predictions weighted by prior results,190,0
+Polymarket US,winner,T5M,208,207,Kalshi,140,131,135,1,141,0,6,12,137,137,139,142,One vote per family,181,Independent contribution of each family,190,0

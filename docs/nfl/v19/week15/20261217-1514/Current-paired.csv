@@ -1,0 +1,73 @@
+Venue,Market,Cutoff,Graded,Both_correct,Panel_only,Ensemble_only,Disagreements,McNemar,Holm_72
+DraftKings,spread,T10M,201,47,68,63,131,0.726876,1
+DraftKings,spread,T15M,201,70,37,34,71,0.812589,1
+DraftKings,spread,T1D,201,50,61,47,108,0.210766,1
+DraftKings,spread,T1H,202,51,59,48,107,0.333705,1
+DraftKings,spread,T2D,204,30,79,74,153,0.746528,1
+DraftKings,spread,T2H,202,55,54,52,106,0.922685,1
+DraftKings,spread,T30M,201,70,31,35,66,0.712231,1
+DraftKings,spread,T45M,202,82,26,20,46,0.461391,1
+DraftKings,spread,T5M,201,68,34,35,69,1,1
+DraftKings,total,T10M,208,83,24,21,45,0.765992,1
+DraftKings,total,T15M,208,84,21,19,40,0.874629,1
+DraftKings,total,T1D,208,68,37,26,63,0.207368,1
+DraftKings,total,T1H,208,100,13,8,21,0.38331,1
+DraftKings,total,T2D,208,91,16,10,26,0.32694,1
+DraftKings,total,T2H,208,88,9,21,30,0.042774,1
+DraftKings,total,T30M,208,72,34,31,65,0.804317,1
+DraftKings,total,T45M,208,89,18,16,34,0.864166,1
+DraftKings,total,T5M,208,56,48,60,108,0.289798,1
+FanDuel,spread,T10M,205,81,28,34,62,0.525773,1
+FanDuel,spread,T15M,205,58,54,57,111,0.84955,1
+FanDuel,spread,T1D,206,62,50,43,93,0.53406,1
+FanDuel,spread,T1H,204,83,29,28,57,1,1
+FanDuel,spread,T2D,206,95,13,17,30,0.584665,1
+FanDuel,spread,T2H,204,62,51,35,86,0.105225,1
+FanDuel,spread,T30M,205,91,25,26,51,1,1
+FanDuel,spread,T45M,205,80,30,29,59,1,1
+FanDuel,spread,T5M,205,75,41,26,67,0.086437,1
+FanDuel,total,T10M,208,69,35,41,76,0.566573,1
+FanDuel,total,T15M,208,89,16,15,31,1,1
+FanDuel,total,T1D,208,34,69,61,130,0.53942,1
+FanDuel,total,T1H,208,52,46,58,104,0.28069,1
+FanDuel,total,T2D,208,67,39,27,66,0.175286,1
+FanDuel,total,T2H,208,85,28,21,49,0.391603,1
+FanDuel,total,T30M,208,89,20,15,35,0.49956,1
+FanDuel,total,T45M,208,41,66,63,129,0.860311,1
+FanDuel,total,T5M,208,79,29,21,50,0.322236,1
+Kalshi,spread,T10M,208,68,50,35,85,0.128396,1
+Kalshi,spread,T15M,208,78,36,33,69,0.809949,1
+Kalshi,spread,T1D,208,101,31,18,49,0.085433,1
+Kalshi,spread,T1H,208,83,39,30,69,0.335558,1
+Kalshi,spread,T2D,208,92,22,28,50,0.479888,1
+Kalshi,spread,T2H,208,91,26,19,45,0.371298,1
+Kalshi,spread,T30M,208,85,29,33,62,0.703537,1
+Kalshi,spread,T45M,208,78,41,33,74,0.415985,1
+Kalshi,spread,T5M,208,48,72,56,128,0.184683,1
+Kalshi,total,T10M,208,85,18,12,30,0.361595,1
+Kalshi,total,T15M,208,89,16,18,34,0.864166,1
+Kalshi,total,T1D,208,59,42,43,85,1,1
+Kalshi,total,T1H,208,97,10,17,27,0.247789,1
+Kalshi,total,T2D,208,86,17,25,42,0.279956,1
+Kalshi,total,T2H,208,102,12,14,26,0.845019,1
+Kalshi,total,T30M,208,92,18,15,33,0.728332,1
+Kalshi,total,T45M,208,97,12,8,20,0.503445,1
+Kalshi,total,T5M,208,81,21,19,40,0.874629,1
+Polymarket US,spread,T10M,208,90,31,30,61,1,1
+Polymarket US,spread,T15M,208,101,16,11,27,0.442068,1
+Polymarket US,spread,T1D,208,93,21,16,37,0.511376,1
+Polymarket US,spread,T1H,208,86,35,28,63,0.449963,1
+Polymarket US,spread,T2D,208,95,20,23,43,0.760792,1
+Polymarket US,spread,T2H,208,93,28,25,53,0.783846,1
+Polymarket US,spread,T30M,208,78,32,40,72,0.409579,1
+Polymarket US,spread,T45M,208,89,35,21,56,0.081427,1
+Polymarket US,spread,T5M,208,88,30,24,54,0.496617,1
+Polymarket US,total,T10M,208,85,22,26,48,0.665466,1
+Polymarket US,total,T15M,208,86,19,24,43,0.542384,1
+Polymarket US,total,T1D,208,94,13,6,19,0.167068,1
+Polymarket US,total,T1H,208,89,13,16,29,0.711071,1
+Polymarket US,total,T2D,208,92,8,10,18,0.814529,1
+Polymarket US,total,T2H,208,99,14,12,26,0.845019,1
+Polymarket US,total,T30M,208,85,19,24,43,0.542384,1
+Polymarket US,total,T45M,208,97,11,8,19,0.647606,1
+Polymarket US,total,T5M,208,91,15,14,29,1,1
