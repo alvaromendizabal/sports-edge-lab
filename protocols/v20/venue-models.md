@@ -25,7 +25,9 @@ Lead with the best eligible model’s pick, tracking the rank, source, year wind
 
 ## Default game desk
 
-On a fresh visit open the Game desk for the next scheduled game on Kalshi. Use the first supported deadline still ahead of the current time. After the last deadline and before kickoff use the latest recorded pregame offer. Recalculate this choice on reset and when a new game is selected. Honor explicit links, including earlier deadlines. Keep secondary pages in one menu. Use concise two-team rows, aligned picks and visible records, with Porcelain by default and black with amber-gold as an option.
+On a fresh visit open the Game desk for the next scheduled game on Kalshi. Use the first supported deadline still ahead of the current time. After the last deadline and before kickoff use the latest recorded pregame offer. Recalculate this choice on reset and when a new game is selected. Honor explicit links, including earlier deadlines. Keep games, venue, cutoff, three markets, records, prices and comparisons on the same screen. Show the selected game in a short list alongside the picks or above them on narrow screens. Align team marks, sides, lines, prices and replay counts in fixed columns. Use visible tabs for the main choices. Avoid dropdown arrows. Put secondary destinations behind More. Make Undo and Reset easy to reach. Keep Porcelain as the default and black with amber-gold as a direct option.
+
+Keep team backgrounds quiet. Derive the shirt, number and trim swatches separately. Check club digital guides first, cite any independent screen conversion and identify estimates and historical interpretations. Keep normal text contrast at 4.5 to 1 or higher. Use a readable neutral on a selected tab if the jersey numeral color fails that check.
 
 Keep a direct link to the Polymarket US two-hour spread and show its replay record separately from the current selection. On December 17 the historical five-model vote scored 143/208 compared with 139/208 for the strongest eligible individual in that edition. The exact same five scored 122/208 on Kalshi. Show the actual leader for the selected venue and deadline as the standings change.
 
