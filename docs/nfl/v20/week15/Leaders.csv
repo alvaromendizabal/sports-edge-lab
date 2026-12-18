@@ -5,7 +5,7 @@ draftkings,spread,T1D,track-vote,Top five vote,B,129,208,201,92,0
 draftkings,spread,T1H,fixed-vote,DraftKings vote,B,137,208,202,105,0
 draftkings,spread,T2D,fixed-vote,DraftKings vote,B,133,208,204,106,0
 draftkings,spread,T2H,transfer-vote,Lineup 50 · FanDuel vote,B,132,208,202,108,0
-draftkings,spread,T30M,track-vote,Top five vote,B,133,208,201,102,0
+draftkings,spread,T30M,fixed-vote,DraftKings vote,B,138,208,201,102,0
 draftkings,spread,T45M,fixed-vote,DraftKings vote,B,137,208,202,101,0
 draftkings,spread,T5M,fixed-vote,DraftKings vote,B,133,208,201,103,0
 draftkings,total,T10M,native-vote,5-model vote,A,130,208,208,107,0
@@ -63,7 +63,7 @@ kalshi,spread,T30M,fixed-vote,Kalshi vote,B,139,208,208,117,0
 kalshi,spread,T45M,track-vote,DraftKings vote,B,139,208,208,115,0
 kalshi,spread,T5M,native-vote,5-model vote,A,139,208,208,116,0
 kalshi,total,T10M,fixed-vote,Kalshi vote,A,136,208,208,102,0
-kalshi,total,T15M,track-vote,FanDuel vote,A,137,208,208,110,0
+kalshi,total,T15M,track-vote,Top five vote,A,138,208,208,110,0
 kalshi,total,T1D,track-vote,DraftKings vote,A,135,208,208,107,0
 kalshi,total,T1H,track-vote,FanDuel vote,B,134,208,208,112,0
 kalshi,total,T2D,fixed-vote,Kalshi vote,B,135,208,208,116,0
