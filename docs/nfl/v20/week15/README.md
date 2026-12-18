@@ -6,7 +6,7 @@
 
 The [Game desk](https://nfl.janusforecast.com/) opens on the nearest upcoming deadline. Select **Week 15** in the game list to open all 18 regular weeks and four postseason rounds. Select a completed week for its record and game grades. Tap either team for its earlier picks, signed lines, final scores and running record. Close the dialog to return to the same game.
 
-**Spread**, **Total** and **Winner** change the offers in the game list and the matchup together. Select a time to compare every game at that same cutoff. The moon switches to black and amber-gold. The palette button opens Market white, Linen, Deep water, Dusk and team colors. Undo reverses the last selection. Reset restores Porcelain and the next game.
+**Spread**, **Total** and **Winner** change the offers in the game list and the matchup together. Select a time to compare every game at that same cutoff. **Models** opens shortcuts to the top spread and total for the selected game. The moon switches to black and amber-gold. The palette button opens Market white, Linen, Deep water, Dusk and team colors. Undo reverses the last selection. Reset restores Porcelain and the next game.
 
 ## Results through Week 14
 
@@ -37,11 +37,11 @@ We used only previous weeks to choose one eligible individual from either traini
 
 The new registration had no repeats among 152,514 completed pairs. Both tracks completed 67,318 of 67,318 additional configurations apiece. Of these, 41,488 filled older gaps and 25,830 were new challengers. The [family coverage](Coverage.csv) report shows 9,869 designs still unpaired in the recovered inventory. The two track rows for a family refer to the same gap. Count it once. The earliest remaining comparison in the recovered order is a two-day DraftKings winner using Ridge regression. It requires an older feature path. The available archive cannot establish full early coverage.
 
-Compared with the previous edition, 3 spread settings, 12 total settings and 19 winner settings improved. No record declined. Track B leads 31 spread settings and 18 total settings. Out of 36 per market, 12 spread settings and 1 total settings reached 140. The counts at 146 were 2 and 0, respectively.
+Compared with the previous edition, 3 spread settings, 12 total settings and 19 winner settings improved. No record declined. Track B leads 31 spread settings and 18 total settings. Out of 36 per market, 12 spread settings and 1 total setting reached 140. The counts at 146 were 2 and 0, respectively.
 
 For the longer training window, the weather interactions added an average 2.05 correct totals calls per 208 across matched exchange comparisons. The new pace features reduced the spread score in that window. These exploratory comparisons share games.
 
-The 5:24 p.m. Pacific refresh checked 180 offers for 15 upcoming games. It retained all 132 previously elapsed rows including SF–LAC. QuoteUTC gives the offer time, PredictionUTC the calculation time and RankedUTC the comparison time. A call calculated after its deadline is retrospective. A pre-deadline calculation can still be a preview. The ranking used the 208 previously completed games. An in-progress game supplies no outcome. Scheduled later weeks stay pending until supported.
+The 6:02 p.m. Pacific refresh checked 180 offers for 15 upcoming games. The same 108 leaders supplied the picks. Compared with the 5:24 p.m. snapshot, 13 totals and two spreads changed line or pick. Seven switched sides. The 132 elapsed selections, including SF–LAC, kept their original quotes and times. QuoteUTC gives the offer time, PredictionUTC the calculation time and RankedUTC the comparison time. A call calculated after its deadline is retrospective. A pre-deadline calculation can still be a preview. The ranking used the 208 previously completed games. An in-progress game supplies no outcome. Scheduled later weeks stay pending until supported.
 
 ## Team themes
 
