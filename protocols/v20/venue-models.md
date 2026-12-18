@@ -34,3 +34,11 @@ Keep a direct link to the Polymarket US two-hour spread and show its replay reco
 Every change of time or venue returns to the strongest supported 2026 replay pick for each market. Rank each venue, cutoff and market once, then use that method across games. Keep unavailable methods in research. Show all games immediately. Keep earlier-only prices, two clocks, ungraded reasons, weekly results and signed team histories one action away. Put advanced filters under details and make changes reversible.
 
 A fixed transfer keeps all members and their weights unchanged, then evaluates each using the destination offer and settlement on the same game. Keep the original training books visible. Compare a transfer on a sportsbook with its original own-book board as a separately identified replay method. Never import the source venue's prices or score. Keep qualified alternate forecasts and older editions available without changing the original weekly decisions.
+
+## One NFL season on the desk
+
+Select the week in the game list to move between Weeks 1–18, Wild Card, Divisional, conference championships and the Super Bowl. Put the selected model’s weekly record next to each completed week. Distinguish a bye, a missing input and an ungraded game. Show scheduled fixtures before their predictions become available and never imply a result for them.
+
+Keep the game list and the matchup on the same venue, market and explicit cutoff. Changing from Spread to Total or Winner changes all rows together. For upcoming games show both sides of the relevant offer and their own prices or decimal returns. Never substitute a winner price for a spread price or a total. On completed games keep the line, score, grade and actual offer time. Leave unavailable prices and calculation times unknown. Align numeric columns and identify the active side by text as well as color.
+
+Keep team history in a dialog on desktop and a sheet on small screens. Selecting a team should preserve the model, signed side and time. Show only earlier games. Restore the reader’s position on close. Keep theme selection on the desk. Provide a short list of legible light and dark options first and group the jersey variants by era. Check actual foreground and background contrast, motion preferences, Escape, keyboard focus and the phone layout.
