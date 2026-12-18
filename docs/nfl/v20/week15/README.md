@@ -12,6 +12,15 @@ At DraftKings one hour before kickoff, the [earlier edition](https://github.com/
 
 The highest-ranked spread, Chargers +9.5 on Polymarket US at ten minutes, missed by half a point. Its record stays at 149 correct on 209 games. Track B reached 147/209 at that same deadline.
 
+## What changed for the 15 games ahead?
+
+The [updated choices](Through-Thursday.csv) use all 209 results to compare the existing lineups. Adding Thursday could only put a previously tied challenger ahead of a losing leader. We examined 166,714 entries and checked the exact offers for all 113 candidates in those featured ties. The leaders held in 106 of 108 settings. Two FanDuel lineups moved ahead by one win.
+
+- At 30 minutes, a different Track B spread vote moved ahead 139 to 138. Three of its 15 picks differ.
+- At 10 minutes, a Track A total vote moved ahead 135 to 134. Eight of its 15 picks differ.
+
+The updated picks carry the original quote time, the calculation time and a separate review time. The [initial slate](Picks.csv) and its grades remain intact. The best spread and total records across venues were unchanged.
+
 ## Replay records including Thursday
 
 The best records below use the leaders ranked on the original 208 games. Each row shows the best deadline or deadlines for each market after Thursday's grade. A push remains in the denominator. On 209 games, 140 correct reaches 66.9%, 147 reaches 70% and 157 reaches 75%. Prices and settlement rules can differ across venues.
