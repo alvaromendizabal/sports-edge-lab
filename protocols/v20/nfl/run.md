@@ -11,7 +11,7 @@ NFL only. Follow https://github.com/alvaromendizabal/sports-edge-lab/blob/main/p
 ## Prepare and launch once
 
 ```text
-NFL only. Follow https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v20/nfl/owner.md in full. Catch up B. Feature the best 2026 picks, including votes, at each cutoff. Conserve credits. Verify the current approved host, qualify twice and launch once.
+NFL only. Follow https://github.com/alvaromendizabal/sports-edge-lab/blob/main/protocols/v20/nfl/owner.md in full. Resume unfinished pairs, refresh changed data and test new features on both tracks. Use 12xlarge for up to 40 minutes. Qualify twice and launch once. Publish the best 2026 picks at each cutoff. Show next-week checks separately. Conserve credits.
 ```
 
 ## Refresh without training

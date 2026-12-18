@@ -27,20 +27,20 @@ Kalshi,Winner,T1D,A,KNeighborsRegressor,Kalshi,11,10,3,0,13,76.92,149,208
 Kalshi,Winner,T1D,A,KNeighborsRegressor,Kalshi,12,13,3,0,16,81.25,149,208
 Kalshi,Winner,T1D,A,KNeighborsRegressor,Kalshi,13,10,4,0,14,71.43,149,208
 Kalshi,Winner,T1D,A,KNeighborsRegressor,Kalshi,14,10,5,0,15,66.67,149,208
-Kalshi,Winner,T2H,B,Overall five-model vote,Kalshi,1,13,3,0,16,81.25,150,208
-Kalshi,Winner,T2H,B,Overall five-model vote,Kalshi,2,11,5,0,16,68.75,150,208
-Kalshi,Winner,T2H,B,Overall five-model vote,Kalshi,3,10,6,0,16,62.5,150,208
-Kalshi,Winner,T2H,B,Overall five-model vote,Kalshi,4,10,6,0,16,62.5,150,208
-Kalshi,Winner,T2H,B,Overall five-model vote,Kalshi,5,10,4,1,14,71.43,150,208
-Kalshi,Winner,T2H,B,Overall five-model vote,Kalshi,6,8,6,0,14,57.14,150,208
-Kalshi,Winner,T2H,B,Overall five-model vote,Kalshi,7,10,4,0,14,71.43,150,208
-Kalshi,Winner,T2H,B,Overall five-model vote,Kalshi,8,12,2,0,14,85.71,150,208
-Kalshi,Winner,T2H,B,Overall five-model vote,Kalshi,9,14,1,0,15,93.33,150,208
-Kalshi,Winner,T2H,B,Overall five-model vote,Kalshi,10,11,3,0,14,78.57,150,208
-Kalshi,Winner,T2H,B,Overall five-model vote,Kalshi,11,9,4,0,13,69.23,150,208
-Kalshi,Winner,T2H,B,Overall five-model vote,Kalshi,12,12,4,0,16,75.0,150,208
-Kalshi,Winner,T2H,B,Overall five-model vote,Kalshi,13,9,5,0,14,64.29,150,208
-Kalshi,Winner,T2H,B,Overall five-model vote,Kalshi,14,11,4,0,15,73.33,150,208
+Kalshi,Winner,T2H,B,LinearRegression,Kalshi,1,13,3,0,16,81.25,151,208
+Kalshi,Winner,T2H,B,LinearRegression,Kalshi,2,11,5,0,16,68.75,151,208
+Kalshi,Winner,T2H,B,LinearRegression,Kalshi,3,10,6,0,16,62.5,151,208
+Kalshi,Winner,T2H,B,LinearRegression,Kalshi,4,13,3,0,16,81.25,151,208
+Kalshi,Winner,T2H,B,LinearRegression,Kalshi,5,10,4,1,14,71.43,151,208
+Kalshi,Winner,T2H,B,LinearRegression,Kalshi,6,8,6,0,14,57.14,151,208
+Kalshi,Winner,T2H,B,LinearRegression,Kalshi,7,9,5,0,14,64.29,151,208
+Kalshi,Winner,T2H,B,LinearRegression,Kalshi,8,11,3,0,14,78.57,151,208
+Kalshi,Winner,T2H,B,LinearRegression,Kalshi,9,14,1,0,15,93.33,151,208
+Kalshi,Winner,T2H,B,LinearRegression,Kalshi,10,10,4,0,14,71.43,151,208
+Kalshi,Winner,T2H,B,LinearRegression,Kalshi,11,10,3,0,13,76.92,151,208
+Kalshi,Winner,T2H,B,LinearRegression,Kalshi,12,11,5,0,16,68.75,151,208
+Kalshi,Winner,T2H,B,LinearRegression,Kalshi,13,9,5,0,14,64.29,151,208
+Kalshi,Winner,T2H,B,LinearRegression,Kalshi,14,12,3,0,15,80.0,151,208
 Kalshi,Winner,T1H,B,Kalshi vote,Kalshi,1,13,3,0,16,81.25,151,208
 Kalshi,Winner,T1H,B,Kalshi vote,Kalshi,2,12,4,0,16,75.0,151,208
 Kalshi,Winner,T1H,B,Kalshi vote,Kalshi,3,10,6,0,16,62.5,151,208
@@ -55,20 +55,20 @@ Kalshi,Winner,T1H,B,Kalshi vote,Kalshi,11,9,4,0,13,69.23,151,208
 Kalshi,Winner,T1H,B,Kalshi vote,Kalshi,12,11,5,0,16,68.75,151,208
 Kalshi,Winner,T1H,B,Kalshi vote,Kalshi,13,9,5,0,14,64.29,151,208
 Kalshi,Winner,T1H,B,Kalshi vote,Kalshi,14,10,5,0,15,66.67,151,208
-Kalshi,Winner,T45M,B,Polymarket US vote,Polymarket US,1,13,3,0,16,81.25,150,208
-Kalshi,Winner,T45M,B,Polymarket US vote,Polymarket US,2,11,5,0,16,68.75,150,208
-Kalshi,Winner,T45M,B,Polymarket US vote,Polymarket US,3,10,6,0,16,62.5,150,208
-Kalshi,Winner,T45M,B,Polymarket US vote,Polymarket US,4,11,5,0,16,68.75,150,208
-Kalshi,Winner,T45M,B,Polymarket US vote,Polymarket US,5,11,3,1,14,78.57,150,208
-Kalshi,Winner,T45M,B,Polymarket US vote,Polymarket US,6,8,6,0,14,57.14,150,208
-Kalshi,Winner,T45M,B,Polymarket US vote,Polymarket US,7,9,5,0,14,64.29,150,208
-Kalshi,Winner,T45M,B,Polymarket US vote,Polymarket US,8,11,3,0,14,78.57,150,208
-Kalshi,Winner,T45M,B,Polymarket US vote,Polymarket US,9,14,1,0,15,93.33,150,208
-Kalshi,Winner,T45M,B,Polymarket US vote,Polymarket US,10,11,3,0,14,78.57,150,208
-Kalshi,Winner,T45M,B,Polymarket US vote,Polymarket US,11,8,5,0,13,61.54,150,208
-Kalshi,Winner,T45M,B,Polymarket US vote,Polymarket US,12,12,4,0,16,75.0,150,208
-Kalshi,Winner,T45M,B,Polymarket US vote,Polymarket US,13,10,4,0,14,71.43,150,208
-Kalshi,Winner,T45M,B,Polymarket US vote,Polymarket US,14,11,4,0,15,73.33,150,208
+Kalshi,Winner,T45M,B,LinearRegression,Kalshi,1,13,3,0,16,81.25,151,208
+Kalshi,Winner,T45M,B,LinearRegression,Kalshi,2,12,4,0,16,75.0,151,208
+Kalshi,Winner,T45M,B,LinearRegression,Kalshi,3,9,7,0,16,56.25,151,208
+Kalshi,Winner,T45M,B,LinearRegression,Kalshi,4,13,3,0,16,81.25,151,208
+Kalshi,Winner,T45M,B,LinearRegression,Kalshi,5,10,4,1,14,71.43,151,208
+Kalshi,Winner,T45M,B,LinearRegression,Kalshi,6,7,7,0,14,50.0,151,208
+Kalshi,Winner,T45M,B,LinearRegression,Kalshi,7,9,5,0,14,64.29,151,208
+Kalshi,Winner,T45M,B,LinearRegression,Kalshi,8,12,2,0,14,85.71,151,208
+Kalshi,Winner,T45M,B,LinearRegression,Kalshi,9,14,1,0,15,93.33,151,208
+Kalshi,Winner,T45M,B,LinearRegression,Kalshi,10,10,4,0,14,71.43,151,208
+Kalshi,Winner,T45M,B,LinearRegression,Kalshi,11,10,3,0,13,76.92,151,208
+Kalshi,Winner,T45M,B,LinearRegression,Kalshi,12,12,4,0,16,75.0,151,208
+Kalshi,Winner,T45M,B,LinearRegression,Kalshi,13,9,5,0,14,64.29,151,208
+Kalshi,Winner,T45M,B,LinearRegression,Kalshi,14,11,4,0,15,73.33,151,208
 Kalshi,Winner,T30M,B,DraftKings vote,DraftKings,1,13,3,0,16,81.25,150,208
 Kalshi,Winner,T30M,B,DraftKings vote,DraftKings,2,12,4,0,16,75.0,150,208
 Kalshi,Winner,T30M,B,DraftKings vote,DraftKings,3,10,6,0,16,62.5,150,208
@@ -405,20 +405,20 @@ DraftKings,Winner,T1D,A,KNeighborsRegressor,FanDuel,11,10,3,0,13,76.92,150,208
 DraftKings,Winner,T1D,A,KNeighborsRegressor,FanDuel,12,13,3,0,16,81.25,150,208
 DraftKings,Winner,T1D,A,KNeighborsRegressor,FanDuel,13,11,3,0,14,78.57,150,208
 DraftKings,Winner,T1D,A,KNeighborsRegressor,FanDuel,14,10,5,0,15,66.67,150,208
-DraftKings,Winner,T2H,B,FanDuel vote,FanDuel,1,13,3,0,16,81.25,149,208
-DraftKings,Winner,T2H,B,FanDuel vote,FanDuel,2,12,4,0,16,75.0,149,208
-DraftKings,Winner,T2H,B,FanDuel vote,FanDuel,3,9,7,0,16,56.25,149,208
-DraftKings,Winner,T2H,B,FanDuel vote,FanDuel,4,11,5,0,16,68.75,149,208
-DraftKings,Winner,T2H,B,FanDuel vote,FanDuel,5,10,4,1,14,71.43,149,208
-DraftKings,Winner,T2H,B,FanDuel vote,FanDuel,6,8,6,0,14,57.14,149,208
-DraftKings,Winner,T2H,B,FanDuel vote,FanDuel,7,9,5,0,14,64.29,149,208
-DraftKings,Winner,T2H,B,FanDuel vote,FanDuel,8,12,2,0,14,85.71,149,208
-DraftKings,Winner,T2H,B,FanDuel vote,FanDuel,9,14,1,0,15,93.33,149,208
-DraftKings,Winner,T2H,B,FanDuel vote,FanDuel,10,10,4,0,14,71.43,149,208
-DraftKings,Winner,T2H,B,FanDuel vote,FanDuel,11,9,4,0,13,69.23,149,208
-DraftKings,Winner,T2H,B,FanDuel vote,FanDuel,12,11,5,0,16,68.75,149,208
-DraftKings,Winner,T2H,B,FanDuel vote,FanDuel,13,10,4,0,14,71.43,149,208
-DraftKings,Winner,T2H,B,FanDuel vote,FanDuel,14,11,4,0,15,73.33,149,208
+DraftKings,Winner,T2H,B,Overall five-model vote,DraftKings,1,13,3,0,16,81.25,150,208
+DraftKings,Winner,T2H,B,Overall five-model vote,DraftKings,2,12,4,0,16,75.0,150,208
+DraftKings,Winner,T2H,B,Overall five-model vote,DraftKings,3,9,7,0,16,56.25,150,208
+DraftKings,Winner,T2H,B,Overall five-model vote,DraftKings,4,13,3,0,16,81.25,150,208
+DraftKings,Winner,T2H,B,Overall five-model vote,DraftKings,5,10,4,1,14,71.43,150,208
+DraftKings,Winner,T2H,B,Overall five-model vote,DraftKings,6,8,6,0,14,57.14,150,208
+DraftKings,Winner,T2H,B,Overall five-model vote,DraftKings,7,9,5,0,14,64.29,150,208
+DraftKings,Winner,T2H,B,Overall five-model vote,DraftKings,8,11,3,0,14,78.57,150,208
+DraftKings,Winner,T2H,B,Overall five-model vote,DraftKings,9,14,1,0,15,93.33,150,208
+DraftKings,Winner,T2H,B,Overall five-model vote,DraftKings,10,9,5,0,14,64.29,150,208
+DraftKings,Winner,T2H,B,Overall five-model vote,DraftKings,11,9,4,0,13,69.23,150,208
+DraftKings,Winner,T2H,B,Overall five-model vote,DraftKings,12,11,5,0,16,68.75,150,208
+DraftKings,Winner,T2H,B,Overall five-model vote,DraftKings,13,10,4,0,14,71.43,150,208
+DraftKings,Winner,T2H,B,Overall five-model vote,DraftKings,14,12,3,0,15,80.0,150,208
 DraftKings,Winner,T1H,B,Kalshi vote,Kalshi,1,12,4,0,16,75.0,151,208
 DraftKings,Winner,T1H,B,Kalshi vote,Kalshi,2,12,4,0,16,75.0,151,208
 DraftKings,Winner,T1H,B,Kalshi vote,Kalshi,3,10,6,0,16,62.5,151,208
@@ -699,20 +699,20 @@ DraftKings,Total,T45M,B,DraftKings vote,DraftKings,11,7,6,0,13,53.85,131,208
 DraftKings,Total,T45M,B,DraftKings vote,DraftKings,12,12,4,0,16,75.0,131,208
 DraftKings,Total,T45M,B,DraftKings vote,DraftKings,13,9,5,0,14,64.29,131,208
 DraftKings,Total,T45M,B,DraftKings vote,DraftKings,14,10,5,0,15,66.67,131,208
-DraftKings,Total,T30M,A,Kalshi vote,Kalshi,1,12,4,0,16,75.0,130,208
-DraftKings,Total,T30M,A,Kalshi vote,Kalshi,2,9,7,0,16,56.25,130,208
-DraftKings,Total,T30M,A,Kalshi vote,Kalshi,3,9,7,0,16,56.25,130,208
-DraftKings,Total,T30M,A,Kalshi vote,Kalshi,4,9,7,0,16,56.25,130,208
-DraftKings,Total,T30M,A,Kalshi vote,Kalshi,5,8,7,0,15,53.33,130,208
-DraftKings,Total,T30M,A,Kalshi vote,Kalshi,6,8,6,0,14,57.14,130,208
-DraftKings,Total,T30M,A,Kalshi vote,Kalshi,7,9,5,0,14,64.29,130,208
-DraftKings,Total,T30M,A,Kalshi vote,Kalshi,8,10,4,0,14,71.43,130,208
-DraftKings,Total,T30M,A,Kalshi vote,Kalshi,9,9,6,0,15,60.0,130,208
-DraftKings,Total,T30M,A,Kalshi vote,Kalshi,10,7,7,0,14,50.0,130,208
-DraftKings,Total,T30M,A,Kalshi vote,Kalshi,11,8,5,0,13,61.54,130,208
-DraftKings,Total,T30M,A,Kalshi vote,Kalshi,12,13,3,0,16,81.25,130,208
-DraftKings,Total,T30M,A,Kalshi vote,Kalshi,13,9,5,0,14,64.29,130,208
-DraftKings,Total,T30M,A,Kalshi vote,Kalshi,14,10,5,0,15,66.67,130,208
+DraftKings,Total,T30M,A,DraftKings vote,DraftKings,1,9,7,0,16,56.25,131,208
+DraftKings,Total,T30M,A,DraftKings vote,DraftKings,2,10,6,0,16,62.5,131,208
+DraftKings,Total,T30M,A,DraftKings vote,DraftKings,3,10,6,0,16,62.5,131,208
+DraftKings,Total,T30M,A,DraftKings vote,DraftKings,4,9,7,0,16,56.25,131,208
+DraftKings,Total,T30M,A,DraftKings vote,DraftKings,5,9,6,0,15,60.0,131,208
+DraftKings,Total,T30M,A,DraftKings vote,DraftKings,6,6,8,0,14,42.86,131,208
+DraftKings,Total,T30M,A,DraftKings vote,DraftKings,7,11,3,0,14,78.57,131,208
+DraftKings,Total,T30M,A,DraftKings vote,DraftKings,8,11,3,0,14,78.57,131,208
+DraftKings,Total,T30M,A,DraftKings vote,DraftKings,9,10,5,0,15,66.67,131,208
+DraftKings,Total,T30M,A,DraftKings vote,DraftKings,10,8,6,0,14,57.14,131,208
+DraftKings,Total,T30M,A,DraftKings vote,DraftKings,11,11,2,0,13,84.62,131,208
+DraftKings,Total,T30M,A,DraftKings vote,DraftKings,12,7,9,0,16,43.75,131,208
+DraftKings,Total,T30M,A,DraftKings vote,DraftKings,13,12,2,0,14,85.71,131,208
+DraftKings,Total,T30M,A,DraftKings vote,DraftKings,14,8,7,0,15,53.33,131,208
 DraftKings,Total,T15M,A,Overall five-model vote,DraftKings,1,12,4,0,16,75.0,132,208
 DraftKings,Total,T15M,A,Overall five-model vote,DraftKings,2,10,6,0,16,62.5,132,208
 DraftKings,Total,T15M,A,Overall five-model vote,DraftKings,3,13,3,0,16,81.25,132,208
@@ -783,20 +783,20 @@ FanDuel,Winner,T1D,A,5-model vote,FanDuel,11,9,4,0,13,69.23,150,208
 FanDuel,Winner,T1D,A,5-model vote,FanDuel,12,12,4,0,16,75.0,150,208
 FanDuel,Winner,T1D,A,5-model vote,FanDuel,13,10,4,0,14,71.43,150,208
 FanDuel,Winner,T1D,A,5-model vote,FanDuel,14,11,4,0,15,73.33,150,208
-FanDuel,Winner,T2H,A,Polymarket US vote,Polymarket US,1,13,3,0,16,81.25,150,208
-FanDuel,Winner,T2H,A,Polymarket US vote,Polymarket US,2,12,4,0,16,75.0,150,208
-FanDuel,Winner,T2H,A,Polymarket US vote,Polymarket US,3,8,8,0,16,50.0,150,208
-FanDuel,Winner,T2H,A,Polymarket US vote,Polymarket US,4,11,5,0,16,68.75,150,208
-FanDuel,Winner,T2H,A,Polymarket US vote,Polymarket US,5,10,4,1,14,71.43,150,208
-FanDuel,Winner,T2H,A,Polymarket US vote,Polymarket US,6,9,5,0,14,64.29,150,208
-FanDuel,Winner,T2H,A,Polymarket US vote,Polymarket US,7,11,3,0,14,78.57,150,208
-FanDuel,Winner,T2H,A,Polymarket US vote,Polymarket US,8,11,3,0,14,78.57,150,208
-FanDuel,Winner,T2H,A,Polymarket US vote,Polymarket US,9,14,1,0,15,93.33,150,208
-FanDuel,Winner,T2H,A,Polymarket US vote,Polymarket US,10,10,4,0,14,71.43,150,208
-FanDuel,Winner,T2H,A,Polymarket US vote,Polymarket US,11,8,5,0,13,61.54,150,208
-FanDuel,Winner,T2H,A,Polymarket US vote,Polymarket US,12,12,4,0,16,75.0,150,208
-FanDuel,Winner,T2H,A,Polymarket US vote,Polymarket US,13,10,4,0,14,71.43,150,208
-FanDuel,Winner,T2H,A,Polymarket US vote,Polymarket US,14,11,4,0,15,73.33,150,208
+FanDuel,Winner,T2H,B,Kalshi vote,Kalshi,1,13,3,0,16,81.25,151,208
+FanDuel,Winner,T2H,B,Kalshi vote,Kalshi,2,11,5,0,16,68.75,151,208
+FanDuel,Winner,T2H,B,Kalshi vote,Kalshi,3,10,6,0,16,62.5,151,208
+FanDuel,Winner,T2H,B,Kalshi vote,Kalshi,4,13,3,0,16,81.25,151,208
+FanDuel,Winner,T2H,B,Kalshi vote,Kalshi,5,10,4,1,14,71.43,151,208
+FanDuel,Winner,T2H,B,Kalshi vote,Kalshi,6,8,6,0,14,57.14,151,208
+FanDuel,Winner,T2H,B,Kalshi vote,Kalshi,7,9,5,0,14,64.29,151,208
+FanDuel,Winner,T2H,B,Kalshi vote,Kalshi,8,12,2,0,14,85.71,151,208
+FanDuel,Winner,T2H,B,Kalshi vote,Kalshi,9,14,1,0,15,93.33,151,208
+FanDuel,Winner,T2H,B,Kalshi vote,Kalshi,10,10,4,0,14,71.43,151,208
+FanDuel,Winner,T2H,B,Kalshi vote,Kalshi,11,9,4,0,13,69.23,151,208
+FanDuel,Winner,T2H,B,Kalshi vote,Kalshi,12,11,5,0,16,68.75,151,208
+FanDuel,Winner,T2H,B,Kalshi vote,Kalshi,13,10,4,0,14,71.43,151,208
+FanDuel,Winner,T2H,B,Kalshi vote,Kalshi,14,11,4,0,15,73.33,151,208
 FanDuel,Winner,T1H,B,Kalshi vote,Kalshi,1,13,3,0,16,81.25,152,208
 FanDuel,Winner,T1H,B,Kalshi vote,Kalshi,2,12,4,0,16,75.0,152,208
 FanDuel,Winner,T1H,B,Kalshi vote,Kalshi,3,10,6,0,16,62.5,152,208
@@ -1161,20 +1161,20 @@ Polymarket US,Winner,T1D,B,KNeighborsRegressor,Polymarket US,11,9,4,0,13,69.23,1
 Polymarket US,Winner,T1D,B,KNeighborsRegressor,Polymarket US,12,13,3,0,16,81.25,151,208
 Polymarket US,Winner,T1D,B,KNeighborsRegressor,Polymarket US,13,10,4,0,14,71.43,151,208
 Polymarket US,Winner,T1D,B,KNeighborsRegressor,Polymarket US,14,12,3,0,15,80.0,151,208
-Polymarket US,Winner,T2H,B,ElasticNet,Polymarket US,1,13,3,0,16,81.25,149,208
-Polymarket US,Winner,T2H,B,ElasticNet,Polymarket US,2,11,5,0,16,68.75,149,208
-Polymarket US,Winner,T2H,B,ElasticNet,Polymarket US,3,10,6,0,16,62.5,149,208
-Polymarket US,Winner,T2H,B,ElasticNet,Polymarket US,4,10,6,0,16,62.5,149,208
-Polymarket US,Winner,T2H,B,ElasticNet,Polymarket US,5,10,4,1,14,71.43,149,208
-Polymarket US,Winner,T2H,B,ElasticNet,Polymarket US,6,9,5,0,14,64.29,149,208
-Polymarket US,Winner,T2H,B,ElasticNet,Polymarket US,7,9,5,0,14,64.29,149,208
-Polymarket US,Winner,T2H,B,ElasticNet,Polymarket US,8,12,2,0,14,85.71,149,208
-Polymarket US,Winner,T2H,B,ElasticNet,Polymarket US,9,14,1,0,15,93.33,149,208
-Polymarket US,Winner,T2H,B,ElasticNet,Polymarket US,10,10,4,0,14,71.43,149,208
-Polymarket US,Winner,T2H,B,ElasticNet,Polymarket US,11,9,4,0,13,69.23,149,208
-Polymarket US,Winner,T2H,B,ElasticNet,Polymarket US,12,12,4,0,16,75.0,149,208
-Polymarket US,Winner,T2H,B,ElasticNet,Polymarket US,13,9,5,0,14,64.29,149,208
-Polymarket US,Winner,T2H,B,ElasticNet,Polymarket US,14,11,4,0,15,73.33,149,208
+Polymarket US,Winner,T2H,B,Overall five-model vote,Polymarket US,1,13,3,0,16,81.25,150,208
+Polymarket US,Winner,T2H,B,Overall five-model vote,Polymarket US,2,11,5,0,16,68.75,150,208
+Polymarket US,Winner,T2H,B,Overall five-model vote,Polymarket US,3,10,6,0,16,62.5,150,208
+Polymarket US,Winner,T2H,B,Overall five-model vote,Polymarket US,4,10,6,0,16,62.5,150,208
+Polymarket US,Winner,T2H,B,Overall five-model vote,Polymarket US,5,10,4,1,14,71.43,150,208
+Polymarket US,Winner,T2H,B,Overall five-model vote,Polymarket US,6,9,5,0,14,64.29,150,208
+Polymarket US,Winner,T2H,B,Overall five-model vote,Polymarket US,7,9,5,0,14,64.29,150,208
+Polymarket US,Winner,T2H,B,Overall five-model vote,Polymarket US,8,12,2,0,14,85.71,150,208
+Polymarket US,Winner,T2H,B,Overall five-model vote,Polymarket US,9,14,1,0,15,93.33,150,208
+Polymarket US,Winner,T2H,B,Overall five-model vote,Polymarket US,10,10,4,0,14,71.43,150,208
+Polymarket US,Winner,T2H,B,Overall five-model vote,Polymarket US,11,9,4,0,13,69.23,150,208
+Polymarket US,Winner,T2H,B,Overall five-model vote,Polymarket US,12,12,4,0,16,75.0,150,208
+Polymarket US,Winner,T2H,B,Overall five-model vote,Polymarket US,13,10,4,0,14,71.43,150,208
+Polymarket US,Winner,T2H,B,Overall five-model vote,Polymarket US,14,11,4,0,15,73.33,150,208
 Polymarket US,Winner,T1H,B,Kalshi vote,Kalshi,1,13,3,0,16,81.25,151,208
 Polymarket US,Winner,T1H,B,Kalshi vote,Kalshi,2,11,5,0,16,68.75,151,208
 Polymarket US,Winner,T1H,B,Kalshi vote,Kalshi,3,10,6,0,16,62.5,151,208
@@ -1189,20 +1189,20 @@ Polymarket US,Winner,T1H,B,Kalshi vote,Kalshi,11,9,4,0,13,69.23,151,208
 Polymarket US,Winner,T1H,B,Kalshi vote,Kalshi,12,11,5,0,16,68.75,151,208
 Polymarket US,Winner,T1H,B,Kalshi vote,Kalshi,13,9,5,0,14,64.29,151,208
 Polymarket US,Winner,T1H,B,Kalshi vote,Kalshi,14,11,4,0,15,73.33,151,208
-Polymarket US,Winner,T45M,A,Kalshi vote,Kalshi,1,11,5,0,16,68.75,150,208
-Polymarket US,Winner,T45M,A,Kalshi vote,Kalshi,2,12,4,0,16,75.0,150,208
-Polymarket US,Winner,T45M,A,Kalshi vote,Kalshi,3,10,6,0,16,62.5,150,208
-Polymarket US,Winner,T45M,A,Kalshi vote,Kalshi,4,11,5,0,16,68.75,150,208
-Polymarket US,Winner,T45M,A,Kalshi vote,Kalshi,5,10,4,1,14,71.43,150,208
-Polymarket US,Winner,T45M,A,Kalshi vote,Kalshi,6,9,5,0,14,64.29,150,208
-Polymarket US,Winner,T45M,A,Kalshi vote,Kalshi,7,9,5,0,14,64.29,150,208
-Polymarket US,Winner,T45M,A,Kalshi vote,Kalshi,8,11,3,0,14,78.57,150,208
-Polymarket US,Winner,T45M,A,Kalshi vote,Kalshi,9,14,1,0,15,93.33,150,208
-Polymarket US,Winner,T45M,A,Kalshi vote,Kalshi,10,11,3,0,14,78.57,150,208
-Polymarket US,Winner,T45M,A,Kalshi vote,Kalshi,11,9,4,0,13,69.23,150,208
-Polymarket US,Winner,T45M,A,Kalshi vote,Kalshi,12,12,4,0,16,75.0,150,208
-Polymarket US,Winner,T45M,A,Kalshi vote,Kalshi,13,10,4,0,14,71.43,150,208
-Polymarket US,Winner,T45M,A,Kalshi vote,Kalshi,14,11,4,0,15,73.33,150,208
+Polymarket US,Winner,T45M,B,Overall five-model vote,Polymarket US,1,13,3,0,16,81.25,151,208
+Polymarket US,Winner,T45M,B,Overall five-model vote,Polymarket US,2,12,4,0,16,75.0,151,208
+Polymarket US,Winner,T45M,B,Overall five-model vote,Polymarket US,3,9,7,0,16,56.25,151,208
+Polymarket US,Winner,T45M,B,Overall five-model vote,Polymarket US,4,12,4,0,16,75.0,151,208
+Polymarket US,Winner,T45M,B,Overall five-model vote,Polymarket US,5,10,4,1,14,71.43,151,208
+Polymarket US,Winner,T45M,B,Overall five-model vote,Polymarket US,6,7,7,0,14,50.0,151,208
+Polymarket US,Winner,T45M,B,Overall five-model vote,Polymarket US,7,9,5,0,14,64.29,151,208
+Polymarket US,Winner,T45M,B,Overall five-model vote,Polymarket US,8,12,2,0,14,85.71,151,208
+Polymarket US,Winner,T45M,B,Overall five-model vote,Polymarket US,9,14,1,0,15,93.33,151,208
+Polymarket US,Winner,T45M,B,Overall five-model vote,Polymarket US,10,10,4,0,14,71.43,151,208
+Polymarket US,Winner,T45M,B,Overall five-model vote,Polymarket US,11,10,3,0,13,76.92,151,208
+Polymarket US,Winner,T45M,B,Overall five-model vote,Polymarket US,12,12,4,0,16,75.0,151,208
+Polymarket US,Winner,T45M,B,Overall five-model vote,Polymarket US,13,10,4,0,14,71.43,151,208
+Polymarket US,Winner,T45M,B,Overall five-model vote,Polymarket US,14,11,4,0,15,73.33,151,208
 Polymarket US,Winner,T30M,B,DraftKings vote,DraftKings,1,13,3,0,16,81.25,151,208
 Polymarket US,Winner,T30M,B,DraftKings vote,DraftKings,2,12,4,0,16,75.0,151,208
 Polymarket US,Winner,T30M,B,DraftKings vote,DraftKings,3,10,6,0,16,62.5,151,208
@@ -1385,20 +1385,20 @@ Polymarket US,Spread,T5M,B,Polymarket US vote,Polymarket US,11,8,5,0,13,61.54,14
 Polymarket US,Spread,T5M,B,Polymarket US vote,Polymarket US,12,11,5,0,16,68.75,144,208
 Polymarket US,Spread,T5M,B,Polymarket US vote,Polymarket US,13,9,5,0,14,64.29,144,208
 Polymarket US,Spread,T5M,B,Polymarket US vote,Polymarket US,14,11,4,0,15,73.33,144,208
-Polymarket US,Total,T2D,A,FanDuel five-model vote,Polymarket US,1,10,6,0,16,62.5,131,208
-Polymarket US,Total,T2D,A,FanDuel five-model vote,Polymarket US,2,10,6,0,16,62.5,131,208
-Polymarket US,Total,T2D,A,FanDuel five-model vote,Polymarket US,3,9,7,0,16,56.25,131,208
-Polymarket US,Total,T2D,A,FanDuel five-model vote,Polymarket US,4,9,7,0,16,56.25,131,208
-Polymarket US,Total,T2D,A,FanDuel five-model vote,Polymarket US,5,7,8,0,15,46.67,131,208
-Polymarket US,Total,T2D,A,FanDuel five-model vote,Polymarket US,6,9,5,0,14,64.29,131,208
-Polymarket US,Total,T2D,A,FanDuel five-model vote,Polymarket US,7,4,10,0,14,28.57,131,208
-Polymarket US,Total,T2D,A,FanDuel five-model vote,Polymarket US,8,9,5,0,14,64.29,131,208
-Polymarket US,Total,T2D,A,FanDuel five-model vote,Polymarket US,9,11,4,0,15,73.33,131,208
-Polymarket US,Total,T2D,A,FanDuel five-model vote,Polymarket US,10,8,6,0,14,57.14,131,208
-Polymarket US,Total,T2D,A,FanDuel five-model vote,Polymarket US,11,11,2,0,13,84.62,131,208
-Polymarket US,Total,T2D,A,FanDuel five-model vote,Polymarket US,12,14,2,0,16,87.5,131,208
-Polymarket US,Total,T2D,A,FanDuel five-model vote,Polymarket US,13,10,4,0,14,71.43,131,208
-Polymarket US,Total,T2D,A,FanDuel five-model vote,Polymarket US,14,10,5,0,15,66.67,131,208
+Polymarket US,Total,T2D,B,Overall five-model vote,Polymarket US,1,12,4,0,16,75.0,135,208
+Polymarket US,Total,T2D,B,Overall five-model vote,Polymarket US,2,9,7,0,16,56.25,135,208
+Polymarket US,Total,T2D,B,Overall five-model vote,Polymarket US,3,12,4,0,16,75.0,135,208
+Polymarket US,Total,T2D,B,Overall five-model vote,Polymarket US,4,8,8,0,16,50.0,135,208
+Polymarket US,Total,T2D,B,Overall five-model vote,Polymarket US,5,10,5,0,15,66.67,135,208
+Polymarket US,Total,T2D,B,Overall five-model vote,Polymarket US,6,9,5,0,14,64.29,135,208
+Polymarket US,Total,T2D,B,Overall five-model vote,Polymarket US,7,4,10,0,14,28.57,135,208
+Polymarket US,Total,T2D,B,Overall five-model vote,Polymarket US,8,9,5,0,14,64.29,135,208
+Polymarket US,Total,T2D,B,Overall five-model vote,Polymarket US,9,13,2,0,15,86.67,135,208
+Polymarket US,Total,T2D,B,Overall five-model vote,Polymarket US,10,10,4,0,14,71.43,135,208
+Polymarket US,Total,T2D,B,Overall five-model vote,Polymarket US,11,9,4,0,13,69.23,135,208
+Polymarket US,Total,T2D,B,Overall five-model vote,Polymarket US,12,13,3,0,16,81.25,135,208
+Polymarket US,Total,T2D,B,Overall five-model vote,Polymarket US,13,9,5,0,14,64.29,135,208
+Polymarket US,Total,T2D,B,Overall five-model vote,Polymarket US,14,8,7,0,15,53.33,135,208
 Polymarket US,Total,T1D,A,Overall five-model vote,Polymarket US,1,10,6,0,16,62.5,136,208
 Polymarket US,Total,T1D,A,Overall five-model vote,Polymarket US,2,7,9,0,16,43.75,136,208
 Polymarket US,Total,T1D,A,Overall five-model vote,Polymarket US,3,7,9,0,16,43.75,136,208
