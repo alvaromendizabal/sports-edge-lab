@@ -48,17 +48,23 @@ This separate comparison used the last two completed study rosters. At each venu
 
 The Track B vote on totals led the price rule by 4.25 percentage points. Leaving out any one of the eight scoring weeks kept that difference between +2.37 and +5.64 points. The Track B spread vote trailed the price rule by 2.29 points. The selected families and their historical eligibility were studied after outcomes were known. These comparisons use an exposed season and offer no independent estimate of future performance. The public replay votes and the archived All-Pro Panel follow different selection rules.
 
+## Does stronger agreement help?
+
+In a separate test, the five-family vote made the pick when at least four members agreed. When the vote split three to two, we used the price rule. The Track B total record rose from 54.35% to 55.29%, beating the price rule in seven of eight weeks. Spreads went from 50.00% to 50.14%, still below the price rule at 52.29%. We tested 30 paired differences by reversing each week together across all settings. None cleared 5% after adjustment. The desk continues to show the replay leaders. Agreement measures how the members voted and does not give the probability of a win.
+
 ## December 17 evening update
 
 The new registration had no repeats among 272,606 completed pairs. The two tracks completed 20,934 of 20,934 additional designs apiece, with 0 excluded from paired scoring. The paired inventory now contains 293,540 distinct designs. The [family coverage](Coverage.csv) report shows 5,352 designs still unpaired in the recovered inventory. The two track rows for a family refer to the same gap. Count it once. The older pooled and game-weighted designs remain separate from the two single-book tracks. The available archive cannot establish full early coverage.
 
-Compared with the previous edition, 0 spread settings, 2 total settings and 6 winner settings improved. No record declined. Track B leads 31 spread settings and 21 total settings. Of the 36 settings in each market, 13 reached 140 for spreads and 3 for totals. The counts at 146 were 2 and 0, respectively.
+In the last full training comparison, 0 spread settings, 2 total settings and 6 winner settings improved. No record declined. Track B leads 31 spread settings and 21 total settings. Of the 36 settings in each market, 13 reached 140 for spreads and 3 for totals. The counts at 146 were 2 and 0, respectively.
 
 The study registered 16 profiles across 33 model families. It compared feature selection, projected possessions, discrete football scores, errors from prior seasons, price movement, opponent histories and weather. The weather tests required historical inputs unavailable for the weekly picks.
 
 For Track B, we averaged the change in correct picks per 208 across both training books and both exchange replays, holding other design choices fixed within each comparison. For spreads, the highest average change came from wind and rain in the historical tests (+0.68) and the lowest from drive context and football controls in the weekly tests (-2.75). For totals, the highest average change came from wind and rain in the historical tests (+1.28) and the lowest from drive context and football controls in the historical tests (-2.53). Each comparison measures the change from its own preceding feature set. They reuse the same games, so a benefit here may not persist. In a sensitivity check that kept each week together and adjusted for all 56 tests across the two tracks, none of the differences crossed the 5% threshold.
 
-We used the 7:03 p.m. Pacific snapshot of 180 offers for 15 upcoming games and retained all 132 previously elapsed quotes, including SF–LAC. The new model selection uses those same terms. QuoteUTC gives the offer time, PredictionUTC the calculation time and RankedUTC the comparison time. A call calculated after its deadline is retrospective. A pre-deadline calculation can still be a preview. The ranking used the 208 finals available at capture. SF–LAC was in progress at that cutoff and contributed no result. Scheduled later weeks stay pending until supported.
+At 7:30 p.m. Pacific we checked 180 offers for 15 upcoming games and retained all 132 previously elapsed quotes, including SF–LAC. Four prices changed. We recalculated 1,596 previews from saved models. No lines or featured sides changed. Three vote counts changed on Jacksonville–Houston totals at Kalshi.
+
+QuoteUTC gives the offer time, PredictionUTC the calculation time and RankedUTC the comparison time. A call calculated after its deadline is retrospective. A pre-deadline calculation can still be a preview. The ranking used the 208 finals available at capture. SF–LAC was in progress at that cutoff and contributed no result. Scheduled later weeks stay pending until supported.
 
 ## Team themes
 
