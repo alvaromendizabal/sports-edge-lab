@@ -15,9 +15,11 @@ The table shows the best eligible number correct on all 208 finals, with every t
 | Venue | Spread | Total |
 | --- | --- | --- |
 | Kalshi | 144/208 at T−1d, B (120) | 140/208 at T−45m, B (109) |
-| Polymarket US | 149/208 at T−10m, A (120) | 137/208 at T−5m, B (103) |
-| DraftKings | 137/208 at T−1h, B (105)<br>137/208 at T−45m, B (101) | 135/208 at T−1h, B (103) |
-| FanDuel | 140/208 at T−15m, B (111) | 134/208 at T−2d, B (105)<br>134/208 at T−5m, B (113) |
+| Polymarket US | 149/208 at T−10m, A (120) | 139/208 at T−1h, B (108) |
+| DraftKings | 137/208 at T−1h, B (105)<br>137/208 at T−45m, B (101) | 136/208 at T−1h, B (103) |
+| FanDuel | 140/208 at T−15m, B (111) | 136/208 at T−2d, A (105)<br>136/208 at T−1h, B (105) |
+
+## Previously featured groups
 
 The [ten-minute Polymarket US spread](https://nfl.janusforecast.com/#tab=desk&source=polymarket_us&cutoff=T10M&hrank=0&lineup=joint&game=2026_15_SEA_PHI&market=spread&week=REG-15&basis=causal) scored 149/208 using five FanDuel-trained models. With the same members at the same deadline, Kalshi scored 138, FanDuel 123 and DraftKings 114. The five also scored 173/285 on the 2025 Kalshi comparison against 169 for the price control. A separate 15-minute vote selected on Kalshi scored 146/208 on Polymarket US.
 
@@ -29,15 +31,17 @@ Track A fits 2020–24 and validates on 2025. Track B fits 2020–25 and validat
 
 ## How did earlier choices do the next week?
 
-We used only previous weeks to choose one eligible individual from either training window for each venue and cutoff. We repeated the choice each week from Week 7 through Week 14. Over those 115 games, spreads averaged 53.2% against 52.3% for the price rule. Totals averaged 50.8% against 50.1% for the price rule. These are averages over 36 overlapping settings. The experiment used an already studied season and a retrospectively available roster. It does not establish the future accuracy of the featured votes.
+We used only previous weeks to choose one eligible individual from either training window for each venue and cutoff. We repeated the choice each week from Week 7 through Week 14. Over those 115 games, spreads averaged 53.1% against 52.3% for the price rule. Totals averaged 50.8% against 50.1% for the price rule. These are averages over 36 overlapping settings. The exercise used an already studied season and a retrospectively available roster. It does not establish the future accuracy of the featured votes.
 
-## December 17 update
+## December 17 evening update
 
-Both tracks completed 98,964 matched configurations apiece. Of these, 86,814 filled gaps in the older registry, 8,856 were new challengers, and 3,294 repeated controls. 51,357 historical designs still lack a completed pair in the recovered registry. The early inventory itself may be incomplete. [Family coverage](Coverage.csv) lists the same historical gap for each track. Count it once. The oldest remaining comparison in the recovered queue is a two-day DraftKings winner using Huber regression. It belongs to a group of longer computations deferred to keep the study within its time limit.
+The new registration had no repeats among 152,514 completed pairs. Both tracks completed 67,318 of 67,318 additional configurations apiece. Of these, 41,488 filled older gaps and 25,830 were new challengers. The [family coverage](Coverage.csv) report shows 9,869 designs still unpaired in the recovered inventory. The two track rows for a family refer to the same gap. Count it once. The earliest remaining comparison in the recovered order is a two-day DraftKings winner using Ridge regression. It requires an older feature path. The available archive cannot establish full early coverage.
 
-Compared with the previous edition, 27 spread settings, 28 total settings and 22 winner settings improved. No record declined. Track B leads 31 spread and 21 total settings. Of the 36 settings per market, 11 spread settings and 1 total settings reached 140. The counts at 146 were 2 and 0, respectively.
+Compared with the previous edition, 3 spread settings, 12 total settings and 19 winner settings improved. No record declined. Track B leads 31 spread settings and 18 total settings. Out of 36 per market, 12 spread settings and 1 total settings reached 140. The counts at 146 were 2 and 0, respectively.
 
-The 4:46 p.m. Pacific capture checked 16 matchups and 192 offers. The 1,728 Week 15 calls include earlier terms preserved when their deadlines passed. QuoteUTC gives the offer time, PredictionUTC the calculation time and RankedUTC the comparison time. An earlier quote can have a later calculation. A pre-deadline comparison can still be a preview. Later selections cannot earn advance credit for an earlier game. The ranking input timestamp was 5:11 p.m. Pacific. The corrected comparison of five-model votes on their own venues was published after the scheduled SF–LAC kickoff. Scheduled later weeks remain pending until supported.
+For the longer training window, the weather interactions added an average 2.05 correct totals calls per 208 across matched exchange comparisons. The new pace features reduced the spread score in that window. These exploratory comparisons share games.
+
+The 5:24 p.m. Pacific refresh checked 180 offers for 15 upcoming games. It retained all 132 previously elapsed rows including SF–LAC. QuoteUTC gives the offer time, PredictionUTC the calculation time and RankedUTC the comparison time. A call calculated after its deadline is retrospective. A pre-deadline calculation can still be a preview. The ranking used the 208 previously completed games. An in-progress game supplies no outcome. Scheduled later weeks stay pending until supported.
 
 ## Team themes
 
