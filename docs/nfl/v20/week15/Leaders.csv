@@ -10,11 +10,11 @@ draftkings,spread,T45M,fixed-vote,DraftKings vote,B,137,208,202,101,0
 draftkings,spread,T5M,fixed-vote,DraftKings vote,B,133,208,201,103,0
 draftkings,total,T10M,native-vote,5-model vote,A,130,208,208,107,0
 draftkings,total,T15M,track-vote,Top five vote,A,132,208,208,105,0
-draftkings,total,T1D,track-vote,Top five vote,B,134,208,208,108,0
-draftkings,total,T1H,transfer-vote,Lineup 94 · Polymarket US vote,B,136,208,208,103,0
-draftkings,total,T2D,track-vote,Top five vote,B,129,208,208,106,0
-draftkings,total,T2H,track-vote,Top five vote,A,133,208,208,98,0
-draftkings,total,T30M,transfer-vote,Lineup 43 · Kalshi vote,B,129,208,208,114,0
+draftkings,total,T1D,fixed-vote,DraftKings vote,B,135,208,208,108,0
+draftkings,total,T1H,track-vote,Top five vote,B,145,208,208,103,0
+draftkings,total,T2D,transfer-vote,FanDuel vote,B,130,208,208,106,0
+draftkings,total,T2H,transfer-vote,Lineup 119 · Polymarket US vote,B,136,208,208,98,0
+draftkings,total,T30M,transfer-vote,Lineup 109 · Kalshi vote,A,130,208,208,114,0
 draftkings,total,T45M,fixed-vote,DraftKings vote,B,131,208,208,112,0
 draftkings,total,T5M,fixed-vote,DraftKings vote,B,135,208,208,107,0
 draftkings,winner,T10M,transfer-vote,Lineup 74 · Kalshi vote,B,151,208,207,138,0
@@ -22,27 +22,27 @@ draftkings,winner,T15M,transfer-vote,Lineup 80 · Kalshi vote,B,151,208,207,139,
 draftkings,winner,T1D,transfer-member,FanDuel #1 · KNeighborsRegressor,A,150,208,207,139,0
 draftkings,winner,T1H,transfer-vote,Kalshi vote,B,151,208,207,138,0
 draftkings,winner,T2D,transfer-member,FanDuel #2 · RANSACRegressor,B,150,208,207,139,0
-draftkings,winner,T2H,individual,QuadraticDiscriminantAnalysis,B,148,208,207,137,0
+draftkings,winner,T2H,transfer-vote,FanDuel vote,B,149,208,207,137,0
 draftkings,winner,T30M,transfer-vote,Lineup 78 · FanDuel vote,B,153,208,207,138,0
 draftkings,winner,T45M,fixed-vote,DraftKings vote,B,151,208,207,139,0
 draftkings,winner,T5M,transfer-vote,FanDuel vote,B,150,208,207,139,0
 fanduel,spread,T10M,fixed-vote,FanDuel vote,B,138,208,205,109,0
 fanduel,spread,T15M,track-vote,Top five vote,B,140,208,205,111,0
 fanduel,spread,T1D,fixed-vote,FanDuel vote,B,136,208,206,104,0
-fanduel,spread,T1H,fixed-vote,Lineup 28 · FanDuel vote,B,133,208,204,102,0
+fanduel,spread,T1H,fixed-vote,FanDuel vote,B,142,208,204,102,0
 fanduel,spread,T2D,fixed-vote,FanDuel vote,B,134,208,206,103,0
 fanduel,spread,T2H,track-vote,Top five vote,B,136,208,204,100,0
 fanduel,spread,T30M,track-vote,Top five vote,B,138,208,205,111,0
 fanduel,spread,T45M,fixed-vote,FanDuel vote,B,136,208,205,108,0
 fanduel,spread,T5M,transfer-vote,DraftKings vote,A,138,208,205,106,0
 fanduel,total,T10M,fixed-vote,FanDuel vote,B,134,208,208,107,0
-fanduel,total,T15M,native-vote,5-model vote,A,130,208,208,109,0
+fanduel,total,T15M,transfer-vote,Lineup 116 · Polymarket US vote,B,132,208,208,109,0
 fanduel,total,T1D,fixed-vote,Lineup 28 · FanDuel vote,A,133,208,208,109,0
 fanduel,total,T1H,transfer-vote,Lineup 94 · Polymarket US vote,B,136,208,208,105,0
 fanduel,total,T2D,track-vote,Top five vote,A,136,208,208,105,0
-fanduel,total,T2H,native-vote,5-model vote,A,132,208,208,100,0
-fanduel,total,T30M,transfer-vote,DraftKings vote,B,130,208,208,104,0
-fanduel,total,T45M,transfer-vote,DraftKings vote,A,131,208,208,101,0
+fanduel,total,T2H,transfer-vote,Lineup 119 · Polymarket US vote,B,133,208,208,100,0
+fanduel,total,T30M,transfer-vote,Lineup 109 · Kalshi vote,A,135,208,208,104,0
+fanduel,total,T45M,fixed-vote,FanDuel vote,B,135,208,208,101,0
 fanduel,total,T5M,transfer-vote,Lineup 66 · Polymarket US vote,B,134,208,208,113,0
 fanduel,winner,T10M,track-vote,Top five vote,B,150,208,207,137,0
 fanduel,winner,T15M,transfer-vote,Lineup 80 · Kalshi vote,B,150,208,207,138,0
@@ -52,7 +52,7 @@ fanduel,winner,T2D,track-vote,Top five vote,B,151,208,207,140,0
 fanduel,winner,T2H,transfer-vote,Lineup 26 · Polymarket US vote,A,150,208,207,139,0
 fanduel,winner,T30M,track-vote,Top five vote,B,152,208,207,138,0
 fanduel,winner,T45M,track-vote,Top five vote,B,151,208,207,137,0
-fanduel,winner,T5M,individual,PoissonRegressor,B,150,208,207,138,0
+fanduel,winner,T5M,transfer-vote,Lineup 96 · DraftKings vote,B,151,208,207,138,0
 kalshi,spread,T10M,fixed-vote,Lineup 45 · Kalshi vote,B,143,208,208,104,0
 kalshi,spread,T15M,track-vote,Top five vote,B,141,208,208,104,0
 kalshi,spread,T1D,transfer-vote,FanDuel vote,B,144,208,208,120,0
@@ -64,15 +64,15 @@ kalshi,spread,T45M,track-vote,DraftKings vote,B,139,208,208,115,0
 kalshi,spread,T5M,native-vote,5-model vote,A,139,208,208,116,0
 kalshi,total,T10M,fixed-vote,Kalshi vote,A,136,208,208,102,0
 kalshi,total,T15M,track-vote,FanDuel vote,A,137,208,208,110,0
-kalshi,total,T1D,fixed-vote,Kalshi vote,A,132,208,208,107,0
+kalshi,total,T1D,track-vote,DraftKings vote,A,135,208,208,107,0
 kalshi,total,T1H,track-vote,FanDuel vote,B,134,208,208,112,0
-kalshi,total,T2D,native-vote,5-model vote,A,132,208,208,116,0
+kalshi,total,T2D,fixed-vote,Kalshi vote,B,135,208,208,116,0
 kalshi,total,T2H,fixed-vote,Lineup 44 · Kalshi vote,A,135,208,208,113,0
-kalshi,total,T30M,track-vote,Top five vote,B,133,208,208,98,0
+kalshi,total,T30M,fixed-vote,Lineup 77 · Kalshi vote,A,136,208,208,98,0
 kalshi,total,T45M,fixed-vote,Kalshi vote,B,140,208,208,109,0
-kalshi,total,T5M,fixed-vote,Lineup 64 · Kalshi vote,A,136,208,208,106,0
+kalshi,total,T5M,track-vote,DraftKings vote,A,137,208,208,106,0
 kalshi,winner,T10M,track-vote,Top five vote,B,151,208,207,140,0
-kalshi,winner,T15M,track-vote,DraftKings vote,B,151,208,207,140,0
+kalshi,winner,T15M,transfer-vote,Lineup 105 · Polymarket US vote,B,152,208,207,140,0
 kalshi,winner,T1D,individual,KNeighborsRegressor,A,149,208,207,139,0
 kalshi,winner,T1H,fixed-vote,Lineup 27 · Kalshi vote,B,151,208,207,138,0
 kalshi,winner,T2D,individual,RANSACRegressor,B,150,208,207,140,0
@@ -89,18 +89,18 @@ polymarket_us,spread,T2H,native-vote,5-model vote,A,143,208,208,119,0
 polymarket_us,spread,T30M,individual,ARDRegression,B,142,208,208,118,0
 polymarket_us,spread,T45M,track-vote,Top five vote,B,141,208,208,116,0
 polymarket_us,spread,T5M,fixed-vote,Lineup 48 · Polymarket US vote,B,144,208,208,121,0
-polymarket_us,total,T10M,track-vote,Top five vote,B,136,208,208,108,0
-polymarket_us,total,T15M,track-vote,Top five vote,A,137,208,208,110,0
+polymarket_us,total,T10M,track-vote,DraftKings vote,A,142,208,208,108,0
+polymarket_us,total,T15M,track-vote,Top five vote,A,139,208,208,110,0
 polymarket_us,total,T1D,track-vote,Top five vote,A,136,208,208,111,0
 polymarket_us,total,T1H,track-vote,Top five vote,B,139,208,208,108,0
 polymarket_us,total,T2D,track-vote,FanDuel vote,A,131,208,208,104,0
-polymarket_us,total,T2H,track-vote,FanDuel vote,A,133,208,208,115,0
-polymarket_us,total,T30M,track-vote,DraftKings vote,B,134,208,208,108,0
-polymarket_us,total,T45M,transfer-vote,DraftKings vote,B,133,208,208,111,0
-polymarket_us,total,T5M,fixed-vote,Lineup 49 · Polymarket US vote,B,137,208,208,103,0
+polymarket_us,total,T2H,track-vote,Top five vote,B,135,208,208,115,0
+polymarket_us,total,T30M,track-vote,DraftKings vote,B,135,208,208,108,0
+polymarket_us,total,T45M,track-vote,Top five vote,B,137,208,208,111,0
+polymarket_us,total,T5M,track-vote,Top five vote,B,138,208,208,103,0
 polymarket_us,winner,T10M,transfer-vote,Lineup 73 · Kalshi vote,A,151,208,207,139,0
 polymarket_us,winner,T15M,track-vote,FanDuel vote,B,151,208,207,139,0
-polymarket_us,winner,T1D,individual,KNeighborsRegressor,A,150,208,207,139,0
+polymarket_us,winner,T1D,individual,KNeighborsRegressor,B,151,208,207,139,0
 polymarket_us,winner,T1H,transfer-vote,Kalshi vote,B,151,208,207,138,0
 polymarket_us,winner,T2D,individual,RANSACRegressor,B,151,208,207,140,0
 polymarket_us,winner,T2H,individual,ElasticNet,B,149,208,207,137,0
