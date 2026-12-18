@@ -4,9 +4,9 @@
 
 [1,728 picks](Picks.csv) · [108 leaders](Leaders.csv) · [Weekly records](Weekly.csv) · [Family coverage](Coverage.csv) · [V20 guide](../../../../protocols/v20/nfl/owner.md) · [Earlier comparisons](../../v19/week15/20261217-1514/README.md)
 
-The [Game desk](https://nfl.janusforecast.com/) opens on the nearest upcoming deadline. Select **Week 15** in the game list to open all 18 regular weeks and four postseason rounds. Select a completed week for its record and game grades. Tap either team for its earlier picks, signed lines, final scores and running record. Close the dialog to return to the same game.
+The [Game desk](https://nfl.janusforecast.com/) opens on the next scheduled game and its nearest upcoming deadline. Pick a week above the matchup to see the selected model’s wins and losses for that week. The week selector covers all 18 regular-season weeks and four postseason rounds. Pending games and byes add no losses. Select either team to open its earlier decisions with the actual picked side, signed line, final score and running record.
 
-**Spread**, **Total** and **Winner** change the offers in the game list and the matchup together. Select a time to compare every game at that same cutoff. **Models** opens shortcuts to the top spread and total for the selected game. The moon switches to black and amber-gold. The palette button opens Market white, Linen, Deep water, Dusk and team colors. Undo reverses the last selection. Reset restores Porcelain and the next game.
+**Spread**, **Total** and **Winner** update the game list and matchup together. Choose a time to compare prices at that cutoff. **Both sides** compares offers across deadlines. Choose **Best** or an individual rank to inspect the associated record. Use the header’s amber switch for black and amber-gold on this page. The palette also includes Champagne, Evergreen, Oxford, Twilight and team themes. Reset restores Porcelain and the next scheduled game.
 
 ## Results through Week 14
 
@@ -16,8 +16,24 @@ The table shows the best eligible number correct on all 208 finals, with every t
 | --- | --- | --- |
 | Kalshi | 144/208 at T−1d, B (120) | 140/208 at T−45m, B (109) |
 | Polymarket US | 149/208 at T−10m, A (120) | 142/208 at T−10m, A (108) |
-| DraftKings | 137/208 at T−1h, B (105)<br>137/208 at T−45m, B (101) | 145/208 at T−1h, B (103) |
+| DraftKings | 138/208 at T−30m, B (102) | 145/208 at T−1h, B (103) |
 | FanDuel | 142/208 at T−1h, B (102) | 136/208 at T−2d, A (105)<br>136/208 at T−1h, B (105) |
+
+## December 17 evening results
+
+We checked 30,606 additional configurations in each training window, including 25,254 new single-book designs and 5,352 older two-book designs. [Coverage by family](Coverage.csv) accounts for each window independently. All 324,146 distinct designs in the recovered registry now have a comparison across both windows. The available records cannot establish that every early experiment was recovered. The pooled and game-weighted studies have their own comparison because they draw on different sources.
+
+The new rankings improved 1 of 36 spread settings and 1 of 36 total settings. A setting is one venue at one deadline. The rankings use the same 208 completed games as before. Track A trained on 2020–24 and used 2025 for validation. Track B trained on 2020–25 and used 2026 for validation. Selecting the strongest results after looking at the season can inflate the apparent accuracy. None of these results has a verified forward grade.
+
+For each feature addition or removal we kept the rest of the design fixed. On spreads, the largest average change came from field swings in weekly tests (+0.53). The smallest came from field position in weekly tests (-3.25). On totals, the largest average change came from surface conditions in historical tests (+1.12). The smallest came from field position in weekly tests (-1.64). Changes are measured in correct calls per 208 games on Kalshi and Polymarket US, averaged across both training books in Track B. A sensitivity check grouped the games by week. After adjusting for 64 comparisons across the two tracks, 0 fell below the 5% threshold. These are exploratory comparisons on an already studied schedule.
+
+The additional training season helped more with totals. We used earlier weeks to choose the same model configuration for both tracks and compared each on the next week. Over Weeks 7–14, Track B averaged 54.06% on totals against 51.09% for A and 50.10% for the price rule. Spreads averaged 48.19% for B, 48.67% for A and 52.29% for price. These are 115 games averaged across 36 overlapping settings per market. No advantage survived adjustment for the comparisons.
+
+A separate test gave one vote to the best previous performer in each of 33 families. On totals, Track B averaged 54.23% with that rule and 53.74% with the top individual. The lead over the individual disappeared when some weeks were left out. For spreads, the same family vote reached 49.40%, below the price rule. These exercises use earlier weeks for each selection, but the available model roster was developed with knowledge of the season.
+
+The two improved records were DraftKings spreads 30 minutes before kickoff (133 to 138 correct) and Kalshi totals 15 minutes before kickoff (137 to 138 correct). At 8:17 p.m. Pacific we refreshed the exchange offers for 15 upcoming games. The Cincinnati–Carolina Kalshi total moved from 57.5 to 54.5. Repricing alone changed the one-day Chicago–Buffalo Polymarket US preview from Over to Under 56.5. The sportsbook prices retain their 7:30 p.m. Pacific capture. San Francisco at Los Angeles was awaiting a verified final when this edition was prepared.
+
+The ranking preserved earlier deadline decisions. The displayed offers and calculation times are in [Picks.csv](Picks.csv). A later calculation using an earlier offer is retrospective. Each original issue keeps its own clock and result.
 
 ## Previously featured groups
 
@@ -35,7 +51,7 @@ Track A fits 2020–24 and validates on 2025. Track B fits 2020–25 and validat
 
 We used only previous weeks to choose one eligible individual from either training window for each venue and cutoff. We repeated the choice each week from Week 7 through Week 14. Over those 115 games, spreads averaged 53.1% against 52.3% for the price rule. Totals averaged 51.2% against 50.1% for the price rule. These are averages over 36 overlapping settings. The exercise used an already studied season and a retrospectively available roster. It does not establish the future accuracy of the featured votes.
 
-## Did a vote beat one model the following week?
+## Did a vote beat one model the following week in the prior study?
 
 This separate comparison used the last two completed study rosters. At each venue and deadline we chose the highest-ranked candidate and four other model families. The same five were used for the entire week. Each had one vote. The comparison used Weeks 7–14, with 115 games at each of 36 overlapping settings per market. We checked all 1,728 selections by rebuilding them independently from weekly scores. Percentages give the mean correct over the 115 games, with pushes still in the denominator.
 
@@ -52,7 +68,7 @@ The Track B vote on totals led the price rule by 4.25 percentage points. Leaving
 
 In a separate test, the five-family vote made the pick when at least four members agreed. When the vote split three to two, we used the price rule. The Track B total record rose from 54.35% to 55.29%, beating the price rule in seven of eight weeks. Spreads went from 50.00% to 50.14%, still below the price rule at 52.29%. We tested 30 paired differences by reversing each week together across all settings. None cleared 5% after adjustment. The desk continues to show the replay leaders. Agreement measures how the members voted and does not give the probability of a win.
 
-## December 17 evening update
+## Earlier December 17 update
 
 The new registration had no repeats among 272,606 completed pairs. The two tracks completed 20,934 of 20,934 additional designs apiece, with 0 excluded from paired scoring. The paired inventory now contains 293,540 distinct designs. The [family coverage](Coverage.csv) report shows 5,352 designs still unpaired in the recovered inventory. The two track rows for a family refer to the same gap. Count it once. The older pooled and game-weighted designs remain separate from the two single-book tracks. The available archive cannot establish full early coverage.
 
