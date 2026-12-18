@@ -8,3 +8,10 @@
 - **Launch.** Verify price and grant, warm recovery, both fresh qualifications, cost and storage headroom, immutable upload and authenticated return. Report separate counts for new fits, reuse, blocked work, failures and verified forward issues.
 
 Use the [V19 acceptance checks](../v19/acceptance.md) where compatible with the [V20 NFL guide](nfl/owner.md).
+
+## Desk checks before release
+
+- Traverse all regular and postseason weeks on the same screen. Reconcile the 2026 baseline of 285 slots, including playoff placeholders, against the current dated schedule. Count each official final once and preserve later changes separately.
+- Confirm every completed game’s displayed grade and earlier-only team record against the selected contract. Check each market, venue, deadline and individual rank. Sum weekly wins, losses, pushes or ties independently. Match the correct count over all finals as well as the decisive-game percentage.
+- Test the game list and the selected matchup together. At explicit T−10 on FanDuel, for example, the list must show the matching spread or total terms when those markets are selected. Repeat on the exchanges in cents. Keep all ten choices including Auto accessible on a phone.
+- Confirm the week, team and theme dialogs can be dismissed without navigation or loss of context. Verify the saved responsive view, archived URLs, offline edition and Undo and Reset.
