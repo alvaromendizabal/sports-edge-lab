@@ -1,26 +1,26 @@
 ﻿Venue,Market,Cutoff,Track,Method,Source,Week,Wins,Losses,Pushes,Ties,Decisive,WinPct,SeasonWins,SeasonFinals,Finals,Pending,Missing,CorrectPct,MarketCorrect,MarketWinPct,MarketCorrectPct,CumulativeWins,CumulativeLosses,CumulativeExceptions,CumulativeFinals,CumulativeWinPct,CumulativeCorrectPct,CumulativeMarketCorrect,Status,Forward
-Kalshi,Spread,T2D,B,Five-model vote,Kalshi,1,11,5,0,0,16,68.750,147,209,16,0,0,68.750,6,37.500,37.500,11,5,0,16,68.750,68.750,6,Final,0
-Kalshi,Spread,T2D,B,Five-model vote,Kalshi,2,8,8,0,0,16,50.000,147,209,16,0,0,50.000,7,43.750,43.750,19,13,0,32,59.375,59.375,13,Final,0
-Kalshi,Spread,T2D,B,Five-model vote,Kalshi,3,13,3,0,0,16,81.250,147,209,16,0,0,81.250,11,68.750,68.750,32,16,0,48,66.667,66.667,24,Final,0
-Kalshi,Spread,T2D,B,Five-model vote,Kalshi,4,12,4,0,0,16,75.000,147,209,16,0,0,75.000,8,50.000,50.000,44,20,0,64,68.750,68.750,32,Final,0
-Kalshi,Spread,T2D,B,Five-model vote,Kalshi,5,11,4,0,0,15,73.333,147,209,15,0,0,73.333,13,86.667,86.667,55,24,0,79,69.620,69.620,45,Final,0
-Kalshi,Spread,T2D,B,Five-model vote,Kalshi,6,8,6,0,0,14,57.143,147,209,14,0,0,57.143,6,42.857,42.857,63,30,0,93,67.742,67.742,51,Final,0
-Kalshi,Spread,T2D,B,Five-model vote,Kalshi,7,8,6,0,0,14,57.143,147,209,14,0,0,57.143,6,42.857,42.857,71,36,0,107,66.355,66.355,57,Final,0
-Kalshi,Spread,T2D,B,Five-model vote,Kalshi,8,9,5,0,0,14,64.286,147,209,14,0,0,64.286,12,85.714,85.714,80,41,0,121,66.116,66.116,69,Final,0
-Kalshi,Spread,T2D,B,Five-model vote,Kalshi,9,11,4,0,0,15,73.333,147,209,15,0,0,73.333,8,53.333,53.333,91,45,0,136,66.912,66.912,77,Final,0
-Kalshi,Spread,T2D,B,Five-model vote,Kalshi,10,9,5,0,0,14,64.286,147,209,14,0,0,64.286,10,71.429,71.429,100,50,0,150,66.667,66.667,87,Final,0
-Kalshi,Spread,T2D,B,Five-model vote,Kalshi,11,9,4,0,0,13,69.231,147,209,13,0,0,69.231,6,46.154,46.154,109,54,0,163,66.871,66.871,93,Final,0
-Kalshi,Spread,T2D,B,Five-model vote,Kalshi,12,12,4,0,0,16,75.000,147,209,16,0,0,75.000,11,68.750,68.750,121,58,0,179,67.598,67.598,104,Final,0
-Kalshi,Spread,T2D,B,Five-model vote,Kalshi,13,14,0,0,0,14,100.000,147,209,14,0,0,100.000,9,64.286,64.286,135,58,0,193,69.948,69.948,113,Final,0
-Kalshi,Spread,T2D,B,Five-model vote,Kalshi,14,11,4,0,0,15,73.333,147,209,15,0,0,73.333,9,60.000,60.000,146,62,0,208,70.192,70.192,122,Final,0
-Kalshi,Spread,T2D,B,Five-model vote,Kalshi,15,1,0,0,0,1,100.000,147,209,1,15,0,100.000,0,0.000,0.000,147,62,0,209,70.335,70.335,122,In progress,0
-Kalshi,Spread,T2D,B,Five-model vote,Kalshi,16,0,0,0,0,0,,147,209,0,16,0,,0,,,147,62,0,209,70.335,70.335,122,Scheduled,0
-Kalshi,Spread,T2D,B,Five-model vote,Kalshi,17,0,0,0,0,0,,147,209,0,16,0,,0,,,147,62,0,209,70.335,70.335,122,Scheduled,0
-Kalshi,Spread,T2D,B,Five-model vote,Kalshi,18,0,0,0,0,0,,147,209,0,16,0,,0,,,147,62,0,209,70.335,70.335,122,Scheduled,0
-Kalshi,Spread,T2D,B,Five-model vote,Kalshi,Wild Card,0,0,0,0,0,,147,209,0,6,0,,0,,,147,62,0,209,70.335,70.335,122,Playoff slot,0
-Kalshi,Spread,T2D,B,Five-model vote,Kalshi,Divisional,0,0,0,0,0,,147,209,0,4,0,,0,,,147,62,0,209,70.335,70.335,122,Playoff slot,0
-Kalshi,Spread,T2D,B,Five-model vote,Kalshi,Conference,0,0,0,0,0,,147,209,0,2,0,,0,,,147,62,0,209,70.335,70.335,122,Playoff slot,0
-Kalshi,Spread,T2D,B,Five-model vote,Kalshi,Super Bowl,0,0,0,0,0,,147,209,0,1,0,,0,,,147,62,0,209,70.335,70.335,122,Playoff slot,0
+Kalshi,Spread,T2D,B,Five-model vote,Kalshi,1,13,3,0,0,16,81.250,151,209,16,0,0,81.250,6,37.500,37.500,13,3,0,16,81.250,81.250,6,Final,0
+Kalshi,Spread,T2D,B,Five-model vote,Kalshi,2,8,8,0,0,16,50.000,151,209,16,0,0,50.000,7,43.750,43.750,21,11,0,32,65.625,65.625,13,Final,0
+Kalshi,Spread,T2D,B,Five-model vote,Kalshi,3,14,2,0,0,16,87.500,151,209,16,0,0,87.500,11,68.750,68.750,35,13,0,48,72.917,72.917,24,Final,0
+Kalshi,Spread,T2D,B,Five-model vote,Kalshi,4,14,2,0,0,16,87.500,151,209,16,0,0,87.500,8,50.000,50.000,49,15,0,64,76.562,76.562,32,Final,0
+Kalshi,Spread,T2D,B,Five-model vote,Kalshi,5,11,4,0,0,15,73.333,151,209,15,0,0,73.333,13,86.667,86.667,60,19,0,79,75.949,75.949,45,Final,0
+Kalshi,Spread,T2D,B,Five-model vote,Kalshi,6,8,6,0,0,14,57.143,151,209,14,0,0,57.143,6,42.857,42.857,68,25,0,93,73.118,73.118,51,Final,0
+Kalshi,Spread,T2D,B,Five-model vote,Kalshi,7,10,4,0,0,14,71.429,151,209,14,0,0,71.429,6,42.857,42.857,78,29,0,107,72.897,72.897,57,Final,0
+Kalshi,Spread,T2D,B,Five-model vote,Kalshi,8,10,4,0,0,14,71.429,151,209,14,0,0,71.429,12,85.714,85.714,88,33,0,121,72.727,72.727,69,Final,0
+Kalshi,Spread,T2D,B,Five-model vote,Kalshi,9,10,5,0,0,15,66.667,151,209,15,0,0,66.667,8,53.333,53.333,98,38,0,136,72.059,72.059,77,Final,0
+Kalshi,Spread,T2D,B,Five-model vote,Kalshi,10,9,5,0,0,14,64.286,151,209,14,0,0,64.286,10,71.429,71.429,107,43,0,150,71.333,71.333,87,Final,0
+Kalshi,Spread,T2D,B,Five-model vote,Kalshi,11,9,4,0,0,13,69.231,151,209,13,0,0,69.231,6,46.154,46.154,116,47,0,163,71.166,71.166,93,Final,0
+Kalshi,Spread,T2D,B,Five-model vote,Kalshi,12,11,5,0,0,16,68.750,151,209,16,0,0,68.750,11,68.750,68.750,127,52,0,179,70.950,70.950,104,Final,0
+Kalshi,Spread,T2D,B,Five-model vote,Kalshi,13,13,1,0,0,14,92.857,151,209,14,0,0,92.857,9,64.286,64.286,140,53,0,193,72.539,72.539,113,Final,0
+Kalshi,Spread,T2D,B,Five-model vote,Kalshi,14,10,5,0,0,15,66.667,151,209,15,0,0,66.667,9,60.000,60.000,150,58,0,208,72.115,72.115,122,Final,0
+Kalshi,Spread,T2D,B,Five-model vote,Kalshi,15,1,0,0,0,1,100.000,151,209,1,15,0,100.000,0,0.000,0.000,151,58,0,209,72.249,72.249,122,In progress,0
+Kalshi,Spread,T2D,B,Five-model vote,Kalshi,16,0,0,0,0,0,,151,209,0,16,0,,0,,,151,58,0,209,72.249,72.249,122,Scheduled,0
+Kalshi,Spread,T2D,B,Five-model vote,Kalshi,17,0,0,0,0,0,,151,209,0,16,0,,0,,,151,58,0,209,72.249,72.249,122,Scheduled,0
+Kalshi,Spread,T2D,B,Five-model vote,Kalshi,18,0,0,0,0,0,,151,209,0,16,0,,0,,,151,58,0,209,72.249,72.249,122,Scheduled,0
+Kalshi,Spread,T2D,B,Five-model vote,Kalshi,Wild Card,0,0,0,0,0,,151,209,0,6,0,,0,,,151,58,0,209,72.249,72.249,122,Playoff slot,0
+Kalshi,Spread,T2D,B,Five-model vote,Kalshi,Divisional,0,0,0,0,0,,151,209,0,4,0,,0,,,151,58,0,209,72.249,72.249,122,Playoff slot,0
+Kalshi,Spread,T2D,B,Five-model vote,Kalshi,Conference,0,0,0,0,0,,151,209,0,2,0,,0,,,151,58,0,209,72.249,72.249,122,Playoff slot,0
+Kalshi,Spread,T2D,B,Five-model vote,Kalshi,Super Bowl,0,0,0,0,0,,151,209,0,1,0,,0,,,151,58,0,209,72.249,72.249,122,Playoff slot,0
 Kalshi,Spread,T1D,B,FanDuel · FanDuel five-model vote,FanDuel,1,12,4,0,0,16,75.000,144,209,16,0,0,75.000,7,43.750,43.750,12,4,0,16,75.000,75.000,7,Final,0
 Kalshi,Spread,T1D,B,FanDuel · FanDuel five-model vote,FanDuel,2,9,7,0,0,16,56.250,144,209,16,0,0,56.250,6,37.500,37.500,21,11,0,32,65.625,65.625,13,Final,0
 Kalshi,Spread,T1D,B,FanDuel · FanDuel five-model vote,FanDuel,3,11,5,0,0,16,68.750,144,209,16,0,0,68.750,9,56.250,56.250,32,16,0,48,66.667,66.667,22,Final,0
@@ -109,28 +109,28 @@ Kalshi,Spread,T45M,A,DraftKings five-model vote,Kalshi,Wild Card,0,0,0,0,0,,144,
 Kalshi,Spread,T45M,A,DraftKings five-model vote,Kalshi,Divisional,0,0,0,0,0,,144,209,0,4,0,,0,,,144,65,0,209,68.900,68.900,116,Playoff slot,0
 Kalshi,Spread,T45M,A,DraftKings five-model vote,Kalshi,Conference,0,0,0,0,0,,144,209,0,2,0,,0,,,144,65,0,209,68.900,68.900,116,Playoff slot,0
 Kalshi,Spread,T45M,A,DraftKings five-model vote,Kalshi,Super Bowl,0,0,0,0,0,,144,209,0,1,0,,0,,,144,65,0,209,68.900,68.900,116,Playoff slot,0
-Kalshi,Spread,T30M,B,Five-model vote,Kalshi,1,11,5,0,0,16,68.750,140,209,16,0,0,68.750,9,56.250,56.250,11,5,0,16,68.750,68.750,9,Final,0
-Kalshi,Spread,T30M,B,Five-model vote,Kalshi,2,10,6,0,0,16,62.500,140,209,16,0,0,62.500,8,50.000,50.000,21,11,0,32,65.625,65.625,17,Final,0
-Kalshi,Spread,T30M,B,Five-model vote,Kalshi,3,13,3,0,0,16,81.250,140,209,16,0,0,81.250,12,75.000,75.000,34,14,0,48,70.833,70.833,29,Final,0
-Kalshi,Spread,T30M,B,Five-model vote,Kalshi,4,13,3,0,0,16,81.250,140,209,16,0,0,81.250,9,56.250,56.250,47,17,0,64,73.438,73.438,38,Final,0
-Kalshi,Spread,T30M,B,Five-model vote,Kalshi,5,10,5,0,0,15,66.667,140,209,15,0,0,66.667,11,73.333,73.333,57,22,0,79,72.152,72.152,49,Final,0
-Kalshi,Spread,T30M,B,Five-model vote,Kalshi,6,9,5,0,0,14,64.286,140,209,14,0,0,64.286,6,42.857,42.857,66,27,0,93,70.968,70.968,55,Final,0
-Kalshi,Spread,T30M,B,Five-model vote,Kalshi,7,10,4,0,0,14,71.429,140,209,14,0,0,71.429,6,42.857,42.857,76,31,0,107,71.028,71.028,61,Final,0
-Kalshi,Spread,T30M,B,Five-model vote,Kalshi,8,11,3,0,0,14,78.571,140,209,14,0,0,78.571,8,57.143,57.143,87,34,0,121,71.901,71.901,69,Final,0
-Kalshi,Spread,T30M,B,Five-model vote,Kalshi,9,8,7,0,0,15,53.333,140,209,15,0,0,53.333,6,40.000,40.000,95,41,0,136,69.853,69.853,75,Final,0
-Kalshi,Spread,T30M,B,Five-model vote,Kalshi,10,10,4,0,0,14,71.429,140,209,14,0,0,71.429,8,57.143,57.143,105,45,0,150,70.000,70.000,83,Final,0
-Kalshi,Spread,T30M,B,Five-model vote,Kalshi,11,9,4,0,0,13,69.231,140,209,13,0,0,69.231,9,69.231,69.231,114,49,0,163,69.939,69.939,92,Final,0
-Kalshi,Spread,T30M,B,Five-model vote,Kalshi,12,10,6,0,0,16,62.500,140,209,16,0,0,62.500,10,62.500,62.500,124,55,0,179,69.274,69.274,102,Final,0
-Kalshi,Spread,T30M,B,Five-model vote,Kalshi,13,8,6,0,0,14,57.143,140,209,14,0,0,57.143,9,64.286,64.286,132,61,0,193,68.394,68.394,111,Final,0
-Kalshi,Spread,T30M,B,Five-model vote,Kalshi,14,8,7,0,0,15,53.333,140,209,15,0,0,53.333,6,40.000,40.000,140,68,0,208,67.308,67.308,117,Final,0
-Kalshi,Spread,T30M,B,Five-model vote,Kalshi,15,0,1,0,0,1,0.000,140,209,1,15,0,0.000,1,100.000,100.000,140,69,0,209,66.986,66.986,118,In progress,0
-Kalshi,Spread,T30M,B,Five-model vote,Kalshi,16,0,0,0,0,0,,140,209,0,16,0,,0,,,140,69,0,209,66.986,66.986,118,Scheduled,0
-Kalshi,Spread,T30M,B,Five-model vote,Kalshi,17,0,0,0,0,0,,140,209,0,16,0,,0,,,140,69,0,209,66.986,66.986,118,Scheduled,0
-Kalshi,Spread,T30M,B,Five-model vote,Kalshi,18,0,0,0,0,0,,140,209,0,16,0,,0,,,140,69,0,209,66.986,66.986,118,Scheduled,0
-Kalshi,Spread,T30M,B,Five-model vote,Kalshi,Wild Card,0,0,0,0,0,,140,209,0,6,0,,0,,,140,69,0,209,66.986,66.986,118,Playoff slot,0
-Kalshi,Spread,T30M,B,Five-model vote,Kalshi,Divisional,0,0,0,0,0,,140,209,0,4,0,,0,,,140,69,0,209,66.986,66.986,118,Playoff slot,0
-Kalshi,Spread,T30M,B,Five-model vote,Kalshi,Conference,0,0,0,0,0,,140,209,0,2,0,,0,,,140,69,0,209,66.986,66.986,118,Playoff slot,0
-Kalshi,Spread,T30M,B,Five-model vote,Kalshi,Super Bowl,0,0,0,0,0,,140,209,0,1,0,,0,,,140,69,0,209,66.986,66.986,118,Playoff slot,0
+Kalshi,Spread,T30M,B,DraftKings five-model vote,Kalshi,1,12,4,0,0,16,75.000,142,209,16,0,0,75.000,9,56.250,56.250,12,4,0,16,75.000,75.000,9,Final,0
+Kalshi,Spread,T30M,B,DraftKings five-model vote,Kalshi,2,12,4,0,0,16,75.000,142,209,16,0,0,75.000,8,50.000,50.000,24,8,0,32,75.000,75.000,17,Final,0
+Kalshi,Spread,T30M,B,DraftKings five-model vote,Kalshi,3,14,2,0,0,16,87.500,142,209,16,0,0,87.500,12,75.000,75.000,38,10,0,48,79.167,79.167,29,Final,0
+Kalshi,Spread,T30M,B,DraftKings five-model vote,Kalshi,4,9,7,0,0,16,56.250,142,209,16,0,0,56.250,9,56.250,56.250,47,17,0,64,73.438,73.438,38,Final,0
+Kalshi,Spread,T30M,B,DraftKings five-model vote,Kalshi,5,9,6,0,0,15,60.000,142,209,15,0,0,60.000,11,73.333,73.333,56,23,0,79,70.886,70.886,49,Final,0
+Kalshi,Spread,T30M,B,DraftKings five-model vote,Kalshi,6,6,8,0,0,14,42.857,142,209,14,0,0,42.857,6,42.857,42.857,62,31,0,93,66.667,66.667,55,Final,0
+Kalshi,Spread,T30M,B,DraftKings five-model vote,Kalshi,7,11,3,0,0,14,78.571,142,209,14,0,0,78.571,6,42.857,42.857,73,34,0,107,68.224,68.224,61,Final,0
+Kalshi,Spread,T30M,B,DraftKings five-model vote,Kalshi,8,11,3,0,0,14,78.571,142,209,14,0,0,78.571,8,57.143,57.143,84,37,0,121,69.421,69.421,69,Final,0
+Kalshi,Spread,T30M,B,DraftKings five-model vote,Kalshi,9,8,7,0,0,15,53.333,142,209,15,0,0,53.333,6,40.000,40.000,92,44,0,136,67.647,67.647,75,Final,0
+Kalshi,Spread,T30M,B,DraftKings five-model vote,Kalshi,10,9,5,0,0,14,64.286,142,209,14,0,0,64.286,8,57.143,57.143,101,49,0,150,67.333,67.333,83,Final,0
+Kalshi,Spread,T30M,B,DraftKings five-model vote,Kalshi,11,9,4,0,0,13,69.231,142,209,13,0,0,69.231,9,69.231,69.231,110,53,0,163,67.485,67.485,92,Final,0
+Kalshi,Spread,T30M,B,DraftKings five-model vote,Kalshi,12,11,5,0,0,16,68.750,142,209,16,0,0,68.750,10,62.500,62.500,121,58,0,179,67.598,67.598,102,Final,0
+Kalshi,Spread,T30M,B,DraftKings five-model vote,Kalshi,13,11,3,0,0,14,78.571,142,209,14,0,0,78.571,9,64.286,64.286,132,61,0,193,68.394,68.394,111,Final,0
+Kalshi,Spread,T30M,B,DraftKings five-model vote,Kalshi,14,10,5,0,0,15,66.667,142,209,15,0,0,66.667,6,40.000,40.000,142,66,0,208,68.269,68.269,117,Final,0
+Kalshi,Spread,T30M,B,DraftKings five-model vote,Kalshi,15,0,1,0,0,1,0.000,142,209,1,15,0,0.000,1,100.000,100.000,142,67,0,209,67.943,67.943,118,In progress,0
+Kalshi,Spread,T30M,B,DraftKings five-model vote,Kalshi,16,0,0,0,0,0,,142,209,0,16,0,,0,,,142,67,0,209,67.943,67.943,118,Scheduled,0
+Kalshi,Spread,T30M,B,DraftKings five-model vote,Kalshi,17,0,0,0,0,0,,142,209,0,16,0,,0,,,142,67,0,209,67.943,67.943,118,Scheduled,0
+Kalshi,Spread,T30M,B,DraftKings five-model vote,Kalshi,18,0,0,0,0,0,,142,209,0,16,0,,0,,,142,67,0,209,67.943,67.943,118,Scheduled,0
+Kalshi,Spread,T30M,B,DraftKings five-model vote,Kalshi,Wild Card,0,0,0,0,0,,142,209,0,6,0,,0,,,142,67,0,209,67.943,67.943,118,Playoff slot,0
+Kalshi,Spread,T30M,B,DraftKings five-model vote,Kalshi,Divisional,0,0,0,0,0,,142,209,0,4,0,,0,,,142,67,0,209,67.943,67.943,118,Playoff slot,0
+Kalshi,Spread,T30M,B,DraftKings five-model vote,Kalshi,Conference,0,0,0,0,0,,142,209,0,2,0,,0,,,142,67,0,209,67.943,67.943,118,Playoff slot,0
+Kalshi,Spread,T30M,B,DraftKings five-model vote,Kalshi,Super Bowl,0,0,0,0,0,,142,209,0,1,0,,0,,,142,67,0,209,67.943,67.943,118,Playoff slot,0
 Kalshi,Spread,T15M,B,Five-model vote,Kalshi,1,13,3,0,0,16,81.250,144,209,16,0,0,81.250,9,56.250,56.250,13,3,0,16,81.250,81.250,9,Final,0
 Kalshi,Spread,T15M,B,Five-model vote,Kalshi,2,9,7,0,0,16,56.250,144,209,16,0,0,56.250,9,56.250,56.250,22,10,0,32,68.750,68.750,18,Final,0
 Kalshi,Spread,T15M,B,Five-model vote,Kalshi,3,10,6,0,0,16,62.500,144,209,16,0,0,62.500,9,56.250,56.250,32,16,0,48,66.667,66.667,27,Final,0
@@ -175,28 +175,28 @@ Kalshi,Spread,T10M,B,FanDuel five-model vote,Kalshi,Wild Card,0,0,0,0,0,,144,209
 Kalshi,Spread,T10M,B,FanDuel five-model vote,Kalshi,Divisional,0,0,0,0,0,,144,209,0,4,0,,0,,,144,65,0,209,68.900,68.900,105,Playoff slot,0
 Kalshi,Spread,T10M,B,FanDuel five-model vote,Kalshi,Conference,0,0,0,0,0,,144,209,0,2,0,,0,,,144,65,0,209,68.900,68.900,105,Playoff slot,0
 Kalshi,Spread,T10M,B,FanDuel five-model vote,Kalshi,Super Bowl,0,0,0,0,0,,144,209,0,1,0,,0,,,144,65,0,209,68.900,68.900,105,Playoff slot,0
-Kalshi,Spread,T5M,A,Five-model vote,Kalshi,1,10,6,0,0,16,62.500,139,209,16,0,0,62.500,9,56.250,56.250,10,6,0,16,62.500,62.500,9,Final,0
-Kalshi,Spread,T5M,A,Five-model vote,Kalshi,2,9,7,0,0,16,56.250,139,209,16,0,0,56.250,8,50.000,50.000,19,13,0,32,59.375,59.375,17,Final,0
-Kalshi,Spread,T5M,A,Five-model vote,Kalshi,3,11,5,0,0,16,68.750,139,209,16,0,0,68.750,10,62.500,62.500,30,18,0,48,62.500,62.500,27,Final,0
-Kalshi,Spread,T5M,A,Five-model vote,Kalshi,4,11,5,0,0,16,68.750,139,209,16,0,0,68.750,8,50.000,50.000,41,23,0,64,64.062,64.062,35,Final,0
-Kalshi,Spread,T5M,A,Five-model vote,Kalshi,5,10,5,0,0,15,66.667,139,209,15,0,0,66.667,9,60.000,60.000,51,28,0,79,64.557,64.557,44,Final,0
-Kalshi,Spread,T5M,A,Five-model vote,Kalshi,6,10,4,0,0,14,71.429,139,209,14,0,0,71.429,9,64.286,64.286,61,32,0,93,65.591,65.591,53,Final,0
-Kalshi,Spread,T5M,A,Five-model vote,Kalshi,7,8,6,0,0,14,57.143,139,209,14,0,0,57.143,8,57.143,57.143,69,38,0,107,64.486,64.486,61,Final,0
-Kalshi,Spread,T5M,A,Five-model vote,Kalshi,8,10,4,0,0,14,71.429,139,209,14,0,0,71.429,9,64.286,64.286,79,42,0,121,65.289,65.289,70,Final,0
-Kalshi,Spread,T5M,A,Five-model vote,Kalshi,9,10,5,0,0,15,66.667,139,209,15,0,0,66.667,8,53.333,53.333,89,47,0,136,65.441,65.441,78,Final,0
-Kalshi,Spread,T5M,A,Five-model vote,Kalshi,10,10,4,0,0,14,71.429,139,209,14,0,0,71.429,7,50.000,50.000,99,51,0,150,66.000,66.000,85,Final,0
-Kalshi,Spread,T5M,A,Five-model vote,Kalshi,11,8,5,0,0,13,61.538,139,209,13,0,0,61.538,8,61.538,61.538,107,56,0,163,65.644,65.644,93,Final,0
-Kalshi,Spread,T5M,A,Five-model vote,Kalshi,12,9,7,0,0,16,56.250,139,209,16,0,0,56.250,11,68.750,68.750,116,63,0,179,64.804,64.804,104,Final,0
-Kalshi,Spread,T5M,A,Five-model vote,Kalshi,13,11,3,0,0,14,78.571,139,209,14,0,0,78.571,5,35.714,35.714,127,66,0,193,65.803,65.803,109,Final,0
-Kalshi,Spread,T5M,A,Five-model vote,Kalshi,14,12,3,0,0,15,80.000,139,209,15,0,0,80.000,7,46.667,46.667,139,69,0,208,66.827,66.827,116,Final,0
-Kalshi,Spread,T5M,A,Five-model vote,Kalshi,15,0,1,0,0,1,0.000,139,209,1,15,0,0.000,1,100.000,100.000,139,70,0,209,66.507,66.507,117,In progress,0
-Kalshi,Spread,T5M,A,Five-model vote,Kalshi,16,0,0,0,0,0,,139,209,0,16,0,,0,,,139,70,0,209,66.507,66.507,117,Scheduled,0
-Kalshi,Spread,T5M,A,Five-model vote,Kalshi,17,0,0,0,0,0,,139,209,0,16,0,,0,,,139,70,0,209,66.507,66.507,117,Scheduled,0
-Kalshi,Spread,T5M,A,Five-model vote,Kalshi,18,0,0,0,0,0,,139,209,0,16,0,,0,,,139,70,0,209,66.507,66.507,117,Scheduled,0
-Kalshi,Spread,T5M,A,Five-model vote,Kalshi,Wild Card,0,0,0,0,0,,139,209,0,6,0,,0,,,139,70,0,209,66.507,66.507,117,Playoff slot,0
-Kalshi,Spread,T5M,A,Five-model vote,Kalshi,Divisional,0,0,0,0,0,,139,209,0,4,0,,0,,,139,70,0,209,66.507,66.507,117,Playoff slot,0
-Kalshi,Spread,T5M,A,Five-model vote,Kalshi,Conference,0,0,0,0,0,,139,209,0,2,0,,0,,,139,70,0,209,66.507,66.507,117,Playoff slot,0
-Kalshi,Spread,T5M,A,Five-model vote,Kalshi,Super Bowl,0,0,0,0,0,,139,209,0,1,0,,0,,,139,70,0,209,66.507,66.507,117,Playoff slot,0
+Kalshi,Spread,T5M,A,FanDuel five-model vote,Kalshi,1,10,6,0,0,16,62.500,140,209,16,0,0,62.500,9,56.250,56.250,10,6,0,16,62.500,62.500,9,Final,0
+Kalshi,Spread,T5M,A,FanDuel five-model vote,Kalshi,2,11,5,0,0,16,68.750,140,209,16,0,0,68.750,8,50.000,50.000,21,11,0,32,65.625,65.625,17,Final,0
+Kalshi,Spread,T5M,A,FanDuel five-model vote,Kalshi,3,9,7,0,0,16,56.250,140,209,16,0,0,56.250,10,62.500,62.500,30,18,0,48,62.500,62.500,27,Final,0
+Kalshi,Spread,T5M,A,FanDuel five-model vote,Kalshi,4,10,6,0,0,16,62.500,140,209,16,0,0,62.500,8,50.000,50.000,40,24,0,64,62.500,62.500,35,Final,0
+Kalshi,Spread,T5M,A,FanDuel five-model vote,Kalshi,5,13,2,0,0,15,86.667,140,209,15,0,0,86.667,9,60.000,60.000,53,26,0,79,67.089,67.089,44,Final,0
+Kalshi,Spread,T5M,A,FanDuel five-model vote,Kalshi,6,10,4,0,0,14,71.429,140,209,14,0,0,71.429,9,64.286,64.286,63,30,0,93,67.742,67.742,53,Final,0
+Kalshi,Spread,T5M,A,FanDuel five-model vote,Kalshi,7,10,4,0,0,14,71.429,140,209,14,0,0,71.429,8,57.143,57.143,73,34,0,107,68.224,68.224,61,Final,0
+Kalshi,Spread,T5M,A,FanDuel five-model vote,Kalshi,8,7,7,0,0,14,50.000,140,209,14,0,0,50.000,9,64.286,64.286,80,41,0,121,66.116,66.116,70,Final,0
+Kalshi,Spread,T5M,A,FanDuel five-model vote,Kalshi,9,12,3,0,0,15,80.000,140,209,15,0,0,80.000,8,53.333,53.333,92,44,0,136,67.647,67.647,78,Final,0
+Kalshi,Spread,T5M,A,FanDuel five-model vote,Kalshi,10,9,5,0,0,14,64.286,140,209,14,0,0,64.286,7,50.000,50.000,101,49,0,150,67.333,67.333,85,Final,0
+Kalshi,Spread,T5M,A,FanDuel five-model vote,Kalshi,11,8,5,0,0,13,61.538,140,209,13,0,0,61.538,8,61.538,61.538,109,54,0,163,66.871,66.871,93,Final,0
+Kalshi,Spread,T5M,A,FanDuel five-model vote,Kalshi,12,11,5,0,0,16,68.750,140,209,16,0,0,68.750,11,68.750,68.750,120,59,0,179,67.039,67.039,104,Final,0
+Kalshi,Spread,T5M,A,FanDuel five-model vote,Kalshi,13,8,6,0,0,14,57.143,140,209,14,0,0,57.143,5,35.714,35.714,128,65,0,193,66.321,66.321,109,Final,0
+Kalshi,Spread,T5M,A,FanDuel five-model vote,Kalshi,14,11,4,0,0,15,73.333,140,209,15,0,0,73.333,7,46.667,46.667,139,69,0,208,66.827,66.827,116,Final,0
+Kalshi,Spread,T5M,A,FanDuel five-model vote,Kalshi,15,1,0,0,0,1,100.000,140,209,1,15,0,100.000,1,100.000,100.000,140,69,0,209,66.986,66.986,117,In progress,0
+Kalshi,Spread,T5M,A,FanDuel five-model vote,Kalshi,16,0,0,0,0,0,,140,209,0,16,0,,0,,,140,69,0,209,66.986,66.986,117,Scheduled,0
+Kalshi,Spread,T5M,A,FanDuel five-model vote,Kalshi,17,0,0,0,0,0,,140,209,0,16,0,,0,,,140,69,0,209,66.986,66.986,117,Scheduled,0
+Kalshi,Spread,T5M,A,FanDuel five-model vote,Kalshi,18,0,0,0,0,0,,140,209,0,16,0,,0,,,140,69,0,209,66.986,66.986,117,Scheduled,0
+Kalshi,Spread,T5M,A,FanDuel five-model vote,Kalshi,Wild Card,0,0,0,0,0,,140,209,0,6,0,,0,,,140,69,0,209,66.986,66.986,117,Playoff slot,0
+Kalshi,Spread,T5M,A,FanDuel five-model vote,Kalshi,Divisional,0,0,0,0,0,,140,209,0,4,0,,0,,,140,69,0,209,66.986,66.986,117,Playoff slot,0
+Kalshi,Spread,T5M,A,FanDuel five-model vote,Kalshi,Conference,0,0,0,0,0,,140,209,0,2,0,,0,,,140,69,0,209,66.986,66.986,117,Playoff slot,0
+Kalshi,Spread,T5M,A,FanDuel five-model vote,Kalshi,Super Bowl,0,0,0,0,0,,140,209,0,1,0,,0,,,140,69,0,209,66.986,66.986,117,Playoff slot,0
 Kalshi,Total,T2D,A,Five-model vote,Kalshi,1,11,5,0,0,16,68.750,137,209,16,0,0,68.750,10,62.500,62.500,11,5,0,16,68.750,68.750,10,Final,0
 Kalshi,Total,T2D,A,Five-model vote,Kalshi,2,10,6,0,0,16,62.500,137,209,16,0,0,62.500,7,43.750,43.750,21,11,0,32,65.625,65.625,17,Final,0
 Kalshi,Total,T2D,A,Five-model vote,Kalshi,3,12,4,0,0,16,75.000,137,209,16,0,0,75.000,11,68.750,68.750,33,15,0,48,68.750,68.750,28,Final,0
@@ -263,28 +263,28 @@ Kalshi,Total,T2H,B,FanDuel five-model vote,Kalshi,Wild Card,0,0,0,0,0,,139,209,0
 Kalshi,Total,T2H,B,FanDuel five-model vote,Kalshi,Divisional,0,0,0,0,0,,139,209,0,4,0,,0,,,139,70,0,209,66.507,66.507,114,Playoff slot,0
 Kalshi,Total,T2H,B,FanDuel five-model vote,Kalshi,Conference,0,0,0,0,0,,139,209,0,2,0,,0,,,139,70,0,209,66.507,66.507,114,Playoff slot,0
 Kalshi,Total,T2H,B,FanDuel five-model vote,Kalshi,Super Bowl,0,0,0,0,0,,139,209,0,1,0,,0,,,139,70,0,209,66.507,66.507,114,Playoff slot,0
-Kalshi,Total,T1H,B,Five-model vote,Kalshi,1,12,4,0,0,16,75.000,139,209,16,0,0,75.000,6,37.500,37.500,12,4,0,16,75.000,75.000,6,Final,0
-Kalshi,Total,T1H,B,Five-model vote,Kalshi,2,11,5,0,0,16,68.750,139,209,16,0,0,68.750,12,75.000,75.000,23,9,0,32,71.875,71.875,18,Final,0
-Kalshi,Total,T1H,B,Five-model vote,Kalshi,3,12,4,0,0,16,75.000,139,209,16,0,0,75.000,8,50.000,50.000,35,13,0,48,72.917,72.917,26,Final,0
-Kalshi,Total,T1H,B,Five-model vote,Kalshi,4,9,7,0,0,16,56.250,139,209,16,0,0,56.250,10,62.500,62.500,44,20,0,64,68.750,68.750,36,Final,0
-Kalshi,Total,T1H,B,Five-model vote,Kalshi,5,9,6,0,0,15,60.000,139,209,15,0,0,60.000,9,60.000,60.000,53,26,0,79,67.089,67.089,45,Final,0
-Kalshi,Total,T1H,B,Five-model vote,Kalshi,6,12,2,0,0,14,85.714,139,209,14,0,0,85.714,9,64.286,64.286,65,28,0,93,69.892,69.892,54,Final,0
-Kalshi,Total,T1H,B,Five-model vote,Kalshi,7,7,7,0,0,14,50.000,139,209,14,0,0,50.000,9,64.286,64.286,72,35,0,107,67.290,67.290,63,Final,0
-Kalshi,Total,T1H,B,Five-model vote,Kalshi,8,9,5,0,0,14,64.286,139,209,14,0,0,64.286,6,42.857,42.857,81,40,0,121,66.942,66.942,69,Final,0
-Kalshi,Total,T1H,B,Five-model vote,Kalshi,9,7,8,0,0,15,46.667,139,209,15,0,0,46.667,8,53.333,53.333,88,48,0,136,64.706,64.706,77,Final,0
-Kalshi,Total,T1H,B,Five-model vote,Kalshi,10,9,5,0,0,14,64.286,139,209,14,0,0,64.286,2,14.286,14.286,97,53,0,150,64.667,64.667,79,Final,0
-Kalshi,Total,T1H,B,Five-model vote,Kalshi,11,7,6,0,0,13,53.846,139,209,13,0,0,53.846,6,46.154,46.154,104,59,0,163,63.804,63.804,85,Final,0
-Kalshi,Total,T1H,B,Five-model vote,Kalshi,12,12,4,0,0,16,75.000,139,209,16,0,0,75.000,11,68.750,68.750,116,63,0,179,64.804,64.804,96,Final,0
-Kalshi,Total,T1H,B,Five-model vote,Kalshi,13,9,5,0,0,14,64.286,139,209,14,0,0,64.286,9,64.286,64.286,125,68,0,193,64.767,64.767,105,Final,0
-Kalshi,Total,T1H,B,Five-model vote,Kalshi,14,13,2,0,0,15,86.667,139,209,15,0,0,86.667,7,46.667,46.667,138,70,0,208,66.346,66.346,112,Final,0
-Kalshi,Total,T1H,B,Five-model vote,Kalshi,15,1,0,0,0,1,100.000,139,209,1,15,0,100.000,1,100.000,100.000,139,70,0,209,66.507,66.507,113,In progress,0
-Kalshi,Total,T1H,B,Five-model vote,Kalshi,16,0,0,0,0,0,,139,209,0,16,0,,0,,,139,70,0,209,66.507,66.507,113,Scheduled,0
-Kalshi,Total,T1H,B,Five-model vote,Kalshi,17,0,0,0,0,0,,139,209,0,16,0,,0,,,139,70,0,209,66.507,66.507,113,Scheduled,0
-Kalshi,Total,T1H,B,Five-model vote,Kalshi,18,0,0,0,0,0,,139,209,0,16,0,,0,,,139,70,0,209,66.507,66.507,113,Scheduled,0
-Kalshi,Total,T1H,B,Five-model vote,Kalshi,Wild Card,0,0,0,0,0,,139,209,0,6,0,,0,,,139,70,0,209,66.507,66.507,113,Playoff slot,0
-Kalshi,Total,T1H,B,Five-model vote,Kalshi,Divisional,0,0,0,0,0,,139,209,0,4,0,,0,,,139,70,0,209,66.507,66.507,113,Playoff slot,0
-Kalshi,Total,T1H,B,Five-model vote,Kalshi,Conference,0,0,0,0,0,,139,209,0,2,0,,0,,,139,70,0,209,66.507,66.507,113,Playoff slot,0
-Kalshi,Total,T1H,B,Five-model vote,Kalshi,Super Bowl,0,0,0,0,0,,139,209,0,1,0,,0,,,139,70,0,209,66.507,66.507,113,Playoff slot,0
+Kalshi,Total,T1H,B,Five-model vote,Kalshi,1,9,7,0,0,16,56.250,140,209,16,0,0,56.250,6,37.500,37.500,9,7,0,16,56.250,56.250,6,Final,0
+Kalshi,Total,T1H,B,Five-model vote,Kalshi,2,10,6,0,0,16,62.500,140,209,16,0,0,62.500,12,75.000,75.000,19,13,0,32,59.375,59.375,18,Final,0
+Kalshi,Total,T1H,B,Five-model vote,Kalshi,3,12,4,0,0,16,75.000,140,209,16,0,0,75.000,8,50.000,50.000,31,17,0,48,64.583,64.583,26,Final,0
+Kalshi,Total,T1H,B,Five-model vote,Kalshi,4,10,6,0,0,16,62.500,140,209,16,0,0,62.500,10,62.500,62.500,41,23,0,64,64.062,64.062,36,Final,0
+Kalshi,Total,T1H,B,Five-model vote,Kalshi,5,11,4,0,0,15,73.333,140,209,15,0,0,73.333,9,60.000,60.000,52,27,0,79,65.823,65.823,45,Final,0
+Kalshi,Total,T1H,B,Five-model vote,Kalshi,6,11,3,0,0,14,78.571,140,209,14,0,0,78.571,9,64.286,64.286,63,30,0,93,67.742,67.742,54,Final,0
+Kalshi,Total,T1H,B,Five-model vote,Kalshi,7,10,4,0,0,14,71.429,140,209,14,0,0,71.429,9,64.286,64.286,73,34,0,107,68.224,68.224,63,Final,0
+Kalshi,Total,T1H,B,Five-model vote,Kalshi,8,7,7,0,0,14,50.000,140,209,14,0,0,50.000,6,42.857,42.857,80,41,0,121,66.116,66.116,69,Final,0
+Kalshi,Total,T1H,B,Five-model vote,Kalshi,9,7,8,0,0,15,46.667,140,209,15,0,0,46.667,8,53.333,53.333,87,49,0,136,63.971,63.971,77,Final,0
+Kalshi,Total,T1H,B,Five-model vote,Kalshi,10,10,4,0,0,14,71.429,140,209,14,0,0,71.429,2,14.286,14.286,97,53,0,150,64.667,64.667,79,Final,0
+Kalshi,Total,T1H,B,Five-model vote,Kalshi,11,9,4,0,0,13,69.231,140,209,13,0,0,69.231,6,46.154,46.154,106,57,0,163,65.031,65.031,85,Final,0
+Kalshi,Total,T1H,B,Five-model vote,Kalshi,12,12,4,0,0,16,75.000,140,209,16,0,0,75.000,11,68.750,68.750,118,61,0,179,65.922,65.922,96,Final,0
+Kalshi,Total,T1H,B,Five-model vote,Kalshi,13,11,3,0,0,14,78.571,140,209,14,0,0,78.571,9,64.286,64.286,129,64,0,193,66.839,66.839,105,Final,0
+Kalshi,Total,T1H,B,Five-model vote,Kalshi,14,10,5,0,0,15,66.667,140,209,15,0,0,66.667,7,46.667,46.667,139,69,0,208,66.827,66.827,112,Final,0
+Kalshi,Total,T1H,B,Five-model vote,Kalshi,15,1,0,0,0,1,100.000,140,209,1,15,0,100.000,1,100.000,100.000,140,69,0,209,66.986,66.986,113,In progress,0
+Kalshi,Total,T1H,B,Five-model vote,Kalshi,16,0,0,0,0,0,,140,209,0,16,0,,0,,,140,69,0,209,66.986,66.986,113,Scheduled,0
+Kalshi,Total,T1H,B,Five-model vote,Kalshi,17,0,0,0,0,0,,140,209,0,16,0,,0,,,140,69,0,209,66.986,66.986,113,Scheduled,0
+Kalshi,Total,T1H,B,Five-model vote,Kalshi,18,0,0,0,0,0,,140,209,0,16,0,,0,,,140,69,0,209,66.986,66.986,113,Scheduled,0
+Kalshi,Total,T1H,B,Five-model vote,Kalshi,Wild Card,0,0,0,0,0,,140,209,0,6,0,,0,,,140,69,0,209,66.986,66.986,113,Playoff slot,0
+Kalshi,Total,T1H,B,Five-model vote,Kalshi,Divisional,0,0,0,0,0,,140,209,0,4,0,,0,,,140,69,0,209,66.986,66.986,113,Playoff slot,0
+Kalshi,Total,T1H,B,Five-model vote,Kalshi,Conference,0,0,0,0,0,,140,209,0,2,0,,0,,,140,69,0,209,66.986,66.986,113,Playoff slot,0
+Kalshi,Total,T1H,B,Five-model vote,Kalshi,Super Bowl,0,0,0,0,0,,140,209,0,1,0,,0,,,140,69,0,209,66.986,66.986,113,Playoff slot,0
 Kalshi,Total,T45M,A,Five-model vote,Kalshi,1,11,5,0,0,16,68.750,142,209,16,0,0,68.750,6,37.500,37.500,11,5,0,16,68.750,68.750,6,Final,0
 Kalshi,Total,T45M,A,Five-model vote,Kalshi,2,12,4,0,0,16,75.000,142,209,16,0,0,75.000,12,75.000,75.000,23,9,0,32,71.875,71.875,18,Final,0
 Kalshi,Total,T45M,A,Five-model vote,Kalshi,3,9,7,0,0,16,56.250,142,209,16,0,0,56.250,7,43.750,43.750,32,16,0,48,66.667,66.667,25,Final,0
@@ -351,28 +351,28 @@ Kalshi,Total,T15M,A,Five-model vote,Kalshi,Wild Card,0,0,0,0,0,,139,209,0,6,0,,0
 Kalshi,Total,T15M,A,Five-model vote,Kalshi,Divisional,0,0,0,0,0,,139,209,0,4,0,,0,,,139,70,0,209,66.507,66.507,111,Playoff slot,0
 Kalshi,Total,T15M,A,Five-model vote,Kalshi,Conference,0,0,0,0,0,,139,209,0,2,0,,0,,,139,70,0,209,66.507,66.507,111,Playoff slot,0
 Kalshi,Total,T15M,A,Five-model vote,Kalshi,Super Bowl,0,0,0,0,0,,139,209,0,1,0,,0,,,139,70,0,209,66.507,66.507,111,Playoff slot,0
-Kalshi,Total,T10M,B,Five-model vote,Kalshi,1,13,3,0,0,16,81.250,139,209,16,0,0,81.250,6,37.500,37.500,13,3,0,16,81.250,81.250,6,Final,0
-Kalshi,Total,T10M,B,Five-model vote,Kalshi,2,9,7,0,0,16,56.250,139,209,16,0,0,56.250,10,62.500,62.500,22,10,0,32,68.750,68.750,16,Final,0
-Kalshi,Total,T10M,B,Five-model vote,Kalshi,3,9,7,0,0,16,56.250,139,209,16,0,0,56.250,8,50.000,50.000,31,17,0,48,64.583,64.583,24,Final,0
-Kalshi,Total,T10M,B,Five-model vote,Kalshi,4,9,7,0,0,16,56.250,139,209,16,0,0,56.250,6,37.500,37.500,40,24,0,64,62.500,62.500,30,Final,0
-Kalshi,Total,T10M,B,Five-model vote,Kalshi,5,10,5,0,0,15,66.667,139,209,15,0,0,66.667,4,26.667,26.667,50,29,0,79,63.291,63.291,34,Final,0
-Kalshi,Total,T10M,B,Five-model vote,Kalshi,6,10,4,0,0,14,71.429,139,209,14,0,0,71.429,9,64.286,64.286,60,33,0,93,64.516,64.516,43,Final,0
-Kalshi,Total,T10M,B,Five-model vote,Kalshi,7,8,6,0,0,14,57.143,139,209,14,0,0,57.143,8,57.143,57.143,68,39,0,107,63.551,63.551,51,Final,0
-Kalshi,Total,T10M,B,Five-model vote,Kalshi,8,9,5,0,0,14,64.286,139,209,14,0,0,64.286,4,28.571,28.571,77,44,0,121,63.636,63.636,55,Final,0
-Kalshi,Total,T10M,B,Five-model vote,Kalshi,9,9,6,0,0,15,60.000,139,209,15,0,0,60.000,11,73.333,73.333,86,50,0,136,63.235,63.235,66,Final,0
-Kalshi,Total,T10M,B,Five-model vote,Kalshi,10,9,5,0,0,14,64.286,139,209,14,0,0,64.286,5,35.714,35.714,95,55,0,150,63.333,63.333,71,Final,0
-Kalshi,Total,T10M,B,Five-model vote,Kalshi,11,9,4,0,0,13,69.231,139,209,13,0,0,69.231,3,23.077,23.077,104,59,0,163,63.804,63.804,74,Final,0
-Kalshi,Total,T10M,B,Five-model vote,Kalshi,12,14,2,0,0,16,87.500,139,209,16,0,0,87.500,11,68.750,68.750,118,61,0,179,65.922,65.922,85,Final,0
-Kalshi,Total,T10M,B,Five-model vote,Kalshi,13,10,4,0,0,14,71.429,139,209,14,0,0,71.429,8,57.143,57.143,128,65,0,193,66.321,66.321,93,Final,0
-Kalshi,Total,T10M,B,Five-model vote,Kalshi,14,11,4,0,0,15,73.333,139,209,15,0,0,73.333,9,60.000,60.000,139,69,0,208,66.827,66.827,102,Final,0
-Kalshi,Total,T10M,B,Five-model vote,Kalshi,15,0,1,0,0,1,0.000,139,209,1,15,0,0.000,1,100.000,100.000,139,70,0,209,66.507,66.507,103,In progress,0
-Kalshi,Total,T10M,B,Five-model vote,Kalshi,16,0,0,0,0,0,,139,209,0,16,0,,0,,,139,70,0,209,66.507,66.507,103,Scheduled,0
-Kalshi,Total,T10M,B,Five-model vote,Kalshi,17,0,0,0,0,0,,139,209,0,16,0,,0,,,139,70,0,209,66.507,66.507,103,Scheduled,0
-Kalshi,Total,T10M,B,Five-model vote,Kalshi,18,0,0,0,0,0,,139,209,0,16,0,,0,,,139,70,0,209,66.507,66.507,103,Scheduled,0
-Kalshi,Total,T10M,B,Five-model vote,Kalshi,Wild Card,0,0,0,0,0,,139,209,0,6,0,,0,,,139,70,0,209,66.507,66.507,103,Playoff slot,0
-Kalshi,Total,T10M,B,Five-model vote,Kalshi,Divisional,0,0,0,0,0,,139,209,0,4,0,,0,,,139,70,0,209,66.507,66.507,103,Playoff slot,0
-Kalshi,Total,T10M,B,Five-model vote,Kalshi,Conference,0,0,0,0,0,,139,209,0,2,0,,0,,,139,70,0,209,66.507,66.507,103,Playoff slot,0
-Kalshi,Total,T10M,B,Five-model vote,Kalshi,Super Bowl,0,0,0,0,0,,139,209,0,1,0,,0,,,139,70,0,209,66.507,66.507,103,Playoff slot,0
+Kalshi,Total,T10M,A,Five-model vote,Kalshi,1,14,2,0,0,16,87.500,146,209,16,0,0,87.500,6,37.500,37.500,14,2,0,16,87.500,87.500,6,Final,0
+Kalshi,Total,T10M,A,Five-model vote,Kalshi,2,12,4,0,0,16,75.000,146,209,16,0,0,75.000,10,62.500,62.500,26,6,0,32,81.250,81.250,16,Final,0
+Kalshi,Total,T10M,A,Five-model vote,Kalshi,3,9,7,0,0,16,56.250,146,209,16,0,0,56.250,8,50.000,50.000,35,13,0,48,72.917,72.917,24,Final,0
+Kalshi,Total,T10M,A,Five-model vote,Kalshi,4,12,4,0,0,16,75.000,146,209,16,0,0,75.000,6,37.500,37.500,47,17,0,64,73.438,73.438,30,Final,0
+Kalshi,Total,T10M,A,Five-model vote,Kalshi,5,11,4,0,0,15,73.333,146,209,15,0,0,73.333,4,26.667,26.667,58,21,0,79,73.418,73.418,34,Final,0
+Kalshi,Total,T10M,A,Five-model vote,Kalshi,6,12,2,0,0,14,85.714,146,209,14,0,0,85.714,9,64.286,64.286,70,23,0,93,75.269,75.269,43,Final,0
+Kalshi,Total,T10M,A,Five-model vote,Kalshi,7,9,5,0,0,14,64.286,146,209,14,0,0,64.286,8,57.143,57.143,79,28,0,107,73.832,73.832,51,Final,0
+Kalshi,Total,T10M,A,Five-model vote,Kalshi,8,10,4,0,0,14,71.429,146,209,14,0,0,71.429,4,28.571,28.571,89,32,0,121,73.554,73.554,55,Final,0
+Kalshi,Total,T10M,A,Five-model vote,Kalshi,9,7,8,0,0,15,46.667,146,209,15,0,0,46.667,11,73.333,73.333,96,40,0,136,70.588,70.588,66,Final,0
+Kalshi,Total,T10M,A,Five-model vote,Kalshi,10,9,5,0,0,14,64.286,146,209,14,0,0,64.286,5,35.714,35.714,105,45,0,150,70.000,70.000,71,Final,0
+Kalshi,Total,T10M,A,Five-model vote,Kalshi,11,10,3,0,0,13,76.923,146,209,13,0,0,76.923,3,23.077,23.077,115,48,0,163,70.552,70.552,74,Final,0
+Kalshi,Total,T10M,A,Five-model vote,Kalshi,12,9,7,0,0,16,56.250,146,209,16,0,0,56.250,11,68.750,68.750,124,55,0,179,69.274,69.274,85,Final,0
+Kalshi,Total,T10M,A,Five-model vote,Kalshi,13,9,5,0,0,14,64.286,146,209,14,0,0,64.286,8,57.143,57.143,133,60,0,193,68.912,68.912,93,Final,0
+Kalshi,Total,T10M,A,Five-model vote,Kalshi,14,12,3,0,0,15,80.000,146,209,15,0,0,80.000,9,60.000,60.000,145,63,0,208,69.712,69.712,102,Final,0
+Kalshi,Total,T10M,A,Five-model vote,Kalshi,15,1,0,0,0,1,100.000,146,209,1,15,0,100.000,1,100.000,100.000,146,63,0,209,69.856,69.856,103,In progress,0
+Kalshi,Total,T10M,A,Five-model vote,Kalshi,16,0,0,0,0,0,,146,209,0,16,0,,0,,,146,63,0,209,69.856,69.856,103,Scheduled,0
+Kalshi,Total,T10M,A,Five-model vote,Kalshi,17,0,0,0,0,0,,146,209,0,16,0,,0,,,146,63,0,209,69.856,69.856,103,Scheduled,0
+Kalshi,Total,T10M,A,Five-model vote,Kalshi,18,0,0,0,0,0,,146,209,0,16,0,,0,,,146,63,0,209,69.856,69.856,103,Scheduled,0
+Kalshi,Total,T10M,A,Five-model vote,Kalshi,Wild Card,0,0,0,0,0,,146,209,0,6,0,,0,,,146,63,0,209,69.856,69.856,103,Playoff slot,0
+Kalshi,Total,T10M,A,Five-model vote,Kalshi,Divisional,0,0,0,0,0,,146,209,0,4,0,,0,,,146,63,0,209,69.856,69.856,103,Playoff slot,0
+Kalshi,Total,T10M,A,Five-model vote,Kalshi,Conference,0,0,0,0,0,,146,209,0,2,0,,0,,,146,63,0,209,69.856,69.856,103,Playoff slot,0
+Kalshi,Total,T10M,A,Five-model vote,Kalshi,Super Bowl,0,0,0,0,0,,146,209,0,1,0,,0,,,146,63,0,209,69.856,69.856,103,Playoff slot,0
 Kalshi,Total,T5M,A,FanDuel five-model vote,Kalshi,1,14,2,0,0,16,87.500,138,209,16,0,0,87.500,5,31.250,31.250,14,2,0,16,87.500,87.500,5,Final,0
 Kalshi,Total,T5M,A,FanDuel five-model vote,Kalshi,2,10,6,0,0,16,62.500,138,209,16,0,0,62.500,9,56.250,56.250,24,8,0,32,75.000,75.000,14,Final,0
 Kalshi,Total,T5M,A,FanDuel five-model vote,Kalshi,3,8,8,0,0,16,50.000,138,209,16,0,0,50.000,10,62.500,62.500,32,16,0,48,66.667,66.667,24,Final,0
@@ -681,28 +681,28 @@ Polymarket US,Spread,T1H,B,FanDuel five-model vote,Polymarket US,Wild Card,0,0,0
 Polymarket US,Spread,T1H,B,FanDuel five-model vote,Polymarket US,Divisional,0,0,0,0,0,,144,209,0,4,0,,0,,,144,65,0,209,68.900,68.900,118,Playoff slot,0
 Polymarket US,Spread,T1H,B,FanDuel five-model vote,Polymarket US,Conference,0,0,0,0,0,,144,209,0,2,0,,0,,,144,65,0,209,68.900,68.900,118,Playoff slot,0
 Polymarket US,Spread,T1H,B,FanDuel five-model vote,Polymarket US,Super Bowl,0,0,0,0,0,,144,209,0,1,0,,0,,,144,65,0,209,68.900,68.900,118,Playoff slot,0
-Polymarket US,Spread,T45M,B,DraftKings five-model vote,Polymarket US,1,13,3,0,0,16,81.250,144,209,16,0,0,81.250,12,75.000,75.000,13,3,0,16,81.250,81.250,12,Final,0
-Polymarket US,Spread,T45M,B,DraftKings five-model vote,Polymarket US,2,10,6,0,0,16,62.500,144,209,16,0,0,62.500,10,62.500,62.500,23,9,0,32,71.875,71.875,22,Final,0
-Polymarket US,Spread,T45M,B,DraftKings five-model vote,Polymarket US,3,12,4,0,0,16,75.000,144,209,16,0,0,75.000,13,81.250,81.250,35,13,0,48,72.917,72.917,35,Final,0
-Polymarket US,Spread,T45M,B,DraftKings five-model vote,Polymarket US,4,11,5,0,0,16,68.750,144,209,16,0,0,68.750,7,43.750,43.750,46,18,0,64,71.875,71.875,42,Final,0
-Polymarket US,Spread,T45M,B,DraftKings five-model vote,Polymarket US,5,12,3,0,0,15,80.000,144,209,15,0,0,80.000,10,66.667,66.667,58,21,0,79,73.418,73.418,52,Final,0
-Polymarket US,Spread,T45M,B,DraftKings five-model vote,Polymarket US,6,8,6,0,0,14,57.143,144,209,14,0,0,57.143,6,42.857,42.857,66,27,0,93,70.968,70.968,58,Final,0
-Polymarket US,Spread,T45M,B,DraftKings five-model vote,Polymarket US,7,10,4,0,0,14,71.429,144,209,14,0,0,71.429,5,35.714,35.714,76,31,0,107,71.028,71.028,63,Final,0
-Polymarket US,Spread,T45M,B,DraftKings five-model vote,Polymarket US,8,10,4,0,0,14,71.429,144,209,14,0,0,71.429,8,57.143,57.143,86,35,0,121,71.074,71.074,71,Final,0
-Polymarket US,Spread,T45M,B,DraftKings five-model vote,Polymarket US,9,12,3,0,0,15,80.000,144,209,15,0,0,80.000,9,60.000,60.000,98,38,0,136,72.059,72.059,80,Final,0
-Polymarket US,Spread,T45M,B,DraftKings five-model vote,Polymarket US,10,10,4,0,0,14,71.429,144,209,14,0,0,71.429,8,57.143,57.143,108,42,0,150,72.000,72.000,88,Final,0
-Polymarket US,Spread,T45M,B,DraftKings five-model vote,Polymarket US,11,8,5,0,0,13,61.538,144,209,13,0,0,61.538,8,61.538,61.538,116,47,0,163,71.166,71.166,96,Final,0
-Polymarket US,Spread,T45M,B,DraftKings five-model vote,Polymarket US,12,11,5,0,0,16,68.750,144,209,16,0,0,68.750,11,68.750,68.750,127,52,0,179,70.950,70.950,107,Final,0
-Polymarket US,Spread,T45M,B,DraftKings five-model vote,Polymarket US,13,8,6,0,0,14,57.143,144,209,14,0,0,57.143,4,28.571,28.571,135,58,0,193,69.948,69.948,111,Final,0
-Polymarket US,Spread,T45M,B,DraftKings five-model vote,Polymarket US,14,9,6,0,0,15,60.000,144,209,15,0,0,60.000,5,33.333,33.333,144,64,0,208,69.231,69.231,116,Final,0
-Polymarket US,Spread,T45M,B,DraftKings five-model vote,Polymarket US,15,0,1,0,0,1,0.000,144,209,1,15,0,0.000,1,100.000,100.000,144,65,0,209,68.900,68.900,117,In progress,0
-Polymarket US,Spread,T45M,B,DraftKings five-model vote,Polymarket US,16,0,0,0,0,0,,144,209,0,16,0,,0,,,144,65,0,209,68.900,68.900,117,Scheduled,0
-Polymarket US,Spread,T45M,B,DraftKings five-model vote,Polymarket US,17,0,0,0,0,0,,144,209,0,16,0,,0,,,144,65,0,209,68.900,68.900,117,Scheduled,0
-Polymarket US,Spread,T45M,B,DraftKings five-model vote,Polymarket US,18,0,0,0,0,0,,144,209,0,16,0,,0,,,144,65,0,209,68.900,68.900,117,Scheduled,0
-Polymarket US,Spread,T45M,B,DraftKings five-model vote,Polymarket US,Wild Card,0,0,0,0,0,,144,209,0,6,0,,0,,,144,65,0,209,68.900,68.900,117,Playoff slot,0
-Polymarket US,Spread,T45M,B,DraftKings five-model vote,Polymarket US,Divisional,0,0,0,0,0,,144,209,0,4,0,,0,,,144,65,0,209,68.900,68.900,117,Playoff slot,0
-Polymarket US,Spread,T45M,B,DraftKings five-model vote,Polymarket US,Conference,0,0,0,0,0,,144,209,0,2,0,,0,,,144,65,0,209,68.900,68.900,117,Playoff slot,0
-Polymarket US,Spread,T45M,B,DraftKings five-model vote,Polymarket US,Super Bowl,0,0,0,0,0,,144,209,0,1,0,,0,,,144,65,0,209,68.900,68.900,117,Playoff slot,0
+Polymarket US,Spread,T45M,B,DraftKings five-model vote,Polymarket US,1,14,2,0,0,16,87.500,145,209,16,0,0,87.500,12,75.000,75.000,14,2,0,16,87.500,87.500,12,Final,0
+Polymarket US,Spread,T45M,B,DraftKings five-model vote,Polymarket US,2,11,5,0,0,16,68.750,145,209,16,0,0,68.750,10,62.500,62.500,25,7,0,32,78.125,78.125,22,Final,0
+Polymarket US,Spread,T45M,B,DraftKings five-model vote,Polymarket US,3,13,3,0,0,16,81.250,145,209,16,0,0,81.250,13,81.250,81.250,38,10,0,48,79.167,79.167,35,Final,0
+Polymarket US,Spread,T45M,B,DraftKings five-model vote,Polymarket US,4,12,4,0,0,16,75.000,145,209,16,0,0,75.000,7,43.750,43.750,50,14,0,64,78.125,78.125,42,Final,0
+Polymarket US,Spread,T45M,B,DraftKings five-model vote,Polymarket US,5,10,5,0,0,15,66.667,145,209,15,0,0,66.667,10,66.667,66.667,60,19,0,79,75.949,75.949,52,Final,0
+Polymarket US,Spread,T45M,B,DraftKings five-model vote,Polymarket US,6,7,7,0,0,14,50.000,145,209,14,0,0,50.000,6,42.857,42.857,67,26,0,93,72.043,72.043,58,Final,0
+Polymarket US,Spread,T45M,B,DraftKings five-model vote,Polymarket US,7,12,2,0,0,14,85.714,145,209,14,0,0,85.714,5,35.714,35.714,79,28,0,107,73.832,73.832,63,Final,0
+Polymarket US,Spread,T45M,B,DraftKings five-model vote,Polymarket US,8,7,7,0,0,14,50.000,145,209,14,0,0,50.000,8,57.143,57.143,86,35,0,121,71.074,71.074,71,Final,0
+Polymarket US,Spread,T45M,B,DraftKings five-model vote,Polymarket US,9,10,5,0,0,15,66.667,145,209,15,0,0,66.667,9,60.000,60.000,96,40,0,136,70.588,70.588,80,Final,0
+Polymarket US,Spread,T45M,B,DraftKings five-model vote,Polymarket US,10,10,4,0,0,14,71.429,145,209,14,0,0,71.429,8,57.143,57.143,106,44,0,150,70.667,70.667,88,Final,0
+Polymarket US,Spread,T45M,B,DraftKings five-model vote,Polymarket US,11,9,4,0,0,13,69.231,145,209,13,0,0,69.231,8,61.538,61.538,115,48,0,163,70.552,70.552,96,Final,0
+Polymarket US,Spread,T45M,B,DraftKings five-model vote,Polymarket US,12,11,5,0,0,16,68.750,145,209,16,0,0,68.750,11,68.750,68.750,126,53,0,179,70.391,70.391,107,Final,0
+Polymarket US,Spread,T45M,B,DraftKings five-model vote,Polymarket US,13,9,5,0,0,14,64.286,145,209,14,0,0,64.286,4,28.571,28.571,135,58,0,193,69.948,69.948,111,Final,0
+Polymarket US,Spread,T45M,B,DraftKings five-model vote,Polymarket US,14,10,5,0,0,15,66.667,145,209,15,0,0,66.667,5,33.333,33.333,145,63,0,208,69.712,69.712,116,Final,0
+Polymarket US,Spread,T45M,B,DraftKings five-model vote,Polymarket US,15,0,1,0,0,1,0.000,145,209,1,15,0,0.000,1,100.000,100.000,145,64,0,209,69.378,69.378,117,In progress,0
+Polymarket US,Spread,T45M,B,DraftKings five-model vote,Polymarket US,16,0,0,0,0,0,,145,209,0,16,0,,0,,,145,64,0,209,69.378,69.378,117,Scheduled,0
+Polymarket US,Spread,T45M,B,DraftKings five-model vote,Polymarket US,17,0,0,0,0,0,,145,209,0,16,0,,0,,,145,64,0,209,69.378,69.378,117,Scheduled,0
+Polymarket US,Spread,T45M,B,DraftKings five-model vote,Polymarket US,18,0,0,0,0,0,,145,209,0,16,0,,0,,,145,64,0,209,69.378,69.378,117,Scheduled,0
+Polymarket US,Spread,T45M,B,DraftKings five-model vote,Polymarket US,Wild Card,0,0,0,0,0,,145,209,0,6,0,,0,,,145,64,0,209,69.378,69.378,117,Playoff slot,0
+Polymarket US,Spread,T45M,B,DraftKings five-model vote,Polymarket US,Divisional,0,0,0,0,0,,145,209,0,4,0,,0,,,145,64,0,209,69.378,69.378,117,Playoff slot,0
+Polymarket US,Spread,T45M,B,DraftKings five-model vote,Polymarket US,Conference,0,0,0,0,0,,145,209,0,2,0,,0,,,145,64,0,209,69.378,69.378,117,Playoff slot,0
+Polymarket US,Spread,T45M,B,DraftKings five-model vote,Polymarket US,Super Bowl,0,0,0,0,0,,145,209,0,1,0,,0,,,145,64,0,209,69.378,69.378,117,Playoff slot,0
 Polymarket US,Spread,T30M,A,FanDuel five-model vote,Polymarket US,1,13,3,0,0,16,81.250,145,209,16,0,0,81.250,12,75.000,75.000,13,3,0,16,81.250,81.250,12,Final,0
 Polymarket US,Spread,T30M,A,FanDuel five-model vote,Polymarket US,2,10,6,0,0,16,62.500,145,209,16,0,0,62.500,10,62.500,62.500,23,9,0,32,71.875,71.875,22,Final,0
 Polymarket US,Spread,T30M,A,FanDuel five-model vote,Polymarket US,3,12,4,0,0,16,75.000,145,209,16,0,0,75.000,12,75.000,75.000,35,13,0,48,72.917,72.917,34,Final,0
@@ -813,28 +813,28 @@ Polymarket US,Total,T2D,A,FanDuel five-model vote,Polymarket US,Wild Card,0,0,0,
 Polymarket US,Total,T2D,A,FanDuel five-model vote,Polymarket US,Divisional,0,0,0,0,0,,141,209,0,4,0,,0,,,141,68,0,209,67.464,67.464,105,Playoff slot,0
 Polymarket US,Total,T2D,A,FanDuel five-model vote,Polymarket US,Conference,0,0,0,0,0,,141,209,0,2,0,,0,,,141,68,0,209,67.464,67.464,105,Playoff slot,0
 Polymarket US,Total,T2D,A,FanDuel five-model vote,Polymarket US,Super Bowl,0,0,0,0,0,,141,209,0,1,0,,0,,,141,68,0,209,67.464,67.464,105,Playoff slot,0
-Polymarket US,Total,T1D,A,FanDuel five-model vote,Polymarket US,1,10,6,0,0,16,62.500,137,209,16,0,0,62.500,9,56.250,56.250,10,6,0,16,62.500,62.500,9,Final,0
-Polymarket US,Total,T1D,A,FanDuel five-model vote,Polymarket US,2,7,9,0,0,16,43.750,137,209,16,0,0,43.750,9,56.250,56.250,17,15,0,32,53.125,53.125,18,Final,0
-Polymarket US,Total,T1D,A,FanDuel five-model vote,Polymarket US,3,7,9,0,0,16,43.750,137,209,16,0,0,43.750,7,43.750,43.750,24,24,0,48,50.000,50.000,25,Final,0
-Polymarket US,Total,T1D,A,FanDuel five-model vote,Polymarket US,4,10,6,0,0,16,62.500,137,209,16,0,0,62.500,11,68.750,68.750,34,30,0,64,53.125,53.125,36,Final,0
-Polymarket US,Total,T1D,A,FanDuel five-model vote,Polymarket US,5,10,5,0,0,15,66.667,137,209,15,0,0,66.667,6,40.000,40.000,44,35,0,79,55.696,55.696,42,Final,0
-Polymarket US,Total,T1D,A,FanDuel five-model vote,Polymarket US,6,10,4,0,0,14,71.429,137,209,14,0,0,71.429,8,57.143,57.143,54,39,0,93,58.065,58.065,50,Final,0
-Polymarket US,Total,T1D,A,FanDuel five-model vote,Polymarket US,7,6,8,0,0,14,42.857,137,209,14,0,0,42.857,7,50.000,50.000,60,47,0,107,56.075,56.075,57,Final,0
-Polymarket US,Total,T1D,A,FanDuel five-model vote,Polymarket US,8,11,3,0,0,14,78.571,137,209,14,0,0,78.571,10,71.429,71.429,71,50,0,121,58.678,58.678,67,Final,0
-Polymarket US,Total,T1D,A,FanDuel five-model vote,Polymarket US,9,10,5,0,0,15,66.667,137,209,15,0,0,66.667,8,53.333,53.333,81,55,0,136,59.559,59.559,75,Final,0
-Polymarket US,Total,T1D,A,FanDuel five-model vote,Polymarket US,10,9,5,0,0,14,64.286,137,209,14,0,0,64.286,4,28.571,28.571,90,60,0,150,60.000,60.000,79,Final,0
-Polymarket US,Total,T1D,A,FanDuel five-model vote,Polymarket US,11,8,5,0,0,13,61.538,137,209,13,0,0,61.538,7,53.846,53.846,98,65,0,163,60.123,60.123,86,Final,0
-Polymarket US,Total,T1D,A,FanDuel five-model vote,Polymarket US,12,16,0,0,0,16,100.000,137,209,16,0,0,100.000,9,56.250,56.250,114,65,0,179,63.687,63.687,95,Final,0
-Polymarket US,Total,T1D,A,FanDuel five-model vote,Polymarket US,13,13,1,0,0,14,92.857,137,209,14,0,0,92.857,9,64.286,64.286,127,66,0,193,65.803,65.803,104,Final,0
-Polymarket US,Total,T1D,A,FanDuel five-model vote,Polymarket US,14,9,6,0,0,15,60.000,137,209,15,0,0,60.000,7,46.667,46.667,136,72,0,208,65.385,65.385,111,Final,0
-Polymarket US,Total,T1D,A,FanDuel five-model vote,Polymarket US,15,1,0,0,0,1,100.000,137,209,1,15,0,100.000,1,100.000,100.000,137,72,0,209,65.550,65.550,112,In progress,0
-Polymarket US,Total,T1D,A,FanDuel five-model vote,Polymarket US,16,0,0,0,0,0,,137,209,0,16,0,,0,,,137,72,0,209,65.550,65.550,112,Scheduled,0
-Polymarket US,Total,T1D,A,FanDuel five-model vote,Polymarket US,17,0,0,0,0,0,,137,209,0,16,0,,0,,,137,72,0,209,65.550,65.550,112,Scheduled,0
-Polymarket US,Total,T1D,A,FanDuel five-model vote,Polymarket US,18,0,0,0,0,0,,137,209,0,16,0,,0,,,137,72,0,209,65.550,65.550,112,Scheduled,0
-Polymarket US,Total,T1D,A,FanDuel five-model vote,Polymarket US,Wild Card,0,0,0,0,0,,137,209,0,6,0,,0,,,137,72,0,209,65.550,65.550,112,Playoff slot,0
-Polymarket US,Total,T1D,A,FanDuel five-model vote,Polymarket US,Divisional,0,0,0,0,0,,137,209,0,4,0,,0,,,137,72,0,209,65.550,65.550,112,Playoff slot,0
-Polymarket US,Total,T1D,A,FanDuel five-model vote,Polymarket US,Conference,0,0,0,0,0,,137,209,0,2,0,,0,,,137,72,0,209,65.550,65.550,112,Playoff slot,0
-Polymarket US,Total,T1D,A,FanDuel five-model vote,Polymarket US,Super Bowl,0,0,0,0,0,,137,209,0,1,0,,0,,,137,72,0,209,65.550,65.550,112,Playoff slot,0
+Polymarket US,Total,T1D,A,FanDuel five-model vote,Polymarket US,1,11,5,0,0,16,68.750,141,209,16,0,0,68.750,9,56.250,56.250,11,5,0,16,68.750,68.750,9,Final,0
+Polymarket US,Total,T1D,A,FanDuel five-model vote,Polymarket US,2,9,7,0,0,16,56.250,141,209,16,0,0,56.250,9,56.250,56.250,20,12,0,32,62.500,62.500,18,Final,0
+Polymarket US,Total,T1D,A,FanDuel five-model vote,Polymarket US,3,8,8,0,0,16,50.000,141,209,16,0,0,50.000,7,43.750,43.750,28,20,0,48,58.333,58.333,25,Final,0
+Polymarket US,Total,T1D,A,FanDuel five-model vote,Polymarket US,4,9,7,0,0,16,56.250,141,209,16,0,0,56.250,11,68.750,68.750,37,27,0,64,57.812,57.812,36,Final,0
+Polymarket US,Total,T1D,A,FanDuel five-model vote,Polymarket US,5,9,6,0,0,15,60.000,141,209,15,0,0,60.000,6,40.000,40.000,46,33,0,79,58.228,58.228,42,Final,0
+Polymarket US,Total,T1D,A,FanDuel five-model vote,Polymarket US,6,12,2,0,0,14,85.714,141,209,14,0,0,85.714,8,57.143,57.143,58,35,0,93,62.366,62.366,50,Final,0
+Polymarket US,Total,T1D,A,FanDuel five-model vote,Polymarket US,7,9,5,0,0,14,64.286,141,209,14,0,0,64.286,7,50.000,50.000,67,40,0,107,62.617,62.617,57,Final,0
+Polymarket US,Total,T1D,A,FanDuel five-model vote,Polymarket US,8,11,3,0,0,14,78.571,141,209,14,0,0,78.571,10,71.429,71.429,78,43,0,121,64.463,64.463,67,Final,0
+Polymarket US,Total,T1D,A,FanDuel five-model vote,Polymarket US,9,9,6,0,0,15,60.000,141,209,15,0,0,60.000,8,53.333,53.333,87,49,0,136,63.971,63.971,75,Final,0
+Polymarket US,Total,T1D,A,FanDuel five-model vote,Polymarket US,10,10,4,0,0,14,71.429,141,209,14,0,0,71.429,4,28.571,28.571,97,53,0,150,64.667,64.667,79,Final,0
+Polymarket US,Total,T1D,A,FanDuel five-model vote,Polymarket US,11,7,6,0,0,13,53.846,141,209,13,0,0,53.846,7,53.846,53.846,104,59,0,163,63.804,63.804,86,Final,0
+Polymarket US,Total,T1D,A,FanDuel five-model vote,Polymarket US,12,16,0,0,0,16,100.000,141,209,16,0,0,100.000,9,56.250,56.250,120,59,0,179,67.039,67.039,95,Final,0
+Polymarket US,Total,T1D,A,FanDuel five-model vote,Polymarket US,13,11,3,0,0,14,78.571,141,209,14,0,0,78.571,9,64.286,64.286,131,62,0,193,67.876,67.876,104,Final,0
+Polymarket US,Total,T1D,A,FanDuel five-model vote,Polymarket US,14,10,5,0,0,15,66.667,141,209,15,0,0,66.667,7,46.667,46.667,141,67,0,208,67.788,67.788,111,Final,0
+Polymarket US,Total,T1D,A,FanDuel five-model vote,Polymarket US,15,0,1,0,0,1,0.000,141,209,1,15,0,0.000,1,100.000,100.000,141,68,0,209,67.464,67.464,112,In progress,0
+Polymarket US,Total,T1D,A,FanDuel five-model vote,Polymarket US,16,0,0,0,0,0,,141,209,0,16,0,,0,,,141,68,0,209,67.464,67.464,112,Scheduled,0
+Polymarket US,Total,T1D,A,FanDuel five-model vote,Polymarket US,17,0,0,0,0,0,,141,209,0,16,0,,0,,,141,68,0,209,67.464,67.464,112,Scheduled,0
+Polymarket US,Total,T1D,A,FanDuel five-model vote,Polymarket US,18,0,0,0,0,0,,141,209,0,16,0,,0,,,141,68,0,209,67.464,67.464,112,Scheduled,0
+Polymarket US,Total,T1D,A,FanDuel five-model vote,Polymarket US,Wild Card,0,0,0,0,0,,141,209,0,6,0,,0,,,141,68,0,209,67.464,67.464,112,Playoff slot,0
+Polymarket US,Total,T1D,A,FanDuel five-model vote,Polymarket US,Divisional,0,0,0,0,0,,141,209,0,4,0,,0,,,141,68,0,209,67.464,67.464,112,Playoff slot,0
+Polymarket US,Total,T1D,A,FanDuel five-model vote,Polymarket US,Conference,0,0,0,0,0,,141,209,0,2,0,,0,,,141,68,0,209,67.464,67.464,112,Playoff slot,0
+Polymarket US,Total,T1D,A,FanDuel five-model vote,Polymarket US,Super Bowl,0,0,0,0,0,,141,209,0,1,0,,0,,,141,68,0,209,67.464,67.464,112,Playoff slot,0
 Polymarket US,Total,T2H,A,FanDuel five-model vote,Polymarket US,1,11,5,0,0,16,68.750,145,209,16,0,0,68.750,9,56.250,56.250,11,5,0,16,68.750,68.750,9,Final,0
 Polymarket US,Total,T2H,A,FanDuel five-model vote,Polymarket US,2,12,4,0,0,16,75.000,145,209,16,0,0,75.000,11,68.750,68.750,23,9,0,32,71.875,71.875,20,Final,0
 Polymarket US,Total,T2H,A,FanDuel five-model vote,Polymarket US,3,9,7,0,0,16,56.250,145,209,16,0,0,56.250,6,37.500,37.500,32,16,0,48,66.667,66.667,26,Final,0
@@ -1187,28 +1187,28 @@ Polymarket US,Winner,T5M,B,Kalshi · DraftKings five-model vote,Kalshi,Wild Card
 Polymarket US,Winner,T5M,B,Kalshi · DraftKings five-model vote,Kalshi,Divisional,0,0,0,0,0,,152,209,0,4,0,,0,,,152,56,1,209,73.077,72.727,141,Playoff slot,0
 Polymarket US,Winner,T5M,B,Kalshi · DraftKings five-model vote,Kalshi,Conference,0,0,0,0,0,,152,209,0,2,0,,0,,,152,56,1,209,73.077,72.727,141,Playoff slot,0
 Polymarket US,Winner,T5M,B,Kalshi · DraftKings five-model vote,Kalshi,Super Bowl,0,0,0,0,0,,152,209,0,1,0,,0,,,152,56,1,209,73.077,72.727,141,Playoff slot,0
-DraftKings,Spread,T2D,B,DraftKings five-model vote,DraftKings,1,13,3,0,0,16,81.250,136,209,16,0,0,81.250,10,62.500,62.500,13,3,0,16,81.250,81.250,10,Final,0
-DraftKings,Spread,T2D,B,DraftKings five-model vote,DraftKings,2,11,5,0,0,16,68.750,136,209,16,0,0,68.750,8,50.000,50.000,24,8,0,32,75.000,75.000,18,Final,0
-DraftKings,Spread,T2D,B,DraftKings five-model vote,DraftKings,3,10,6,0,0,16,62.500,136,209,16,0,0,62.500,10,62.500,62.500,34,14,0,48,70.833,70.833,28,Final,0
-DraftKings,Spread,T2D,B,DraftKings five-model vote,DraftKings,4,11,4,1,0,15,73.333,136,209,16,0,0,68.750,7,46.667,43.750,45,18,1,64,71.429,70.312,35,Final,0
-DraftKings,Spread,T2D,B,DraftKings five-model vote,DraftKings,5,11,4,0,0,15,73.333,136,209,15,0,0,73.333,8,53.333,53.333,56,22,1,79,71.795,70.886,43,Final,0
-DraftKings,Spread,T2D,B,DraftKings five-model vote,DraftKings,6,9,5,0,0,14,64.286,136,209,14,0,0,64.286,5,35.714,35.714,65,27,1,93,70.652,69.892,48,Final,0
-DraftKings,Spread,T2D,B,DraftKings five-model vote,DraftKings,7,12,1,1,0,13,92.308,136,209,14,0,0,85.714,4,30.769,28.571,77,28,2,107,73.333,71.963,52,Final,0
-DraftKings,Spread,T2D,B,DraftKings five-model vote,DraftKings,8,7,7,0,0,14,50.000,136,209,14,0,0,50.000,11,78.571,78.571,84,35,2,121,70.588,69.421,63,Final,0
-DraftKings,Spread,T2D,B,DraftKings five-model vote,DraftKings,9,11,4,0,0,15,73.333,136,209,15,0,0,73.333,8,53.333,53.333,95,39,2,136,70.896,69.853,71,Final,0
-DraftKings,Spread,T2D,B,DraftKings five-model vote,DraftKings,10,7,7,0,0,14,50.000,136,209,14,0,0,50.000,10,71.429,71.429,102,46,2,150,68.919,68.000,81,Final,0
-DraftKings,Spread,T2D,B,DraftKings five-model vote,DraftKings,11,7,6,0,0,13,53.846,136,209,13,0,0,53.846,5,38.462,38.462,109,52,2,163,67.702,66.871,86,Final,0
-DraftKings,Spread,T2D,B,DraftKings five-model vote,DraftKings,12,9,5,2,0,14,64.286,136,209,16,0,0,56.250,7,50.000,43.750,118,57,4,179,67.429,65.922,93,Final,0
-DraftKings,Spread,T2D,B,DraftKings five-model vote,DraftKings,13,10,4,0,0,14,71.429,136,209,14,0,0,71.429,5,35.714,35.714,128,61,4,193,67.725,66.321,98,Final,0
-DraftKings,Spread,T2D,B,DraftKings five-model vote,DraftKings,14,7,8,0,0,15,46.667,136,209,15,0,0,46.667,8,53.333,53.333,135,69,4,208,66.176,64.904,106,Final,0
-DraftKings,Spread,T2D,B,DraftKings five-model vote,DraftKings,15,1,0,0,0,1,100.000,136,209,1,15,0,100.000,0,0.000,0.000,136,69,4,209,66.341,65.072,106,In progress,0
-DraftKings,Spread,T2D,B,DraftKings five-model vote,DraftKings,16,0,0,0,0,0,,136,209,0,16,0,,0,,,136,69,4,209,66.341,65.072,106,Scheduled,0
-DraftKings,Spread,T2D,B,DraftKings five-model vote,DraftKings,17,0,0,0,0,0,,136,209,0,16,0,,0,,,136,69,4,209,66.341,65.072,106,Scheduled,0
-DraftKings,Spread,T2D,B,DraftKings five-model vote,DraftKings,18,0,0,0,0,0,,136,209,0,16,0,,0,,,136,69,4,209,66.341,65.072,106,Scheduled,0
-DraftKings,Spread,T2D,B,DraftKings five-model vote,DraftKings,Wild Card,0,0,0,0,0,,136,209,0,6,0,,0,,,136,69,4,209,66.341,65.072,106,Playoff slot,0
-DraftKings,Spread,T2D,B,DraftKings five-model vote,DraftKings,Divisional,0,0,0,0,0,,136,209,0,4,0,,0,,,136,69,4,209,66.341,65.072,106,Playoff slot,0
-DraftKings,Spread,T2D,B,DraftKings five-model vote,DraftKings,Conference,0,0,0,0,0,,136,209,0,2,0,,0,,,136,69,4,209,66.341,65.072,106,Playoff slot,0
-DraftKings,Spread,T2D,B,DraftKings five-model vote,DraftKings,Super Bowl,0,0,0,0,0,,136,209,0,1,0,,0,,,136,69,4,209,66.341,65.072,106,Playoff slot,0
+DraftKings,Spread,T2D,B,FanDuel · FanDuel five-model vote,FanDuel,1,14,2,0,0,16,87.500,138,209,16,0,0,87.500,10,62.500,62.500,14,2,0,16,87.500,87.500,10,Final,0
+DraftKings,Spread,T2D,B,FanDuel · FanDuel five-model vote,FanDuel,2,11,5,0,0,16,68.750,138,209,16,0,0,68.750,8,50.000,50.000,25,7,0,32,78.125,78.125,18,Final,0
+DraftKings,Spread,T2D,B,FanDuel · FanDuel five-model vote,FanDuel,3,11,5,0,0,16,68.750,138,209,16,0,0,68.750,10,62.500,62.500,36,12,0,48,75.000,75.000,28,Final,0
+DraftKings,Spread,T2D,B,FanDuel · FanDuel five-model vote,FanDuel,4,11,4,1,0,15,73.333,138,209,16,0,0,68.750,7,46.667,43.750,47,16,1,64,74.603,73.438,35,Final,0
+DraftKings,Spread,T2D,B,FanDuel · FanDuel five-model vote,FanDuel,5,8,7,0,0,15,53.333,138,209,15,0,0,53.333,8,53.333,53.333,55,23,1,79,70.513,69.620,43,Final,0
+DraftKings,Spread,T2D,B,FanDuel · FanDuel five-model vote,FanDuel,6,8,6,0,0,14,57.143,138,209,14,0,0,57.143,5,35.714,35.714,63,29,1,93,68.478,67.742,48,Final,0
+DraftKings,Spread,T2D,B,FanDuel · FanDuel five-model vote,FanDuel,7,10,3,1,0,13,76.923,138,209,14,0,0,71.429,4,30.769,28.571,73,32,2,107,69.524,68.224,52,Final,0
+DraftKings,Spread,T2D,B,FanDuel · FanDuel five-model vote,FanDuel,8,10,4,0,0,14,71.429,138,209,14,0,0,71.429,11,78.571,78.571,83,36,2,121,69.748,68.595,63,Final,0
+DraftKings,Spread,T2D,B,FanDuel · FanDuel five-model vote,FanDuel,9,9,6,0,0,15,60.000,138,209,15,0,0,60.000,8,53.333,53.333,92,42,2,136,68.657,67.647,71,Final,0
+DraftKings,Spread,T2D,B,FanDuel · FanDuel five-model vote,FanDuel,10,9,5,0,0,14,64.286,138,209,14,0,0,64.286,10,71.429,71.429,101,47,2,150,68.243,67.333,81,Final,0
+DraftKings,Spread,T2D,B,FanDuel · FanDuel five-model vote,FanDuel,11,8,5,0,0,13,61.538,138,209,13,0,0,61.538,5,38.462,38.462,109,52,2,163,67.702,66.871,86,Final,0
+DraftKings,Spread,T2D,B,FanDuel · FanDuel five-model vote,FanDuel,12,8,6,2,0,14,57.143,138,209,16,0,0,50.000,7,50.000,43.750,117,58,4,179,66.857,65.363,93,Final,0
+DraftKings,Spread,T2D,B,FanDuel · FanDuel five-model vote,FanDuel,13,10,4,0,0,14,71.429,138,209,14,0,0,71.429,5,35.714,35.714,127,62,4,193,67.196,65.803,98,Final,0
+DraftKings,Spread,T2D,B,FanDuel · FanDuel five-model vote,FanDuel,14,10,5,0,0,15,66.667,138,209,15,0,0,66.667,8,53.333,53.333,137,67,4,208,67.157,65.865,106,Final,0
+DraftKings,Spread,T2D,B,FanDuel · FanDuel five-model vote,FanDuel,15,1,0,0,0,1,100.000,138,209,1,15,0,100.000,0,0.000,0.000,138,67,4,209,67.317,66.029,106,In progress,0
+DraftKings,Spread,T2D,B,FanDuel · FanDuel five-model vote,FanDuel,16,0,0,0,0,0,,138,209,0,16,0,,0,,,138,67,4,209,67.317,66.029,106,Scheduled,0
+DraftKings,Spread,T2D,B,FanDuel · FanDuel five-model vote,FanDuel,17,0,0,0,0,0,,138,209,0,16,0,,0,,,138,67,4,209,67.317,66.029,106,Scheduled,0
+DraftKings,Spread,T2D,B,FanDuel · FanDuel five-model vote,FanDuel,18,0,0,0,0,0,,138,209,0,16,0,,0,,,138,67,4,209,67.317,66.029,106,Scheduled,0
+DraftKings,Spread,T2D,B,FanDuel · FanDuel five-model vote,FanDuel,Wild Card,0,0,0,0,0,,138,209,0,6,0,,0,,,138,67,4,209,67.317,66.029,106,Playoff slot,0
+DraftKings,Spread,T2D,B,FanDuel · FanDuel five-model vote,FanDuel,Divisional,0,0,0,0,0,,138,209,0,4,0,,0,,,138,67,4,209,67.317,66.029,106,Playoff slot,0
+DraftKings,Spread,T2D,B,FanDuel · FanDuel five-model vote,FanDuel,Conference,0,0,0,0,0,,138,209,0,2,0,,0,,,138,67,4,209,67.317,66.029,106,Playoff slot,0
+DraftKings,Spread,T2D,B,FanDuel · FanDuel five-model vote,FanDuel,Super Bowl,0,0,0,0,0,,138,209,0,1,0,,0,,,138,67,4,209,67.317,66.029,106,Playoff slot,0
 DraftKings,Spread,T1D,B,DraftKings five-model vote,DraftKings,1,10,5,1,0,15,66.667,135,209,16,0,0,62.500,8,53.333,50.000,10,5,1,16,66.667,62.500,8,Final,0
 DraftKings,Spread,T1D,B,DraftKings five-model vote,DraftKings,2,10,6,0,0,16,62.500,135,209,16,0,0,62.500,8,50.000,50.000,20,11,1,32,64.516,62.500,16,Final,0
 DraftKings,Spread,T1D,B,DraftKings five-model vote,DraftKings,3,9,6,1,0,15,60.000,135,209,16,0,0,56.250,9,60.000,56.250,29,17,2,48,63.043,60.417,25,Final,0
@@ -1385,28 +1385,28 @@ DraftKings,Spread,T5M,B,DraftKings five-model vote,DraftKings,Wild Card,0,0,0,0,
 DraftKings,Spread,T5M,B,DraftKings five-model vote,DraftKings,Divisional,0,0,0,0,0,,133,209,0,4,0,,0,,,133,69,7,209,65.842,63.636,104,Playoff slot,0
 DraftKings,Spread,T5M,B,DraftKings five-model vote,DraftKings,Conference,0,0,0,0,0,,133,209,0,2,0,,0,,,133,69,7,209,65.842,63.636,104,Playoff slot,0
 DraftKings,Spread,T5M,B,DraftKings five-model vote,DraftKings,Super Bowl,0,0,0,0,0,,133,209,0,1,0,,0,,,133,69,7,209,65.842,63.636,104,Playoff slot,0
-DraftKings,Total,T2D,A,DraftKings five-model vote,DraftKings,1,12,4,0,0,16,75.000,134,209,16,0,0,75.000,11,68.750,68.750,12,4,0,16,75.000,75.000,11,Final,0
-DraftKings,Total,T2D,A,DraftKings five-model vote,DraftKings,2,8,8,0,0,16,50.000,134,209,16,0,0,50.000,9,56.250,56.250,20,12,0,32,62.500,62.500,20,Final,0
-DraftKings,Total,T2D,A,DraftKings five-model vote,DraftKings,3,11,5,0,0,16,68.750,134,209,16,0,0,68.750,9,56.250,56.250,31,17,0,48,64.583,64.583,29,Final,0
-DraftKings,Total,T2D,A,DraftKings five-model vote,DraftKings,4,9,7,0,0,16,56.250,134,209,16,0,0,56.250,11,68.750,68.750,40,24,0,64,62.500,62.500,40,Final,0
-DraftKings,Total,T2D,A,DraftKings five-model vote,DraftKings,5,9,6,0,0,15,60.000,134,209,15,0,0,60.000,7,46.667,46.667,49,30,0,79,62.025,62.025,47,Final,0
-DraftKings,Total,T2D,A,DraftKings five-model vote,DraftKings,6,8,6,0,0,14,57.143,134,209,14,0,0,57.143,11,78.571,78.571,57,36,0,93,61.290,61.290,58,Final,0
-DraftKings,Total,T2D,A,DraftKings five-model vote,DraftKings,7,6,8,0,0,14,42.857,134,209,14,0,0,42.857,6,42.857,42.857,63,44,0,107,58.879,58.879,64,Final,0
-DraftKings,Total,T2D,A,DraftKings five-model vote,DraftKings,8,10,4,0,0,14,71.429,134,209,14,0,0,71.429,7,50.000,50.000,73,48,0,121,60.331,60.331,71,Final,0
-DraftKings,Total,T2D,A,DraftKings five-model vote,DraftKings,9,8,7,0,0,15,53.333,134,209,15,0,0,53.333,5,33.333,33.333,81,55,0,136,59.559,59.559,76,Final,0
-DraftKings,Total,T2D,A,DraftKings five-model vote,DraftKings,10,10,4,0,0,14,71.429,134,209,14,0,0,71.429,2,14.286,14.286,91,59,0,150,60.667,60.667,78,Final,0
-DraftKings,Total,T2D,A,DraftKings five-model vote,DraftKings,11,9,4,0,0,13,69.231,134,209,13,0,0,69.231,7,53.846,53.846,100,63,0,163,61.350,61.350,85,Final,0
-DraftKings,Total,T2D,A,DraftKings five-model vote,DraftKings,12,12,4,0,0,16,75.000,134,209,16,0,0,75.000,8,50.000,50.000,112,67,0,179,62.570,62.570,93,Final,0
-DraftKings,Total,T2D,A,DraftKings five-model vote,DraftKings,13,9,5,0,0,14,64.286,134,209,14,0,0,64.286,4,28.571,28.571,121,72,0,193,62.694,62.694,97,Final,0
-DraftKings,Total,T2D,A,DraftKings five-model vote,DraftKings,14,12,3,0,0,15,80.000,134,209,15,0,0,80.000,9,60.000,60.000,133,75,0,208,63.942,63.942,106,Final,0
-DraftKings,Total,T2D,A,DraftKings five-model vote,DraftKings,15,1,0,0,0,1,100.000,134,209,1,15,0,100.000,0,0.000,0.000,134,75,0,209,64.115,64.115,106,In progress,0
-DraftKings,Total,T2D,A,DraftKings five-model vote,DraftKings,16,0,0,0,0,0,,134,209,0,16,0,,0,,,134,75,0,209,64.115,64.115,106,Scheduled,0
-DraftKings,Total,T2D,A,DraftKings five-model vote,DraftKings,17,0,0,0,0,0,,134,209,0,16,0,,0,,,134,75,0,209,64.115,64.115,106,Scheduled,0
-DraftKings,Total,T2D,A,DraftKings five-model vote,DraftKings,18,0,0,0,0,0,,134,209,0,16,0,,0,,,134,75,0,209,64.115,64.115,106,Scheduled,0
-DraftKings,Total,T2D,A,DraftKings five-model vote,DraftKings,Wild Card,0,0,0,0,0,,134,209,0,6,0,,0,,,134,75,0,209,64.115,64.115,106,Playoff slot,0
-DraftKings,Total,T2D,A,DraftKings five-model vote,DraftKings,Divisional,0,0,0,0,0,,134,209,0,4,0,,0,,,134,75,0,209,64.115,64.115,106,Playoff slot,0
-DraftKings,Total,T2D,A,DraftKings five-model vote,DraftKings,Conference,0,0,0,0,0,,134,209,0,2,0,,0,,,134,75,0,209,64.115,64.115,106,Playoff slot,0
-DraftKings,Total,T2D,A,DraftKings five-model vote,DraftKings,Super Bowl,0,0,0,0,0,,134,209,0,1,0,,0,,,134,75,0,209,64.115,64.115,106,Playoff slot,0
+DraftKings,Total,T2D,B,DraftKings five-model vote,DraftKings,1,13,3,0,0,16,81.250,142,209,16,0,0,81.250,11,68.750,68.750,13,3,0,16,81.250,81.250,11,Final,0
+DraftKings,Total,T2D,B,DraftKings five-model vote,DraftKings,2,10,6,0,0,16,62.500,142,209,16,0,0,62.500,9,56.250,56.250,23,9,0,32,71.875,71.875,20,Final,0
+DraftKings,Total,T2D,B,DraftKings five-model vote,DraftKings,3,11,5,0,0,16,68.750,142,209,16,0,0,68.750,9,56.250,56.250,34,14,0,48,70.833,70.833,29,Final,0
+DraftKings,Total,T2D,B,DraftKings five-model vote,DraftKings,4,10,6,0,0,16,62.500,142,209,16,0,0,62.500,11,68.750,68.750,44,20,0,64,68.750,68.750,40,Final,0
+DraftKings,Total,T2D,B,DraftKings five-model vote,DraftKings,5,11,4,0,0,15,73.333,142,209,15,0,0,73.333,7,46.667,46.667,55,24,0,79,69.620,69.620,47,Final,0
+DraftKings,Total,T2D,B,DraftKings five-model vote,DraftKings,6,12,2,0,0,14,85.714,142,209,14,0,0,85.714,11,78.571,78.571,67,26,0,93,72.043,72.043,58,Final,0
+DraftKings,Total,T2D,B,DraftKings five-model vote,DraftKings,7,8,6,0,0,14,57.143,142,209,14,0,0,57.143,6,42.857,42.857,75,32,0,107,70.093,70.093,64,Final,0
+DraftKings,Total,T2D,B,DraftKings five-model vote,DraftKings,8,9,5,0,0,14,64.286,142,209,14,0,0,64.286,7,50.000,50.000,84,37,0,121,69.421,69.421,71,Final,0
+DraftKings,Total,T2D,B,DraftKings five-model vote,DraftKings,9,8,7,0,0,15,53.333,142,209,15,0,0,53.333,5,33.333,33.333,92,44,0,136,67.647,67.647,76,Final,0
+DraftKings,Total,T2D,B,DraftKings five-model vote,DraftKings,10,9,5,0,0,14,64.286,142,209,14,0,0,64.286,2,14.286,14.286,101,49,0,150,67.333,67.333,78,Final,0
+DraftKings,Total,T2D,B,DraftKings five-model vote,DraftKings,11,10,3,0,0,13,76.923,142,209,13,0,0,76.923,7,53.846,53.846,111,52,0,163,68.098,68.098,85,Final,0
+DraftKings,Total,T2D,B,DraftKings five-model vote,DraftKings,12,12,4,0,0,16,75.000,142,209,16,0,0,75.000,8,50.000,50.000,123,56,0,179,68.715,68.715,93,Final,0
+DraftKings,Total,T2D,B,DraftKings five-model vote,DraftKings,13,9,5,0,0,14,64.286,142,209,14,0,0,64.286,4,28.571,28.571,132,61,0,193,68.394,68.394,97,Final,0
+DraftKings,Total,T2D,B,DraftKings five-model vote,DraftKings,14,10,5,0,0,15,66.667,142,209,15,0,0,66.667,9,60.000,60.000,142,66,0,208,68.269,68.269,106,Final,0
+DraftKings,Total,T2D,B,DraftKings five-model vote,DraftKings,15,0,1,0,0,1,0.000,142,209,1,15,0,0.000,0,0.000,0.000,142,67,0,209,67.943,67.943,106,In progress,0
+DraftKings,Total,T2D,B,DraftKings five-model vote,DraftKings,16,0,0,0,0,0,,142,209,0,16,0,,0,,,142,67,0,209,67.943,67.943,106,Scheduled,0
+DraftKings,Total,T2D,B,DraftKings five-model vote,DraftKings,17,0,0,0,0,0,,142,209,0,16,0,,0,,,142,67,0,209,67.943,67.943,106,Scheduled,0
+DraftKings,Total,T2D,B,DraftKings five-model vote,DraftKings,18,0,0,0,0,0,,142,209,0,16,0,,0,,,142,67,0,209,67.943,67.943,106,Scheduled,0
+DraftKings,Total,T2D,B,DraftKings five-model vote,DraftKings,Wild Card,0,0,0,0,0,,142,209,0,6,0,,0,,,142,67,0,209,67.943,67.943,106,Playoff slot,0
+DraftKings,Total,T2D,B,DraftKings five-model vote,DraftKings,Divisional,0,0,0,0,0,,142,209,0,4,0,,0,,,142,67,0,209,67.943,67.943,106,Playoff slot,0
+DraftKings,Total,T2D,B,DraftKings five-model vote,DraftKings,Conference,0,0,0,0,0,,142,209,0,2,0,,0,,,142,67,0,209,67.943,67.943,106,Playoff slot,0
+DraftKings,Total,T2D,B,DraftKings five-model vote,DraftKings,Super Bowl,0,0,0,0,0,,142,209,0,1,0,,0,,,142,67,0,209,67.943,67.943,106,Playoff slot,0
 DraftKings,Total,T1D,B,DraftKings five-model vote,DraftKings,1,13,3,0,0,16,81.250,135,209,16,0,0,81.250,10,62.500,62.500,13,3,0,16,81.250,81.250,10,Final,0
 DraftKings,Total,T1D,B,DraftKings five-model vote,DraftKings,2,9,7,0,0,16,56.250,135,209,16,0,0,56.250,11,68.750,68.750,22,10,0,32,68.750,68.750,21,Final,0
 DraftKings,Total,T1D,B,DraftKings five-model vote,DraftKings,3,11,5,0,0,16,68.750,135,209,16,0,0,68.750,10,62.500,62.500,33,15,0,48,68.750,68.750,31,Final,0
@@ -1539,28 +1539,28 @@ DraftKings,Total,T15M,A,DraftKings five-model vote,DraftKings,Wild Card,0,0,0,0,
 DraftKings,Total,T15M,A,DraftKings five-model vote,DraftKings,Divisional,0,0,0,0,0,,137,209,0,4,0,,0,,,137,72,0,209,65.550,65.550,106,Playoff slot,0
 DraftKings,Total,T15M,A,DraftKings five-model vote,DraftKings,Conference,0,0,0,0,0,,137,209,0,2,0,,0,,,137,72,0,209,65.550,65.550,106,Playoff slot,0
 DraftKings,Total,T15M,A,DraftKings five-model vote,DraftKings,Super Bowl,0,0,0,0,0,,137,209,0,1,0,,0,,,137,72,0,209,65.550,65.550,106,Playoff slot,0
-DraftKings,Total,T10M,A,DraftKings five-model vote,DraftKings,1,11,5,0,0,16,68.750,134,209,16,0,0,68.750,8,50.000,50.000,11,5,0,16,68.750,68.750,8,Final,0
-DraftKings,Total,T10M,A,DraftKings five-model vote,DraftKings,2,9,7,0,0,16,56.250,134,209,16,0,0,56.250,10,62.500,62.500,20,12,0,32,62.500,62.500,18,Final,0
-DraftKings,Total,T10M,A,DraftKings five-model vote,DraftKings,3,10,6,0,0,16,62.500,134,209,16,0,0,62.500,9,56.250,56.250,30,18,0,48,62.500,62.500,27,Final,0
-DraftKings,Total,T10M,A,DraftKings five-model vote,DraftKings,4,7,9,0,0,16,43.750,134,209,16,0,0,43.750,11,68.750,68.750,37,27,0,64,57.812,57.812,38,Final,0
-DraftKings,Total,T10M,A,DraftKings five-model vote,DraftKings,5,9,6,0,0,15,60.000,134,209,15,0,0,60.000,7,46.667,46.667,46,33,0,79,58.228,58.228,45,Final,0
-DraftKings,Total,T10M,A,DraftKings five-model vote,DraftKings,6,10,4,0,0,14,71.429,134,209,14,0,0,71.429,4,28.571,28.571,56,37,0,93,60.215,60.215,49,Final,0
-DraftKings,Total,T10M,A,DraftKings five-model vote,DraftKings,7,8,6,0,0,14,57.143,134,209,14,0,0,57.143,8,57.143,57.143,64,43,0,107,59.813,59.813,57,Final,0
-DraftKings,Total,T10M,A,DraftKings five-model vote,DraftKings,8,11,3,0,0,14,78.571,134,209,14,0,0,78.571,5,35.714,35.714,75,46,0,121,61.983,61.983,62,Final,0
-DraftKings,Total,T10M,A,DraftKings five-model vote,DraftKings,9,7,8,0,0,15,46.667,134,209,15,0,0,46.667,7,46.667,46.667,82,54,0,136,60.294,60.294,69,Final,0
-DraftKings,Total,T10M,A,DraftKings five-model vote,DraftKings,10,8,6,0,0,14,57.143,134,209,14,0,0,57.143,6,42.857,42.857,90,60,0,150,60.000,60.000,75,Final,0
-DraftKings,Total,T10M,A,DraftKings five-model vote,DraftKings,11,9,4,0,0,13,69.231,134,209,13,0,0,69.231,6,46.154,46.154,99,64,0,163,60.736,60.736,81,Final,0
-DraftKings,Total,T10M,A,DraftKings five-model vote,DraftKings,12,15,1,0,0,16,93.750,134,209,16,0,0,93.750,9,56.250,56.250,114,65,0,179,63.687,63.687,90,Final,0
-DraftKings,Total,T10M,A,DraftKings five-model vote,DraftKings,13,9,5,0,0,14,64.286,134,209,14,0,0,64.286,8,57.143,57.143,123,70,0,193,63.731,63.731,98,Final,0
-DraftKings,Total,T10M,A,DraftKings five-model vote,DraftKings,14,10,5,0,0,15,66.667,134,209,15,0,0,66.667,9,60.000,60.000,133,75,0,208,63.942,63.942,107,Final,0
-DraftKings,Total,T10M,A,DraftKings five-model vote,DraftKings,15,1,0,0,0,1,100.000,134,209,1,15,0,100.000,1,100.000,100.000,134,75,0,209,64.115,64.115,108,In progress,0
-DraftKings,Total,T10M,A,DraftKings five-model vote,DraftKings,16,0,0,0,0,0,,134,209,0,16,0,,0,,,134,75,0,209,64.115,64.115,108,Scheduled,0
-DraftKings,Total,T10M,A,DraftKings five-model vote,DraftKings,17,0,0,0,0,0,,134,209,0,16,0,,0,,,134,75,0,209,64.115,64.115,108,Scheduled,0
-DraftKings,Total,T10M,A,DraftKings five-model vote,DraftKings,18,0,0,0,0,0,,134,209,0,16,0,,0,,,134,75,0,209,64.115,64.115,108,Scheduled,0
-DraftKings,Total,T10M,A,DraftKings five-model vote,DraftKings,Wild Card,0,0,0,0,0,,134,209,0,6,0,,0,,,134,75,0,209,64.115,64.115,108,Playoff slot,0
-DraftKings,Total,T10M,A,DraftKings five-model vote,DraftKings,Divisional,0,0,0,0,0,,134,209,0,4,0,,0,,,134,75,0,209,64.115,64.115,108,Playoff slot,0
-DraftKings,Total,T10M,A,DraftKings five-model vote,DraftKings,Conference,0,0,0,0,0,,134,209,0,2,0,,0,,,134,75,0,209,64.115,64.115,108,Playoff slot,0
-DraftKings,Total,T10M,A,DraftKings five-model vote,DraftKings,Super Bowl,0,0,0,0,0,,134,209,0,1,0,,0,,,134,75,0,209,64.115,64.115,108,Playoff slot,0
+DraftKings,Total,T10M,B,DraftKings five-model vote,DraftKings,1,8,8,0,0,16,50.000,136,209,16,0,0,50.000,8,50.000,50.000,8,8,0,16,50.000,50.000,8,Final,0
+DraftKings,Total,T10M,B,DraftKings five-model vote,DraftKings,2,7,9,0,0,16,43.750,136,209,16,0,0,43.750,10,62.500,62.500,15,17,0,32,46.875,46.875,18,Final,0
+DraftKings,Total,T10M,B,DraftKings five-model vote,DraftKings,3,11,5,0,0,16,68.750,136,209,16,0,0,68.750,9,56.250,56.250,26,22,0,48,54.167,54.167,27,Final,0
+DraftKings,Total,T10M,B,DraftKings five-model vote,DraftKings,4,9,7,0,0,16,56.250,136,209,16,0,0,56.250,11,68.750,68.750,35,29,0,64,54.688,54.688,38,Final,0
+DraftKings,Total,T10M,B,DraftKings five-model vote,DraftKings,5,12,3,0,0,15,80.000,136,209,15,0,0,80.000,7,46.667,46.667,47,32,0,79,59.494,59.494,45,Final,0
+DraftKings,Total,T10M,B,DraftKings five-model vote,DraftKings,6,8,6,0,0,14,57.143,136,209,14,0,0,57.143,4,28.571,28.571,55,38,0,93,59.140,59.140,49,Final,0
+DraftKings,Total,T10M,B,DraftKings five-model vote,DraftKings,7,9,5,0,0,14,64.286,136,209,14,0,0,64.286,8,57.143,57.143,64,43,0,107,59.813,59.813,57,Final,0
+DraftKings,Total,T10M,B,DraftKings five-model vote,DraftKings,8,10,4,0,0,14,71.429,136,209,14,0,0,71.429,5,35.714,35.714,74,47,0,121,61.157,61.157,62,Final,0
+DraftKings,Total,T10M,B,DraftKings five-model vote,DraftKings,9,10,5,0,0,15,66.667,136,209,15,0,0,66.667,7,46.667,46.667,84,52,0,136,61.765,61.765,69,Final,0
+DraftKings,Total,T10M,B,DraftKings five-model vote,DraftKings,10,11,3,0,0,14,78.571,136,209,14,0,0,78.571,6,42.857,42.857,95,55,0,150,63.333,63.333,75,Final,0
+DraftKings,Total,T10M,B,DraftKings five-model vote,DraftKings,11,9,4,0,0,13,69.231,136,209,13,0,0,69.231,6,46.154,46.154,104,59,0,163,63.804,63.804,81,Final,0
+DraftKings,Total,T10M,B,DraftKings five-model vote,DraftKings,12,12,4,0,0,16,75.000,136,209,16,0,0,75.000,9,56.250,56.250,116,63,0,179,64.804,64.804,90,Final,0
+DraftKings,Total,T10M,B,DraftKings five-model vote,DraftKings,13,10,4,0,0,14,71.429,136,209,14,0,0,71.429,8,57.143,57.143,126,67,0,193,65.285,65.285,98,Final,0
+DraftKings,Total,T10M,B,DraftKings five-model vote,DraftKings,14,9,6,0,0,15,60.000,136,209,15,0,0,60.000,9,60.000,60.000,135,73,0,208,64.904,64.904,107,Final,0
+DraftKings,Total,T10M,B,DraftKings five-model vote,DraftKings,15,1,0,0,0,1,100.000,136,209,1,15,0,100.000,1,100.000,100.000,136,73,0,209,65.072,65.072,108,In progress,0
+DraftKings,Total,T10M,B,DraftKings five-model vote,DraftKings,16,0,0,0,0,0,,136,209,0,16,0,,0,,,136,73,0,209,65.072,65.072,108,Scheduled,0
+DraftKings,Total,T10M,B,DraftKings five-model vote,DraftKings,17,0,0,0,0,0,,136,209,0,16,0,,0,,,136,73,0,209,65.072,65.072,108,Scheduled,0
+DraftKings,Total,T10M,B,DraftKings five-model vote,DraftKings,18,0,0,0,0,0,,136,209,0,16,0,,0,,,136,73,0,209,65.072,65.072,108,Scheduled,0
+DraftKings,Total,T10M,B,DraftKings five-model vote,DraftKings,Wild Card,0,0,0,0,0,,136,209,0,6,0,,0,,,136,73,0,209,65.072,65.072,108,Playoff slot,0
+DraftKings,Total,T10M,B,DraftKings five-model vote,DraftKings,Divisional,0,0,0,0,0,,136,209,0,4,0,,0,,,136,73,0,209,65.072,65.072,108,Playoff slot,0
+DraftKings,Total,T10M,B,DraftKings five-model vote,DraftKings,Conference,0,0,0,0,0,,136,209,0,2,0,,0,,,136,73,0,209,65.072,65.072,108,Playoff slot,0
+DraftKings,Total,T10M,B,DraftKings five-model vote,DraftKings,Super Bowl,0,0,0,0,0,,136,209,0,1,0,,0,,,136,73,0,209,65.072,65.072,108,Playoff slot,0
 DraftKings,Total,T5M,B,Polymarket US · Five-model vote,Polymarket US,1,12,4,0,0,16,75.000,136,209,16,0,0,75.000,8,50.000,50.000,12,4,0,16,75.000,75.000,8,Final,0
 DraftKings,Total,T5M,B,Polymarket US · Five-model vote,Polymarket US,2,7,9,0,0,16,43.750,136,209,16,0,0,43.750,11,68.750,68.750,19,13,0,32,59.375,59.375,19,Final,0
 DraftKings,Total,T5M,B,Polymarket US · Five-model vote,Polymarket US,3,11,5,0,0,16,68.750,136,209,16,0,0,68.750,9,56.250,56.250,30,18,0,48,62.500,62.500,28,Final,0
@@ -1781,28 +1781,28 @@ DraftKings,Winner,T5M,B,FanDuel · FanDuel five-model vote,FanDuel,Wild Card,0,0
 DraftKings,Winner,T5M,B,FanDuel · FanDuel five-model vote,FanDuel,Divisional,0,0,0,0,0,,151,209,0,4,0,,0,,,151,57,1,209,72.596,72.249,140,Playoff slot,0
 DraftKings,Winner,T5M,B,FanDuel · FanDuel five-model vote,FanDuel,Conference,0,0,0,0,0,,151,209,0,2,0,,0,,,151,57,1,209,72.596,72.249,140,Playoff slot,0
 DraftKings,Winner,T5M,B,FanDuel · FanDuel five-model vote,FanDuel,Super Bowl,0,0,0,0,0,,151,209,0,1,0,,0,,,151,57,1,209,72.596,72.249,140,Playoff slot,0
-FanDuel,Spread,T2D,B,FanDuel five-model vote,FanDuel,1,11,5,0,0,16,68.750,135,209,16,0,0,68.750,9,56.250,56.250,11,5,0,16,68.750,68.750,9,Final,0
-FanDuel,Spread,T2D,B,FanDuel five-model vote,FanDuel,2,6,10,0,0,16,37.500,135,209,16,0,0,37.500,8,50.000,50.000,17,15,0,32,53.125,53.125,17,Final,0
-FanDuel,Spread,T2D,B,FanDuel five-model vote,FanDuel,3,10,6,0,0,16,62.500,135,209,16,0,0,62.500,10,62.500,62.500,27,21,0,48,56.250,56.250,27,Final,0
-FanDuel,Spread,T2D,B,FanDuel five-model vote,FanDuel,4,10,5,1,0,15,66.667,135,209,16,0,0,62.500,5,33.333,31.250,37,26,1,64,58.730,57.812,32,Final,0
-FanDuel,Spread,T2D,B,FanDuel five-model vote,FanDuel,5,9,6,0,0,15,60.000,135,209,15,0,0,60.000,8,53.333,53.333,46,32,1,79,58.974,58.228,40,Final,0
-FanDuel,Spread,T2D,B,FanDuel five-model vote,FanDuel,6,7,7,0,0,14,50.000,135,209,14,0,0,50.000,5,35.714,35.714,53,39,1,93,57.609,56.989,45,Final,0
-FanDuel,Spread,T2D,B,FanDuel five-model vote,FanDuel,7,9,4,1,0,13,69.231,135,209,14,0,0,64.286,5,38.462,35.714,62,43,2,107,59.048,57.944,50,Final,0
-FanDuel,Spread,T2D,B,FanDuel five-model vote,FanDuel,8,12,2,0,0,14,85.714,135,209,14,0,0,85.714,8,57.143,57.143,74,45,2,121,62.185,61.157,58,Final,0
-FanDuel,Spread,T2D,B,FanDuel five-model vote,FanDuel,9,10,5,0,0,15,66.667,135,209,15,0,0,66.667,11,73.333,73.333,84,50,2,136,62.687,61.765,69,Final,0
-FanDuel,Spread,T2D,B,FanDuel five-model vote,FanDuel,10,11,3,0,0,14,78.571,135,209,14,0,0,78.571,2,14.286,14.286,95,53,2,150,64.189,63.333,71,Final,0
-FanDuel,Spread,T2D,B,FanDuel five-model vote,FanDuel,11,9,4,0,0,13,69.231,135,209,13,0,0,69.231,7,53.846,53.846,104,57,2,163,64.596,63.804,78,Final,0
-FanDuel,Spread,T2D,B,FanDuel five-model vote,FanDuel,12,11,5,0,0,16,68.750,135,209,16,0,0,68.750,8,50.000,50.000,115,62,2,179,64.972,64.246,86,Final,0
-FanDuel,Spread,T2D,B,FanDuel five-model vote,FanDuel,13,9,5,0,0,14,64.286,135,209,14,0,0,64.286,9,64.286,64.286,124,67,2,193,64.921,64.249,95,Final,0
-FanDuel,Spread,T2D,B,FanDuel five-model vote,FanDuel,14,10,5,0,0,15,66.667,135,209,15,0,0,66.667,8,53.333,53.333,134,72,2,208,65.049,64.423,103,Final,0
-FanDuel,Spread,T2D,B,FanDuel five-model vote,FanDuel,15,1,0,0,0,1,100.000,135,209,1,15,0,100.000,0,0.000,0.000,135,72,2,209,65.217,64.593,103,In progress,0
-FanDuel,Spread,T2D,B,FanDuel five-model vote,FanDuel,16,0,0,0,0,0,,135,209,0,16,0,,0,,,135,72,2,209,65.217,64.593,103,Scheduled,0
-FanDuel,Spread,T2D,B,FanDuel five-model vote,FanDuel,17,0,0,0,0,0,,135,209,0,16,0,,0,,,135,72,2,209,65.217,64.593,103,Scheduled,0
-FanDuel,Spread,T2D,B,FanDuel five-model vote,FanDuel,18,0,0,0,0,0,,135,209,0,16,0,,0,,,135,72,2,209,65.217,64.593,103,Scheduled,0
-FanDuel,Spread,T2D,B,FanDuel five-model vote,FanDuel,Wild Card,0,0,0,0,0,,135,209,0,6,0,,0,,,135,72,2,209,65.217,64.593,103,Playoff slot,0
-FanDuel,Spread,T2D,B,FanDuel five-model vote,FanDuel,Divisional,0,0,0,0,0,,135,209,0,4,0,,0,,,135,72,2,209,65.217,64.593,103,Playoff slot,0
-FanDuel,Spread,T2D,B,FanDuel five-model vote,FanDuel,Conference,0,0,0,0,0,,135,209,0,2,0,,0,,,135,72,2,209,65.217,64.593,103,Playoff slot,0
-FanDuel,Spread,T2D,B,FanDuel five-model vote,FanDuel,Super Bowl,0,0,0,0,0,,135,209,0,1,0,,0,,,135,72,2,209,65.217,64.593,103,Playoff slot,0
+FanDuel,Spread,T2D,B,FanDuel five-model vote,FanDuel,1,12,4,0,0,16,75.000,141,209,16,0,0,75.000,9,56.250,56.250,12,4,0,16,75.000,75.000,9,Final,0
+FanDuel,Spread,T2D,B,FanDuel five-model vote,FanDuel,2,11,5,0,0,16,68.750,141,209,16,0,0,68.750,8,50.000,50.000,23,9,0,32,71.875,71.875,17,Final,0
+FanDuel,Spread,T2D,B,FanDuel five-model vote,FanDuel,3,12,4,0,0,16,75.000,141,209,16,0,0,75.000,10,62.500,62.500,35,13,0,48,72.917,72.917,27,Final,0
+FanDuel,Spread,T2D,B,FanDuel five-model vote,FanDuel,4,10,5,1,0,15,66.667,141,209,16,0,0,62.500,5,33.333,31.250,45,18,1,64,71.429,70.312,32,Final,0
+FanDuel,Spread,T2D,B,FanDuel five-model vote,FanDuel,5,9,6,0,0,15,60.000,141,209,15,0,0,60.000,8,53.333,53.333,54,24,1,79,69.231,68.354,40,Final,0
+FanDuel,Spread,T2D,B,FanDuel five-model vote,FanDuel,6,9,5,0,0,14,64.286,141,209,14,0,0,64.286,5,35.714,35.714,63,29,1,93,68.478,67.742,45,Final,0
+FanDuel,Spread,T2D,B,FanDuel five-model vote,FanDuel,7,10,3,1,0,13,76.923,141,209,14,0,0,71.429,5,38.462,35.714,73,32,2,107,69.524,68.224,50,Final,0
+FanDuel,Spread,T2D,B,FanDuel five-model vote,FanDuel,8,9,5,0,0,14,64.286,141,209,14,0,0,64.286,8,57.143,57.143,82,37,2,121,68.908,67.769,58,Final,0
+FanDuel,Spread,T2D,B,FanDuel five-model vote,FanDuel,9,9,6,0,0,15,60.000,141,209,15,0,0,60.000,11,73.333,73.333,91,43,2,136,67.910,66.912,69,Final,0
+FanDuel,Spread,T2D,B,FanDuel five-model vote,FanDuel,10,10,4,0,0,14,71.429,141,209,14,0,0,71.429,2,14.286,14.286,101,47,2,150,68.243,67.333,71,Final,0
+FanDuel,Spread,T2D,B,FanDuel five-model vote,FanDuel,11,8,5,0,0,13,61.538,141,209,13,0,0,61.538,7,53.846,53.846,109,52,2,163,67.702,66.871,78,Final,0
+FanDuel,Spread,T2D,B,FanDuel five-model vote,FanDuel,12,10,6,0,0,16,62.500,141,209,16,0,0,62.500,8,50.000,50.000,119,58,2,179,67.232,66.480,86,Final,0
+FanDuel,Spread,T2D,B,FanDuel five-model vote,FanDuel,13,10,4,0,0,14,71.429,141,209,14,0,0,71.429,9,64.286,64.286,129,62,2,193,67.539,66.839,95,Final,0
+FanDuel,Spread,T2D,B,FanDuel five-model vote,FanDuel,14,11,4,0,0,15,73.333,141,209,15,0,0,73.333,8,53.333,53.333,140,66,2,208,67.961,67.308,103,Final,0
+FanDuel,Spread,T2D,B,FanDuel five-model vote,FanDuel,15,1,0,0,0,1,100.000,141,209,1,15,0,100.000,0,0.000,0.000,141,66,2,209,68.116,67.464,103,In progress,0
+FanDuel,Spread,T2D,B,FanDuel five-model vote,FanDuel,16,0,0,0,0,0,,141,209,0,16,0,,0,,,141,66,2,209,68.116,67.464,103,Scheduled,0
+FanDuel,Spread,T2D,B,FanDuel five-model vote,FanDuel,17,0,0,0,0,0,,141,209,0,16,0,,0,,,141,66,2,209,68.116,67.464,103,Scheduled,0
+FanDuel,Spread,T2D,B,FanDuel five-model vote,FanDuel,18,0,0,0,0,0,,141,209,0,16,0,,0,,,141,66,2,209,68.116,67.464,103,Scheduled,0
+FanDuel,Spread,T2D,B,FanDuel five-model vote,FanDuel,Wild Card,0,0,0,0,0,,141,209,0,6,0,,0,,,141,66,2,209,68.116,67.464,103,Playoff slot,0
+FanDuel,Spread,T2D,B,FanDuel five-model vote,FanDuel,Divisional,0,0,0,0,0,,141,209,0,4,0,,0,,,141,66,2,209,68.116,67.464,103,Playoff slot,0
+FanDuel,Spread,T2D,B,FanDuel five-model vote,FanDuel,Conference,0,0,0,0,0,,141,209,0,2,0,,0,,,141,66,2,209,68.116,67.464,103,Playoff slot,0
+FanDuel,Spread,T2D,B,FanDuel five-model vote,FanDuel,Super Bowl,0,0,0,0,0,,141,209,0,1,0,,0,,,141,66,2,209,68.116,67.464,103,Playoff slot,0
 FanDuel,Spread,T1D,B,FanDuel five-model vote,FanDuel,1,12,4,0,0,16,75.000,137,209,16,0,0,75.000,10,62.500,62.500,12,4,0,16,75.000,75.000,10,Final,0
 FanDuel,Spread,T1D,B,FanDuel five-model vote,FanDuel,2,11,5,0,0,16,68.750,137,209,16,0,0,68.750,10,62.500,62.500,23,9,0,32,71.875,71.875,20,Final,0
 FanDuel,Spread,T1D,B,FanDuel five-model vote,FanDuel,3,10,6,0,0,16,62.500,137,209,16,0,0,62.500,11,68.750,68.750,33,15,0,48,68.750,68.750,31,Final,0
@@ -2023,28 +2023,28 @@ FanDuel,Total,T1D,B,FanDuel five-model vote,FanDuel,Wild Card,0,0,0,0,0,,141,209
 FanDuel,Total,T1D,B,FanDuel five-model vote,FanDuel,Divisional,0,0,0,0,0,,141,209,0,4,0,,0,,,141,68,0,209,67.464,67.464,110,Playoff slot,0
 FanDuel,Total,T1D,B,FanDuel five-model vote,FanDuel,Conference,0,0,0,0,0,,141,209,0,2,0,,0,,,141,68,0,209,67.464,67.464,110,Playoff slot,0
 FanDuel,Total,T1D,B,FanDuel five-model vote,FanDuel,Super Bowl,0,0,0,0,0,,141,209,0,1,0,,0,,,141,68,0,209,67.464,67.464,110,Playoff slot,0
-FanDuel,Total,T2H,A,FanDuel five-model vote,FanDuel,1,11,5,0,0,16,68.750,136,209,16,0,0,68.750,7,43.750,43.750,11,5,0,16,68.750,68.750,7,Final,0
-FanDuel,Total,T2H,A,FanDuel five-model vote,FanDuel,2,9,7,0,0,16,56.250,136,209,16,0,0,56.250,13,81.250,81.250,20,12,0,32,62.500,62.500,20,Final,0
-FanDuel,Total,T2H,A,FanDuel five-model vote,FanDuel,3,12,4,0,0,16,75.000,136,209,16,0,0,75.000,8,50.000,50.000,32,16,0,48,66.667,66.667,28,Final,0
-FanDuel,Total,T2H,A,FanDuel five-model vote,FanDuel,4,9,7,0,0,16,56.250,136,209,16,0,0,56.250,8,50.000,50.000,41,23,0,64,64.062,64.062,36,Final,0
-FanDuel,Total,T2H,A,FanDuel five-model vote,FanDuel,5,10,5,0,0,15,66.667,136,209,15,0,0,66.667,6,40.000,40.000,51,28,0,79,64.557,64.557,42,Final,0
-FanDuel,Total,T2H,A,FanDuel five-model vote,FanDuel,6,8,6,0,0,14,57.143,136,209,14,0,0,57.143,7,50.000,50.000,59,34,0,93,63.441,63.441,49,Final,0
-FanDuel,Total,T2H,A,FanDuel five-model vote,FanDuel,7,9,5,0,0,14,64.286,136,209,14,0,0,64.286,6,42.857,42.857,68,39,0,107,63.551,63.551,55,Final,0
-FanDuel,Total,T2H,A,FanDuel five-model vote,FanDuel,8,10,4,0,0,14,71.429,136,209,14,0,0,71.429,5,35.714,35.714,78,43,0,121,64.463,64.463,60,Final,0
-FanDuel,Total,T2H,A,FanDuel five-model vote,FanDuel,9,8,7,0,0,15,53.333,136,209,15,0,0,53.333,9,60.000,60.000,86,50,0,136,63.235,63.235,69,Final,0
-FanDuel,Total,T2H,A,FanDuel five-model vote,FanDuel,10,7,7,0,0,14,50.000,136,209,14,0,0,50.000,4,28.571,28.571,93,57,0,150,62.000,62.000,73,Final,0
-FanDuel,Total,T2H,A,FanDuel five-model vote,FanDuel,11,8,5,0,0,13,61.538,136,209,13,0,0,61.538,6,46.154,46.154,101,62,0,163,61.963,61.963,79,Final,0
-FanDuel,Total,T2H,A,FanDuel five-model vote,FanDuel,12,14,2,0,0,16,87.500,136,209,16,0,0,87.500,7,43.750,43.750,115,64,0,179,64.246,64.246,86,Final,0
-FanDuel,Total,T2H,A,FanDuel five-model vote,FanDuel,13,9,5,0,0,14,64.286,136,209,14,0,0,64.286,7,50.000,50.000,124,69,0,193,64.249,64.249,93,Final,0
-FanDuel,Total,T2H,A,FanDuel five-model vote,FanDuel,14,11,4,0,0,15,73.333,136,209,15,0,0,73.333,7,46.667,46.667,135,73,0,208,64.904,64.904,100,Final,0
-FanDuel,Total,T2H,A,FanDuel five-model vote,FanDuel,15,1,0,0,0,1,100.000,136,209,1,15,0,100.000,1,100.000,100.000,136,73,0,209,65.072,65.072,101,In progress,0
-FanDuel,Total,T2H,A,FanDuel five-model vote,FanDuel,16,0,0,0,0,0,,136,209,0,16,0,,0,,,136,73,0,209,65.072,65.072,101,Scheduled,0
-FanDuel,Total,T2H,A,FanDuel five-model vote,FanDuel,17,0,0,0,0,0,,136,209,0,16,0,,0,,,136,73,0,209,65.072,65.072,101,Scheduled,0
-FanDuel,Total,T2H,A,FanDuel five-model vote,FanDuel,18,0,0,0,0,0,,136,209,0,16,0,,0,,,136,73,0,209,65.072,65.072,101,Scheduled,0
-FanDuel,Total,T2H,A,FanDuel five-model vote,FanDuel,Wild Card,0,0,0,0,0,,136,209,0,6,0,,0,,,136,73,0,209,65.072,65.072,101,Playoff slot,0
-FanDuel,Total,T2H,A,FanDuel five-model vote,FanDuel,Divisional,0,0,0,0,0,,136,209,0,4,0,,0,,,136,73,0,209,65.072,65.072,101,Playoff slot,0
-FanDuel,Total,T2H,A,FanDuel five-model vote,FanDuel,Conference,0,0,0,0,0,,136,209,0,2,0,,0,,,136,73,0,209,65.072,65.072,101,Playoff slot,0
-FanDuel,Total,T2H,A,FanDuel five-model vote,FanDuel,Super Bowl,0,0,0,0,0,,136,209,0,1,0,,0,,,136,73,0,209,65.072,65.072,101,Playoff slot,0
+FanDuel,Total,T2H,B,FanDuel five-model vote,FanDuel,1,14,2,0,0,16,87.500,144,209,16,0,0,87.500,7,43.750,43.750,14,2,0,16,87.500,87.500,7,Final,0
+FanDuel,Total,T2H,B,FanDuel five-model vote,FanDuel,2,9,7,0,0,16,56.250,144,209,16,0,0,56.250,13,81.250,81.250,23,9,0,32,71.875,71.875,20,Final,0
+FanDuel,Total,T2H,B,FanDuel five-model vote,FanDuel,3,9,7,0,0,16,56.250,144,209,16,0,0,56.250,8,50.000,50.000,32,16,0,48,66.667,66.667,28,Final,0
+FanDuel,Total,T2H,B,FanDuel five-model vote,FanDuel,4,7,9,0,0,16,43.750,144,209,16,0,0,43.750,8,50.000,50.000,39,25,0,64,60.938,60.938,36,Final,0
+FanDuel,Total,T2H,B,FanDuel five-model vote,FanDuel,5,9,6,0,0,15,60.000,144,209,15,0,0,60.000,6,40.000,40.000,48,31,0,79,60.759,60.759,42,Final,0
+FanDuel,Total,T2H,B,FanDuel five-model vote,FanDuel,6,13,1,0,0,14,92.857,144,209,14,0,0,92.857,7,50.000,50.000,61,32,0,93,65.591,65.591,49,Final,0
+FanDuel,Total,T2H,B,FanDuel five-model vote,FanDuel,7,10,4,0,0,14,71.429,144,209,14,0,0,71.429,6,42.857,42.857,71,36,0,107,66.355,66.355,55,Final,0
+FanDuel,Total,T2H,B,FanDuel five-model vote,FanDuel,8,9,5,0,0,14,64.286,144,209,14,0,0,64.286,5,35.714,35.714,80,41,0,121,66.116,66.116,60,Final,0
+FanDuel,Total,T2H,B,FanDuel five-model vote,FanDuel,9,11,4,0,0,15,73.333,144,209,15,0,0,73.333,9,60.000,60.000,91,45,0,136,66.912,66.912,69,Final,0
+FanDuel,Total,T2H,B,FanDuel five-model vote,FanDuel,10,9,5,0,0,14,64.286,144,209,14,0,0,64.286,4,28.571,28.571,100,50,0,150,66.667,66.667,73,Final,0
+FanDuel,Total,T2H,B,FanDuel five-model vote,FanDuel,11,10,3,0,0,13,76.923,144,209,13,0,0,76.923,6,46.154,46.154,110,53,0,163,67.485,67.485,79,Final,0
+FanDuel,Total,T2H,B,FanDuel five-model vote,FanDuel,12,14,2,0,0,16,87.500,144,209,16,0,0,87.500,7,43.750,43.750,124,55,0,179,69.274,69.274,86,Final,0
+FanDuel,Total,T2H,B,FanDuel five-model vote,FanDuel,13,10,4,0,0,14,71.429,144,209,14,0,0,71.429,7,50.000,50.000,134,59,0,193,69.430,69.430,93,Final,0
+FanDuel,Total,T2H,B,FanDuel five-model vote,FanDuel,14,10,5,0,0,15,66.667,144,209,15,0,0,66.667,7,46.667,46.667,144,64,0,208,69.231,69.231,100,Final,0
+FanDuel,Total,T2H,B,FanDuel five-model vote,FanDuel,15,0,1,0,0,1,0.000,144,209,1,15,0,0.000,1,100.000,100.000,144,65,0,209,68.900,68.900,101,In progress,0
+FanDuel,Total,T2H,B,FanDuel five-model vote,FanDuel,16,0,0,0,0,0,,144,209,0,16,0,,0,,,144,65,0,209,68.900,68.900,101,Scheduled,0
+FanDuel,Total,T2H,B,FanDuel five-model vote,FanDuel,17,0,0,0,0,0,,144,209,0,16,0,,0,,,144,65,0,209,68.900,68.900,101,Scheduled,0
+FanDuel,Total,T2H,B,FanDuel five-model vote,FanDuel,18,0,0,0,0,0,,144,209,0,16,0,,0,,,144,65,0,209,68.900,68.900,101,Scheduled,0
+FanDuel,Total,T2H,B,FanDuel five-model vote,FanDuel,Wild Card,0,0,0,0,0,,144,209,0,6,0,,0,,,144,65,0,209,68.900,68.900,101,Playoff slot,0
+FanDuel,Total,T2H,B,FanDuel five-model vote,FanDuel,Divisional,0,0,0,0,0,,144,209,0,4,0,,0,,,144,65,0,209,68.900,68.900,101,Playoff slot,0
+FanDuel,Total,T2H,B,FanDuel five-model vote,FanDuel,Conference,0,0,0,0,0,,144,209,0,2,0,,0,,,144,65,0,209,68.900,68.900,101,Playoff slot,0
+FanDuel,Total,T2H,B,FanDuel five-model vote,FanDuel,Super Bowl,0,0,0,0,0,,144,209,0,1,0,,0,,,144,65,0,209,68.900,68.900,101,Playoff slot,0
 FanDuel,Total,T1H,B,FanDuel five-model vote,FanDuel,1,11,5,0,0,16,68.750,141,209,16,0,0,68.750,7,43.750,43.750,11,5,0,16,68.750,68.750,7,Final,0
 FanDuel,Total,T1H,B,FanDuel five-model vote,FanDuel,2,9,7,0,0,16,56.250,141,209,16,0,0,56.250,14,87.500,87.500,20,12,0,32,62.500,62.500,21,Final,0
 FanDuel,Total,T1H,B,FanDuel five-model vote,FanDuel,3,11,5,0,0,16,68.750,141,209,16,0,0,68.750,8,50.000,50.000,31,17,0,48,64.583,64.583,29,Final,0
@@ -2089,28 +2089,28 @@ FanDuel,Total,T45M,A,Polymarket US · FanDuel five-model vote,Polymarket US,Wild
 FanDuel,Total,T45M,A,Polymarket US · FanDuel five-model vote,Polymarket US,Divisional,0,0,0,0,0,,139,209,0,4,0,,0,,,139,70,0,209,66.507,66.507,102,Playoff slot,0
 FanDuel,Total,T45M,A,Polymarket US · FanDuel five-model vote,Polymarket US,Conference,0,0,0,0,0,,139,209,0,2,0,,0,,,139,70,0,209,66.507,66.507,102,Playoff slot,0
 FanDuel,Total,T45M,A,Polymarket US · FanDuel five-model vote,Polymarket US,Super Bowl,0,0,0,0,0,,139,209,0,1,0,,0,,,139,70,0,209,66.507,66.507,102,Playoff slot,0
-FanDuel,Total,T30M,A,FanDuel five-model vote,FanDuel,1,11,5,0,0,16,68.750,136,209,16,0,0,68.750,9,56.250,56.250,11,5,0,16,68.750,68.750,9,Final,0
-FanDuel,Total,T30M,A,FanDuel five-model vote,FanDuel,2,13,3,0,0,16,81.250,136,209,16,0,0,81.250,14,87.500,87.500,24,8,0,32,75.000,75.000,23,Final,0
-FanDuel,Total,T30M,A,FanDuel five-model vote,FanDuel,3,8,8,0,0,16,50.000,136,209,16,0,0,50.000,5,31.250,31.250,32,16,0,48,66.667,66.667,28,Final,0
-FanDuel,Total,T30M,A,FanDuel five-model vote,FanDuel,4,13,3,0,0,16,81.250,136,209,16,0,0,81.250,9,56.250,56.250,45,19,0,64,70.312,70.312,37,Final,0
-FanDuel,Total,T30M,A,FanDuel five-model vote,FanDuel,5,10,5,0,0,15,66.667,136,209,15,0,0,66.667,7,46.667,46.667,55,24,0,79,69.620,69.620,44,Final,0
-FanDuel,Total,T30M,A,FanDuel five-model vote,FanDuel,6,9,5,0,0,14,64.286,136,209,14,0,0,64.286,6,42.857,42.857,64,29,0,93,68.817,68.817,50,Final,0
-FanDuel,Total,T30M,A,FanDuel five-model vote,FanDuel,7,11,3,0,0,14,78.571,136,209,14,0,0,78.571,8,57.143,57.143,75,32,0,107,70.093,70.093,58,Final,0
-FanDuel,Total,T30M,A,FanDuel five-model vote,FanDuel,8,10,4,0,0,14,71.429,136,209,14,0,0,71.429,7,50.000,50.000,85,36,0,121,70.248,70.248,65,Final,0
-FanDuel,Total,T30M,A,FanDuel five-model vote,FanDuel,9,8,7,0,0,15,53.333,136,209,15,0,0,53.333,9,60.000,60.000,93,43,0,136,68.382,68.382,74,Final,0
-FanDuel,Total,T30M,A,FanDuel five-model vote,FanDuel,10,4,10,0,0,14,28.571,136,209,14,0,0,28.571,3,21.429,21.429,97,53,0,150,64.667,64.667,77,Final,0
-FanDuel,Total,T30M,A,FanDuel five-model vote,FanDuel,11,9,4,0,0,13,69.231,136,209,13,0,0,69.231,5,38.462,38.462,106,57,0,163,65.031,65.031,82,Final,0
-FanDuel,Total,T30M,A,FanDuel five-model vote,FanDuel,12,11,5,0,0,16,68.750,136,209,16,0,0,68.750,7,43.750,43.750,117,62,0,179,65.363,65.363,89,Final,0
-FanDuel,Total,T30M,A,FanDuel five-model vote,FanDuel,13,10,4,0,0,14,71.429,136,209,14,0,0,71.429,9,64.286,64.286,127,66,0,193,65.803,65.803,98,Final,0
-FanDuel,Total,T30M,A,FanDuel five-model vote,FanDuel,14,8,7,0,0,15,53.333,136,209,15,0,0,53.333,6,40.000,40.000,135,73,0,208,64.904,64.904,104,Final,0
-FanDuel,Total,T30M,A,FanDuel five-model vote,FanDuel,15,1,0,0,0,1,100.000,136,209,1,15,0,100.000,1,100.000,100.000,136,73,0,209,65.072,65.072,105,In progress,0
-FanDuel,Total,T30M,A,FanDuel five-model vote,FanDuel,16,0,0,0,0,0,,136,209,0,16,0,,0,,,136,73,0,209,65.072,65.072,105,Scheduled,0
-FanDuel,Total,T30M,A,FanDuel five-model vote,FanDuel,17,0,0,0,0,0,,136,209,0,16,0,,0,,,136,73,0,209,65.072,65.072,105,Scheduled,0
-FanDuel,Total,T30M,A,FanDuel five-model vote,FanDuel,18,0,0,0,0,0,,136,209,0,16,0,,0,,,136,73,0,209,65.072,65.072,105,Scheduled,0
-FanDuel,Total,T30M,A,FanDuel five-model vote,FanDuel,Wild Card,0,0,0,0,0,,136,209,0,6,0,,0,,,136,73,0,209,65.072,65.072,105,Playoff slot,0
-FanDuel,Total,T30M,A,FanDuel five-model vote,FanDuel,Divisional,0,0,0,0,0,,136,209,0,4,0,,0,,,136,73,0,209,65.072,65.072,105,Playoff slot,0
-FanDuel,Total,T30M,A,FanDuel five-model vote,FanDuel,Conference,0,0,0,0,0,,136,209,0,2,0,,0,,,136,73,0,209,65.072,65.072,105,Playoff slot,0
-FanDuel,Total,T30M,A,FanDuel five-model vote,FanDuel,Super Bowl,0,0,0,0,0,,136,209,0,1,0,,0,,,136,73,0,209,65.072,65.072,105,Playoff slot,0
+FanDuel,Total,T30M,A,FanDuel five-model vote,FanDuel,1,14,2,0,0,16,87.500,138,209,16,0,0,87.500,9,56.250,56.250,14,2,0,16,87.500,87.500,9,Final,0
+FanDuel,Total,T30M,A,FanDuel five-model vote,FanDuel,2,8,8,0,0,16,50.000,138,209,16,0,0,50.000,14,87.500,87.500,22,10,0,32,68.750,68.750,23,Final,0
+FanDuel,Total,T30M,A,FanDuel five-model vote,FanDuel,3,11,5,0,0,16,68.750,138,209,16,0,0,68.750,5,31.250,31.250,33,15,0,48,68.750,68.750,28,Final,0
+FanDuel,Total,T30M,A,FanDuel five-model vote,FanDuel,4,8,8,0,0,16,50.000,138,209,16,0,0,50.000,9,56.250,56.250,41,23,0,64,64.062,64.062,37,Final,0
+FanDuel,Total,T30M,A,FanDuel five-model vote,FanDuel,5,10,5,0,0,15,66.667,138,209,15,0,0,66.667,7,46.667,46.667,51,28,0,79,64.557,64.557,44,Final,0
+FanDuel,Total,T30M,A,FanDuel five-model vote,FanDuel,6,10,4,0,0,14,71.429,138,209,14,0,0,71.429,6,42.857,42.857,61,32,0,93,65.591,65.591,50,Final,0
+FanDuel,Total,T30M,A,FanDuel five-model vote,FanDuel,7,9,5,0,0,14,64.286,138,209,14,0,0,64.286,8,57.143,57.143,70,37,0,107,65.421,65.421,58,Final,0
+FanDuel,Total,T30M,A,FanDuel five-model vote,FanDuel,8,10,4,0,0,14,71.429,138,209,14,0,0,71.429,7,50.000,50.000,80,41,0,121,66.116,66.116,65,Final,0
+FanDuel,Total,T30M,A,FanDuel five-model vote,FanDuel,9,8,7,0,0,15,53.333,138,209,15,0,0,53.333,9,60.000,60.000,88,48,0,136,64.706,64.706,74,Final,0
+FanDuel,Total,T30M,A,FanDuel five-model vote,FanDuel,10,8,6,0,0,14,57.143,138,209,14,0,0,57.143,3,21.429,21.429,96,54,0,150,64.000,64.000,77,Final,0
+FanDuel,Total,T30M,A,FanDuel five-model vote,FanDuel,11,8,5,0,0,13,61.538,138,209,13,0,0,61.538,5,38.462,38.462,104,59,0,163,63.804,63.804,82,Final,0
+FanDuel,Total,T30M,A,FanDuel five-model vote,FanDuel,12,11,5,0,0,16,68.750,138,209,16,0,0,68.750,7,43.750,43.750,115,64,0,179,64.246,64.246,89,Final,0
+FanDuel,Total,T30M,A,FanDuel five-model vote,FanDuel,13,10,4,0,0,14,71.429,138,209,14,0,0,71.429,9,64.286,64.286,125,68,0,193,64.767,64.767,98,Final,0
+FanDuel,Total,T30M,A,FanDuel five-model vote,FanDuel,14,12,3,0,0,15,80.000,138,209,15,0,0,80.000,6,40.000,40.000,137,71,0,208,65.865,65.865,104,Final,0
+FanDuel,Total,T30M,A,FanDuel five-model vote,FanDuel,15,1,0,0,0,1,100.000,138,209,1,15,0,100.000,1,100.000,100.000,138,71,0,209,66.029,66.029,105,In progress,0
+FanDuel,Total,T30M,A,FanDuel five-model vote,FanDuel,16,0,0,0,0,0,,138,209,0,16,0,,0,,,138,71,0,209,66.029,66.029,105,Scheduled,0
+FanDuel,Total,T30M,A,FanDuel five-model vote,FanDuel,17,0,0,0,0,0,,138,209,0,16,0,,0,,,138,71,0,209,66.029,66.029,105,Scheduled,0
+FanDuel,Total,T30M,A,FanDuel five-model vote,FanDuel,18,0,0,0,0,0,,138,209,0,16,0,,0,,,138,71,0,209,66.029,66.029,105,Scheduled,0
+FanDuel,Total,T30M,A,FanDuel five-model vote,FanDuel,Wild Card,0,0,0,0,0,,138,209,0,6,0,,0,,,138,71,0,209,66.029,66.029,105,Playoff slot,0
+FanDuel,Total,T30M,A,FanDuel five-model vote,FanDuel,Divisional,0,0,0,0,0,,138,209,0,4,0,,0,,,138,71,0,209,66.029,66.029,105,Playoff slot,0
+FanDuel,Total,T30M,A,FanDuel five-model vote,FanDuel,Conference,0,0,0,0,0,,138,209,0,2,0,,0,,,138,71,0,209,66.029,66.029,105,Playoff slot,0
+FanDuel,Total,T30M,A,FanDuel five-model vote,FanDuel,Super Bowl,0,0,0,0,0,,138,209,0,1,0,,0,,,138,71,0,209,66.029,66.029,105,Playoff slot,0
 FanDuel,Total,T15M,B,FanDuel five-model vote,FanDuel,1,15,1,0,0,16,93.750,136,209,16,0,0,93.750,9,56.250,56.250,15,1,0,16,93.750,93.750,9,Final,0
 FanDuel,Total,T15M,B,FanDuel five-model vote,FanDuel,2,8,8,0,0,16,50.000,136,209,16,0,0,50.000,14,87.500,87.500,23,9,0,32,71.875,71.875,23,Final,0
 FanDuel,Total,T15M,B,FanDuel five-model vote,FanDuel,3,10,6,0,0,16,62.500,136,209,16,0,0,62.500,4,25.000,25.000,33,15,0,48,68.750,68.750,27,Final,0
