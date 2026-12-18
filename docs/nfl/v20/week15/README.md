@@ -15,9 +15,9 @@ The table shows the best eligible number correct on all 208 finals, with every t
 | Venue | Spread | Total |
 | --- | --- | --- |
 | Kalshi | 144/208 at T−1d, B (120) | 140/208 at T−45m, B (109) |
-| Polymarket US | 149/208 at T−10m, A (120) | 139/208 at T−1h, B (108) |
-| DraftKings | 137/208 at T−1h, B (105)<br>137/208 at T−45m, B (101) | 136/208 at T−1h, B (103) |
-| FanDuel | 140/208 at T−15m, B (111) | 136/208 at T−2d, A (105)<br>136/208 at T−1h, B (105) |
+| Polymarket US | 149/208 at T−10m, A (120) | 142/208 at T−10m, A (108) |
+| DraftKings | 137/208 at T−1h, B (105)<br>137/208 at T−45m, B (101) | 145/208 at T−1h, B (103) |
+| FanDuel | 142/208 at T−1h, B (102) | 136/208 at T−2d, A (105)<br>136/208 at T−1h, B (105) |
 
 ## Previously featured groups
 
@@ -31,17 +31,19 @@ Track A fits 2020–24 and validates on 2025. Track B fits 2020–25 and validat
 
 ## How did earlier choices do the next week?
 
-We used only previous weeks to choose one eligible individual from either training window for each venue and cutoff. We repeated the choice each week from Week 7 through Week 14. Over those 115 games, spreads averaged 53.1% against 52.3% for the price rule. Totals averaged 50.8% against 50.1% for the price rule. These are averages over 36 overlapping settings. The exercise used an already studied season and a retrospectively available roster. It does not establish the future accuracy of the featured votes.
+We used only previous weeks to choose one eligible individual from either training window for each venue and cutoff. We repeated the choice each week from Week 7 through Week 14. Over those 115 games, spreads averaged 53.1% against 52.3% for the price rule. Totals averaged 51.1% against 50.1% for the price rule. These are averages over 36 overlapping settings. The exercise used an already studied season and a retrospectively available roster. It does not establish the future accuracy of the featured votes.
 
 ## December 17 evening update
 
-The new registration had no repeats among 152,514 completed pairs. Both tracks completed 67,318 of 67,318 additional configurations apiece. Of these, 41,488 filled older gaps and 25,830 were new challengers. The [family coverage](Coverage.csv) report shows 9,869 designs still unpaired in the recovered inventory. The two track rows for a family refer to the same gap. Count it once. The earliest remaining comparison in the recovered order is a two-day DraftKings winner using Ridge regression. It requires an older feature path. The available archive cannot establish full early coverage.
+The new registration had no repeats among 219,832 completed pairs. Both tracks completed 52,774 of 52,774 additional configurations apiece. Of these, 4,517 filled older gaps and 48,257 were new challengers. The [family coverage](Coverage.csv) report shows 5,352 designs still unpaired in the recovered inventory. The two track rows for a family refer to the same gap. Count it once. The older pooled and game-weighted designs remain separate from the two single-book tracks. The available archive cannot establish full early coverage.
 
-Compared with the previous edition, 3 spread settings, 12 total settings and 19 winner settings improved. No record declined. Track B leads 31 spread settings and 18 total settings. Out of 36 per market, 12 spread settings and 1 total setting reached 140. The counts at 146 were 2 and 0, respectively.
+Compared with the previous edition, 1 spread setting, 19 total settings and 4 winner settings improved. No record declined. Track B leads 31 spread settings and 20 total settings. Of the 36 settings in each market, 13 reached 140 for spreads and 3 for totals. The counts at 146 were 2 and 0, respectively.
 
-For the longer training window, the weather interactions added an average 2.05 correct totals calls per 208 across matched exchange comparisons. The new pace features reduced the spread score in that window. These exploratory comparisons share games.
+The [DraftKings one-hour total](https://nfl.janusforecast.com/#tab=desk&source=draftkings&cutoff=T1H&hrank=0&lineup=joint&game=2026_15_SEA_PHI&market=total&week=REG-15&basis=causal) rose from 136 to 145 correct on all 208, one short of the 70% target. Its five-model vote used the longer training window. The [Polymarket US ten-minute total](https://nfl.janusforecast.com/#tab=desk&source=polymarket_us&cutoff=T10M&hrank=0&lineup=joint&game=2026_15_SEA_PHI&market=total&week=REG-15&basis=causal) now has 142 correct using a DraftKings-trained vote from the shorter window.
 
-The 6:02 p.m. Pacific refresh checked 180 offers for 15 upcoming games. The same 108 leaders supplied the picks. Compared with the 5:24 p.m. snapshot, 13 totals and two spreads changed line or pick. Seven switched sides. The 132 elapsed selections, including SF–LAC, kept their original quotes and times. QuoteUTC gives the offer time, PredictionUTC the calculation time and RankedUTC the comparison time. A call calculated after its deadline is retrospective. A pre-deadline calculation can still be a preview. The ranking used the 208 previously completed games. An in-progress game supplies no outcome. Scheduled later weeks stay pending until supported.
+In separate historical checks of Track B totals, adding forecast interactions improved the mean by 1.47 correct per 208. Gust interactions added 0.81 and storm interactions added 0.29 in successive comparisons. Each gain held in both the first 150 games and the last 58 on average for both training books at both exchanges. These exploratory comparisons share games. The weather experiments required historical inputs unavailable for weekly previews.
+
+We used the 6:02 p.m. Pacific snapshot of 180 offers for 15 upcoming games and retained all 132 previously elapsed quotes, including SF–LAC. The new model selection uses those same terms. QuoteUTC gives the offer time, PredictionUTC the calculation time and RankedUTC the comparison time. A call calculated after its deadline is retrospective. A pre-deadline calculation can still be a preview. The ranking used the 208 previously completed games. An in-progress game supplies no outcome. Scheduled later weeks stay pending until supported.
 
 ## Team themes
 
