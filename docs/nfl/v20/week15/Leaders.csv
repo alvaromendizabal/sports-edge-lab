@@ -1,109 +1,109 @@
 ﻿Venue,Market,Cutoff,Method,Model,Track,Replay,Finals,Graded,MarketCorrect,Forward,Source,Training,Books,Losses,Pushes,Ties,CorrectPct,WinPct,Prior209,Change,Target75Gap,RankedUTC,Evidence
-kalshi,spread,T2D,track-vote,Five-model vote,B,151,209,209,122,0,kalshi,2020–25,DraftKings + FanDuel,58,0,0,72.249,72.249,147,4,6,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-kalshi,spread,T1D,transfer-vote,FanDuel · FanDuel five-model vote,B,144,209,209,120,0,fanduel,2020–25,FanDuel,65,0,0,68.900,68.900,144,0,13,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-kalshi,spread,T2H,track-vote,Five-model vote,B,143,209,209,108,0,kalshi,2020–25,DraftKings + FanDuel,66,0,0,68.421,68.421,143,0,14,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-kalshi,spread,T1H,track-vote,Five-model vote,A,140,209,209,113,0,kalshi,2020–24,DraftKings + FanDuel,69,0,0,66.986,66.986,140,0,17,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-kalshi,spread,T45M,track-vote,DraftKings five-model vote,A,144,209,209,116,0,kalshi,2020–24,DraftKings,65,0,0,68.900,68.900,144,0,13,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-kalshi,spread,T30M,track-vote,DraftKings five-model vote,B,142,209,209,118,0,kalshi,2020–25,DraftKings,67,0,0,67.943,67.943,140,2,15,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-kalshi,spread,T15M,track-vote,Five-model vote,B,144,209,209,105,0,kalshi,2020–25,DraftKings + FanDuel,65,0,0,68.900,68.900,144,0,13,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-kalshi,spread,T10M,track-vote,FanDuel five-model vote,B,144,209,209,105,0,kalshi,2020–25,FanDuel,65,0,0,68.900,68.900,144,0,13,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-kalshi,spread,T5M,track-vote,FanDuel five-model vote,A,140,209,209,117,0,kalshi,2020–24,FanDuel,69,0,0,66.986,66.986,139,1,17,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-kalshi,total,T2D,track-vote,Five-model vote,A,137,209,209,117,0,kalshi,2020–24,DraftKings + FanDuel,72,0,0,65.550,65.550,137,0,20,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-kalshi,total,T1D,track-vote,FanDuel five-model vote,B,136,209,209,108,0,kalshi,2020–25,FanDuel,73,0,0,65.072,65.072,136,0,21,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-kalshi,total,T2H,track-vote,FanDuel five-model vote,B,139,209,209,114,0,kalshi,2020–25,FanDuel,70,0,0,66.507,66.507,139,0,18,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-kalshi,total,T1H,track-vote,Five-model vote,B,140,209,209,113,0,kalshi,2020–25,DraftKings + FanDuel,69,0,0,66.986,66.986,139,1,17,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-kalshi,total,T45M,track-vote,Five-model vote,A,142,209,209,110,0,kalshi,2020–24,DraftKings + FanDuel,67,0,0,67.943,67.943,142,0,15,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-kalshi,total,T30M,track-vote,Five-model vote,B,143,209,209,99,0,kalshi,2020–25,DraftKings + FanDuel,66,0,0,68.421,68.421,143,0,14,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-kalshi,total,T15M,track-vote,Five-model vote,A,139,209,209,111,0,kalshi,2020–24,DraftKings + FanDuel,70,0,0,66.507,66.507,139,0,18,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-kalshi,total,T10M,track-vote,Five-model vote,A,146,209,209,103,0,kalshi,2020–24,DraftKings + FanDuel,63,0,0,69.856,69.856,139,7,11,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-kalshi,total,T5M,track-vote,FanDuel five-model vote,A,138,209,209,107,0,kalshi,2020–24,FanDuel,71,0,0,66.029,66.029,138,0,19,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-kalshi,winner,T2D,individual,RANSACRegressor,B,151,209,208,141,0,kalshi,2020–25,FanDuel,57,0,1,72.249,72.596,151,0,6,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-kalshi,winner,T1D,transfer-vote,Polymarket US · FanDuel five-model vote,A,151,209,208,140,0,polymarket_us,2020–24,FanDuel,57,0,1,72.249,72.596,151,0,6,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-kalshi,winner,T2H,individual,LinearRegression,B,152,209,208,138,0,kalshi,2020–25,DraftKings,56,0,1,72.727,73.077,152,0,5,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-kalshi,winner,T1H,track-vote,Five-model vote,B,152,209,208,139,0,kalshi,2020–25,DraftKings + FanDuel,56,0,1,72.727,73.077,152,0,5,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-kalshi,winner,T45M,individual,LinearRegression,B,152,209,208,139,0,kalshi,2020–25,FanDuel,56,0,1,72.727,73.077,152,0,5,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-kalshi,winner,T30M,transfer-vote,DraftKings · DraftKings five-model vote,B,151,209,208,140,0,draftkings,2020–25,DraftKings,57,0,1,72.249,72.596,151,0,6,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-kalshi,winner,T15M,transfer-vote,Polymarket US · DraftKings five-model vote,B,153,209,208,141,0,polymarket_us,2020–25,DraftKings,55,0,1,73.206,73.558,153,0,4,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-kalshi,winner,T10M,track-vote,Five-model vote,B,152,209,208,141,0,kalshi,2020–25,DraftKings + FanDuel,56,0,1,72.727,73.077,152,0,5,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-kalshi,winner,T5M,track-vote,DraftKings five-model vote,B,152,209,208,141,0,kalshi,2020–25,DraftKings,56,0,1,72.727,73.077,152,0,5,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-polymarket_us,spread,T2D,track-vote,Five-model vote,A,144,209,209,123,0,polymarket_us,2020–24,DraftKings + FanDuel,65,0,0,68.900,68.900,144,0,13,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-polymarket_us,spread,T1D,track-vote,Five-model vote,B,139,209,209,109,0,polymarket_us,2020–25,DraftKings + FanDuel,70,0,0,66.507,66.507,139,0,18,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-polymarket_us,spread,T2H,track-vote,FanDuel five-model vote,A,147,209,209,120,0,polymarket_us,2020–24,FanDuel,62,0,0,70.335,70.335,147,0,10,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-polymarket_us,spread,T1H,track-vote,FanDuel five-model vote,B,144,209,209,118,0,polymarket_us,2020–25,FanDuel,65,0,0,68.900,68.900,144,0,13,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-polymarket_us,spread,T45M,track-vote,DraftKings five-model vote,B,145,209,209,117,0,polymarket_us,2020–25,DraftKings,64,0,0,69.378,69.378,144,1,12,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-polymarket_us,spread,T30M,track-vote,FanDuel five-model vote,A,145,209,209,119,0,polymarket_us,2020–24,FanDuel,64,0,0,69.378,69.378,145,0,12,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-polymarket_us,spread,T15M,track-vote,FanDuel five-model vote,A,147,209,209,118,0,polymarket_us,2020–24,FanDuel,62,0,0,70.335,70.335,147,0,10,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-polymarket_us,spread,T10M,track-vote,FanDuel five-model vote,A,149,209,209,121,0,polymarket_us,2020–24,FanDuel,60,0,0,71.292,71.292,149,0,8,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-polymarket_us,spread,T5M,track-vote,FanDuel five-model vote,A,145,209,209,122,0,polymarket_us,2020–24,FanDuel,64,0,0,69.378,69.378,145,0,12,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-polymarket_us,total,T2D,track-vote,FanDuel five-model vote,A,141,209,209,105,0,polymarket_us,2020–24,FanDuel,68,0,0,67.464,67.464,141,0,16,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-polymarket_us,total,T1D,track-vote,FanDuel five-model vote,A,141,209,209,112,0,polymarket_us,2020–24,FanDuel,68,0,0,67.464,67.464,137,4,16,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-polymarket_us,total,T2H,track-vote,FanDuel five-model vote,A,145,209,209,116,0,polymarket_us,2020–24,FanDuel,64,0,0,69.378,69.378,145,0,12,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-polymarket_us,total,T1H,track-vote,Five-model vote,B,140,209,209,109,0,polymarket_us,2020–25,DraftKings + FanDuel,69,0,0,66.986,66.986,140,0,17,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-polymarket_us,total,T45M,track-vote,Five-model vote,A,141,209,209,112,0,polymarket_us,2020–24,DraftKings + FanDuel,68,0,0,67.464,67.464,141,0,16,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-polymarket_us,total,T30M,track-vote,DraftKings five-model vote,B,141,209,209,109,0,polymarket_us,2020–25,DraftKings,68,0,0,67.464,67.464,141,0,16,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-polymarket_us,total,T15M,track-vote,FanDuel five-model vote,A,141,209,209,111,0,polymarket_us,2020–24,FanDuel,68,0,0,67.464,67.464,141,0,16,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-polymarket_us,total,T10M,track-vote,DraftKings five-model vote,A,143,209,209,109,0,polymarket_us,2020–24,DraftKings,66,0,0,68.421,68.421,143,0,14,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-polymarket_us,total,T5M,track-vote,Five-model vote,B,149,209,209,104,0,polymarket_us,2020–25,DraftKings + FanDuel,60,0,0,71.292,71.292,149,0,8,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-polymarket_us,winner,T2D,individual,RANSACRegressor,B,152,209,208,141,0,polymarket_us,2020–25,FanDuel,56,0,1,72.727,73.077,152,0,5,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-polymarket_us,winner,T1D,individual,KNeighborsRegressor,B,152,209,208,140,0,polymarket_us,2020–25,FanDuel,56,0,1,72.727,73.077,152,0,5,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-polymarket_us,winner,T2H,track-vote,Five-model vote,B,151,209,208,138,0,polymarket_us,2020–25,DraftKings + FanDuel,57,0,1,72.249,72.596,151,0,6,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-polymarket_us,winner,T1H,transfer-vote,Kalshi · Five-model vote,B,152,209,208,139,0,kalshi,2020–25,DraftKings + FanDuel,56,0,1,72.727,73.077,152,0,5,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-polymarket_us,winner,T45M,track-vote,Five-model vote,B,152,209,208,139,0,polymarket_us,2020–25,DraftKings + FanDuel,56,0,1,72.727,73.077,152,0,5,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-polymarket_us,winner,T30M,transfer-vote,DraftKings · DraftKings five-model vote,B,152,209,208,140,0,draftkings,2020–25,DraftKings,56,0,1,72.727,73.077,152,0,5,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-polymarket_us,winner,T15M,track-vote,FanDuel five-model vote,B,152,209,208,140,0,polymarket_us,2020–25,FanDuel,56,0,1,72.727,73.077,152,0,5,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-polymarket_us,winner,T10M,transfer-vote,Kalshi · FanDuel five-model vote,A,152,209,208,140,0,kalshi,2020–24,FanDuel,56,0,1,72.727,73.077,152,0,5,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-polymarket_us,winner,T5M,transfer-vote,Kalshi · DraftKings five-model vote,B,152,209,208,141,0,kalshi,2020–25,DraftKings,56,0,1,72.727,73.077,152,0,5,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-draftkings,spread,T2D,transfer-vote,FanDuel · FanDuel five-model vote,B,138,209,205,106,0,fanduel,2020–25,FanDuel,67,4,0,66.029,67.317,136,2,19,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-draftkings,spread,T1D,track-vote,DraftKings five-model vote,B,135,209,202,93,0,draftkings,2020–25,DraftKings,67,7,0,64.593,66.832,135,0,22,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-draftkings,spread,T2H,transfer-vote,FanDuel · FanDuel five-model vote,B,134,209,202,108,0,fanduel,2020–25,FanDuel,68,7,0,64.115,66.337,134,0,23,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-draftkings,spread,T1H,track-vote,DraftKings five-model vote,A,141,209,203,106,0,draftkings,2020–24,DraftKings,62,6,0,67.464,69.458,141,0,16,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-draftkings,spread,T45M,track-vote,DraftKings five-model vote,B,137,209,203,102,0,draftkings,2020–25,DraftKings,66,6,0,65.550,67.488,137,0,20,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-draftkings,spread,T30M,track-vote,DraftKings five-model vote,B,138,209,202,103,0,draftkings,2020–25,DraftKings,64,7,0,66.029,68.317,138,0,19,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-draftkings,spread,T15M,track-vote,DraftKings five-model vote,B,133,209,202,106,0,draftkings,2020–25,DraftKings,69,7,0,63.636,65.842,133,0,24,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-draftkings,spread,T10M,track-vote,DraftKings five-model vote,A,141,209,202,104,0,draftkings,2020–24,DraftKings,61,7,0,67.464,69.802,141,0,16,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-draftkings,spread,T5M,track-vote,DraftKings five-model vote,B,133,209,202,104,0,draftkings,2020–25,DraftKings,69,7,0,63.636,65.842,133,0,24,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-draftkings,total,T2D,track-vote,DraftKings five-model vote,B,142,209,209,106,0,draftkings,2020–25,DraftKings,67,0,0,67.943,67.943,134,8,15,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-draftkings,total,T1D,track-vote,DraftKings five-model vote,B,135,209,209,109,0,draftkings,2020–25,DraftKings,74,0,0,64.593,64.593,135,0,22,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-draftkings,total,T2H,transfer-vote,Polymarket US · FanDuel five-model vote,B,137,209,209,99,0,polymarket_us,2020–25,FanDuel,72,0,0,65.550,65.550,137,0,20,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-draftkings,total,T1H,track-vote,DraftKings five-model vote,B,147,209,209,104,0,draftkings,2020–25,DraftKings,62,0,0,70.335,70.335,147,0,10,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-draftkings,total,T45M,transfer-vote,Polymarket US · FanDuel five-model vote,A,137,209,209,113,0,polymarket_us,2020–24,FanDuel,72,0,0,65.550,65.550,137,0,20,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-draftkings,total,T30M,track-vote,DraftKings five-model vote,A,137,209,209,115,0,draftkings,2020–24,DraftKings,72,0,0,65.550,65.550,137,0,20,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-draftkings,total,T15M,track-vote,DraftKings five-model vote,A,137,209,209,106,0,draftkings,2020–24,DraftKings,72,0,0,65.550,65.550,137,0,20,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-draftkings,total,T10M,track-vote,DraftKings five-model vote,B,136,209,209,108,0,draftkings,2020–25,DraftKings,73,0,0,65.072,65.072,134,2,21,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-draftkings,total,T5M,transfer-vote,Polymarket US · Five-model vote,B,136,209,209,108,0,polymarket_us,2020–25,DraftKings + FanDuel,73,0,0,65.072,65.072,136,0,21,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-draftkings,winner,T2D,transfer-member,FanDuel · RANSACRegressor,B,151,209,208,140,0,fanduel,2020–25,FanDuel,57,0,1,72.249,72.596,151,0,6,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-draftkings,winner,T1D,transfer-member,FanDuel · KNeighborsRegressor,A,151,209,208,140,0,fanduel,2020–24,FanDuel,57,0,1,72.249,72.596,151,0,6,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-draftkings,winner,T2H,track-vote,DraftKings five-model vote,B,151,209,208,138,0,draftkings,2020–25,DraftKings,57,0,1,72.249,72.596,151,0,6,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-draftkings,winner,T1H,transfer-vote,Kalshi · Five-model vote,B,152,209,208,139,0,kalshi,2020–25,DraftKings + FanDuel,56,0,1,72.727,73.077,152,0,5,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-draftkings,winner,T45M,track-vote,DraftKings five-model vote,B,152,209,208,140,0,draftkings,2020–25,DraftKings,56,0,1,72.727,73.077,152,0,5,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-draftkings,winner,T30M,transfer-vote,FanDuel · FanDuel five-model vote,B,154,209,208,139,0,fanduel,2020–25,FanDuel,54,0,1,73.684,74.038,154,0,3,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-draftkings,winner,T15M,transfer-vote,Kalshi · FanDuel five-model vote,B,152,209,208,140,0,kalshi,2020–25,FanDuel,56,0,1,72.727,73.077,152,0,5,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-draftkings,winner,T10M,transfer-vote,Kalshi · Five-model vote,B,152,209,208,139,0,kalshi,2020–25,DraftKings + FanDuel,56,0,1,72.727,73.077,152,0,5,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-draftkings,winner,T5M,transfer-vote,FanDuel · FanDuel five-model vote,B,151,209,208,140,0,fanduel,2020–25,FanDuel,57,0,1,72.249,72.596,151,0,6,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-fanduel,spread,T2D,track-vote,FanDuel five-model vote,B,141,209,207,103,0,fanduel,2020–25,FanDuel,66,2,0,67.464,68.116,135,6,16,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-fanduel,spread,T1D,track-vote,FanDuel five-model vote,B,137,209,207,104,0,fanduel,2020–25,FanDuel,70,2,0,65.550,66.184,137,0,20,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-fanduel,spread,T2H,track-vote,FanDuel five-model vote,B,139,209,205,101,0,fanduel,2020–25,FanDuel,66,4,0,66.507,67.805,139,0,18,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-fanduel,spread,T1H,track-vote,FanDuel five-model vote,B,143,209,205,103,0,fanduel,2020–25,FanDuel,62,4,0,68.421,69.756,143,0,14,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-fanduel,spread,T45M,track-vote,FanDuel five-model vote,B,138,209,206,109,0,fanduel,2020–25,FanDuel,68,3,0,66.029,66.990,138,0,19,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-fanduel,spread,T30M,track-vote,FanDuel five-model vote,B,144,209,206,112,0,fanduel,2020–25,FanDuel,62,3,0,68.900,69.903,144,0,13,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-fanduel,spread,T15M,track-vote,FanDuel five-model vote,B,140,209,206,111,0,fanduel,2020–25,FanDuel,66,3,0,66.986,67.961,140,0,17,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-fanduel,spread,T10M,track-vote,FanDuel five-model vote,B,139,209,206,109,0,fanduel,2020–25,FanDuel,67,3,0,66.507,67.476,139,0,18,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-fanduel,spread,T5M,track-vote,FanDuel five-model vote,B,139,209,206,106,0,fanduel,2020–25,FanDuel,67,3,0,66.507,67.476,139,0,18,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-fanduel,total,T2D,track-vote,FanDuel five-model vote,B,137,209,209,105,0,fanduel,2020–25,FanDuel,72,0,0,65.550,65.550,137,0,20,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-fanduel,total,T1D,track-vote,FanDuel five-model vote,B,141,209,209,110,0,fanduel,2020–25,FanDuel,68,0,0,67.464,67.464,141,0,16,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-fanduel,total,T2H,track-vote,FanDuel five-model vote,B,144,209,209,101,0,fanduel,2020–25,FanDuel,65,0,0,68.900,68.900,136,8,13,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-fanduel,total,T1H,track-vote,FanDuel five-model vote,B,141,209,209,106,0,fanduel,2020–25,FanDuel,68,0,0,67.464,67.464,141,0,16,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-fanduel,total,T45M,transfer-vote,Polymarket US · FanDuel five-model vote,A,139,209,209,102,0,polymarket_us,2020–24,FanDuel,70,0,0,66.507,66.507,139,0,18,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-fanduel,total,T30M,track-vote,FanDuel five-model vote,A,138,209,209,105,0,fanduel,2020–24,FanDuel,71,0,0,66.029,66.029,136,2,19,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-fanduel,total,T15M,track-vote,FanDuel five-model vote,B,136,209,209,109,0,fanduel,2020–25,FanDuel,73,0,0,65.072,65.072,136,0,21,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-fanduel,total,T10M,track-vote,FanDuel five-model vote,A,137,209,209,107,0,fanduel,2020–24,FanDuel,72,0,0,65.550,65.550,137,0,20,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-fanduel,total,T5M,track-vote,FanDuel five-model vote,A,138,209,209,113,0,fanduel,2020–24,FanDuel,71,0,0,66.029,66.029,138,0,19,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-fanduel,winner,T2D,track-vote,FanDuel five-model vote,B,152,209,208,141,0,fanduel,2020–25,FanDuel,56,0,1,72.727,73.077,152,0,5,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-fanduel,winner,T1D,track-vote,FanDuel five-model vote,A,151,209,208,141,0,fanduel,2020–24,FanDuel,57,0,1,72.249,72.596,151,0,6,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-fanduel,winner,T2H,transfer-vote,Kalshi · Five-model vote,B,152,209,208,140,0,kalshi,2020–25,DraftKings + FanDuel,56,0,1,72.727,73.077,152,0,5,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-fanduel,winner,T1H,transfer-vote,Kalshi · Five-model vote,B,153,209,208,140,0,kalshi,2020–25,DraftKings + FanDuel,55,0,1,73.206,73.558,153,0,4,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-fanduel,winner,T45M,track-vote,FanDuel five-model vote,B,152,209,208,138,0,fanduel,2020–25,FanDuel,56,0,1,72.727,73.077,152,0,5,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-fanduel,winner,T30M,track-vote,FanDuel five-model vote,B,153,209,208,139,0,fanduel,2020–25,FanDuel,55,0,1,73.206,73.558,153,0,4,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-fanduel,winner,T15M,transfer-vote,Kalshi · FanDuel five-model vote,B,151,209,208,139,0,kalshi,2020–25,FanDuel,57,0,1,72.249,72.596,151,0,6,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-fanduel,winner,T10M,track-vote,FanDuel five-model vote,B,151,209,208,138,0,fanduel,2020–25,FanDuel,57,0,1,72.249,72.596,151,0,6,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
-fanduel,winner,T5M,transfer-vote,DraftKings · DraftKings five-model vote,B,152,209,208,139,0,draftkings,2020–25,DraftKings,56,0,1,72.727,73.077,152,0,5,2026-12-18T20:23:43.238297+00:00,Provisional 2026 selection replay
+kalshi,spread,T2D,track-vote,Five-model vote,B,151,209,209,122,0,kalshi,2020–25,DraftKings + FanDuel,58,0,0,72.249,72.249,151,0,6,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+kalshi,spread,T1D,track-vote,DraftKings five-model vote,A,149,209,209,120,0,kalshi,2020–24,DraftKings,60,0,0,71.292,71.292,144,5,8,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+kalshi,spread,T2H,track-vote,Five-model vote,B,143,209,209,108,0,kalshi,2020–25,DraftKings + FanDuel,66,0,0,68.421,68.421,143,0,14,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+kalshi,spread,T1H,track-vote,Five-model vote,A,140,209,209,113,0,kalshi,2020–24,DraftKings + FanDuel,69,0,0,66.986,66.986,140,0,17,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+kalshi,spread,T45M,track-vote,DraftKings five-model vote,A,144,209,209,116,0,kalshi,2020–24,DraftKings,65,0,0,68.900,68.900,144,0,13,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+kalshi,spread,T30M,track-vote,DraftKings five-model vote,B,142,209,209,118,0,kalshi,2020–25,DraftKings,67,0,0,67.943,67.943,142,0,15,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+kalshi,spread,T15M,track-vote,Five-model vote,B,148,209,209,105,0,kalshi,2020–25,DraftKings + FanDuel,61,0,0,70.813,70.813,144,4,9,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+kalshi,spread,T10M,track-vote,FanDuel five-model vote,B,144,209,209,105,0,kalshi,2020–25,FanDuel,65,0,0,68.900,68.900,144,0,13,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+kalshi,spread,T5M,track-vote,DraftKings five-model vote,A,144,209,209,117,0,kalshi,2020–24,DraftKings,65,0,0,68.900,68.900,140,4,13,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+kalshi,total,T2D,track-vote,Five-model vote,B,140,209,209,117,0,kalshi,2020–25,DraftKings + FanDuel,69,0,0,66.986,66.986,137,3,17,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+kalshi,total,T1D,track-vote,Five-model vote,A,137,209,209,108,0,kalshi,2020–24,DraftKings + FanDuel,72,0,0,65.550,65.550,136,1,20,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+kalshi,total,T2H,track-vote,FanDuel five-model vote,B,139,209,209,114,0,kalshi,2020–25,FanDuel,70,0,0,66.507,66.507,139,0,18,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+kalshi,total,T1H,track-vote,Five-model vote,B,140,209,209,113,0,kalshi,2020–25,DraftKings + FanDuel,69,0,0,66.986,66.986,140,0,17,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+kalshi,total,T45M,track-vote,Five-model vote,A,142,209,209,110,0,kalshi,2020–24,DraftKings + FanDuel,67,0,0,67.943,67.943,142,0,15,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+kalshi,total,T30M,track-vote,Five-model vote,B,143,209,209,99,0,kalshi,2020–25,DraftKings + FanDuel,66,0,0,68.421,68.421,143,0,14,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+kalshi,total,T15M,track-vote,FanDuel five-model vote,A,141,209,209,111,0,kalshi,2020–24,FanDuel,68,0,0,67.464,67.464,139,2,16,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+kalshi,total,T10M,track-vote,Five-model vote,A,146,209,209,103,0,kalshi,2020–24,DraftKings + FanDuel,63,0,0,69.856,69.856,146,0,11,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+kalshi,total,T5M,track-vote,FanDuel five-model vote,B,140,209,209,107,0,kalshi,2020–25,FanDuel,69,0,0,66.986,66.986,138,2,17,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+kalshi,winner,T2D,individual,RANSACRegressor,B,151,209,208,141,0,kalshi,2020–25,FanDuel,57,0,1,72.249,72.596,151,0,6,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+kalshi,winner,T1D,track-vote,Five-model vote,A,152,209,208,140,0,kalshi,2020–24,DraftKings + FanDuel,56,0,1,72.727,73.077,151,1,5,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+kalshi,winner,T2H,track-vote,Five-model vote,A,153,209,208,138,0,kalshi,2020–24,DraftKings + FanDuel,55,0,1,73.206,73.558,152,1,4,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+kalshi,winner,T1H,track-vote,FanDuel five-model vote,A,155,209,208,139,0,kalshi,2020–24,FanDuel,53,0,1,74.163,74.519,152,3,2,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+kalshi,winner,T45M,transfer-vote,Polymarket US · DraftKings five-model vote,A,155,209,208,139,0,polymarket_us,2020–24,DraftKings,53,0,1,74.163,74.519,152,3,2,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+kalshi,winner,T30M,track-vote,FanDuel five-model vote,A,152,209,208,140,0,kalshi,2020–24,FanDuel,56,0,1,72.727,73.077,151,1,5,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+kalshi,winner,T15M,transfer-vote,Polymarket US · Five-model vote,B,158,209,208,141,0,polymarket_us,2020–25,DraftKings + FanDuel,50,0,1,75.598,75.962,153,5,0,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+kalshi,winner,T10M,track-vote,Five-model vote,A,154,209,208,141,0,kalshi,2020–24,DraftKings + FanDuel,54,0,1,73.684,74.038,152,2,3,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+kalshi,winner,T5M,track-vote,Five-model vote,A,155,209,208,141,0,kalshi,2020–24,DraftKings + FanDuel,53,0,1,74.163,74.519,152,3,2,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+polymarket_us,spread,T2D,track-vote,Five-model vote,A,148,209,209,123,0,polymarket_us,2020–24,DraftKings + FanDuel,61,0,0,70.813,70.813,144,4,9,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+polymarket_us,spread,T1D,track-vote,Five-model vote,A,146,209,209,109,0,polymarket_us,2020–24,DraftKings + FanDuel,63,0,0,69.856,69.856,139,7,11,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+polymarket_us,spread,T2H,track-vote,FanDuel five-model vote,A,147,209,209,120,0,polymarket_us,2020–24,FanDuel,62,0,0,70.335,70.335,147,0,10,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+polymarket_us,spread,T1H,track-vote,FanDuel five-model vote,A,145,209,209,118,0,polymarket_us,2020–24,FanDuel,64,0,0,69.378,69.378,144,1,12,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+polymarket_us,spread,T45M,track-vote,DraftKings five-model vote,B,145,209,209,117,0,polymarket_us,2020–25,DraftKings,64,0,0,69.378,69.378,145,0,12,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+polymarket_us,spread,T30M,track-vote,FanDuel five-model vote,A,145,209,209,119,0,polymarket_us,2020–24,FanDuel,64,0,0,69.378,69.378,145,0,12,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+polymarket_us,spread,T15M,track-vote,FanDuel five-model vote,A,147,209,209,118,0,polymarket_us,2020–24,FanDuel,62,0,0,70.335,70.335,147,0,10,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+polymarket_us,spread,T10M,track-vote,FanDuel five-model vote,A,149,209,209,121,0,polymarket_us,2020–24,FanDuel,60,0,0,71.292,71.292,149,0,8,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+polymarket_us,spread,T5M,track-vote,FanDuel five-model vote,A,146,209,209,122,0,polymarket_us,2020–24,FanDuel,63,0,0,69.856,69.856,145,1,11,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+polymarket_us,total,T2D,track-vote,FanDuel five-model vote,A,141,209,209,105,0,polymarket_us,2020–24,FanDuel,68,0,0,67.464,67.464,141,0,16,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+polymarket_us,total,T1D,track-vote,FanDuel five-model vote,A,141,209,209,112,0,polymarket_us,2020–24,FanDuel,68,0,0,67.464,67.464,141,0,16,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+polymarket_us,total,T2H,track-vote,Five-model vote,A,148,209,209,116,0,polymarket_us,2020–24,DraftKings + FanDuel,61,0,0,70.813,70.813,145,3,9,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+polymarket_us,total,T1H,track-vote,Five-model vote,A,146,209,209,109,0,polymarket_us,2020–24,DraftKings + FanDuel,63,0,0,69.856,69.856,140,6,11,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+polymarket_us,total,T45M,track-vote,FanDuel five-model vote,A,146,209,209,112,0,polymarket_us,2020–24,FanDuel,63,0,0,69.856,69.856,141,5,11,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+polymarket_us,total,T30M,track-vote,Five-model vote,A,150,209,209,109,0,polymarket_us,2020–24,DraftKings + FanDuel,59,0,0,71.770,71.770,141,9,7,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+polymarket_us,total,T15M,track-vote,DraftKings five-model vote,A,145,209,209,111,0,polymarket_us,2020–24,DraftKings,64,0,0,69.378,69.378,141,4,12,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+polymarket_us,total,T10M,track-vote,DraftKings five-model vote,A,146,209,209,109,0,polymarket_us,2020–24,DraftKings,63,0,0,69.856,69.856,143,3,11,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+polymarket_us,total,T5M,track-vote,Five-model vote,B,149,209,209,104,0,polymarket_us,2020–25,DraftKings + FanDuel,60,0,0,71.292,71.292,149,0,8,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+polymarket_us,winner,T2D,individual,RANSACRegressor,B,152,209,208,141,0,polymarket_us,2020–25,FanDuel,56,0,1,72.727,73.077,152,0,5,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+polymarket_us,winner,T1D,individual,KNeighborsRegressor,B,152,209,208,140,0,polymarket_us,2020–25,FanDuel,56,0,1,72.727,73.077,152,0,5,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+polymarket_us,winner,T2H,transfer-vote,Kalshi · Five-model vote,A,152,209,208,138,0,kalshi,2020–24,DraftKings + FanDuel,56,0,1,72.727,73.077,151,1,5,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+polymarket_us,winner,T1H,track-vote,FanDuel five-model vote,A,154,209,208,139,0,polymarket_us,2020–24,FanDuel,54,0,1,73.684,74.038,152,2,3,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+polymarket_us,winner,T45M,track-vote,DraftKings five-model vote,A,155,209,208,139,0,polymarket_us,2020–24,DraftKings,53,0,1,74.163,74.519,152,3,2,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+polymarket_us,winner,T30M,transfer-vote,DraftKings · DraftKings five-model vote,B,152,209,208,140,0,draftkings,2020–25,DraftKings,56,0,1,72.727,73.077,152,0,5,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+polymarket_us,winner,T15M,track-vote,Five-model vote,B,156,209,208,140,0,polymarket_us,2020–25,DraftKings + FanDuel,52,0,1,74.641,75.000,152,4,1,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+polymarket_us,winner,T10M,transfer-vote,Kalshi · FanDuel five-model vote,A,152,209,208,140,0,kalshi,2020–24,FanDuel,56,0,1,72.727,73.077,152,0,5,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+polymarket_us,winner,T5M,transfer-vote,Kalshi · DraftKings five-model vote,A,153,209,208,141,0,kalshi,2020–24,DraftKings,55,0,1,73.206,73.558,152,1,4,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+draftkings,spread,T2D,transfer-vote,FanDuel · FanDuel five-model vote,B,138,209,205,106,0,fanduel,2020–25,FanDuel,67,4,0,66.029,67.317,138,0,19,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+draftkings,spread,T1D,track-vote,DraftKings five-model vote,B,135,209,202,93,0,draftkings,2020–25,DraftKings,67,7,0,64.593,66.832,135,0,22,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+draftkings,spread,T2H,track-vote,DraftKings five-model vote,A,137,209,202,108,0,draftkings,2020–24,DraftKings,65,7,0,65.550,67.822,134,3,20,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+draftkings,spread,T1H,track-vote,DraftKings five-model vote,A,141,209,203,106,0,draftkings,2020–24,DraftKings,62,6,0,67.464,69.458,141,0,16,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+draftkings,spread,T45M,track-vote,DraftKings five-model vote,A,138,209,203,102,0,draftkings,2020–24,DraftKings,65,6,0,66.029,67.980,137,1,19,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+draftkings,spread,T30M,track-vote,DraftKings five-model vote,B,142,209,202,103,0,draftkings,2020–25,DraftKings,60,7,0,67.943,70.297,138,4,15,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+draftkings,spread,T15M,track-vote,DraftKings five-model vote,A,135,209,202,106,0,draftkings,2020–24,DraftKings,67,7,0,64.593,66.832,133,2,22,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+draftkings,spread,T10M,track-vote,DraftKings five-model vote,A,141,209,202,104,0,draftkings,2020–24,DraftKings,61,7,0,67.464,69.802,141,0,16,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+draftkings,spread,T5M,track-vote,DraftKings five-model vote,A,138,209,202,104,0,draftkings,2020–24,DraftKings,64,7,0,66.029,68.317,133,5,19,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+draftkings,total,T2D,track-vote,DraftKings five-model vote,B,142,209,209,106,0,draftkings,2020–25,DraftKings,67,0,0,67.943,67.943,142,0,15,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+draftkings,total,T1D,transfer-member,Kalshi · BernoulliNB,B,136,209,209,109,0,kalshi,2020–25,FanDuel,73,0,0,65.072,65.072,135,1,21,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+draftkings,total,T2H,track-vote,DraftKings five-model vote,A,146,209,209,99,0,draftkings,2020–24,DraftKings,63,0,0,69.856,69.856,137,9,11,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+draftkings,total,T1H,track-vote,DraftKings five-model vote,B,147,209,209,104,0,draftkings,2020–25,DraftKings,62,0,0,70.335,70.335,147,0,10,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+draftkings,total,T45M,track-vote,DraftKings five-model vote,B,141,209,209,113,0,draftkings,2020–25,DraftKings,68,0,0,67.464,67.464,137,4,16,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+draftkings,total,T30M,track-vote,DraftKings five-model vote,B,140,209,209,115,0,draftkings,2020–25,DraftKings,69,0,0,66.986,66.986,137,3,17,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+draftkings,total,T15M,track-vote,DraftKings five-model vote,A,146,209,209,106,0,draftkings,2020–24,DraftKings,63,0,0,69.856,69.856,137,9,11,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+draftkings,total,T10M,track-vote,DraftKings five-model vote,B,139,209,209,108,0,draftkings,2020–25,DraftKings,70,0,0,66.507,66.507,136,3,18,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+draftkings,total,T5M,track-vote,DraftKings five-model vote,A,137,209,209,108,0,draftkings,2020–24,DraftKings,72,0,0,65.550,65.550,136,1,20,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+draftkings,winner,T2D,transfer-member,FanDuel · RANSACRegressor,B,151,209,208,140,0,fanduel,2020–25,FanDuel,57,0,1,72.249,72.596,151,0,6,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+draftkings,winner,T1D,transfer-member,FanDuel · KNeighborsRegressor,A,151,209,208,140,0,fanduel,2020–24,FanDuel,57,0,1,72.249,72.596,151,0,6,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+draftkings,winner,T2H,track-vote,DraftKings five-model vote,A,152,209,208,138,0,draftkings,2020–24,DraftKings,56,0,1,72.727,73.077,151,1,5,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+draftkings,winner,T1H,transfer-vote,Kalshi · DraftKings five-model vote,B,154,209,208,139,0,kalshi,2020–25,DraftKings,54,0,1,73.684,74.038,152,2,3,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+draftkings,winner,T45M,track-vote,DraftKings five-model vote,B,152,209,208,140,0,draftkings,2020–25,DraftKings,56,0,1,72.727,73.077,152,0,5,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+draftkings,winner,T30M,transfer-vote,FanDuel · FanDuel five-model vote,B,154,209,208,139,0,fanduel,2020–25,FanDuel,54,0,1,73.684,74.038,154,0,3,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+draftkings,winner,T15M,track-vote,DraftKings five-model vote,A,153,209,208,140,0,draftkings,2020–24,DraftKings,55,0,1,73.206,73.558,152,1,4,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+draftkings,winner,T10M,transfer-vote,Kalshi · Five-model vote,B,152,209,208,139,0,kalshi,2020–25,DraftKings + FanDuel,56,0,1,72.727,73.077,152,0,5,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+draftkings,winner,T5M,track-vote,DraftKings five-model vote,A,153,209,208,140,0,draftkings,2020–24,DraftKings,55,0,1,73.206,73.558,151,2,4,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+fanduel,spread,T2D,track-vote,FanDuel five-model vote,B,141,209,207,103,0,fanduel,2020–25,FanDuel,66,2,0,67.464,68.116,141,0,16,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+fanduel,spread,T1D,track-vote,FanDuel five-model vote,B,138,209,207,104,0,fanduel,2020–25,FanDuel,69,2,0,66.029,66.667,137,1,19,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+fanduel,spread,T2H,track-vote,FanDuel five-model vote,B,139,209,205,101,0,fanduel,2020–25,FanDuel,66,4,0,66.507,67.805,139,0,18,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+fanduel,spread,T1H,track-vote,FanDuel five-model vote,B,145,209,205,103,0,fanduel,2020–25,FanDuel,60,4,0,69.378,70.732,143,2,12,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+fanduel,spread,T45M,track-vote,FanDuel five-model vote,B,141,209,206,109,0,fanduel,2020–25,FanDuel,65,3,0,67.464,68.447,138,3,16,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+fanduel,spread,T30M,track-vote,FanDuel five-model vote,B,144,209,206,112,0,fanduel,2020–25,FanDuel,62,3,0,68.900,69.903,144,0,13,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+fanduel,spread,T15M,track-vote,FanDuel five-model vote,A,141,209,206,111,0,fanduel,2020–24,FanDuel,65,3,0,67.464,68.447,140,1,16,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+fanduel,spread,T10M,track-vote,FanDuel five-model vote,A,145,209,206,109,0,fanduel,2020–24,FanDuel,61,3,0,69.378,70.388,139,6,12,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+fanduel,spread,T5M,transfer-vote,DraftKings · DraftKings five-model vote,A,140,209,206,106,0,draftkings,2020–24,DraftKings,66,3,0,66.986,67.961,139,1,17,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+fanduel,total,T2D,track-vote,FanDuel five-model vote,B,141,209,209,105,0,fanduel,2020–25,FanDuel,68,0,0,67.464,67.464,137,4,16,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+fanduel,total,T1D,track-vote,FanDuel five-model vote,A,143,209,209,110,0,fanduel,2020–24,FanDuel,66,0,0,68.421,68.421,141,2,14,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+fanduel,total,T2H,track-vote,FanDuel five-model vote,B,144,209,209,101,0,fanduel,2020–25,FanDuel,65,0,0,68.900,68.900,144,0,13,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+fanduel,total,T1H,track-vote,FanDuel five-model vote,A,146,209,209,106,0,fanduel,2020–24,FanDuel,63,0,0,69.856,69.856,141,5,11,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+fanduel,total,T45M,track-vote,FanDuel five-model vote,A,142,209,209,102,0,fanduel,2020–24,FanDuel,67,0,0,67.943,67.943,139,3,15,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+fanduel,total,T30M,track-vote,FanDuel five-model vote,B,143,209,209,105,0,fanduel,2020–25,FanDuel,66,0,0,68.421,68.421,138,5,14,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+fanduel,total,T15M,track-vote,FanDuel five-model vote,A,137,209,209,109,0,fanduel,2020–24,FanDuel,72,0,0,65.550,65.550,136,1,20,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+fanduel,total,T10M,track-vote,FanDuel five-model vote,A,139,209,209,107,0,fanduel,2020–24,FanDuel,70,0,0,66.507,66.507,137,2,18,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+fanduel,total,T5M,track-vote,FanDuel five-model vote,A,138,209,209,113,0,fanduel,2020–24,FanDuel,71,0,0,66.029,66.029,138,0,19,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+fanduel,winner,T2D,track-vote,FanDuel five-model vote,B,152,209,208,141,0,fanduel,2020–25,FanDuel,56,0,1,72.727,73.077,152,0,5,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+fanduel,winner,T1D,track-vote,FanDuel five-model vote,A,151,209,208,141,0,fanduel,2020–24,FanDuel,57,0,1,72.249,72.596,151,0,6,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+fanduel,winner,T2H,track-vote,FanDuel five-model vote,A,153,209,208,140,0,fanduel,2020–24,FanDuel,55,0,1,73.206,73.558,152,1,4,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+fanduel,winner,T1H,transfer-vote,Kalshi · Five-model vote,B,153,209,208,140,0,kalshi,2020–25,DraftKings + FanDuel,55,0,1,73.206,73.558,153,0,4,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+fanduel,winner,T45M,track-vote,FanDuel five-model vote,B,152,209,208,138,0,fanduel,2020–25,FanDuel,56,0,1,72.727,73.077,152,0,5,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+fanduel,winner,T30M,track-vote,FanDuel five-model vote,A,155,209,208,139,0,fanduel,2020–24,FanDuel,53,0,1,74.163,74.519,153,2,2,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+fanduel,winner,T15M,track-vote,FanDuel five-model vote,A,153,209,208,139,0,fanduel,2020–24,FanDuel,55,0,1,73.206,73.558,151,2,4,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+fanduel,winner,T10M,track-vote,FanDuel five-model vote,A,153,209,208,138,0,fanduel,2020–24,FanDuel,55,0,1,73.206,73.558,151,2,4,2026-12-19T06:28:15.925759+00:00,2026 selection replay
+fanduel,winner,T5M,track-vote,FanDuel five-model vote,A,153,209,208,139,0,fanduel,2020–24,FanDuel,55,0,1,73.206,73.558,152,1,4,2026-12-19T06:28:15.925759+00:00,2026 selection replay
